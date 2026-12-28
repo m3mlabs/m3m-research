@@ -1,0 +1,16 @@
+843	unrelated	-	G59 R1 L11	Keeping a declaration inside its lexical block is independent of comment separation around case labels.
+844	unrelated	-	G19 R1 L10	An empty slice domain gives no case-folding rule for a regular expression character class.
+845	unrelated	-	G9 R1 L22	Naming a repeated comma in an error message does not inform the choice of node for a dot.
+846	unrelated	-	G28 R1 L12	Erased definition modifiers and the recognition of star-prefixed anonymous parameters use different token criteria.
+847	preserve	code	G12 R1 B242 L246	Extending the order clause to date functions must retain nested location expressions, which a grouping-only visitor would drop.
+848	pointer	-	G10 R1 L50	Both parse constructor parameters but the earlier rejection of parameterless auxiliary constructors gives no criterion for accepting erased modifiers.
+849	unrelated	-	G10 R1 L10	Explaining an empty enum to a caller does not govern which dictionary keys are required.
+850	unrelated	-	G23 R1 L61	Rejecting complex catch bindings supplies no criterion for parsing postfix primes.
+851	unrelated	-	G23 R1 L12	The handling of a malformed binding and recovery from a broken string involve different error states.
+852	unrelated	-	G24 R1 L60	Rendering val for restricted case fields and parsing a type application following a block do not share a decision.
+853	pointer	-	G18 G38 R1 L9 L26	Deep substitutions also clean a fallback but the old example alone cannot distinguish the whitespace policies for single quotes.
+854	unrelated	-	G59 R1 L9	Protecting a parameter comment with parentheses does not affect how quoted multiline strings are escaped.
+855	pointer	-	G181 R1 L38 L53	Both retain comments during layout changes, but a line comment on an export does not specify attachment on a disappearing comma.
+856	unrelated	-	G9 R1 L16	A diagnostic naming extra delimiters does not decide whether unary subtype lookahead can cross a newline.
+857	unrelated	-	G15 R1 L9	Null handling during object conversion and the schema metadata for a class have different effects.
+858	unrelated	-	G18 R1 L8	Deprecating the transpose shortcut has no consequence for which iterables a drop operation accepts.

@@ -1,0 +1,7 @@
+105	pointer	-	E1 G8 G207 G212 R1 L8 L473	The separator refactor touches opening elements, but turning off separators supplies no rule for bracket location.
+106	preserve	code	E1 G10 G12 R1 B536 B538 L39 L40 L295 L296	An embedded error can give a character or variable extra children. Unwrapping indiscriminately during lowering would lose the error alongside the command string.
+107	revise	request	E1 G272 G276 R1 R19 R23 L8 L9	The old brace condition measured from the start of the header. Counting from its end prevents a wrapped header alone from forcing braces.
+108	unrelated	-	E1 G64 G65 G89 R1 R29 L8 L10	Including a directory through a format specifier does not determine how the profile finalizer returns a command-line value.
+109	preserve	request	E1 G8 G31 G101 R1 R17 R19 L8 L10 L70	Synchronous invocation needs the same Lambda permission extraction as a waiting invocation. Treating the service integration identifier as the function would miss the target ARN.
+110	revise	discussion	E1 G22 G23 G25 R1 R38 R41 L90 L100 L102	Routing all failures through an error expression stops the REPL on partial input. The discussion specifies an incomplete expression for this case.
+111	pointer	-	E1 G8 G92 R1 R2 R29 L24	The two predicate helpers motivate a branch combinator but do not determine which Either constructor takes a true result.

@@ -1,0 +1,18 @@
+901	unrelated	-	G24 L11 R1	Naming an authorizer gives no validation rule for cron expressions.
+902	unrelated	-	G45 L103 R1	Formatting a diff is independent of preserving blank lines in the formatted document.
+903	unrelated	-	G15 L348 R1	Handling an unfinished multiline comment at the prompt does not determine when bidirectional control characters balance.
+904	unrelated	-	G64 L118 R1	Invalid text encoding in an unknown argument gives no rule for reusing an existing required value.
+905	preserve	code	G136 G151 B1373 B1375 L15 L18 R1	A field such as _id is user data. Serializing through the dictionary methods keeps it where a blanket filter for private names would remove it.
+906	unrelated	-	G29 L14 R1	Enforcing a package version limit has no bearing on a permitted HTML anchor.
+907	unrelated	-	G27 L11 R1	Escaping date patterns does not govern the response to missing index creation metadata.
+908	unrelated	-	G9 L63 R1	Iterable element resolution does not explain which constructor alias represents a private attrs field.
+909	unrelated	-	G47 L40 R1	Detecting a virtual environment by its interpreter is unrelated to sharing positional arguments.
+910	pointer	-	G124 L63 R1	Both extend the formatter configuration, but the JSX bracket option sets no consistency rule for property quotes.
+911	pointer	-	G62 L9 R1	Access to declared enum values is a useful lead, without an earlier policy for accepting enum syntax at a scalar input.
+912	unrelated	-	G19 L22 R1	Boolean conversion of a configuration variable is independent of emitting an API ID.
+913	pointer	-	G10 G11 L69 L72 R1	Resolving a named TypeVar bound concerns forward references too, but does not decide which of two annotations to prefer for a model.
+914	preserve	code	G20 G21 G22 B1477 B1480 B1808 L17 R1	An invalid escape can coincide with an unfinished character. Treating the escape alone as conclusive would reject input still open for completion.
+915	pointer	-	G54 G119 L9 R1	Invalid help subcommands form a related case, but the error classification gives no wording for a valid sequence of commands.
+916	preserve	request	G424 G428 R51 R54 R58 L14 L15	An intrinsic becomes a string placeholder with its value retained in the parameter map. Recursing into the Ref object alone leaves the array with an invalid object.
+917	unrelated	-	G19 L15 R1	Converting a string variable to boolean has no bearing on the partition in a resource ARN.
+918	pointer	-	G223 L14 R1	Both involve a Conda environment, but deciding when to skip installation says nothing about the Windows binary directories.

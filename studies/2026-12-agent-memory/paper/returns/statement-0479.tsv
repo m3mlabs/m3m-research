@@ -1,0 +1,22 @@
+479	G	1	Serialize arguments wrapped in value expressions for the JSON membership lookup.
+480	G	3	Create missing parent directories before connecting to a SQLite database.
+481	E	1	Proofreading of model documentation is complete.
+482	R	2	Separate admin sites are intended to avoid order-dependent failures.
+483	G	1	Template tags should span multiple lines.
+484	G	1	Respect SQLite’s variable limit when determining the maximum query parameters.
+485	E	1	Parallel flags are retired.
+486	G	9	Forward all input arguments to the formatter.
+487	R	4	Unchecked iteration ranges carry an overflow risk.
+488	E	1	Sprig functions gain an allowlist.
+489	R	3	The two Sphinx release series appear to work.
+490	E	1	The zipper is optimized.
+491	R	4	Unrequested build summaries create unnecessary output.
+492	G	1	Open the source database read-only when using spawn with SQLite.
+493	E	1	Lifecycle hooks gain a transaction.
+494	G	1	Use strict comparisons in the exclusion validator.
+495	R	3	The new GDAL version removes the TIGER driver.
+496	R	5	Limiting field information to strings mishandled mixed JSON values needing field conversion.
+497	E	1	The character field gains a strip option.
+498	R	35	Annotating the modes aims to prevent mypy problems.
+499	E	1	Library classes drop Bluebird.
+500	G	1	Log admin actions in bulk.

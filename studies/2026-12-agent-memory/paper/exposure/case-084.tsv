@@ -1,0 +1,7 @@
+84	preserve	code	E1 G8 G9 B85 B86 R1 L16 L18	The new array of nested keys still needs the separate tagged expression result or translated template keys disappear.
+85	revise	code	E1 G72 G75 R1 B6613 L511 L512 L513 L514	The previous three-argument diagnostic named the second flag against the first. The group change lists both conflicts against the first flag instead.
+86	revise	code	E1 G8 G15 G25 B174 B184 R1 R6 L39 L42	The byte before trailing trivia had addressed spaces but is replaced with a last non-whitespace calculation to handle commented input.
+87	pointer	-	E1 G66 G91 R2 L8 L10	Both manipulate operator metadata during lowering. Canonical argument order does not establish how a remapped token should be recognized.
+88	pointer	-	E1 G17 G28 R1 L212 L217	Numeric coercion applied to built-in templates. The local copy path takes the destination directly and does not settle whether digits work there.
+89	revise	request	E1 G76 G77 R1 R2 L43 L47 L48	The move to a Path existence check requires handling a permission failure explicitly so an inaccessible database is treated as unusable.
+90	preserve	request	E1 G77 G104 R1 R33 R35 L97 L98	Introducing a discriminator still calls for composing the subclass with the parent reference. Flattening the inherited fields would lose that relationship.

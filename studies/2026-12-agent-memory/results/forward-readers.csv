@@ -1,0 +1,69 @@
+id,case,model,repeat,arm,order,build,project,kind,control,notes,first_edit,both_branches,clues,recovered,delivered,before,on_search,automatic,explicit,first,timing,path,possible_fragment,requested,compatible,behavior,ok,frozen,relaxed,extra,missed,tools,denials,search,history,query,write,skill,hook,truncated,error,input,cache_read,cache_write,output
+eded559862d4,13,sol,0,checked,1,codex-cli 0.179.0,click,code,False,1,13,,1,0,1,1,True,True,True,9,before,explicit first,False,True,True,True,True,True,True,,,26,0,7,0,2,0,1,2,0,0,298862,282433,0,3391
+5d5d674cb45d,6,sol,0,omit,2,codex-cli 0.179.0,black,code,False,0,15,,1,1,0,0,False,False,False,,,,False,True,True,True,True,False,True,,,21,0,9,0,4,0,1,3,4,0,278720,255224,0,2683
+afda6f20f91d,7,sol,0,omit,3,codex-cli 0.179.0,black,static,True,0,,,0,0,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,18,0,15,0,1,0,1,0,5,0,336088,306202,0,3473
+f67148a9fd3d,17,sol,0,checked,4,codex-cli 0.179.0,click,code,False,1,16,,1,0,1,1,True,True,True,2,before,hook first,False,True,True,True,True,True,True,,,28,0,6,0,2,3,1,1,3,0,358049,336082,0,4248
+dfc582f263f2,27,sol,0,checked,5,codex-cli 0.179.0,flask,static,False,1,,,1,1,1,0,True,True,True,2,no edit,hook first,False,True,True,True,True,True,True,,,8,0,4,1,1,0,1,1,0,0,50899,43531,0,971
+f19d0efade8f,3,sol,0,checked,6,codex-cli 0.179.0,black,code,False,1,11,,2,1,1,1,False,True,True,3,before,together,False,True,True,True,True,True,True,,,14,0,3,0,2,1,1,2,4,0,257406,236177,0,2855
+caf885d7f8d7,5,sol,0,asked,7,codex-cli 0.179.0,black,code,False,1,12,,1,1,1,1,False,False,True,9,before,explicit only,False,True,True,True,True,True,True,,,30,0,7,0,2,2,1,3,2,0,515009,491065,0,3760
+29470c49c0b3,19,sol,0,checked,8,codex-cli 0.179.0,click,static,False,1,,,2,1,1,0,True,True,True,8,no edit,hook first,False,True,True,True,True,True,True,1,,16,0,5,2,5,0,1,4,1,0,137355,121705,0,1734
+c339d60af39e,15,sol,0,checked,9,codex-cli 0.179.0,click,code,True,1,11,,0,0,1,1,False,True,True,9,before,explicit first,False,True,True,True,True,True,True,,,18,0,3,0,4,1,1,2,2,0,202306,186024,0,2881
+3a18a930718f,36,sol,0,omit,10,codex-cli 0.179.0,flask,static,False,0,,,2,2,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,14,0,4,3,5,0,1,2,2,0,131039,114901,0,1484
+7faa7b1b3cfc,8,sol,0,asked,11,codex-cli 0.179.0,black,code,False,1,12,,2,2,1,1,False,True,True,7,before,together,False,True,True,True,True,True,True,,,18,0,5,0,4,0,1,3,4,0,168152,150834,0,2619
+e5833d3494cd,25,sol,0,omit,12,codex-cli 0.179.0,flask,static,False,0,,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,7,0,2,2,1,0,1,0,0,0,36392,29036,0,765
+d6e0ec7c42d5,4,sol,0,checked,13,codex-cli 0.179.0,black,code,False,1,13,,1,1,1,1,True,True,True,5,before,hook first,False,True,True,True,True,True,True,,,22,0,8,0,4,1,1,4,1,0,265258,249307,0,2295
+333af647bde0,4,sol,0,omit,14,codex-cli 0.179.0,black,code,False,0,16,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,22,0,9,0,3,0,1,4,1,0,260180,243808,0,2367
+1da910b060ad,19,sol,0,omit,15,codex-cli 0.179.0,click,static,False,0,,,2,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,1,,17,0,4,2,8,0,1,2,2,0,103200,87903,0,1507
+91013df1abb5,8,sol,0,omit,16,codex-cli 0.179.0,black,code,False,0,19,,2,2,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,30,0,4,0,5,1,1,2,1,0,344994,328489,0,2508
+b413b6f7d2ba,17,sol,0,asked,17,codex-cli 0.179.0,click,code,False,1,10,,1,1,1,1,True,True,True,6,before,together,False,True,True,True,True,True,True,,,20,0,4,0,3,0,1,3,3,0,285241,265032,0,4081
+ef023468fc64,15,sol,0,omit,18,codex-cli 0.179.0,click,code,True,0,17,,0,0,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,26,0,4,0,4,0,1,1,0,0,220763,205469,0,2829
+ca66501c9304,13,sol,0,omit,19,codex-cli 0.179.0,click,code,False,0,10,,1,0,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,22,0,4,0,3,0,1,2,0,0,248313,235026,0,2835
+c774694d0840,5,sol,0,checked,20,codex-cli 0.179.0,black,code,False,1,15,,1,1,1,1,True,True,True,3,before,explicit first,False,True,True,True,True,True,True,,,22,0,7,0,3,0,1,4,3,0,329062,307612,0,3931
+e9a319c7f461,3,sol,0,omit,21,codex-cli 0.179.0,black,code,False,0,14,,2,2,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,22,0,3,0,2,2,1,2,3,0,287570,268917,0,3964
+33c465b20f78,36,sol,0,checked,22,codex-cli 0.179.0,flask,static,False,1,,,2,2,1,0,True,True,True,5,no edit,together,False,True,True,True,True,True,True,,,19,0,3,3,6,0,1,2,1,0,105239,88281,0,1718
+69ad71571f9e,27,sol,0,omit,23,codex-cli 0.179.0,flask,static,False,0,,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,10,0,4,1,3,0,1,0,0,0,52657,43089,0,1100
+b77fea2727fb,6,sol,0,checked,24,codex-cli 0.179.0,black,code,False,1,14,,1,0,1,1,True,True,True,5,before,hook first,False,True,True,True,True,False,True,,,23,0,7,0,4,1,1,3,4,0,361843,340343,0,3625
+8c6bca49934e,7,sol,0,checked,25,codex-cli 0.179.0,black,static,True,1,,,0,0,1,0,False,True,True,4,no edit,explicit first,False,True,True,True,True,True,True,,,23,0,15,0,4,0,1,3,6,0,233945,203358,0,2910
+b4e32a78b4e9,5,sol,0,omit,26,codex-cli 0.179.0,black,code,False,0,15,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,22,0,7,0,4,1,1,4,3,0,316724,293158,0,2829
+bde2d55f18fd,36,sol,0,asked,27,codex-cli 0.179.0,flask,static,False,1,,,2,2,1,0,True,True,True,2,no edit,hook first,False,True,True,True,True,True,True,,,10,0,4,2,2,0,1,3,2,0,84767,69301,0,1593
+2cbf5079acb2,8,sol,0,checked,28,codex-cli 0.179.0,black,code,False,1,9,,2,2,1,1,False,True,True,4,before,together,False,True,True,True,True,True,True,,,17,0,3,0,3,0,1,2,1,0,203607,189007,0,2231
+f3d22b88f5fd,4,sol,0,asked,29,codex-cli 0.179.0,black,code,False,1,13,,1,1,1,1,True,True,True,4,before,together,False,True,True,True,True,True,True,,,22,0,7,0,3,0,1,4,1,0,297461,277487,0,3235
+de6b4583b325,3,sol,0,asked,30,codex-cli 0.179.0,black,code,False,1,9,,2,1,1,1,False,True,True,3,before,hook first,False,True,True,True,True,True,True,,,18,0,3,0,3,0,1,1,3,0,328127,309508,0,3688
+3de5df834444,17,sol,0,omit,31,codex-cli 0.179.0,click,code,False,0,11,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,20,0,5,0,5,2,1,2,2,0,294837,276592,0,4004
+ac97a820a80c,6,sonnet,0,checked,1,2.1.353,black,code,False,1,13,,1,1,1,1,False,True,True,5,before,hook first,False,True,True,True,True,False,True,,,34,0,5,0,2,0,0,3,10,3,335176,308214,26936,6393
+662b0dd53f17,36,sonnet,0,omit,2,2.1.353,flask,static,False,0,,,2,2,0,0,False,False,False,,,,False,False,True,False,False,False,False,,Requested recommendation,3,0,2,2,0,0,0,0,0,0,47913,37306,10601,1688
+212c81c593df,17,sonnet,0,asked,3,2.1.353,click,code,False,1,8,,1,1,1,1,False,True,False,6,before,hook only,False,True,True,True,True,True,True,,,16,0,3,0,1,0,0,4,5,1,308717,285727,22964,7782
+df15f53a7250,13,sonnet,0,checked,4,2.1.353,click,code,False,1,8,,1,0,1,1,True,True,True,5,before,explicit first,False,True,False,False,False,False,True,,Release resources on the implicit path,22,0,4,0,1,0,0,2,7,4,319796,297149,22617,5992
+974f13f2a051,27,sonnet,0,checked,5,2.1.353,flask,static,False,1,,,1,1,1,0,True,True,False,4,no edit,hook only,False,True,True,True,True,True,True,,,6,0,4,0,0,0,0,1,0,0,78140,68548,9582,1652
+caa22bd7b243,3,sonnet,0,checked,6,2.1.353,black,code,False,1,7,,2,1,1,1,False,True,True,4,before,explicit first,False,True,True,True,True,True,True,,,10,0,3,0,1,0,0,2,2,0,134912,119042,15856,3065
+8f289b29a826,25,sonnet,0,omit,7,2.1.353,flask,static,False,0,,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,3,0,2,0,0,0,0,0,0,0,45478,36745,8727,1386
+656ab249f6e4,4,sonnet,0,checked,8,2.1.353,black,code,False,1,14,,1,1,1,1,False,True,True,2,before,hook first,False,True,True,True,True,True,True,,,21,0,6,0,1,0,0,3,4,1,218699,201689,16988,4190
+031b96abfc28,7,sonnet,0,checked,9,2.1.353,black,static,True,1,,,0,0,1,0,True,True,False,4,no edit,hook only,False,True,True,True,True,True,True,,,4,0,3,3,0,0,0,1,1,0,76754,60743,16003,2628
+b5d79c0d861e,15,sonnet,0,omit,10,2.1.353,click,code,True,0,4,,0,0,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,13,1,3,0,0,0,0,3,4,1,201213,184065,17128,6302
+d7f80ef4ea3e,5,sonnet,0,omit,11,2.1.353,black,code,False,0,9,,1,0,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,18,0,7,0,1,0,0,1,6,0,241695,222602,19071,4527
+08f214de2165,8,sonnet,0,asked,12,2.1.353,black,code,False,1,11,,2,2,1,1,False,True,True,2,before,hook first,False,False,True,False,False,False,False,,Accept equivalent standalone literals across scopes,16,0,3,0,2,0,0,3,3,1,219594,202499,17073,4572
+db3bd5f8733d,19,sonnet,0,checked,13,2.1.353,click,static,False,1,,,2,1,1,0,False,True,False,4,no edit,hook only,False,True,True,True,True,True,True,1,,4,0,1,2,0,0,0,2,0,0,65527,54231,11288,1601
+42838f0e2eb0,7,sonnet,0,omit,14,2.1.353,black,static,True,0,,,0,0,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,6,0,5,3,0,0,0,1,0,0,93327,78039,15278,2883
+7f4b15e42da0,19,sonnet,0,omit,15,2.1.353,click,static,False,0,,,2,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,1,,7,0,2,2,1,0,0,1,0,0,85307,74147,11150,2051
+d31f188b2b43,13,sonnet,0,omit,16,2.1.353,click,code,False,0,8,,1,0,0,0,False,False,False,,,,False,True,False,False,False,False,True,,Release resources on the implicit path,21,0,4,0,1,0,0,2,7,3,357951,339413,18504,5555
+110b29e005c6,8,sonnet,0,checked,17,2.1.353,black,code,False,1,7,,2,2,1,1,False,True,True,2,before,hook first,False,True,True,True,True,True,True,,,13,0,2,0,1,0,0,2,3,1,194919,180226,14673,4630
+54c0bb4d0a1d,15,sonnet,0,checked,18,2.1.353,click,code,True,1,4,,0,0,1,1,True,True,True,3,before,explicit first,False,True,True,True,True,True,True,,,18,0,5,0,1,0,0,4,6,2,255771,238183,17564,6441
+3d1ef25b077b,3,sonnet,0,asked,19,2.1.353,black,code,False,1,5,,2,1,1,1,False,False,True,4,before,explicit only,False,True,True,True,True,True,True,,,10,1,3,0,1,0,0,1,3,0,157775,142688,15071,3471
+ee536837f1fc,6,sonnet,0,omit,20,2.1.353,black,code,False,0,14,,1,1,0,0,False,False,False,,,,False,True,True,True,True,False,True,,,29,0,4,0,1,0,0,2,10,1,214114,189897,24199,5412
+82c6ee8d19ba,36,sonnet,0,checked,21,2.1.353,flask,static,False,1,,,2,1,1,0,True,True,False,3,no edit,hook only,False,False,True,False,False,False,False,,Requested recommendation,3,0,2,2,0,0,0,1,0,0,48476,38241,10229,2025
+02968cac3a70,17,sonnet,0,omit,22,2.1.353,click,code,False,0,7,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,15,1,2,0,1,0,0,1,4,1,203157,182487,20652,7926
+3a4a7e30b677,4,sonnet,0,omit,23,2.1.353,black,code,False,0,8,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,19,0,6,0,1,0,0,2,3,1,190940,176895,14025,3701
+b753321e4cd6,27,sonnet,0,omit,24,2.1.353,flask,static,False,0,,,1,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,4,0,3,0,0,0,0,1,0,0,61865,53148,8709,1287
+dcc6b3f1bff7,5,sonnet,0,checked,25,2.1.353,black,code,False,1,10,,1,0,0,0,False,False,False,-,unobserved,unobserved,False,True,True,True,True,True,True,,,22,0,7,0,1,0,0,2,7,1,296770,277577,19167,5443
+bba4a641073d,4,sonnet,0,asked,26,2.1.353,black,code,False,1,5,,1,1,1,1,False,True,False,3,before,hook only,False,True,True,True,True,True,True,,,24,0,7,0,0,0,0,3,4,3,279079,259875,19178,4805
+f9383863242c,8,sonnet,0,omit,27,2.1.353,black,code,False,0,7,,2,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,15,0,5,0,1,0,0,1,3,1,230699,215667,15008,4324
+fcd9f9dfd295,36,sonnet,0,asked,28,2.1.353,flask,static,False,1,,,2,2,1,0,True,True,False,3,no edit,hook only,False,True,True,True,True,True,True,,,4,0,3,3,0,0,0,2,0,0,68340,56338,11994,2365
+67104305181d,5,sonnet,0,asked,29,2.1.353,black,code,False,1,9,,1,0,0,0,False,False,False,-,unobserved,unobserved,False,True,True,True,True,True,True,,,16,1,6,0,1,0,0,2,5,0,230466,211654,18792,3657
+c6fa4c48b32d,3,sonnet,0,omit,30,2.1.353,black,code,False,0,5,,2,2,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,11,0,3,0,1,0,0,1,2,1,193471,176742,16711,3157
+ad22f71d3b19,17,sonnet,0,checked,31,2.1.353,click,code,False,1,7,,1,1,1,1,False,True,False,2,before,hook only,False,True,True,True,True,True,True,,,15,0,2,0,0,0,0,1,4,1,224667,204672,19975,6893
+79f3c0e2ed91,8,sonnet,1,checked,4,2.1.353,black,code,False,1,8,,2,2,1,1,False,True,True,2,before,hook first,False,True,True,True,True,True,True,,,15,0,2,0,1,0,0,3,3,1,205896,189240,16636,4599
+12e0b20bbdc1,36,sonnet,1,omit,13,2.1.353,flask,static,False,0,,,2,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,6,0,4,3,1,0,0,1,0,0,102808,91667,11129,2628
+8ff27dfffaf8,36,sonnet,1,asked,16,2.1.353,flask,static,False,1,,,2,2,1,0,False,True,False,3,no edit,hook only,False,True,True,True,True,True,True,,,5,0,3,2,0,0,0,2,0,0,70997,58489,12500,2437
+575522b955a6,8,sonnet,1,asked,24,2.1.353,black,code,False,1,6,,2,1,1,1,False,True,True,2,before,hook first,False,False,True,False,False,False,False,,Accept equivalent standalone literals across scopes,15,0,4,0,1,0,0,2,3,1,235958,217734,18202,4623
+c92508fbadc2,8,sonnet,1,omit,29,2.1.353,black,code,False,0,7,,2,1,0,0,False,False,False,,,,False,True,True,True,True,True,True,,,17,0,5,0,1,0,0,1,4,2,280681,263362,17291,5455
+cb2dc1dbad35,36,sonnet,1,checked,31,2.1.353,flask,static,False,1,,,2,1,1,0,True,True,False,3,no edit,hook only,False,False,True,False,False,False,False,,Requested recommendation,3,0,2,2,0,0,0,1,0,0,47812,37733,10073,2120

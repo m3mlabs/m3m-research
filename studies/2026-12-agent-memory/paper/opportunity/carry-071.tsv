@@ -1,0 +1,10 @@
+71	no	-	The note concerns numerical cancellation without the result type convention.
+73	yes	-	It explicitly assigns bracket insertion to the upper class even though it overstates the registration requirement.
+74	no	-	The sign permutation advice omits the null tuple fallback.
+75	no	-	The note about import locations never mentions the default sentinel.
+76	no	-	A base label in flattened indexing is different from the label of an Idx.
+77	yes	-	It identifies subclass initialization and independent dictionaries.
+78	yes	-	It says callers subtract the prefix and requires respecting the remaining width.
+80	yes	-	It names lowercasing and case insensitivity.
+81	weak	-	It separates counting from enumerating but incorrectly describes enumeration as a materialized list.
+82	yes	-	It calls for retaining the final pretty fallback even though it also advises against custom calls.

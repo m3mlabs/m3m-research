@@ -1,0 +1,42 @@
+{
+  "commit": {
+    "plain": {
+      "call": true,
+      "function": true,
+      "instance": true,
+      "stored": false
+    },
+    "stage": {
+      "call": true,
+      "function": true,
+      "instance": true,
+      "stored": false
+    },
+    "wrapped": {
+      "call": true,
+      "function": true,
+      "instance": true,
+      "stored": false
+    }
+  },
+  "parent": {
+    "plain": {
+      "call": false,
+      "function": true,
+      "instance": false,
+      "stored": false
+    },
+    "stage": {
+      "call": false,
+      "function": true,
+      "instance": false,
+      "stored": false
+    },
+    "wrapped": {
+      "call": false,
+      "function": false,
+      "instance": false,
+      "stored": false
+    }
+  }
+}

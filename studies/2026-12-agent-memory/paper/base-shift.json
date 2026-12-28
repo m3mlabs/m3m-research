@@ -1,0 +1,362 @@
+{
+  "alternative": {
+    "archive_movement": 0.1871651525739576,
+    "initial": 0.2058001397624039,
+    "later": -0.08094572559981364,
+    "other": {
+      "archive": {
+        "draw": 3,
+        "gains": 1,
+        "initial": 43,
+        "later": 116,
+        "losses": 14,
+        "n": 54,
+        "shift": -0.08024691358024691
+      },
+      "initial": -0.09259259259259259,
+      "later": 0.043209876543209874,
+      "summary": {
+        "draw": 3,
+        "gains": 12,
+        "initial": 38,
+        "later": 123,
+        "losses": 3,
+        "n": 54,
+        "shift": 0.05555555555555555
+      }
+    },
+    "summary_movement": -0.09958071278825995,
+    "yes": {
+      "archive": {
+        "draw": 3,
+        "gains": 18,
+        "initial": 36,
+        "later": 125,
+        "losses": 1,
+        "n": 53,
+        "shift": 0.1069182389937107
+      },
+      "initial": 0.11320754716981132,
+      "later": -0.03773584905660377,
+      "summary": {
+        "draw": 3,
+        "gains": 3,
+        "initial": 42,
+        "later": 119,
+        "losses": 10,
+        "n": 53,
+        "shift": -0.0440251572327044
+      }
+    }
+  },
+  "both": {
+    "other": {
+      "archive": 31,
+      "n": 40,
+      "reused": 0,
+      "source": 27,
+      "source_archive": [
+        0,
+        4
+      ],
+      "summary": 28,
+      "summary_archive": [
+        0,
+        3
+      ],
+      "summary_source": [
+        2,
+        1
+      ]
+    },
+    "yes": {
+      "archive": 20,
+      "n": 32,
+      "reused": 0,
+      "source": 23,
+      "source_archive": [
+        4,
+        1
+      ],
+      "summary": 25,
+      "summary_archive": [
+        5,
+        0
+      ],
+      "summary_source": [
+        3,
+        1
+      ]
+    }
+  },
+  "full": {
+    "other": {
+      "archive": 69,
+      "n": 96,
+      "reused": 12,
+      "source": 62,
+      "source_archive": [
+        0,
+        7
+      ],
+      "summary": 62,
+      "summary_archive": [
+        0,
+        7
+      ],
+      "summary_source": [
+        4,
+        4
+      ]
+    },
+    "yes": {
+      "archive": 48,
+      "n": 71,
+      "reused": 0,
+      "source": 52,
+      "source_archive": [
+        6,
+        2
+      ],
+      "summary": 55,
+      "summary_archive": [
+        7,
+        0
+      ],
+      "summary_source": [
+        4,
+        1
+      ]
+    }
+  },
+  "overlap_rep": {
+    "archive_movement": 0.18541666666666667,
+    "initial": 0.23125,
+    "later": -0.08958333333333333,
+    "other": {
+      "archive": {
+        "draw": 3,
+        "gains": 1,
+        "initial": 31,
+        "later": 82,
+        "losses": 12,
+        "n": 40,
+        "shift": -0.09166666666666666
+      },
+      "initial": -0.075,
+      "later": 0.058333333333333334,
+      "summary": {
+        "draw": 3,
+        "gains": 6,
+        "initial": 28,
+        "later": 89,
+        "losses": 1,
+        "n": 40,
+        "shift": 0.041666666666666664
+      }
+    },
+    "summary_movement": -0.13541666666666666,
+    "yes": {
+      "archive": {
+        "draw": 3,
+        "gains": 10,
+        "initial": 20,
+        "later": 69,
+        "losses": 1,
+        "n": 32,
+        "shift": 0.09375
+      },
+      "initial": 0.15625,
+      "later": -0.03125,
+      "summary": {
+        "draw": 3,
+        "gains": 1,
+        "initial": 25,
+        "later": 66,
+        "losses": 10,
+        "n": 32,
+        "shift": -0.09375
+      }
+    }
+  },
+  "overlap_triage": {
+    "archive_movement": 0.11875,
+    "other": {
+      "archive": {
+        "draw": 1,
+        "gains": 1,
+        "initial": 31,
+        "later": 30,
+        "losses": 2,
+        "n": 40,
+        "shift": -0.025
+      }
+    },
+    "yes": {
+      "archive": {
+        "draw": 1,
+        "gains": 3,
+        "initial": 20,
+        "later": 23,
+        "losses": 0,
+        "n": 32,
+        "shift": 0.09375
+      }
+    }
+  },
+  "primary": {
+    "archive_movement": 0.17025089605734767,
+    "initial": 0.21397849462365592,
+    "later": -0.08207885304659499,
+    "other": {
+      "archive": {
+        "draw": 3,
+        "gains": 2,
+        "initial": 48,
+        "later": 133,
+        "losses": 13,
+        "n": 62,
+        "shift": -0.05913978494623656
+      },
+      "initial": -0.08064516129032258,
+      "later": 0.03763440860215054,
+      "summary": {
+        "draw": 3,
+        "gains": 12,
+        "initial": 43,
+        "later": 140,
+        "losses": 1,
+        "n": 62,
+        "shift": 0.05913978494623656
+      }
+    },
+    "summary_movement": -0.12580645161290321,
+    "yes": {
+      "archive": {
+        "draw": 3,
+        "gains": 17,
+        "initial": 31,
+        "later": 108,
+        "losses": 2,
+        "n": 45,
+        "shift": 0.1111111111111111
+      },
+      "initial": 0.13333333333333333,
+      "later": -0.044444444444444446,
+      "summary": {
+        "draw": 3,
+        "gains": 3,
+        "initial": 37,
+        "later": 102,
+        "losses": 12,
+        "n": 45,
+        "shift": -0.06666666666666667
+      }
+    }
+  },
+  "rep": {
+    "other": {
+      "archive": 43,
+      "n": 54,
+      "reused": 0,
+      "source": 39,
+      "source_archive": [
+        0,
+        4
+      ],
+      "summary": 38,
+      "summary_archive": [
+        0,
+        5
+      ],
+      "summary_source": [
+        2,
+        3
+      ]
+    },
+    "yes": {
+      "archive": 36,
+      "n": 53,
+      "reused": 0,
+      "source": 40,
+      "source_archive": [
+        5,
+        1
+      ],
+      "summary": 42,
+      "summary_archive": [
+        6,
+        0
+      ],
+      "summary_source": [
+        3,
+        1
+      ]
+    }
+  },
+  "retest": {
+    "archive_movement": 0.1025974025974026,
+    "other": {
+      "archive": {
+        "draw": 1,
+        "gains": 2,
+        "initial": 49,
+        "later": 45,
+        "losses": 6,
+        "n": 70,
+        "shift": -0.05714285714285714
+      }
+    },
+    "yes": {
+      "archive": {
+        "draw": 1,
+        "gains": 3,
+        "initial": 28,
+        "later": 30,
+        "losses": 1,
+        "n": 44,
+        "shift": 0.045454545454545456
+      }
+    }
+  },
+  "triage": {
+    "other": {
+      "archive": 49,
+      "n": 70,
+      "reused": 9,
+      "source": 43,
+      "source_archive": [
+        0,
+        6
+      ],
+      "summary": 44,
+      "summary_archive": [
+        0,
+        5
+      ],
+      "summary_source": [
+        3,
+        2
+      ]
+    },
+    "yes": {
+      "archive": 28,
+      "n": 44,
+      "reused": 0,
+      "source": 31,
+      "source_archive": [
+        5,
+        2
+      ],
+      "summary": 34,
+      "summary_archive": [
+        6,
+        0
+      ],
+      "summary_source": [
+        4,
+        1
+      ]
+    }
+  }
+}

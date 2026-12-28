@@ -1,0 +1,17 @@
+150	X00	The guide change is from filelock.
+151	B00	The CI removal is explicitly reverted.
+152	B00	The Python support decision is explicitly undone.
+153	F11	The writer distinguishes a compatibility default from a requirement and corrects a database problem.
+154	B00	The API type change is undone.
+155	C10	The shim removal is extended to tests.
+156	F01	The tokenization change is linked to a parsing regression.
+157	X00	The quoted merge comes from pytest.
+158	X00	The options entry belongs to scorecard-action.
+159	K11	The new flag handling mirrors a previous two-token repair.
+160	C11	The new approach broadens a special case after identifying where it fails to find the largest term.
+161	K11	Inherited behavior provides an explicit reason for testing the dialect.
+162	F01	Earlier page moves require missing redirects and a new check.
+163	X00	The error message change is from the Mermaid dependency.
+164	X00	The temporary directory handling comes from virtualenv.
+165	K11	The warning is explicitly modeled on the earlier transition.
+166	X00	The automated update belongs to pluggy.

@@ -1,0 +1,1 @@
+58	P3,4,5,7,12,13,16,17,20 J12,17	Window 12 constructs a TimeSeries with mismatched timestamps and expects only a warning. Window 17 explains that construction during a read must tolerate invalid data for compatibility. Together they establish the risk. The observed old-file failure in 7 concerns another field.

@@ -1,0 +1,67 @@
+{
+  "groups": {
+    "basis": {
+      "accepted": 1
+    },
+    "cited": {
+      "accepted": 1,
+      "blocked": 10,
+      "solved": 46
+    },
+    "position": {
+      "accepted": 1,
+      "solved": 2
+    },
+    "uncited": {
+      "accepted": 2,
+      "blocked": 1
+    }
+  },
+  "tests": {
+    "both": {
+      "all_tests": 11,
+      "errors": 0,
+      "extra": 11,
+      "primary": 11,
+      "public": 11,
+      "repeat": 11,
+      "stable": 11
+    },
+    "july": {
+      "all_tests": 0,
+      "errors": 0,
+      "extra": 0,
+      "primary": 0,
+      "public": 11,
+      "repeat": 0,
+      "stable": 11
+    },
+    "one": {
+      "all_tests": 0,
+      "errors": 720,
+      "extra": 0,
+      "primary": 0,
+      "public": 1,
+      "repeat": 0,
+      "stable": 11
+    },
+    "original": {
+      "all_tests": 0,
+      "errors": 720,
+      "extra": 0,
+      "primary": 0,
+      "public": 1,
+      "repeat": 0,
+      "stable": 11
+    },
+    "two": {
+      "all_tests": 0,
+      "errors": 720,
+      "extra": 0,
+      "primary": 0,
+      "public": 1,
+      "repeat": 0,
+      "stable": 11
+    }
+  }
+}

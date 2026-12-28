@@ -1,0 +1,12 @@
+9	preserve	code	G10 G81 G91 R1 B68 B69 L13 L16	The tuple specialization can keep the shared argument helper. Accessing raw type arguments in the common path again would break bare Dict on Python 3.9.
+10	preserve	code	G23 G67 R1 B514 B519 L41 L46	Keep the empty report guard when ending explicit examples on a skip. Indexing a missing fragment can replace the quiet test outcome with an exception.
+11	revise	discussion	G162 G166 R1 R153 R156 L9 L16 L18	Subtracting an epoch from both times and durations fails on a duration. The new branch converts intervals directly.
+12	revise	request	G9 R2 R5 L17 L70	Saying only that a closer is expected conceals a missing comma. Those lists now offer both alternatives.
+13	preserve	code	G40 G71 R1 B716 B1649 L7 L12 L20	Keep set uniqueness separate from the fixed tuple change. Treating every homogeneous array like a tuple could drop the constraint on duplicate set members.
+14	preserve	code	G28 G31 R1 B415 B416 L51 L54	Continue to accept an attached value with no independent value following it. The new diagnostic belongs on the other branch only.
+15	unrelated	-	G137 R1 L165	Deployment bucket permissions and selecting an existing WebSocket API involve different resources.
+16	unrelated	-	G9 R1 L22	Naming an unexpected delimiter in a diagnostic does not establish the AST shape for a dot.
+17	preserve	code	G8 G9 R1 B266 B293 L20 L24	Render the surviving rows with the existing summarizer. Rebuilding them from raw values would bypass custom inline array representations.
+18	pointer	-	G10 G11 R1 L20	Both touch handling of dialect dependent line breaks. A leading infix operator does not determine the arrow region for a partial function.
+19	pointer	-	G56 R1 L24 L35	Both recover parser errors inside a tree. A missing atom does not decide which catch operands are legal.
+20	pointer	-	G14 G30 R1 L110 L118	Both protect the parse on printing through parentheses. Dangling else disambiguation gives no rule for an infix Unit argument.

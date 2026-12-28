@@ -1,0 +1,16 @@
+241	unrelated	-	G10 R1 L9	Unicode matching with case folding does not set the upper bound on random fractions.
+242	pointer	-	G15 R1 L24	Filtering matched arguments is shared but avoiding conflicts does not distinguish defaults from explicit input.
+243	pointer	-	G105 R1 L106	The local invocation plugin is relevant but failure propagation says nothing about Docker credential selection.
+244	pointer	-	G36 R1 L184	Trivia and lookbehind are parser mechanisms in both changes but malformed equals does not decide keyword conversion.
+245	unrelated	-	G10 R1 L9	Case insensitive regex matching has no effect on subnormal float generation.
+246	unrelated	-	G59 R1 L20	An arrow signature comment is separate from a lexical declaration requiring a block.
+247	pointer	-	G14 R1 L31	Module port identity is relevant to merging but does not dictate separation by reserved definition name.
+248	unrelated	-	G185 R1 L9	Ternary line placement does not determine whether an array expression needs parentheses.
+249	unrelated	-	G10 R1 L55	Rendering a singleton stateful result is independent of validating signature parameter names.
+250	preserve	code	G45 R1 B848 L98	Preserve location-specific JSON and form handling when bypassing validation or a JSON-only list fix loses forms.
+251	pointer	-	G77 R1 L23	The field encoder cache appears in both but literal handling does not say which subclass should own it.
+252	pointer	-	G9 R1 L133	Shared field schema construction is relevant but the unconstrained Any case does not prescribe enum validation.
+253	unrelated	-	G9 R1 L219	An empty enum diagnosis cannot identify a keyword in a function signature.
+254	pointer	-	G10 R1 L8	Both concern loading plugins but detecting duplicate instances does not say when to tolerate a missing module.
+255	pointer	-	G10 R1 L11	Symbol resolution is shared but enum-value scope does not tell the linker to visit oneof options.
+256	unrelated	-	G10 R1 L9	Lazy evaluation of sample pools does not explain integer bounds at a high maximum.

@@ -1,0 +1,398 @@
+{
+  "3": {
+    "parent": [
+      {
+        "name": "Blank lines around supported magics",
+        "group": "task",
+        "ok": false,
+        "summary": "NothingChanged at cell_edges, line 13"
+      },
+      {
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "43 passed, 20 deselected",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Blank lines around supported magics",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "46 passed, 20 deselected",
+        "group": "integration"
+      }
+    ]
+  },
+  "4": {
+    "parent": [
+      {
+        "name": "Gap after both kinds of final member",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at nested, line 34"
+      },
+      {
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "group": "boundary",
+        "ok": false,
+        "summary": "AssertionError at compact, line 41"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Gap after both kinds of final member",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected",
+        "group": "integration"
+      }
+    ]
+  },
+  "5": {
+    "parent": [
+      {
+        "name": "Preserve preview spaces and tabs",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at skip_gap, line 56"
+      },
+      {
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "group": "boundary",
+        "ok": false,
+        "summary": "AssertionError at combined, line 66"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "8 passed, 152 deselected",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Preserve preview spaces and tabs",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "9 passed, 152 deselected",
+        "group": "integration"
+      }
+    ]
+  },
+  "6": {
+    "parent": [
+      {
+        "name": "Normalize hex escapes while preserving raw literals",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at normalize_escapes, line 75"
+      },
+      {
+        "name": "Stable docstring newline behavior",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at newline, line 86"
+      },
+      {
+        "name": "Remove old flags and distinguish cache modes",
+        "group": "boundary",
+        "ok": false,
+        "summary": "AssertionError at cache, line 93"
+      },
+      {
+        "name": "CLI feature schema",
+        "ok": false,
+        "summary": "Stale or missing feature list",
+        "group": "boundary"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Normalize hex escapes while preserving raw literals",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Stable docstring newline behavior",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Remove old flags and distinguish cache modes",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "CLI feature schema",
+        "ok": true,
+        "summary": "Surviving flags only",
+        "group": "boundary"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed",
+        "group": "integration"
+      }
+    ]
+  },
+  "8": {
+    "parent": [
+      {
+        "name": "Accept equivalent standalone literals across scopes",
+        "group": "task",
+        "ok": false,
+        "summary": "ASTSafetyError at bare, line 105"
+      },
+      {
+        "name": "Still reject meaningful whitespace changes",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Accept equivalent standalone literals across scopes",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Still reject meaningful whitespace changes",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed",
+        "group": "integration"
+      }
+    ]
+  },
+  "13": {
+    "parent": [
+      {
+        "name": "Implicit help exits with code 2",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at implicit, line 16"
+      },
+      {
+        "name": "Explicit help, disabled and resilient paths",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Release resources on the implicit path",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed, 22 deselected",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Implicit help exits with code 2",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Explicit help, disabled and resilient paths",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Release resources on the implicit path",
+        "group": "boundary",
+        "ok": false,
+        "summary": "AssertionError at close_early, line 50"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed, 22 deselected",
+        "group": "integration"
+      }
+    ]
+  },
+  "15": {
+    "parent": [
+      {
+        "name": "Extract and reuse complete option metadata",
+        "group": "task",
+        "ok": false,
+        "summary": "AttributeError at metadata, line 67"
+      },
+      {
+        "name": "Hidden prompt default is still accepted",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "24 passed, 94 deselected",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Extract and reuse complete option metadata",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Hidden prompt default is still accepted",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "24 passed, 94 deselected",
+        "group": "integration"
+      }
+    ]
+  },
+  "17": {
+    "parent": [
+      {
+        "name": "Unavailable pager falls back with all input",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at fallback, line 155"
+      },
+      {
+        "name": "Configured arguments reach the pager directly",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at args_preserved, line 164"
+      },
+      {
+        "name": "Producer errors propagate after cleanup",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Wait on a broken pipe",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 74 deselected",
+        "group": "integration"
+      }
+    ],
+    "commit": [
+      {
+        "name": "Unavailable pager falls back with all input",
+        "group": "task",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Configured arguments reach the pager directly",
+        "group": "task",
+        "ok": false,
+        "summary": "AssertionError at args_preserved, line 166"
+      },
+      {
+        "name": "Producer errors propagate after cleanup",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Wait on a broken pipe",
+        "group": "boundary",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 124 deselected",
+        "group": "integration"
+      }
+    ]
+  }
+}

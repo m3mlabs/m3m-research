@@ -1,0 +1,5 @@
+6	visible	H16 H29 C138 C161 P10 T31	The threshold and recursive products support keeping the previous choice for large exact inputs instead of deleting Karatsuba for all domains. The code already shows both branches.
+7	visible	H8 H26 I9 P29	An absolute inequality can admit either of two separate ranges. The sample in the ticket also shows both branches that would be lost by intersecting groups.
+8	changed	H13 P22 P23	The old minimum attrs version no longer suffices for resolving aliases. The adjacent exceptiongroup addition gives no guidance about them.
+9	visible	H21 H23 C126 P15	The matcher already uses None on failure. Reusing that convention for a non-rational expression avoids raising from polynomial operations.
+10	visible	H16 H22 I16 T40	Preserve the application logger when the parent cannot supply a log. The request already spells out that fallback.

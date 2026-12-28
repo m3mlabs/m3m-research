@@ -1,0 +1,17 @@
+1	K01	Documents the new Unix password hashing default.
+2	F11	Atomic registration incorrectly preceded execution of deferred SQL.
+3	F11	The grammar strategy change allowed invalid non-ASCII strings.
+4	C01	Narrows how summaries for anchored search results are retrieved.
+5	K01	Relies on a dependency removal to identify obsolete styling.
+6	F11	The alignment change broke warnings for right-to-left languages.
+7	F11	The inferred field change caused a precision regression in MySQL.
+8	F01	Connects the SQLite migration bug to functional index support.
+9	X00	The number belongs to the action's project.
+10	X00	The stop-signal revision belongs to python-on-whales.
+11	B01	Partly reverses the existence check introduced for overwrite support.
+12	F01	The earlier simplification lost necessary parentheses for comparisons.
+13	F11	A missed documentation change left the old scheme in place.
+14	X00	This refers to a different Happy Eyeballs project.
+15	C11	Converts a warning about the returned type into a breaking change.
+16	X00	This hook reference belongs to pytest-mock.
+17	F11	Reintroduces an argument to prevent invalid type instantiation.

@@ -1,0 +1,22 @@
+182	E	1	The builder gets a test for trees with comments.
+183	E	1	The message names a signature verifier.
+184	E	1	The fix concerns wrapping long names in the admin.
+185	R	4	Validation happens after masking so valid annotations are missing from error choices.
+186	G	1	Deleting a single object in the admin should emit both save signals for the log entry.
+187	E	1	The change uploads artifacts.
+188	E	1	The fix concerns lower bounds below Python 3.
+189	G	1	Support the processor supplied by Conda.
+190	R	9	C pointer storage is needed for optional Fortran arrays.
+191	R	4	Removing the skip is meant to make primary test execution more predictable.
+192	G	1	Under multi-table inheritance alter the foreign key when the referenced key type changes.
+193	G	1	Most transformers should allow filtering by pattern.
+194	G	1	Opening datasets should work with byte input and chunks together.
+195	E	1	The documentation gains a routing reference.
+196	R	17	Restricting extra quoting to Conda rests on the belief that pip does not need it.
+197	R	7	CSS selection bypasses the class otherwise added only on a click event.
+198	G	1	Accept strings and bytes for both inputs.
+199	G	1	Accept venom as another spelling for the experimental flag.
+200	E	1	A build target is added to text documents.
+201	R	5	When all constituent queries are empty the database query can be skipped entirely.
+202	G	1	Inline form errors should honor the configured deletion display limit.
+203	E	1	The asgiref dependency changes.

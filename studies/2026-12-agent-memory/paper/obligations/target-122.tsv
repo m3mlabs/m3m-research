@@ -1,0 +1,12 @@
+122	387	R	Simulated randoms must yield random floats greater than or equal to zero and strictly less than one.
+123	297	R	Decorating an auto attributes class whose default raises on equality must work without propagating the comparison error.
+124	39	R	Renaming a DataTree node with an existing parent must raise ValueError explaining that its name cannot be set while it has a parent.
+125	66	R	Two sampled_from strategies containing newly created equivalent none strategies must have matching labels.
+126	3759	R	Using IdentityOperator with dimension five in the argument check must issue a SymPy deprecation warning.
+127	146	R	The square root of a complex number with both parts positive infinity must have both parts positive infinity.
+128	274	R	Help requested via the pu alias must start its usage line with the canonical push name and options.
+129	857	R	The canonical form of equality between y less than x and x greater than y must be SymPy true.
+130	761	R	The displayed quadratic Diophantine equation must return no solutions when both variables are positive integers.
+131	182	R	Evaluating the Wigner 3j symbol when angular momentum minus projection is nonintegral must give zero in this example.
+132	1078	R	Classifying the second order equation with negative exponential leading term must return Liouville, nth order reducible, ordinary power series and integral Liouville in order.
+133	248	R	A failed assumption on an explicit example for the half threshold must not fail the test when generated examples can satisfy it.

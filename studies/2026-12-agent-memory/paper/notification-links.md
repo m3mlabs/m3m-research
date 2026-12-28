@@ -1,0 +1,7 @@
+# Removing notification links from the issue replay
+
+During the pretrial review for [M](tickets.md) we found old account-specific notification links in email footers quoted in public GitHub discussions. A scan of the prepared files located one occurrence in a current discussion and 963 occurrences across earlier archive copies for 75 jobs. The same historical comment can recur at many cutoffs. These are counts of text occurrences in the input, with no test of whether a link still works. No request or earlier triage handoff contained that pattern.
+
+We replaced the address of each unsubscribe link with a label and periods of the same length in bytes. We used the same transformation in every arm and in the code that checks for returned comments. The URLs identifying issues and comments are unchanged. We retained the original source hashes, recalculated the assignment hashes and repeated the simulated reads before the first M participant. No choice, software revision, label, task, instruction or model changed. Keeping offsets stable need not preserve the token count.
+
+The earlier J study used the text of public discussions as archived, including those footers. The same concern applies to public issue and review history in older panels. We did not alter completed sessions. The research package omits raw session transcripts and archives and rejects the detected notification URL pattern. Treat access to public history as a data-handling decision even when the project itself is public.

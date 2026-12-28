@@ -1,0 +1,11 @@
+1067	unrelated	-	G7 R1 L76	Source text for formatting an existing error does not determine which tokens end a generator.
+1068	unrelated	-	G8 R1 L20	A space before a JSX slash and a definite assignment mark involve different constructs.
+1069	preserve	code	G225 R1 B1699 L27	Extend the existing parenthesis test for comments. Replacing it with a count alone would also strip required parentheses on typed signatures.
+1070	pointer	-	G39 R1 L14	Dotted tokens occur in each resolver, but walking a JavaScript export path does not determine how to identify a remote region.
+1071	unrelated	-	G113 R1 L23	Exponentiation of logic values gives no specification for invalid numeric input.
+1072	unrelated	-	G32 R1 L78	Braces around an anonymous class and erased arguments in function types have different grammar constraints.
+1073	preserve	code	G111 R1 B618 L9	Start the field schema empty while still applying metadata. Returning early for Any could discard an explicit read-only flag.
+1074	pointer	-	G9 R1 L22	Dataset merging is shared but removal of colliding coordinates does not determine whether attributes may be aliased.
+1075	unrelated	-	G42 R1 L41	Supertype argument lists and leading infix operands have different syntactic roles.
+1076	unrelated	-	G53 R1 L9	Negation of a predicate does not govern the structures over which filtering and optional mapping are defined.
+1077	unrelated	-	G63 R1 L24	Parsing a catch expression does not determine how to render the visibility of a case class parameter.

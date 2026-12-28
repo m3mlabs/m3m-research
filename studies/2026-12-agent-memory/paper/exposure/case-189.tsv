@@ -1,0 +1,7 @@
+189	preserve	code	E1 G111 G131 R1 B403 B469 L98 L100	Assigning the literal enum inside the normal schema path allows metadata to be merged. An early return could omit the field's read-only marker.
+190	pointer	-	E1 G13 G177 R1 L138 L146	Both changes pass options to widgets but template refresh does not determine how a validator shares its host element.
+191	pointer	-	E1 G11 G50 R1 L10 L11	The JSX lexer handles both text and attributes. Fixing escaped values does not specify which attribute nodes have a usable name.
+192	revise	code	E1 G208 R1 B3643 L28 L30 L31	The old closing branch returns a buffered title without its last slice. The new branch explicitly appends that text before returning.
+193	preserve	code	E1 G27 G43 B53 B70 R1 L22 L23 L28	Supporting nested draws must restore the previous cap without abandoning per-thread state. Sharing the flag would revive interference between tests.
+194	pointer	-	E1 G146 G474 R1 L298 L299	Widget initialization and later updates share an instance but hosting an extension supplies no rule for reassigning callbacks on render.
+195	pointer	-	E1 G48 R1 L58 L76	Both are optional properties on the compiled function. Tag conversion specifies neither dead-letter destinations nor their required permissions.

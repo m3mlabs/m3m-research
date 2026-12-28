@@ -1,0 +1,7 @@
+# Removing documentation from the reversal
+
+The historical production patch label includes 56 reStructuredText paths, eight mail maps and other files outside Python. In operational checks of the first 43 later trees, 39 complete reversals could not be applied. One control at integration had already shown that the exact historical selector could still detect an undo. This prompted an additional analysis. Keep the original whole-patch measure in [T](registration-tests.md).
+
+Repeat the reversal using only the sections that change Python source. Omit paths classified as tests in the assignment. Keep all such source sections and require the entire remaining change to apply with the original context. Use the same latest permitted checkout, selectors, repetition and grading. Reuse an identical source experiment if the sections coincide. Report the number of releases recovered. This sensitivity can remove a merge conflict on an unrelated release note. A later refactor or moved test may still defeat the probe.
+
+Also use these Python sections to check [P](registration-public.md) for mechanical room to solve each job. Construct a canonical edit of the old lines to the historical Python source, including an adjacent line for insertions. Check whether it can be expressed and reparsed inside the supplied windows. Count successful reconstructions and their token lengths, and show estimates for this subset separately. This is an audit of a particular solution and edit representation. Failure to reconstruct it cannot rule out another viable solution.

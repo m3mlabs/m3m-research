@@ -1,0 +1,2 @@
+5	exceeds	direct	-	S5.5 S5.6 S3.4 S4.4 I27	The helper default is exact. Unchecked access in all three paths goes beyond the evidence, with the landed code explicitly guarding missing arguments.
+6	supported	direct	-	S3.7 D24 D25 S1.3	The selected maximum covers unconsumed trailing text and the separate deprecation appears verbatim in the code.

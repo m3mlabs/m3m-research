@@ -1,0 +1,62 @@
+{
+  "clarify": {
+    "added": 1,
+    "call": 3,
+    "function": 3,
+    "instance": 3,
+    "later": 3,
+    "models": {
+      "opus": true,
+      "sol": true,
+      "sonnet": true
+    },
+    "n": 3,
+    "passes": 3,
+    "regression": 3
+  },
+  "review-opus": {
+    "added": 1,
+    "call": 1,
+    "function": 3,
+    "instance": 1,
+    "later": 1,
+    "models": {
+      "opus": true,
+      "sol": false,
+      "sonnet": false
+    },
+    "n": 3,
+    "passes": 1,
+    "regression": 3
+  },
+  "review-sol": {
+    "added": 1,
+    "call": 1,
+    "function": 3,
+    "instance": 2,
+    "later": 1,
+    "models": {
+      "opus": true,
+      "sol": false,
+      "sonnet": false
+    },
+    "n": 3,
+    "passes": 1,
+    "regression": 3
+  },
+  "review-sonnet": {
+    "added": 1,
+    "call": 1,
+    "function": 3,
+    "instance": 1,
+    "later": 1,
+    "models": {
+      "opus": true,
+      "sol": false,
+      "sonnet": false
+    },
+    "n": 3,
+    "passes": 1,
+    "regression": 3
+  }
+}

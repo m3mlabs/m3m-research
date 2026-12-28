@@ -1,0 +1,6 @@
+94	P17718.2	The suggested wording mentions a deprecation and the squeeze keyword without a date.
+95	P17762.9,17762.11,17763.3,17765.4	17763 says conversion to 0D is intentional. No concrete dependency on the Array API appears.
+98	P17995.118,18000.1,18002.1	A broad proposal for DataTree.reduce and a specific adoption of parse_dims leave the wider intention for the latter unclear.
+100	P18387.5,18387.10,18390.1,18392.1,18393.1,18396.5	18387 shows the call to bdist_wheel. The wrapper must rewrite the result. Assignment of the underlying command to another project remains unstated.
+102	P18411.24,18411.41	Both changes are observed in the same version. The reporter's expectation cannot establish whether the package intended both.
+103	N	No earlier event in this assignment.

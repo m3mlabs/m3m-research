@@ -1,0 +1,543 @@
+{
+  "conversation": {
+    "again": {
+      "kinds": {
+        "inline": 49,
+        "issue": 103,
+        "issue_comment": 84,
+        "pr": 25,
+        "pr_comment": 70,
+        "review": 17
+      },
+      "n": 348,
+      "private": 4,
+      "projects": 46,
+      "reports": {
+        "N": 56,
+        "P": 159,
+        "R": 37,
+        "S": 25,
+        "U": 71
+      },
+      "short": 0,
+      "units": 264,
+      "venues": {
+        "?": 124,
+        "C": 44,
+        "M": 7,
+        "O": 37,
+        "T": 136
+      }
+    },
+    "again_no_tag": {
+      "kinds": {
+        "inline": 49,
+        "issue": 70,
+        "issue_comment": 82,
+        "pr": 22,
+        "pr_comment": 69,
+        "review": 17
+      },
+      "n": 309,
+      "private": 4,
+      "projects": 46,
+      "reports": {
+        "N": 56,
+        "P": 127,
+        "R": 35,
+        "S": 20,
+        "U": 71
+      },
+      "short": 0,
+      "units": 240,
+      "venues": {
+        "?": 124,
+        "C": 44,
+        "M": 7,
+        "O": 37,
+        "T": 97
+      }
+    },
+    "again_tags": 39,
+    "first": {
+      "kinds": {
+        "inline": 145,
+        "issue": 196,
+        "issue_comment": 283,
+        "pr": 70,
+        "pr_comment": 192,
+        "review": 39
+      },
+      "n": 925,
+      "private": 5,
+      "projects": 64,
+      "reports": {
+        "N": 629,
+        "P": 156,
+        "R": 39,
+        "S": 20,
+        "U": 81
+      },
+      "short": 312,
+      "units": 629,
+      "venues": {
+        "?": 702,
+        "C": 42,
+        "M": 6,
+        "O": 39,
+        "T": 136
+      }
+    },
+    "hits": 669,
+    "n": 33434,
+    "negative": {
+      "kinds": {
+        "inline": 63,
+        "issue": 16,
+        "issue_comment": 82,
+        "pr": 25,
+        "pr_comment": 56,
+        "review": 14
+      },
+      "n": 256,
+      "private": 0,
+      "projects": 51,
+      "reports": {
+        "N": 253,
+        "P": 2,
+        "U": 1
+      },
+      "short": 28,
+      "units": 236,
+      "venues": {
+        "?": 254,
+        "O": 2
+      }
+    },
+    "no_tag": {
+      "kinds": {
+        "inline": 145,
+        "issue": 163,
+        "issue_comment": 281,
+        "pr": 67,
+        "pr_comment": 191,
+        "review": 39
+      },
+      "n": 886,
+      "private": 5,
+      "projects": 64,
+      "reports": {
+        "N": 629,
+        "P": 123,
+        "R": 37,
+        "S": 16,
+        "U": 81
+      },
+      "short": 289,
+      "units": 606,
+      "venues": {
+        "?": 702,
+        "C": 42,
+        "M": 6,
+        "O": 38,
+        "T": 98
+      }
+    },
+    "paired": {
+      "agreement": {
+        "N-N": 52,
+        "P-P": 152,
+        "P-R": 1,
+        "P-S": 3,
+        "R-P": 1,
+        "R-R": 36,
+        "R-S": 2,
+        "S-P": 1,
+        "S-S": 19,
+        "U-N": 4,
+        "U-P": 5,
+        "U-S": 1,
+        "U-U": 71
+      },
+      "kinds": {
+        "inline": 49,
+        "issue": 103,
+        "issue_comment": 84,
+        "pr": 25,
+        "pr_comment": 70,
+        "review": 17
+      },
+      "n": 348,
+      "private": 5,
+      "projects": 46,
+      "reports": {
+        "N": 52,
+        "P": 156,
+        "R": 39,
+        "S": 20,
+        "U": 81
+      },
+      "same": 330,
+      "same_rule": 341,
+      "short": 123,
+      "units": 264,
+      "venue": 342,
+      "venues": {
+        "?": 125,
+        "C": 42,
+        "M": 6,
+        "O": 39,
+        "T": 136
+      }
+    },
+    "positive": {
+      "kinds": {
+        "inline": 82,
+        "issue": 180,
+        "issue_comment": 201,
+        "pr": 45,
+        "pr_comment": 136,
+        "review": 25
+      },
+      "n": 669,
+      "private": 5,
+      "projects": 59,
+      "reports": {
+        "N": 376,
+        "P": 154,
+        "R": 39,
+        "S": 20,
+        "U": 80
+      },
+      "short": 284,
+      "units": 448,
+      "venues": {
+        "?": 448,
+        "C": 42,
+        "M": 6,
+        "O": 37,
+        "T": 136
+      }
+    },
+    "possible": {
+      "agreement": {
+        "P-R": 1,
+        "P-S": 3,
+        "R-P": 1,
+        "R-R": 36,
+        "R-S": 2,
+        "S-P": 1,
+        "S-S": 19,
+        "U-S": 1
+      },
+      "kinds": {
+        "inline": 11,
+        "issue": 17,
+        "issue_comment": 18,
+        "pr": 4,
+        "pr_comment": 14
+      },
+      "n": 64,
+      "private": 4,
+      "projects": 17,
+      "reports": {
+        "P": 4,
+        "R": 39,
+        "S": 20,
+        "U": 1
+      },
+      "same": 55,
+      "same_rule": 57,
+      "short": 24,
+      "units": 58,
+      "venue": 61,
+      "venues": {
+        "?": 1,
+        "C": 24,
+        "O": 15,
+        "T": 24
+      }
+    },
+    "projects": 72,
+    "same": {
+      "agreement": {
+        "R-R": 36,
+        "R-S": 2,
+        "S-S": 19
+      },
+      "kinds": {
+        "inline": 9,
+        "issue": 14,
+        "issue_comment": 17,
+        "pr": 4,
+        "pr_comment": 13
+      },
+      "n": 57,
+      "private": 3,
+      "projects": 16,
+      "reports": {
+        "R": 38,
+        "S": 19
+      },
+      "same": 55,
+      "same_rule": 57,
+      "short": 21,
+      "units": 51,
+      "venue": 56,
+      "venues": {
+        "C": 24,
+        "O": 12,
+        "T": 21
+      }
+    },
+    "tag_count": 39,
+    "units": 2902
+  },
+  "git": {
+    "again": {
+      "kinds": {
+        "commit": 150
+      },
+      "n": 150,
+      "private": 0,
+      "projects": 39,
+      "reports": {
+        "N": 79,
+        "P": 28,
+        "R": 18,
+        "S": 10,
+        "U": 15
+      },
+      "short": 0,
+      "units": 150,
+      "venues": {
+        "?": 94,
+        "C": 10,
+        "M": 4,
+        "O": 25,
+        "T": 17
+      }
+    },
+    "again_no_tag": {
+      "kinds": {
+        "commit": 143
+      },
+      "n": 143,
+      "private": 0,
+      "projects": 39,
+      "reports": {
+        "N": 79,
+        "P": 21,
+        "R": 18,
+        "S": 10,
+        "U": 15
+      },
+      "short": 0,
+      "units": 143,
+      "venues": {
+        "?": 94,
+        "C": 10,
+        "M": 4,
+        "O": 25,
+        "T": 10
+      }
+    },
+    "again_tags": 7,
+    "first": {
+      "kinds": {
+        "commit": 957
+      },
+      "n": 957,
+      "private": 0,
+      "projects": 65,
+      "reports": {
+        "N": 883,
+        "P": 28,
+        "R": 15,
+        "S": 9,
+        "U": 22
+      },
+      "short": 200,
+      "units": 957,
+      "venues": {
+        "?": 904,
+        "C": 9,
+        "M": 5,
+        "O": 21,
+        "T": 18
+      }
+    },
+    "hits": 701,
+    "n": 117716,
+    "negative": {
+      "kinds": {
+        "commit": 256
+      },
+      "n": 256,
+      "private": 0,
+      "projects": 52,
+      "reports": {
+        "N": 255,
+        "P": 1
+      },
+      "short": 4,
+      "units": 256,
+      "venues": {
+        "?": 255,
+        "O": 1
+      }
+    },
+    "no_tag": {
+      "kinds": {
+        "commit": 950
+      },
+      "n": 950,
+      "private": 0,
+      "projects": 65,
+      "reports": {
+        "N": 883,
+        "P": 21,
+        "R": 15,
+        "S": 9,
+        "U": 22
+      },
+      "short": 198,
+      "units": 950,
+      "venues": {
+        "?": 904,
+        "C": 9,
+        "M": 5,
+        "O": 21,
+        "T": 11
+      }
+    },
+    "paired": {
+      "agreement": {
+        "N-N": 74,
+        "N-P": 2,
+        "P-P": 25,
+        "P-R": 1,
+        "P-S": 1,
+        "P-U": 1,
+        "R-R": 15,
+        "S-S": 9,
+        "U-N": 5,
+        "U-P": 1,
+        "U-R": 2,
+        "U-U": 14
+      },
+      "kinds": {
+        "commit": 150
+      },
+      "n": 150,
+      "private": 0,
+      "projects": 39,
+      "reports": {
+        "N": 76,
+        "P": 28,
+        "R": 15,
+        "S": 9,
+        "U": 22
+      },
+      "same": 137,
+      "same_rule": 146,
+      "short": 40,
+      "units": 150,
+      "venue": 144,
+      "venues": {
+        "?": 97,
+        "C": 9,
+        "M": 5,
+        "O": 21,
+        "T": 18
+      }
+    },
+    "positive": {
+      "kinds": {
+        "commit": 701
+      },
+      "n": 701,
+      "private": 0,
+      "projects": 55,
+      "reports": {
+        "N": 628,
+        "P": 27,
+        "R": 15,
+        "S": 9,
+        "U": 22
+      },
+      "short": 196,
+      "units": 701,
+      "venues": {
+        "?": 649,
+        "C": 9,
+        "M": 5,
+        "O": 20,
+        "T": 18
+      }
+    },
+    "possible": {
+      "agreement": {
+        "P-R": 1,
+        "P-S": 1,
+        "R-R": 15,
+        "S-S": 9,
+        "U-R": 2
+      },
+      "kinds": {
+        "commit": 28
+      },
+      "n": 28,
+      "private": 0,
+      "projects": 13,
+      "reports": {
+        "P": 2,
+        "R": 15,
+        "S": 9,
+        "U": 2
+      },
+      "same": 24,
+      "same_rule": 24,
+      "short": 11,
+      "units": 28,
+      "venue": 27,
+      "venues": {
+        "?": 1,
+        "C": 5,
+        "M": 4,
+        "O": 13,
+        "T": 5
+      }
+    },
+    "projects": 77,
+    "same": {
+      "agreement": {
+        "R-R": 15,
+        "S-S": 9
+      },
+      "kinds": {
+        "commit": 24
+      },
+      "n": 24,
+      "private": 0,
+      "projects": 13,
+      "reports": {
+        "R": 15,
+        "S": 9
+      },
+      "same": 24,
+      "same_rule": 24,
+      "short": 9,
+      "units": 24,
+      "venue": 24,
+      "venues": {
+        "C": 4,
+        "M": 4,
+        "O": 12,
+        "T": 4
+      }
+    },
+    "tag_count": 7,
+    "units": 117716
+  }
+}

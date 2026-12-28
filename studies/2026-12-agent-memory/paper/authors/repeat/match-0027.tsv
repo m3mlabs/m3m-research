@@ -1,0 +1,13 @@
+27	hints	yes	na	S4.4 S3.4	The note addresses preserving an error child at a delimiter but does not identify the responsible closing routine.
+28	states	yes	boundary	S1.6 S1.7	The first-match behavior and repeated slash example explicitly identify the problematic boundary for replacement.
+29	other	-	na		Decoding a raw header after an initial parse failure gives no direction for recovering missing address separators.
+30	hints	yes	na	S1.17 T17	The type-variable list and fixed arities are relevant but the public length test is not explained.
+31	states	yes	na	S1.4 T41	The exact key test excludes ordinary prefix matches and the example describes the substitution caused by that error.
+32	states	yes	na	D10 S6.3	The note requires current scope tracking and placement checks and gives the failure if the stack is bypassed.
+33	other	-	na		References to parent classes and inherited fields do not establish the need to traverse dictionary arguments.
+34	states	yes	na	T23 S7.4	The note explicitly retains every grouping identifier in an array when given multiple fields.
+35	hints	yes	check	D3 S4.4	The note flags error recovery for closing tokens to recheck but omits how the unexpected token is described.
+36	hints	yes	na	S4.6 S4.13	The note identifies continuation as a consequence of an error but does not describe finding the first error among children.
+37	other	-	neutral		A closing token in place of an atom is distinct from the diagnostic for an expected closer in a list.
+38	other	-	na		The interactive continuation result supplies no condition on keeping a command wrapper around malformed text.
+39	states	yes	na	S2.4 S2.5	Rebuilding from the full list except the null member explicitly prevents a variant from being lost.

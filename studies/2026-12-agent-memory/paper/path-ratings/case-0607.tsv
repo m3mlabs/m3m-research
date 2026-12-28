@@ -1,0 +1,12 @@
+607	preserve	code	G41 R1 B5430 L23 L63	Unbalanced direction marks produce an error token inside a string. Assuming every string child contains valid text would again fail during recovery.
+608	preserve	code	G98 R1 B593 L28	Applying the ban recursively to every object schema would overwrite typed dictionary entries. Restricting it to the class schema preserves key values.
+609	unrelated	-	G43 R1 L75	Allowing lazy given definitions does not constrain paths for an export.
+610	unrelated	-	G64 R1 L38	Const declaration grammar offers no rule for converting a broken command literal.
+611	unrelated	-	G234 R1 L19	JavaScript object exports are independent of parsing Boolean SSM text.
+612	unrelated	-	G8 R1 L20	Rejecting list dimensions during transpose does not establish a broadcasting shape for weights.
+613	pointer	-	G10 R1 L158	Both involve resolving typing forms but key wrappers do not determine whether a strategy registered for list applies to a generic alias.
+614	pointer	-	G54 R1 L81	A tuple decoder uses the affected cache, but positional element decoding does not choose a cache name or protection from field shadowing.
+615	pointer	-	G111 R1 L58	Displaying invariants and stopping before overrunning a draw budget concern stateful steps, without a common decision about the stopping threshold.
+616	unrelated	-	G198 R1 L10	Placement of a conditional body is independent of retaining a definite assignment assertion on an accessor.
+617	unrelated	-	G14 R1 L8	Suppression during interactive completion has no rule for accepting sets as drop arguments.
+618	unrelated	-	G75 R1 L164	Formatting the end of a loop does not decide which property names need quoting.

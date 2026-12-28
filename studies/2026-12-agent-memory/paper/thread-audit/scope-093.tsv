@@ -1,0 +1,19 @@
+93	choice	1	open	1	Consider transposing matrix elements as well as exchanging positions in the transpose itself. The base shows similar block behavior but asks about adjoints.
+94	choice	2	yes	1	Revert the recursive update feature in release 21.2 after a proposal to limit recursion to mappings. The issue only asks about object replacement.
+95	choice	1	open	4	Add separate interval min and max functions because Python's builtins cannot in general produce a new interval from two arguments.
+96	approach	13	na	13	Reconsider dispatch using a string or non-iterable check in place of the list-like or scalar predicate. The text contrasts the two expressions directly.
+97	choice	1	open	1	Raise ValueError for the primitive part of the zero polynomial. The other reply instead raises the zero gcd convention.
+98	approach	6	na	6	Compute this limit without calling gruntz to avoid losing the imaginary phase as the exponential tends to infinity.
+99	choice	1	open	1	Consider try_sqrt as the name because a missing root would give None, in contrast to the exception for an inexact quotient.
+100	approach	2	na	2	Only return a half-offset integer test for a nonzero multiple of pi with zero remainder. Drop the fallback returning the remainder's zero test.
+101	approach	1	na	1	Try block_collapse on each of the four computed subexpressions in the inverse before building the result. The authors question its generality.
+102	choice	1	open	3	Consider leaving the tautological initial condition rejected, citing responses in Mathematica and Maple. Subsequent replies disagree.
+103	approach	1	na	1	Use a counter of valid or failing examples and let the pytest plugin mark a skip when the count is zero.
+104	approach	2	na	2	When the enum has no members, inspect the annotations in its namespace to detect colon versus assignment confusion.
+105	approach	1	na	1	Handle both Boolean values directly in the equation helper and bypass checksol for them.
+106	evidence	1	na	0	Reproduce the problem with two matches for a noncommuting factor and an unrelated third term without any geometry. A later reply identifies the relevant loop.
+107	evidence	1	na	1	The table between the indicated equations in the cited reference independently confirms the negative constant. The packet names the reference without its contents.
+108	approach	4	na	4	Make the ordinary command context before calling the completion path and pass that context into it so callbacks can share network resources.
+109	logistics	1	na	0	A would-be contributor volunteers for the radical simplification issue.
+110	approach	1	na	1	Try range_set.is_iterable at the intersection guard as a partial improvement with a warning it is insufficient. A later reply proposes a separate numerical test.
+111	repeat	1	na	0	Another upgrade report asks for a workaround without a new reproduction or diagnosis.

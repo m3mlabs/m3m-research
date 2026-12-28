@@ -1,0 +1,7 @@
+63	revise	request	E1 G103 G104 R1 L9 L11 L14 L16	Processing every anchor as a URL loses name-only targets. The new exception admits an empty named anchor while retaining checks on other links.
+64	pointer	-	E1 G9 G22 R1 L23 L38	Removing None from optional unions does not address the unsafe subclass test on a parameterized dictionary in a nonoptional union.
+65	preserve	code	E1 G9 G15 G217 R1 B1370 B1378 B2734 L108 L112 L474	Local-name translation has to preserve complete ARNs. Reconstructing every permission from a function name would corrupt the existing full-ARN case.
+66	revise	code	E1 G37 G60 R1 B1766 L9 L16 L19 L33	Checking comments only around the parameter misses trailing comments attached to a comma. The later helper extends that test.
+67	revise	request	E1 G14 G32 G47 R1 R9 R11 L20 L24 L25	Restricting grouped relationship processing to arrays skips the single-field case. The fix normalizes a scalar to an array.
+68	preserve	code	E1 G24 G112 G116 R1 B88 B111 B121 L21 L25 L28	Adjusting signature unwrapping must retain the special handling of self. Requiring callers to supply an already bound instance again would break inline given.
+69	preserve	code	E1 E5 G11 G55 G56 R1 B182 L25 L30 L44	The new serialization flags use the reserved double underscore convention. A single underscore would put internal state in the namespace deliberately left for user fields.

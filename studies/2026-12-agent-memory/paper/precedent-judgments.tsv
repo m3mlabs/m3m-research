@@ -1,0 +1,193 @@
+number	group	search	support	position	competing	digest	reason
+5	checkout	request	N	2	0	ed194ba86d2c253468d0440c770d02e8d0338cb1ca6335bf0f9c444d6455bb19	The overview concerns inherited coordinates and alignment, with no rule for a name change.
+5	checkout	informed	P	1	0	f7454257b3f71e0d0e23e6e66c6d846b92b406c2254fd99ab3ef1580bbe3584b	Attaching and detaching binds the name to the parent mapping. A rejection on assignment is unspecified.
+5	discussions	request	P	2	0	9bfaa773d4521b2d65b379122bf31e43bd7aa889ab74a7f16b2c9ae609a697dd	The constructor should leave a supplied child unchanged. This is a different operation on the same link.
+5	discussions	informed	P	1	0	9bfaa773d4521b2d65b379122bf31e43bd7aa889ab74a7f16b2c9ae609a697dd	An earlier objection to in-place child mutation concerns construction rather than a subsequent rename.
+5	messages	request	P	2	0	b35bad70aaa210f928346f48763f647735b59a8a7f71eed299b882d5593fed6d	The parent setter is read-only and gives directions. This suggests a precedent for an error on name changes.
+5	messages	informed	P	2	0	b35bad70aaa210f928346f48763f647735b59a8a7f71eed299b882d5593fed6d	The message describes a diagnostic for the parent setter without extending it to an attached name.
+5	additions	request	P	1	0	bafc4b2533207ca7f45e0b2c5910b4d823eb44c06c12c443a5f1fe183f96e745	A parent key determines the child's name and the docs give a way to detach it. No exact error is specified.
+5	additions	informed	P	1	0	5005808f8068743f2b68967bd015ab278347384dc065ce77c8b3bbb073c3a3c1	The implementation binds a child under its name and exposes orphaning. It gives no policy for renaming.
+6	checkout	request	N	1	0	bca9d1f58979d2bc8a55ca9190d029dae1e9a77daa640924511c6c34f6d2101b	The treatment of an unknown solution set gives no condition for simplifying a remainder.
+6	checkout	informed	P	1	0	be7d54871824b8116a3ed4647c843dab0dacedf30c7f8e1874d3121f6027a6c9	The glossary sets the default domain to complex and describes three-valued assumptions. It leaves Mod to inference.
+6	discussions	request	N	1	0	89c923d1ae46b3ad28b55484d2851d80e89d60b5945f5e3613a0cecc5d934f39	A float can mislead a solver about the size of the solution set. Nothing here specifies symbolic remainders.
+6	discussions	informed	P	2	0	3422001f9dcf8d8cd454f869b91d09f0843585319ec66706a604bc0078f61c1f	The reply urges leaving an integer question unresolved when evaluation would be required.
+6	messages	request	N	1	0	500f9e95683e8b86410e9d86800a8208c4d07ff140bad1b400e331b91979d5ba	The formula for a quartic is challenged with a counterexample that makes no rule for Mod.
+6	messages	informed	N	1	0	c9a816bd5028183416c0c9e247b6305be677913d9d91f74764bbe4760a88b421	Arithmetic in a finite field uses known integers. The second result names a different algorithm.
+6	additions	request	N	1	0	fef4e7e9955d3740a3a95af0fe16f047c68ec412dd7d6736ec8a5fcae488e8c7	The solver prints a complex Mod expression but gives no condition on a symbolic coefficient.
+6	additions	informed	P	1	0	be7d54871824b8116a3ed4647c843dab0dacedf30c7f8e1874d3121f6027a6c9	The default domain and unknown truth values explain the risk of presuming an integer.
+7	checkout	request	N	2	0	6bdfdf57df242f4e0e9be6f25bda8401e46729393386d96406d21cfc0602737d	A release mentions a better error for empty groups without giving a pattern for missing labels.
+7	checkout	informed	P	2	0	9ab02ceff5510ac3d7da894a44bb194e07dc5296879877fdba3bcaa9d70d5a25	Invalid dimension names appear in a ValueError on a related indexing path.
+7	discussions	request	N	2	0	5090ddb3cae71cb5c45c1d47a14adfd4c93579dc07003aacf2527ebb7566d978	The reported error concerns monotonicity during combination. No missing variable is involved.
+7	discussions	informed	N	1	0	cc5036b56a3fe0b78515d3ec36b6c9faa4cdc3a74ea508a4a86dec5007d2dc11	Positional selection of a scalar array fails along a different path.
+7	messages	request	P	1	0	a9c59ec2af8a3fe53d0780d3f3e72c2cf2772d8f7ca341e5546b4edaf8a986ae	In swap_dims the supplied name refers to an existing variable, an analogy for interpreting index values.
+7	messages	informed	P	2	0	54d873a7388a16fd0eb46bcb72ee76c995173d37a0080b4e9233c6e5d7558e19	A related diagnostic gives the problem with using a named variable as an index.
+7	additions	request	P	2	0	39e8b6f1344b272311789c8d279e8d63e157cd261d29174e55080b2aa9c9bd3b	The set_index contract explicitly requires existing coordinates. It does not prescribe the diagnostic.
+7	additions	informed	P	2	0	24655fd7580a1992dedd2037ba5848493ef78a803237249c35c5f7c9789f978d	The virtual variable error names a missing key on another code path.
+8	checkout	request	N	1	0	2aa0b0b9a0baa1e4541849ae6bd8a728701889d2debb96dfd980254a8c05109f	The retrieved version reporter describes installed software rather than empty grouping.
+8	checkout	informed	P	2	0	a65b4f6959ce3bcf1d15e6ba2ec7e96584df7ae83ef496663e91e7e10c312192	A dimension mismatch raises ValueError when building a DataArray, an adjacent constructor policy.
+8	discussions	request	N	2	0	36c0d62ffcbe5fba28b5bb8290ac4cd11cf0b72241f35e75b56b61cd86cbc6cd	The example concerns an unused coordinate after selection. An empty group never occurs.
+8	discussions	informed	N	2	0	10e43c8436c6b20234a14fdd0ec698a079906c6d30e0501155de1922e9ce14ad	The object-array minimum fails on string comparison without an empty group.
+8	messages	request	N	2	0	a680fbb617161ed6ef6d6f371d3923ea31c23d91cf05342ec24430ccb978d164	The group operation fills missing entries in a nonempty series.
+8	messages	informed	N	1	0	8296fb3cff998f45430a608d69b320b541f3337c05cd22bb7343389b7417d9e0	The added axis exception concerns expansion. Empty input behavior is unspecified.
+8	additions	request	N	2	0	a47eb3023641ceb222707fe45c48458da989325aa4b6abb241cf33dfec44da89	A template requests version and reproduction data only.
+8	additions	informed	P	1	0	699d9817535e5adbe7fd11a484c65c083501c7625385b41bc08d252f3d070ec9	The backend catches ValueError for an empty store. It is a different use of an exception on empty input.
+12	checkout	request	P	1	0	a1407f1a388b3045eea1a4b1860e657d686ab82afa4dda9ea009f340e88cec98	The expansion at infinity uses n as a count in range. That explains a problematic input without deciding to reject it.
+12	checkout	informed	N	1	0	548c3dd031371c64d9ec6fc0421c636dd4d3d16f2760013029839feb96e3e0a1	This shows how to check an exception in tests. It specifies no invalid expansion orders.
+12	discussions	request	N	2	0	0c201e2185fc06dcc5389bb1b9a204cf1443a05880366114f08044a5de8e7294	The domain of expansion for arctangent gives no constraint on the requested term count.
+12	discussions	informed	N	1	0	2991461d239eaddd30673526242c480106f0c28d943506d0d420db0db865316f	The negative quantity is an expansion point. The number of requested terms is a different argument.
+12	messages	request	N	2	0	8f7a4a2105b564ec73c9bf82edf17ad5ec1e1d722383f858f664e749df3c38b1	A caching bug concerns ordinary positive orders, leaving negative counts unspecified.
+12	messages	informed	P	1	0	7394f1ba8768f3354a3d0be48fd4064bb2504e2e5dca84e311ca63dabfc00277	Increasing n until a term appears illustrates the intended interpretation of n as a count.
+12	additions	request	N	1	0	4f6df27ea0d4bb3b3451a9167338b2e4da990ac484d4f723aebe9b564c2b89d2	The examples concern summation and convergence acceleration, with no term-count validation.
+12	additions	informed	N	2	0	c4f54bd6be93a6c32d43a8a0c5e5ce9cf2f2fe7e7500fb9c4976778fc8676a90	Ambiguous truth values are an unrelated reason for raising TypeError.
+16	checkout	request	P	2	0	fde61bd9b89b462c216c0c77a40e3a6056605807b104d8dcf25d13f92ac17548	The modulus example uses a primitive polynomial but leaves the normalization after unification open.
+16	checkout	informed	P	2	0	b9e2d13da190b46855cdb184eb4bfb53743cc605d0e6f235533f59ea1e379d17	The extension example preserves a polynomial with leading coefficient eight. The separate unify example omits the modulus.
+16	discussions	request	P	1	0	f1c983078de26f8c4d76b999169d03fdb144ea3417dab9093a1335fa3500ee8c	The examples give a minimal polynomial for combined generators, leaving the common content after unification unspecified.
+16	discussions	informed	N	1	0	38a883bd552979ca7e6eefdf2a097bd8cfdc60b277054928b7fc53152ccbc801	Normalizing generators of a rational function field poses a different question from the modulus of an algebraic extension.
+16	messages	request	P	1	0	47f24f106d0eb3eb19de99f19e6961a06b7f339b0d0dd74b085a71afe65dec06	The construction example shows a primitive modulus for a square root without testing a nontrivial common factor.
+16	messages	informed	P	1	0	f6d4a98190dde12cfd99d5ccf0fbd20346e3987a761a1c9ca95b81a0d39e2546	The new operation combines field extensions while leaving polynomial content unspecified.
+16	additions	request	N	2	0	8e97536cfc2050a042576c4f8abc12e3e83780a2a4399601b5051f2fb768c5ca	The assertions select a domain but never examine the coefficients of a unified modulus.
+16	additions	informed	P	1	0	7305f4f6e851928ce95697314e208da0ed3a4a6b1d02bf55961c9c21b546cd98	Documented examples connect the modulus to the minimal polynomial. No example distinguishes a scalar multiple.
+17	checkout	request	P	1	0	96b3d99ae0644b1648f60fbaa5d617e25e0526b7bb0b13bfccbcd9b6b1dcec60	The sine over x example supplies the leading behavior near zero. The reader must infer the left sign.
+17	checkout	informed	P	2	0	c085f289c7c2d645aa1f3da1535b8e85d2413a64e0eb67a57764d3d6e0fadf37	Left limits use a substitution on the negative side of the point, which explains how direction matters.
+17	discussions	request	N	1	0	1f496e5ec4094580211f8398bcd25b2feb08c69c7ba4573a697aced4f22d9f8e	The sign convention concerns modular inversion with a negative input.
+17	discussions	informed	P	2	0	131a07c37c31c7ac504805d5cc8f3e99f8ea71971c6a8d9aaec6211c31ca2199	The discussion relates directional expansions to directional limits on other expressions.
+17	messages	request	N	2	0	1ee9ef748644e89d04f0633ad40ee71ab61e41d72d914b9c06e8df248cf0d7b0	A function value at zero does not address a one-sided limit of a sign.
+17	messages	informed	P	2	0	f88fac5c37904e2ba2e12144270f867f29eae1c4e8f580c2d221de2babdda328	The floor example shows that opposite directions can yield different constants at a jump.
+17	additions	request	N	1	0	7e06babdeefb3c3a7d547a7275367a47bb735513c650e7e87d29605962f04523	The documentation style guide gives no rule for limits.
+17	additions	informed	P	2	0	585f339c05a4129b5d32e45576915e017430e2d5eee2b4b7d22120a43bcf7822	The historical algorithm transforms a left approach into an explicit subtraction. The example still requires inference.
+18	checkout	request	I	2	0	f64f04e02bdaad452690da4ecdd0fe7d14b6f10c3479145ec1d1ddbd79d6de8c	The spring test explicitly assumes positive contractile force, reversing the expected signs on the endpoints.
+18	checkout	informed	I	1	0	686fdbbd3f8afc13d44f289c737da004ec5b911bbdbec4e5539e118ac76229f5	A positive stiffness times length is described as contractile for this actuator.
+18	discussions	request	N	1	0	07f4a5bb620c637857feeaf66ee53cd74ab43cbedf20653aefffc02cccaf3e0a	The inertial force discussion concerns generalized speeds. It gives no pathway sign convention.
+18	discussions	informed	N	1	0	5946d4f8351a0ab8d8ed390a27eac31218d12e2e7f972e21853e07f4c27acfff	A gravitational load on a disc does not specify the direction of positive actuator loads.
+18	messages	request	P	1	0	3120a9ddbf003dd0d2c72632ffb7cc97d6df673227a33bfc6d722c8a2503102a	A new spring test is identified, but the sign it expects is absent from this subject line.
+18	messages	informed	P	1	0	93c12de5eb6fe46d0580029348275e2cbd44fa145116b75e36a8f255d02f63ed	The commit identifies the introduction of ForceActuator. Its public sign convention is left unstated.
+18	additions	request	I	2	0	c3c62217822f2213a8feb014f1bdf7d184165f18d631f8774f4b645d77641c14	The added spring test explicitly assumes positive contractile force.
+18	additions	informed	I	1	0	686fdbbd3f8afc13d44f289c737da004ec5b911bbdbec4e5539e118ac76229f5	The added example describes a positive spring input as contractile, contrary to the tested convention.
+24	checkout	request	N	1	0	3369b95336f9777e7c52299a9790a9523b998123d7d7fd645b9e86ab994c4801	The issue form asks for an example without prescribing display behavior.
+24	checkout	informed	P	1	0	03888b852b0a81ce6c93eea2ebf28e28f4e6959db71db461f8160cedd8c2f754	A context manager controls display width, demonstrating a mechanism but no name or limit for rows.
+24	discussions	request	N	1	0	751b34e2c75851d03ef927dcd355e0f6bf3ecbc5085e7e6b721860e3c9016c31	The ticket asks to ignore min_count for integers during a sum.
+24	discussions	informed	P	2	0	5a229484c72d3725e582348e0f9239d50af6bc5d85b5e860417d8d2d276d7cf1	The discussion weighs showing first and last values without loading lazy data. No option for rows appears.
+24	messages	request	N	1	0	a680fbb617161ed6ef6d6f371d3923ea31c23d91cf05342ec24430ccb978d164	The output shows grouping and filling. It does not discuss a cap on displayed variables.
+24	messages	informed	P	1	0	0050db2d46c0a6cfe8b78bbff91d5287fba9205793418003ae4e4b26a15c7efa	The examples use set_options to vary width. Neither spelling for a row limit appears.
+24	additions	request	N	1	0	9e051c95c409ea8ca3408d17984f378a3ea2550d50bcaf94ddd4afb9f856c5cc	The added report template has no formatting rule.
+24	additions	informed	P	2	0	5df9f5faef1c843e0db0e11122cbb8033db6739f976b9afbe678aa7c81a5a030	The earlier formatting code consults a display width option in the variable summary.
+36	checkout	request	P	2	0	472490a94ce6e42706af70fd90ce3c38f116ba9e3c5e29d877c7fa02804dd9f8	The implementation warns that rebuilding may change commutativity. It offers no rule for exponential denominators.
+36	checkout	informed	P	2	0	28cdeee63c57c85e7fc50c003205c9904ae126c1d48b1ab6f4ac24e426c2180e	Pow keeps noncommutative expressions in the numerator. A nearby comment compares exponent handling, leaving application to exp implicit.
+36	discussions	request	N	1	0	a701e46868699d66e34038dfb6b624a4cbf8f706391aa934e16c5319978ab5a5	Coefficient selection in a commutator leaves the exponential fraction decision untouched.
+36	discussions	informed	P	1	0	c15c0c21cca9632863779b12f8142d42675eeea939cafc3e1e6e411bf6468e32	A patch guards exponential handling in fraction by commutativity, giving an analogy for as_numer_denom.
+36	messages	request	P	2	0	718edb8a6f13d77484617698dfdc122b516aa74a9249339b3716ae74fca3c310	The matcher protects noncommutative order. No numerator rule is given.
+36	messages	informed	P	1	0	2e7cc2975527f00af30b7382fb0b59c25f71bc20bdfdc2c44eea328fe0056869	The same method returns denominator one for a noncommutative product with an inverse. The exponential case needs generalization.
+36	additions	request	P	1	0	b05cb49119736c73c9650327236eaa05783b3f350dc3ed4844c83eb8062e0f13	A reconstruction warning links fraction operations to commutativity without specifying placement.
+36	additions	informed	P	2	0	5b26d208d919f89c340fad080bc04ac52f314b41954817bf110d74145f032d9a	In the related fraction function the treatment of an exponential depends on commutativity and exact mode.
+40	checkout	request	N	1	0	ae91d409c8b83e77ee7178ec36c07b7a3d39d86db31c2eb8d5ce29d9665d160b	Undetermined coefficients use a different solution method.
+40	checkout	informed	P	1	0	92f2f71a8bb8b6324b865c32186d8384c4b7d30981683523135de9e6b62fe100	A derivative set to zero receives both linear and Bernoulli hints.
+40	discussions	request	P	2	0	8479ab4eeb318c501b3a01916cb5d65581ad75fc76ef861a3814fe44d141b1df	The wildcard exclusions illuminate the Bernoulli exponent matcher.
+40	discussions	informed	P	2	0	8479ab4eeb318c501b3a01916cb5d65581ad75fc76ef861a3814fe44d141b1df	The prior bug describes which exponents qualify for the matcher.
+40	messages	request	N	1	0	2815a6f6f45833267561c1e368ed104d207280c61fd32a9b7f11c42e2c473d3f	The change concerns scaling a Bessel equation.
+40	messages	informed	N	2	0	232b3b66d2850b50a249ff62e47a613a00d4341973c51ed2154805e2fb0e73ac	Invalid initial conditions do not determine membership in a hint.
+40	additions	request	N	1	0	356d50fcb2b54dc73c6a0d607d7784db4303f3c854cae35f01cf634779011727	The trial method gives no evidence on Bernoulli classification.
+40	additions	informed	P	2	0	9821c461ef31618b89eec4857c8f11fdafa139e1bbfb719b413b9cdc61bebd3c	A different linear example lists hints without Bernoulli.
+41	checkout	request	P	1	0	050be6cf20d7dd990a68ce69a4e79a26ac692f080e3d38a4346dd87c2a954de4	The deadline proxy forwards both kinds of arguments without requiring conversion.
+41	checkout	informed	P	1	0	a9827b159b320f5d2e99156eb3b152df4447876d884af396bf6ed8e20fce5f39	A replaceable inner test accepts both calling conventions.
+41	discussions	request	P	1	0	5e61746672fe4933019564d3fade29fd474c34058162c80c7f14300f8509cd4a	Execution draws separate positional and named arguments.
+41	discussions	informed	P	2	0	89a7ba85fcf1c253363f9ec029d6b41f02f66560c459a0e05cc29b2a77029b8e	A decorated bound method accepts generated keyword parameters in an analogous case.
+41	messages	request	N	1	0	4403444d8de86800c6ae2b2e3fa43933b04d87fd77e226cf3a4ba1aa4316c7f3	Coverage path display does not address call conventions.
+41	messages	informed	P	2	0	d20233001cc97870116c9e759812eadceac39dfd4c8b7560b504b15aab527599	Wrapping a generated test is known to change argument inspection.
+41	additions	request	P	1	0	44c92f8e25d73fc6da2148701b543d888440dd3b9ba8d72816b00b3155d49d5b	The older deadline wrapper forwards arguments of both kinds.
+41	additions	informed	P	1	0	2ff8979285d4d49b5f01fdc4439209ebfc9214562a86d16fb16a14e4b7bf92aa	A decorator in the test utilities forwards either style of arguments.
+42	checkout	request	P	2	0	f64b233f8c03cd76057009d9d51eb1669f95f1ecfced56bfff33a98414503ebc	A read-only field receives per-field metadata in a related configuration.
+42	checkout	informed	P	2	0	fe80f9ed9b348c6496643c647621072096bdf0a40e768faf9cf06e1d5d5ee8d5	The mixin permits mapping selected names via a class method.
+42	discussions	request	P	2	0	c3b71ba4bf031ec7f0c91e0625f18b8327c51d2c9e4c9e1814d348a1f1179042	The proposal defines a per-field switch for OpenAPI read-only treatment.
+42	discussions	informed	P	2	0	7b23e1adba35590c6223646c3c6039127c9094273a0720902f8c3cf326f0048a	A discriminator example uses a class keyword to configure a generated property.
+42	messages	request	P	1	0	9daf6c4b8e81dfdf85607927c5e339962a858d5c61f8532fe2f22001222dd01d	The changelog describes overriding names during dictionary conversion.
+42	messages	informed	P	2	0	47daa97652e36973ad5429eedc1576467fb4796f5b7fd546d81e2a77ec29c0ef	Another class argument controls whether extra properties are allowed.
+42	additions	request	N	1	0	1f95161a53cd387220de910cadf490f43854cb7513fb9ba373501493e3a90ee2	Ordinary deserialization offers no guidance on choosing computed properties.
+42	additions	informed	N	2	0	1a688397ca9566414c549e886614e9cce33053a5b75d02c63bffe477a47ad8f6	The property in this example belongs to a custom field encoder.
+44	checkout	request	P	1	0	4dd0702d942a1ac7944481fe506fc7562ab6eaecfebb6156e9c963f7ceb0c727	Invalid construction of another operator provides an example of deprecation.
+44	checkout	informed	P	2	0	e6bfe9acf99e528b792a62c48ee99e96732615b41ad6da4cf05f18d05ff567f4	The warning utility names the project deprecation decorator.
+44	discussions	request	N	2	0	6292c82682c6dd93917a621a644e4a2a9b3c8b91571035be7f59181a2009c100	Removing a multiplication check does not describe deprecating the identity class.
+44	discussions	informed	N	1	0	471d9f11aa045d505ca864b1d81ae4f155a3b92b1fb664e5af3dc71ec4388f4c	The old bug discusses simplification without addressing warnings or deprecation.
+44	messages	request	N	1	0	2e0c4424e80b3d84c7d9868bbd8ad1080c3ee95f27a11ca0f0158b3ce3284a00	Exponent combination is unrelated to deprecation of this operator.
+44	messages	informed	N	2	0	b1a817adc3b8fd025017be82059e6dd886fa60b518f6bb50e8d97389f597f116	Suppressing warnings in Python 2 provides no guidance about deprecating this class.
+44	additions	request	N	1	0	5471cd412178a81943e5a656ff16e656fe4ea733969b659a018ce522ef6f33e1	The contributor guide explains where to discuss test updates.
+44	additions	informed	N	1	0	7f71e93eb25dc27411a91f36d6b537481ad21d2cd66e7dc904d90e3df741c43e	Plotting warnings are unrelated to API deprecation.
+47	checkout	request	P	2	0	0dd42d16341c5ecf45e01eaa12dbd63f9b2ed597129b3b6fc6320e01af30b09e	The reader populates only known fields and exposes a different exclusion option.
+47	checkout	informed	P	1	0	97a3529c379692226f06b1fb5ec0762b717bc96fb57937b66e04a84304642ed5	The schema builder takes named switches at generation time.
+47	discussions	request	P	2	0	3c6b676d7741632335e31bc38a9bd18256e52b6e4edb433fac46ffc86d278aae	The request would make field exclusion configurable on the mixin.
+47	discussions	informed	P	1	0	7b23e1adba35590c6223646c3c6039127c9094273a0720902f8c3cf326f0048a	Another schema option passes a class keyword in a dataclass declaration.
+47	messages	request	N	2	0	1b2efc809a57ae1df0df46a4e6407884373ad78b046d348e4a69092cc0859192	Rejecting invalid enum values gives no guidance on selecting undeclared fields.
+47	messages	informed	N	2	0	91f9197dc9356ad087e9f9189eb42b57dab390222dfc4bc0a6c180a555511513	A change of schema method on the base class gives no contract for extra keys.
+47	additions	request	N	1	0	1f95161a53cd387220de910cadf490f43854cb7513fb9ba373501493e3a90ee2	A type mismatch raises an error in a schema with no extra fields.
+47	additions	informed	P	2	0	4522c3ae886bcba315567f8f271271db4ab1a9619cc60e5bc2f2ab9564e4d802	The mixin configures field names by overriding a class method.
+56	checkout	request	P	1	0	276e04944beb275ec98637b6cd238bd65f93288e2d2471c3ffbcb3b273df8db7	The example decorates a function with the older spelling resultcallback.
+56	checkout	informed	N	1	0	e46c51e68310203bb6a6f195638f992dd7fc21435aa1cdc3fad6eb8be0d33768	The command runner example tests command output without a result callback.
+56	discussions	request	N	1	0	506488eee11fee3114dc38f2ea21b84fee36b87f6264709d89d4188ba2b58e0d	Wildcard expansion is unrelated to the result decorator.
+56	discussions	informed	N	2	0	e4b71b37b5b21ffd4ea004d45e874ff145f692e0b2e46a6abc6f6d1cc1292d5a	The group resolves abbreviated commands and defines no result decorator.
+56	messages	request	P	1	0	2c75edfb9a9e21b2f7a3bac4c9c2dfb33760c561960461a9687302ca24e1adb3	The group must call the callback with no command. Its spelling is left open.
+56	messages	informed	N	2	0	6cd43a3ea0df53d292ce8d5fa60a66fcdbb3f662a922c6363a415a5b71791476	Return capture in the runner does not identify the callback interface.
+56	additions	request	P	2	0	66e41a63a41f85c19d9ddb7562b9d3f1576b4534760802dbfad52537ddeba521	Documentation has the new spelling for an attribute and no decorator example with it.
+56	additions	informed	N	2	0	40d7f66715d9f953c3622c0ebc943da64b8087dd79be950ee4a2c6954795a7f1	The runner tests a group with a subcommand and no result callback.
+62	checkout	request	P	1	0	d05054a1d1a98cd87a04a2064b74355da0f33c6d02c67d285c1e60e10ee5b8f9	The source comment identifies the unnecessary solve as a barrier to implicit form. It gives no switch.
+62	checkout	informed	P	1	0	1b461a5d524d5fb0649adac8c7506e15250ec30e78343604fb489d8ad43f9e6c	Another system distinguishes explicit and implicit forms of motion.
+62	discussions	request	N	2	0	e4fa5c142b493c5b295f088541aabdc73be6f7824c5e2ecd9ea5d27a696b6ef2	Reordering load arguments gives no policy for implicit equations.
+62	discussions	informed	N	2	0	3786b5a55d994ce89e21d396ef86ca58cb25b497e7a42375b090e5647cc2f54a	The reply discusses differentiating a symbol without a matrix representation.
+62	messages	request	P	1	0	329781c3ddfd83b70689436e8b9dd1d553af6b1faff4eb3dbe9a3dbf234d315d	The change explains the assumption of already solved kinematics.
+62	messages	informed	P	1	0	5cbb7dc362a7d5063419c6278713b840403840d63125bbdff007fee1ccab30a2	A test uses the relevant velocity definitions but leaves the coefficient unstated.
+62	additions	request	P	1	0	d2d68d77d1262b59e9c3e1915e4f5712a177b4a183b90684967ee992806a448b	The related symbolic system explains where a mass matrix enters the implicit form.
+62	additions	informed	P	1	0	4b7b9f7fd1bb89940afc1eb99a7e9bdcb5db9ad05ace803590fee24f0bccde09	A constructor accepts the kinematic equations through a named argument.
+64	checkout	request	N	1	0	25c719de0bf2f83efbf27f2ad7bdfd224a0927bb17cc32944a2e4b591c83e0ae	The essay gives a definition of property testing without addressing serialization.
+64	checkout	informed	I	1	0	9a594f442a348cfc73e2e23e56b43ce5e7edf2f2b6e3a88933571ba9b4243d59	The dataclass branch returns before to_json can run.
+64	discussions	request	N	2	0	4b48124ef27600cf906dfd6305a99efba1412d5332d3c326f90bf54b9fc5a7d0	Type resolution for generic classes gives no order for serialization.
+64	discussions	informed	N	1	0	e4ec664267c0577c9c0a6faea32cb89b88c70344d6e4d3fc806d5329624962fd	Recursive dataclass generation fails before serialization.
+64	messages	request	N	1	0	bcea49ee52bac2c7f7bc7dcc661f6e3aec92a8cb6e9fe5a6c30e4da634250bad	Suppressing unused arguments leaves their representation unspecified.
+64	messages	informed	N	1	0	88ab74b6d0a8b9634038b8e89c35f3725fbe6d4f40667ca266bc2585d363ca31	Safe strategy imports do not choose a JSON conversion method.
+64	additions	request	N	1	0	25c719de0bf2f83efbf27f2ad7bdfd224a0927bb17cc32944a2e4b591c83e0ae	The essay is about the definition of property testing.
+64	additions	informed	I	1	0	cf7a05619a7531285b172a5ad954c877ef70a69358c57f11bb9f9cac0733d68b	The old dataclass path returns the field dictionary unconditionally for a dataclass instance.
+67	checkout	request	P	2	0	d1db731dd29c7df53634b2ff49ee1d27e4392008243da6e17a65cffe15d00d91	A general sort key permits a stable canonical order across expressions.
+67	checkout	informed	P	1	0	54ddeeadd97d93041c79885457a982b2b61a3e22c052639b9b2b44690b0c5298	The helper targets all relational terms of a condition. The nested equality is implicit.
+67	discussions	request	P	1	0	967e3d6421f8d2b19711fe35ba3239a2bbd8c984f208d73e26a86a1282cf8112	Reordering equivalent derivative arguments offers an analogy for canonicalization.
+67	discussions	informed	N	1	0	9be37ef2e5641e2a0198d840abe903b07f7d5b4349b4888ece7ca4d3b4463eb9	Unequal terms of a stochastic sum give no nested relation rule.
+67	messages	request	P	1	0	f04a9b4cfa48b0edfe26978b90ff89bf5a05aeaffd8a47712bea07789719a660	An analogous logic change flattens nested expressions before comparing relations.
+67	messages	informed	N	2	0	99b9d35e5c1facd42fb56c6f499a44b1a04a3a127a42e56208026589e7e135d4	Distinguishing noncommuting monomials does not address nested comparisons.
+67	additions	request	P	1	0	3ba7ffd5d660802a5591e7b551e3cad50c99dffbb59c207f8540a22a3880684f	An unevaluated addition can equal another after sorting the arguments.
+67	additions	informed	N	1	0	c9e5bc904a3858b14f049499e9e9d5a99ee6459891a61fff54e6d1246399cfb1	Sorting numeric singular values has no bearing on relational canonicalization.
+69	checkout	request	P	2	0	d707c97c08918892a2a4432574ea694e06702a0e9be3fab2d9e5e4cf7c99410a	The ordinary recursive strategy describes how mixing a base and an extension works.
+69	checkout	informed	P	1	0	7987c7a5a6c0c2e7fabdab491791f7de11ac01dde0ea7b0c4f98c71199583e06	The test generates nested data using a nonrecursive base.
+69	discussions	request	D	1	0	b4f62532291f3a74972af72cb451d1c8a6b9ea7afaa3f5358de0387e23ef1617	The reply proposes letting self-reference work by capping only the first entry.
+69	discussions	informed	D	1	0	06295e02785326901227baaaaa891c2d02a7920c1cc0b18e692c21a90b47bb7d	The speaker gives the self-referential strategy and its expected outputs.
+69	messages	request	P	2	0	4376026cab65c57b0a098197e29a76316c4f51bc413ede2d45881b2813a4aa7d	An older example addresses recursively nested lists with their own stopping condition.
+69	messages	informed	N	2	0	cfe8fb2d0fe1c101c4b290aec0fab58226fb791c4c2bc8bb93b612cf05ee3d17	Forcing a length gives no rule for recursion through the base.
+69	additions	request	P	2	0	391a178fe871060015b534ae8fba56bcf180b7dd906a9c063a3ea08c187fc270	The documentation explains the leaf bound for ordinary recursion.
+69	additions	informed	P	1	0	22701a9eeed3366b932f905c455485803a19666a453f2cc66aaa79d3592cd5cd	The tests expect generation within a leaf bound without deferred recursion.
+72	checkout	request	I	1	0	a701b080de5aeaa5ab37c70344cc4ad6a4d842e97c7f4e1cb60e53aa706107a4	The zero-argument failure returns a fresh function carrying only the marker.
+72	checkout	informed	I	1	0	a701b080de5aeaa5ab37c70344cc4ad6a4d842e97c7f4e1cb60e53aa706107a4	The invalid wrapper carries no handle to its original function when returned here.
+72	discussions	request	N	1	0	69704a12297cf563817816aaeb7dc8e259bb7dfb11d918f71d446b8bf618eea0	Combining examples with parametrization does not address the invalid wrapper.
+72	discussions	informed	N	1	0	f3d792efbb2fe01a01c48562409355f025b93f2276d52cd84135cd4e6be8a870	Mutable strategy input gives no rule for metadata on a wrapper.
+72	messages	request	N	2	0	aaf8b17cfb0b1bcd7b3c9155baa20f2a9d43bef42203f4d91fcbfb09329e982f	Validation of rules concerns the exception type alone.
+72	messages	informed	P	1	0	db5420ffc168bed7de26f515fdb31fbe446cbc945dd1f5ce2456ba8c9f4c7489	The earlier change adds a marker, one part of the requirement.
+72	additions	request	P	1	0	c1702b90558fef05e59fb5381dc00e646144a5977b11f5011bf32308250a0772	The rule classifies the zero-argument form as invalid without giving a handle policy.
+72	additions	informed	I	2	0	04ac82fa237c72d241c2de3376707b2883611c5d519afacc74b05fde0fb13b67	The invalid branch returns a new function without a marker or handle.
+74	checkout	request	P	2	0	518137da81b257087c107860414e4059a185edd9a130cbe589806828020e6ed3	The examples illustrate skips and reporting multiple failures separately.
+74	checkout	informed	P	2	0	9cc0c8cdac7dd4552eb337dc586479f1763ca2ba1a713ff40783ba5a70866b02	Stopping after one failure depends on the setting. The examples omit skips.
+74	discussions	request	N	1	0	2f32bed24b753db40d7f5aa4fcd0b17881bd87129f301db6b4cbb8605da636c5	The discussion of multiple preconditions gives no failure reporting policy.
+74	discussions	informed	P	1	0	a36aed82ed3e8048bbee83dddb798a1761e4e268c878d5a0c7fe99560866200b	The reporter wants all explicit failures shown but does not discuss a subsequent skip.
+74	messages	request	N	1	0	1b1217223b63078d08a7cfc9acd00078c440a0a27ec79726059d41874d1630f9	Shadowing an internal argument is unrelated to error aggregation.
+74	messages	informed	P	1	0	4d6a199367be0bd54296ddc4ce52a6e15407a392127da6cb3cdac7b84c4aafb4	The general message calls for reporting multiple failures.
+74	additions	request	P	1	0	4c5dcaf998681885069208bb5977c4c51a54c0f62d9533b6d7a19d1f0cc05928	A prior change addresses displaying grouped exceptions under pytest.
+74	additions	informed	P	1	0	f41f03c7e7529742a8ef2814e59692df9a3c7f1656f5408950d36ebe6eb6dfd1	The code branches on the two reporting settings and accumulates errors.
+86	checkout	request	N	2	0	f234c2bda40ab57876edc2b3bb45753296477ac7ada8cd1a3a2958025f241404	The overview only lists validation among the features.
+86	checkout	informed	P	1	0	7cfd20f55b421c9199a924489fd1da3c5b6d5203fe58305f5c4ece444fca27eb	The validation backends explain schema checking without an enum switch.
+86	discussions	request	P	1	0	d9f0db46e41ff7779d8b15a9568cfba4619828964e7a4e78210edd98e1146876	The generated schema lists permitted enum members alongside a permissive field.
+86	discussions	informed	P	1	0	920dd61d74cb41a24e71667b125088a016a9770803c3352e3d2b08442c46e3dc	A related issue considers what happens to undeclared keys when converting a dictionary.
+86	messages	request	N	1	0	d70d89da0089410026c24a73af005c5fde556038a48abf103474f2efbecfee84	Factory defaults give no guidance about invalid enum values.
+86	messages	informed	P	2	0	1b2efc809a57ae1df0df46a4e6407884373ad78b046d348e4a69092cc0859192	Rejecting invalid enums when schema validation is off leaves a separate enum switch open.
+86	additions	request	N	1	0	cb220ee041d4a44be9cfad15a93ba0f61d2c4451de8681c922716a66a490a784	A field excluded from initialization has a different decoding problem.
+86	additions	informed	P	1	0	982f52a4df5b0e5b5cce13171faa0f68a191f81926e69259c317e81bf3e814fc	The manual shows a way to customize field validation for a new type.
+94	checkout	request	P	1	0	3100ef5a2611bb0c4ec4eb6de4771009745b1d7b77c82cd0ba252d2aa09de73b	A direct assignment goes through unchanged, an analogy for replacement.
+94	checkout	informed	I	2	0	6b9f6594fb5e8d6f4139142d40e8840c4e4157a9d758be78a65273aa4f44a840	The documented nested update returns a child object with changed fields.
+94	discussions	request	N	1	0	b80ff0680875cdca1e07062753bbc2080dcd2d503abe54c0ed0e782e7a19c090	Naming an attribute property fails before the object can be updated.
+94	discussions	informed	N	1	0	9167199f909c3ffcf2b7c69ae04c218cb4d2e24ff73b8ee69b978fb24e747d97	A subclass equality issue does not specify nested replacement.
+94	messages	request	N	1	0	f900ceaa095f88bee68040ae330c9af5a5887699831e6930c15b1349c33771bd	A string conversion bug concerns no update.
+94	messages	informed	N	1	0	061c3078f50cefc45eeb1f334b0aebbcd63a7c6d3fd35664f52f5bc140ed55e5	Renaming a constructor helper leaves evolution unspecified.
+94	additions	request	P	2	0	abd47ebb8e7b909e915eabf23ab69a4f5466a10859d5e876b12a747632dd355e	Direct assignment bypasses validation, a possible precedent for plain replacement.
+94	additions	informed	I	2	0	dce4312153c4df4e6aae6a2867e79359216b630829fc2342f61f0837ea6af75c	The added example updates the child recursively and retains its class.

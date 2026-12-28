@@ -1,0 +1,1 @@
+75	P3,7,14,22	In 7 and 22 the wrapper removes dtype supplied by NumPy. Dispatch to bottleneck in 3 shows how it might otherwise arrive. No window establishes rejection by the backend.

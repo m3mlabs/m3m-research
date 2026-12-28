@@ -1,0 +1,25 @@
+360	E	1	Fields gain database default support.
+361	R	3	Passing an argument list lets Python handle quoting and escaping.
+362	E	1	Continuous integration dependencies change.
+363	G	1	Index creation on PostgreSQL should honor the supplied SQL argument.
+364	E	1	The message concerns documentation licensing.
+365	E	1	The change fixes storage setting synchronization.
+366	E	1	The patch adds model constraint validation.
+367	E	1	A system check moves to the index class.
+368	G	1	Combining a query with an empty disjunction must preserve join efficiency.
+369	G	1	Translation selection should fall back to subsequent language codes.
+370	G	5	Rounded corners should follow row size independently of the contents of particular cells.
+371	G	5	Mapping with attribute preservation enabled should retain coordinate attributes.
+372	R	4	Allowing a named base layer supports custom map providers.
+373	E	1	A migration deprecation helper is factored out.
+374	E	1	A compatibility utility is removed.
+375	E	1	A deprecation warning is removed without the stated explanation appearing in the message.
+376	E	1	A newer database version uses the native identifier type.
+377	R	7	Duplicating names previously stored only as map keys leaves users responsible for consistency.
+378	R	3	A factory callback gives callers control over the whole socket creation process.
+379	R	3	An unresolved peer version makes a temporary install option necessary on Node 15.
+380	R	5	Example directories are removed because their contents are outdated.
+381	E	1	The selection area was displaced and the view changes coordinate systems.
+382	R	13	Including all internal functions at initialization relies on the optimizer to remove unused ones.
+383	E	1	A coverage workflow is reverted.
+384	G	1	Readers must supply their own tutorial background image.

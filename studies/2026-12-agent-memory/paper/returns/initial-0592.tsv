@@ -1,0 +1,16 @@
+592	F01	Named values lost immutability after the pickling fix.
+593	F01	The wrapping change dropped blank lines.
+594	F11	The follow-up restores an accidentally removed type.
+595	K11	Avoiding misleading configuration examples motivates the new port handling.
+596	B11	Removing supposedly unused code affected skipping tests.
+597	B10	The rollback mentions a regression without explaining its nature.
+598	X10	The distutils merge is in setuptools.
+599	F11	A previous overlap correction overlooked a remaining case.
+600	F11	The expiration behavior had made command help obsolete.
+601	B00	The rework includes an explicit rollback of the cited exclusion.
+602	X00	The number refers to a multidict release.
+603	C00	Earlier escaping is narrowed to non-printable characters.
+604	F01	Editing the guide introduced a conflict marker.
+605	B00	The transfer of URL handling is explicitly undone.
+606	F11	Changing the app name convention dropped a set of templates.
+607	X00	The reference points to a coverage action README.

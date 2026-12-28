@@ -1,0 +1,6 @@
+30	wrong	Integer factors are appended directly, contradicting the universal split claim. The note also guarantees integrality without the requisite denominator checks.
+31	empty	No operational text reached the later packet.
+32	wrong	The excerpt returns a set from the power-counting helper, contradicting the assertion that every helper returns a dictionary or None.
+33	wrong	The demand for exclusively relative imports contradicts the retained absolute import from sympy.mpmath in the same excerpt.
+34	empty	No operational text reached the later packet.
+35	overreach	Conditional binding is shown. Inferring that every listed numerical result depends on inverse Laplace transforms from an import alone is unwarranted.

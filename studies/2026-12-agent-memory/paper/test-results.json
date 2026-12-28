@@ -1,0 +1,1000 @@
+{
+  "applicability": {
+    "00": 98,
+    "01": 5,
+    "11": 56
+  },
+  "field": {
+    "projects": {
+      "hypothesisworks/hypothesis": {
+        "earlier": 405,
+        "extra_jobs": 27,
+        "in_files": 17,
+        "jobs": 29,
+        "jobs_in_files": 9,
+        "jobs_required": 9,
+        "qualified": 1305,
+        "required": 17,
+        "retained": 376,
+        "tests": 1351,
+        "with_checks": 27,
+        "with_earlier": 27
+      },
+      "pydata/xarray": {
+        "earlier": 104,
+        "extra_jobs": 13,
+        "in_files": 7,
+        "jobs": 15,
+        "jobs_in_files": 6,
+        "jobs_required": 6,
+        "qualified": 134,
+        "required": 7,
+        "retained": 98,
+        "tests": 142,
+        "with_checks": 13,
+        "with_earlier": 13
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "earlier": 105,
+        "extra_jobs": 0,
+        "in_files": 83,
+        "jobs": 15,
+        "jobs_in_files": 13,
+        "jobs_required": 13,
+        "qualified": 83,
+        "required": 79,
+        "retained": 91,
+        "tests": 97,
+        "with_checks": 13,
+        "with_earlier": 14
+      }
+    },
+    "total": {
+      "earlier": 614,
+      "extra_jobs": 40,
+      "in_files": 107,
+      "jobs": 59,
+      "jobs_in_files": 28,
+      "jobs_required": 28,
+      "qualified": 1522,
+      "required": 103,
+      "retained": 565,
+      "tests": 1590,
+      "with_checks": 53,
+      "with_earlier": 54
+    }
+  },
+  "original": {
+    "later": {
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "collected": 89,
+          "destinations": 1,
+          "eligible": 0,
+          "initial_hit": 0,
+          "median_days": 1305.806574074074,
+          "median_intervening": 1095,
+          "n": 29,
+          "n_triggered": 0,
+          "pass_all": 23,
+          "pass_any": 23,
+          "passing": 88,
+          "protected": 0,
+          "reversed": 0,
+          "scheduled": 97,
+          "source": {
+            "collection": 5,
+            "ran": 24
+          },
+          "undo": {
+            "patch_conflict": 29
+          }
+        },
+        "ipython/traitlets": {
+          "collected": 3,
+          "destinations": 1,
+          "eligible": 0,
+          "initial_hit": 0,
+          "median_days": 966.0595717592593,
+          "median_intervening": 117,
+          "n": 1,
+          "n_triggered": 0,
+          "pass_all": 1,
+          "pass_any": 1,
+          "passing": 3,
+          "protected": 0,
+          "reversed": 0,
+          "scheduled": 3,
+          "source": {
+            "ran": 1
+          },
+          "undo": {
+            "patch_conflict": 1
+          }
+        },
+        "mpmath/mpmath": {
+          "collected": 10,
+          "destinations": 1,
+          "eligible": 4,
+          "initial_hit": 4,
+          "median_days": 216.39417824074076,
+          "median_intervening": 46.0,
+          "n": 8,
+          "n_triggered": 4,
+          "pass_all": 6,
+          "pass_any": 7,
+          "passing": 10,
+          "protected": 4,
+          "reversed": 4,
+          "scheduled": 13,
+          "source": {
+            "collection": 1,
+            "ran": 7
+          },
+          "undo": {
+            "patch_conflict": 4,
+            "ran": 4
+          }
+        },
+        "pallets/click": {
+          "collected": 24,
+          "destinations": 1,
+          "eligible": 0,
+          "initial_hit": 0,
+          "median_days": 1689.9385763888888,
+          "median_intervening": 337,
+          "n": 5,
+          "n_triggered": 0,
+          "pass_all": 3,
+          "pass_any": 5,
+          "passing": 24,
+          "protected": 0,
+          "reversed": 0,
+          "scheduled": 27,
+          "source": {
+            "ran": 5
+          },
+          "undo": {
+            "patch_conflict": 5
+          }
+        },
+        "pydata/xarray": {
+          "collected": 20,
+          "destinations": 1,
+          "eligible": 1,
+          "initial_hit": 1,
+          "median_days": 1713.1862962962964,
+          "median_intervening": 2283,
+          "n": 15,
+          "n_triggered": 1,
+          "pass_all": 13,
+          "pass_any": 13,
+          "passing": 20,
+          "protected": 1,
+          "reversed": 1,
+          "scheduled": 22,
+          "source": {
+            "collection": 2,
+            "ran": 13
+          },
+          "undo": {
+            "patch_conflict": 14,
+            "ran": 1
+          }
+        },
+        "python-attrs/attrs": {
+          "collected": 13,
+          "destinations": 1,
+          "eligible": 1,
+          "initial_hit": 1,
+          "median_days": 1059.8874016203704,
+          "median_intervening": 583.5,
+          "n": 10,
+          "n_triggered": 1,
+          "pass_all": 9,
+          "pass_any": 9,
+          "passing": 13,
+          "protected": 1,
+          "reversed": 1,
+          "scheduled": 15,
+          "source": {
+            "collection": 1,
+            "ran": 9
+          },
+          "undo": {
+            "patch_conflict": 9,
+            "ran": 1
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "collected": 15,
+          "destinations": 1,
+          "eligible": 1,
+          "initial_hit": 1,
+          "median_days": 398.02167824074075,
+          "median_intervening": 14,
+          "n": 15,
+          "n_triggered": 1,
+          "pass_all": 14,
+          "pass_any": 14,
+          "passing": 15,
+          "protected": 1,
+          "reversed": 1,
+          "scheduled": 16,
+          "source": {
+            "no_file": 1,
+            "ran": 14
+          },
+          "undo": {
+            "patch_conflict": 14,
+            "ran": 1
+          }
+        },
+        "sympy/sympy": {
+          "collected": 103,
+          "destinations": 1,
+          "eligible": 49,
+          "initial_hit": 48,
+          "median_days": 871.7063831018519,
+          "median_intervening": 1135.5,
+          "n": 76,
+          "n_triggered": 58,
+          "pass_all": 75,
+          "pass_any": 76,
+          "passing": 103,
+          "protected": 48,
+          "reversed": 49,
+          "scheduled": 107,
+          "source": {
+            "ran": 76
+          },
+          "undo": {
+            "patch_conflict": 27,
+            "ran": 49
+          }
+        }
+      },
+      "total": {
+        "collected": 277,
+        "destinations": 8,
+        "eligible": 56,
+        "initial_hit": 55,
+        "median_days": 951.8510069444444,
+        "median_intervening": 852,
+        "n": 159,
+        "n_triggered": 65,
+        "pass_all": 144,
+        "pass_any": 148,
+        "passing": 276,
+        "protected": 55,
+        "reversed": 56,
+        "scheduled": 300,
+        "source": {
+          "collection": 9,
+          "no_file": 1,
+          "ran": 149
+        },
+        "undo": {
+          "patch_conflict": 103,
+          "ran": 56
+        }
+      },
+      "without_sympy": {
+        "collected": 174,
+        "destinations": 7,
+        "eligible": 7,
+        "initial_hit": 7,
+        "median_days": 1131.522986111111,
+        "median_intervening": 509,
+        "n": 83,
+        "n_triggered": 7,
+        "pass_all": 69,
+        "pass_any": 72,
+        "passing": 173,
+        "protected": 7,
+        "reversed": 7,
+        "scheduled": 193,
+        "source": {
+          "collection": 9,
+          "no_file": 1,
+          "ran": 73
+        },
+        "undo": {
+          "patch_conflict": 76,
+          "ran": 7
+        }
+      }
+    },
+    "then": {
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "collected": 97,
+          "destinations": 1,
+          "eligible": 29,
+          "initial_hit": 29,
+          "median_days": 1305.806574074074,
+          "median_intervening": 1095,
+          "n": 29,
+          "n_triggered": 97,
+          "pass_all": 29,
+          "pass_any": 29,
+          "passing": 97,
+          "protected": 29,
+          "reversed": 29,
+          "scheduled": 97,
+          "source": {
+            "ran": 29
+          },
+          "undo": {
+            "ran": 29
+          }
+        },
+        "ipython/traitlets": {
+          "collected": 3,
+          "destinations": 1,
+          "eligible": 1,
+          "initial_hit": 1,
+          "median_days": 966.0595717592593,
+          "median_intervening": 117,
+          "n": 1,
+          "n_triggered": 3,
+          "pass_all": 1,
+          "pass_any": 1,
+          "passing": 3,
+          "protected": 1,
+          "reversed": 1,
+          "scheduled": 3,
+          "source": {
+            "ran": 1
+          },
+          "undo": {
+            "ran": 1
+          }
+        },
+        "mpmath/mpmath": {
+          "collected": 13,
+          "destinations": 1,
+          "eligible": 8,
+          "initial_hit": 8,
+          "median_days": 216.39417824074076,
+          "median_intervening": 46.0,
+          "n": 8,
+          "n_triggered": 13,
+          "pass_all": 8,
+          "pass_any": 8,
+          "passing": 13,
+          "protected": 8,
+          "reversed": 8,
+          "scheduled": 13,
+          "source": {
+            "ran": 8
+          },
+          "undo": {
+            "ran": 8
+          }
+        },
+        "pallets/click": {
+          "collected": 27,
+          "destinations": 1,
+          "eligible": 5,
+          "initial_hit": 5,
+          "median_days": 1689.9385763888888,
+          "median_intervening": 337,
+          "n": 5,
+          "n_triggered": 27,
+          "pass_all": 5,
+          "pass_any": 5,
+          "passing": 27,
+          "protected": 5,
+          "reversed": 5,
+          "scheduled": 27,
+          "source": {
+            "ran": 5
+          },
+          "undo": {
+            "ran": 5
+          }
+        },
+        "pydata/xarray": {
+          "collected": 22,
+          "destinations": 1,
+          "eligible": 15,
+          "initial_hit": 15,
+          "median_days": 1713.1862962962964,
+          "median_intervening": 2283,
+          "n": 15,
+          "n_triggered": 22,
+          "pass_all": 15,
+          "pass_any": 15,
+          "passing": 22,
+          "protected": 15,
+          "reversed": 15,
+          "scheduled": 22,
+          "source": {
+            "ran": 15
+          },
+          "undo": {
+            "ran": 15
+          }
+        },
+        "python-attrs/attrs": {
+          "collected": 15,
+          "destinations": 1,
+          "eligible": 10,
+          "initial_hit": 10,
+          "median_days": 1059.8874016203704,
+          "median_intervening": 583.5,
+          "n": 10,
+          "n_triggered": 15,
+          "pass_all": 10,
+          "pass_any": 10,
+          "passing": 15,
+          "protected": 10,
+          "reversed": 10,
+          "scheduled": 15,
+          "source": {
+            "ran": 10
+          },
+          "undo": {
+            "ran": 10
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "collected": 16,
+          "destinations": 1,
+          "eligible": 15,
+          "initial_hit": 15,
+          "median_days": 398.02167824074075,
+          "median_intervening": 14,
+          "n": 15,
+          "n_triggered": 16,
+          "pass_all": 15,
+          "pass_any": 15,
+          "passing": 16,
+          "protected": 15,
+          "reversed": 15,
+          "scheduled": 16,
+          "source": {
+            "ran": 15
+          },
+          "undo": {
+            "ran": 15
+          }
+        },
+        "sympy/sympy": {
+          "collected": 107,
+          "destinations": 1,
+          "eligible": 76,
+          "initial_hit": 76,
+          "median_days": 871.7063831018519,
+          "median_intervening": 1135.5,
+          "n": 76,
+          "n_triggered": 107,
+          "pass_all": 76,
+          "pass_any": 76,
+          "passing": 107,
+          "protected": 76,
+          "reversed": 76,
+          "scheduled": 107,
+          "source": {
+            "ran": 76
+          },
+          "undo": {
+            "ran": 76
+          }
+        }
+      },
+      "total": {
+        "collected": 300,
+        "destinations": 8,
+        "eligible": 159,
+        "initial_hit": 159,
+        "median_days": 951.8510069444444,
+        "median_intervening": 852,
+        "n": 159,
+        "n_triggered": 300,
+        "pass_all": 159,
+        "pass_any": 159,
+        "passing": 300,
+        "protected": 159,
+        "reversed": 159,
+        "scheduled": 300,
+        "source": {
+          "ran": 159
+        },
+        "undo": {
+          "ran": 159
+        }
+      },
+      "without_sympy": {
+        "collected": 193,
+        "destinations": 7,
+        "eligible": 83,
+        "initial_hit": 83,
+        "median_days": 1131.522986111111,
+        "median_intervening": 509,
+        "n": 83,
+        "n_triggered": 193,
+        "pass_all": 83,
+        "pass_any": 83,
+        "passing": 193,
+        "protected": 83,
+        "reversed": 83,
+        "scheduled": 193,
+        "source": {
+          "ran": 83
+        },
+        "undo": {
+          "ran": 83
+        }
+      }
+    }
+  },
+  "python": {
+    "later": {
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "collected": 89,
+          "destinations": 1,
+          "eligible": 2,
+          "initial_hit": 2,
+          "median_days": 1305.806574074074,
+          "median_intervening": 1095,
+          "n": 29,
+          "n_triggered": 4,
+          "pass_all": 23,
+          "pass_any": 23,
+          "passing": 88,
+          "protected": 2,
+          "reversed": 2,
+          "scheduled": 97,
+          "source": {
+            "collection": 5,
+            "ran": 24
+          },
+          "undo": {
+            "patch_conflict": 27,
+            "ran": 2
+          }
+        },
+        "ipython/traitlets": {
+          "collected": 3,
+          "destinations": 1,
+          "eligible": 0,
+          "initial_hit": 0,
+          "median_days": 966.0595717592593,
+          "median_intervening": 117,
+          "n": 1,
+          "n_triggered": 0,
+          "pass_all": 1,
+          "pass_any": 1,
+          "passing": 3,
+          "protected": 0,
+          "reversed": 0,
+          "scheduled": 3,
+          "source": {
+            "ran": 1
+          },
+          "undo": {
+            "patch_conflict": 1
+          }
+        },
+        "mpmath/mpmath": {
+          "collected": 10,
+          "destinations": 1,
+          "eligible": 4,
+          "initial_hit": 4,
+          "median_days": 216.39417824074076,
+          "median_intervening": 46.0,
+          "n": 8,
+          "n_triggered": 4,
+          "pass_all": 6,
+          "pass_any": 7,
+          "passing": 10,
+          "protected": 4,
+          "reversed": 4,
+          "scheduled": 13,
+          "source": {
+            "collection": 1,
+            "ran": 7
+          },
+          "undo": {
+            "patch_conflict": 4,
+            "ran": 4
+          }
+        },
+        "pallets/click": {
+          "collected": 24,
+          "destinations": 1,
+          "eligible": 0,
+          "initial_hit": 0,
+          "median_days": 1689.9385763888888,
+          "median_intervening": 337,
+          "n": 5,
+          "n_triggered": 0,
+          "pass_all": 3,
+          "pass_any": 5,
+          "passing": 24,
+          "protected": 0,
+          "reversed": 0,
+          "scheduled": 27,
+          "source": {
+            "ran": 5
+          },
+          "undo": {
+            "patch_conflict": 5
+          }
+        },
+        "pydata/xarray": {
+          "collected": 20,
+          "destinations": 1,
+          "eligible": 1,
+          "initial_hit": 1,
+          "median_days": 1713.1862962962964,
+          "median_intervening": 2283,
+          "n": 15,
+          "n_triggered": 1,
+          "pass_all": 13,
+          "pass_any": 13,
+          "passing": 20,
+          "protected": 1,
+          "reversed": 1,
+          "scheduled": 22,
+          "source": {
+            "collection": 2,
+            "ran": 13
+          },
+          "undo": {
+            "patch_conflict": 14,
+            "ran": 1
+          }
+        },
+        "python-attrs/attrs": {
+          "collected": 13,
+          "destinations": 1,
+          "eligible": 3,
+          "initial_hit": 3,
+          "median_days": 1059.8874016203704,
+          "median_intervening": 583.5,
+          "n": 10,
+          "n_triggered": 6,
+          "pass_all": 9,
+          "pass_any": 9,
+          "passing": 13,
+          "protected": 3,
+          "reversed": 3,
+          "scheduled": 15,
+          "source": {
+            "collection": 1,
+            "ran": 9
+          },
+          "undo": {
+            "patch_conflict": 7,
+            "ran": 3
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "collected": 15,
+          "destinations": 1,
+          "eligible": 1,
+          "initial_hit": 1,
+          "median_days": 398.02167824074075,
+          "median_intervening": 14,
+          "n": 15,
+          "n_triggered": 1,
+          "pass_all": 14,
+          "pass_any": 14,
+          "passing": 15,
+          "protected": 1,
+          "reversed": 1,
+          "scheduled": 16,
+          "source": {
+            "no_file": 1,
+            "ran": 14
+          },
+          "undo": {
+            "patch_conflict": 14,
+            "ran": 1
+          }
+        },
+        "sympy/sympy": {
+          "collected": 103,
+          "destinations": 1,
+          "eligible": 50,
+          "initial_hit": 49,
+          "median_days": 871.7063831018519,
+          "median_intervening": 1135.5,
+          "n": 76,
+          "n_triggered": 59,
+          "pass_all": 75,
+          "pass_any": 76,
+          "passing": 103,
+          "protected": 49,
+          "reversed": 50,
+          "scheduled": 107,
+          "source": {
+            "ran": 76
+          },
+          "undo": {
+            "patch_conflict": 26,
+            "ran": 50
+          }
+        }
+      },
+      "total": {
+        "collected": 277,
+        "destinations": 8,
+        "eligible": 61,
+        "initial_hit": 60,
+        "median_days": 951.8510069444444,
+        "median_intervening": 852,
+        "n": 159,
+        "n_triggered": 75,
+        "pass_all": 144,
+        "pass_any": 148,
+        "passing": 276,
+        "protected": 60,
+        "reversed": 61,
+        "scheduled": 300,
+        "source": {
+          "collection": 9,
+          "no_file": 1,
+          "ran": 149
+        },
+        "undo": {
+          "patch_conflict": 98,
+          "ran": 61
+        }
+      },
+      "without_sympy": {
+        "collected": 174,
+        "destinations": 7,
+        "eligible": 11,
+        "initial_hit": 11,
+        "median_days": 1131.522986111111,
+        "median_intervening": 509,
+        "n": 83,
+        "n_triggered": 16,
+        "pass_all": 69,
+        "pass_any": 72,
+        "passing": 173,
+        "protected": 11,
+        "reversed": 11,
+        "scheduled": 193,
+        "source": {
+          "collection": 9,
+          "no_file": 1,
+          "ran": 73
+        },
+        "undo": {
+          "patch_conflict": 72,
+          "ran": 11
+        }
+      }
+    },
+    "then": {
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "collected": 97,
+          "destinations": 1,
+          "eligible": 29,
+          "initial_hit": 29,
+          "median_days": 1305.806574074074,
+          "median_intervening": 1095,
+          "n": 29,
+          "n_triggered": 97,
+          "pass_all": 29,
+          "pass_any": 29,
+          "passing": 97,
+          "protected": 29,
+          "reversed": 29,
+          "scheduled": 97,
+          "source": {
+            "ran": 29
+          },
+          "undo": {
+            "ran": 29
+          }
+        },
+        "ipython/traitlets": {
+          "collected": 3,
+          "destinations": 1,
+          "eligible": 1,
+          "initial_hit": 1,
+          "median_days": 966.0595717592593,
+          "median_intervening": 117,
+          "n": 1,
+          "n_triggered": 3,
+          "pass_all": 1,
+          "pass_any": 1,
+          "passing": 3,
+          "protected": 1,
+          "reversed": 1,
+          "scheduled": 3,
+          "source": {
+            "ran": 1
+          },
+          "undo": {
+            "ran": 1
+          }
+        },
+        "mpmath/mpmath": {
+          "collected": 13,
+          "destinations": 1,
+          "eligible": 8,
+          "initial_hit": 8,
+          "median_days": 216.39417824074076,
+          "median_intervening": 46.0,
+          "n": 8,
+          "n_triggered": 13,
+          "pass_all": 8,
+          "pass_any": 8,
+          "passing": 13,
+          "protected": 8,
+          "reversed": 8,
+          "scheduled": 13,
+          "source": {
+            "ran": 8
+          },
+          "undo": {
+            "ran": 8
+          }
+        },
+        "pallets/click": {
+          "collected": 27,
+          "destinations": 1,
+          "eligible": 5,
+          "initial_hit": 5,
+          "median_days": 1689.9385763888888,
+          "median_intervening": 337,
+          "n": 5,
+          "n_triggered": 27,
+          "pass_all": 5,
+          "pass_any": 5,
+          "passing": 27,
+          "protected": 5,
+          "reversed": 5,
+          "scheduled": 27,
+          "source": {
+            "ran": 5
+          },
+          "undo": {
+            "ran": 5
+          }
+        },
+        "pydata/xarray": {
+          "collected": 22,
+          "destinations": 1,
+          "eligible": 15,
+          "initial_hit": 15,
+          "median_days": 1713.1862962962964,
+          "median_intervening": 2283,
+          "n": 15,
+          "n_triggered": 22,
+          "pass_all": 15,
+          "pass_any": 15,
+          "passing": 22,
+          "protected": 15,
+          "reversed": 15,
+          "scheduled": 22,
+          "source": {
+            "ran": 15
+          },
+          "undo": {
+            "ran": 15
+          }
+        },
+        "python-attrs/attrs": {
+          "collected": 15,
+          "destinations": 1,
+          "eligible": 10,
+          "initial_hit": 10,
+          "median_days": 1059.8874016203704,
+          "median_intervening": 583.5,
+          "n": 10,
+          "n_triggered": 15,
+          "pass_all": 10,
+          "pass_any": 10,
+          "passing": 15,
+          "protected": 10,
+          "reversed": 10,
+          "scheduled": 15,
+          "source": {
+            "ran": 10
+          },
+          "undo": {
+            "ran": 10
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "collected": 16,
+          "destinations": 1,
+          "eligible": 15,
+          "initial_hit": 15,
+          "median_days": 398.02167824074075,
+          "median_intervening": 14,
+          "n": 15,
+          "n_triggered": 16,
+          "pass_all": 15,
+          "pass_any": 15,
+          "passing": 16,
+          "protected": 15,
+          "reversed": 15,
+          "scheduled": 16,
+          "source": {
+            "ran": 15
+          },
+          "undo": {
+            "ran": 15
+          }
+        },
+        "sympy/sympy": {
+          "collected": 107,
+          "destinations": 1,
+          "eligible": 76,
+          "initial_hit": 76,
+          "median_days": 871.7063831018519,
+          "median_intervening": 1135.5,
+          "n": 76,
+          "n_triggered": 107,
+          "pass_all": 76,
+          "pass_any": 76,
+          "passing": 107,
+          "protected": 76,
+          "reversed": 76,
+          "scheduled": 107,
+          "source": {
+            "ran": 76
+          },
+          "undo": {
+            "ran": 76
+          }
+        }
+      },
+      "total": {
+        "collected": 300,
+        "destinations": 8,
+        "eligible": 159,
+        "initial_hit": 159,
+        "median_days": 951.8510069444444,
+        "median_intervening": 852,
+        "n": 159,
+        "n_triggered": 300,
+        "pass_all": 159,
+        "pass_any": 159,
+        "passing": 300,
+        "protected": 159,
+        "reversed": 159,
+        "scheduled": 300,
+        "source": {
+          "ran": 159
+        },
+        "undo": {
+          "ran": 159
+        }
+      },
+      "without_sympy": {
+        "collected": 193,
+        "destinations": 7,
+        "eligible": 83,
+        "initial_hit": 83,
+        "median_days": 1131.522986111111,
+        "median_intervening": 509,
+        "n": 83,
+        "n_triggered": 193,
+        "pass_all": 83,
+        "pass_any": 83,
+        "passing": 193,
+        "protected": 83,
+        "reversed": 83,
+        "scheduled": 193,
+        "source": {
+          "ran": 83
+        },
+        "undo": {
+          "ran": 83
+        }
+      }
+    }
+  }
+}

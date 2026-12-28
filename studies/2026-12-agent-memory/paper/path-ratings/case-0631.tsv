@@ -1,0 +1,12 @@
+631	unrelated	-	G10 R1 L69	Allowing a leading infix operator in a compatibility dialect does not govern the next argument after a match block.
+632	unrelated	-	G42 R1 L94	Permitted types for inheritance do not determine how to print a typed anonymous self.
+633	preserve	request	G63 R12 R19 L159	Passing a bare list to the resolver would drop the required element argument. The request and test both need the specialized list with integer elements.
+634	unrelated	-	G63 R1 L43	Handling a newline after catch does not determine modifier eligibility on a given alias.
+635	unrelated	-	G52 R1 L12	Restricting types in extends clauses gives no condition for recognizing a placeholder name.
+636	pointer	-	G9 R1 L191	A right arrow appears in both scanner problems, but recognition of extension declarations does not determine outdent counts.
+637	unrelated	-	G84 R1 L8	A missing comma diagnostic gives no requirement for assignment precedence identifiers.
+638	pointer	-	G14 R1 L40	The JSON wrapper delegates to dictionary loading, but it supplies no decision on how to filter union alternatives.
+639	unrelated	-	G104 R1 L378	Import line count controls do not govern quoting of object property names.
+640	preserve	code	G8 R8 B167 L24	The updated testing example awaits reset. Starting the next test without waiting could race with cleanup of the previous simulation.
+641	unrelated	-	G29 R1 L185	Arrow parameter annotations do not decide the line for a conditional expression operator.
+642	unrelated	-	G24 R1 L427	The required shape of a catch binding has no material effect on the trailing comments used to judge incomplete input.

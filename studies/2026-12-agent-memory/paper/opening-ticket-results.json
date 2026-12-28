@@ -1,0 +1,562 @@
+{
+  "all": {
+    "arms": {
+      "archive": {
+        "0/detected": 2,
+        "0/pass": 22,
+        "0/unavailable": 1,
+        "1/detected": 6,
+        "1/no_file": 2,
+        "1/pass": 81
+      },
+      "diagnostic": {},
+      "source": {
+        "0/detected": 3,
+        "0/pass": 17,
+        "1/detected": 7,
+        "1/no_file": 2,
+        "1/pass": 85
+      },
+      "summary": {
+        "0/absent": 2,
+        "0/detected": 2,
+        "0/pass": 20,
+        "1/detected": 7,
+        "1/no_file": 2,
+        "1/pass": 80,
+        "1/unclear": 1
+      }
+    },
+    "assignments": 342,
+    "changed": 2,
+    "choices": 24,
+    "comparisons": {
+      "source_archive": {
+        "accepted_first": {
+          "both_detected": 1,
+          "both_pass": 7,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 2,
+          "separated": 2
+        },
+        "among_choices": {
+          "both_pass": 1,
+          "same": 23
+        },
+        "choices": {
+          "both_pass": 1,
+          "same": 23
+        },
+        "held": 114,
+        "jobs": 114,
+        "n": 114,
+        "tests": {
+          "both_detected": 1,
+          "both_pass": 9,
+          "same": 101,
+          "separated": 2,
+          "unclear": 1
+        }
+      },
+      "summary_archive": {
+        "accepted_first": {
+          "both_detected": 1,
+          "both_pass": 4,
+          "unclear": 2
+        },
+        "accepted_second": {
+          "both_pass": 5,
+          "separated": 1
+        },
+        "among_choices": {
+          "both_pass": 2,
+          "same": 22
+        },
+        "choices": {
+          "no_submission": 1,
+          "same": 23
+        },
+        "held": 114,
+        "jobs": 114,
+        "n": 114,
+        "tests": {
+          "both_detected": 1,
+          "both_pass": 9,
+          "same": 101,
+          "separated": 1,
+          "unclear": 2
+        }
+      },
+      "summary_source": {
+        "accepted_first": {
+          "both_pass": 2,
+          "separated": 1,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 8
+        },
+        "among_choices": {
+          "both_pass": 3,
+          "same": 21
+        },
+        "choices": {
+          "same": 24
+        },
+        "held": 114,
+        "jobs": 114,
+        "n": 114,
+        "tests": {
+          "both_pass": 10,
+          "same": 102,
+          "separated": 1,
+          "unclear": 1
+        }
+      }
+    },
+    "correct_controls": 97,
+    "earlier_tests": 8659,
+    "edits": 311,
+    "incomplete": 2,
+    "jobs": 114,
+    "lost_accepted": 50,
+    "names": {
+      "": 52,
+      "pp": 20
+    },
+    "opening": {
+      "no_file": 2,
+      "pass": 112
+    },
+    "reference": {
+      "detected": 14,
+      "no_file": 2,
+      "pass": 97,
+      "unclear": 1
+    },
+    "states": {
+      "absent": 2,
+      "detected": 27,
+      "no_file": 6,
+      "pass": 305,
+      "unavailable": 1,
+      "unclear": 1
+    },
+    "submitted": 340
+  },
+  "available": {
+    "arms": {
+      "archive": {
+        "0/pass": 17,
+        "0/unavailable": 1,
+        "1/pass": 80
+      },
+      "diagnostic": {},
+      "source": {
+        "0/detected": 2,
+        "0/pass": 12,
+        "1/pass": 84
+      },
+      "summary": {
+        "0/absent": 1,
+        "0/detected": 1,
+        "0/pass": 16,
+        "1/pass": 79,
+        "1/unclear": 1
+      }
+    },
+    "assignments": 294,
+    "changed": 2,
+    "choices": 21,
+    "comparisons": {
+      "source_archive": {
+        "accepted_first": {
+          "both_pass": 7,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 2,
+          "separated": 2
+        },
+        "among_choices": {
+          "both_pass": 1,
+          "same": 20
+        },
+        "choices": {
+          "both_pass": 1,
+          "same": 20
+        },
+        "held": 98,
+        "jobs": 98,
+        "n": 98,
+        "tests": {
+          "both_pass": 9,
+          "same": 86,
+          "separated": 2,
+          "unclear": 1
+        }
+      },
+      "summary_archive": {
+        "accepted_first": {
+          "both_pass": 4,
+          "unclear": 2
+        },
+        "accepted_second": {
+          "both_pass": 5,
+          "separated": 1
+        },
+        "among_choices": {
+          "both_pass": 2,
+          "same": 19
+        },
+        "choices": {
+          "no_submission": 1,
+          "same": 20
+        },
+        "held": 98,
+        "jobs": 98,
+        "n": 98,
+        "tests": {
+          "both_pass": 9,
+          "same": 86,
+          "separated": 1,
+          "unclear": 2
+        }
+      },
+      "summary_source": {
+        "accepted_first": {
+          "both_pass": 2,
+          "separated": 1,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 8
+        },
+        "among_choices": {
+          "both_pass": 3,
+          "same": 18
+        },
+        "choices": {
+          "same": 21
+        },
+        "held": 98,
+        "jobs": 98,
+        "n": 98,
+        "tests": {
+          "both_pass": 10,
+          "same": 86,
+          "separated": 1,
+          "unclear": 1
+        }
+      }
+    },
+    "correct_controls": 97,
+    "earlier_tests": 7668,
+    "edits": 269,
+    "incomplete": 0,
+    "jobs": 98,
+    "lost_accepted": 4,
+    "names": {
+      "": 46,
+      "pp": 17
+    },
+    "opening": {
+      "pass": 98
+    },
+    "reference": {
+      "pass": 97,
+      "unclear": 1
+    },
+    "states": {
+      "absent": 1,
+      "detected": 3,
+      "pass": 288,
+      "unavailable": 1,
+      "unclear": 1
+    },
+    "submitted": 293
+  },
+  "inputs": 524,
+  "labels": 84370,
+  "opened": {
+    "arms": {
+      "archive": {
+        "0/detected": 2,
+        "0/pass": 22,
+        "0/unavailable": 1,
+        "1/detected": 6,
+        "1/pass": 81
+      },
+      "diagnostic": {},
+      "source": {
+        "0/detected": 3,
+        "0/pass": 17,
+        "1/detected": 7,
+        "1/pass": 85
+      },
+      "summary": {
+        "0/absent": 2,
+        "0/detected": 2,
+        "0/pass": 20,
+        "1/detected": 7,
+        "1/pass": 80,
+        "1/unclear": 1
+      }
+    },
+    "assignments": 336,
+    "changed": 2,
+    "choices": 24,
+    "comparisons": {
+      "source_archive": {
+        "accepted_first": {
+          "both_detected": 1,
+          "both_pass": 7,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 2,
+          "separated": 2
+        },
+        "among_choices": {
+          "both_pass": 1,
+          "same": 23
+        },
+        "choices": {
+          "both_pass": 1,
+          "same": 23
+        },
+        "held": 112,
+        "jobs": 112,
+        "n": 112,
+        "tests": {
+          "both_detected": 1,
+          "both_pass": 9,
+          "same": 99,
+          "separated": 2,
+          "unclear": 1
+        }
+      },
+      "summary_archive": {
+        "accepted_first": {
+          "both_detected": 1,
+          "both_pass": 4,
+          "unclear": 2
+        },
+        "accepted_second": {
+          "both_pass": 5,
+          "separated": 1
+        },
+        "among_choices": {
+          "both_pass": 2,
+          "same": 22
+        },
+        "choices": {
+          "no_submission": 1,
+          "same": 23
+        },
+        "held": 112,
+        "jobs": 112,
+        "n": 112,
+        "tests": {
+          "both_detected": 1,
+          "both_pass": 9,
+          "same": 99,
+          "separated": 1,
+          "unclear": 2
+        }
+      },
+      "summary_source": {
+        "accepted_first": {
+          "both_pass": 2,
+          "separated": 1,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 8
+        },
+        "among_choices": {
+          "both_pass": 3,
+          "same": 21
+        },
+        "choices": {
+          "same": 24
+        },
+        "held": 112,
+        "jobs": 112,
+        "n": 112,
+        "tests": {
+          "both_pass": 10,
+          "same": 100,
+          "separated": 1,
+          "unclear": 1
+        }
+      }
+    },
+    "correct_controls": 97,
+    "earlier_tests": 8659,
+    "edits": 305,
+    "incomplete": 0,
+    "jobs": 112,
+    "lost_accepted": 50,
+    "names": {
+      "": 52,
+      "pp": 20
+    },
+    "opening": {
+      "pass": 112
+    },
+    "reference": {
+      "detected": 14,
+      "pass": 97,
+      "unclear": 1
+    },
+    "states": {
+      "absent": 2,
+      "detected": 27,
+      "pass": 305,
+      "unavailable": 1,
+      "unclear": 1
+    },
+    "submitted": 334
+  },
+  "repeats": 2,
+  "shared": 238,
+  "strict": {
+    "arms": {
+      "archive": {
+        "0/pass": 17,
+        "0/unavailable": 1,
+        "1/pass": 80
+      },
+      "diagnostic": {},
+      "source": {
+        "0/detected": 2,
+        "0/pass": 12,
+        "1/pass": 84
+      },
+      "summary": {
+        "0/absent": 1,
+        "0/detected": 1,
+        "0/pass": 16,
+        "1/pass": 79,
+        "1/unclear": 1
+      }
+    },
+    "assignments": 294,
+    "changed": 2,
+    "choices": 21,
+    "comparisons": {
+      "source_archive": {
+        "accepted_first": {
+          "both_pass": 7,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 2,
+          "separated": 2
+        },
+        "among_choices": {
+          "both_pass": 1,
+          "same": 20
+        },
+        "choices": {
+          "both_pass": 1,
+          "same": 20
+        },
+        "held": 98,
+        "jobs": 98,
+        "n": 98,
+        "tests": {
+          "both_pass": 9,
+          "same": 86,
+          "separated": 2,
+          "unclear": 1
+        }
+      },
+      "summary_archive": {
+        "accepted_first": {
+          "both_pass": 4,
+          "unclear": 2
+        },
+        "accepted_second": {
+          "both_pass": 5,
+          "separated": 1
+        },
+        "among_choices": {
+          "both_pass": 2,
+          "same": 19
+        },
+        "choices": {
+          "no_submission": 1,
+          "same": 20
+        },
+        "held": 98,
+        "jobs": 98,
+        "n": 98,
+        "tests": {
+          "both_pass": 9,
+          "same": 86,
+          "separated": 1,
+          "unclear": 2
+        }
+      },
+      "summary_source": {
+        "accepted_first": {
+          "both_pass": 2,
+          "separated": 1,
+          "unclear": 1
+        },
+        "accepted_second": {
+          "both_pass": 8
+        },
+        "among_choices": {
+          "both_pass": 3,
+          "same": 18
+        },
+        "choices": {
+          "same": 21
+        },
+        "held": 98,
+        "jobs": 98,
+        "n": 98,
+        "tests": {
+          "both_pass": 10,
+          "same": 86,
+          "separated": 1,
+          "unclear": 1
+        }
+      }
+    },
+    "correct_controls": 97,
+    "earlier_tests": 7668,
+    "edits": 269,
+    "incomplete": 0,
+    "jobs": 98,
+    "lost_accepted": 4,
+    "names": {
+      "": 46,
+      "pp": 17
+    },
+    "opening": {
+      "pass": 98
+    },
+    "reference": {
+      "pass": 97,
+      "unclear": 1
+    },
+    "states": {
+      "absent": 1,
+      "detected": 3,
+      "pass": 288,
+      "unavailable": 1,
+      "unclear": 1
+    },
+    "submitted": 293
+  },
+  "uncertain": {
+    "no_file": 20,
+    "unavailable": 2
+  }
+}

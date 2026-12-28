@@ -1,0 +1,92 @@
+21	DE	newline,email,attachment,text/	The modern Python mail API appends a newline to text bodies and attachments.	Text usually ends that way anyway and an added newline normally preserves meaning.
+25	AS	writing documentation,subheading,how-to,explanation	Separate instructions from explanations in the writing guide using more headings.	-
+28	AS	fixture,monkey patch,FixtureFunction,decorated	Represent a fixture by a class.	This avoids patching functions and simplifies identifying fixtures.
+47	AS	RequestAdapter,registr,serializ,factor	Move serializer registration from generated code to a request adapter method.	-
+52	DP	refactor,scope	Leave a refactoring out of this change.	-
+55	DS	warning,warn,test_	Retain one test of the warning itself.	Verify that the warning works.
+61	DP	travis,transient,rerun	Repeat the pull request.	A transient build failure needs a rerun.
+63	DS	html_codeblock_linenos_style,table,linenos,deprecat	Allow support for table output for code line numbers to lapse.	-
+94	DS	list type,named type,parser,query: [	Skip a separate list type check for the schema root.	The parser already rejects it.
+100	DS	duplicate,name,warning,ambiguous	Avoid treating duplicate entity names as errors and favor a single warning.	Names can repeat across types and many individual warnings would be noisy.
+131	IE	coverage,star,pattern,path component	Document leading and trailing stars as matching any number of path components.	-
+140	DS	status,draft,active,Forge	Default status to draft.	Follow the approach in Forge more closely.
+150	DS	child chart,subchart,release.name,hard-code	Hard-code the child chart name in the parent configuration for service naming.	Chart names rarely change.
+158	DE	pytest,skip,exceptiongroup,marker	Downstream libraries are responsible for handling marker exceptions.	-
+171	DS	hl7.fhir.uv.extensions,priority,automatic,dependencies	Give the automatic extensions package highest resolution priority.	-
+183	DS	use_bottleneck,ffill,duck_array_ops.push	Keep the use_bottleneck option for now.	Some operations rely on it without a fallback.
+201	DS	legenp,mpmath_translations,evalf,legendre	Map to legenp explicitly for numerical evaluation.	Name differences defeat automatic resolution.
+239	DS	left inverse,right inverse,simplify,inverse	Inverse based simplification risks a wrong result.	The inverse attribute does not specify left or right.
+248	AS	black[jupyter],black[d],shell,quote	Quote the extra dependencies in installation commands.	Avoid shell expansion of brackets.
+262	DS	datatree,methods,aggregation,untested	Remove unvetted Dataset methods from DataTree.	Some lack tests or correct implementations.
+267	DS	canonical,definition order,baselineclinical	Resolution of a canonical reference is sensitive to definition order.	-
+276	DS	fresnel,1/sqrt(b),sqrt(1/b),negative	Use a reciprocal inside the square root for the reported Fresnel case.	The other form gives a sign error for negative input.
+281	DS	cross,dataarray,to_dataset,to_array	Restrict cross to DataArray inputs.	Existing conversions let this simplify the implementation.
+304	DS	security,advisori,vulnerabil,report	Send vulnerability reports to GitHub advisories.	The route is easier for users and fits the project workflow.
+323	AS	constraint,invariant,invalid,id regex	Retain constraints with invalid keys after logging an error.	Produce as much output as possible.
+329	DS	inplace,install,xfail,generated	Provisionally limit first class support to cases that run the CMake install phase.	In place mode can fail when build and source layouts differ.
+396	DP	tsc,cli,approval,core	Require TSC approval for changes to core and CLI.	-
+414	DS	solidity,checks	Match Solidity checks.	-
+465	DS	interface,compatib,helm 4	Keep a new function out of the existing interface for now.	Adding it would break compatibility.
+482	DE	required workflow,workflow_url,404,required_workflows	A required workflow can return 404 at the repository endpoint.	It may belong to another repository.
+515	DE	hybrid,platformhooks,bash,cmd	A contributor uses a hybrid plugin hook script.	It runs in both command interpreters.
+542	DS	gateway,helm create,crd,standard	Avoid including the Gateway API in a standard chart scaffold.	A vanilla Kubernetes setup may lack its optional extensions.
+600	DE	satpy,ancillary,attrs,dataarray	Satpy allows a DataArray in the attributes of another DataArray.	The relationship keeps associated data readily accessible.
+632	IE	vitest,include,glob,jest	Vitest reverted the default inclusion patterns.	The new behavior was unintuitive for users.
+719	DS	reference,version,assign,instance	Disallow the version separator in reference assignments to instances.	-
+729	DS	other-vs,valueset,compose,include	Put the other value set URL in the compose include valueSet array.	-
+753	DS	write_inherited_coords,subgroup,sub-group,inherited coordinate	Initially default to writing inherited coordinates for subgroups.	Users opening a subgroup would reliably see its coordinates.
+770	AS	error,severity	Use error severity for the case under discussion.	-
+773	DS	exclude,install,wheel	Apply listed exclusions to installed files too.	-
+777	DE	uv sync,constraint,uv_sync	The constraints in question do not work with uv sync.	-
+780	DS	implementationguide,r5,r4,dependson.reason	Original guidance limited new R5 guide properties to R5 guides.	-
+793	DS	master,main,branch	Change the name of the Git branch to main.	-
+890	AS	inline extension,complex extension,profile	Support inline extensions only within complex extensions.	-
+892	DP	validation,scope	Leave validation outside this pull request.	-
+907	DE	pom,gradle module metadata,shadow,metadata	The Kafka workaround leaves Gradle metadata incorrect.	It modifies only the POM.
+972	DS	to_info_dict,generate_schema,8.3.0,8.2.0	Use the Click introspection helper in schema generation.	Stable behavior across versions permits simpler code.
+977	IE	pydantic,model validator,deprecation warning,class method	Warn on class methods in after model validators.	Errors were inconsistent.
+983	DS	gateway,plugin,log,api gateway	Earlier routes for enabling gateway logs required plugins.	-
+990	DS	releaselabel,normative,trial-use,sushi init	Omit suggested release labels from the generated configuration.	There is no preferred list and some suggestions are discouraged.
+992	AS	multiple versions,dependency,package,hl7.fhir.us.core	SUSHI needs to handle multiple versions of a dependency.	Some implementation guides require several versions at once.
+994	DS	AsName,builtin_import_registry,builtin_import_registery	Dispense with AsName in the built-in import registry.	-
+1009	DE	datetime,nanosecond,paleo,precision	Pandas 2.0 supports indexes at coarser datetime precision.	Geological comparisons need ranges of millions of years.
+1031	DS	dependencies,duplicate key,alias,cache	Use distinct aliases for versions of one dependency.	This avoids duplicate keys without changing the cache layout.
+1085	DS	template,refactor,processing	Refactor template processing in a separate change before fixing the problems.	-
+1090	DS	reslic,slicename,base element,slicing	Look up slicing on the base element for reslices.	An existing slice cannot introduce its own slicing.
+1156	DS	backboneelement,contentreference,profile-element,unfold	Restrict the extension to BackboneElements at this stage.	The project has avoided modifying constraints on existing children.
+1165	IE	vitest,include,glob,jest	Vitest reverted the default inclusion patterns.	The new behavior was unintuitive for users.
+1172	DE	resources/,resourcetype,publisher,subfolder	The publisher is said to require type and ID in the file name or type directory and ID in the file name.	-
+1184	AS	flag,constant,roll back	Keep the flag changes and defer the constant changes.	-
+1190	DS	prettier,trunk,format,ide	Install the same formatter version used by Trunk.	Prevent formatting disagreements between IDE and CI.
+1212	DS	implementationguide-resource-format,resourcetype,logical model,extension	Permit examples without resourceType or ID when configured with the format extension.	The publisher can correctly process them with this configuration.
+1226	DS	logx,_eval_nseries,leadterm,log(x)	Passing logx through leading term calls can change series evaluation for products containing logs.	The previously ineffective argument now affects logarithms.
+1227	AS	aggregation,snapshot,differential	Replace the snapshot aggregation array with the differential contents.	-
+1242	DS	packages2,packages.fhir.org,fhir.dicom,dependency	Fall back to the second package repository when the first misses.	Some dependencies load only via the fallback.
+1271	DS	autogenerate,release-it,changelog,chore	Remove autoGenerate in release configuration.	It overrides the changelog on the release page.
+1275	DE	enum,3.10,3.11,repr	Python moved the planned Enum change from 3.10 to 3.11.	-
+1337	DS	accesslevelonimport,hasfeature,5.11,swift	Check Swift 5.11 for access level on import.	A feature check cannot distinguish the always enabled experiment.
+1351	IE	graalpy,gp311,cibuildwheel	The wheel builder drops GraalPy 3.11 support.	-
+1378	DS	head().load(),whats-new,ds.head,values	Point the release note to ds.head().load().	Readers can see actual values that way.
+1404	DS	djangoadminselect2,options,admin,surface	Remove the options argument from djangoAdminSelect2.	An unused parameter needlessly expands the public surface.
+1405	DS	generate_aggregations,datatree,monkey patch,wrapper	Migrate the DataTree file as it stands and defer the wrapper redesign.	-
+1446	DS	permissionerror,noexec,ninja,cmake	Continue checking other executable candidates after a permission failure.	A temporary directory may prohibit execution.
+1502	DS	enum,field,example	Include an example using an enum with a field.	-
+1530	DS	description,goal,string,codeableconcept	Use a string for the guide description of the Goal example.	-
+1539	DS	signatureversion,useaccelerateendpoint,accelerat,v2	Force signature version two for accelerated uploads.	The SDK has a problem with this path.
+1546	DS	self-reference,maxvs,skipping,valueset	Skip the self reference, keep other value sets and adjust the error message.	-
+1553	DE	lambda-proxy,requestparameters,apigatewaymethod,cloudformation	Configure parameters in the generated method resource by name.	The usual configuration lacks that support for the proxy integration.
+1572	DS	last-only,semver-minor,bugfix	Treat this as a minor fix and omit the last-only option for now.	-
+1580	DS	props,s.prop,path,companion	Name the companion path function props.	Keep names internally consistent.
+1587	DS	helm 4,repo update,compatib,repositor	Defer changing repository update failure behavior until Helm 4.	Avoid breaking established expectations in Helm 3.
+1595	DS	namedtype,rootoperation,parser,list type	The parser rejects a list type for a schema root.	The grammar requires a named type.
+1651	DS	helm 4,repo update,compatib,repositor	Defer changing repository update failure behavior until Helm 4.	Avoid breaking established expectations in Helm 3.
+1655	DS	fedora,filelists,ldconfig,glibc	Stop forcing file lists on Fedora 38 and above.	Updated glibc supplies ldconfig so smaller downloads are practical.
+1709	DS	external-packages,ecosystem,external packages	Remove the external packages document.	Avoid confusion with the ecosystem page.
+1716	DS	modulo,congruence,sign,% m	The residue for one modulo m has the sign of m.	-
+1743	DE	conf.py,readthedocs,2025	Read the Docs requires explicit configuration of conf.py from January 20, 2025.	-
+1762	DP	merge,test,release	Merge this change quickly.	Allow testing before release.
+1856	DS	--release-name,compatib,flag	Retain the default behavior and allow opting in via a flag.	Avoid breaking backward compatibility.
+1860	DS	helm 4,repo update,compatib,repositor	Defer changing repository update failure behavior until Helm 4.	Avoid breaking established expectations in Helm 3.
+1871	DS	plot,sparse,todense,dense	Convert sparse inputs to dense before plotting.	Plotting sparse data directly fails.
+1881	DS	codesystem,complete,example,fragment	Limit inclusion to complete code systems.	An example may contain only a sample.
+1882	DS	prefer-offline,npm ci,cache,6367	Avoid the prefer-offline option in npm CI jobs.	Known resolution issues risk failures on cache misses.

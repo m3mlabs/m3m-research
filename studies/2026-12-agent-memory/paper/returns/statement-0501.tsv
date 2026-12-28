@@ -1,0 +1,24 @@
+501	E	1	Wildcard imports are removed.
+502	E	1	Dependency versions are updated.
+503	E	3	The source formatter gains defensive handling.
+504	G	1	Now should support subsecond precision on SQLite and MySQL.
+505	G	1	ClickHouse should support DROP with SYNC.
+506	E	1	A map widget moves to version three.
+507	G	1	The change should ignore ALPN.
+508	E	1	The command gains an option for stale applications.
+509	E	1	Database functions change their time zone handling.
+510	G	1	Honor the request language when internationalized patterns are active.
+511	R	8	Retrieving the final field in a path enables Boolean formatting across relations.
+512	E	1	A community link and issue defaults change.
+513	G	1	Trigger CI only for modifications to code files.
+514	R	3	Limiting selection to displayed related fields avoids unnecessary joins.
+515	E	1	A script helper is added.
+516	R	4	Delegation brings checks for composite expressions into a single location.
+517	E	1	Linting migrates to ESLint 9 or later.
+518	R	1	The removed library supports Python 2 alone.
+519	G	3	Reduce CPU use while the simulated queue service is idle.
+520	E	1	The author describes synthetic local parameters as useless.
+521	G	1	Migrations should omit related attributes absent from initialization.
+522	R	3	The old API could not separate SQL and parameters for processing by the backend.
+523	R	3	Skipping unnecessary normalization reportedly reduces work substantially when the cache is full.
+524	G	1	Save only fields in defaults or with custom pre-save behavior.

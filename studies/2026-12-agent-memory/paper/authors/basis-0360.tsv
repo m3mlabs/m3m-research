@@ -1,0 +1,6 @@
+360	supported	direct	-	S1.4 I20 T16 T22 T23	The empty schema removes the accidental object constraint for Any while the typed sibling retains its integer requirement.
+361	supported	direct	-	S1.3 S1.4 I4 I5 T23 T37	The issue explicitly identifies branch ordering and the fixture requires the custom transformation before a supertype can claim the value.
+362	supported	direct	-	S1.9 S1.11 S1.14 S3.12 S4.9 S5.9 D31 D36	Every list entry receives the same schema and associated examples. Omitting the new explicit argument would wrap a missing value as a key.
+363	supported	direct	-	S1.4 S1.5 D3 D7 T6 T13 T19 T37	Strict comparison makes omission act like the string default while retaining the explicit opt out requested in the test.
+364	exceeds	direct	-	S1.4 S1.5 I4 I11 T7	The corrected reference and empty range exclusion are clear. The account of one match displacing a nearby tree is an unshown internal mechanism.
+365	supported	direct	-	S6.4 S6.8 S6.14 S3.8 D15 D18 T27 T29	Both indexing requirements, the reason for them and the alternate suggestion are shown. Evaluation multiplies by supplied values after filling gaps.

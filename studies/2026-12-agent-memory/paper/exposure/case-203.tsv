@@ -1,0 +1,7 @@
+203	pointer	-	E1 G40 G41 R1 L21 L22	A shared promotion function links the callers. Avoiding evaluation of a mask does not specify the precision of an empty reindex fill value.
+204	revise	code	E1 G55 G56 R1 B4703 L57 L58 L59	The earlier invisible token carried its own diagnostic. The later fix separates reporting from insertion while retaining a recoverable error node.
+205	preserve	code	E1 G20 G49 R1 B727 B751 L56 L58	Tightening reference matching still requires a guard before enumerating keys. Otherwise null state values could fail again.
+206	preserve	request	E1 G149 G155 G250 R1 R19 R23 L8 L9	Measuring from the end of a wrapped header also matters for braces. Measuring from its start would force an otherwise inline body into a block.
+207	revise	discussion	E1 G30 G33 R1 R9 R24 R25 L18 L19	Several matches can supply parent identifiers. A vector equality comparison can recycle mismatched lengths so the fix checks membership.
+208	revise	request	E1 G35 R1 R4 R5 R6 L55 L56	The old prefix guard hides a legitimate single-underscore field. The new guard accepts it while still filtering inherited names.
+209	preserve	code	E1 G26 G27 G183 B65 B66 R1 L9 L10 L517	Following the scalar accessor pattern lets external callers and internal validators see the same database collection. A separate context-only copy could diverge.

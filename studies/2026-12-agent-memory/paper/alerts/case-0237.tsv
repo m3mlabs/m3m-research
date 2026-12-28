@@ -1,0 +1,12 @@
+237	unrelated	-	G24 R1 L25	Accepting optional help text does not affect how a required argument conflicts with a subcommand.
+238	pointer	-	G36 R1 L100 L102	Both affect the TimeSeries interface. A default start time does not determine how many data samples are available.
+239	unrelated	-	G10 R1 L40	Mutable strategy inputs have no direct connection to collecting temporary files with pytest.
+240	revise	request	G77 G82 R1 R2 L46 L47	The existence and access checks themselves can raise despite probing for availability. Handle permission failure as an unusable database path.
+241	revise	discussion	G52 R1 R105 L16	Limiting the widening cast to signed integers misses unsigned dates. Include both kinds before converting units.
+242	unrelated	-	G62 R1 L21	An enum declared with annotations is different from a recursive dataclass. Diagnosing the empty enum does not resolve the recursion.
+243	preserve	code	G15 R1 B783 B786 L31 L65	Add the enum switch after existing validation parameters. Moving it before those parameters would silently change positional calls from the JSON helpers.
+244	unrelated	-	G24 R1 L52	A missing modifier on a field has no role in parsing a newline after an infix tuple.
+245	pointer	-	G47 R1 L189	Both reason about lines relative to tokens. Handling a comment above case does not determine the position of a conditional operator.
+246	pointer	-	G46 R1 L185	The flip-flop constructs a logic value for its reset. The behavior of wide string parsing does not determine the reset signal contract.
+247	pointer	-	G46 R1 L132 L138	Both account for values that exceed an integer range. Parsing a binary string does not decide what an oversized exponent should do.
+248	pointer	-	G10 G220 R1 L12 L13	Both involve malformed syntax and error nodes. Classifying incomplete input for interactive use does not specify conversion of a malformed literal.

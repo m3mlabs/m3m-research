@@ -1,0 +1,12 @@
+391	unrelated	-	E1 G20 R1 L16	Rejecting unbalanced bidirectional characters inside strings does not govern subtype lookahead at a newline.
+392	preserve	code	E1 G9 G21 R1 B747 B1582 L40 L78	The resolver can receive a cleaned variable body. Requiring the standard opening delimiter in the regional match would miss that input.
+393	unrelated	-	E1 G40 R1 L10	Support for zero-dimensional indexers has no bearing on bounds for quantiles.
+394	unrelated	-	E1 G10 R1 L100	Restricting type syntax in initialization does not constrain matching across an outdent.
+395	unrelated	-	E1 G63 R1 L78	Resuming a handler after a newline does not establish where erased parameter modifiers are accepted.
+396	unrelated	-	E1 G104 R1 L9	Forcing single-line exports does not determine when a numeric receiver must be parenthesized.
+397	unrelated	-	E1 G251 R1 L198	Import side effects are independent of conditional body positioning.
+398	pointer	-	E1 G46 R1 L30	Deriving a named exception from the common base shows a convention but offers no specific diagnostic for a self-connection.
+399	preserve	code	E1 G9 G22 R1 B8216 L11 L20	Force braces specifically for declarations. Forcing them for every single-statement body would regress the multiline condition followed by a return.
+400	unrelated	-	E1 G10 R1 L82	Resource tags do not establish which environment variable values are valid.
+401	unrelated	-	E1 G63 R1 L264	Rejecting concurrent argument validators does not decide how to look up a conflicting group.
+402	pointer	-	E1 G30 R1 L9	Both touch the transpose API, but deprecating a property does not decide the error for a list passed as one dimension.

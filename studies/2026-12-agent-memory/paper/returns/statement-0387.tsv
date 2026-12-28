@@ -1,0 +1,23 @@
+387	E	1	The asynchronous login and logout functions update user access.
+388	R	7	NEP-18 dispatch makes direct Dask calls unnecessary.
+389	E	1	Model property name handling is optimized.
+390	R	6	Ordinary ranges exclude prereleases so the new peer resolver rejects the beta version.
+391	G	3	Omit warnings when the template directory is missing.
+392	R	4	Default directories import repository definitions from the tools tree and can break builds for unsupported architectures.
+393	R	4	Packing elements in an array allows Fortran to return sets and lists through the wrapper.
+394	G	1	Close database connections at test environment teardown.
+395	G	1	Bulk lookup should work following either values selection method.
+396	E	1	Error reporting documentation changes.
+397	R	4	Retaining the leading byte order mark caused the metadata pattern to miss a script block on line one.
+398	G	1	Validate the directory option for starting an application.
+399	E	1	The image proxy is disabled again.
+400	R	3	Deserialization requires visiting only the immediate children.
+401	E	1	File storage gains an overwrite option.
+402	E	1	Filtered relations crash on conditional expressions.
+403	E	1	Build scans gain a test version value.
+404	E	1	Unit test CI adopts mkosi box.
+405	G	4	On exit close both the database cursor and connection.
+406	E	1	The extension initializes fields in the constructor.
+407	R	3	Several trees can occupy one position even though only one matches the source.
+408	R	3	The admin refactor is described as breaking compatibility.
+409	G	1	Fall back to comparing hashes after file timestamps and sizes.

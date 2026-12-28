@@ -1,0 +1,14 @@
+247	Q	1	The crash when module metadata is absent limits reliance on that metadata.
+248	L	3	Allowing new member names does not revisit the accuracy of read tracking.
+249	L	3	It addresses more validation conditions without stating that repeated results may differ.
+250	L	3	An unused variable is removed without mentioning the old order or how to retain it.
+251	L	1	The instructions change without specifying the reason for a shared version.
+252	L	5	Empty hints are the concern with no statement about message order.
+253	S	1	The fix prevents a lowercased model reference from triggering another migration.
+254	L	4	Copying the expression is at issue rather than handling alias collisions.
+255	Q	8	The restriction is narrowed to distinct queries naming fields because plain distinct is unambiguous.
+256	L	1	Removing unreachable code gives no information on error paths.
+257	L	10	The stated requirement concerns explicit grouping and does not specify how implicit grouping works.
+258	L	1	Recursive replacement checks do not explicitly describe repeated squashing.
+259	L	1	Restoring a stable hash does not state the rule for field equality.
+260	L	1	The service returns but whether it backfilled historical data is unstated.

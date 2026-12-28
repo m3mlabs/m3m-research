@@ -1,0 +1,15 @@
+64	L	3	A new call use case does not revisit the earlier omission in testing lambdas.
+65	S	1	A remaining deprecated lookup is replaced by the same explicit selector policy.
+66	L	3	It names a prefetch regression and a deprecation without identifying the missing argument.
+67	L	4	Equality rules were expensive but the specific role of constructor arguments is unstated.
+68	L	1	Decimal precision and integer notation are different requirements.
+69	L	1	A test correction for multiple queries does not state when to cache a positive result.
+70	L	3	The documentation correction concerns command representations only.
+71	L	1	Testing functions in squashed migrations does not specify any alert.
+72	S	5	The introduced exception exposes a data loss risk and motivates avoiding the distinct operation.
+73	S	1	A stale claim that sender information was unavailable is removed.
+74	L	3	An obsolete helper can be dropped without addressing time deltas.
+75	L	1	The aggregate crash does not address simplification or window reuse.
+76	L	3	It identifies a side effect of the short path check without restating the comparison failure.
+77	L	3	A redundant validation path does not describe database support for a single value.
+78	L	4	The message promises a clearer reason without saying what it is.

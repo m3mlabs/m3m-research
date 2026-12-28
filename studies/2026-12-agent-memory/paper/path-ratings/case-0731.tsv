@@ -1,0 +1,16 @@
+731	preserve	code	G28 R1 B485 L46	Rejected assumptions should let other explicit inputs run. Treating every rejection as a skip that terminates the loop would lose that distinction.
+732	unrelated	-	G53 R1 L11	Predicate complementation gives no order for a division operation.
+733	unrelated	-	G43 R1 L60	Eligibility for a lazy modifier does not constrain applying types to a block.
+734	unrelated	-	G25 R1 L10	Duplicate archive entry handling gives no rule about registering a task without the plugin.
+735	preserve	code	G9 R30 B247 L8	Guarding optional claims works without deriving every name from its ARN, which would discard explicit object authorizer names.
+736	unrelated	-	G69 R1 L9	Read and write annotations for schemas do not determine priority of a custom decoder.
+737	preserve	code	G50 G232 R1 B994 L9	Forcing all grouped map outputs to arrays would break Dataset quantiles. The positional call supports both output classes.
+738	unrelated	-	G11 R1 L8	A nonimplicit list on a secondary constructor does not constrain empty infix arguments.
+739	unrelated	-	G54 R1 L7	Selectively muting an incomplete line warning does not determine treatment of cache read or option deprecation warnings.
+740	unrelated	-	G104 R1 L8	Import wrapping preferences say nothing about a terminator on a class index signature.
+741	preserve	code	G34 R1 B1046 L15	Exclusion must check the public target name before reading data. Comparing only the backing index name would retain an excluded ragged column.
+742	unrelated	-	G52 R1 L22	Valid export paths do not determine when a new line can introduce a bracketed supertype argument.
+743	pointer	-	G143 R1 L48	Index construction can produce the example but does not say when new names conflict with existing levels.
+744	preserve	code	G14 R1 B526 L163	Passing only a type to the new property loop would drop descriptions on real fields. Handing the generator the field preserves metadata.
+745	pointer	-	G10 R1 L24	The same type resolver supports both features, but resolving forward bounds does not determine the presence of TypedDict keys.
+746	preserve	code	G35 R1 B1806 B7857 L26	Using assignment precedence alone would prevent valid operators like coloneq from becoming identifiers. The syntactic subset is narrower.

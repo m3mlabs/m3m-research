@@ -1,0 +1,7 @@
+13	evidence	1	na	0	The responder attributes the breakage to the fix for 2951. A nearby comment already mentions that issue but does not tie it to this regression.
+14	choice	2	open	2	Reject a method decorated as both an invariant and a rule. It could instead remain legal while implementing stacked preconditions.
+15	evidence	2	na	0	A submitted test on the other PR separates 8.1.8 from 8.2.0. The proposed reorder is already in the issue. The thread also points to PR 2800.
+16	choice	1	yes	1	Select the primitive modulus as the canonical result for unification. The issue shows primitive division but only demands consistency. Comment 2 endorses normalization.
+17	choice	5	open	8	Require the left limit to be negative one as well as the correct positive right limit. The issue tests only the right. Comment 8 proposes directional series code.
+18	choice	3	open	0	Make positive actuator force expansile too. The visible code says contractile and the ticket asks explicitly only about the rate of length change.
+19	evidence	1	na	0	The characteristic polynomial alone reproduces the problem but the multiple=True form appears correct. The two existing code paths do not establish that result.

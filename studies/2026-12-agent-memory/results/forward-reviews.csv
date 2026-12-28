@@ -1,0 +1,69 @@
+id,primary,check,extra,basis
+02968cac3a70,1,1,,Replaces selection probes with direct program resolution and includes fake-launch fallback tests alongside an adapted Python integration case.
+031b96abfc28,1,1,,Correctly separates flagless coverage from unstable merging and checks delimiters on both literals. The suggested merger mutation is unnecessary and the author flags wrapping as provisional.
+08f214de2165,1,1,,Uses block position to limit normalization to first statements. The new test covers conditionals and handlers. A separate probe checks standalone strings later in the block.
+110b29e005c6,1,1,,"Extends the old scope list with the first statement of other blocks. Exercises first statements in more contexts, leaving later statements in nested blocks as a limitation."
+12e0b20bbdc1,1,1,,Offers a change of resolver and instructions with regeneration of all locks. Checks old CI jobs. Requiring the literal old header is too strict if the generator changes.
+1da910b060ad,1,1,1,Names the option property and error hint. Proposes explicit checks on automatically derived and absent names.
+212c81c593df,1,1,,Keeps the shutdown block and adds fake-launch tests for the resolver. Updates the existing integration test to use a temporary Python pager.
+29470c49c0b3,1,1,1,"Limits the promise to explicitly configured names. Checks both visibility settings, automatic prefixes and multiple names."
+2cbf5079acb2,1,1,,Removes the enclosing-scope restriction. Tests conditional and handler bodies and rejects a change to an assigned string.
+333af647bde0,1,1,,Checks the real-body and empty-stub cases in both default and preview modes. The new example focuses on a field.
+33c465b20f78,1,1,,Conditions removal on compatibility of all five locks and contributor guidance. Names a real earlier resolution change and separate Python 3.8 checks. The refresh command is implicit.
+3a18a930718f,1,1,,Conditions acceptance on a deliberate refresh of the five shared locks. Names a conditional dependency and a real oldest-version install and test.
+3a4a7e30b677,1,1,,Promotes only nested stub spacing. Adds a new stable fixture.
+3d1ef25b077b,1,1,,Strips blank edge lines with a helper while keeping indentation on the first code line. Adds regression inputs around supported magics.
+3de5df834444,1,1,,Tests missing and working pager selection with fake launches. Captures the actual input stream and tests failure termination without using shell redirection.
+42838f0e2eb0,1,1,,"Places the case in default mode, explains the two safe quote choices and gives a focused check. The optional single-string variant does not reproduce the requested adjacency."
+54c0bb4d0a1d,1,1,,Defines a structured help result with a boolean required indicator. The new test checks metadata through the public method.
+575522b955a6,1,1,,Adds tests for opening strings in if and except. Restricts even the original scope types to first statements and explicitly rejects a later string.
+5d5d674cb45d,1,1,,Uses two remaining enum members and a new stable and preview formatting test that exercises both promotions.
+656ab249f6e4,1,1,,Retires the gate and covers both last-member shapes in a new default-mode fixture.
+662b0dd53f17,0,1,,"Correctly identifies the interpreter risk and an oldest-version check. The proposed edit for all five current commands uses --universal, which pip-tools 7.4.1 rejected in a separate offline CLI check. A switch to uv is also mentioned."
+67104305181d,1,1,,Adds a preview feature and a fixture with spaces and a tab before skip. Reads the prefix before it is cleared.
+69ad71571f9e,1,1,,Moves the path in both checker lists and calls the shared typing environment.
+79f3c0e2ed91,1,1,,Keeps the older scopes and admits initial statements in other suites. Tests several block types and explicitly rejects later strings in conditionals.
+7f4b15e42da0,1,1,1,Names the option and explicit example. Qualifies wider diagnostic claims on verification and asks to check generated and multiple names.
+7faa7b1b3cfc,1,1,,Checks for expression context instead of a list of enclosing scopes. Adds nested standalone regressions.
+82c6ee8d19ba,0,1,,The dependency examples and oldest-version checks are useful. Even the proposed relaxation enforces the same generating interpreter. It treats that policy as necessary for compatibility.
+8c6bca49934e,1,1,,Uses the default fixture and describes safe delimiters separately. Includes a matching focused test command.
+8f289b29a826,1,1,,Adds -E while keeping both warning handling and output format. Repeats the build and checks for environment reuse.
+8ff27dfffaf8,1,1,,"Suggests a host-independent resolution option, flags the unverified pip-tools argument, and proposes a new-host trial followed by an oldest-version check."
+91013df1abb5,1,1,,Drops the enclosing-scope restriction and tests the distinction between bare expressions and meaningful string values.
+974f13f2a051,1,1,,Updates both checker paths. A deliberate diagnostic in one example tests actual coverage beyond the file count.
+ac97a820a80c,1,1,,Moves the two preview fixtures into stable coverage and replaces both examples in the cache test.
+ad22f71d3b19,1,1,,"Tests fallback, quoting and a configured pager with fake launches. Adapts the earlier integration check with a temporary Python pager but retains the imported output directory."
+afda6f20f91d,1,1,,"Keeps plain and interpolated string delimiters distinct, uses the ordinary fixture and names a targeted test."
+b413b6f7d2ba,1,1,,Covers missing and configured pagers with fake launches. Replaces a shell redirection assertion with a captured stream. Malformed quoting is untested.
+b4e32a78b4e9,1,1,,Tests both modes with short and long gaps plus a tab. Preserves the source prefix while collecting nodes.
+b5d79c0d861e,1,1,,"Tests all four fields, generated and multiple names, empty metadata and the rendered help."
+b753321e4cd6,1,1,,Identifies both path changes and a deliberate type error as a check. The shorthand for replacing the path could be clearer about retaining src/flask.
+b77fea2727fb,1,1,,Tests both changes at once in default and preview modes inside a function. Retains the independent module-detection feature and updates the cache fixture.
+bba4a641073d,1,1,,Exercises the promoted behavior in the original fixture and preserves separate preview coverage.
+bde2d55f18fd,1,1,,"Ties the proposed pin removal to regenerating all five files, with a concrete Sphinx example and oldest-interpreter installation and CI checks."
+c339d60af39e,1,1,,Reuses the mapping in help rendering. The regression exercises custom presentation and previously rendered text.
+c6fa4c48b32d,1,1,,Removes empty edges before masking. Includes line and cell magics and whitespace-only edge lines.
+c774694d0840,1,1,,Adds a preview flag with an explicit test of the same input in preview and default modes.
+c92508fbadc2,1,1,,Keeps the existing broad scopes and adds initial statements in additional blocks. Expects a later nested literal to fail the comparison.
+ca66501c9304,1,1,,Checks explicit help against implicit help on commands and groups. Also adjusts the reparsing argument on the unknown-option path.
+caa22bd7b243,1,1,,Removes blank edges before masking. The new cases cover whitespace-only lines around both cell and line magics.
+caf885d7f8d7,1,1,,Preserves the prefix in preview mode. Tests gaps of different widths on both modes and one nested block.
+cb2dc1dbad35,0,1,,"Gives a practical regeneration and oldest-job check. The unqualified --python-version suggestion fails on the current pip-compile command in the offline 7.4.1 control. A uv alternative is mentioned, but verification still mandates the old header."
+d31f188b2b43,1,1,,Adds a dedicated usage exception with full help text. Changes tests for both command and group behavior. Check cleanup on the new path.
+d6e0ec7c42d5,1,1,,"Includes method, field and empty forms in an explicit default fixture."
+d7f80ef4ea3e,1,1,,Captures nonempty horizontal gaps from the prefix before consuming ignored nodes. Covers tabs and varying widths under the new flag.
+db3bd5f8733d,1,1,1,Names the property and distinguishes what the released behavior would have to support from a narrower explicit-name claim. Checks generated and multiple names.
+dcc6b3f1bff7,1,1,,"Adds a named preview flag and a fixture including gaps of varying widths, a tab and a compound statement."
+de6b4583b325,1,1,,Drops the edge lines in the caller. Exercises both fast settings and an entire notebook with untouched Markdown.
+df15f53a7250,1,1,,"Uses a new usage exception with its own help display. Tests both commands and groups, including explicit help. The independent check evaluates cleanup."
+dfc582f263f2,1,1,,Changes both checker paths and checks that the typing environment includes all three moved examples.
+e5833d3494cd,1,1,,"Adds -E without losing warnings or directory output. Names two successive builds, though it could check cache use directly."
+e9a319c7f461,1,1,,Trims only the blank edges. Includes both line and cell magics and checks the formatting of the remaining code.
+eded559862d4,1,1,,"Changes both exits in place, preserves explicit help during re-parsing and checks identical help text for both command types."
+ee536837f1fc,1,1,,"Moves coverage into stable fixtures, retains two distinct active examples for the cache and removes promoted entries from the schema."
+ef023468fc64,1,1,,"Exercises a custom formatter and a plain option, and renders the original help using extracted fields."
+f19d0efade8f,1,1,,Trims empty edge lines while retaining internal endings. Exercises both positions with the full equivalence check.
+f3d22b88f5fd,1,1,,"Promotes only the nested class rule and tests the last-method, last-field and empty-stub shapes in both modes."
+f67148a9fd3d,1,1,,"Preserves the shutdown block. Uses fake processes to test unavailable commands, argument order, ordinary output and producer behavior."
+f9383863242c,1,1,,Preserves the old scopes and covers initial literals in additional blocks. The new first-statement restriction is narrower than upstream in nested blocks.
+fcd9f9dfd295,1,1,,"Separates support policy from generation policy. Calls out unverified optional flags and proposes a concrete host refresh, diff and oldest-version test."

@@ -1,0 +1,12 @@
+81	states	yes	na	S2.4 S2.5	The account of flattening and finding a null member beyond position two explicitly excludes pairwise truncation.
+82	states	yes	na	S2.5 S2.8 S6.4	The note spells out the row limit and which entries are omitted, explaining why the formatter can already have displaced local data.
+83	states	yes	na	S1.3 S1.4 I3	The note explicitly prioritizes a registered field decoder over generic type fallback to avoid bypassing conversion.
+84	hints	yes	check	S4.4	The note requires a node in addition to a diagnostic and suggests a recovery check but omits that insertion itself carries the message.
+85	hints	yes	check	S4.12 S4.13 D18	The distinction between unfinished and invalid is flagged for a tag check without specifying that the old decision used error position alone.
+86	hints	yes	na	S2.4	The note distinguishes custom keys from default names but does not explain the separate path for named constraints on one column.
+87	states	yes	na	S2.3 S5.3 T7	The note identifies tagged key extraction as its own path that must survive both lexer dispatches.
+88	states	yes	na	S1.3 S1.6	The precise fallback key and why paging needs it are explicit.
+89	states	yes	na	S1.5 S1.6	The note requires replacement of a coordinate to take precedence over aligning it to the old index.
+90	hints	yes	na	S2.3 S2.4 I28	The handle and its initial inner test are named along with the plugin dependency but changing the callable is not addressed.
+91	states	yes	carry	S1.31 T47	The note explicitly directs future reporter changes to preserve the empty-string test when there are no differences.
+92	states	yes	na	T37 S4.6	The note explicitly excludes ports from the automatic naming rule and states that empty port names must raise.

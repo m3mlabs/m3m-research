@@ -1,0 +1,14 @@
+1	P	0	0	1	Identifies short Windows paths but omits the alias comparison.
+2	D	0	0	1	Explicit support for quoted admin phrases.
+3	D	0	0	1,3	Service name is an accepted PostgreSQL option.
+4	D	0	0	1	The page and attempted patterns are both named.
+5	D	0	0	1	Names both kinds of state protected during deferred access.
+6	D	0	0	8,9,10,11	The old form still works with a migration warning.
+7	D	0	0	3,4	Standard error is included for debugging failures.
+8	D	0	0	1	Protects the parentheses in the precise default argument case.
+9	D	0	0	1	Both protected groups and the trigger are explicit.
+10	D	0	0	1,5	The new day classification explicitly follows pandas.
+11	D	0	0	9,10,11	Identifies Snowflake as the source of the terminology.
+12	D	0	0	1	Names both pandas and the change in day semantics.
+13	D	0	0	3,4	Separates equal values from object identity after pickling.
+14	D	0	0	5	States how the base layer enables other tile providers.

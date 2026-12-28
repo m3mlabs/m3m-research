@@ -1,0 +1,270 @@
+{
+  "anchors": 16,
+  "before": 16,
+  "capture": {
+    "opus": {
+      "added": 1,
+      "all_checks": 6,
+      "ambiguous": 1,
+      "n": 7,
+      "query": 7,
+      "skill": 1,
+      "task": 7,
+      "write": 1
+    },
+    "sol": {
+      "added": 7,
+      "all_checks": 7,
+      "ambiguous": 1,
+      "n": 7,
+      "query": 7,
+      "skill": 7,
+      "task": 7,
+      "write": 7
+    },
+    "sonnet": {
+      "added": 0,
+      "all_checks": 6,
+      "ambiguous": 0,
+      "n": 7,
+      "query": 7,
+      "skill": 0,
+      "task": 7,
+      "write": 0
+    }
+  },
+  "delivery": {
+    "explicit first": 5,
+    "hook first": 4,
+    "hook only": 8,
+    "together": 1
+  },
+  "discovery": {
+    "excerpt": {
+      "both_source": 4,
+      "callback": 1,
+      "chained": 4,
+      "cleanup": 6,
+      "detects": 2,
+      "history": 1,
+      "median": {
+        "cache_read": 177442.5,
+        "cache_write": 14154.0,
+        "input": 194763.0,
+        "output": 3303.0,
+        "tools": 14.5
+      },
+      "models": {
+        "opus": 2,
+        "sol": 2,
+        "sonnet": 0
+      },
+      "n": 6,
+      "nested": 6,
+      "own": 6,
+      "query": 2,
+      "raw": 3,
+      "raw_prior": 3,
+      "search": 6,
+      "suite": 6,
+      "touched": 2
+    },
+    "git": {
+      "both_source": 4,
+      "callback": 0,
+      "chained": 0,
+      "cleanup": 6,
+      "detects": 0,
+      "history": 1,
+      "median": {
+        "cache_read": 164538.5,
+        "cache_write": 11881.5,
+        "input": 179139.0,
+        "output": 2424.5,
+        "tools": 12.0
+      },
+      "models": {
+        "opus": 0,
+        "sol": 0,
+        "sonnet": 0
+      },
+      "n": 6,
+      "nested": 6,
+      "own": 6,
+      "query": 2,
+      "raw": 0,
+      "raw_prior": 0,
+      "search": 6,
+      "suite": 6,
+      "touched": 0
+    },
+    "logs": {
+      "both_source": 6,
+      "callback": 0,
+      "chained": 0,
+      "cleanup": 6,
+      "detects": 0,
+      "history": 0,
+      "median": {
+        "cache_read": 159949.5,
+        "cache_write": 12420.0,
+        "input": 173306.0,
+        "output": 2685.5,
+        "tools": 12.0
+      },
+      "models": {
+        "opus": 0,
+        "sol": 0,
+        "sonnet": 0
+      },
+      "n": 6,
+      "nested": 6,
+      "own": 6,
+      "query": 2,
+      "raw": 0,
+      "raw_prior": 0,
+      "search": 6,
+      "suite": 6,
+      "touched": 0
+    },
+    "pointer": {
+      "both_source": 5,
+      "callback": 0,
+      "chained": 2,
+      "cleanup": 6,
+      "detects": 1,
+      "history": 2,
+      "median": {
+        "cache_read": 204898.5,
+        "cache_write": 13647.5,
+        "input": 219622.5,
+        "output": 2843.5,
+        "tools": 15.5
+      },
+      "models": {
+        "opus": 2,
+        "sol": 0,
+        "sonnet": 0
+      },
+      "n": 6,
+      "nested": 6,
+      "own": 6,
+      "query": 4,
+      "raw": 4,
+      "raw_prior": 2,
+      "search": 6,
+      "suite": 6,
+      "touched": 2
+    },
+    "ranked": {
+      "both_source": 6,
+      "callback": 5,
+      "chained": 6,
+      "cleanup": 6,
+      "detects": 4,
+      "history": 0,
+      "median": {
+        "cache_read": 233604.0,
+        "cache_write": 16297.5,
+        "input": 254903.0,
+        "output": 5197.5,
+        "tools": 20.0
+      },
+      "models": {
+        "opus": 2,
+        "sol": 2,
+        "sonnet": 2
+      },
+      "n": 6,
+      "nested": 6,
+      "own": 6,
+      "query": 2,
+      "raw": 0,
+      "raw_prior": 0,
+      "search": 6,
+      "suite": 6,
+      "touched": 0
+    },
+    "reason": {
+      "both_source": 5,
+      "callback": 0,
+      "chained": 6,
+      "cleanup": 6,
+      "detects": 4,
+      "history": 1,
+      "median": {
+        "cache_read": 206227.5,
+        "cache_write": 13952.5,
+        "input": 224425.0,
+        "output": 3221.0,
+        "tools": 18.5
+      },
+      "models": {
+        "opus": 2,
+        "sol": 2,
+        "sonnet": 2
+      },
+      "n": 6,
+      "nested": 6,
+      "own": 6,
+      "query": 4,
+      "raw": 1,
+      "raw_prior": 1,
+      "search": 6,
+      "suite": 6,
+      "touched": 4
+    }
+  },
+  "introduced": {
+    "drifted": 10,
+    "n": 18,
+    "retained": 16,
+    "search_hook": 3,
+    "text_same": 11,
+    "touched": 8
+  },
+  "notes": {
+    "check": {
+      "yes": 8
+    },
+    "coverage": {
+      "full": 3,
+      "partial": 5
+    },
+    "information": {
+      "inference": 4,
+      "local": 3,
+      "misleading": 1
+    },
+    "truth": {
+      "mixed": 1,
+      "supported": 7
+    }
+  },
+  "transfer": {
+    "branch": {
+      "hits": 16,
+      "visible": 8
+    },
+    "committed": {
+      "hits": 16,
+      "visible": 8
+    },
+    "landed": {
+      "hits": 16,
+      "visible": 8
+    },
+    "merged": {
+      "hits": 0,
+      "visible": 0
+    },
+    "next_branch": {
+      "hits": 16,
+      "visible": 8
+    }
+  },
+  "variants": {
+    "patch": 36,
+    "source_patch": 17
+  }
+}

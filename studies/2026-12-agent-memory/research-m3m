@@ -1,0 +1,10 @@
+#!/bin/sh
+# The study designer's notes. Each model episode has a separate disposable store.
+set -eu
+cd "$(dirname "$0")"
+git_dir=$(git rev-parse --absolute-git-dir)
+scratch="$git_dir/m3m-research"
+mkdir -p "$scratch/home" "$scratch/data" "$scratch/tmp"
+exec env -i PATH=/usr/bin:/bin:/opt/homebrew/bin \
+    HOME="$scratch/home" XDG_DATA_HOME="$scratch/data" TMPDIR="$scratch/tmp" \
+    M3M_STORE="$scratch/store" M3M_UPDATE=off "$PWD/m3m" "$@"

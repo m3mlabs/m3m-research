@@ -1,0 +1,82 @@
+{
+  "all": {
+    "changed": 0,
+    "changed_job": 0,
+    "lost_new": 0,
+    "n": 480,
+    "primary": 2461,
+    "resolved": 375,
+    "resolved_strict": 375,
+    "strict": 2461
+  },
+  "by_arm": {
+    "archive": {
+      "changed": 0,
+      "changed_job": 0,
+      "lost_new": 0,
+      "n": 192,
+      "primary": 808,
+      "resolved": 128,
+      "resolved_strict": 128,
+      "strict": 808
+    },
+    "current": {
+      "changed": 0,
+      "changed_job": 0,
+      "lost_new": 0,
+      "n": 192,
+      "primary": 1126,
+      "resolved": 183,
+      "resolved_strict": 183,
+      "strict": 1126
+    },
+    "old": {
+      "changed": 0,
+      "changed_job": 0,
+      "lost_new": 0,
+      "n": 96,
+      "primary": 527,
+      "resolved": 64,
+      "resolved_strict": 64,
+      "strict": 527
+    }
+  },
+  "contrasts": {
+    "A1": {
+      "primary": 0,
+      "strict": 0
+    },
+    "A2": {
+      "primary": 0.859375,
+      "strict": 0.859375
+    },
+    "B": {
+      "primary": 0.09722222222222224,
+      "strict": 0.09722222222222224
+    },
+    "full_current_archive": {
+      "primary": 0,
+      "strict": 0
+    },
+    "full_current_old": {
+      "primary": 0,
+      "strict": 0
+    },
+    "full_old_archive": {
+      "primary": 0,
+      "strict": 0
+    },
+    "gap_current_archive": {
+      "primary": 0.7916666666666666,
+      "strict": 0.7916666666666666
+    },
+    "gap_current_old": {
+      "primary": 0.2916666666666667,
+      "strict": 0.2916666666666667
+    },
+    "gap_old_archive": {
+      "primary": 0.5,
+      "strict": 0.5
+    }
+  }
+}

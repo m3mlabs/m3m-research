@@ -1,0 +1,18 @@
+127	pointer	-	G62 L9 R1	The type resolution machinery is shared but comparing generic arguments supplies no date range rule.
+128	pointer	-	G73 L19 R1	The HTTP event structure is shared, while omission of request parameters does not determine permission scope for imported APIs.
+129	unrelated	-	G9 L19 R1	Array dtype construction does not constrain negative indices for slices.
+130	unrelated	-	G25 L70 R1	A role import in a stream template does not define treatment of literal reference keys by a serializer.
+131	preserve	code	G11 G12 G38 B903 B904 L12 L23 R1	Error-tolerant parsing can embed malformed children. Asserting the normal literal shape unconditionally repeats the internal crash.
+132	pointer	-	G58 L9 R1	Parse error reporting is common but construction of the exception says nothing about trailing comment classification.
+133	unrelated	-	G9 L114 R1	How to name an unexpected comma is independent of hashing a green node.
+134	unrelated	-	G253 L29 R1	Union documentation handling does not determine which methods a language enum inherits.
+135	unrelated	-	G84 L40 R1	DynamoDB pagination and deregistered load balancer targets belong to different services.
+136	preserve	code	G93 G95 G97 R11 B174 B176 L25 L27	The visitor produces a scalar for one grouping field and an array for several. An array-only reduction leaves the relationship prefix in the single-field result.
+137	unrelated	-	G8 L25 R1	Generating completion options and wrapping help summaries use separate mechanisms.
+138	unrelated	-	G25 L44 R1	Handling an unexpected integer at the beginning of input gives no oneof option rule.
+139	unrelated	-	G124 L9 R1	Whether CI emulation is active does not determine how to report plugin resolution.
+140	unrelated	-	G16 L10 R1	Lock storage allocation and iteration over a constant list are independent.
+141	pointer	-	G265 L21 R1	A closure's return type illustrates callable inference without deciding how to identify invokable class instances.
+142	unrelated	-	G24 L24 R1	Version inheritance does not determine whether default values survive a parse error.
+143	pointer	-	G72 L9 R1	Distinguishing help modes identifies the long-mode flag, but gives no special layout rule for subcommand summaries.
+144	unrelated	-	G10 L56 R1	Recognizing an absolute name does not determine the byte offset of Unicode text.

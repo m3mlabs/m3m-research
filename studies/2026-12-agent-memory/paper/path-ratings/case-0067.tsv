@@ -1,0 +1,12 @@
+67	unrelated	-	E1 G11 R1 L20	Handling a missing interpreter does not affect how channels are passed to conda.
+68	pointer	-	E1 G52 R5 L17 L20	Both traverse parents, but the later lookup walks live containers without establishing that a proxy can occur on this path.
+69	unrelated	-	E1 G27 R1 L22	A JSX closing slash and trimming an internal comment line use distinct whitespace rules.
+70	pointer	-	E1 G106 R1 L164 L172	Both concern OpenAPI schema components, but the processor object option does not determine which request content types to emit.
+71	pointer	-	E1 G10 R1 L8	Both check expression shape in lowering, but malformed do syntax does not specify identifier remapping for operators.
+72	pointer	-	E1 G241 R1 L188	The value type supports zero width, with no earlier contract for displaying such a value with digit separators.
+73	pointer	-	E1 G9 R1 L16	Bracket parsing recurs, but block terms taking type parameters do not decide newline behavior in a parent type.
+74	pointer	-	E1 G10 R1 L27	Position annotation is shared, but the type transformation gives no boundary rule for a parenthesized postfix operand.
+75	unrelated	-	E1 G410 R1 L72	Operator placement in conditional types leaves multiline string indentation unspecified.
+76	pointer	-	E1 G53 R1 L9	Both use concatenation and merging, but conflicting attributes do not determine whether an indexed dimension participates.
+77	preserve	request	E1 G11 R3 R5 L102 L276	Treat an underscore as grouping with no numeric weight. Passing grouped digits unchanged to an ordinary binary parser can reject valid input.
+78	preserve	code	E1 G24 G25 R1 B447 L218 L223	Start decoding from the defaults. Creating the formatter from zero values would reset options omitted from a partial configuration.

@@ -1,0 +1,15 @@
+395	K11	The old recompilation technique is the precedent for restoring behavior lost in a later rewrite.
+396	X10	The quoted fix belongs to the release action.
+397	X00	The writer acquisition entry refers to filelock.
+398	X00	The changelog entry is from build.
+399	X00	The options change belongs to filelock.
+400	X00	The release preparation belongs to packaging.
+401	X00	The test suite packaging change is in filelock.
+402	X00	The automated update belongs to python-discovery.
+403	P00	The post-merge review title gives no specifics.
+404	F11	The earlier coverage workflow inadvertently lost a timeout.
+405	B00	The lock change is explicitly rolled back.
+406	K01	The scheduling change explicitly preserves deferred registration.
+407	K11	A previous correction is used to repair a later regression in chart linting.
+408	F11	The check against links had left cases uncovered.
+409	X00	The assignment behavior is in go-shellwords.

@@ -1,0 +1,25 @@
+140	E	1	The documentation examples are reformatted.
+141	E	1	An introspection method is removed.
+142	G	1	Documentation links should use HTTPS where available.
+143	R	10	Analysis of an external call conservatively assumes it can touch any storage variable.
+144	R	12	Type expressions need distinct treatment because some support calls or attribute access.
+145	R	3	The default regular expression engine mishandles a Unicode symbol supported by the replacement.
+146	R	3	Python 3.10 deprecated the two networking modules being replaced.
+147	G	15	A next-line suppression should still work after a wider disabling directive.
+148	R	5	Context can help report a line number for an internal error.
+149	E	1	The project tries a new ARM runner.
+150	R	3	A missing chunk size after prefetch now raises a value error under the deprecation schedule.
+151	R	8	Anchoring the exclusion pattern at the root prevents unintended matches in subdirectories.
+152	R	3	Environment reads in these configuration files fail in releases and would teach a deployment mistake.
+153	R	3	Waiting on a condition reduces CPU use while polling an empty queue.
+154	E	1	Assertions are added for a primary key type migration.
+155	R	9	The data type needs to be explicit because Windows appears to default to a different integer width.
+156	G	1	Three specified commands should resolve the state store.
+157	R	3	Larger icons and grayscale for unselected ones are intended to improve accessibility.
+158	G	5	A function should receive annotations when called or at block end if never called.
+159	R	3	Describing the failure before its hint improves readability.
+160	G	1	A read-only admin request should not open a transaction.
+161	R	3	Moving slicing to compilation lets the existence check run during expression resolution.
+162	G	1	A migration to a non-null field should work without changing the default.
+163	R	1	The removal of cached static storage follows the announced deprecation schedule.
+164	E	1	The style sheet now uses system fonts.

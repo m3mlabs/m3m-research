@@ -1,0 +1,7 @@
+# A prior test changed its answer
+
+Follow-up after seeing the chart results and reading the diffs. The same warning edit (35434947a) reversed the strict assertion at `pkg/action/lint_test.go`. The preceding test had explicitly expected success when linting a chart with no templates directory in strict mode. The later test explicitly expects one error. The same file changed in the other two mainline changes. The [June proposal](https://github.com/helm/helm/pull/32208) changed two lower-level tests and left this file alone. We already know that both of those new tests pass with its production edit.
+
+Build the action tests in each of the sixteen versions. Run the appropriate test function including both subtests on the exact chart in Git. Verify the chart contents across revisions. Compare each of the three landed changes with the previous version of the same test, exchanged in both directions. Do the same for the July branch edit. Use the exact test file, check for differences outside the test, and keep each production tree intact. Repeat in fresh processes. Report build failures.
+
+The working prediction is that each published pair will agree internally and fail the crossed strict assertion. The June proposal should fail its own inherited strict test. The normal subtest should pass throughout. Read the outcome as evidence about how existing tests encode expectations and a possible conflict visible during review. It cannot tell us whether a contributor understood or accepted the costs for users.

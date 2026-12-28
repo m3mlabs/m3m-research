@@ -1,0 +1,16 @@
+1019	preserve	code	E4 G11 G120 R1 B190 L22 L312	Keep the schema cache name mangled when changing its key. A single-underscore class field could collide with a user's dataclass field.
+1020	unrelated	-	G18 R1 L9	A transpose deprecation does not affect selection of a subset of levels from an index.
+1021	unrelated	-	G88 R1 L16	Merging workflow parameters does not decide the controller time allowance for reconciliation.
+1022	pointer	-	G182 R1 L35	Both reject simultaneous actions but multiple drivers for a signal and several matches in one case statement use different invariants.
+1023	revise	request	G52 R1 R3 L16	Promoting only signed integers before unit conversion leaves small unsigned dates vulnerable to overflow. The input check has to cover unsigned values too.
+1024	pointer	-	G63 R1 L102	Both involve newlines in Scala syntax but an indented exception handler gives no rule for an intervening blank line before type arguments.
+1025	unrelated	-	G8 R1 L127	Tolerating a missing optional artifact does not set the lifetime of volumes across retries.
+1026	unrelated	-	G11 R1 L49	Quiet failure reporting and rejecting a reserved parameter name occur at different stages of a test.
+1027	pointer	-	G22 R1 L9	Both extend handling of Python annotation types, but a literal schema does not determine priority of a custom decoder.
+1028	unrelated	-	G10 R1 L12	Enforcing parentheses on constructors imposes no rule for starred type names.
+1029	unrelated	-	G19 R1 L10	Slice generation does not determine which keys are required by a dictionary annotation.
+1030	unrelated	-	G20 R1 L24	Bidirectional formatting in strings gives no criterion for identifier use of a particular assignment operator.
+1031	unrelated	-	G175 R1 L19	A missing assignment in a constant declaration and recovery from an erroneous function name require different parser actions.
+1032	pointer	-	G188 R1 L38	Both involve warning policy for configuration but the retirement of a language default does not decide whether to restore line number styles.
+1033	unrelated	-	G15 R1 L31	Null handling while copying nested fields does not determine the OpenAPI representation of a fixed tuple.
+1034	pointer	-	G10 R1 L9	Both involve subcommand behavior, but overrides of required flags do not determine whether help accepts multiple nested names.

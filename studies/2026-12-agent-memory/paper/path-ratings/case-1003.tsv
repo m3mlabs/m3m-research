@@ -1,0 +1,16 @@
+1003	pointer	-	G42 R1 L21	Both restrict what arguments syntax can take, but a supertype constraint does not decide whether a block may receive type parameters.
+1004	preserve	code	G23 R1 B519 L41 L57	Dispatch on the exception itself. Inferring a skip from a required first report fragment can crash in quiet mode where no fragment exists.
+1005	unrelated	-	G20 R1 L26	Gateway trace settings and a Kinesis stream consumer involve different event sources.
+1006	preserve	code	G479 G480 R1 B3996 L9 L51	Handle newlines within the selected quoting branch or a raw multiline shortcut would ignore the configured delimiter and escaping policy.
+1007	unrelated	-	G42 R1 L8	Constructor arguments during inheritance do not set arity for an infix operator.
+1008	preserve	request	G8 G9 R1 R13 R14 L16	Do not assume union alternatives are classes. Reusing an unguarded subclass check in filtering fails on parameterized annotations.
+1009	unrelated	-	G29 R1 L10	The context permitting a secondary constructor does not decide recognition of a named type inside a tuple.
+1010	unrelated	-	G185 R1 L9	Preserving a conditional operator position and rendering string contents across multiple lines have independent controls.
+1011	unrelated	-	G8 R1 L8	Accepted iterable arguments to drop do not constrain mutation of a weighted array.
+1012	pointer	-	G8 R1 L26	A nested expansion is relevant, but extending a deep reference with a property is not required for conversion of a scalar parameter.
+1013	unrelated	-	G11 R1 L86	Allowing a type argument on a block does not constrain which function definitions accept erased modifiers.
+1014	unrelated	-	G8 R1 L151	Blank line handling for comments near a case label does not determine consistency of quotes across object keys.
+1015	revise	request	G347 R1 R18 R19 L9	A default list for an absent key still leaves an explicit null from the argument wrapper. The tag update must skip that value.
+1016	pointer	-	G158 R1 L214	The boundary between tokens and lowering is shared, but deferring a command expansion gives no rule for which operators retain their token kind.
+1017	pointer	-	G115 R1 L39	Both manipulate an argument cursor, but advancing past positionals does not decide how to store invalid text when suggesting a correction.
+1018	pointer	-	G12 R1 L115	Type parameters occur in both, but recognition of a starred name does not decide when a newline can precede a type list.

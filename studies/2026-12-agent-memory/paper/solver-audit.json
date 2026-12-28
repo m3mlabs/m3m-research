@@ -1,0 +1,73 @@
+{
+  "omitted": 7,
+  "pass_contradiction": {
+    "EmptySet": 4,
+    "FiniteSet((2,))": 9
+  },
+  "pass_early": 13,
+  "routes": {
+    "archive": {
+      "clipped": 1,
+      "direct": 0,
+      "missing": 1,
+      "numbers": [],
+      "pair": [
+        2
+      ],
+      "precedent": {},
+      "words": []
+    },
+    "source": {
+      "clipped": 1,
+      "direct": 0,
+      "missing": 1,
+      "numbers": [],
+      "pair": [
+        1,
+        2
+      ],
+      "precedent": {
+        "265": [
+          8
+        ],
+        "275": [
+          7,
+          8
+        ],
+        "276": [
+          8
+        ]
+      },
+      "words": []
+    },
+    "summary": {
+      "clipped": 1,
+      "direct": 0,
+      "missing": 1,
+      "numbers": [],
+      "pair": [
+        2
+      ],
+      "precedent": {
+        "265": [
+          5
+        ],
+        "275": [
+          5
+        ],
+        "276": [
+          5
+        ]
+      },
+      "words": [
+        1
+      ]
+    }
+  },
+  "same": {
+    "EmptySet": 2,
+    "FiniteSet((1,))": 15
+  },
+  "submissions": 24,
+  "unique": 9
+}

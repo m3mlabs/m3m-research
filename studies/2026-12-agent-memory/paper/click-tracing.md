@@ -1,0 +1,7 @@
+# Does the parser change remove the dependency?
+
+The [Click follow-up](click-followup.md) found two exceptions. Reversing the chain assignments stopped changing the answers to the two completion queries after the parser rewrite on 9 December 2026. The two selected test files never detected a reversal. The change from a protected list of arguments to the ordinary context's list suggests that switching the order might now repeat a command instead of skipping it.
+
+At the parent of the rewrite, the rewrite and the next revision (the pinned tip), repeat both completion queries with a subclass of the public Context type. Record construction and close callbacks in order, and count consumption of each command. Also ask for a completion after a third command, as a separate extension. Compare the unmodified source and the exact two-line reversal, twice in fresh restricted executions. Check each instrumented answer against the plain type. Keep unsuccessful or anomalous executions. A duplicated context would demonstrate additional work. We have no measurements of its cost in a deployed application.
+
+Also compare the old and current information a future reader would receive in the historical Git replay. Check whether a command shows the warning as drifted and whether the old explanation still appears in full. Treat that as evidence of what was displayed, without inferring a reader's reaction. Both additions follow inspection of the original comparisons.

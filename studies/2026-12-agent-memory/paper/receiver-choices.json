@@ -1,0 +1,75 @@
+{
+  "indexed": {
+    "cells": {
+      "AA": 26,
+      "AC": 2,
+      "AF": 4,
+      "CA": 71,
+      "CC": 29,
+      "CF": 12,
+      "CW": 2,
+      "FA": 12,
+      "FC": 4,
+      "FF": 18,
+      "WA": 9,
+      "WF": 2,
+      "WW": 1
+    },
+    "passes": 232,
+    "responsive": 71,
+    "reversed": 2,
+    "same_code": 23,
+    "same_rule": 55
+  },
+  "joint": {
+    "both": 29,
+    "estimate": {
+      "alpha": 0.05,
+      "gained": 42,
+      "lost": 18,
+      "lower": 0.04723596755871544,
+      "mean": 0.125,
+      "n": 192,
+      "sign_flip": 0.002670436282807066,
+      "tied": 132,
+      "upper": 0.20276403244128455
+    },
+    "gain": 42,
+    "groups": {
+      "drop_max": 0.14285714285714285,
+      "drop_min": 0.10714285714285714,
+      "equal_weight": 0.125,
+      "grouped_tail": 0.015625,
+      "groups": 8,
+      "negative": 0,
+      "positive": 7,
+      "tied": 1
+    },
+    "loss": 18
+  },
+  "linked": {
+    "cells": {
+      "AA": 49,
+      "AC": 1,
+      "AF": 4,
+      "AW": 2,
+      "CA": 47,
+      "CC": 48,
+      "CF": 8,
+      "CW": 2,
+      "FA": 6,
+      "FC": 1,
+      "FF": 4,
+      "FW": 2,
+      "WA": 13,
+      "WC": 1,
+      "WF": 1,
+      "WW": 3
+    },
+    "passes": 220,
+    "responsive": 47,
+    "reversed": 1,
+    "same_code": 37,
+    "same_rule": 97
+  }
+}

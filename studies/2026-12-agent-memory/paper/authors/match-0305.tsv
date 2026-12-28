@@ -1,0 +1,14 @@
+305	states	yes	na	S8.5	The note explicitly identifies a literal schema that uses an enumeration of raw values without an enum class.
+306	hints	yes	na	S1.4 S3.36 S3.38	The note warns that an intrinsic can supply an ARN but does not say that unrecognized intrinsics must pass through unchanged.
+307	other	-	na		A mask to prevent sign extension of a wide value gives no rule for the validity of zero-width inputs.
+308	states	yes	na	S7.5 S7.6	The bound method case and removal of the receiver from caller arguments are explicit.
+309	states	yes	na	I3 I6 T34	The note requires recognizing changed renderer properties as templates and propagating them to the widget.
+310	hints	yes	na	S6.6 S7.4	The note distinguishes schema modes in the validator cache without discussing propagation to individual tuple items.
+311	states	yes	na	I4 S2.13	The note warns against losing later documents and requires a loop through the end of the stream.
+312	states	yes	na	T23 I32	The array of grouped fields and the explicit second entry identify why reading a single field cannot suffice.
+313	states	yes	na	S2.17	The note specifically includes the mapped field list in per-subclass state to prevent crossover between siblings.
+314	other	-	na		Quoting a field in a dot expression gives no rule about constructing the argument tuple of a dotted call.
+315	other	-	na		Extending a file to the last diagnostic gives no rule for placing a zero-width diagnostic at an insertion point.
+316	states	yes	na	I9 I11	The note requires retaining the existing manifest contents and specifically calls out the lost dependencies.
+317	other	-	na		The shape of grouped fields supplies no rule for recognizing a date function in a predicate.
+318	states	yes	na	T7 S1.3 S1.6	The note explicitly retains access under a deprecation warning and cites the expected warning category.

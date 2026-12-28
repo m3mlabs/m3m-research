@@ -1,0 +1,7 @@
+42	visible	H21 H22 C121 C122 P25	Check argument count and compatibility rather than accepting every subclass of the generic origin. Both constraints already appear in the packet.
+43	visible	H8 I2 P18 P611	The old examples leave finite positives unsigned. The issue already states this convention which the change extends to infinity.
+44	visible	H14 H18 C16 C19 P23	Keep the zero case and directional argument in the series method when diverting NaN. The packet already distinguishes the zero branch.
+45	visible	H21 C119 P10	The combinatorial factor is unchanged even though the powers of p and its complement switch. The current formula already identifies that factor.
+46	visible	H27 C23 P23	Removing seed bookkeeping must leave the wrapped test marker used for find. The state initialization in the packet already shows the separate flag.
+47	visible	H6 C193 P132	Preserve OpenAPI 3 support when packaging schema options. The current condition already names the enum member needed to keep dispatch working.
+48	visible	H13 C84 T14	Return the principal square root. A negative imaginary infinity still needs a positive real part, as suggested by the visible branch convention.

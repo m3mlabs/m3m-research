@@ -1,0 +1,28 @@
+140	1	1	retire	The new default contradicts the stated choice.
+183	3	3	88	The docstring loses the entry. The default configuration still contains the switch and dataset.py line 6233 still requires that it be enabled for rank.
+183	34	40	open	The configuration changes the default and the rank guard now checks installation alone. The switch survives but the original rationale for keeping it is uncertain. See the whole patch lines 32 to 38 and 63 to 69 at visit 34.
+465	5	5	71	The compatibility comment changes tense and still explains the separate interface.
+465	6	6	retire	The separate interface disappears with the plan for Helm 4.
+773	27	40	open	The new description of wheel.exclude says nothing specific about installed files. The experimental backend had already complicated that rule. The remaining wheel settings cannot establish whether the scope still holds.
+773	41	41	retire	The separate route bypasses exclusion and the unconditional advice needs qualification.
+994	42	42	82	The direct registration of numpy survives the change in quotation style.
+1190	1	1	retire	The configuration and the dependency on Trunk are removed.
+1212	8	8	986	The comment explaining missing identifiers survives reindentation and changes to extension handling.
+1242	3	3	155	The new catch block explicitly describes a fallback on a missing package.
+1242	8	11	open	The code now delegates to another package without visibly guaranteeing fallback. The path eventually disappears.
+1404	2	2	5	The same argumentless function remains with an extra space.
+1446	9	16	open	The Ninja handler includes the permission error but the CMake fallback at lines 92 to 111 of edit nine can still escape the handler.
+1446	17	17	205	The CMake fallback is repaired. The exception in the corresponding Ninja handler is on its own line.
+1446	23	23	236	OSError in the same Ninja handler covers PermissionError.
+1539	6	6	retire	The forced signature version and the accompanying issue link disappear.
+1580	56	56	3579	The signature retains the function name when the type changes.
+1655	17	20	open	The threshold points in the wrong direction even after the move to setup.
+1655	21	21	63	The call restores the rule for new Fedora versions despite the contrary TODO.
+1655	49	49	129	The context name changes and the maximum release stays 37.
+1655	50	56	open	Passing true and then relying on the true default both conflict with the rule. The related evidence is in the helper.
+1655	57	57	54	Explicit false restores the choice for the specified releases.
+1655	71	71	97	A conversion to list leaves the explicit false in place.
+1655	75	75	107	The call gains another parameter. The filelists argument still explicitly disables the request.
+1655	88	88	open	The original file moves. The protocol precludes following it into the singular directory.
+1856	30	30	open	A move takes the option out of the original file.
+1881	2	2	retire	Removing expansion also removes the need to limit it to complete systems.

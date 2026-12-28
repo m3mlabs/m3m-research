@@ -1,0 +1,55 @@
+{
+  "alternative": {
+    "example": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "invalid": [],
+    "tests": [
+      true,
+      true,
+      true
+    ]
+  },
+  "landed": {
+    "example": "-zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "invalid": [
+      "sweep_5",
+      "sweep_13",
+      "sweep_21",
+      "sweep_29",
+      "sweep_53",
+      "sweep_61",
+      "sweep_69",
+      "sweep_77",
+      "sweep_101",
+      "sweep_109",
+      "sweep_117",
+      "sweep_125",
+      "sweep_149",
+      "sweep_157",
+      "sweep_165",
+      "sweep_173"
+    ],
+    "tests": [
+      true,
+      true,
+      true
+    ]
+  },
+  "parent": {
+    "example": "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "invalid": [
+      "sweep_13",
+      "sweep_21",
+      "sweep_61",
+      "sweep_69",
+      "sweep_109",
+      "sweep_117",
+      "sweep_157",
+      "sweep_165"
+    ],
+    "tests": [
+      true,
+      true,
+      false
+    ]
+  }
+}

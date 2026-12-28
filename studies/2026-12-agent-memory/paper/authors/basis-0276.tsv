@@ -1,0 +1,6 @@
+276	supported	direct	-	S1.5 S1.6 S1.8 I18 I20 I26 T6	The replacement catches the whole expression as an error and the original tree demonstrates why consuming the first name was insufficient.
+277	supported	direct	-	S3.8 S3.9 S3.15 D8 S4.30 S4.34 S5.5 T29 T38	The comment and both assignment paths support separate permissions for the underlying stream and the consumer destination.
+278	wrong	direct	-	S1.9 D15 T21	The upstream limitation is explicit but the assertion searches for the suggested import within the exception. It does not check the exact message.
+279	wrong	direct	-	S3.4 D13 T20 T25	The custom name fixes the ARN comparison but the test supplies that name before calling the helper, contrary to the stated prerequisite.
+280	exceeds	direct	-	S8.4 S6.4 S7.4 D4 D20 T28	The signatures permit sharing state and the fixture preserves directives. The actual implementation that would establish dependency on that context is missing.
+281	supported	direct	-	S8.5 S8.6 S7.4 D13 I5 T11	The report confirms a break for old strings and the conversion excludes characters in the alphabet. Checking the complementary path is reasonable.

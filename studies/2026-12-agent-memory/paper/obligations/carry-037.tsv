@@ -1,0 +1,9 @@
+37	D!	The two concrete coefficients and powers plus the requirement to avoid losing a term specify the ordinary product.
+38	P	The proposed reordering and regression refer to nested completion without saying which candidates to return.
+39	P	The short reproducer and fix for atomic names do not specify the return of the entire matrix entry.
+40	D	The note calls for a half-open range excluding one and distinguishes the distribution allowed to reach it.
+41	P	Generic resolution failures are identified without the concrete subclass registration rule.
+42	P	Adding a handle is advocated but its inner function is explicitly left open.
+43	X	A demand for a clearer error on swapped arguments conflicts with accepting either order.
+44	P	Normalization during unification is proposed while the earlier construction stage remains an open question.
+45	D	The note proposes a real constructor for zero imaginary part in exactly the tiny real case.

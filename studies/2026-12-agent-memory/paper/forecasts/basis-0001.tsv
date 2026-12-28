@@ -1,0 +1,6 @@
+1	exceeds	direct	-	S1.4 S2.6 I11 T20	The prefix change and example hold, but a base-field exclusion survives and the packet shows a fixed prefix throughout despite the suggestion of continued configurability.
+2	exceeds	direct	-	S1.4 T20 S2.6 I11	The claim about any single-underscore field overlooks the second exclusion, and the request for an option does not establish an existing option.
+3	supported	direct	-	S4.11 S4.12 S3.7 D20 T24	The returned byte offset and the outward unit count implement the described default, with a non-BMP example.
+4	supported	direct	-	S4.4 S4.12 D20 S5.5 T24	The selected conversion and the reciprocal offset calculation support the recommendation to retain UTF-16 for LSP positions.
+5	supported	direct	-	S2.5 S2.13 D3 I5 T13	The symptom is on recursive draws and the named helper now isolates the contested state per thread as proposed.
+6	supported	direct	-	S2.5 S2.21 D3 I5 T28	The note describes use through the helper where the formerly shared cap state moved, consistent with the multithreaded reproducer.

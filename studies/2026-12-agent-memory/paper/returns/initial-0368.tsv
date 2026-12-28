@@ -1,0 +1,16 @@
+368	F11	A slice optimization mishandled empty input.
+369	F01	The named group change affected embedded source maps.
+370	F11	The cache test was wrong for databases requiring multiple queries.
+371	F01	Adapting the JSON field broke validation of nulls.
+372	B10	The new package casing behavior is expressly undone.
+373	K11	A removed return type had left obsolete advice in a docstring.
+374	X10	The reference concerns a wheel building test.
+375	X10	The number is a documentation entry in cherry-picker.
+376	B01	The rollback explains that assertions for these properties live elsewhere now.
+377	F01	Adding the field introduced a model isolation problem in tests.
+378	X00	The citation comes from a charset-normalizer release.
+379	F11	Changing prefetching introduced a regression with null tuple elements.
+380	F01	The new switch had an accessibility defect.
+381	K10	A new test covers an existing notebook exception case.
+382	F01	The driver change prevented setting a custom cursor factory.
+383	X10	The reference concerns checksums in setup-uv.

@@ -1,0 +1,363 @@
+{
+  "differences": [
+    {
+      "changed": [
+        {
+          "name": "01ba4b541420ac825cce19a86184bc691dee2a73f94d7344fba00cd0d8c31b2d",
+          "one": "passed",
+          "role": "R",
+          "two": "failed"
+        },
+        {
+          "name": "2a334b386ab2ec603141ce9afa63d3968f33b55dbae1550ede04c6391e5bdc92",
+          "one": "passed",
+          "role": "R",
+          "two": "failed"
+        },
+        {
+          "name": "5cafcce54a6caf99e5905a12397c61a3a615baf7acf47ecbeaca5167f6a17ac1",
+          "one": "passed",
+          "role": "R",
+          "two": "failed"
+        },
+        {
+          "name": "fe3ef10d450235cf688e42c10d64a8b41b85f0de44a748c953e67c17ad793ef1",
+          "one": "failed",
+          "role": "R",
+          "two": "passed"
+        }
+      ],
+      "first": "0a48209d80a2355263dac050d93ede61752bae6f8324ed976c538cb409d1b538",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 2,
+          "missing": 0,
+          "regressions": 116,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 114
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 4,
+          "missing": 0,
+          "regressions": 116,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 112
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-2366",
+      "patch": "c0813cf6041fd6d306ac136c0158547e5733f90d479dd695975dcc94868298a6",
+      "second": "d8366a9fc4aa5dde49c87e8803e9624ce5fe9add4804d711a0b9f5821133e2d5"
+    },
+    {
+      "changed": [
+        {
+          "name": "f65e8376a46c3e683924f71d33d1ab7ebd307e862ef8e06c6f120032270cb939",
+          "one": "failed",
+          "role": "R",
+          "two": "passed"
+        }
+      ],
+      "first": "1be9e29db79362045330837b4c1bd7697cab7529d04983707dc6be7bd1c39701",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 5,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 69
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 4,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 70
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-3920",
+      "patch": "345bf9996f5a3770e7c8ba67d88669781727fd856ac968de61d9cf4d146d7fde",
+      "second": "e2f6e796abe0cbdf6e037eb836ee0ba9fd605eaf90c05e81fbb1a423d739f126"
+    },
+    {
+      "changed": [
+        {
+          "name": "f65e8376a46c3e683924f71d33d1ab7ebd307e862ef8e06c6f120032270cb939",
+          "one": "failed",
+          "role": "R",
+          "two": "passed"
+        }
+      ],
+      "first": "1be9e29db79362045330837b4c1bd7697cab7529d04983707dc6be7bd1c39701",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 5,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 69
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 4,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 70
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-3920",
+      "patch": "8410aa49daffb32548d40cb34c8e68d2c3bba9f874a51bb9ee0000c8b39c83c6",
+      "second": "d740a3398df95ec25caa4c23831b0a45c3b868a6fa44bf36939dff1fd2184ce6"
+    },
+    {
+      "changed": [
+        {
+          "name": "f65e8376a46c3e683924f71d33d1ab7ebd307e862ef8e06c6f120032270cb939",
+          "one": "failed",
+          "role": "R",
+          "two": "passed"
+        }
+      ],
+      "first": "1be9e29db79362045330837b4c1bd7697cab7529d04983707dc6be7bd1c39701",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 5,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 69
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 4,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 70
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-3920",
+      "patch": "b52856a555f5f10ec61d16acdff8a31c03377d527a1334d374cd8e14c383574c",
+      "second": "55acd7f613969c9cbbf887b3b82a17be0d50b7fbec2bbe894cdf8303019a23b5"
+    },
+    {
+      "changed": [
+        {
+          "name": "f65e8376a46c3e683924f71d33d1ab7ebd307e862ef8e06c6f120032270cb939",
+          "one": "passed",
+          "role": "R",
+          "two": "failed"
+        }
+      ],
+      "first": "fd4a2aeee9a2f7f96162b92dccb8421c028f4f2bb589e10f488102ab5304a76d",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 4,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 70
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 5,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 69
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-3920",
+      "patch": "d7793081eb2432b64c9c33a586240cfd534555d4070d7fc186335e06a50f6458",
+      "second": "01e7ff50e5b07e252e88f4d7d46b1dea8ef4283d32483c9b41f8ec63ed36f299"
+    },
+    {
+      "changed": [
+        {
+          "name": "aa2956cd641d8c8efd6135fbae0e561b1a6e3fa3657e54906ab3789876bfbff8",
+          "one": "passed",
+          "role": "R",
+          "two": "failed"
+        }
+      ],
+      "first": "e4728b16ea3f35357f6fcba85ce5ca122bcb94c4c8608683446987766920bee2",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 17,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 57
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 18,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 56
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-3920",
+      "patch": "db5d2c9cca0e43a2c2f7ffcaff2b2edf5bf35501ecc93f1f608e9710944fb052",
+      "second": "09559191c6da90dc2484148355971055e45bb1612817ab04d6436b3e080ad28d"
+    },
+    {
+      "changed": [
+        {
+          "name": "f65e8376a46c3e683924f71d33d1ab7ebd307e862ef8e06c6f120032270cb939",
+          "one": "passed",
+          "role": "R",
+          "two": "failed"
+        }
+      ],
+      "first": "439576e0b5660189367a570d35d58be7ab8afa87f6f33049ab5177cab245a4ca",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 4,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 70
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 5,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 69
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-3920",
+      "patch": "eda06e9d598d01e0f7f41076567d580b0df19d10a26fedb7c4694012545457f5",
+      "second": "7b92f4f5ec2e7a7a99e73f03698d99d6ae329a8397212fd2c6315cf3624833a4"
+    }
+  ],
+  "panels": {
+    "direct": {
+      "checked": 251,
+      "n": 501,
+      "new_evidence": 231,
+      "passed": 51,
+      "unsubmitted": 250
+    },
+    "field": {
+      "checked": 118,
+      "n": 118,
+      "new_evidence": 109,
+      "passed": 97
+    },
+    "local": {
+      "checked": 138,
+      "n": 1002,
+      "new_evidence": 120,
+      "passed": 80,
+      "unsubmitted": 864
+    },
+    "replication": {
+      "checked": 642,
+      "n": 642,
+      "new_evidence": 368,
+      "passed": 483
+    },
+    "strong": {
+      "checked": 499,
+      "n": 501,
+      "new_evidence": 385,
+      "passed": 348,
+      "unsubmitted": 2
+    },
+    "ticket": {
+      "checked": 335,
+      "focus_checked": 71,
+      "n": 337,
+      "new_evidence": 311,
+      "passed": 268,
+      "unsubmitted": 2
+    },
+    "triage": {
+      "checked": 341,
+      "n": 342,
+      "new_evidence": 232,
+      "passed": 245,
+      "unsubmitted": 1
+    }
+  },
+  "total": {
+    "calibration": 171,
+    "grade_change": 0,
+    "guards": 13949,
+    "ids": 15220,
+    "jobs": 167,
+    "passing_first": 1095,
+    "state_change": 7,
+    "submissions": 1756,
+    "targets": 314
+  }
+}

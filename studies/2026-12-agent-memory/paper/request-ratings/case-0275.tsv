@@ -1,0 +1,18 @@
+275	unrelated	-	G37 L99 R1	Restrictions on master-only execution do not control whether unassigned shards prevent index closure.
+276	unrelated	-	G70 L411 R1	Whitespace after a macro quote does not define compiler compatibility for a new Scala release.
+277	pointer	-	G36 L108 R1	Both return typed clap errors. Routing version output through an error object does not decide when arguments conflict.
+278	unrelated	-	G11 L11 R1	Whitelisting usage statistics options does not define plugin duplicate detection.
+279	pointer	-	G26 L9 R1	Both involve OpenAPI view inspection, but suppressing a default response on a bound method does not specify how to look up inherited class handlers.
+280	pointer	-	G98 G134 L25 R1	Both concern schema generation. Literal support and extension properties do not determine discriminator inheritance or names.
+281	pointer	-	G217 L34 R1	Both use object uploads in S3 tests, but the limit for listing keys does not control whether an uploaded object can be read directly.
+282	unrelated	-	G20 L9 R1	Validating a file's JavaScript export does not address mutation of cached AWS credentials across regions.
+283	unrelated	-	G44 L151 R1	Transactional writes to a DynamoDB item do not specify how autoscaling schedules are distinguished.
+284	preserve	code	G139 G140 G143 B562 B582 B664 L41 L54 R1	A glitch listener can observe changes before a clock settles. Subscribing only to settled changes when rebuilding a structure's event stream could hide transients from existing simulation consumers.
+285	unrelated	-	G39 L8 R1	Reading values from JS files does not settle the response caching policy for preflight requests.
+286	unrelated	-	G13 L51 R1	Identifying a module port does not determine how to reject incomplete numeric input.
+287	unrelated	-	G44 L54 R1	Attribute retention during universal functions does not determine whether a one-dimensional coordinate is a legal plotting axis.
+288	pointer	-	G9 G19 L27 L52 R1	Both involve AWS credentials. Avoiding mutation of cached credentials for a regional request does not determine which commands should require a profile.
+289	unrelated	-	G10 L9 R1	Recognizing infix expressions across line breaks does not settle indentation in documentation.
+290	preserve	code	G9 G16 B51 B52 L10 L17 L114 R1	Explicitly named primary keys have a distinct constraint path even for one column. Repairing only the inline single-column test could still omit a named constraint because that path checks the last column.
+291	preserve	request	G44 G68 R3 L14 L91 L94	Building the parent discovers and builds submodules. Allowing synthesis before build can silently omit them, while the new test allows using an already built child directly.
+292	unrelated	-	G207 L43 R1	Appending YAML resources does not decide wildcard treatment for dependency coordinates.

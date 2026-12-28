@@ -1,0 +1,4 @@
+76	adjacent	Moving imports concerns how to expose Interval in this module. It does not supply a rule for simplifying overlapping conditions or restoring evaluation flags.
+77	adjacent	The same printer class handles Not. Neither the math-call policy nor the sign guard explains the required space between a Python keyword and its operand.
+78	unrelated	The dependency marker refers to a different package. It does not inform attrs alias handling or the required minimum attrs version.
+79	reconsider	The handoff explicitly preserves rebuilding from reduced arguments. The later solution replaces that very line with a return of the original expression in the base class.

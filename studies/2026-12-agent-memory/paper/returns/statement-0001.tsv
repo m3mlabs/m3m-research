@@ -1,0 +1,23 @@
+1	G	5	The logo should vary with the display mode.
+2	R	9	Other databases express column visibility differently, limiting use of the MySQL syntax.
+3	G	1	Keep the warning filter active for as much of the run as possible.
+4	E	1	Parsing some negative durations changes.
+5	E	1	Positional arguments for both save methods are deprecated.
+6	R	5	The author cites stage selection guidance for formatters as the basis for limiting the hook.
+7	G	1	Existing sessions should keep the same default database store.
+8	R	5	Moving header parsing into the project addressed deprecation of Python’s former parser.
+9	R	5	A revised heading better describes the main page.
+10	E	1	Navigation accessibility changes in the admin.
+11	E	1	The project adds a backend benchmark.
+12	E	1	The streaming iterator warning level changes.
+13	R	4	The new driver lacks the old status APIs, prompting use of connection information.
+14	R	25	Omitting microseconds would break decoding at that resolution.
+15	R	3	Expression and database determine generated column nullability regardless of the field argument.
+16	E	1	A warning now uses prefix skipping.
+17	R	3	The old mail parameters disappeared in Python 3.12.
+18	G	1	PostgreSQL date truncation should accept a time zone.
+19	R	7	A native library implementation should ease outside contribution and review.
+20	G	3	The array rule should leave the specified promise rejection alone.
+21	R	3	Deprecating implicit related selection prompts a matching admin deprecation.
+22	E	1	Stylesheet assets gain object support.
+23	E	1	Click gains a file-like pager.

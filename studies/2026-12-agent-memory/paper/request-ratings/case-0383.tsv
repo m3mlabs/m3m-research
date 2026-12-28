@@ -1,0 +1,18 @@
+383	unrelated	-	G9 L20 R1	MultiIndex name conflicts do not control dimension order in polynomial evaluation.
+384	pointer	-	G70 G71 L30 R1	Both handle an unfinished do expression. A hook's distinction between two incomplete tags does not specify how to build a partial do node.
+385	pointer	-	G10 R44 L19	Both reach parser hook failures, but searching for the first error in the tree does not determine how to handle an error in function position.
+386	unrelated	-	G234 L24 R1	Supporting a whole JavaScript export is separate from adding an HTTP API stack output.
+387	unrelated	-	G521 L15 R1	Directive definition uniqueness does not determine whether a non-null variable may supply an optional argument.
+388	unrelated	-	G20 L28 R1	Making class caches private does not prescribe the representation or reconstruction of sets.
+389	unrelated	-	G9 L12 R1	Multiple assignments within a block do not establish how a cloned signal should be named.
+390	unrelated	-	G20 L24 R1	Pytest's handling of invalid test errors is independent of inferring optional TypedDict entries.
+391	pointer	-	G13 G14 L39 L100 R1	Both involve indentation contexts. Excluding macro syntax after equals does not decide where a second match after an outdent belongs.
+392	unrelated	-	G222 L70 R1	Vector concatenation order does not specify which radix strings must be rejected.
+393	unrelated	-	G39 L12 R1	Binding a function inside a variable file does not determine how to coerce an environment setting to text.
+394	pointer	-	G10 L58 R1	Both construct type nodes. Handling a polymorphic function in a pattern does not define recognition of a named tuple component.
+395	preserve	request	G96 G98 R4 R12 L350 L359	Invalid source must surface as a parse error. The parser's own exception type matters when porting the reference cases, since a test that only accepted Meta's distinct exception could fail even on correct rejection.
+396	unrelated	-	G27 L9 R1	Variable recursion does not determine a CloudFormation substitution for a log group ARN.
+397	unrelated	-	G162 L37 R1	Tracking exclusion patterns as task inputs does not decide whether to treat a POM as a ZIP.
+398	unrelated	-	G130 L49 R1	A fallback directory for the service file gives no policy for unset AWS session tokens.
+399	preserve	request	G23 G100 R1 R17 R23 B73 L14 L17	Include executable directories among the environment's own paths before the inherited PATH. Falling back to host tools can pick the wrong binary and trigger the external-command policy.
+400	unrelated	-	G27 L19 R1	Deep variable syntax does not determine whether a cross-region request mutates provider credentials.

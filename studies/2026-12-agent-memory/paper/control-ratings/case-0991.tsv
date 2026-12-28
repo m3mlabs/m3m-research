@@ -1,0 +1,18 @@
+991	preserve	code	G11 G71 B259 B261 B269 L11 L16 R1	Ordinary links with unusable URLs still need pruning. Exempting all anchor elements instead of empty named targets would bypass URL rewriting.
+992	pointer	-	G25 L9 R1	Both involve which archive paths survive packaging. A duplicate check does not specify relocation exclusions.
+993	pointer	-	G104 L30 R1	Both consider the requested Python version, but selecting sessions does not decide whether an existing environment matches.
+994	unrelated	-	G8 L86 R1	Enabling scheduled events by default is separate from deciding whether a failed deployment may be retried.
+995	unrelated	-	G77 L9 R1	A dot after a numeric literal and newline trivia before subtype operators use different parsing rules.
+996	unrelated	-	G82 L83 R1	The type of an environment value does not affect the region of an SNS trigger.
+997	unrelated	-	G40 L11 R1	Escaping a rendered value and choosing the destination buffer of a capture are separate operations.
+998	preserve	code	G40 G43 B1408 L45 L46 L47 R1	A function argument may simply be a field string. Assuming every first argument is a nested call would misread ordinary functions during flattening.
+999	unrelated	-	G11 L123 R1	Weak references to arrays do not govern which variables retain coordinate status during coarsening.
+1000	unrelated	-	G11 L15 R1	Diagnosing an invalid Unicode surrogate has no bearing on a gap before type arguments.
+1001	unrelated	-	G9 L8 R1	Explaining subcommand help does not select the type for a path completion.
+1002	unrelated	-	G42 L9 R1	The default token authorizer type is independent of finding an existing API ID for permissions.
+1003	preserve	code	G241 B42 B52 L29 L30 L37 R1	Width zero is a valid empty value. Starting a bit comparison with an unconditional read at index zero would fail for two empty operands.
+1004	pointer	-	G71 L50 R1	Both involve semantic checks on bindings, but undoing speculative updates gives no rule for qualifying constants with self.
+1005	unrelated	-	G24 L50 R1	A cloud tag named environment has no effect on environment variables during local invocation.
+1006	unrelated	-	G155 L33 R1	Handling a relative image link in markdown is unrelated to updating a theme icon via CSS.
+1007	unrelated	-	G33 L18 R1	Space handling in a variable fallback gives no condition for a string Cognito authorizer.
+1008	pointer	-	G60 L77 R1	Both are on the diagnostic path, but preserving the parser exception through Meta.parse does not determine the message for an ambiguous numeric token.

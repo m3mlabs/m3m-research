@@ -1,0 +1,12 @@
+1	X00	The WASM wheel number comes from ast-serialize, unrelated to proxy work.
+2	F01	The later change attributes the reverse relation behavior to the earlier lookup repair.
+3	B00	The earlier shutdown of the proxy is explicitly reverted.
+4	X00	The Python wheel number belongs to ast-serialize, not the example typo.
+5	X10	A virtualenv extraction is unrelated to the proxy rule.
+6	X00	The runner version entry belongs to the external action.
+7	X10	The report about coverage belongs to pytest-cov.
+8	C01	The new landing revives the Dart rewrite to retire a dependency and adds deployment constraints.
+9	F11	The earlier keyboard ordering requirement is tied to a layout regression.
+10	F11	The earlier fix for replacement of a mounted file broke another resolver setup.
+11	X00	The action entry does not concern the earlier pytest bump.
+12	X10	The external changenote entry shares a number with the unrelated CI timeout.

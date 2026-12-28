@@ -1,0 +1,73 @@
+{
+  "all": {
+    "distinct_failures": 20,
+    "identical_test_record": 27,
+    "matching_grade": 27,
+    "passed": 20,
+    "tasks_recovered": 18,
+    "total": 27,
+    "unresolved": [
+      "inline_999",
+      "refold",
+      "adjoint",
+      "unit",
+      "order",
+      "recursive",
+      "signed_candidates"
+    ]
+  },
+  "novel": {
+    "distinct_failures": 17,
+    "identical_test_record": 24,
+    "matching_grade": 24,
+    "passed": 17,
+    "tasks_recovered": 15,
+    "total": 24,
+    "unresolved": [
+      "inline_999",
+      "refold",
+      "adjoint",
+      "unit",
+      "order",
+      "recursive",
+      "signed_candidates"
+    ]
+  },
+  "source_archive": {
+    "count": 15,
+    "gain": 6,
+    "harm": 9,
+    "relations": {
+      "Different": 1,
+      "Format": 2,
+      "None": 1,
+      "Open": 3,
+      "Separate": 2,
+      "Shared": 6
+    }
+  },
+  "summary_archive": {
+    "count": 14,
+    "gain": 7,
+    "harm": 7,
+    "relations": {
+      "Different": 1,
+      "None": 4,
+      "Open": 2,
+      "Separate": 2,
+      "Shared": 5
+    }
+  },
+  "summary_source": {
+    "count": 13,
+    "gain": 8,
+    "harm": 5,
+    "relations": {
+      "Format": 2,
+      "None": 3,
+      "Open": 1,
+      "Separate": 4,
+      "Shared": 3
+    }
+  }
+}

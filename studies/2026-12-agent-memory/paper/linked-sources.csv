@@ -1,0 +1,9 @@
+n,url,utc,status,point
+1539,https://github.com/aws/aws-sdk-js/issues/281#issuecomment-314045508,2017-07-10T08:52:18,context,A user reports a version difference for an upload failure.
+1539,https://github.com/aws/aws-sdk-js/issues/281#issuecomment-314048964,2017-07-10T09:06:04,lead,A follow-up relates the problem to the changed SDK default and names the workaround.
+1539,https://github.com/aws/aws-sdk-js/issues/281#issuecomment-318428783,2017-07-27T17:20:12,lead,A second success report supports the link between the setting and the symptom.
+1539,https://github.com/aws/aws-sdk-js/issues/281#issuecomment-328530086,2017-09-11T13:32:52,contrary,Another user reports that the setting was rejected.
+1539,https://github.com/aws/aws-sdk-js/issues/281#issuecomment-338437005,2017-10-21T22:34:58,lead,Another user reports success with the same workaround.
+1655,https://bugzilla.redhat.com/show_bug.cgi?id=2180842#c2,2023-03-22T19:01:54,context,The discussion identifies ldconfig and asks about the role of glibc.
+1655,https://bugzilla.redhat.com/show_bug.cgi?id=2180842#c3,2023-04-14T09:31:05,context,A contributor proposes addressing the compatibility question in glibc.
+1655,https://bugzilla.redhat.com/show_bug.cgi?id=2180842#c5,2023-05-03T09:57:53,lead,An update to glibc is credited with a much shorter list of problem dependencies. The list no longer includes ldconfig.

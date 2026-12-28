@@ -1,0 +1,14 @@
+1037	D	0	0	1	The eager handling is explicitly motivated by avoiding full loading.
+1038	D	0	0	1,3	The public import of the class is stated.
+1039	P	0	0	5	The risk with untrusted input is given without the removed option history.
+1040	P	0	0	1	The parent path must exist but creation and timing are unspecified.
+1041	D	0	0	1,3	Avoiding two passes is the stated reason for the relocation.
+1042	P	0	0	3	The test change begins but neither verification purpose is given.
+1043	D	0	0	1,21,22,24	The subject states this goal and the code shows the nullable case.
+1044	D	0	0	1,10,13	The change resets the loader of the default renderer.
+1045	N	0	0	-	The slots subject alone leaves accessors and replacement unstated.
+1046	D	0	0	1,5	Object scalar pass through is explicit.
+1047	P	0	0	1	The particular collection and database are identified without the failure mechanism.
+1048	D	0	0	8,9,11,13	The author expressly rules out behavioral change from the move.
+1049	D	0	0	9,10	Avoiding crashes and providing a useful error are both stated.
+1050	D	0	0	5	The message explicitly prevents loading stale files.

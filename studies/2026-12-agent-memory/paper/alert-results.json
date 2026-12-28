@@ -1,0 +1,258 @@
+{
+  "added": {
+    "pointer": 63,
+    "preserve": 30,
+    "revise": 2,
+    "unrelated": 99
+  },
+  "agreement": {
+    "pointer": {
+      "pointer": 20,
+      "preserve": 8,
+      "unrelated": 4
+    },
+    "preserve": {
+      "pointer": 9,
+      "preserve": 52,
+      "revise": 2,
+      "unrelated": 1
+    },
+    "revise": {
+      "pointer": 4,
+      "preserve": 2,
+      "revise": 57,
+      "unrelated": 1
+    },
+    "unrelated": {
+      "pointer": 5,
+      "unrelated": 27
+    }
+  },
+  "all_new": 194,
+  "exact": 156,
+  "existing": {
+    "content-review": 2,
+    "exposure-review": 4,
+    "inspection-pairs": 8
+  },
+  "methods": {
+    "automatic": {
+      "assessments": {
+        "pointer": 54,
+        "preserve": 53,
+        "revise": 33,
+        "unrelated": 18
+      },
+      "extra": {},
+      "preserved_jobs": 49,
+      "records_per_decision": 1.8372093023255813,
+      "records_per_revision": 4.787878787878788,
+      "revised_jobs": 32,
+      "revisited": 32,
+      "sampled": 0,
+      "volume": 158
+    },
+    "files": {
+      "assessments": {
+        "pointer": 666,
+        "preserve": 368,
+        "revise": 63,
+        "uncertain": 1,
+        "unrelated": 940
+      },
+      "extra": {
+        "pointer": 34,
+        "preserve": 22,
+        "revise": 1,
+        "unrelated": 67
+      },
+      "preserved_jobs": 222,
+      "records_per_decision": 4.728538283062645,
+      "records_per_revision": 32.34920634920635,
+      "revised_jobs": 55,
+      "revisited": 55,
+      "sampled": 2,
+      "volume": 2038
+    },
+    "new": {
+      "assessments": {
+        "pointer": 5,
+        "preserve": 23,
+        "revise": 17,
+        "unrelated": 5
+      },
+      "extra": {
+        "preserve": 1,
+        "unrelated": 2
+      },
+      "preserved_jobs": 21,
+      "records_per_decision": 1.25,
+      "records_per_revision": 2.9411764705882355,
+      "revised_jobs": 17,
+      "revisited": 17,
+      "sampled": 1,
+      "volume": 50
+    },
+    "proposal": {
+      "assessments": {
+        "pointer": 702,
+        "preserve": 377,
+        "revise": 66,
+        "uncertain": 1,
+        "unrelated": 972
+      },
+      "extra": {
+        "pointer": 63,
+        "preserve": 30,
+        "revise": 2,
+        "unrelated": 99
+      },
+      "preserved_jobs": 228,
+      "records_per_decision": 4.781038374717833,
+      "records_per_revision": 32.09090909090909,
+      "revised_jobs": 58,
+      "revisited": 57,
+      "sampled": 2,
+      "volume": 2118
+    },
+    "proposed_raise": {
+      "assessments": {
+        "pointer": 490,
+        "preserve": 254,
+        "revise": 57,
+        "unrelated": 605
+      },
+      "extra": {
+        "pointer": 51,
+        "preserve": 23,
+        "revise": 2,
+        "unrelated": 64
+      },
+      "preserved_jobs": 168,
+      "records_per_decision": 4.520900321543408,
+      "records_per_revision": 24.666666666666668,
+      "revised_jobs": 53,
+      "revisited": 50,
+      "sampled": 2,
+      "volume": 1406
+    },
+    "raised": {
+      "assessments": {
+        "pointer": 490,
+        "preserve": 254,
+        "revise": 57,
+        "unrelated": 605
+      },
+      "extra": {
+        "pointer": 51,
+        "preserve": 23,
+        "revise": 2,
+        "unrelated": 64
+      },
+      "preserved_jobs": 168,
+      "records_per_decision": 4.520900321543408,
+      "records_per_revision": 24.666666666666668,
+      "revised_jobs": 53,
+      "revisited": 50,
+      "sampled": 2,
+      "volume": 1406
+    },
+    "read_or_review": {
+      "assessments": {
+        "pointer": 512,
+        "preserve": 273,
+        "revise": 62,
+        "unrelated": 608
+      },
+      "extra": {
+        "pointer": 51,
+        "preserve": 23,
+        "revise": 2,
+        "unrelated": 64
+      },
+      "preserved_jobs": 179,
+      "records_per_decision": 4.343283582089552,
+      "records_per_revision": 23.467741935483872,
+      "revised_jobs": 57,
+      "revisited": 54,
+      "sampled": 2,
+      "volume": 1455
+    },
+    "repeat": {
+      "assessments": {
+        "pointer": 485,
+        "preserve": 231,
+        "revise": 40,
+        "unrelated": 600
+      },
+      "extra": {
+        "pointer": 51,
+        "preserve": 22,
+        "revise": 2,
+        "unrelated": 62
+      },
+      "preserved_jobs": 156,
+      "records_per_decision": 5.003690036900369,
+      "records_per_revision": 33.9,
+      "revised_jobs": 37,
+      "revisited": 33,
+      "sampled": 1,
+      "volume": 1356
+    },
+    "unmarked": {
+      "assessments": {
+        "pointer": 478,
+        "preserve": 251,
+        "revise": 56,
+        "unrelated": 595
+      },
+      "extra": {
+        "pointer": 43,
+        "preserve": 20,
+        "revise": 1,
+        "unrelated": 54
+      },
+      "preserved_jobs": 166,
+      "records_per_decision": 4.495114006514658,
+      "records_per_revision": 24.642857142857142,
+      "revised_jobs": 52,
+      "revisited": 50,
+      "sampled": 2,
+      "volume": 1380
+    }
+  },
+  "n": 2118,
+  "other_revisions": 2,
+  "repeat_lost": [
+    [
+      "dart-lang__pub-dev-8796",
+      "dart-lang__pub-dev-8619"
+    ],
+    [
+      "dprint__dprint-plugin-typescript-404",
+      "dprint__dprint-plugin-typescript-396"
+    ],
+    [
+      "dprint__dprint-plugin-typescript-428",
+      "dprint__dprint-plugin-typescript-414"
+    ],
+    [
+      "getmoto__moto-7835",
+      "getmoto__moto-7795"
+    ],
+    [
+      "julialang__juliasyntax.jl-261",
+      "julialang__juliasyntax.jl-47"
+    ],
+    [
+      "julialang__juliasyntax.jl-317",
+      "julialang__juliasyntax.jl-261"
+    ],
+    [
+      "serverless__serverless-6192",
+      "serverless__serverless-6121"
+    ]
+  ],
+  "repeated_revision": 57,
+  "total_repeated": 192
+}

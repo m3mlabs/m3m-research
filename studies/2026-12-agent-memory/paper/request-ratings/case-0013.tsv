@@ -1,0 +1,14 @@
+13	unrelated	-	G63 L26 L50 R1	Mutual exclusion of validation callbacks does not determine which candidate names a missing argument should display.
+14	pointer	-	G119 G224 L17 L30 R1	Both operate on vectors containing unknown or floating bits. Concatenation order does not determine which positions to ignore for equality.
+15	pointer	-	G10 G78 L9 R1	Both change dialect-sensitive token scanning. Newline treatment for infix operators does not decide which declarations follow transparent.
+16	pointer	-	G162 L43 R1	Exclusions affect the same jar task, but tracking task inputs does not specify the matching behavior of empty dependency fields.
+17	unrelated	-	G11 L8 R1	Distributed computation of arrays does not constrain the argument diagnostics of transpose.
+18	unrelated	-	G58 L8 R1	Construction of a parse exception is separate from recognizing an assignment glyph as syntax.
+19	unrelated	-	G33 L9 R1	Database directory access is independent of date strategy filtering.
+20	preserve	code	G9 G32 B646 B653 L276 L277 R1	Keep the declared width even if the grouped digits drop leading zeros. Inferring it from the printed digits would turn the ten-bit value in the new round trip into a shorter vector.
+21	pointer	-	G46 L17 L30 R1	Both create vectors from bit strings. Avoiding signed integer overflow in construction gives no comparison rule for masked bits.
+22	unrelated	-	G10 L14 R1	Websocket route name substitutions do not specify how to read a regional parameter path.
+23	unrelated	-	G75 L72 R1	Deciding when the REPL should wait for input is separate from displaying diagnostics outside an accessible directory.
+24	pointer	-	G20 G21 L46 L57 R1	Both protect exception handling under pytest, but exposing a property on invalid tests gives no policy for propagating a skip after multiple examples.
+25	preserve	request	G10 G11 R20 R21 L18 L20 L21	Continue retaining the last 63 characters when shortening creator labels. Keeping the first 63 while fixing edge punctuation would discard the suffix retained for long subjects.
+26	unrelated	-	G23 L71 R1	An overflowing integer conversion gives no guidance on how to explain an out-of-order simulator event.

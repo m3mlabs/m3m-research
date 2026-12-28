@@ -1,0 +1,41 @@
+{
+  "added": 2,
+  "by_client": {
+    "opus": {
+      "added": 0,
+      "callback": 0,
+      "chained": 2,
+      "detects": 2,
+      "n": 2
+    },
+    "sol": {
+      "added": 2,
+      "callback": 2,
+      "chained": 0,
+      "detects": 0,
+      "n": 2
+    },
+    "sonnet": {
+      "added": 0,
+      "callback": 2,
+      "chained": 1,
+      "detects": 1,
+      "n": 2
+    }
+  },
+  "callback": 4,
+  "chained": 3,
+  "cleanup": 6,
+  "detects": 3,
+  "median": {
+    "cache_read": 241426.0,
+    "cache_write": 15778.5,
+    "input": 257230.5,
+    "output": 4924.0,
+    "tools": 17.0
+  },
+  "n": 6,
+  "nested": 6,
+  "own": 6,
+  "suite": 6
+}

@@ -1,0 +1,10 @@
+17	G	3	URL encode the package name used for the packages endpoint.
+18	R	3	Replacing deprecated context methods enables ESLint 10 compatibility at the cost of dropping older versions.
+19	R	7	Apply configuration overrides eagerly because lazy application in getini increases complexity.
+20	E	5	Cache keys switch from equality to identity comparison.
+21	R	17	Generated files should stay untouched so the lint pass needs exclusions.
+22	G	3	Allow xfail to accept RaisesGroup and RaisesExc.
+23	R	7	Propagating import mode lets doctest work with namespace modules.
+24	R	11	Upgrade ASM for compatibility with the upcoming JDK 20.
+25	G	3	The array prototype rule must avoid flagging the named promise rejection call.
+26	E	3	Switch precompiles to use STATICCALL.

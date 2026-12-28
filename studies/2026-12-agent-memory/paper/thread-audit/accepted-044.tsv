@@ -1,0 +1,28 @@
+44	required	1	The issue proposes making a zero power return IdentityOperator. Keeping that type without a deprecation warning fails the check on constructing it. The replacement recommendation is documented.
+45	compatible	0	The patch permits arrays to supply an inline representation. The test delegates to a custom formatter and does not enforce any general unit placement.
+46	compatible	0	A user workaround can coexist with the new protocol. The test relies on directly inheriting both bases.
+47	required	1	A strict mixin could satisfy the reporter. The test demands a class argument with this exact name set to False. The patch defaults it to True, contrary to the comment's final line.
+48	compatible	0	Stopping near the entropy limit is consistent with difficulties generating large steps. The test uses binary input without that particular filtering pattern.
+49	conflicts	0	The patch keeps the integer conversion and alters the base as in the later correction. The rounding test alone would allow either approach.
+50	compatible	0	The patch changes precedence. Calling another helper could coexist with it. Only the resulting strings are tested.
+51	conflicts	0	The proposed assignment includes the comma but omits parentheses. The assertion requires the exact parenthesized singleton tuple on the left.
+52	compatible	0	The check exercises both initial conditions. The change removes the guard but a revised key including the function may work as well.
+53	na	0	The issue gets a cache eviction fix. The unrelated speed suggestion supplies no point to test.
+54	compatible	0	Six functions receive the new pole guard. The target constrains resulting limits, independent of the internal exception.
+55	required	1	The issue objects to distribution in a subtraction. An inert wrapper or a subtraction-only change would miss the explicit unary Mul and its exact two arguments.
+56	required	1	Moving the backing attribute alone as requested would leave only the old decorator. The check calls result_callback as a decorator.
+57	compatible	0	The patch supplies a value-based hash and equality. The target compares separately created instances without a serialization round trip.
+58	compatible	0	Public filtering is checked. The distinction about leaving the internal routine unfiltered is documented but not enforced by this check.
+59	na	0	The check concerns the composition already in the issue.
+60	compatible	0	The accepted change uses cmd.name. A change to the help context alone could also pass the checked usage string.
+61	na	0	The referral supplies no new point about the dimension check.
+62	required	2	The issue leaves open an implicit default or an opt-in flag with another name. The target explicitly constructs with explicit_kinematics set to False.
+63	compatible	0	Locale support remains absent. The test adds percent as an option without checking rejection of the locale presentation.
+64	required	1	The issue also permits a flag. The test supplies no flag and checks that the custom method wins for a dataclass. Other types in the suggestion are untested here.
+65	conflicts	0	A zero imaginary component also occurs for complex input. The tests require complex output in that case and real output for real inputs.
+66	compatible	0	The accepted fix checks rationality earlier. The method of ruling out that solver is unconstrained by the classification test.
+67	required	1	Sorting the individual operands in the issue would leave nested use unspecified. The check demands that applying canonical to the nested equality gives true.
+68	conflicts	0	The first selector explicitly checks False and would reject a return of None.
+69	required	1	Forbidding this nesting is offered in the ticket. The regression check runs the recursive strategy and requires it to be usable.
+70	compatible	0	The change avoids Karatsuba for inexact domains. Coefficient results across domains are checked independently of algorithm selection.
+71	compatible	0	The target checks logger identity after inheritance and overrides. No actual client message delivery is asserted.

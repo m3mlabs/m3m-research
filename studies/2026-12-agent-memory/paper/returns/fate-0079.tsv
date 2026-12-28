@@ -1,0 +1,18 @@
+79	L	3	Only the scope of the test across databases is specified.
+80	S	3	A new implementation prevents the same interleaving risk by copying when needed.
+81	L	1	The position of the link on small screens is a different concern.
+82	L	6	The rollback is about performance rather than the history of the local copy.
+83	L	6	It names the same base class but discusses empty ordering alone.
+84	S	1	Reclassifying the non-null return warning retains that warning.
+85	L	3	Checking non-struct types does not address calling types or reading their attributes.
+86	L	3	The hotfix does not describe use of the build projects.
+87	L	1	The revert reports a regression without a replacement requirement.
+88	L	1	An alternative server recommendation leaves the version and deprecation unstated.
+89	L	3	Restoring the parent does not establish whether or how it is used.
+90	L	4	One incorrect type does not establish whether a temporary workaround caused it.
+91	Q	3	Platform-specific shell behavior limits the advice to pass a sequence.
+92	S	1	The Oracle fix explicitly protects raw queries for models with composite keys.
+93	S	1	The repair explicitly restores recursive callback capture.
+94	L	3	The dictionary requires unique aliases but the combination of mixed queries is unstated.
+95	L	3	The reversal repeats a title without saying which checks should apply.
+96	S	9	The correction restores a test for independent deferral by alias.

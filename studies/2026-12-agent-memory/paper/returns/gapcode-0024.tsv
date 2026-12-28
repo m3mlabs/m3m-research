@@ -1,0 +1,5 @@
+24	P	0	6.73,6.76,6.77	Explicit safety buffer for an overlap across words, though the read being lost is implicit.
+25	P	0	1.1799	The deprecation is stated at the queryset but the implication for admin is missing.
+26	N	0	-	Path processing and caching appear without any substantial savings claim.
+27	N	0	-	Returning a distinct queryset says nothing about the deletion constraint.
+28	P	0	2.10,2.20	Databricks defines it explicitly but Spark support is not shown.

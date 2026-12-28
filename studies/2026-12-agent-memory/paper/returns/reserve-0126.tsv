@@ -1,0 +1,19 @@
+126	B01	Removes the merge rule after worse conflict behavior.
+127	P10	A warning removal gives only an earlier reference.
+128	X00	The referenced entry is in multidict.
+129	X10	Release work belongs to typing_extensions.
+130	X00	The packaging reference concerns typing_extensions.
+131	F11	The expression change caused a save flag regression.
+132	F11	Earlier parallel test repair broke spawn.
+133	X00	The action checksum update concerns setup-uv.
+134	F01	The async change broke related managers.
+135	X00	The deprecated warnings belong to pytest.
+136	K11	Aligns the documentation with default div rendering.
+137	F01	The new workflow left packages unattached.
+138	F11	A compiler refactor left a descent comment stale.
+139	X00	This environment change was in requests.
+140	F11	Stripping annotations broke grouped counts.
+141	F11	The limit change assumed an open connection.
+142	F11	A default reset disabled developer mode for tests.
+143	C11	Removes an attribute deemed unnecessary from its introduction.
+144	X10	The reference concerns the pycares project.

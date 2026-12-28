@@ -1,0 +1,16 @@
+640	B00	The escape handling changes are reversed by number.
+641	C10	The renewed lambda support is extended to translated function contexts.
+642	F01	Removing the dependency broke selection with a keyboard modifier.
+643	F11	A performance cleanup removed an incidental correction for getters.
+644	X00	The hook configuration merge belongs to cfgv.
+645	K11	An existing test is extended while keeping coverage of the cited migration.
+646	F11	An untested output handling case was missed during the tool conversion.
+647	X10	The entry belongs to Cython enum handling.
+648	X10	The link names a documentation update for wheel builds.
+649	K00	The same documentation convention is applied to exceptions.
+650	F01	Improving long intervals broke short intervals on aware dates.
+651	F11	Collecting late exceptions on each inline run had slowed the suite.
+652	K10	Documentation changes follow the new socket creation interface.
+653	F11	The insert optimization failed with geometry fields and now has narrower eligibility.
+654	F11	The earlier fix covered only some forms of overlapping assignment.
+655	F11	New styling hooks affected an existing selector.

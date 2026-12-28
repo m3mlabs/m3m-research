@@ -1,0 +1,99 @@
+{
+  "attempted": {
+    "cross_candidates": 11,
+    "cross_has_writer": 10,
+    "languages": 1,
+    "multiple_sources": 34,
+    "projects": 5,
+    "same_line_short": 10,
+    "same_line_top_five": 11,
+    "same_line_with_writer": 18,
+    "tasks": 170,
+    "tokens_median": 83792.0,
+    "worklog_median": 36.0
+  },
+  "attempted_without_repeat_pass": {
+    "cross_candidates": 11,
+    "cross_has_writer": 10,
+    "languages": 1,
+    "multiple_sources": 21,
+    "projects": 5,
+    "same_line_short": 1,
+    "same_line_top_five": 1,
+    "same_line_with_writer": 7,
+    "tasks": 111,
+    "tokens_median": 103331,
+    "worklog_median": 43
+  },
+  "cross_candidates": {
+    "cross_candidates": 27,
+    "cross_has_writer": 22,
+    "languages": 8,
+    "multiple_sources": 8,
+    "projects": 12,
+    "same_line_short": 0,
+    "same_line_top_five": 2,
+    "same_line_with_writer": 3,
+    "tasks": 27,
+    "tokens_median": 91024,
+    "worklog_median": 42
+  },
+  "cross_candidates_with_writer": {
+    "cross_candidates": 22,
+    "cross_has_writer": 22,
+    "languages": 7,
+    "multiple_sources": 8,
+    "projects": 11,
+    "same_line_short": 0,
+    "same_line_top_five": 2,
+    "same_line_with_writer": 3,
+    "tasks": 22,
+    "tokens_median": 71421.5,
+    "worklog_median": 38.5
+  },
+  "exportable": {
+    "cross_candidates": 27,
+    "cross_has_writer": 22,
+    "languages": 14,
+    "multiple_sources": 327,
+    "projects": 51,
+    "same_line_short": 43,
+    "same_line_top_five": 52,
+    "same_line_with_writer": 78,
+    "tasks": 952,
+    "tokens_median": 31380.0,
+    "worklog_median": 18.0
+  },
+  "not_attempted": {
+    "cross_candidates": 16,
+    "cross_has_writer": 12,
+    "languages": 14,
+    "multiple_sources": 293,
+    "projects": 46,
+    "same_line_short": 33,
+    "same_line_top_five": 41,
+    "same_line_with_writer": 60,
+    "tasks": 782,
+    "tokens_median": 24650.5,
+    "worklog_median": 16.0
+  },
+  "queue_origins": {
+    "PrimeIntellect/SWE-rebench-V2": 896,
+    "SWE-bench/SWE-bench": 41,
+    "SWE-bench/SWE-bench_Verified": 11,
+    "nebius/SWE-rebench": 52
+  },
+  "repeated": {
+    "cross_candidates": 0,
+    "cross_has_writer": 0,
+    "languages": 1,
+    "multiple_sources": 13,
+    "projects": 3,
+    "same_line_short": 9,
+    "same_line_top_five": 10,
+    "same_line_with_writer": 11,
+    "tasks": 59,
+    "tokens_median": 78378,
+    "worklog_median": 33
+  }
+}

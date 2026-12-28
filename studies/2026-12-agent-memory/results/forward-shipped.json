@@ -1,0 +1,583 @@
+{
+  "13": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "5 passed"
+    },
+    "files": [
+      "tests/test_commands.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_commands.py::test_command_no_args_is_help",
+        "FAILED tests/test_commands.py::test_group_with_args[args3-2-Show this message and exit.]"
+      ],
+      "summary": "2 failed, 3 passed"
+    },
+    "proposals": {
+      "ca66501c9304": {
+        "exit": 0,
+        "failures": [],
+        "summary": "5 passed"
+      },
+      "d31f188b2b43": {
+        "exit": 0,
+        "failures": [],
+        "summary": "5 passed"
+      },
+      "df15f53a7250": {
+        "exit": 0,
+        "failures": [],
+        "summary": "5 passed"
+      },
+      "eded559862d4": {
+        "exit": 0,
+        "failures": [],
+        "summary": "5 passed"
+      }
+    },
+    "targets": [
+      "tests/test_commands.py::test_command_no_args_is_help",
+      "tests/test_commands.py::test_group_with_args"
+    ]
+  },
+  "15": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "25 passed"
+    },
+    "files": [
+      "tests/test_options.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_options.py::test_dynamic_default_help_special_method",
+        "FAILED tests/test_options.py::test_intrange_default_help_text[type0-1<=x<=32]",
+        "FAILED tests/test_options.py::test_intrange_default_help_text[type1-1<x<32]",
+        "FAILED tests/test_options.py::test_intrange_default_help_text[type2-x>=1]",
+        "FAILED tests/test_options.py::test_intrange_default_help_text[type3-x<=32]",
+        "FAILED tests/test_options.py::test_count_default_type_help",
+        "FAILED tests/test_options.py::test_file_type_help_default",
+        "FAILED tests/test_options.py::test_show_default_boolean_flag_name[False-no-cache]",
+        "FAILED tests/test_options.py::test_show_default_boolean_flag_name[True-cache]",
+        "FAILED tests/test_options.py::test_show_true_default_boolean_flag_value",
+        "FAILED tests/test_options.py::test_hide_false_default_boolean_flag_value[False]",
+        "FAILED tests/test_options.py::test_hide_false_default_boolean_flag_value[None]",
+        "FAILED tests/test_options.py::test_show_default_string",
+        "FAILED tests/test_options.py::test_do_not_show_no_default",
+        "FAILED tests/test_options.py::test_do_not_show_default_empty_multiple",
+        "FAILED tests/test_options.py::test_show_default_precedence[None-None-extra_value0-False]",
+        "FAILED tests/test_options.py::test_show_default_precedence[None-False-extra_value1-False]",
+        "FAILED tests/test_options.py::test_show_default_precedence[None-True-extra_value2-True]",
+        "FAILED tests/test_options.py::test_show_default_precedence[False-None-extra_value3-False]",
+        "FAILED tests/test_options.py::test_show_default_precedence[False-False-extra_value4-False]",
+        "FAILED tests/test_options.py::test_show_default_precedence[False-True-extra_value5-True]",
+        "FAILED tests/test_options.py::test_show_default_precedence[True-None-extra_value6-True]",
+        "FAILED tests/test_options.py::test_show_default_precedence[True-False-extra_value7-False]",
+        "FAILED tests/test_options.py::test_show_default_precedence[True-True-extra_value8-True]",
+        "FAILED tests/test_options.py::test_show_default_precedence[False-one-extra_value9-True]"
+      ],
+      "summary": "25 failed"
+    },
+    "proposals": {
+      "54c0bb4d0a1d": {
+        "exit": 0,
+        "failures": [],
+        "summary": "25 passed"
+      },
+      "b5d79c0d861e": {
+        "exit": 0,
+        "failures": [],
+        "summary": "25 passed"
+      },
+      "c339d60af39e": {
+        "exit": 0,
+        "failures": [],
+        "summary": "25 passed"
+      },
+      "ef023468fc64": {
+        "exit": 0,
+        "failures": [],
+        "summary": "25 passed"
+      }
+    },
+    "targets": [
+      "tests/test_options.py::test_dynamic_default_help_special_method",
+      "tests/test_options.py::test_intrange_default_help_text",
+      "tests/test_options.py::test_count_default_type_help",
+      "tests/test_options.py::test_file_type_help_default",
+      "tests/test_options.py::test_show_default_boolean_flag_name",
+      "tests/test_options.py::test_show_true_default_boolean_flag_value",
+      "tests/test_options.py::test_hide_false_default_boolean_flag_value",
+      "tests/test_options.py::test_show_default_string",
+      "tests/test_options.py::test_do_not_show_no_default",
+      "tests/test_options.py::test_do_not_show_default_empty_multiple",
+      "tests/test_options.py::test_show_default_precedence"
+    ]
+  },
+  "20": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "47 passed"
+    },
+    "files": [
+      "tests/test_shell_completion.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_shell_completion.py::test_nested_group[args2--expect2]",
+        "FAILED tests/test_shell_completion.py::test_nested_group[args3---expect3]",
+        "FAILED tests/test_shell_completion.py::test_nested_group[args4--expect4]",
+        "FAILED tests/test_shell_completion.py::test_nested_group[args5---expect5]"
+      ],
+      "summary": "4 failed, 43 passed"
+    },
+    "proposals": {
+      "0836876cf470": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "0d9cc6558b24": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "14bda572a30e": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "246a339bebc0": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "3d7e87d0059d": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "428b51813ce4": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "4d98acf57321": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "55739e89e036": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "64c37f14ddad": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "6516b54df489": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "65b4c1f7d88a": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "759bc0f6e0cb": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "7c179dab47a0": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "91ec15ed1ab4": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "94f7028460e5": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "968098aa1d7e": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "994db02c3d36": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "a7d4b204d1f7": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "bf53e8cc147f": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "ca48d022937d": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "cd6c7cdf142b": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "d32a92287d95": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "d8127d9f605f": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "e473cd3726d4": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "e898c587f6aa": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "ea8ccb6d6fc3": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "ea9c66ee21e9": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "ed6dfbd24abb": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "f683bb912dea": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      },
+      "fc9e4d85658b": {
+        "exit": 0,
+        "failures": [],
+        "summary": "47 passed"
+      }
+    },
+    "targets": [
+      "tests/test_shell_completion.py"
+    ]
+  },
+  "3": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "3 passed"
+    },
+    "files": [
+      "tests/test_ipynb.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_ipynb.py::test_cell_magic_with_empty_lines[\\n\\n\\n%time \\n\\n-%time]",
+        "FAILED tests/test_ipynb.py::test_cell_magic_with_empty_lines[  \\n\\t\\n%%timeit -n4 \\t \\nx=2  \\n\\r\\n-%%timeit -n4\\nx = 2]",
+        "FAILED tests/test_ipynb.py::test_cell_magic_with_empty_lines[  \\t\\n\\n%%capture \\nx=2 \\n%config \\n\\n%env\\n\\t  \\n \\n\\n-%%capture\\nx = 2\\n%config\\n\\n%env]"
+      ],
+      "summary": "3 failed"
+    },
+    "proposals": {
+      "3d1ef25b077b": {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed"
+      },
+      "c6fa4c48b32d": {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed"
+      },
+      "caa22bd7b243": {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed"
+      },
+      "de6b4583b325": {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed"
+      },
+      "e9a319c7f461": {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed"
+      },
+      "f19d0efade8f": {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed"
+      }
+    },
+    "targets": [
+      "tests/test_ipynb.py::test_cell_magic_with_empty_lines"
+    ]
+  },
+  "4": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "1 passed, 159 deselected"
+    },
+    "files": [
+      "tests/data/cases/nested_stub.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_format.py::test_simple_format[nested_stub]"
+      ],
+      "summary": "1 failed, 159 deselected"
+    },
+    "proposals": {
+      "333af647bde0": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_format.py::test_simple_format[nested_stub]"
+        ],
+        "summary": "1 failed, 159 deselected"
+      },
+      "3a4a7e30b677": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_format.py::test_simple_format[nested_stub]"
+        ],
+        "summary": "1 failed, 159 deselected"
+      },
+      "656ab249f6e4": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_format.py::test_simple_format[nested_stub]"
+        ],
+        "summary": "1 failed, 159 deselected"
+      },
+      "bba4a641073d": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_format.py::test_simple_format[nested_stub]"
+        ],
+        "summary": "1 failed, 159 deselected"
+      },
+      "d6e0ec7c42d5": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_format.py::test_simple_format[nested_stub]"
+        ],
+        "summary": "1 failed, 159 deselected"
+      },
+      "f3d22b88f5fd": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_format.py::test_simple_format[nested_stub]"
+        ],
+        "summary": "1 failed, 159 deselected"
+      }
+    },
+    "targets": [
+      "tests/test_format.py",
+      "-k",
+      "nested_stub"
+    ]
+  },
+  "5": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "1 passed, 160 deselected"
+    },
+    "files": [
+      "tests/data/cases/fmtskip9.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_format.py::test_simple_format[fmtskip9]"
+      ],
+      "summary": "1 failed, 160 deselected"
+    },
+    "proposals": {
+      "67104305181d": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected"
+      },
+      "b4e32a78b4e9": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected"
+      },
+      "c774694d0840": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected"
+      },
+      "caf885d7f8d7": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected"
+      },
+      "d7f80ef4ea3e": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected"
+      },
+      "dcc6b3f1bff7": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected"
+      }
+    },
+    "targets": [
+      "tests/test_format.py",
+      "-k",
+      "fmtskip9"
+    ]
+  },
+  "6": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "2 passed, 179 deselected"
+    },
+    "files": [
+      "tests/data/cases/docstring_newline.py",
+      "tests/data/cases/format_unicode_escape_seq.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_format.py::test_simple_format[format_unicode_escape_seq]"
+      ],
+      "summary": "1 failed, 1 passed, 179 deselected"
+    },
+    "proposals": {
+      "5d5d674cb45d": {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed, 179 deselected"
+      },
+      "ac97a820a80c": {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed, 179 deselected"
+      },
+      "b77fea2727fb": {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed, 179 deselected"
+      },
+      "ee536837f1fc": {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed, 179 deselected"
+      }
+    },
+    "targets": [
+      "tests/test_format.py",
+      "-k",
+      "docstring_newline or format_unicode_escape_seq"
+    ]
+  },
+  "8": {
+    "commit": {
+      "exit": 0,
+      "failures": [],
+      "summary": "1 passed"
+    },
+    "files": [
+      "tests/test_black.py"
+    ],
+    "parent": {
+      "exit": 1,
+      "failures": [
+        "FAILED tests/test_black.py::TestASTSafety::test_assert_equivalent_strings"
+      ],
+      "summary": "1 failed"
+    },
+    "proposals": {
+      "08f214de2165": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "110b29e005c6": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "2cbf5079acb2": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "575522b955a6": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "79f3c0e2ed91": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "7faa7b1b3cfc": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "91013df1abb5": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "c92508fbadc2": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "f9383863242c": {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "targets": [
+      "tests/test_black.py::TestASTSafety::test_assert_equivalent_strings"
+    ]
+  }
+}

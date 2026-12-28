@@ -1,0 +1,23 @@
+341	R	9	For named functions used as methods the exposed name is the property name.
+342	G	3	The initrd profile should support assembling RAID arrays.
+343	R	8	Passing expressions lets database converters target individual expressions.
+344	E	3	Fixtures drop a scope property.
+345	R	3	Restriction to the default schema hid tables in newly created schemas.
+346	G	1	Explicit command-line options should take precedence over file and alias values.
+347	G	1	Evolving an attrs object should handle nested classes recursively.
+348	R	3	Ordinary dictionaries have preserved order since Python 3.6.
+349	R	7	Passing an unchecked array to string helpers raises a type error during validation.
+350	R	22	Resolution of the upstream issue makes the formatter exclusion unnecessary.
+351	R	3	The alias removals implement the deprecation schedule.
+352	E	1	Transactions gain a read-only parameter.
+353	E	1	The docs job is pinned to a nightly compiler.
+354	G	1	Prefer the longer YAML extension.
+355	E	1	A feature is deprecated and moved under preview.
+356	E	1	The fix concerns exact matching of JSON primitives on recent Oracle releases.
+357	E	1	The CSRF logger changes name.
+358	E	1	Triage and contribution documents are updated.
+359	G	3	Include private methods when checking for selector collisions.
+360	G	1	A subquery referencing an outer window expression should raise NotSupportedError.
+361	E	1	The project adds review guidelines.
+362	G	1	Admin facet filters should be switchable.
+363	R	1	License metadata changes aim to comply with PEP 639.

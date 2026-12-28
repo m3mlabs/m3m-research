@@ -1,0 +1,16 @@
+107	unrelated	-	G8 L9 R1	Handling nonfatal diagnostics during JSX parsing does not determine which expression parentheses the formatter may drop.
+108	unrelated	-	G27 L42 R1	Expanding nested variables does not control artifact retention.
+109	pointer	-	G65 L27 R1	Both examples target the same Gradle task. Appending YAML resources does not specify which packages can be excluded from relocation.
+110	unrelated	-	G207 L33 R1	Retrying syntax parsing gives no rule for preserving comments around a single arrow parameter.
+111	unrelated	-	G18 L9 R1	Traversing child positions in the syntax stream does not settle how to count bytes at the end of a source file.
+112	preserve	request	G47 G49 G108 R4 L29 L31	The logical-resource GetAtt with Arn remains valid for Lambda references. Replacing that spelling as an error would wrongly rule out the explicit form when introducing the shorter name.
+113	unrelated	-	G27 L46 R1	A recursive variable placeholder gives no criterion for duplicate handler warnings.
+114	pointer	-	G15 L113 R1	Both concern ORDER BY, but omitting an empty array on composition does not determine which functions the parser accepts.
+115	pointer	-	G94 L31 R1	Both handle string syntax errors. Recognizing an incomplete string is distinct from rejecting a tuple within a completed interpolation.
+116	unrelated	-	G26 R13 L25	A Kinesis event consumer provides no decision about VPC access for a custom resource role.
+117	pointer	-	G119 L222 L224 R1	Both expose line layout options. A comment exception for forcing imports onto one line does not decide how JSX closing brackets should be positioned.
+118	unrelated	-	G30 L77 R1	Deprecating a transpose alias does not specify how to combine incomplete coordinate grids.
+119	unrelated	-	G54 L33 R1	The argument supplied to a spec processor is independent of list input loading without validation.
+120	pointer	-	G58 L9 L58 R1	Both affect reported parse errors, but exception identity at the Meta.parse boundary does not decide source byte indexing.
+121	pointer	-	G58 G147 R29 L24	Both involve builds and from_type. Resolving a bound on a type variable does not determine what to recommend for a Union passed as the constructor itself.
+122	unrelated	-	G26 L9 R1	Traversing module ports does not constrain simulator policy for multiple nonblocking writes to a signal.

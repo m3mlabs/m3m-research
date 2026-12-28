@@ -1,0 +1,5 @@
+126	10495.3	I	-	V	10502.1	10498.72	-	-	-	An earlier review and compatibility rationale are offered but explicit doubts persist about the intended escape semantics.
+126	10497.1	R	-	L	10498.72	10498.3	-	-	10498.3	Testing old versions corrects the premise about the return type and identifies two changes behind the observed difference.
+127	10562.15	A	-	-	-	-	-	-	-	Infers intent before proposing different handling. The question is about an alternative.
+127	10568.1	I	10566.5	E	10574.1	10566.5	-	-	-	An existing release branch convention remains unclear after reading maintenance instructions. A concrete backport decision follows.
+128	10608.18	R	-	Z	-	-	-	-	-	Seeks a reason for the existing difference in comparisons of infinities.

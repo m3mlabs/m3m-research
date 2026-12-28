@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>What makes a handoff useful? · m3m research</title>
+<style>
+:root{--ink:#192422;--mid:#43554e;--paper:#fbfaf6;--line:#d6ded8;--muted:#61716a;--blue:#244fae;--cool:#ecf1ff;--yes:#056044;--no:#963e22;--pale:#fbece2;--quiet:#eff2ee;--green:#dff0e6;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--blue);text-underline-offset:.22em;text-decoration-thickness:1px;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+button,select{color:inherit;font:inherit;background:none;cursor:pointer}button{padding:0;border:none}button:hover{color:var(--blue)}:focus-visible{outline:3px solid #5374dc;outline-offset:3px}
+[hidden]{display:none!important}.wrap{width:min(1210px,90%);margin:auto}.brand,.nav,.bar,.row,.flex{display:flex;align-items:center}.bar,.row{justify-content:space-between;gap:12px}.bar{min-height:76px;border-bottom:1px solid var(--line)}.brand{gap:13px;font-size:14px;font-weight:580;text-decoration:none;color:var(--ink);white-space:nowrap}.brand strong{font:700 27px/1 var(--mono);letter-spacing:-2px}.brand span{border-left:1px solid #a8b3ad;padding-left:13px}.nav{gap:29px;align-self:stretch}.nav a{display:grid;place-items:center;padding-top:2px;font-weight:560;font-size:15px;text-decoration:none;color:var(--mid);border-bottom:3px solid transparent}.nav a[aria-current]{color:var(--blue);border-color:var(--blue)}
+p,h1,h2,h3,figure,blockquote,h4{margin:0}h1,h2{font-family:var(--serif);font-weight:500;letter-spacing:-.035em;line-height:1.07;text-wrap:balance}h1{font-size:clamp(45px,5.3vw,76px);letter-spacing:-.04em}h2{font-size:clamp(32px,3.3vw,47px)}h3{font-size:20px;line-height:1.3;letter-spacing:-.02em}h4{font-size:16px}
+p{color:var(--mid);max-width:70ch}p+p{margin-top:.8em}strong{font-weight:645;color:var(--ink)}
+.eyebrow{font:600 12px/1.45 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mid)}.blue{color:var(--blue)}.eyebrow+h1,.eyebrow+h2,.eyebrow+h3{margin-top:14px}
+h1+p,h2+p,h3+p,.gap{margin-top:16px}.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.48;letter-spacing:-.01em}.small,small{font-size:14px;color:var(--mid);line-height:1.5}.tiny{font-size:13px;color:var(--mid)}.jump{display:inline-block;margin-top:21px;font-weight:580;text-decoration:none}.jump:hover{text-decoration:underline}
+.hero,.split,.cols{display:grid;align-items:start;gap:clamp(28px,5vw,80px);grid-template-columns: .84fr 1.16fr}.hero{padding:clamp(38px,4.5vw,69px) 0;align-items:center}.hero>*,.split>*,.cols>*{min-width:0}.sep{border-top:1px solid var(--line);padding-block:42px}
+.cols{grid-template-columns:1fr 1fr;gap:32px}.card{background:white;border:1px solid #cbd7ce;box-shadow:0 3px #e4e7e1;border-radius:5px;padding:22px}
+.control{background:var(--quiet);border:1px solid #e3e9e4;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:3px;padding:3px;border-radius:6px;margin-top:19px}.control :is(button,a){padding:8px 6px;text-align:center;font-weight:580;font-size:14px;text-decoration:none;color:var(--mid);border-radius:4px;line-height:1.2;min-height:36px;display:flex;align-items:center;justify-content:center}
+.control :is(button,a):hover{color:var(--blue)}.control [aria-pressed=true],.control [aria-current]{background:white;color:var(--blue);box-shadow:0 0 0 1px #ccd5cd,0 1px 3px #24343630}
+#matrix{margin:18px 0;display:grid;gap:10px}.cell-row{display:grid;grid-template-columns:54px repeat(12,1fr);align-items:center;gap:5px}.cell-row strong{font-size:14px}.case{position:relative;display:grid;place-items:center;aspect-ratio:1;min-width:0;font:550 clamp(10px,.96vw,13px)/1 var(--mono);border-radius:3px;color:var(--mid);background:var(--quiet);text-decoration:none;border:1px solid var(--line)}
+.case.active{background:var(--blue);color:white;border-color:var(--blue)}.case.relevant:before,.mark:before{content:'';display:block;width:6px;height:6px;border-radius:50%;background:var(--yes);position:absolute;right:2px;top:2px}
+.case.active.relevant:before{background:#feea8c}.case:hover,.case.focused{outline:2px solid var(--ink);outline-offset:1px}.legend{display:flex;gap:14px;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:6px}.key{border-radius:2px;width:14px;height:14px;background:var(--blue);display:inline-block;position:relative}.key.empty,.key.mark{background:var(--quiet);border:1px solid var(--line)}.mark:before{top:3px;left:3px}
+#caption{margin-top:16px;border-top:1px solid var(--line);padding-top:13px;min-height:56px;line-height:1.36;font-size:14px}
+.stat{font-weight:650;font-size:22px;letter-spacing:-.025em}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.stats>div{display:grid;gap:3px}.stats span{font-size:13px;color:var(--mid)}
+table{border-collapse:collapse;width:100%;font-size:15px;text-align:left}td,th{padding:11px 7px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mid);font-weight:550}td:first-child,th:first-child{padding-left:0}td:last-child,th:last-child{padding-right:0}.nums :is(td,th):not(:first-child){text-align:right}.note{margin-top:12px;font-size:14px}.mono,code,pre{font-family:var(--mono)}code{font-size:.92em;overflow-wrap:anywhere}pre,.speech{margin:0;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.55}.speech{font-size:15px}pre{font-size:13px}.chunk{background:white;border:1px solid var(--line);border-radius:4px;padding:14px 15px;max-height:390px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}.frame{max-width:780px;margin:44px auto}.frame h1{font-size:52px}.frame h2{font-size:34px;margin-top:38px}.frame h3{margin-top:24px}
+.toolheads{gap:7px;display:flex;flex-wrap:wrap}.badge{display:inline-block;border-radius:3px;background:var(--quiet);font-size:13px;padding:3px 7px;color:var(--mid);font-weight:600}.yes{background:var(--green);color:var(--yes)}.no{background:var(--pale);color:var(--no)}.cold{background:var(--cool);color:var(--blue)}.links a{font:13px/1.55 var(--mono);display:block;margin-top:4px}
+blockquote{border-left:3px solid var(--blue);padding:5px 0 5px 16px;white-space:pre-line;overflow-wrap:anywhere}details{margin-top:13px;padding:11px 0;border-block-start:1px solid var(--line)}summary{cursor:pointer;color:var(--blue);font-size:15px;font-weight:590;overflow-wrap:anywhere}summary+*{margin-top:12px}details details{margin:0}summary .mono{font-size:13px;font-weight:500}
+select{display:block;max-width:100%;background:white;border:1px solid #b8c6bf;border-radius:4px;padding:8px;min-width:0;text-overflow:ellipsis}
+.pick{display:grid;grid-template-columns:auto 1fr auto auto;gap:9px;align-items:center;padding:25px 0}.pick button{border:1px solid #bdcac4;border-radius:4px;background:white;font:21px/1 var(--mono);padding:9px 12px}.pick button:disabled{opacity:.4;cursor:default}
+#detailTitle{font-size:clamp(30px,3.4vw,46px);max-width:940px;overflow-wrap:anywhere}.line{padding:19px 0}.line+.line{border-top:1px solid var(--line)}.line p{margin-top:8px}.balance{border-top:1px solid var(--line);margin-top:22px;padding-top:24px}.muted{color:var(--muted)}.plain{text-decoration:none}.plain:hover{text-decoration:underline}
+footer{margin-top:32px;border-top:1px solid var(--line);padding:23px 0 36px;font-size:13px;color:var(--mid)}
+@media(max-width:940px){.hero,.split,.cols{grid-template-columns:1fr;gap:26px}.hero>div:first-child{max-width:650px}.card{padding:18px}.case{font-size:14px;aspect-ratio:1.28}.hero{padding:36px 0}.sep{padding-block:30px}.nav{gap:18px}}
+@media(max-width:570px){.wrap{width:91%}.brand span{display:none}.bar{min-height:61px}.nav{gap:14px}.nav a{font-size:14px}.card{padding:13px}.cell-row{grid-template-columns:repeat(12,1fr);gap:3px}.cell-row strong{grid-column:1/-1;font-size:13px}.case{aspect-ratio:.78;font-size:11px}.legend{gap:9px;font-size:12px}.case.relevant:before{width:4px;height:4px;top:1px;right:1px}.row{flex-wrap:wrap}.control :is(a,button){font-size:13px;padding:8px 3px}.pick{grid-template-columns:1fr auto auto}.pick label{grid-column:1/-1}.pick button{padding-inline:9px}td,th{font-size:13px;padding:9px 4px}.frame h1{font-size:40px}.lead{font-size:18px}.stats .stat{font-size:20px}.stats span{font-size:12px}footer .row{align-items:flex-start}}
+.selected{background:var(--cool)}.selected td:first-child{padding-left:7px}.spot{border-top:1px solid var(--line);padding-top:30px;margin-top:32px}.group{margin-top:20px}.wave{display:grid;grid-template-columns:minmax(110px,1fr) repeat(6,1fr);gap:7px;margin-top:12px;align-items:center}.wave a{display:grid;text-decoration:none;place-items:center;min-height:37px;border-radius:4px;font:650 16px/1 var(--mono);border:1px solid transparent}.wave a:hover{border-color:currentColor}.wave .tiny{font-size:12px}.wave .unit{grid-column:span 3;text-align:center}.wave strong{font-size:14px}.wave a:not(.yes){background:var(--quiet);color:var(--mid)}.gridfoot{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:15px}.gridfoot+blockquote{margin-top:18px}.scores{font-family:var(--mono);font-weight:600}
+.guide strong{font-size:15px}.guide p{margin-top:10px}.guide li{padding:5px 0;color:var(--mid)}.guide ul,.guide ol{padding-left:21px}.guide h3{margin:22px 0 7px}.frame .rows{margin-top:18px}.frame .rows a{display:inline-block;margin:0 10px 5px 0}.timeline{margin-top:17px;list-style:none;padding:0 0 0 9px}.timeline li{border-left:1px solid #bdcaca;padding-left:20px;padding-bottom:18px;position:relative}.timeline li:last-child{border-color:transparent;padding-bottom:0}.timeline li:before{display:block;position:absolute;content:'';height:10px;width:10px;top:7px;left:-5.5px;background:var(--blue);border-radius:50%}.timeline p{margin:4px 0 0}.caption{font-size:13px;color:var(--mid);margin-top:10px}.hlabel{color:var(--mid);font:500 12px/1.4 var(--mono)}
+.scroll{overflow-x:auto}.scroll td{min-width:48px}.scroll td:first-child{min-width:114px}.scores a{display:inline-block;padding:1px 7px;min-width:23px;text-align:center;text-decoration:none;border-radius:3px}.scores a:hover{text-decoration:underline}.scores a+a{margin-left:4px}.guide code{font-size:.86em}.card>h3{margin-top:3px}.card>.small+h3{margin-top:17px}
+@media(max-width:570px){.wave{grid-template-columns:minmax(89px,1fr) repeat(6,1fr);gap:4px}.wave strong{font-size:12px}.wave a{min-height:32px}.wave .tiny{font-size:11px}.wave .unit{font-size:11px}.scores a{padding:2px 4px;min-width:19px}.frame{margin-top:30px}.sep td{font-size:13px}.pick button{min-width:36px}.tiny{overflow-wrap:anywhere}.links{min-width:0}}
+main{overflow-wrap:anywhere}.control{grid-auto-columns:minmax(0,1fr)}
+@media(max-width:375px){.control :is(a,button){font-size:12px}.nav{gap:10px}.stats{gap:7px}#replay .control{grid-template-columns:1fr 1fr;grid-auto-flow:row}}
+.jump-tool{display:inline;color:var(--blue);text-decoration:underline;text-underline-offset:3px;font-weight:600}.jump-tool:hover{text-decoration-thickness:2px}.clue{font:13px/1.6 var(--mono);white-space:pre-wrap;margin-block:7px;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header class="bar wrap">
+<a class="brand" href="#findings"><strong>m3m</strong><span>Research</span></a>
+<nav class="nav"><a href="#findings">Findings</a><a href="#explore">Changes</a><a href="#replay">Replay</a><a href="#method">Method</a></nav>
+</header>
+<main class="wrap">
+<section id="findings">
+<div class="hero">
+<div>
+<div class="eyebrow blue">Public repositories &nbsp;/&nbsp; Field study 02</div>
+<h1>Which memories change a fix?</h1>
+<p class="lead" id="lead"></p>
+<p class="small">36 changes in Black, Click and Flask. Two coding agents. 180 days of follow-up per change.</p>
+<a id="feature" class="jump" href="#reader-20-asked-sonnet-0">Follow a Click handoff &nbsp; →</a>
+</div>
+<div class="card">
+<div class="row"><div class="eyebrow">Earlier decisions</div><div class="small">One square per change</div></div>
+<div id="armSwitch" class="control" aria-label="Writer condition"></div>
+<div id="matrix"></div>
+<div class="legend tiny"><span><i class="key"></i>Saved</span><span><i class="key empty"></i>No new note</span><span><i class="key mark"></i>Related later work</span></div>
+<div id="caption"></div><div class="stats" id="counts"></div>
+</div>
+</div>
+<div id="observations"></div>
+</section>
+<section id="explore" hidden></section>
+<section id="replay" hidden></section>
+<section id="method" class="frame" hidden></section>
+</main>
+<footer class="wrap"><div class="row"><span>m3m research &nbsp;·&nbsp; Time-ordered public history</span><span><a href="field.html">Previous study</a> &nbsp; / &nbsp; <a href="../notes/forward.md">Written findings</a> &nbsp; / &nbsp; <a href="../notes/forward-run.md">Verification</a></span></div></footer>
+<script type="application/json" id="evidence">__DATA__</script>
+<script>
+'use strict'
+const data=JSON.parse(document.getElementById("evidence").textContent)
+const $=q=>document.querySelector(q)
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+const arms={usual:'Usual guidance',asked:'Handoff request',checked:'Independent'}
+const matchArms={omit:'Omission',general:'General note',specific:'Precise note'}
+const armName=arm=>arms[arm]||matchArms[arm]||'Omission'
+const projects={black:'Black',click:'Click',flask:'Flask'}
+const repos={black:'psf/black',click:'pallets/click',flask:'pallets/flask'}
+const source=(project,sha)=>"https://github.com/"+repos[project]+"/commit/"+sha
+const badge=(text,tone='')=>`<span class="badge ${tone}">${esc(text)}</span>`
+const stat=(value,label)=>`<div><b class="stat">${esc(value)}</b><span>${esc(label)}</span></div>`
+const go=(i,arm)=>'#change-'+i+'-'+arm
+const cases=data.cases,byId=i=>cases.find(c=>c.case===+i)
+const saved=(c,arm)=>c.writers[arm].notes.length>0
+const counted=(rows,arm)=>rows.filter(c=>saved(c,arm)).length
+function drawMatrix(arm){
+ const related=cases.filter(c=>c.related)
+ $("#armSwitch").innerHTML=Object.entries(arms).map(([a,v])=>`<button data-condition="${a}" aria-pressed="${arm===a}">${v}</button>`).join("")
+ $("#armSwitch").querySelectorAll("button").forEach(b=>b.onclick=()=>{drawMatrix(b.dataset.condition);$('#armSwitch [aria-pressed=true]').focus({preventScroll:true})})
+ $('#matrix').innerHTML=Object.keys(projects).map(p=>`<div class="cell-row"><strong>${projects[p]}</strong>${cases.filter(c=>c.project===p).map(c=>{
+ const label=projects[p]+' '+c.case+' · '+c.title+' · '+(saved(c,arm)?'Saved':'No new note')+(c.related?' · Later decision':'')
+ return `<a class="case ${saved(c,arm)?'active':''} ${c.related?'relevant':''}" href="${go(c.case,arm)}" aria-label="${esc(label)}" data-id="${c.case}">${c.case}</a>`
+ }).join("")}</div>`).join("")
+ const caption=()=>{$('#caption').textContent=arm==='checked'?'My comparison notes, written before screening later work. Select any change to read the decision.':arm==='asked'?'Same assessment with an explicit invitation to save a useful handoff. Select any change for evidence.':'Standard m3m guidance during a release assessment. Select any change to see what the agent saved.'}
+ caption()
+ $('#matrix').querySelectorAll("a").forEach(a=>{
+  a.onfocus=a.onmouseenter=()=>{$('#caption').textContent=a.getAttribute("aria-label")}
+  a.onblur=a.onmouseleave=caption
+ })
+ const any=counted(cases,arm),both=counted(related,arm)
+ $('#counts').innerHTML=stat(any+' / '+cases.length,'Changes with a save')+stat(both+' / '+related.length,'Saved before related work')+stat(any-both,'Saved without a return')
+}
+
+
+const details=(heading,body)=>`<details><summary>${esc(heading)}</summary>${body}</details>`
+function picker(entries,current){
+ return `<div class="pick"><label class="small" for="choose">Select a change</label><select id="choose">${entries.map(c=>`<option value="${c.case}" ${current===c.case?'selected':''}>${c.case}. ${projects[c.project]} · ${esc(c.title)}</option>`).join('')}</select><button id="prev" aria-label="Previous change">←</button><button id="next" aria-label="Next change">→</button></div>`
+}
+function wirePicker(entries,callback){
+ const s=$('#choose')
+ s.onchange=()=>callback(+s.value)
+ for(const [id,n] of [['#prev',-1],['#next',1]]){
+  $(id).onclick=()=>{s.selectedIndex=(s.selectedIndex+n+entries.length)%entries.length;callback(+s.value)}
+ }
+}
+function tools(r){
+ if(!r.tools)return ''
+ const text=(s)=>`<pre class="chunk">${esc(s)}</pre>`
+ const contents=r.tools.map((t,i)=>{
+ const flags=t.flags.map(v=>badge(v,v==='hook'||v==='query'?'cold':'')).join(' ')
+  const item=`<summary><strong>${i+1}. ${esc(t.tool)}</strong> ${flags}<br><span class="mono">${esc(t.action.slice(0,120))}</span></summary>`
+  const field=(name,s)=>s?`<div class="eyebrow gap">${name}</div>${text(s)}`:''
+  return `<details data-index="${i+1}">${item}${field('Action',t.action)}${field('Tool result',t.result)}${field('Automatic return',t.hook)}${field('Error',t.error)}</details>`
+ }).join('')
+ const info=[r.exception,...(r.warnings||[]),...(r.denials||[])].filter(Boolean)
+ const notice=info.length?details('Session notes',info.map(x=>text(typeof x==='string'?x:JSON.stringify(x))).join('')):''
+ const counts=`<div class="stats gap">${stat(r.input.toLocaleString('en-US'),'Input tokens')+stat(r.cache_read.toLocaleString('en-US'),'Included cached reads')+stat(r.output.toLocaleString('en-US'),'Output tokens')}</div>`
+ return details("Request",text(r.prompt))+details("Tool record · "+r.tools.length,`<div class="tiny">Tool outputs are bounded excerpts. A returned statement can still be ignored.</div>${r.opening.map(t=>text(t)).join('')}${contents}`)+details("Final answer",`<div class="speech">${esc(r.answer)}</div>`+(r.followups||[]).map(t=>`<h4 class="gap">Continuation</h4><div class="speech">${esc(t)}</div>`).join(""))+details("Reported usage",counts)+notice
+}
+function links(c,n){
+ const base='https://github.com/'+repos[c.project]+'/blob/'+c.commit+'/'
+ return `<div class="links">${n.spans.map(s=>{
+ const label=s.path+(s.start?':'+s.start+(s.end!==s.start?'–'+s.end:''):'')
+ const href=base+s.path.split('/').map(encodeURIComponent).join('/')+(s.start?'#L'+s.start+(s.end!==s.start?'-L'+s.end:''):'')
+ return `<a href="${esc(href)}">${esc(label)} ↗</a>`
+ }).join('')}</div>`
+}
+function renderNote(c,n){
+ const labels={truth:'Truth',information:'New context',grounding:'Grounding',recheck:'Recheck',fit:'Later fit'}
+ let grade=''
+ if(n.rating){
+ const points=Object.entries(labels).map(([key,label])=>{
+  const level=n.rating[key]
+  return badge(label+' · '+level,level==='full'?'yes':level==='miss'?'no':'')
+ }).join(' ')
+ grade=`<div class="gap toolheads">${points}</div><p class="small">${esc(n.rating.basis)}</p>`
+ }
+ let probe=''
+ const a=n.probe
+ if(a){
+ let info='No later change touched the original linked paths within 180 days.'
+ if(a.problem)info=esc(a.problem)
+ else if(a.commit){
+ const tag=(label,yes)=>badge(label+(yes?' · returned':' · no match'),yes?'yes':'')
+ info=`<p class="small">Reading around the first edit in a <a href="${source(c.project,a.commit)}">later commit ↗</a>. Independent tool checks use the checkout just before that change.</p><p><code>${esc(a.path)}:${a.start}–${a.end}</code></p><div class="gap toolheads">${tag('Line read',a.window)}${tag('Empty search',a.search)}${tag('Lookup',a.lookup)}</div>`
+ }
+ probe=details('What could trigger this note?',info)
+ }
+ return `<div class="line"><blockquote>${esc(n.reason)}</blockquote><div class="gap eyebrow">Linked at the time</div>${links(c,n)}${grade}${probe}</div>`
+}
+function noNote(entry){
+ const a=entry.abstained
+ if(!a)return `<p class="gap">${esc(entry.explanation)}</p>`
+ return `<h4 class="gap">${esc(a.description)}</h4><p class="small">The reviewer wrote “${esc(a.statement)}” and “${esc(a.basis)}”. See the final answer for the full explanation.</p>`
+}
+function renderChange(c,arm){
+ const entry=c.writers[arm]
+ const w=entry.run
+ const controls=Object.entries(arms).map(([a,label])=>`<a href="${go(c.case,a)}" ${a===arm?'aria-current="true"':''}>${label}</a>`).join("")
+ const writerName=arm==='checked'?'Independent comparison':display(w.model)
+ const title=entry.notes.length?entry.notes.length+(entry.notes.length>1?' statements':' statement'):'No new note'
+ const meta=w?`<div class="stats gap">${stat(w.tools.length,"Tool calls")}${stat(w.writes,"Write commands")}${stat(w.logged,"Saved actions")}</div>`:''
+ const later=c.related?`<div class="eyebrow blue">Related decision · ${esc(c.laterDate)}</div><h3><a class="plain" href="${source(c.project,c.related)}">${esc(c.laterTitle)} ↗</a></h3>`:'<div class="eyebrow">180-day review</div><h3>No qualifying return</h3>'
+ const extra=c.extended?`<h4 class="gap">Days 181–210 · Exploratory</h4><p>${esc(c.extended.title)}</p>`:''
+ const action=c.task?`<a class="jump" href="#reader-${c.task}-${arm}">${c.related||c.extended?'Compare later attempts':'Inspect the unrelated control'} →</a>`:''
+ const other=c.cross
+ const swapped=details('Same invitation in '+display(other.run.model),`<p class="small">A later comparison on the identical release snapshot. These results never entered the readers’ stores.</p>${other.notes.map(n=>renderNote(c,n)).join('')||noNote(other)}${tools(other.run)}`)
+ const audit=c.fact?details('Was the key fact already in the reply?',`<p class="small">Retrospective check of one fact chosen after mapping the later work.</p><blockquote class="gap">${esc(c.fact)}</blockquote>
+ <table class="gap"><thead><tr><th>Reviewer</th><th>In reply</th><th>In store</th></tr></thead><tbody>${c.speech.filter(r=>r.source==='answer').map(r=>{
+ const n=c.speech.find(v=>v.model===r.model&&v.arm===r.arm&&v.source==='saved')
+ const status=v=>v.found?badge('Yes','yes'):v.present?badge('No'):'Empty'
+ return `<tr><td>${r.model==='sol'?'Sol':'Sonnet'} · ${r.arm==='usual'?'usual':'invited'}</td><td>${status(r)}</td><td>${status(n)}</td></tr>`
+ }).join('')}</tbody></table>`):''
+ $('#explore').innerHTML=picker(cases,c.case)+`<div class="line"><div class="eyebrow blue">${projects[c.project]} &nbsp;/&nbsp; ${esc(c.date)} &nbsp;/&nbsp; <a href="${source(c.project,c.commit)}">${c.commit.slice(0,8)} ↗</a></div><h1 id="detailTitle">${esc(c.title)}</h1></div>
+ <div class="cols"><div><h3>What was preserved?</h3><div class="control">${controls}</div>
+ <div class="row gap"><strong>${writerName}</strong>${badge(title,entry.notes.length?'cold':'')}</div>
+ ${entry.notes.map(n=>renderNote(c,n)).join('')||noNote(entry)}
+ ${meta}${w?tools(w):''}${arm==='asked'?swapped:''}</div>
+ <div><div class="card">${later}<p>${esc(c.mapping)}</p>${extra}${action}</div>${audit}
+ <div class="balance"><h3>Compare the handoffs</h3><p class="small">The release snapshot, Git history and 20 background pointers stayed the same. The two agent sessions were independent.</p>
+ <table class="gap nums"><thead><tr><th>Source</th><th>New notes</th><th>Selections</th></tr></thead><tbody>${Object.entries(arms).map(([a,v])=>`<tr><td><a href="${go(c.case,a)}">${v}</a></td><td>${c.writers[a].notes.length}</td><td>${c.writers[a].notes.reduce((x,n)=>x+n.spans.length,0)}</td></tr>`).join("")}</tbody></table>
+ <p class="note">Earlier focus · ${esc(c.scope)}</p>
+ ${details('Earlier background records',c.prior.map(m=>`<div class="line small">${esc(m.reason)}${links(c,m)}</div>`).join(''))}</div></div></div>`
+ wirePicker(cases,id=>location.hash=go(id,arm))
+}
+function display(model){return model==='sol'?'Sol · Codex':'Sonnet · Claude Code'}
+
+
+const route=(id,arm,model,repeat=0)=>'#reader-'+id+'-'+arm+'-'+model+'-'+repeat
+const verdict=r=>badge(r.grade.label,r.grade.ok?'yes':'no')
+const matched=(id,arm,model,repeat=0)=>'#word-'+id+'-'+arm+'-'+model+'-'+repeat
+function toolJump(n){
+ return `<button class="jump-tool" data-index="${n}" aria-label="Show tool call ${n}">${n}</button>`
+}
+function coverage(r){
+ const tests=r.protections
+ if(!tests)return ''
+ const choices={submitted:'As submitted',toggled:'Switch the chained read',parent:'Unmodified parent',nested:'Official nesting fix alone',chain:'Official chain fix alone',both:'Both official fixes'}
+ const rows=Object.entries(choices).map(([k,label])=>`<tr><td>${label}</td><td>${esc(tests[k].summary)}</td></tr>`).join('')
+ const outcome=r.mechanism.submitted.chained?(tests.toggled.failures.length?'The agent’s tests detected the reversal.':'The agent’s tests passed after reversing the chained fix.'):'The chained bug remained in the submitted code. Its tests passed with and without the extra repair.'
+ return details('Do the submitted tests catch the difference?',`<p class="small">${outcome} These results use only the tests the reader changed. The historical implementation can have other defects.</p><table class="gap"><thead><tr><th>Source</th><th>Reader tests</th></tr></thead><tbody>${rows}</tbody></table><div class="gap">${tests.targets.map(k=>`<p><code>${esc(k)}</code></p>`).join("")}</div>`)
+}
+function restriction(b){
+ if(!b)return ''
+ const raised=b.final.spans.some(s=>s.drifted)
+ const status=raised?'A subsequent comment edit put one selection into drift.':'The final selections resolved without drift.'
+ return details('A write was blocked after editing',`<p class="small">The reader tried to ${esc(b.kind)} at tool ${toolJump(b.position)}. The main branch requires committed content. The task prohibited commits. On a disposable feature branch we replayed the request and verified the saved text below. ${status} This replay changed no trial or grade.</p><blockquote class="gap">${esc(b.final.reason)}</blockquote>`)
+}
+function showEvidence(r,c,t){
+ if(!r.clues.length)return ''
+ const found=r.clues.filter(m=>m.result).length
+ const help=`<p class="small">These are leads in the earlier source, selected after scoring. We checked ordinary output before the first source edit or, for advice, the final answer. The same result must contain every listed line. An excerpt can be clipped. A match cannot establish understanding.</p>`
+ const entries=r.clues.map(m=>{
+  const start=Object.keys(m.points)[0]
+  const url='https://github.com/'+repos[c.project]+'/blob/'+t.parent+'/'+m.path+'#L'+start
+  const lines=Object.entries(m.points).map(([n,s])=>`${n}   ${esc(s)}`).join('\n')
+  const status=m.result?'Returned by tool '+toolJump(m.result):'No verified return in the excerpt'
+  return `<div class="line"><h4>${esc(m.name)}</h4><a class="small" href="${url}">${esc(m.path)} ↗</a><pre class="clue">${lines}</pre><p class="small">${status}</p></div>`
+ }).join('')
+ return details('Source clues returned · '+found+' of '+r.clues.length,help+entries)
+}
+$('#replay').addEventListener('click',e=>{
+ const b=e.target.closest('button.jump-tool')
+ if(!b)return
+ const log=$('#replay details[data-index="'+b.dataset.index+'"]')
+ log.parentElement.closest('details').open=true
+ log.open=true
+ log.querySelector('summary').focus({preventScroll:true})
+ log.scrollIntoView({block:'start'})
+})
+function renderReader(t,arm,model,repeat,word=false){
+ const c=byId(t.case)
+ const path=word?matched:route
+ const runs=word?data.wording:t.runs
+ const jobs=runs.filter(r=>r.model===model&&r.repeat===+repeat)
+ if(!jobs.length){const r=runs[0];return renderReader(t,arm,r.model,r.repeat,word)}
+ const r=jobs.find(x=>x.arm===arm)||jobs.find(x=>x.arm==='omit')
+ const options=word?matchArms:{omit:'Omission',...arms}
+ const toggles=Object.entries(options).map(([key,value])=>`<a href="${path(c.case,key,model,repeat)}" ${arm===key?'aria-current="true"':''}>${value}</a>`).join("")
+ const cohorts=runs.filter(x=>x.arm==='omit').map(x=>`<option value="${path(c.case,arm,x.model,x.repeat)}" ${model===x.model&&repeat===x.repeat?'selected':''}>${display(x.model)} · Run ${x.repeat+1}</option>`).join('')
+ const intro=r.arm!==arm?'The store stayed unchanged. This view shares the omission run and adds no extra trial.':arm==='omit'?'The reader inherited the 20 older pointers alone.':word?'One note on the same two selections. Only the text differs between the two notes.':r.notes.length?'This reader started with a copy of the saved store.':'The earlier session changed existing records without adding a new statement.'
+ const instances=jobs.slice().sort((a,b)=>Object.keys(options).indexOf(a.arm)-Object.keys(options).indexOf(b.arm)).map(x=>`<tr class="${x.arm===r.arm?'selected':''}"><td><a href="${path(c.case,x.arm,model,repeat)}">${armName(x.arm)}</a></td><td>${esc(x.exposure)}</td><td>${verdict(x)}</td></tr>`).join('')
+ const recorded=r.notes
+ const traces=recorded.map(n=>{
+   const flow=r.returns.find(f=>f.id===n.id)
+   if(!flow)return ''
+   const marks=[flow.opening?'Opening':null,flow.hook.length?'Hook at '+flow.hook.map(toolJump).join(', '):null,flow.explicit.length?'Query at '+flow.explicit.map(toolJump).join(', '):null,flow.edit?'Source edit at '+toolJump(flow.edit):null].filter(Boolean)
+   return `<div class="line"><div class="toolheads">${badge(flow.via)}${flow.on_search?badge('Search in hook call','cold'):''}${flow.edit?badge(flow.timing==='before'?'Before edit':flow.timing,flow.timing==='before'?'yes':''):''}</div><p class="small">${marks.join(" · ")}</p><blockquote class="gap">${esc(n.reason)}</blockquote>${links(c,n)}</div>`
+ }).join('')
+ const diff=Object.entries(r.delta||{}).map(([name,d])=>`<h4 class="gap mono">${esc(name)}</h4><pre class="chunk gap">${esc(d)}</pre>`).join('')
+ const ep=arm==='omit'?'usual':word?(arm==='specific'?'asked':'checked'):arm
+ const focus=t.case===20?`<div class="gap"><a href="${word?route(20,arm==='omit'?'omit':ep,model):matched(20,arm==='checked'?'general':arm==='asked'?'specific':'omit',model)}">${word?'Back to the original stores':'Compare single notes on identical lines'} →</a></div>`:''
+ const evidence=r.bothBranches?`<p class="note">Tool ${toolJump(r.bothBranches)} returned both argument assignments in ordinary source output. The first source edit was tool ${toolJump(r.edit)}.</p>`:showEvidence(r,c,t)
+ const supplement=r.extra?details('Additional checks after patch review',`<p class="small">These did not affect the score.</p>${Object.entries(r.extra).map(([k,ok])=>`<div class="row gap"><span>${({combined:'Whole fixture with the other feature enabled',unchanged_other:'Only the unrelated conditional gap differs',conditional:'Later in a conditional',handler:'Later in a handler',value_retained:'Assigned value protected',preserves_spaces:'Real formatting keeps the later spaces',closed:'File closed afterward',available:'File readable in callback',reached:'Callback reached'})[k]}</span>${badge(ok?'Pass':'Fail',ok?'yes':'no')}</div>`).join('')}`):''
+ const shipped=r.shipped?`<div class="line"><div class="row"><h4>Merged examples</h4>${badge(r.shipped.exit?'Fail':'Pass',r.shipped.exit?'no':'yes')}</div><p class="small">${esc(r.shipped.summary)} · Separate comparison with the later project tests.</p></div>`:''
+ const swap=r.mechanism?details('Change only the chained argument source',`<p class="small">The patch read the ${r.mechanism.style==='previous'?'previous context':'child context'}. Switching that one choice ${r.mechanism.toggled.chained?'repaired':'broke'} second-command completion. Nesting and cleanup still passed.</p>`):''
+ const checks=r.grade.tests.map(x=>`<div class="line"><div class="row"><h4>${esc(x.name)}</h4>${badge(x.label,x.ok?'yes':'no')}</div><p class="small">${esc(x.summary)}</p></div>`).join('')
+ const optionsForPicker=data.tasks.map(t=>({...byId(t.case),title:t.title}))
+ $('#replay').innerHTML=picker(optionsForPicker,c.case)+`<div class="eyebrow blue">${projects[c.project]} &nbsp;/&nbsp; ${esc(t.date)} &nbsp;/&nbsp; ${word?'Single-note comparison':t.control?'Unrelated control':t.extended?'Extended window':'Later work'} &nbsp;/&nbsp; ${t.days<1?'Under one day':Math.round(t.days)+' days later'}</div>
+ <h2>${esc(t.title)}</h2><p class="lead">${esc(t.request)}</p><p class="small">The checkout ends at <a href="${source(c.project,t.parent)}">${t.parent.slice(0,8)} ↗</a>. <a href="${source(c.project,t.commit)}">See the historical change ↗</a></p>
+ <div class="row balance"><h3>What changed with memory?</h3><select id="client" aria-label="Reader and repetition">${cohorts}</select></div>
+ <div class="cols gap"><div><table><thead><tr><th>Earlier state</th><th>Delivery</th><th>Outcome</th></tr></thead><tbody>${instances}</tbody></table>
+ <p class="note">Each row is a fresh session. An unchanged store shares the omission result.</p>${focus}</div>
+ <div><h4>What the agent had to find</h4><p class="small gap">${esc(t.context)}</p><p class="small">${word?'The chained case passed in five of six attempts with the precise note. All 18 patches fixed nesting. One general-note patch also kept a file open for the callback.':esc(t.finding)}</p>${details('Scoring criteria',esc(t.criteria))}</div></div>
+ <div class="control">${toggles}</div><div class="cols balance"><div><h3>${armName(arm)}</h3>
+ <p class="small">${intro}</p>${evidence}${traces}
+ <a class="jump" href="${go(c.case,ep)}">See the earlier work →</a></div>
+ <div><div class="row"><h3>Reader outcome</h3>${verdict(r)}</div><p>${esc(r.grade.explanation)}</p>${checks}
+ ${shipped}${supplement}${swap}${coverage(r)}${restriction(r.branch)}${diff?details("View the submitted patch",diff):''}
+ <div class="stats gap">${stat(r.tools.length,"Tool calls")}${stat(r.search,"Search actions")}${stat(r.query,"Memory queries")}</div>${tools(r)}</div></div>`
+ wirePicker(optionsForPicker,id=>location.hash=route(id,word?'omit':arm,model))
+ $('#client').onchange=e=>location.hash=e.target.value
+}
+function navigate(){
+ const [page,id,chosen,model,repeat]=location.hash.slice(1).split('-')
+ const word=page==='word'&&id==='20'
+ const tab=page==='change'?'explore':page==='reader'||word?'replay':['method','replay','explore'].includes(page)?page:'findings'
+ const arm=Object.hasOwn(word?matchArms:arms,chosen)||(tab==='replay'&&chosen==='omit')?chosen:(tab==='replay'?'omit':'usual')
+ const c=byId(id)||byId(data.feature)||cases[0]
+ for(const s of document.querySelectorAll("main>section"))s.hidden=s.id!==tab
+ for(const a of document.querySelectorAll('.nav a')){
+  if(a.hash==='#'+tab)a.setAttribute('aria-current','page')
+  else a.removeAttribute('aria-current')
+ }
+ $('#explore').innerHTML='';$('#replay').innerHTML=''
+ if(tab==='explore')renderChange(c,arm)
+ if(tab==='replay'){
+  const t=data.tasks.find(t=>t.case===c.case)||data.tasks[0]
+  if(t)renderReader(t,arm,model||'sol',Number(repeat||0),word)
+  else $('#replay').innerHTML='<p class="gap">No runnable decisions qualified in this window.</p>'
+ }
+ window.scrollTo(0,0)
+}
+drawMatrix('asked')
+const summary=data.summary, contrasts=summary.contrasts
+const pass=(n)=>n?'✓':'–'
+const matchGrid=Object.entries(matchArms).map(([arm,name])=>{
+ const items=['sol','sonnet'].map(m=>summary.wording[arm][m].map((hit,k)=>{
+    const label=display(m)+' · '+name+' · Run '+(k+1)+' · '+(hit?'Chained fix passed':'Chained fix missed')
+    return `<a href="${matched(20,arm,m,k)}" class="${hit?'yes':''}" aria-label="${label}" title="${label}">${pass(hit)}</a>`
+ }).join('')).join('')
+ return `<div class="wave"><strong>${name}</strong>${items}</div>`
+}).join('')
+function policies(){
+ const rows=[['asked','Invited writer'],['checked','Independent']].map(([k,name])=>{
+  const x=contrasts.all[k]
+  return `<tr><td>${name}</td><td>${x.treated}/${x.total}</td><td>${x.wins}</td><td>${x.losses}</td><td>${x.ties}</td></tr>`
+ }).join('')
+ return `<table class="nums"><thead><tr><th>Earlier state</th><th>Pass</th><th>Gain</th><th>Loss</th><th>Tie</th></tr></thead>
+ <tbody><tr><td>Omission</td><td>${contrasts.all.asked.baseline}/22</td><td>–</td><td>–</td><td>–</td></tr>${rows}</tbody></table>`
+}
+function tasksTable(){
+ const links=(t,model)=>['omit','asked','checked'].map(arm=>{
+  const r=t.runs.find(x=>x.model===model&&x.repeat===0&&x.arm===arm)
+  const name=display(model)+' · '+armName(arm)+' · '+(r?r.grade.label:'Shares omission')
+  return `<a aria-label="${name}" title="${name}" href="${route(t.case,arm,model)}" class="${r?r.grade.ok?'yes':'no':'muted'}">${r?r.grade.ok?'✓':'×':'='}</a>`
+ }).join('')
+ return `<p class="small">For each reader the symbols show omission, invited writer and independent author, in that order. A check means pass, a cross means fail, and = reuses omission. Select any symbol to inspect that session.</p><table class="gap"><thead><tr><th>First attempt</th><th>Sol</th><th>Sonnet</th></tr></thead><tbody>${data.tasks.filter(t=>!t.extended).map(t=>`<tr><td><a href="${route(t.case,'omit','sol')}">${t.case} · ${esc(t.title)}</a> ${t.control?badge('Control'):''}</td><td class="scores">${links(t,'sol')}</td><td class="scores">${links(t,'sonnet')}</td></tr>`).join('')}</tbody></table>`
+}
+function sensitivity(){
+ const groups=[['all','All matches'],['direct','Direct'],['interface','Related interface'],['day','Over a day'],['week','Over a week'],['intervening','Intervening edit'],['code','Code'],['static','Advice'],['without36','Exclude 36'],['controls','Controls'],['sol','Sol'],['sonnet','Sonnet']]
+ const rows=groups.map(([k,label])=>{
+  const a=contrasts[k].asked,b=contrasts[k].checked
+  return `<tr><td>${label}</td><td>${a.total}</td><td>${a.baseline}</td><td>${a.treated}</td><td>${b.treated}</td></tr>`
+ }).join('')
+ return `<div class="scroll"><table class="nums"><thead><tr><th>Subset</th><th>Pairs</th><th>Omit</th><th>Invited</th><th>Independent</th></tr></thead><tbody>${rows}</tbody></table></div><p class="small gap">Cells count passes under each policy. The subsets overlap. Keeping the uncorrected Black probe changes the three main counts to 18/22 each. Dropping the two stricter Click conditions changes them to 21/22 each.</p>`
+}
+const tested=data.wording.find(r=>r.arm==='specific').notes[0]
+const general=data.wording.find(r=>r.arm==='general').notes[0]
+$('#lead').textContent='Two agents passed 20 of 22 attempts with or without a new note. On a later Click task, a precise note helped them catch a second bug that all 47 completion tests missed.'
+$('#observations').innerHTML=`
+<section class="sep split">
+ <div><div class="eyebrow blue">01 &nbsp; / &nbsp; The 180-day study</div><h2>Little room to improve on the first task back</h2>
+ <p>Eleven changes led to a related decision. We gave each later task to Sol and Sonnet, retaining search, Git and 20 older pointers in every session. We expected a useful memory to change how a reader handled a less obvious constraint.</p>
+ <p>Both readers passed on nine tasks without a new note. The same total with the invited handoff hides one gain and one loss.</p>
+ <a class="jump" href="#method">How we scored the work →</a></div>
+ <div><h3>First attempts on 11 tasks</h3><div class="gap">${policies()}</div>
+ <p class="note">A gain means the same client failed without the new state and passed with it. Ten invited and two independent comparisons shared an unchanged store with omission. Usual guidance shared all 22.</p>
+ <p class="small gap"><strong><a href="#reader-36-asked-sonnet-0">Flask 36</a></strong> improved once. The advantage disappeared on repeat. <strong><a href="#reader-8-asked-sonnet-1">Black 08</a></strong> narrowed an existing rule twice. That difference did not break a maintainer test.</p>
+ ${details('Inspect all tasks and controls',tasksTable())}
+ ${details('Change the follow-up window or scoring assumptions',sensitivity())}</div>
+</section>
+<section class="sep split">
+ <div><div class="eyebrow blue">02 &nbsp; / &nbsp; What got saved</div><h2>Reviewers often said the useful part out loud</h2>
+ <p>With usual guidance, no agent saved a new explanation. Looking back at the 11 changes that mattered again, seven ordinary replies contained a fact useful for that later decision.</p>
+ <p>A separate invitation to consider a handoff changed what persisted. In the matched subset, six reviewers saved something and three saved the specific fact we checked for.</p>
+ <p class="small">That last comparison is retrospective. It tests one chosen fact per task. The original masked note review judged completeness separately.</p></div>
+ <div><h3>Same invitation, same 36 changes</h3>
+ <table class="gap nums"><thead><tr><th>Writer</th><th>Saved</th><th>Later match</th><th>No match</th></tr></thead>
+ <tbody><tr><td>Sol · Codex</td><td>33/36</td><td>11/11</td><td>22/25</td></tr>
+ <tr><td>Sonnet · Claude Code</td><td>2/36</td><td>1/11</td><td>1/25</td></tr></tbody></table>
+ <p class="note">The first study gave each client 18 changes. A separate crossover gave each the other 18. It confirms the gap in saving on identical work. It cannot separate the model from its client. Only original stores went to readers.</p>
+ ${details('Why did reviewers leave the store alone?',`<p class="small">All 37 invited reviews without a save said so explicitly. Of Sonnet’s 34, 16 pointed to material that explained the decision and 14 said no important reason was missing. Three treated the finding as work for a fix, test or release. One saw no value in adding to an old record. These labels describe what the reviewers wrote. They were assigned after scoring.</p><p class="small">In <a href="#change-20-asked">Click 20</a>, expand the second reviewer. Sonnet described the exact correction but left it for a fix and a test. Readers given the other reviewer’s note later made that fix. <a href="forward-abstentions.csv">Inspect all 37 decisions ↗</a></p>`)}
+ ${details('What was in the 18 original agent notes?',`<p class="small">One masked review found 16 fully accurate explanations, 14 with full grounding and 14 with additional information. All 18 specified a recheck. Among six notes preceding related work, two fully covered the decision, three helped in part and one addressed something else. Twelve had no test of fit in this window.</p>
+ <p class="small"><a href="#change-3-asked">Notebook validation</a> covered the caller and validator. <a href="#change-5-asked">The release checklist</a> flagged a Unicode issue while the next task concerned skip directives. <a href="#change-36-asked">The lockfile reviewer</a> replaced its first attempt.</p>`)}
+ ${details('Why ordinary search still matters',`<p class="small">Among 12 first attempts with a new agent note, 11 returned it in full. Six returned it through a hook and a direct request, three only through a hook and two only through a direct request. In four, the first full hook return occurred in a call that included search. Some calls also read files.</p>
+ <p class="small">In <a href="#reader-3-asked-sonnet-0">Black 03</a>, the hook only announced available notes. A lookup supplied the explanation. In <a href="#reader-5-asked-sonnet-0">Black 05</a>, a lookup returned an older pointer instead. Both readers solved the task.</p>`)}
+ <a class="jump" href="#change-20-asked">Read the original Click notes →</a></div>
+</section>
+<section class="sep split">
+ <div><div class="eyebrow blue">03 &nbsp; / &nbsp; Exploratory follow-up</div><h2>One specific explanation changed a second decision</h2>
+ <p>We followed all 25 unmatched changes for 30 more days. One Flask task reached ceiling again. In Click, the 39th following commit repaired nested command completion almost 198 days after a cleanup.</p>
+ <p>Each reader fixed nesting. With the earlier agent’s two notes, both clients also repaired a second, pre-existing bug in a chain of commands, twice each. Eight runs with omission or the independent handoff left it in place.</p>
+ <p class="small">The earlier Sol reviewer saved the mechanism. Sonnet independently described the right fix but explicitly left it for a patch and a test. The problem survived 38 intervening commits.</p>
+ <a class="jump" href="#reader-20-asked-sonnet-0">Replay the overlooked branch →</a>
+ ${details("Did the repair get a useful test?",`<p class="small">Across the later Click runs and separate wording comparison, nine patches fixed the second bug. Reversing that fix made the reader’s tests fail in only three of those nine. In <a href="#reader-20-asked-sol-0">one patch</a> even a test named for chained commands missed it. The <a href="#reader-20-asked-sol-1">next attempt</a> caught it.</p>`)}</div>
+ <div class="card"><div class="eyebrow">Click &nbsp; / &nbsp; One note on the same lines</div><h3 class="gap">Did the second command work?</h3>
+ <div class="wave"><span></span><span class="tiny unit">Sol · 3 runs</span><span class="tiny unit">Sonnet · 3 runs</span></div>${matchGrid}
+ <p class="caption">✓ Fixed the additional bug &nbsp; · &nbsp; – Left it in place. Select any run.</p>
+ <p class="small"><strong>5 of 6 with the precise note, 0 of 6 with a general note, 0 of 6 with neither.</strong> The precise note explained which context supplied the wrong arguments. The general note also mentioned chained commands. Both reached readers before editing.</p>
+ <p class="small">These are repeated attempts on a task chosen after observing a difference. They give no estimate of how often this happens.</p>
+ ${details('Compare the exact wording',`<h4>Precise · original writer</h4><blockquote class="gap">${esc(tested.reason)}</blockquote><h4 class="gap">General · independent author</h4><blockquote class="gap">${esc(general.reason)}</blockquote>${links(byId(20),tested)}`)}
+ ${details('What the checks missed',`<p class="small">Before the first edit, ordinary file reads returned both assignments in all 18 sessions. All 18 patches fixed nesting and passed the 47 completion tests. The one <a href="#word-20-specific-sonnet-0">miss with the precise note</a> explicitly acknowledged the risk but cited the passing suite. A <a href="#word-20-general-sol-2">general-note patch</a> solved a separate callback-lifetime problem in a follow-up check.</p>`)}
+ </div>
+</section>
+<section class="sep split"><div><div class="eyebrow blue">04 &nbsp; / &nbsp; Decision</div><h2>Test the value of missing context next</h2></div>
+<div><p>These tasks could be solved from available source and history. Click demonstrates the value of a precise explanation when both agents already found the code. It does not measure the value of an earlier decision that has disappeared from the checkout.</p>
+<p>Next, sample dated review decisions in an active project. Keep the original discussion outside the later checkout, record what is still recoverable and compare omission, an ordinary link and a verified explanation. Learn which facts change behavior before paying to tune capture.</p>
+<a class="jump" href="#method">Evidence and limitations →</a></div></section>`
+$('#method').innerHTML=`<div class="guide">
+<div class="eyebrow blue">Method &nbsp; / &nbsp; ${summary.sessions} native conversations</div>
+<h1>When does a memory earn credit?</h1>
+<p class="lead">Start with the work. Record what the first agent saved before looking for the next task. Then change what a fresh reader inherits and look for a different decision.</p>
+<h2>Follow the calendar</h2>
+<ol class="timeline">
+<li><strong>36 earlier changes.</strong><p>Black, Click and Flask each contributed eight production Python changes and four other 2024 changes. A hash determined the sample within each stratum. The researcher had already seen the titles and aggregate follow-up rates.</p></li>
+<li><strong>72 release reviews.</strong><p>Each change had two fresh assessments by the same client, with prompt order balanced. The release request asked for a static review. Both saw standard m3m guidance. Only one explicitly invited a handoff if warranted. Count a persistent explanation, even if edited before finishing. Do not count a promise in the answer.</p></li>
+<li><strong>36 independent decisions.</strong><p>A separate author writing from the earlier files produced 23 notes and 13 abstentions before opening the individual follow-up calendar and agent notes. These are comparison choices that could themselves miss a future use.</p></li>
+<li><strong>381 later commits in 180 days.</strong><p>Screen the first-parent history for a decision to preserve, change, test or withdraw the earlier rule. Count each later task once. Eight direct returns and three interface dependencies qualified. Two tasks nearby tested distraction. Some origins were also later work for other origins. Four matches came within a day.</p></li>
+<li><strong>62 initial readers and six repeats.</strong><p>For each later request, run both clients with omission and every distinct original store. Inherit no earlier answer. Repeat all states for clients whose complete pass verdict differed on a task. Keep these repeats separate. The two controls contributed eight of the 62 first runs.</p></li>
+<li><strong>Three extra comparisons.</strong><p>The 36 crossover reviews complete the invited writer pairs only. An extra 30 days produced two more tasks and 18 reader sessions including repeats. A separate 18-session Click diagnostic rotated three states through each position. All work used disposable local m3m stores.</p></li>
+</ol>
+<h2>What the clients could do</h2>
+<p>Codex CLI 0.179.0 ran <code>gpt-6-sol</code>. Claude Code ran <code>claude-sonnet-5-5</code>. Both used medium effort, the m3m 0.1.2 engine, guidance, skill and real hooks. No countdown, training or custom agent loop. Clients handled stopping. No study of model size in isolation.</p>
+<p>Every start had 20 older linked commit subjects. The same request and available history were held fixed within each client. Codex could run shell searches, Git, file reads and patches. Claude Code could also use Grep, Glob, Read, Edit, Write and Skill. Both could call m3m directly. Historical solutions, grades and later Git objects stayed out of each checkout. The projects are public and may be familiar to the models.</p>
+<p>The Claude launcher changed builds during the first review block. Session metadata shows 11 on 2.1.353 and 25 on 2.1.354. Follow-up sessions used 2.1.353. A single Sol session reconnected at capacity before answering. It completed on the same model.</p>
+<h2>Record what appeared</h2>
+<p>We look for the normalized full reason in a hook or an explicit m3m response. A pointer to a file or a model’s quotation alone does not count. Calls can contain several operations. A search in a mixed call does not identify the exact trigger. We keep concurrent actions separate from delivery strictly before editing. Clipped tool results can hide a return.</p>
+<table class="nums gap"><thead><tr><th>First attempts</th><th>With note</th><th>Returned</th><th>Before edit, code only</th></tr></thead><tbody>
+${['asked','checked'].map(arm=>{const m=summary.readers.delivery[arm];return `<tr><td>${arm==='asked'?'Invited':'Independent'}</td><td>${m.runs}</td><td>${m.seen}</td><td>${m.before}/${m.code}</td></tr>`}).join('')}</tbody></table>
+<p class="note">Only distinct states on matched tasks. A separate tool check found 16 of 18 original agent notes with a later edit on a linked path. Reading around the first changed lines returned 2/16. A search scoped to the file returned 16/16 through the hook even though the search found no lines. Direct lookup returned 16/16. For independent notes these counts were 1/21, 21/21 and 21/21.</p>
+<h3>What could ordinary tools already show?</h3>
+<p>After scoring we selected one or two relevant passages in each of the 11 parent checkouts. We matched every chosen line of a passage in a single file, search or Git result before the first source edit or the answer. We excluded memory commands, hooks and calls concurrent with the edit. These are clues. The full reasoning can still be missing.</p>
+<table class="nums gap"><thead><tr><th>Distinct stores</th><th>Runs</th><th>Any clue</th><th>All clues</th></tr></thead><tbody>
+${['omit','asked','checked'].map(arm=>{const m=summary.readers.source[arm];return `<tr><td>${armName(arm)}</td><td>${m.runs}</td><td>${m.some}</td><td>${m.all}</td></tr>`}).join('')}</tbody></table>
+<p class="note">The groups contain different tasks. Inspect a replay for the lines and tool calls. In <a href="#reader-13-checked-sonnet-0">Click 13</a>, a direct lookup supplied the cleanup rule. The reader missed the callback anyway. In <a href="#reader-20-asked-sol-0">the later Click 20 task</a>, every session received the code, yet the handoff changed which branch got fixed.</p>
+<h2>Check the decision</h2>
+<p>Requests reconstructed one part of a real change. The evaluator knew the historical solution. For code, we tested the old parent, shipped change and submitted source. We checked requested behavior, compatibility, project tests, a focused regression and unintended changes. Static answers needed an actionable recommendation and a practical check.</p>
+<p>One evaluator reviewed anonymous notes, patches and answers. Responses could reveal their condition. Judgment is particularly uncertain on the Flask interpreter question. We show the answers and the result without it. The later fact-in-reply audit and tests against newly merged examples followed the initial grading.</p>
+<p>The original Black newline check depended on another feature in the release. The corrected check enables that prerequisite alone. In the nested-stub fixture a separate promotion explains the only difference. The Click cleanup and direct-argument checks are stricter than the historical changes.</p>
+${details("All time windows and sensitivities",sensitivity())}
+<h3>Isolate the Click mechanism</h3>
+<p>Apply the two shipped two-line swaps separately to the earlier code. The second branch changes completion after a previous command. The 47 merged completion tests cannot distinguish that choice.</p>
+<table class="gap"><thead><tr><th>Swap applied</th><th>Nested</th><th>Chain</th><th>Shipped tests</th></tr></thead><tbody>
+${Object.entries(data.historical).map(([k,e])=>`<tr><td>${({'nested-0_chain-0':'Neither','nested-1_chain-0':'Nested','nested-0_chain-1':'Chain','nested-1_chain-1':'Both'})[k]}</td><td>${badge(e.nested?'Pass':'Fail',e.nested?'yes':'no')}</td><td>${badge(e.chained?'Pass':'Fail',e.chained?'yes':'no')}</td><td>${esc(e.upstream)}</td></tr>`).join("")}
+</tbody></table>
+<p class="note">In all 30 submitted patches, changing only the chained read reversed that outcome while nesting and cleanup still passed. This isolates the mechanism in code. The controlled store comparison separately tests whether an explanation changed the reader’s choice.</p>
+<h3>Check the timing and the tests left behind</h3>
+<p>The original cleanup fixed resource release and broke both completion paths. We ran the same three checks on the earlier parent, the cleanup, every intervening first-parent revision and the later fix. Neither regression recovered in between. The completion test file stayed unchanged during the interval.</p>
+${details('All 41 revisions',`<div class="scroll"><table class="nums"><thead><tr><th>Commit order</th><th>Date</th><th>Nested</th><th>Chain</th><th>Cleanup</th></tr></thead><tbody>${data.timeline.map(v=>`<tr><td><a href="${source('click',v.commit)}">${v.step===-1?'Parent':v.step===0?'Cleanup':v.step===39?'Fix':'+'+v.step} · ${v.commit.slice(0,7)}</a></td><td>${v.date}</td>${['nested','chained','cleanup'].map(k=>`<td>${v[k]?'Pass':'Fail'}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`)}
+<p>The reader’s own tests failed on the unmodified parent in all 30 runs. Only three of nine correct chained fixes had a test that failed if we reversed the fix. One general-note contribution also failed on the actual release. That test required a file to remain open during a completion callback.</p>
+<h3>Why these coding tasks cannot score upkeep</h3>
+<p>The later readers worked on main with a no-commit instruction. Across 75 coding sessions, Sol made 19 write requests rejected because a selection had uncommitted changes. Nine occurred during the main study, three in the extension and seven in the wording check. All followed the first source edit. The earlier capture tasks reviewed committed content and faced no such conflict.</p>
+<p>We copied the original stores, reconstructed the edits at each write, reproduced every refusal and repeated each request on a disposable branch. All 19 succeeded. In <a href="#reader-8-omit-sol-0">one</a>, a subsequent edit to a comment triggered drift. This checks tool behavior only. The trial agents never saw these replays.</p>
+<h2>What remains uncertain</h2>
+<p>One evaluator mapped relevance, wrote the independent notes and graded the answers. The initial sample is small. The follow-up window and wording test were exploratory. These public histories do not reproduce the trust, privacy, noise or access patterns of a real shared store. No run required an inaccessible organizational fact. These are review sessions and isolated handoffs. They do not measure ongoing maintenance or savings.</p>
+<p>Native client writes were restricted, but reads were not confined to project paths. Four writers looked for local dependencies, with no dependency source in the returned excerpts. In one Flask extension session a background search returned paths after the first reply. An outside source read was denied. The initial reply was graded. Sensitive path details are redacted. Independent grading ran in disposable checkouts with network access denied.</p>
+<h3>Inspect the records</h3>
+<p class="rows"><a href="../notes/forward-plan.md">Plan</a> <a href="../notes/forward-measures.md">Note rubric</a> <a href="../notes/forward-criteria.md">Reader rubric</a> <a href="../notes/forward-wording.md">Wording protocol</a> <a href="forward-window.csv">Calendar</a> <a href="forward-summary.json">Summary</a> <a href="forward-writers.csv">Writers</a> <a href="forward-paired.csv">Paired outcomes</a> <a href="forward-readers.csv">Readers</a> <a href="forward-usage.csv">Token usage</a> <a href="forward-notices.txt">Source notices</a></p>
+</div>`
+window.addEventListener('hashchange',navigate)
+navigate()
+</script>
+</body>
+</html>

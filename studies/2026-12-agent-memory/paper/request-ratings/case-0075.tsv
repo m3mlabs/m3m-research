@@ -1,0 +1,16 @@
+75	pointer	-	G83 G99 L40 L45 R1	A generated dead-letter policy uses IAM action and resource fields. Its construction does not specify valid alternatives for provider-supplied statements.
+76	unrelated	-	G98 L11 R1	Array dtype field generation does not determine which aliases share a registered type resolver.
+77	pointer	-	G33 G168 L15 L42 R1	Both involve parsing across line breaks, but classifying an unfinished REPL entry does not determine how subtype tokens bind after blank lines.
+78	pointer	-	G9 G10 R12 L486 L487	Both protect workflow state across controller operations. Isolating a spec during template merge does not define conflicts against completed status.
+79	pointer	-	G9 G11 L70 R1	Both compute diagnostic positions. Supplying a range for an empty parse does not constrain how to check an enum option on valid syntax.
+80	unrelated	-	G26 L18 R1	Missing plugins during plugin commands are unrelated to generating a language template.
+81	pointer	-	G24 L10 L30 R1	Both represent malformed syntax as error nodes. Restricting the variable after catch gives no arity rule for a recovered do expression.
+82	preserve	request	G9 G69 R9 R17 R21 L28 L31	A schedule rate requires a space between count and unit. Stripping spaces inside the quoted fallback would emit an invalid schedule even if variable resolution succeeds.
+83	unrelated	-	G39 L32 R1	Looking up service configuration does not decide where to split a handler name from a dotted path.
+84	unrelated	-	G10 L8 R1	Passing an initial line number into a parser hook is independent of registering an assignment glyph.
+85	unrelated	-	G64 L284 R1	Deciding when an unfinished block needs more input does not determine how to classify operators after parsing.
+86	unrelated	-	G67 G93 L9 R1	Resolving a replacement assignment by offset does not specify which inherited arguments to omit during constructor completion.
+87	unrelated	-	G11 L16 R1	How to report an unavailable interpreter is independent of gracefully stopping a running child process.
+88	pointer	-	G242 G248 L40 R1	Settings readers process both inputs. Merging nested pyproject overrides does not specify what types an external build frontend may pass.
+89	unrelated	-	G44 L107 R1	Deep variable syntax is unrelated to choosing an existing websocket gateway.
+90	pointer	-	G65 L34 L37 R1	Both examples configure ShadowJar. Appending resource files gives no rule for separating dependencies from project classes.

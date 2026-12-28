@@ -1,0 +1,13 @@
+347	unrelated	-	G29 R1 L129	Parentheses around an arrow parameter do not decide placement of a loop keyword.
+348	unrelated	-	G174 R1 L307	Finding repository labels and changing the test coverage provider are independent operations.
+349	unrelated	-	G71 R1 L107	Positioning an error for a missing comma does not determine the syntax kind of an operator.
+350	unrelated	-	G9 R1 L71	Rendering the unexpected comma in a diagnostic does not determine the span of a macro name.
+351	pointer	-	G9 R1 L195	Leading token kinds are inspected in the same parser, but an unexpected comma diagnostic does not constrain operator remapping.
+352	unrelated	-	G21 R1 L94	Preserving line numbers across semicolons gives no rule for representing operators in identifier position.
+353	revise	code	G478 R9 B3996 L51 L52	Generating the entire quoted value as one raw string breaks continuation formatting, so emit delimiters separately from the string body.
+354	unrelated	-	G9 R1 L51	An unexpected comma diagnostic does not choose a lowering stage for command macros.
+355	pointer	-	G21 R1 L23	Malformed expression handling is common, but naming a comma in a diagnostic does not determine how to represent malformed leaves.
+356	revise	request	G12 R4 L15	Replacing only the first dash leaves invalid characters in a generated route name, so replace every occurrence.
+357	pointer	-	G44 R1 L11	Both affect Zsh completion, but escaping descriptions does not determine how many rest arguments to emit for subcommands.
+358	unrelated	-	G63 R1 L163	Arrow currying layout does not determine whether property names need consistent quotation.
+359	revise	request	G276 R23 L9	Starting at the first line of a multiline condition adds unwanted braces around a single-line body, so measure from the header end.

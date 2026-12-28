@@ -1,0 +1,14 @@
+165	B00	Explicitly undoes lowercase number formatting.
+166	C11	Removal of the obsolete field makes the serializer test example invalid.
+167	C10	Additional lookup types now accept the same composite key subqueries.
+168	K11	A new test covers an expression case that the wrapper change fixed.
+169	F01	The earlier testing change is blamed for improperly closed windows.
+170	X10	The path behavior is from download-artifact rather than the Fedora workaround.
+171	F01	Asynchronous support broke use with bytecode-only builds.
+172	F01	Support for async receivers failed when there were no synchronous ones.
+173	F11	The new detection mechanism failed for a main module lacking its attribute.
+174	F01	Moving an import made the optional dependency mandatory.
+175	B01	The duplicate interface is no longer advertised because an alternative suffices.
+176	P10	The simplification cites the test move without explaining what it enabled.
+177	X10	The pre-commit change belongs to filelock.
+178	X00	Namespace handling comes from importlib_resources.

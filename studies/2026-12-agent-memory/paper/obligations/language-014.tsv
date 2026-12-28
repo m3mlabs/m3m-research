@@ -1,0 +1,6 @@
+14	14 P8240.48,8240.58 N P8241.3 - Both the error and the explanation concern unbounded enumeration. Neither states a first value.
+15	15 P20444.1 N N - Automatic enum conversion addresses part of the comparison. Neither exclusions nor the nested list rule is specified.
+16	16 D20417.1 N N - Restoring the custom processing in from_dict entails applying the registered decoder to the NewType field.
+17	17 P11431.3,11431.56 P11428.3 N - The example has a custom argument with suggestions. It rules out repeating the command but leaves the empty result for this deeper argumentless command implicit.
+18	18 P11273.11 D!11275.1 P11276.1 - The earlier comment names the result_callback decorator in the original body. A rename implies continued pipeline handling. The specific empty case is implicit.
+19	19 P19987.9,19987.14 N P19989.4,19992.3 - Restoring optional pipelines is explicit and the comment discusses argument normalization. Access through the returned converter attribute is left open.

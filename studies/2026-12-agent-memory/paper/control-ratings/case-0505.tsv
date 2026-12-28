@@ -1,0 +1,18 @@
+505	unrelated	-	G114 L57 R1	Scheduled action identity gives no deployment rule for a container Lambda.
+506	unrelated	-	G61 L114 R1	Prime disambiguation does not determine structural equality.
+507	unrelated	-	G33 L41 R1	Skipping a byte order mark does not set the legal lower bound on field numbers.
+508	unrelated	-	G9 L114 R1	Gateway path normalization is separate from choosing a directory within an install URL.
+509	preserve	request	G10 G27 R4 L16 L17	Downstream release checks consume noCi. Converting ci=false before inherited configuration is applied leaves those checks enabled for a shared setting.
+510	unrelated	-	G70 L19 R1	Spacing in macro quotes does not govern postfix tuple grouping.
+511	unrelated	-	G9 L71 R1	Comparison operators after blank lines are independent of qualified strings and commands.
+512	unrelated	-	G62 L8 R1	HTTP mapping defaults do not determine loading policy for missing plugins.
+513	revise	request	G10 G11 R43 R46 L558 L559	Rejecting an already registered namespace prevents loading a cached file containing core. The later loader warns and skips the duplicate.
+514	unrelated	-	G16 L23 R1	Locating a source row does not determine how an erroneous literal is represented.
+515	unrelated	-	G20 L13 R1	Spaces in a fallback string and repeated punctuation in a resource name require different handling.
+516	unrelated	-	G42 L8 R1	An authorizer's explicit name does not address multiple log event permissions.
+517	unrelated	-	G160 L26 R1	Overriding repeated inputs does not specify which candidates to list in a missing-value diagnostic.
+518	unrelated	-	G12 L26 R1	Help section titles do not govern counting attached argument values.
+519	unrelated	-	G18 L13 R1	Timedelta arithmetic and node name validity are independent.
+520	unrelated	-	G9 L24 R1	Loading configuration from JavaScript does not decide precedence of an authorizer name.
+521	pointer	-	G42 L14 R1	Dialect-sensitive tokenization is shared but whitespace in a macro quote gives no XML syntax rule.
+522	unrelated	-	G64 L41 R1	Handling unreadable unknown arguments does not govern required fields inside conflicting groups.

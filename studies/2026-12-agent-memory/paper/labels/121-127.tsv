@@ -1,0 +1,7 @@
+121	unrelated	-	E1 G45 R1 L18 L32	Propagating variable attributes during a universal function call does not determine the percentile range or its error text.
+122	pointer	-	G19 G21 G24 R1 L34 L36	Classifying generic targets supports a constructor diagnostic too. That diagnostic does not specify how a registered strategy for a built-in collection should take priority.
+123	preserve	discussion	E1 G35 R33 R35 R38 L27 L31 L43	Isolate mutable strategy state per thread. A single shared cap permits a draw to affect other workers, and a coarse lock would serialize draws.
+124	preserve	code	G73 G144 G156 R29 R72 B246 L37 L45	An address for an existing topic should create a subscription without recreating the topic. The region belongs on that subscription.
+125	preserve	discussion	G8 G45 R10 R11 R23 L22 L24	A member following the dollar operator names a subset. Only the local binding should receive the style check, or it would flag column names supplied by others.
+126	preserve	code	G58 G59 G60 R4 B25 B28 B70 L29 L33	The fallback must still insert missing separators between addresses. Suppress that step inside angle brackets so an internal space cannot split an address.
+127	preserve	code	G22 G32 R11 B25 B191 L9 L11	Expand the bounded data view. Switching to unrestricted array output when opening the panel could flood a notebook with a very long representation.

@@ -1,0 +1,7 @@
+49	preserve	code	E1 G24 G157 R1 B1373 B1396 B1422 L468 L474	Translating local names must leave unrecognized intrinsic expressions intact. Treating every ARN as a name would break joined expressions.
+50	unrelated	-	E1 G8 G143 R1 L78	The external executable policy does not settle how to add a conda channel to an installation.
+51	revise	request	E1 G52 G53 R1 L10 L16 L17	The old promotion condition covered only signed integers. Keeping it unchanged excludes the unsigned times in the later report.
+52	revise	request	E1 G10 G11 G86 R1 R2 R17 L26 L57 L63	The general advice to sample from an enum fails when annotations leave it without members. That case needs an actionable diagnostic.
+53	pointer	-	E1 G97 G178 R1 L64 L77	Generating field schemas is shared work. Literal values do not determine which fields are inherited through allOf.
+54	pointer	-	E1 G9 G181 R1 L7 L8 L9	Both parse templates, but restricting secondary constructors provides no criterion for deciding when a typed anonymous self is empty.
+55	preserve	code	E1 G34 G38 G47 R1 B1079 B1100 L90 L92 L94	A conflicting unique case still has to drive X. Skipping the whole operation when the tracking set is absent would suppress that output.

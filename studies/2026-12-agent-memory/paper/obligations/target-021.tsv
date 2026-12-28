@@ -1,0 +1,10 @@
+21	1086	R	A finiteness query for a real base to a real power with no further assumptions must return unknown.
+22	2398	R	Negating a sum with evaluation disabled must retain multiplication of the sum by negative one.
+23	912	R	With validate_enums set to False, from_dict must keep unrecognized required and optional enum values as supplied.
+24	343	R	Converting the singular zyz rotation with its last two angles zero back to Euler angles must retain the first angle and zeros.
+25	558	R	The unevaluated square root of complex infinity must have is_extended_negative equal to False.
+26	134	R	Expectation of a negative binomial must equal r times the failure probability divided by the success probability p.
+27	118	R	String output for negative two times a custom function below multiplication precedence must parenthesize the function.
+28	747	R	Classification of the first-order linear example must include both Bernoulli hints immediately after the matching linear hints.
+29	357	R	Approximate equality of interval one to two with its lower endpoint must raise ValueError.
+30	192	R	Two ReprObject instances made with the same string must compare equal.

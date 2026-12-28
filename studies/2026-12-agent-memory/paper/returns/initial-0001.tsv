@@ -1,0 +1,12 @@
+1	X00	The filelock example in the dependency log has the same number as an unrelated Windows change.
+2	B01	The script argument insertion is undone because it broke argument handling.
+3	F01	Switching JSON adaptation displaced a required preparation call.
+4	F01	The validation hook is blamed for a crash on a foreign key attribute.
+5	P11	The lambda history cites the same snapshot for two dates and reports failed testing without identifying the responsible edit.
+6	F11	Implicit aliases led to ambiguous grouping and an updated test expectation.
+7	B00	The decimal adaptation was undone without a behavior explanation in the notice.
+8	F11	The type overhaul is identified as the likely source of a failed address comparison.
+9	F01	Moving checks into constraints introduced a need to skip unsupported cases.
+10	F01	The new default feature crashed for restricted column types on MySQL.
+11	K00	The documentation task takes the earlier formatting change as its subject.
+12	U00	A nested test entry has a local number but the message gives no explicit link to the original path operation.

@@ -1,0 +1,7 @@
+98	preserve	code	E1 G10 G11 G24 R1 B98 B105 B108 L32 L38	The expanded argument edit needs the conditional delimiters or it can drop the parentheses on a constructor that lacks them.
+99	preserve	code	E1 G78 G97 G98 B1960 B2083 R1 L161 L165 L174 L178	Appending ARNs to shared permission lists and emitting nonempty statements avoids rebuilding a large policy with one statement per new consumer.
+100	preserve	code	E1 G17 G18 R1 B753 L91 L208	JSON serialization reuses to_dict. Adding computed properties only in a JSON encoder would leave the dictionary interface incomplete.
+101	revise	code	E1 G13 G20 B141 B150 R1 L29 L35 L38	A raw stringified node as a fallback key retains entity escapes. The new rule decodes it and falls back again when empty.
+102	preserve	code	E1 G18 G26 B1338 B1459 R1 L18 L26	The parser must admit a new generic token both when entering the type list and when consuming a member. One check alone leaves a gap.
+103	preserve	code	E1 G20 G28 G104 R1 B316 B688 L157 L162	Excluding inherited fields in subclass schema generation still matters when exposing properties or parent declarations can appear twice.
+104	preserve	code	E1 G24 G25 B624 B625 R1 L210 L213 L269 L271	The existing configuration pattern saves the whole object but exposes its name in the legacy slot. Repeating this for buckets retains encryption options for the uploader.

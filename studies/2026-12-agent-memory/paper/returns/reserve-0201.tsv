@@ -1,0 +1,19 @@
+201	F11	Switching to EXISTS exposed a latent alias issue.
+202	X10	Interpreter removal belongs to pytest-xdist.
+203	F01	The template switch broke an assertion for a named formset.
+204	B11	The wrapping fix also reverses a related test adjustment.
+205	A00	Adds only the matching changelog text.
+206	F11	Literal encoding prevented storage of nanoseconds in netCDF3.
+207	F01	User-controlled names introduced invalid filename characters.
+208	F01	The new functional constraints caused validation problems.
+209	X00	The action upgrade belongs to virtualenv.
+210	B11	Reverses separate closing quotes for long docstrings.
+211	F01	The admin change lost query strings on redirection.
+212	X10	The proxy standards reference concerns urllib3.
+213	K11	Tests a RawSQL case already resolved by the change.
+214	B10	Rolls back the stage restriction.
+215	K11	Pass work permits removing redundant wrappers.
+216	K11	The representation fix retires a documentation TODO.
+217	X00	The automated update belongs to virtualenv.
+218	K11	Pagination changes made a validation branch unnecessary.
+219	X00	This update is in py-filelock.

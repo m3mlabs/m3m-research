@@ -1,0 +1,17 @@
+410	X00	The nested dependency number has a different subject from archive filtering.
+411	F01	The earlier inline change is blamed for a fallback to the wrong default.
+412	X00	The bundle entry belongs to cibuildwheel.
+413	C11	The method documentation is restored while keeping the class level generic.
+414	K11	A previous rework removed a function and allows cleanup of its unused expression.
+415	X00	The action update is from filelock.
+416	B01	An earlier repository address change is expressly undone because some mirrors fail.
+417	F01	Consolidating retries unintentionally lost a status code.
+418	X00	The dependency log refers to uvloop.
+419	F11	Tracking selection order is linked to a crash on duplicate selections.
+420	C11	The writer traces why the logic was inlined before returning to a library implementation.
+421	X10	The grouped dependency update belongs to coverage.
+422	X10	The competing options entry is from Click.
+423	B10	The new check is explicitly undone with accompanying documentation.
+424	F11	The writer dates benchmark failures to the addition of the accessor benchmark.
+425	X00	The timestamp change is from tomli.
+426	X00	The worker reference belongs to gunicorn.

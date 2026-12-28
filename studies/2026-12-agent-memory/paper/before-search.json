@@ -1,0 +1,1110 @@
+{
+  "all": {
+    "candidates": {
+      "additions": {
+        "distinct": 445,
+        "documents": 1628079,
+        "informed_full": 76,
+        "informed_returned": 228,
+        "overlap": 8,
+        "present": 76,
+        "request_full": 76,
+        "request_returned": 228,
+        "tokens": 411741202,
+        "windows": 3646487
+      },
+      "checkout": {
+        "distinct": 440,
+        "documents": 75644,
+        "informed_full": 76,
+        "informed_returned": 228,
+        "overlap": 16,
+        "present": 76,
+        "request_full": 76,
+        "request_returned": 228,
+        "tokens": 215391711,
+        "windows": 1247013
+      },
+      "discussions": {
+        "distinct": 431,
+        "documents": 144269,
+        "informed_controls": 75,
+        "informed_full": 73,
+        "informed_positive": 73,
+        "informed_returned": 221,
+        "informed_top1": 58,
+        "informed_top10": 69,
+        "informed_top100": 73,
+        "informed_top3": 63,
+        "overlap": 15,
+        "present": 75,
+        "request_controls": 75,
+        "request_full": 75,
+        "request_positive": 75,
+        "request_returned": 225,
+        "request_top1": 26,
+        "request_top10": 42,
+        "request_top100": 62,
+        "request_top3": 35,
+        "tokens": 9680386,
+        "windows": 162417
+      },
+      "messages": {
+        "distinct": 444,
+        "documents": 1418782,
+        "informed_full": 76,
+        "informed_returned": 228,
+        "overlap": 3,
+        "present": 76,
+        "request_full": 76,
+        "request_returned": 228,
+        "tokens": 25183785,
+        "windows": 1433599
+      }
+    },
+    "depth": {
+      "max": 12208,
+      "min": 181,
+      "n": 76,
+      "sum": 396925
+    },
+    "disordered": {
+      "max": 87,
+      "min": 0,
+      "n": 41,
+      "sum": 2585
+    },
+    "distinct_windows": 1744,
+    "evidence": {
+      "C": 18,
+      "L": 26,
+      "O": 24,
+      "P": 8
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "constraint": 25,
+      "contract": 27,
+      "reason": 24
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 24,
+    "questions": 76,
+    "reachable": {
+      "max": 52820,
+      "min": 369,
+      "n": 76,
+      "sum": 1418782
+    },
+    "same_thread_available": 55,
+    "same_thread_events": 471,
+    "shortened": {
+      "max": 15,
+      "min": 0,
+      "n": 62,
+      "sum": 434
+    },
+    "stepped": {
+      "max": 877,
+      "min": 0,
+      "n": 62,
+      "sum": 6265
+    },
+    "tasks": 73
+  },
+  "clear": {
+    "candidates": {
+      "additions": {
+        "distinct": 278,
+        "documents": 1063478,
+        "informed_full": 47,
+        "informed_returned": 141,
+        "overlap": 2,
+        "present": 47,
+        "request_full": 47,
+        "request_returned": 141,
+        "tokens": 267880027,
+        "windows": 2382885
+      },
+      "checkout": {
+        "distinct": 273,
+        "documents": 50626,
+        "informed_full": 47,
+        "informed_returned": 141,
+        "overlap": 9,
+        "present": 47,
+        "request_full": 47,
+        "request_returned": 141,
+        "tokens": 140911860,
+        "windows": 829398
+      },
+      "discussions": {
+        "distinct": 270,
+        "documents": 100223,
+        "informed_controls": 47,
+        "informed_full": 45,
+        "informed_positive": 46,
+        "informed_returned": 137,
+        "informed_top1": 37,
+        "informed_top10": 44,
+        "informed_top100": 46,
+        "informed_top3": 40,
+        "overlap": 8,
+        "present": 47,
+        "request_controls": 47,
+        "request_full": 47,
+        "request_positive": 47,
+        "request_returned": 141,
+        "request_top1": 13,
+        "request_top10": 24,
+        "request_top100": 37,
+        "request_top3": 19,
+        "tokens": 6807813,
+        "windows": 113213
+      },
+      "messages": {
+        "distinct": 275,
+        "documents": 929919,
+        "informed_full": 47,
+        "informed_returned": 141,
+        "overlap": 2,
+        "present": 47,
+        "request_full": 47,
+        "request_returned": 141,
+        "tokens": 16579358,
+        "windows": 940220
+      }
+    },
+    "depth": {
+      "max": 12208,
+      "min": 181,
+      "n": 47,
+      "sum": 259512
+    },
+    "disordered": {
+      "max": 87,
+      "min": 0,
+      "n": 25,
+      "sum": 1624
+    },
+    "distinct_windows": 1085,
+    "evidence": {
+      "C": 12,
+      "L": 15,
+      "O": 15,
+      "P": 5
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "constraint": 20,
+      "contract": 10,
+      "reason": 17
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 17,
+    "questions": 47,
+    "reachable": {
+      "max": 52820,
+      "min": 455,
+      "n": 47,
+      "sum": 929919
+    },
+    "same_thread_available": 33,
+    "same_thread_events": 223,
+    "shortened": {
+      "max": 15,
+      "min": 0,
+      "n": 39,
+      "sum": 283
+    },
+    "stepped": {
+      "max": 596,
+      "min": 0,
+      "n": 39,
+      "sum": 3580
+    },
+    "tasks": 47
+  },
+  "constraint": {
+    "candidates": {
+      "additions": {
+        "distinct": 149,
+        "documents": 619352,
+        "informed_full": 25,
+        "informed_returned": 75,
+        "overlap": 1,
+        "present": 25,
+        "request_full": 25,
+        "request_returned": 75,
+        "tokens": 161797206,
+        "windows": 1383698
+      },
+      "checkout": {
+        "distinct": 146,
+        "documents": 26746,
+        "informed_full": 25,
+        "informed_returned": 75,
+        "overlap": 4,
+        "present": 25,
+        "request_full": 25,
+        "request_returned": 75,
+        "tokens": 85107802,
+        "windows": 470775
+      },
+      "discussions": {
+        "distinct": 140,
+        "documents": 64723,
+        "informed_controls": 24,
+        "informed_full": 23,
+        "informed_positive": 24,
+        "informed_returned": 71,
+        "informed_top1": 19,
+        "informed_top10": 23,
+        "informed_top100": 24,
+        "informed_top3": 22,
+        "overlap": 3,
+        "present": 24,
+        "request_controls": 24,
+        "request_full": 24,
+        "request_positive": 24,
+        "request_returned": 72,
+        "request_top1": 8,
+        "request_top10": 13,
+        "request_top100": 19,
+        "request_top3": 11,
+        "tokens": 4308410,
+        "windows": 72551
+      },
+      "messages": {
+        "distinct": 145,
+        "documents": 583819,
+        "informed_full": 25,
+        "informed_returned": 75,
+        "overlap": 0,
+        "present": 25,
+        "request_full": 25,
+        "request_returned": 75,
+        "tokens": 10851111,
+        "windows": 591603
+      }
+    },
+    "depth": {
+      "max": 12208,
+      "min": 430,
+      "n": 25,
+      "sum": 155311
+    },
+    "disordered": {
+      "max": 87,
+      "min": 0,
+      "n": 15,
+      "sum": 1135
+    },
+    "distinct_windows": 575,
+    "evidence": {
+      "C": 16,
+      "L": 6,
+      "O": 2,
+      "P": 1
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "constraint": 25
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 10,
+    "questions": 25,
+    "reachable": {
+      "max": 52820,
+      "min": 1068,
+      "n": 25,
+      "sum": 583819
+    },
+    "same_thread_available": 21,
+    "same_thread_events": 167,
+    "shortened": {
+      "max": 14,
+      "min": 0,
+      "n": 22,
+      "sum": 160
+    },
+    "stepped": {
+      "max": 539,
+      "min": 0,
+      "n": 22,
+      "sum": 2887
+    },
+    "tasks": 24
+  },
+  "contract": {
+    "candidates": {
+      "additions": {
+        "distinct": 155,
+        "documents": 371645,
+        "informed_full": 27,
+        "informed_returned": 81,
+        "overlap": 5,
+        "present": 27,
+        "request_full": 27,
+        "request_returned": 81,
+        "tokens": 86904046,
+        "windows": 823382
+      },
+      "checkout": {
+        "distinct": 156,
+        "documents": 19005,
+        "informed_full": 27,
+        "informed_returned": 81,
+        "overlap": 6,
+        "present": 27,
+        "request_full": 27,
+        "request_returned": 81,
+        "tokens": 44683184,
+        "windows": 277158
+      },
+      "discussions": {
+        "distinct": 151,
+        "documents": 24288,
+        "informed_controls": 27,
+        "informed_full": 26,
+        "informed_positive": 25,
+        "informed_returned": 78,
+        "informed_top1": 20,
+        "informed_top10": 24,
+        "informed_top100": 25,
+        "informed_top3": 22,
+        "overlap": 8,
+        "present": 27,
+        "request_controls": 27,
+        "request_full": 27,
+        "request_positive": 27,
+        "request_returned": 81,
+        "request_top1": 7,
+        "request_top10": 14,
+        "request_top100": 24,
+        "request_top3": 12,
+        "tokens": 1672877,
+        "windows": 27589
+      },
+      "messages": {
+        "distinct": 157,
+        "documents": 283270,
+        "informed_full": 27,
+        "informed_returned": 81,
+        "overlap": 2,
+        "present": 27,
+        "request_full": 27,
+        "request_returned": 81,
+        "tokens": 5144814,
+        "windows": 286563
+      }
+    },
+    "depth": {
+      "max": 9967,
+      "min": 181,
+      "n": 27,
+      "sum": 91755
+    },
+    "disordered": {
+      "max": 87,
+      "min": 0,
+      "n": 10,
+      "sum": 461
+    },
+    "distinct_windows": 611,
+    "evidence": {
+      "C": 2,
+      "L": 13,
+      "O": 11,
+      "P": 1
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "contract": 27
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 17,
+    "questions": 27,
+    "reachable": {
+      "max": 40184,
+      "min": 455,
+      "n": 27,
+      "sum": 283270
+    },
+    "same_thread_available": 16,
+    "same_thread_events": 157,
+    "shortened": {
+      "max": 11,
+      "min": 0,
+      "n": 19,
+      "sum": 97
+    },
+    "stepped": {
+      "max": 877,
+      "min": 0,
+      "n": 22,
+      "sum": 1810
+    },
+    "tasks": 27
+  },
+  "frame": {
+    "n": 198,
+    "outcome": {
+      "C": 18,
+      "E": 72,
+      "L": 26,
+      "O": 24,
+      "P": 8,
+      "V": 29,
+      "Z": 21
+    }
+  },
+  "leading": {
+    "candidates": {
+      "additions": {
+        "distinct": 167,
+        "documents": 564601,
+        "informed_full": 29,
+        "informed_returned": 87,
+        "overlap": 6,
+        "present": 29,
+        "request_full": 29,
+        "request_returned": 87,
+        "tokens": 143861175,
+        "windows": 1263602
+      },
+      "checkout": {
+        "distinct": 167,
+        "documents": 25018,
+        "informed_full": 29,
+        "informed_returned": 87,
+        "overlap": 7,
+        "present": 29,
+        "request_full": 29,
+        "request_returned": 87,
+        "tokens": 74479851,
+        "windows": 417615
+      },
+      "discussions": {
+        "distinct": 161,
+        "documents": 44046,
+        "informed_controls": 28,
+        "informed_full": 28,
+        "informed_positive": 27,
+        "informed_returned": 84,
+        "informed_top1": 21,
+        "informed_top10": 25,
+        "informed_top100": 27,
+        "informed_top3": 23,
+        "overlap": 7,
+        "present": 28,
+        "request_controls": 28,
+        "request_full": 28,
+        "request_positive": 28,
+        "request_returned": 84,
+        "request_top1": 13,
+        "request_top10": 18,
+        "request_top100": 25,
+        "request_top3": 16,
+        "tokens": 2872573,
+        "windows": 49204
+      },
+      "messages": {
+        "distinct": 169,
+        "documents": 488863,
+        "informed_full": 29,
+        "informed_returned": 87,
+        "overlap": 1,
+        "present": 29,
+        "request_full": 29,
+        "request_returned": 87,
+        "tokens": 8604427,
+        "windows": 493379
+      }
+    },
+    "depth": {
+      "max": 11613,
+      "min": 192,
+      "n": 29,
+      "sum": 137413
+    },
+    "disordered": {
+      "max": 87,
+      "min": 0,
+      "n": 16,
+      "sum": 961
+    },
+    "distinct_windows": 659,
+    "evidence": {
+      "C": 6,
+      "L": 11,
+      "O": 9,
+      "P": 3
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "constraint": 5,
+      "contract": 17,
+      "reason": 7
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 15,
+    "questions": 29,
+    "reachable": {
+      "max": 49696,
+      "min": 369,
+      "n": 29,
+      "sum": 488863
+    },
+    "same_thread_available": 22,
+    "same_thread_events": 248,
+    "shortened": {
+      "max": 12,
+      "min": 0,
+      "n": 23,
+      "sum": 151
+    },
+    "stepped": {
+      "max": 877,
+      "min": 0,
+      "n": 23,
+      "sum": 2685
+    },
+    "tasks": 29
+  },
+  "other_projects": {
+    "candidates": {
+      "additions": {
+        "distinct": 282,
+        "documents": 496811,
+        "informed_full": 48,
+        "informed_returned": 144,
+        "overlap": 4,
+        "present": 48,
+        "request_full": 48,
+        "request_returned": 144,
+        "tokens": 99549127,
+        "windows": 1086930
+      },
+      "checkout": {
+        "distinct": 280,
+        "documents": 27483,
+        "informed_full": 48,
+        "informed_returned": 144,
+        "overlap": 8,
+        "present": 48,
+        "request_full": 48,
+        "request_returned": 144,
+        "tokens": 40460319,
+        "windows": 322921
+      },
+      "discussions": {
+        "distinct": 266,
+        "documents": 29236,
+        "informed_controls": 47,
+        "informed_full": 45,
+        "informed_positive": 45,
+        "informed_returned": 137,
+        "informed_top1": 38,
+        "informed_top10": 43,
+        "informed_top100": 45,
+        "informed_top3": 41,
+        "overlap": 12,
+        "present": 47,
+        "request_controls": 47,
+        "request_full": 47,
+        "request_positive": 47,
+        "request_returned": 141,
+        "request_top1": 15,
+        "request_top10": 28,
+        "request_top100": 40,
+        "request_top3": 22,
+        "tokens": 2361335,
+        "windows": 35073
+      },
+      "messages": {
+        "distinct": 281,
+        "documents": 297356,
+        "informed_full": 48,
+        "informed_returned": 144,
+        "overlap": 1,
+        "present": 48,
+        "request_full": 48,
+        "request_returned": 144,
+        "tokens": 5616018,
+        "windows": 303957
+      }
+    },
+    "depth": {
+      "max": 6061,
+      "min": 181,
+      "n": 48,
+      "sum": 116638
+    },
+    "disordered": {
+      "max": 47,
+      "min": 0,
+      "n": 13,
+      "sum": 149
+    },
+    "distinct_windows": 1097,
+    "evidence": {
+      "C": 6,
+      "L": 19,
+      "O": 19,
+      "P": 4
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "constraint": 12,
+      "contract": 22,
+      "reason": 14
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 23,
+    "questions": 48,
+    "reachable": {
+      "max": 20622,
+      "min": 369,
+      "n": 48,
+      "sum": 297356
+    },
+    "same_thread_available": 32,
+    "same_thread_events": 209,
+    "shortened": {
+      "max": 15,
+      "min": 0,
+      "n": 34,
+      "sum": 145
+    },
+    "stepped": {
+      "max": 877,
+      "min": 0,
+      "n": 39,
+      "sum": 4035
+    },
+    "tasks": 48
+  },
+  "reason": {
+    "candidates": {
+      "additions": {
+        "distinct": 141,
+        "documents": 637082,
+        "informed_full": 24,
+        "informed_returned": 72,
+        "overlap": 2,
+        "present": 24,
+        "request_full": 24,
+        "request_returned": 72,
+        "tokens": 163039950,
+        "windows": 1439407
+      },
+      "checkout": {
+        "distinct": 138,
+        "documents": 29893,
+        "informed_full": 24,
+        "informed_returned": 72,
+        "overlap": 6,
+        "present": 24,
+        "request_full": 24,
+        "request_returned": 72,
+        "tokens": 85600725,
+        "windows": 499080
+      },
+      "discussions": {
+        "distinct": 140,
+        "documents": 55258,
+        "informed_controls": 24,
+        "informed_full": 24,
+        "informed_positive": 24,
+        "informed_returned": 72,
+        "informed_top1": 19,
+        "informed_top10": 22,
+        "informed_top100": 24,
+        "informed_top3": 19,
+        "overlap": 4,
+        "present": 24,
+        "request_controls": 24,
+        "request_full": 24,
+        "request_positive": 24,
+        "request_returned": 72,
+        "request_top1": 11,
+        "request_top10": 15,
+        "request_top100": 19,
+        "request_top3": 12,
+        "tokens": 3699099,
+        "windows": 62277
+      },
+      "messages": {
+        "distinct": 142,
+        "documents": 551693,
+        "informed_full": 24,
+        "informed_returned": 72,
+        "overlap": 1,
+        "present": 24,
+        "request_full": 24,
+        "request_returned": 72,
+        "tokens": 9187860,
+        "windows": 555433
+      }
+    },
+    "depth": {
+      "max": 11507,
+      "min": 192,
+      "n": 24,
+      "sum": 149859
+    },
+    "disordered": {
+      "max": 87,
+      "min": 0,
+      "n": 16,
+      "sum": 989
+    },
+    "distinct_windows": 558,
+    "evidence": {
+      "L": 7,
+      "O": 11,
+      "P": 6
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "reason": 24
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 11,
+    "questions": 24,
+    "reachable": {
+      "max": 49166,
+      "min": 369,
+      "n": 24,
+      "sum": 551693
+    },
+    "same_thread_available": 18,
+    "same_thread_events": 147,
+    "shortened": {
+      "max": 15,
+      "min": 0,
+      "n": 21,
+      "sum": 177
+    },
+    "stepped": {
+      "max": 596,
+      "min": 0,
+      "n": 18,
+      "sum": 1568
+    },
+    "tasks": 24
+  },
+  "reverse": {
+    "candidates": {
+      "additions": {
+        "distinct": 12,
+        "documents": 9613,
+        "informed_full": 2,
+        "informed_returned": 6,
+        "overlap": 0,
+        "present": 2,
+        "request_full": 2,
+        "request_returned": 6,
+        "tokens": 2091365,
+        "windows": 23870
+      },
+      "checkout": {
+        "distinct": 12,
+        "documents": 793,
+        "informed_full": 2,
+        "informed_returned": 6,
+        "overlap": 0,
+        "present": 2,
+        "request_full": 2,
+        "request_returned": 6,
+        "tokens": 320850,
+        "windows": 2861
+      },
+      "discussions": {
+        "distinct": 11,
+        "documents": 564,
+        "informed_controls": 2,
+        "informed_full": 2,
+        "informed_positive": 2,
+        "informed_returned": 6,
+        "informed_top1": 2,
+        "informed_top10": 2,
+        "informed_top100": 2,
+        "informed_top3": 2,
+        "overlap": 1,
+        "present": 2,
+        "request_controls": 2,
+        "request_full": 2,
+        "request_positive": 2,
+        "request_returned": 6,
+        "request_top1": 1,
+        "request_top10": 1,
+        "request_top100": 2,
+        "request_top3": 1,
+        "tokens": 40961,
+        "windows": 668
+      },
+      "messages": {
+        "distinct": 12,
+        "documents": 7083,
+        "informed_full": 2,
+        "informed_returned": 6,
+        "overlap": 0,
+        "present": 2,
+        "request_full": 2,
+        "request_returned": 6,
+        "tokens": 65407,
+        "windows": 7096
+      }
+    },
+    "depth": {
+      "max": 1919,
+      "min": 192,
+      "n": 2,
+      "sum": 2111
+    },
+    "disordered": {
+      "max": 2,
+      "min": 0,
+      "n": 1,
+      "sum": 2
+    },
+    "distinct_windows": 47,
+    "evidence": {
+      "L": 1,
+      "O": 1
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "contract": 1,
+      "reason": 1
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 2,
+    "questions": 2,
+    "reachable": {
+      "max": 6714,
+      "min": 369,
+      "n": 2,
+      "sum": 7083
+    },
+    "same_thread_available": 2,
+    "same_thread_events": 42,
+    "shortened": {
+      "max": 6,
+      "min": 0,
+      "n": 1,
+      "sum": 6
+    },
+    "stepped": {
+      "max": 331,
+      "min": 1,
+      "n": 2,
+      "sum": 332
+    },
+    "tasks": 2
+  },
+  "same_event": {
+    "candidates": {
+      "additions": {
+        "distinct": 59,
+        "documents": 263300,
+        "informed_full": 10,
+        "informed_returned": 30,
+        "overlap": 1,
+        "present": 10,
+        "request_full": 10,
+        "request_returned": 30,
+        "tokens": 69254283,
+        "windows": 587490
+      },
+      "checkout": {
+        "distinct": 59,
+        "documents": 11046,
+        "informed_full": 10,
+        "informed_returned": 30,
+        "overlap": 1,
+        "present": 10,
+        "request_full": 10,
+        "request_returned": 30,
+        "tokens": 36602298,
+        "windows": 196726
+      },
+      "discussions": {
+        "distinct": 60,
+        "documents": 24614,
+        "informed_controls": 10,
+        "informed_full": 10,
+        "informed_positive": 10,
+        "informed_returned": 30,
+        "informed_top1": 10,
+        "informed_top10": 10,
+        "informed_top100": 10,
+        "informed_top3": 10,
+        "overlap": 0,
+        "present": 10,
+        "request_controls": 10,
+        "request_full": 10,
+        "request_positive": 10,
+        "request_returned": 30,
+        "request_top1": 9,
+        "request_top10": 10,
+        "request_top100": 10,
+        "request_top3": 9,
+        "tokens": 1601037,
+        "windows": 27417
+      },
+      "messages": {
+        "distinct": 60,
+        "documents": 239989,
+        "informed_full": 10,
+        "informed_returned": 30,
+        "overlap": 0,
+        "present": 10,
+        "request_full": 10,
+        "request_returned": 30,
+        "tokens": 4027525,
+        "windows": 241644
+      }
+    },
+    "depth": {
+      "max": 11613,
+      "min": 755,
+      "n": 10,
+      "sum": 62292
+    },
+    "disordered": {
+      "max": 87,
+      "min": 0,
+      "n": 7,
+      "sum": 484
+    },
+    "distinct_windows": 237,
+    "evidence": {
+      "C": 3,
+      "L": 5,
+      "P": 2
+    },
+    "excluded": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "kinds": {
+      "constraint": 3,
+      "contract": 3,
+      "reason": 4
+    },
+    "late_messages": {
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "sum": 0
+    },
+    "projects": 5,
+    "questions": 10,
+    "reachable": {
+      "max": 49696,
+      "min": 1336,
+      "n": 10,
+      "sum": 239989
+    },
+    "same_thread_available": 10,
+    "same_thread_events": 115,
+    "shortened": {
+      "max": 12,
+      "min": 0,
+      "n": 8,
+      "sum": 73
+    },
+    "stepped": {
+      "max": 394,
+      "min": 0,
+      "n": 7,
+      "sum": 823
+    },
+    "tasks": 10
+  }
+}

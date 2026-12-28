@@ -1,0 +1,16 @@
+256	K11	The layout change made repeated title text redundant.
+257	B00	The earlier merge is the explicit rollback target.
+258	A00	The cited bump is the parent used for reverting a different commit.
+259	F11	The fix for deferred access broke subsequent relation refreshes.
+260	K01	The variable became unnecessary with the earlier indexing change.
+261	B00	The informer change is explicitly undone.
+262	F01	Changing links left the caching note incorrect.
+263	F11	The new alias dictionary requires unique names for duplicate fields.
+264	B00	The documentation license change is undone.
+265	X00	The number appears in testing changes for pip-tools.
+266	K00	The prior version minimum is carried into the documentation build.
+267	K00	Documentation follows the earlier hashing interface.
+268	F01	The asynchronous change broke compatibility with some subclasses.
+269	X00	The number identifies an action update for certifi.
+270	X10	The reference names an item in the coverage test suite.
+271	F01	The added validation failed for a range field.

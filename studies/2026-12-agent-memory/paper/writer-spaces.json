@@ -1,0 +1,34 @@
+{
+  "affected_pairs": [
+    159,
+    333
+  ],
+  "affected_sample": [
+    51,
+    126,
+    198
+  ],
+  "all": {
+    "author": 700,
+    "forecast": 9,
+    "syntax": 20
+  },
+  "changed": {
+    "author": 4
+  },
+  "high": 156,
+  "low": 153,
+  "releases": [
+    "serverless__serverless-5082",
+    "eslint__eslint-9087",
+    "getmoto__moto-8031",
+    "dprint__dprint-plugin-typescript-447"
+  ],
+  "sample": 198,
+  "supported": 155,
+  "withheld": {
+    "author": 26,
+    "forecast": 1,
+    "syntax": 2
+  }
+}

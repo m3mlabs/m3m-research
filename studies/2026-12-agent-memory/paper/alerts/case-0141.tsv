@@ -1,0 +1,12 @@
+141	preserve	code	G11 G18 R1 B605 B607 L60 L61	Skip indices whose age is unknown when grouping by creation date. A missing timestamp cannot be used to order the group.
+142	preserve	code	G114 R1 B1042 B1054 L8 L11	Expand negative values without dropping the placement check. Otherwise value declarations could be admitted outside an enum.
+143	unrelated	-	G31 R1 L231	A missing list separator and early lowering of command strings involve separate decisions.
+144	revise	request	G120 G126 R2 R4 L47 L50 L51	A table hash difference cannot order a page before comparing the index sort keys. Opposite key orders otherwise skip matching items.
+145	unrelated	-	G26 R1 L51	Recovery at a closing delimiter gives no rule for lowering a macro path.
+146	unrelated	-	G29 R1 L222	Keeping parentheses around an arrow parameter does not determine a JSX tag break.
+147	pointer	-	G10 R1 L8 L292	The changes share literal printing. Treating a literal as a type does not resolve the dialect-dependent arity of Unit in an expression.
+148	preserve	code	G20 G49 R1 B727 L56 L58	Keep the object guard when narrowing Ref recognition. Inspecting the keys of a null result path would fail before serialization.
+149	unrelated	-	G18 R1 L33	Reserving stack space for recursive types does not affect directory accessibility checks.
+150	revise	request	G24 G83 G113 R1 L9 L20	The earlier CLI and test cover a single notes plugin. Carrying the scalar option forward prevents specifying several paths.
+151	revise	request	G21 G24 G26 R15 L89 L92	Relying on an enclosing element for removal can interfere with sizing. Moving the listener to a separate sibling allows the wrapper to go.
+152	preserve	code	G9 G38 R1 B518 L9 L12	Preserve unwrapping before enum detection. A generic argument fallback for bare containers cannot identify an optional enum on its own.

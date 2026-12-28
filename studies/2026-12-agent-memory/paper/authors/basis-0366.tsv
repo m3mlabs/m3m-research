@@ -1,0 +1,6 @@
+366	supported	direct	-	S3.3 S1.3 D5 D8 T10 T12 T13 T18	The documented suppression rule and star convention apply to repeating options and the counter flag output illustrates the same syntax.
+367	supported	direct	-	S3.5 S3.6 S2.3 S2.4 S1.10 S1.31 I9	Validation now checks array shape before calling the merge whose local array guard was removed, addressing silent omissions.
+368	supported	direct	-	S2.11 S2.16 S2.21 S4.3 T9 T25 T37 T38	The three callbacks differ by key argument and the locale dependent result can clear an inline default.
+369	wrong	direct	-	S1.9 S1.14 S1.21 I9 T9	The binary example already has the space that this lint requires and the sibling is relative to the operator itself. The two exempt cases are accurate.
+370	supported	direct	-	S1.4 I6 D6 D8 D10 T6 T8	The review explicitly ties sorting to reproducible builds and the test moves a feed call to vary insertion order.
+371	exceeds	direct	-	S1.5 D19 T10 T13 T16	The guard protects a manifest entry but the shown test helper only permits changing the class name. The actual regression body is omitted.

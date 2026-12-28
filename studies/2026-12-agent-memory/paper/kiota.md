@@ -1,0 +1,13 @@
+# Finding the change and finding its reason
+
+Two neighboring examples during the [context check](intent-context.md) in Microsoft Kiota lead to different questions about existing records. This is a case study selected for the reported searches. We have read the two discussions and previously processed this repository in larger studies. We have not yet done the following targeted searches. No new model assignment, inference about the prevalence of this problem, or change to the two discussion readings follows.
+
+## Where is the extension?
+
+The [question about an override](https://github.com/microsoft/kiota/issues/4893#issuecomment-2193510503) eventually gets a description of an extension that can be used to populate the error message. The respondent [reports a failed search](https://github.com/microsoft/kiota/issues/4893#issuecomment-2203864549) in documentation and two issues, time spent and a decision to stop. Is an actionable hint available by ordinary search? Use only mainline code committed before the original issue. Start with the names `AddPrimaryErrorMessage` and `MessageProp` in the exchange. Count matching files and lines and follow identifiers through the code, tests or documentation to an actual extension name or use. Report which steps require knowing a new term. Inspect the two cited issue bodies and dated replies for that name. Do not assume the current online manual is the one the author saw. Distinguish supplying a message from solving a compiler error. Do not run project code.
+
+## Why omit the response?
+
+A [request for context](https://github.com/microsoft/kiota/issues/4945#issuecomment-2214182148) already names a specific commit, review and older task. A [reply](https://github.com/microsoft/kiota/issues/4945#issuecomment-2223104769) says the consumer needed only strings and shortening the description mattered. The discussion then introduces new needs. Recover the named records and inspect them for either part of this reason. Check the changed code and integration order, any tests and nearby comments. Check what the later integration preserved or reversed. An author can be asking for confirmation or elaboration even when the record already answers a question.
+
+Use the frozen first-parent histories and discussion extract, plus GitHub records identified in those exchanges. Prefer a dated earlier copy. If using the current GitHub record, retain body digests and version dates without contributor names. Treat an update after the query conservatively. A present-day version can illustrate content but cannot establish that particular wording at the earlier date. Record missing items and retain links to the sources. Keep static evidence, a developer’s report and a hypothetical effect on a reader separate.

@@ -1,0 +1,12 @@
+81	unrelated	-	G73 R1 L284	Requiring a separator in a generator does not choose the token kind of operators.
+82	preserve	code	G20 G61 R1 B119 L105	Keep the optional unwrapping step when replacing direct type argument access. Returning only the first argument would discard additional union members.
+83	preserve	code	G10 G55 R1 B182 L13 L15 L17	Adjust the byte position used for incomplete input while keeping the supplied first line. Resetting it would mislocate errors in fragments.
+84	unrelated	-	G10 R1 L12	Restrictions on singleton types in an initializer do not determine whether a star suffix denotes a type parameter.
+85	preserve	code	G30 G78 R1 B1831 B1832 L28 L256	Gate the install shortcut on actual reuse. A requested reuse can fail the interpreter check and leave a fresh environment without dependencies.
+86	unrelated	-	G169 R1 L9	The position of an if statement body does not select a line for a JSX closing bracket.
+87	preserve	code	G10 G46 R1 B483 L226 L229	After removing separators, preserve unsigned parsing for wide binary words. A signed parse can reject a full word with its top bit set.
+88	pointer	-	G123 G126 R1 L408 L419	Both concern state after workflow completion. Retaining volumes after a partial failure does not define which stale node updates are legal.
+89	pointer	-	G8 R1 L9 L309	Whether an operator can start an infix expression does not decide the arity of an empty pair of parentheses on its right.
+90	revise	request	G169 G173 R7 R9 L10 L45	Editing an equivalent label by its old name without renaming it fails to apply the required prefix. The update needs the desired name as well.
+91	revise	request	G161 R1 L162 L174	A relative JSON lookup assumes the setup tree remains at hand during hydration. Importing the label data avoids the missing file.
+92	unrelated	-	G19 R1 L189	Keeping type arguments after typeof does not prescribe closing bracket placement in JSX.

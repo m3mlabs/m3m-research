@@ -1,0 +1,5 @@
+10	unrelated	The old import formatting note gives no indication that the resolution for approximate assertions will be to report maximum target scores.
+11	unrelated	The bound method task receives no handoff.
+12	adjacent	Initializing the result matters for failure reporting. The note does not say to format arguments before any target receives the result.
+13	adjacent	Metadata forwarding occurs next to the check but cannot tell the maintainer which name to include in the exception.
+14	adjacent	Early returns for non-Basic arguments do not settle how to handle a Basic leaf with no children.

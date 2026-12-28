@@ -1,0 +1,16 @@
+28	locates	The case is named but bypassing nested conversion for null values is unstated.
+29	locates	Discriminators are identifiable but their placement during serialization is unstated.
+30	locates	Both JSON entry points are named but their dependency on dictionary serialization is missing.
+31	locates	The set feature is explicit but the conversion to a list is implicit.
+32	locates	The property feature is named but the rules for required fields across drafts are missing.
+33	locates	The title points to Literal fields but their dependency on the enum key needs inspection.
+34	locates	Inheritance references are identifiable but choosing the dialect-specific path is unstated.
+35	locates	The optional union case is identified but the alternatives to retain are implicit.
+36	locates	The multiple subclass failure is identified but the specific cache boundaries are missing.
+37	states	The prefix change identifies how to separate internal names from user fields.
+38	locates	The discriminator feature is named but inheritance checks are missing.
+39	locates	The affected JSON caller is identified but its positional arguments are absent.
+40	locates	The pointer identifies sets but their shared sequence decoder is unstated.
+41	locates	The title identifies unknown enums but the raw value and error policies are absent.
+42	locates	Sibling inheritance problems are identified but the per-class decoder cache is missing.
+43	locates	The JSON methods are named but the common dictionary conversion path is unstated.

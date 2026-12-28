@@ -1,0 +1,18 @@
+379	unrelated	-	G16 L12 R1	A line number for a string error does not decide how expression conversion handles an incomplete command.
+380	preserve	code	G17 G63 B4756 B5191 L47 R1	The caller's starting line must pass through to SourceFile. Building the longer source without keyword arguments would reset locations in embedded parses.
+381	unrelated	-	G12 L14 R1	API route spelling does not determine the region chosen for a parameter lookup.
+382	unrelated	-	G23 L114 R1	Handling a bad catch variable does not set a tree equality contract.
+383	preserve	code	G9 G37 B1012 B1034 L107 L110 R1	Resuming a page requires an ordering comparison even when the exact key has disappeared. Requiring equality to restart would undo that behavior when adding index keys.
+384	unrelated	-	G8 L20 R1	Scalar array indexing gives no rule for replacing a coordinate during an update.
+385	pointer	-	G182 L30 R1	Both expose invalid signal behavior but driving twice does not prescribe which path to report for a later change.
+386	unrelated	-	G33 L29 R1	File variable defaults and gateway logging are independent features.
+387	unrelated	-	G33 L19 R1	A default file lookup does not specify handling of an authorizer name.
+388	unrelated	-	G38 L23 R1	Transforming gateway path segments does not specify precedence of an explicit authorizer name.
+389	unrelated	-	G41 L218 R1	Whole-file exports are independent of the AWS partition.
+390	pointer	-	G167 L42 L43 R1	A shared flag action offers a test pattern but positional counting does not specify exclusivity with group members.
+391	unrelated	-	G95 L292 R1	Tags returned by policy creation are independent of a credential report.
+392	unrelated	-	G675 L69 R1	A missing filter date has no bearing on cluster connectivity detection.
+393	unrelated	-	G12 L62 R1	Gateway path construction is unrelated to excluding development packages.
+394	unrelated	-	G33 L163 R1	File default resolution does not define the case of S3 suffixes.
+395	unrelated	-	G70 L101 R1	Entropy use by a state machine gives no rule for shifting date boundaries.
+396	unrelated	-	G9 L11 R1	Converting time intervals to a frame does not govern an absent birth date.

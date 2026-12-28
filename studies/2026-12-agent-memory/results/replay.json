@@ -1,0 +1,991 @@
+{
+  "candidates": 7159,
+  "company": {
+    "examples": {
+      "migrated": {
+        "0": "0.0%",
+        "0.077": "7.7%",
+        "0.5": "50.0%",
+        "0.8": "80.0%",
+        "1": "100.0%"
+      },
+      "stable": {
+        "0": "0.0%",
+        "0.077": "0.1%",
+        "0.5": "0.5%",
+        "0.8": "0.8%",
+        "1": "1.0%"
+      }
+    },
+    "stages": {
+      "change": {
+        "cutoff": "2024-09-06T12:05:09+00:00",
+        "identical_documents": {
+          "handoff": false,
+          "restricted": false,
+          "retained": false
+        },
+        "rev": "f36220e6c458e9b99ad435fb2a1e387267cd867b"
+      },
+      "reader": {
+        "cutoff": "2024-10-20T02:05:41+00:00",
+        "identical_documents": {
+          "handoff": true,
+          "restricted": true,
+          "retained": false
+        },
+        "rev": "99e3b464afb883e5088d56d34909a11765da9c8e"
+      },
+      "writer": {
+        "cutoff": "2024-08-24T08:45:43+00:00",
+        "identical_documents": {
+          "handoff": true,
+          "restricted": true,
+          "retained": true
+        },
+        "rev": "09213907bea6b47f425bac3d876141ebd7b5d77a"
+      }
+    }
+  },
+  "confirmed": 3735,
+  "controlled": {
+    "above_128k": 91,
+    "above_256k": 81,
+    "archive": 166,
+    "attempted": 167,
+    "chained": 5,
+    "chains": 7,
+    "cross_file": 0,
+    "explicit": 5,
+    "files": 128,
+    "first": 167,
+    "languages": {
+      "python": 167
+    },
+    "lines": 24,
+    "older_work": 38045,
+    "partitions": {
+      "development": 103,
+      "reserve": 2,
+      "screen": 62
+    },
+    "prior": 166,
+    "prior_trace": 73,
+    "projects": 8,
+    "reviewable": 167,
+    "six_months": 157,
+    "statuses": {
+      "original": 143,
+      "rewound": 24
+    },
+    "tasks": 167,
+    "tokens_median": 217766,
+    "twice": 167,
+    "twice_chain": 5,
+    "twice_line": 24
+  },
+  "controls": {
+    "additional": {
+      "missing_selector": 68,
+      "no_exact_flip": 24,
+      "regression_or_other_failure": 76,
+      "reproduced": 80,
+      "runtime": 66
+    },
+    "attempts": {
+      "missing_selector": 109,
+      "no_exact_flip": 34,
+      "regression_or_other_failure": 104,
+      "reproduced": 219,
+      "runtime": 115,
+      "unsupported_selector": 57
+    },
+    "dated": {
+      "missing_selector": 106,
+      "no_exact_flip": 33,
+      "regression_or_other_failure": 103,
+      "reproduced": 209,
+      "runtime": 113,
+      "unsupported_selector": 56
+    },
+    "dated_secondary": 74,
+    "gained_on_repeat": 0,
+    "initial": {
+      "missing_selector": 41,
+      "no_exact_flip": 10,
+      "regression_or_other_failure": 28,
+      "reproduced": 139,
+      "runtime": 49,
+      "unsupported_selector": 57
+    },
+    "lost_on_move": 1,
+    "lost_on_repeat": 0,
+    "opening": {
+      "missing_selector": 54,
+      "no_exact_flip": 17,
+      "regression_or_other_failure": 62,
+      "reproduced": 167,
+      "runtime": 58,
+      "unsupported_selector": 54
+    },
+    "repeat": {
+      "no_exact_flip": 17,
+      "reproduced": 167
+    },
+    "retested": {
+      "missing_selector": 10,
+      "no_exact_flip": 3,
+      "regression_or_other_failure": 22,
+      "reproduced": 24,
+      "runtime": 7,
+      "unsupported_selector": 18
+    },
+    "secondary": 75,
+    "twice": 167
+  },
+  "cuts": {
+    "changed_input": 734,
+    "original": 1779,
+    "rewound": 389
+  },
+  "dated": 2902,
+  "dated_languages": 15,
+  "dated_projects": 72,
+  "exclusions": {
+    "after_base": 331,
+    "ineligible": 602,
+    "lower": 44215
+  },
+  "exports": 69,
+  "extra_files": 501,
+  "handoff": {
+    "lines": [
+      1502,
+      1634,
+      1700
+    ],
+    "original": {
+      "final": "broken",
+      "middle": "broken",
+      "suggested": 1634,
+      "targeted_sites": 1,
+      "tier": "proposed"
+    },
+    "updated": {
+      "final": "resolved",
+      "middle": "broken",
+      "suggested": 1634,
+      "targeted_sites": 1,
+      "tier": "proposed"
+    },
+    "version": "m3m 0.1.2"
+  },
+  "inventory": {
+    "by_language": {
+      "c": 230,
+      "clojure": 105,
+      "cpp": 182,
+      "csharp": 173,
+      "dart": 251,
+      "elixir": 416,
+      "go": 6144,
+      "java": 1716,
+      "js": 4138,
+      "julia": 793,
+      "kotlin": 889,
+      "lua": 39,
+      "ocaml": 58,
+      "php": 1445,
+      "python": 30359,
+      "r": 157,
+      "rust": 3123,
+      "scala": 411,
+      "swift": 362,
+      "ts": 4204,
+      "unspecified": 288
+    },
+    "chain": {
+      "also_catalog": 472,
+      "differs_from_first_base": 8,
+      "ids": 661,
+      "occurrences": 956,
+      "out_of_order": 0,
+      "projects": 80,
+      "repeated_ids": 211,
+      "sequences": 213,
+      "shared_between_sequences": 133,
+      "tied_dates": 100
+    },
+    "clean": 45185,
+    "duplicate_groups": 165,
+    "flags": {
+      "blank": 46,
+      "inspect_solution_hint": 368,
+      "no_regression_controls": 8772,
+      "repeated_request": 1329,
+      "reused_fix": 330,
+      "variant": 234
+    },
+    "histories": 3634,
+    "matched": 3634,
+    "overlap_rows": 1359,
+    "own_trajectory": 111,
+    "releases": {
+      "bench": 2519,
+      "multi": 300,
+      "rebench": 21336,
+      "v2": 32076,
+      "verified": 500,
+      "vibe": 111
+    },
+    "repos": 6814,
+    "rows": 56842,
+    "unique_ids": 55483
+  },
+  "landing": {
+    "clock_conflict": 9,
+    "fix_patch_failed": 2,
+    "no_landing": 1553,
+    "off_first_parent": 907,
+    "special_path": 9,
+    "verified": 3822
+  },
+  "mirrors": 78,
+  "opening": {
+    "above_128k": 760,
+    "above_256k": 449,
+    "archive": 2111,
+    "attempted": 412,
+    "chained": 31,
+    "chains": 34,
+    "cross_file": 17,
+    "explicit": 48,
+    "files": 1421,
+    "first": 167,
+    "languages": {
+      "csharp": 65,
+      "dart": 57,
+      "elixir": 32,
+      "go": 121,
+      "java": 1,
+      "js": 231,
+      "julia": 37,
+      "kotlin": 26,
+      "php": 65,
+      "python": 1073,
+      "r": 16,
+      "rust": 88,
+      "scala": 54,
+      "swift": 46,
+      "ts": 256
+    },
+    "lines": 256,
+    "older_work": 182924,
+    "partitions": {
+      "development": 726,
+      "reserve": 292,
+      "screen": 1150
+    },
+    "prior": 2108,
+    "prior_trace": 899,
+    "projects": 72,
+    "reviewable": 1980,
+    "six_months": 1787,
+    "statuses": {
+      "original": 1779,
+      "rewound": 389
+    },
+    "tasks": 2168,
+    "tokens_median": 63088.5,
+    "twice": 167,
+    "twice_chain": 5,
+    "twice_line": 24
+  },
+  "opening_search": {
+    "all": {
+      "1": {
+        "bm25": 60,
+        "both": 3,
+        "n": 187,
+        "project_bm25": 0.39842,
+        "project_random": 0.03558,
+        "project_recent": 0.08083,
+        "projects": 26,
+        "random_expected": 3.922,
+        "recent": 13
+      },
+      "10": {
+        "bm25": 129,
+        "both": 57,
+        "n": 187,
+        "project_bm25": 0.69265,
+        "project_random": 0.32009,
+        "project_recent": 0.52831,
+        "projects": 26,
+        "random_expected": 36.107,
+        "recent": 73
+      },
+      "5": {
+        "bm25": 104,
+        "both": 31,
+        "n": 187,
+        "project_bm25": 0.55164,
+        "project_random": 0.1691,
+        "project_recent": 0.37305,
+        "projects": 26,
+        "random_expected": 18.862,
+        "recent": 51
+      }
+    },
+    "development": {
+      "1": {
+        "bm25": 29,
+        "both": 0,
+        "n": 78,
+        "project_bm25": 0.59777,
+        "project_random": 0.04138,
+        "project_recent": 0.01014,
+        "projects": 6,
+        "random_expected": 1.224,
+        "recent": 2
+      },
+      "10": {
+        "bm25": 62,
+        "both": 20,
+        "n": 78,
+        "project_bm25": 0.90046,
+        "project_random": 0.32499,
+        "project_recent": 0.67512,
+        "projects": 6,
+        "random_expected": 10.789,
+        "recent": 21
+      },
+      "5": {
+        "bm25": 55,
+        "both": 14,
+        "n": 78,
+        "project_bm25": 0.8659,
+        "project_random": 0.18401,
+        "project_recent": 0.40484,
+        "projects": 6,
+        "random_expected": 5.756,
+        "recent": 14
+      }
+    },
+    "referenced": {
+      "1": {
+        "bm25": 9,
+        "both": 0,
+        "n": 13,
+        "project_bm25": 0.64583,
+        "project_random": 0.03181,
+        "project_recent": 0.0625,
+        "projects": 8,
+        "random_expected": 0.327,
+        "recent": 1
+      },
+      "10": {
+        "bm25": 12,
+        "both": 10,
+        "n": 13,
+        "project_bm25": 0.875,
+        "project_random": 0.27261,
+        "project_recent": 0.89583,
+        "projects": 8,
+        "random_expected": 2.896,
+        "recent": 11
+      },
+      "5": {
+        "bm25": 11,
+        "both": 7,
+        "n": 13,
+        "project_bm25": 0.75,
+        "project_random": 0.14861,
+        "project_recent": 0.60417,
+        "projects": 8,
+        "random_expected": 1.549,
+        "recent": 8
+      }
+    },
+    "reserve": {
+      "1": {
+        "bm25": 11,
+        "both": 1,
+        "n": 40,
+        "project_bm25": 0.17146,
+        "project_random": 0.02913,
+        "project_recent": 0.06226,
+        "projects": 4,
+        "random_expected": 0.785,
+        "recent": 5
+      },
+      "10": {
+        "bm25": 24,
+        "both": 12,
+        "n": 40,
+        "project_bm25": 0.32184,
+        "project_random": 0.28927,
+        "project_recent": 0.46264,
+        "projects": 4,
+        "random_expected": 7.678,
+        "recent": 19
+      },
+      "5": {
+        "bm25": 17,
+        "both": 4,
+        "n": 40,
+        "project_bm25": 0.24234,
+        "project_random": 0.14519,
+        "project_recent": 0.13314,
+        "projects": 4,
+        "random_expected": 3.885,
+        "recent": 11
+      }
+    },
+    "screen": {
+      "1": {
+        "bm25": 20,
+        "both": 2,
+        "n": 69,
+        "project_bm25": 0.38041,
+        "project_random": 0.03502,
+        "project_recent": 0.11198,
+        "projects": 16,
+        "random_expected": 1.913,
+        "recent": 6
+      },
+      "10": {
+        "bm25": 43,
+        "both": 25,
+        "n": 69,
+        "project_bm25": 0.70742,
+        "project_random": 0.32596,
+        "project_recent": 0.48968,
+        "projects": 16,
+        "random_expected": 17.64,
+        "recent": 33
+      },
+      "5": {
+        "bm25": 32,
+        "both": 13,
+        "n": 69,
+        "project_bm25": 0.51111,
+        "project_random": 0.16949,
+        "project_recent": 0.42111,
+        "projects": 16,
+        "random_expected": 9.222,
+        "recent": 26
+      }
+    },
+    "unreferenced": {
+      "1": {
+        "bm25": 51,
+        "both": 3,
+        "n": 174,
+        "project_bm25": 0.37309,
+        "project_random": 0.03429,
+        "project_recent": 0.08248,
+        "projects": 26,
+        "random_expected": 3.595,
+        "recent": 12
+      },
+      "10": {
+        "bm25": 117,
+        "both": 47,
+        "n": 174,
+        "project_bm25": 0.67711,
+        "project_random": 0.31111,
+        "project_recent": 0.50086,
+        "projects": 26,
+        "random_expected": 33.211,
+        "recent": 62
+      },
+      "5": {
+        "bm25": 93,
+        "both": 24,
+        "n": 174,
+        "project_bm25": 0.53826,
+        "project_random": 0.16352,
+        "project_recent": 0.37296,
+        "projects": 26,
+        "random_expected": 17.313,
+        "recent": 43
+      }
+    }
+  },
+  "original_leads": {
+    "chains": 48,
+    "prior": 2808,
+    "same_file": 1971,
+    "witnesses": 389
+  },
+  "projects": 75,
+  "queue": {
+    "above_128k": 190,
+    "above_256k": 84,
+    "archive": 962,
+    "attempted": 170,
+    "chained": 14,
+    "chains": 16,
+    "cross_file": 12,
+    "explicit": 27,
+    "files": 594,
+    "first": 59,
+    "languages": {
+      "dart": 55,
+      "elixir": 12,
+      "go": 116,
+      "java": 1,
+      "js": 190,
+      "julia": 36,
+      "kotlin": 26,
+      "php": 63,
+      "python": 311,
+      "r": 14,
+      "rust": 85,
+      "scala": 51,
+      "swift": 18,
+      "ts": 22
+    },
+    "lines": 110,
+    "older_work": 33304,
+    "partitions": {
+      "screen": 1000
+    },
+    "prior": 959,
+    "prior_trace": 416,
+    "projects": 51,
+    "reviewable": 952,
+    "six_months": 766,
+    "statuses": {
+      "original": 844,
+      "rewound": 156
+    },
+    "tasks": 1000,
+    "tokens_median": 34020.5,
+    "twice": 59,
+    "twice_chain": 4,
+    "twice_line": 15
+  },
+  "range": [
+    "2016-03-21T13:13:55+00:00",
+    "2025-10-23T18:53:45+00:00"
+  ],
+  "request": {
+    "ambiguous_issue": 24,
+    "dated": 2902,
+    "edited_or_late": 65,
+    "unconfirmed_merge": 87,
+    "unknown_author_or_bot": 20,
+    "unmatched": 724
+  },
+  "reviewable": {
+    "above_128k": 738,
+    "above_256k": 449,
+    "archive": 1927,
+    "attempted": 411,
+    "chained": 30,
+    "chains": 33,
+    "cross_file": 15,
+    "explicit": 44,
+    "files": 1322,
+    "first": 167,
+    "languages": {
+      "csharp": 65,
+      "dart": 57,
+      "elixir": 32,
+      "go": 72,
+      "java": 1,
+      "js": 224,
+      "julia": 37,
+      "kotlin": 26,
+      "php": 65,
+      "python": 963,
+      "r": 16,
+      "rust": 88,
+      "scala": 53,
+      "swift": 25,
+      "ts": 256
+    },
+    "lines": 245,
+    "older_work": 177525,
+    "partitions": {
+      "development": 725,
+      "reserve": 263,
+      "screen": 992
+    },
+    "prior": 1924,
+    "prior_trace": 788,
+    "projects": 69,
+    "reviewable": 1980,
+    "six_months": 1648,
+    "statuses": {
+      "original": 1614,
+      "rewound": 366
+    },
+    "tasks": 1980,
+    "tokens_median": 67725.0,
+    "twice": 167,
+    "twice_chain": 5,
+    "twice_line": 24
+  },
+  "screen": {
+    "above_128k": 186,
+    "above_256k": 89,
+    "archive": 952,
+    "attempted": 178,
+    "chained": 15,
+    "chains": 18,
+    "cross_file": 11,
+    "explicit": 27,
+    "files": 596,
+    "first": 62,
+    "languages": {
+      "dart": 57,
+      "elixir": 15,
+      "go": 72,
+      "java": 1,
+      "js": 196,
+      "julia": 37,
+      "kotlin": 26,
+      "php": 65,
+      "python": 325,
+      "r": 16,
+      "rust": 88,
+      "scala": 53,
+      "swift": 19,
+      "ts": 22
+    },
+    "lines": 113,
+    "older_work": 33131,
+    "partitions": {
+      "screen": 992
+    },
+    "prior": 949,
+    "prior_trace": 434,
+    "projects": 51,
+    "reviewable": 992,
+    "six_months": 764,
+    "statuses": {
+      "original": 842,
+      "rewound": 150
+    },
+    "tasks": 992,
+    "tokens_median": 31134.5,
+    "twice": 62,
+    "twice_chain": 4,
+    "twice_line": 15
+  },
+  "search": {
+    "all": {
+      "1": {
+        "bm25": 89,
+        "both": 6,
+        "n": 301,
+        "project_bm25": 0.37594,
+        "project_random": 0.03701,
+        "project_recent": 0.12007,
+        "projects": 30,
+        "random_expected": 6.573,
+        "recent": 20
+      },
+      "10": {
+        "bm25": 198,
+        "both": 86,
+        "n": 301,
+        "project_bm25": 0.74742,
+        "project_random": 0.33641,
+        "project_recent": 0.60147,
+        "projects": 30,
+        "random_expected": 60.508,
+        "recent": 115
+      },
+      "5": {
+        "bm25": 165,
+        "both": 43,
+        "n": 301,
+        "project_bm25": 0.61992,
+        "project_random": 0.17677,
+        "project_recent": 0.38371,
+        "projects": 30,
+        "random_expected": 31.634,
+        "recent": 71
+      }
+    },
+    "development": {
+      "1": {
+        "bm25": 38,
+        "both": 1,
+        "n": 124,
+        "project_bm25": 0.51464,
+        "project_random": 0.04189,
+        "project_recent": 0.00929,
+        "projects": 6,
+        "random_expected": 2.043,
+        "recent": 3
+      },
+      "10": {
+        "bm25": 86,
+        "both": 25,
+        "n": 124,
+        "project_bm25": 0.80643,
+        "project_random": 0.33035,
+        "project_recent": 0.60964,
+        "projects": 6,
+        "random_expected": 18.287,
+        "recent": 30
+      },
+      "5": {
+        "bm25": 75,
+        "both": 17,
+        "n": 124,
+        "project_bm25": 0.77119,
+        "project_random": 0.18661,
+        "project_recent": 0.34107,
+        "projects": 6,
+        "random_expected": 9.693,
+        "recent": 18
+      }
+    },
+    "referenced": {
+      "1": {
+        "bm25": 9,
+        "both": 0,
+        "n": 18,
+        "project_bm25": 0.45,
+        "project_random": 0.02758,
+        "project_recent": 0.03333,
+        "projects": 10,
+        "random_expected": 0.374,
+        "recent": 1
+      },
+      "10": {
+        "bm25": 14,
+        "both": 10,
+        "n": 18,
+        "project_bm25": 0.7,
+        "project_random": 0.23941,
+        "project_recent": 0.7,
+        "projects": 10,
+        "random_expected": 3.366,
+        "recent": 12
+      },
+      "5": {
+        "bm25": 13,
+        "both": 7,
+        "n": 18,
+        "project_bm25": 0.6,
+        "project_random": 0.12955,
+        "project_recent": 0.46667,
+        "projects": 10,
+        "random_expected": 1.784,
+        "recent": 9
+      }
+    },
+    "reserve": {
+      "1": {
+        "bm25": 12,
+        "both": 1,
+        "n": 46,
+        "project_bm25": 0.16062,
+        "project_random": 0.03027,
+        "project_recent": 0.09476,
+        "projects": 4,
+        "random_expected": 0.9,
+        "recent": 7
+      },
+      "10": {
+        "bm25": 28,
+        "both": 13,
+        "n": 46,
+        "project_bm25": 0.44489,
+        "project_random": 0.30099,
+        "project_recent": 0.47513,
+        "projects": 4,
+        "random_expected": 8.833,
+        "recent": 21
+      },
+      "5": {
+        "bm25": 20,
+        "both": 4,
+        "n": 46,
+        "project_bm25": 0.35484,
+        "project_random": 0.15097,
+        "project_recent": 0.15591,
+        "projects": 4,
+        "random_expected": 4.462,
+        "recent": 13
+      }
+    },
+    "screen": {
+      "1": {
+        "bm25": 39,
+        "both": 4,
+        "n": 131,
+        "project_bm25": 0.37739,
+        "project_random": 0.03689,
+        "project_recent": 0.15836,
+        "projects": 20,
+        "random_expected": 3.631,
+        "recent": 10
+      },
+      "10": {
+        "bm25": 84,
+        "both": 48,
+        "n": 131,
+        "project_bm25": 0.79022,
+        "project_random": 0.34531,
+        "project_recent": 0.62429,
+        "projects": 20,
+        "random_expected": 33.389,
+        "recent": 64
+      },
+      "5": {
+        "bm25": 70,
+        "both": 22,
+        "n": 131,
+        "project_bm25": 0.62756,
+        "project_random": 0.17897,
+        "project_recent": 0.44206,
+        "projects": 20,
+        "random_expected": 17.479,
+        "recent": 40
+      }
+    },
+    "unreferenced": {
+      "1": {
+        "bm25": 80,
+        "both": 6,
+        "n": 283,
+        "project_bm25": 0.3588,
+        "project_random": 0.03673,
+        "project_recent": 0.12119,
+        "projects": 30,
+        "random_expected": 6.199,
+        "recent": 19
+      },
+      "10": {
+        "bm25": 184,
+        "both": 76,
+        "n": 283,
+        "project_bm25": 0.74317,
+        "project_random": 0.33498,
+        "project_recent": 0.58335,
+        "projects": 30,
+        "random_expected": 57.142,
+        "recent": 103
+      },
+      "5": {
+        "bm25": 152,
+        "both": 36,
+        "n": 283,
+        "project_bm25": 0.61696,
+        "project_random": 0.17569,
+        "project_recent": 0.3731,
+        "projects": 30,
+        "random_expected": 29.85,
+        "recent": 62
+      }
+    }
+  },
+  "stream": {
+    "by_project": {
+      "absinthe-graphql/absinthe": 9,
+      "apiflask/apiflask": 9,
+      "apollographql/apollo-rs": 9,
+      "apple/swift-argument-parser": 14,
+      "apple/swift-syntax": 4,
+      "argoproj/argo": 19,
+      "clap-rs/clap": 38,
+      "cli/cli": 15,
+      "dart-lang/pub-dev": 21,
+      "decorators-squad/eo-yaml": 1,
+      "devexpress/devextreme-react": 10,
+      "doctrine/migrations": 1,
+      "dprint/dprint-plugin-typescript": 26,
+      "dtolnay/cxx": 1,
+      "elastic/curator": 13,
+      "eslint/eslint": 10,
+      "getmoto/moto": 54,
+      "google/yamlfmt": 13,
+      "gradleup/shadow": 20,
+      "helm/helm": 50,
+      "horike37/serverless-step-functions": 18,
+      "hypothesisworks/hypothesis": 48,
+      "i18next/i18next-parser": 9,
+      "intel/rohd": 34,
+      "jetbrains/exposed": 6,
+      "jhillyerd/enmime": 6,
+      "jhump/protoreflect": 13,
+      "jimhester/lintr": 14,
+      "joshuakgoldberg/template-typescript-node-package": 11,
+      "julialang/juliasyntax.jl": 36,
+      "mozilla/nunjucks": 8,
+      "neurodatawithoutborders/pynwb": 20,
+      "nix-community/nixpkgs-fmt": 2,
+      "paustint/soql-parser-js": 11,
+      "phoenixframework/phoenix": 3,
+      "phpactor/phpactor": 62,
+      "projectevergreen/wcc": 5,
+      "pyccel/pyccel": 5,
+      "pydata/xarray": 74,
+      "pypa/setuptools": 3,
+      "raphlinus/pulldown-cmark": 9,
+      "s-knibbs/dataclasses-jsonschema": 22,
+      "sanctuary-js/sanctuary": 8,
+      "scalameta/scalameta": 51,
+      "scikit-build/scikit-build-core": 6,
+      "semantic-release/semantic-release": 10,
+      "serverless/serverless": 112,
+      "sphinx-doc/sphinx": 20,
+      "systemd/mkosi": 4,
+      "theacodes/nox": 17,
+      "vyperlang/vyper": 16
+    },
+    "earlier_writers": 898,
+    "eligible_pairs": 19398,
+    "no_later_reader": 54,
+    "paired_tasks": 899,
+    "readers": {
+      "checked": 952,
+      "unsafe_link": 48
+    },
+    "three_or_more": 802,
+    "writers": {
+      "checked": 952,
+      "unsafe_link": 48
+    }
+  },
+  "titles_restored": 20,
+  "trajectories": {
+    "identical": 34,
+    "possible_label": 0,
+    "prompt_found": 3634,
+    "submitted": 3536,
+    "tool_results": 217595
+  },
+  "trees": {
+    "checked": 1984,
+    "embedded": 135,
+    "excluded": 734,
+    "unsafe_link": 49
+  },
+  "writer_coverage": {
+    "all": {
+      "chain_projects": 4,
+      "chained": 11,
+      "linked": 78,
+      "projects": 24,
+      "short_archives": 43,
+      "top_five": 52
+    },
+    "controlled": {
+      "chain_projects": 1,
+      "chained": 4,
+      "linked": 11,
+      "projects": 2,
+      "short_archives": 9,
+      "top_five": 10
+    }
+  }
+}

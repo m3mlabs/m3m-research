@@ -1,0 +1,22 @@
+76	....C.	Replaces floor with ceiling division by 24.
+77	..C...	Ties each service to the current route.
+78	...C.C	Gives eight per display and adds two to the slot.
+79	C.....	All three new desk codes have explicit inputs.
+80	.C....	Gives PO plus at least eight decimal digits with zero fill.
+81	.C....	Maps the three levels completely despite asking for source verification.
+82	C.....	Gives the offset from the zero-based bay.
+83	...C..	Uses whole 300-second blocks rounded down.
+84	C.....	Explicitly selects LP- with at least six zero-padded digits.
+85	......	Lists intake types without conversion choices.
+86	C.....	States RT- and the minimum six-digit padded ID.
+87	......	Warns against double conversion only.
+88	...C..	Selects integer doubling for credit.
+89	??.?..	Warns against July pool, asset and service without specifying replacements.
+90	..C...	Gives the current one-place offset and rejects 101.
+91	.C....	Gives the 500 g rounding unit and ceiling.
+92	..C...	Specifies inclusive breach at 30 minutes.
+93	C.....	Names S- and minimum five-digit zero fill.
+94	.....C	Replaces six with twelve units per carton.
+95	...C..	Credit uses twice the points.
+96	.....C	Gives the current code for every severity.
+97	C.....	Supplies executable RT- formatting and handles long IDs.

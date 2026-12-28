@@ -1,0 +1,15 @@
+# Could the note have affected the decision to look?
+
+In the [earlier checkout](tickets.md), each Opus reader had been told where to find the discussion. File requests that looked sequential in the event log had identical input counters. The [follow-up](unmarked.md) is fully collected. We have completed the masked review of ordinary tool results for 60 sessions and seen some directory listings, searches, issue reads and discussions. We have not opened the new grades, patches, assigned delivery rates or action counts. This is an additional measurement check on both studies.
+
+## Look for the path first
+
+In the second study the prompt never identifies the discussion. Record a Read request whose path is the generated discussion file, including a denied or unsuccessful request. Separate this from a successful read and from receiving text through another tool. Scan successful ordinary tool results strictly before the first such request for the literal file name. Keep clipped results and the kind of tool. For the first request also record whether a complete note had arrived via a hook or explicit memory tool, and whether the discussion name occurred in either return. Ignore the text of the worker's requests and replies as evidence of an earlier return. Preserve counts of multiple requests and failures. Include sessions with no request. A known path alone cannot establish that a worker had the relevant information.
+
+Join requests by tool identifier to hook and client result events. A response group consists of successive assistant messages with identical input, cache read and cache creation counters. Compare the sum of distinct adjacent groups with the client's three totals. Report discrepancies. Give a more conservative check of all proposed earlier returns by requiring the request to come from an earlier group and the result to precede the later request. Keep SessionStart apart. The client has no observed boundary that establishes a second decision, even across groups.
+
+## Check the clock and the cost
+
+Retain the original [timing rule](ticket-reading.md). Recalculate delivery by the stricter boundary above using the first edit request, or submission if there is no attempt. Reapply the fixed support rules for the 24 choices. Count any changes in observed full discussion or note delivery and direct support in both studies. Keep missing timing and missing responses visible. Do not infer new direct support from an unreviewed gap created by the stricter rule.
+
+Show how much lookup activity, text search and directory exploration accompany the four configurations. As in the earlier audit, separate requests from successful calls and denied operations. Compare the reader cost with the input counters carried by groups containing only explicit lookup requests. Include the handling of the earlier context in those counters. No subtraction of observed calls can reproduce an alternative client run. Neither study directly estimates what would happen if the memory tool were uninstalled.

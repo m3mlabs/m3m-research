@@ -1,0 +1,18 @@
+685	preserve	code	G61 G70 B628 B639 L163 L170 R1	Fixed tuples generate a separate schema for each type argument. Updating only the sequence branch would leave enum options unapplied to fixed tuple members.
+686	pointer	-	G9 L9 R1	Both need error positions in a parse stream but bounding the diagnostic source does not decide which trailing nodes are significant.
+687	unrelated	-	G234 L19 R1	Exporting a file object does not govern provider region isolation.
+688	pointer	-	G9 L37 R1	The query path also paginates, but ordering a start key gives no rule for rejecting unsupported predicates.
+689	pointer	-	G73 L92 R1	Both address reconstructing a file but supplying cached definitions does not determine how proxies are matched.
+690	pointer	-	G8 L9 R1	Both use decoder dispatch but custom NewType precedence does not identify the inner type of an optional.
+691	unrelated	-	G10 L18 R1	Duplicate plugin checks and generating a provider template are independent.
+692	unrelated	-	G38 L224 R1	Resolving module outputs during build does not choose the runtime representation of a structure.
+693	pointer	-	G31 L25 R1	The same help text appears in output but version setting propagation does not dictate its line placement.
+694	unrelated	-	G77 L8 R1	Decimal ambiguity is distinct from the tree for field access.
+695	unrelated	-	G234 L48 R1	Exporting a JavaScript object does not specify deployment artifact limits.
+696	unrelated	-	G222 L28 R1	Pagination after a missing key and deleting an absent attribute are separate actions.
+697	unrelated	-	G222 L35 R1	Resuming a scan does not set path overlap rules for writes.
+698	unrelated	-	G342 L12 R1	Parsing a bound variable in a predicate does not govern names returned for nested aggregates.
+699	unrelated	-	G17 L24 R1	Assumptions combined with parametrization have no bearing on TypedDict annotation flags.
+700	unrelated	-	G10 L67 R1	Finding a service file does not determine how to decode a CLI flag.
+701	pointer	-	G36 L64 R1	Both involve equals tokens, but recovering a stray equals gives no rule for a declaration that lacks assignment.
+702	unrelated	-	G64 L55 R1	Handling undecodable input is independent of a documentation link in a derive error.

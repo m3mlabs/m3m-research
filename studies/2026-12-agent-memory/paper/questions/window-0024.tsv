@@ -1,0 +1,1 @@
+84	P3,5,8,10,14,19	The regression tests in 5 and 14 show Dataset.argmin and a separate function requiring an integer axis. They leave the keyword passed by argmin itself unobserved. Window 10 identifies an earlier fix.

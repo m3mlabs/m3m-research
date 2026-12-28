@@ -1,0 +1,186 @@
+{
+  "arms": {
+    "confirmed": {
+      "alternative": 19,
+      "counted": 28,
+      "either": 173,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 20,
+      "strict": 154
+    },
+    "missing": {
+      "alternative": 0,
+      "counted": 0,
+      "either": 0,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 0,
+      "strict": 0
+    },
+    "proposed": {
+      "alternative": 9,
+      "counted": 8,
+      "either": 80,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 9,
+      "strict": 71
+    },
+    "source": {
+      "alternative": 17,
+      "counted": 26,
+      "either": 146,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 17,
+      "strict": 129
+    }
+  },
+  "paired": {
+    "confirmed/missing": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 173,
+        "lower": -0.94365942306,
+        "mean": -0.90104166667,
+        "n": 192,
+        "sign_flip": 1.6704779438e-52,
+        "tied": 19,
+        "upper": -0.85842391027
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 154,
+        "lower": -0.85894805127,
+        "mean": -0.80208333333,
+        "n": 192,
+        "sign_flip": 8.758115402e-47,
+        "tied": 38,
+        "upper": -0.74521861539
+      }
+    },
+    "confirmed/proposed": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 3,
+        "lost": 96,
+        "lower": -0.56003209246,
+        "mean": -0.484375,
+        "n": 192,
+        "sign_flip": 5.1055077786e-25,
+        "tied": 93,
+        "upper": -0.40871790754
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 2,
+        "lost": 85,
+        "lower": -0.50593541455,
+        "mean": -0.43229166667,
+        "n": 192,
+        "sign_flip": 4.9488665085e-23,
+        "tied": 105,
+        "upper": -0.35864791878
+      }
+    },
+    "confirmed/source": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 12,
+        "lost": 39,
+        "lower": -0.2113913377,
+        "mean": -0.140625,
+        "n": 192,
+        "sign_flip": 0.00019803945134,
+        "tied": 141,
+        "upper": -0.069858662299
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 12,
+        "lost": 37,
+        "lower": -0.19987293721,
+        "mean": -0.13020833333,
+        "n": 192,
+        "sign_flip": 0.00046975731801,
+        "tied": 143,
+        "upper": -0.060543729462
+      }
+    },
+    "missing/proposed": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 80,
+        "lost": 0,
+        "lower": 0.34630360386,
+        "mean": 0.41666666667,
+        "n": 192,
+        "sign_flip": 1.6543612251e-24,
+        "tied": 112,
+        "upper": 0.48702972947
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 71,
+        "lost": 0,
+        "lower": 0.30089271878,
+        "mean": 0.36979166667,
+        "n": 192,
+        "sign_flip": 8.4703294725e-22,
+        "tied": 121,
+        "upper": 0.43869061455
+      }
+    },
+    "missing/source": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 146,
+        "lost": 0,
+        "lower": 0.69949860526,
+        "mean": 0.76041666667,
+        "n": 192,
+        "sign_flip": 2.2420775429e-44,
+        "tied": 46,
+        "upper": 0.82133472807
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 129,
+        "lost": 0,
+        "lower": 0.60486249379,
+        "mean": 0.671875,
+        "n": 192,
+        "sign_flip": 2.9387358771e-39,
+        "tied": 63,
+        "upper": 0.73888750621
+      }
+    },
+    "proposed/source": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 75,
+        "lost": 9,
+        "lower": 0.26309786706,
+        "mean": 0.34375,
+        "n": 192,
+        "sign_flip": 4.3085840291e-14,
+        "tied": 108,
+        "upper": 0.42440213294
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 65,
+        "lost": 7,
+        "lower": 0.22605830812,
+        "mean": 0.30208333333,
+        "n": 192,
+        "sign_flip": 6.964437093e-13,
+        "tied": 120,
+        "upper": 0.37810835855
+      }
+    }
+  }
+}

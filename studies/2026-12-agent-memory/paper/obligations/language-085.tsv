@@ -1,0 +1,6 @@
+85	85 D30765.8 N D30766.13 - Both the issue and the later description specify None for this exact nonzero entry.
+86	86 D30613.24,30613.29 N P30614.14 - The regression report shows the desired answer. The pull request discusses removing the exception without stating that value.
+87	87 D!31456.3,31456.5 N D!31457.13 - Both identify the missing space before a symbolic bound. The test uses N inside an indexed expression and checks the full surrounding format.
+88	88 P15374.15,15374.39 P15380.1,15387.1 P15390.1 - The thread restores sets and clarifies which API is deprecated. The missing-name policy and required warning category remain implicit.
+89	89 D8037.43,8037.44,8037.45 N D!8039.1 - The exact trace is in the issue. Review puts reporting immediately before the invariant executes, implying the same order.
+90	90 P10591.1,10591.4,10591.6 N N - The request gives the exact call and wrong tuple but leaves the required return type to external documentation.

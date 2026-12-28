@@ -1,0 +1,5 @@
+1	supported	direct	-	S1.4 D3 I13 T25	The early return skips the empty synthesized position in the reported name collision.
+2	supported	direct	-	S2.4 D5 D8 I18 T6	The length test and example support the millisecond range, unchanged ten digits and scale risk.
+3	supported	direct	-	S1.4 T23 I33	The new end line preserves a bare return after the wrapped condition.
+4	exceeds	direct	-	S3.8 S3.13 D15 S1.4 S2.8	The cache guard and one redirected caller are visible, but the claim about every caller goes beyond these changes.
+5	supported	direct	-	S1.4 D20 D16 I8 T21	The code now indexes a row per comment and the regression checks both coordinates.

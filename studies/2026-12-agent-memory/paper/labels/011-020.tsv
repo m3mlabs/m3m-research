@@ -1,0 +1,10 @@
+11	unrelated	-	E1 G77 R1 L10	Multiline string layout gives no contract about the definite assignment marker on an accessor.
+12	unrelated	-	E1 G427 R1 L24 L38	Aggregating object values and indexing with scalar arrays need different operations.
+13	pointer	-	E1 G11 G21 R16 L33 L34	The old caller shows index timestamps reaching fix_epoch. Skipping a missing creation date says nothing about how to scale a short millisecond value.
+14	empty	-	R1	No earlier candidate in the ranking.
+15	unrelated	-	E1 G24 R1 L43 L133	Routing version output to an error object does not determine the usage text for conflicting arguments.
+16	unrelated	-	E1 G30 R1 L125	The name DataArray linked scalar conversion to polynomial evaluation. A scalar frame conversion error does not govern anonymous polynomial inputs.
+17	unrelated	-	E1 G118 R1 L292	Handling dataset names in DataBrew does not constrain the contents of an IAM report.
+18	unrelated	-	E1 G132 R1 R2 L456	File discovery exclusions give no formatting rule for a YAML sequence.
+19	pointer	-	E1 G119 G147 R1 L8 L9	The parser uses SourceFile for locations. Multiline parsing work does not settle the byte count at the end of a string.
+20	pointer	-	E1 G19 G40 R24 B10224 L70 L73	The helper handles both callable hints and class signatures. Inferring a return type supplies no policy for a constructor parameter whose default is None.

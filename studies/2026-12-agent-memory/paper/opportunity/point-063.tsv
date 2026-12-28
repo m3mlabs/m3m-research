@@ -1,0 +1,7 @@
+63	none	H24 P9	The imports locate the float strategy but supply no reason to exclude its upper endpoint specifically for random().
+64	visible	H26 C137 P9	Preserve the special None form of the series length. Converting every n to an integer would break an existing generator path.
+65	none	H14 T20	Conversion of complex sums to mpmath does not establish whether negation may distribute with evaluation disabled.
+66	visible	H3 C109 T22	Continue forwarding nested field exclusions for related objects. The current recursive call already demonstrates this when processing a list.
+67	visible	H18 C116 P10	A moved decoder still has to accept the field, type and value. Adding a fourth argument would break the invocation shown in the window.
+68	none	H30 P44	The allowed types for numeric inputs do not determine which subnormal values the generator should try.
+69	visible	H15 C25 P11	The attribute check needs a fallback for types without an origin. The patch retains this guard while generalizing the Union member test.

@@ -1,0 +1,25 @@
+226	R	3	Casting nontext fields for exact search prevents use of an index.
+227	R	1	The deprecation schedule calls for removal of both GIS admin classes.
+228	E	1	The change refactors code reloading and tests it through project generation.
+229	R	5	Worker numbers select databases so exceeding the available identifiers can crash tests.
+230	R	3	Grouping logic belongs on the query because the queryset resolves to it.
+231	E	1	The documentation theme changes.
+232	E	3	The fix concerns polynomial greatest common divisors.
+233	R	1	Moving the annotators allows annotation to depend on dialect.
+234	E	1	The crash involves combining querysets ordered by related fields.
+235	E	1	The change adds a range index.
+236	R	3	Existing printing only accepts a predefined list of signatures.
+237	R	3	Keeping token offsets separate from node coverage reduces intermediate storage.
+238	R	3	The expected paths usually lack keys on NixOS.
+239	R	3	Python 3.10 introduced a boundary argument on the enum metaclass.
+240	E	1	Stemming and Snowball change.
+241	R	3	Removing the two overrides delegates composite expression handling to the base class.
+242	E	1	The project adds the R2DBC data access layer.
+243	E	1	Four range field lookups are added.
+244	G	1	SQLite should accept unnecessary ordering in compound queries.
+245	G	1	Preserve the clear selection when a form is invalid.
+246	R	16	Requiring loop variable annotations removes an exception to the language’s general rule.
+247	E	1	Settings fields gain metadata.
+248	E	1	The change adds functional indexes.
+249	E	1	Documentation linting gains configuration.
+250	G	1	The specified combination of creation and uniqueness operations should avoid a crash.

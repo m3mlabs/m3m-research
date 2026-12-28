@@ -1,0 +1,5 @@
+20	20 D!32739.1,32739.5 N D32746.14 - Marking False wrong for the specified Hermitian operator strongly implies True. The review compares implementations of the same outcome.
+21	21 P32724.13 N D32725.17,32725.18 - The issue names a fixed negative exponent. The pull request generalizes to possible negative exponents. A known zero base is discussed separately.
+22	22 P31900.5 D31902.13,31904.32 P31905.41 - The comments distinguish a representation problem from a printing problem and show the required product. Later text reports a fix without this representation.
+23	23 D!20419.13,20419.16,20419.23 N N - The report identifies the missing optional check and shows retention of the raw value for an ordinary enum. Extending the same fallback covers both.
+24	24 P31953.4,31953.6 N P31956.1 - NaNs motivate a fix, but the choice of which redundant rotation angle to zero is unspecified.

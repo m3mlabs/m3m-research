@@ -1,0 +1,4114 @@
+{
+  "first": {
+    "added": {
+      "added": 24,
+      "both": 0,
+      "challenged": 7,
+      "comments_events": 66,
+      "conflict_added": 7,
+      "conflict_only": 7,
+      "counts": {
+        "comments": {
+          "N": 7,
+          "P": 10,
+          "X": 7
+        },
+        "decision": {
+          "-": 18,
+          "R": 2,
+          "V": 4
+        },
+        "early": {
+          "P": 17,
+          "X": 7
+        },
+        "late": {
+          "B": 5,
+          "D": 19
+        },
+        "request": {
+          "P": 23,
+          "X": 1
+        },
+        "timing": {
+          "later": 24
+        }
+      },
+      "decision_any": 6,
+      "decisions_added": 6,
+      "descriptions": 23,
+      "firm": 0,
+      "firm_added": 18,
+      "firm_late": 18,
+      "has_review": 23,
+      "has_thread": 17,
+      "joint": 0,
+      "late_direct": 24,
+      "late_events": 249,
+      "missing_pr": 1,
+      "n": 24,
+      "new_early": 0,
+      "no_late": 0,
+      "prior": 0,
+      "projects": 5,
+      "request_events": 24,
+      "reversal": 2,
+      "reversals_added": 2,
+      "review_events": 226
+    },
+    "all": {
+      "added": 24,
+      "both": 53,
+      "challenged": 25,
+      "comments_events": 485,
+      "conflict_added": 7,
+      "conflict_only": 14,
+      "counts": {
+        "comments": {
+          "B": 6,
+          "D": 45,
+          "N": 58,
+          "P": 48,
+          "X": 10
+        },
+        "decision": {
+          "-": 159,
+          "R": 4,
+          "V": 4
+        },
+        "early": {
+          "B": 11,
+          "D": 86,
+          "N": 1,
+          "P": 55,
+          "X": 14
+        },
+        "late": {
+          "B": 7,
+          "D": 70,
+          "N": 42,
+          "P": 48
+        },
+        "request": {
+          "B": 3,
+          "D": 62,
+          "N": 1,
+          "P": 91,
+          "X": 10
+        },
+        "timing": {
+          "comments": 32,
+          "later": 24,
+          "request": 65,
+          "uncited": 46
+        }
+      },
+      "decision_any": 8,
+      "decisions_added": 6,
+      "descriptions": 164,
+      "firm": 66,
+      "firm_added": 28,
+      "firm_late": 49,
+      "has_review": 127,
+      "has_thread": 114,
+      "joint": 2,
+      "late_direct": 77,
+      "late_events": 905,
+      "missing_pr": 3,
+      "n": 167,
+      "new_early": 32,
+      "no_late": 0,
+      "prior": 97,
+      "projects": 8,
+      "request_events": 167,
+      "reversal": 4,
+      "reversals_added": 2,
+      "review_events": 741
+    },
+    "by": {
+      "hypothesisworks/hypothesis": {
+        "added": 5,
+        "both": 6,
+        "challenged": 4,
+        "comments_events": 76,
+        "conflict_added": 0,
+        "conflict_only": 2,
+        "counts": {
+          "comments": {
+            "D": 8,
+            "N": 9,
+            "P": 11,
+            "X": 2
+          },
+          "decision": {
+            "-": 28,
+            "R": 1,
+            "V": 1
+          },
+          "early": {
+            "B": 2,
+            "D": 12,
+            "P": 14,
+            "X": 2
+          },
+          "late": {
+            "B": 2,
+            "D": 9,
+            "N": 10,
+            "P": 9
+          },
+          "request": {
+            "B": 2,
+            "D": 8,
+            "P": 19,
+            "X": 1
+          },
+          "timing": {
+            "comments": 4,
+            "later": 5,
+            "request": 10,
+            "uncited": 11
+          }
+        },
+        "decision_any": 2,
+        "decisions_added": 2,
+        "descriptions": 30,
+        "firm": 11,
+        "firm_added": 3,
+        "firm_late": 5,
+        "has_review": 23,
+        "has_thread": 22,
+        "joint": 1,
+        "late_direct": 11,
+        "late_events": 148,
+        "missing_pr": 0,
+        "n": 30,
+        "new_early": 4,
+        "no_late": 0,
+        "prior": 14,
+        "projects": 1,
+        "request_events": 30,
+        "reversal": 1,
+        "reversals_added": 1,
+        "review_events": 118
+      },
+      "ipython/traitlets": {
+        "added": 0,
+        "both": 0,
+        "challenged": 0,
+        "comments_events": 2,
+        "conflict_added": 0,
+        "conflict_only": 0,
+        "counts": {
+          "comments": {
+            "D": 1,
+            "N": 1
+          },
+          "decision": {
+            "-": 2
+          },
+          "early": {
+            "D": 1,
+            "N": 1
+          },
+          "late": {
+            "N": 2
+          },
+          "request": {
+            "D": 1,
+            "N": 1
+          },
+          "timing": {
+            "request": 1,
+            "uncited": 1
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 2,
+        "firm": 1,
+        "firm_added": 0,
+        "firm_late": 0,
+        "has_review": 1,
+        "has_thread": 1,
+        "joint": 0,
+        "late_direct": 0,
+        "late_events": 3,
+        "missing_pr": 0,
+        "n": 2,
+        "new_early": 0,
+        "no_late": 0,
+        "prior": 1,
+        "projects": 1,
+        "request_events": 2,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 1
+      },
+      "mpmath/mpmath": {
+        "added": 0,
+        "both": 0,
+        "challenged": 1,
+        "comments_events": 16,
+        "conflict_added": 0,
+        "conflict_only": 1,
+        "counts": {
+          "comments": {
+            "D": 1,
+            "N": 5,
+            "P": 3
+          },
+          "decision": {
+            "-": 9
+          },
+          "early": {
+            "D": 3,
+            "P": 5,
+            "X": 1
+          },
+          "late": {
+            "N": 6,
+            "P": 3
+          },
+          "request": {
+            "D": 3,
+            "P": 5,
+            "X": 1
+          },
+          "timing": {
+            "request": 3,
+            "uncited": 6
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 9,
+        "firm": 3,
+        "firm_added": 0,
+        "firm_late": 0,
+        "has_review": 5,
+        "has_thread": 4,
+        "joint": 0,
+        "late_direct": 0,
+        "late_events": 21,
+        "missing_pr": 0,
+        "n": 9,
+        "new_early": 0,
+        "no_late": 0,
+        "prior": 3,
+        "projects": 1,
+        "request_events": 9,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 12
+      },
+      "pallets/click": {
+        "added": 1,
+        "both": 1,
+        "challenged": 0,
+        "comments_events": 17,
+        "conflict_added": 0,
+        "conflict_only": 0,
+        "counts": {
+          "comments": {
+            "D": 2,
+            "N": 2,
+            "P": 2
+          },
+          "decision": {
+            "-": 6
+          },
+          "early": {
+            "D": 3,
+            "P": 3
+          },
+          "late": {
+            "D": 2,
+            "N": 2,
+            "P": 2
+          },
+          "request": {
+            "D": 2,
+            "P": 4
+          },
+          "timing": {
+            "comments": 1,
+            "later": 1,
+            "request": 2,
+            "uncited": 2
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 6,
+        "firm": 2,
+        "firm_added": 1,
+        "firm_late": 2,
+        "has_review": 1,
+        "has_thread": 4,
+        "joint": 0,
+        "late_direct": 2,
+        "late_events": 14,
+        "missing_pr": 0,
+        "n": 6,
+        "new_early": 1,
+        "no_late": 0,
+        "prior": 3,
+        "projects": 1,
+        "request_events": 6,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 8
+      },
+      "pydata/xarray": {
+        "added": 3,
+        "both": 5,
+        "challenged": 3,
+        "comments_events": 44,
+        "conflict_added": 2,
+        "conflict_only": 3,
+        "counts": {
+          "comments": {
+            "D": 1,
+            "N": 7,
+            "P": 6,
+            "X": 2
+          },
+          "decision": {
+            "-": 14,
+            "R": 1,
+            "V": 1
+          },
+          "early": {
+            "D": 9,
+            "P": 4,
+            "X": 3
+          },
+          "late": {
+            "B": 2,
+            "D": 6,
+            "N": 3,
+            "P": 5
+          },
+          "request": {
+            "D": 8,
+            "P": 7,
+            "X": 1
+          },
+          "timing": {
+            "comments": 1,
+            "later": 3,
+            "request": 8,
+            "uncited": 4
+          }
+        },
+        "decision_any": 2,
+        "decisions_added": 1,
+        "descriptions": 16,
+        "firm": 7,
+        "firm_added": 2,
+        "firm_late": 5,
+        "has_review": 15,
+        "has_thread": 9,
+        "joint": 0,
+        "late_direct": 8,
+        "late_events": 128,
+        "missing_pr": 0,
+        "n": 16,
+        "new_early": 1,
+        "no_late": 0,
+        "prior": 9,
+        "projects": 1,
+        "request_events": 16,
+        "reversal": 1,
+        "reversals_added": 0,
+        "review_events": 112
+      },
+      "python-attrs/attrs": {
+        "added": 1,
+        "both": 4,
+        "challenged": 4,
+        "comments_events": 52,
+        "conflict_added": 1,
+        "conflict_only": 2,
+        "counts": {
+          "comments": {
+            "B": 1,
+            "D": 3,
+            "N": 3,
+            "P": 3,
+            "X": 1
+          },
+          "decision": {
+            "-": 11
+          },
+          "early": {
+            "B": 2,
+            "D": 5,
+            "P": 2,
+            "X": 2
+          },
+          "late": {
+            "D": 5,
+            "N": 4,
+            "P": 2
+          },
+          "request": {
+            "B": 1,
+            "D": 2,
+            "P": 7,
+            "X": 1
+          },
+          "timing": {
+            "comments": 4,
+            "later": 1,
+            "request": 3,
+            "uncited": 3
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 11,
+        "firm": 4,
+        "firm_added": 1,
+        "firm_late": 2,
+        "has_review": 9,
+        "has_thread": 9,
+        "joint": 0,
+        "late_direct": 5,
+        "late_events": 55,
+        "missing_pr": 0,
+        "n": 11,
+        "new_early": 4,
+        "no_late": 0,
+        "prior": 7,
+        "projects": 1,
+        "request_events": 11,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 44
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "added": 0,
+        "both": 0,
+        "challenged": 3,
+        "comments_events": 4,
+        "conflict_added": 0,
+        "conflict_only": 1,
+        "counts": {
+          "comments": {
+            "D": 4,
+            "N": 12
+          },
+          "decision": {
+            "-": 16
+          },
+          "early": {
+            "B": 2,
+            "D": 7,
+            "P": 6,
+            "X": 1
+          },
+          "late": {
+            "N": 14,
+            "P": 2
+          },
+          "request": {
+            "D": 6,
+            "P": 7,
+            "X": 3
+          },
+          "timing": {
+            "comments": 3,
+            "request": 6,
+            "uncited": 7
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 16,
+        "firm": 5,
+        "firm_added": 0,
+        "firm_late": 0,
+        "has_review": 0,
+        "has_thread": 4,
+        "joint": 0,
+        "late_direct": 0,
+        "late_events": 16,
+        "missing_pr": 0,
+        "n": 16,
+        "new_early": 3,
+        "no_late": 0,
+        "prior": 9,
+        "projects": 1,
+        "request_events": 16,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 0
+      },
+      "sympy/sympy": {
+        "added": 14,
+        "both": 37,
+        "challenged": 10,
+        "comments_events": 274,
+        "conflict_added": 4,
+        "conflict_only": 5,
+        "counts": {
+          "comments": {
+            "B": 5,
+            "D": 25,
+            "N": 19,
+            "P": 23,
+            "X": 5
+          },
+          "decision": {
+            "-": 73,
+            "R": 2,
+            "V": 2
+          },
+          "early": {
+            "B": 5,
+            "D": 46,
+            "P": 21,
+            "X": 5
+          },
+          "late": {
+            "B": 3,
+            "D": 48,
+            "N": 1,
+            "P": 25
+          },
+          "request": {
+            "D": 32,
+            "P": 42,
+            "X": 3
+          },
+          "timing": {
+            "comments": 19,
+            "later": 14,
+            "request": 32,
+            "uncited": 12
+          }
+        },
+        "decision_any": 4,
+        "decisions_added": 3,
+        "descriptions": 74,
+        "firm": 33,
+        "firm_added": 21,
+        "firm_late": 35,
+        "has_review": 73,
+        "has_thread": 61,
+        "joint": 1,
+        "late_direct": 51,
+        "late_events": 520,
+        "missing_pr": 3,
+        "n": 77,
+        "new_early": 19,
+        "no_late": 0,
+        "prior": 51,
+        "projects": 1,
+        "request_events": 77,
+        "reversal": 2,
+        "reversals_added": 1,
+        "review_events": 446
+      }
+    },
+    "decisions": {
+      "added": 6,
+      "both": 2,
+      "challenged": 2,
+      "comments_events": 38,
+      "conflict_added": 1,
+      "conflict_only": 1,
+      "counts": {
+        "comments": {
+          "B": 1,
+          "N": 1,
+          "P": 5,
+          "X": 1
+        },
+        "decision": {
+          "R": 4,
+          "V": 4
+        },
+        "early": {
+          "B": 1,
+          "D": 1,
+          "P": 5,
+          "X": 1
+        },
+        "late": {
+          "B": 5,
+          "D": 3
+        },
+        "request": {
+          "D": 1,
+          "P": 5,
+          "X": 2
+        },
+        "timing": {
+          "comments": 1,
+          "later": 6,
+          "request": 1
+        }
+      },
+      "decision_any": 8,
+      "decisions_added": 6,
+      "descriptions": 7,
+      "firm": 1,
+      "firm_added": 5,
+      "firm_late": 6,
+      "has_review": 8,
+      "has_thread": 7,
+      "joint": 0,
+      "late_direct": 8,
+      "late_events": 161,
+      "missing_pr": 1,
+      "n": 8,
+      "new_early": 1,
+      "no_late": 0,
+      "prior": 2,
+      "projects": 3,
+      "request_events": 8,
+      "reversal": 4,
+      "reversals_added": 2,
+      "review_events": 154
+    },
+    "drop": {
+      "hypothesisworks/hypothesis": {
+        "added": 19,
+        "both": 47,
+        "challenged": 21,
+        "comments_events": 409,
+        "conflict_added": 7,
+        "conflict_only": 12,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 37,
+            "N": 49,
+            "P": 37,
+            "X": 8
+          },
+          "decision": {
+            "-": 131,
+            "R": 3,
+            "V": 3
+          },
+          "early": {
+            "B": 9,
+            "D": 74,
+            "N": 1,
+            "P": 41,
+            "X": 12
+          },
+          "late": {
+            "B": 5,
+            "D": 61,
+            "N": 32,
+            "P": 39
+          },
+          "request": {
+            "B": 1,
+            "D": 54,
+            "N": 1,
+            "P": 72,
+            "X": 9
+          },
+          "timing": {
+            "comments": 28,
+            "later": 19,
+            "request": 55,
+            "uncited": 35
+          }
+        },
+        "decision_any": 6,
+        "decisions_added": 4,
+        "descriptions": 134,
+        "firm": 55,
+        "firm_added": 25,
+        "firm_late": 44,
+        "has_review": 104,
+        "has_thread": 92,
+        "joint": 1,
+        "late_direct": 66,
+        "late_events": 757,
+        "missing_pr": 3,
+        "n": 137,
+        "new_early": 28,
+        "no_late": 0,
+        "prior": 83,
+        "projects": 7,
+        "request_events": 137,
+        "reversal": 3,
+        "reversals_added": 1,
+        "review_events": 623
+      },
+      "ipython/traitlets": {
+        "added": 24,
+        "both": 53,
+        "challenged": 25,
+        "comments_events": 483,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 44,
+            "N": 57,
+            "P": 48,
+            "X": 10
+          },
+          "decision": {
+            "-": 157,
+            "R": 4,
+            "V": 4
+          },
+          "early": {
+            "B": 11,
+            "D": 85,
+            "P": 55,
+            "X": 14
+          },
+          "late": {
+            "B": 7,
+            "D": 70,
+            "N": 40,
+            "P": 48
+          },
+          "request": {
+            "B": 3,
+            "D": 61,
+            "P": 91,
+            "X": 10
+          },
+          "timing": {
+            "comments": 32,
+            "later": 24,
+            "request": 64,
+            "uncited": 45
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 162,
+        "firm": 65,
+        "firm_added": 28,
+        "firm_late": 49,
+        "has_review": 126,
+        "has_thread": 113,
+        "joint": 2,
+        "late_direct": 77,
+        "late_events": 902,
+        "missing_pr": 3,
+        "n": 165,
+        "new_early": 32,
+        "no_late": 0,
+        "prior": 96,
+        "projects": 7,
+        "request_events": 165,
+        "reversal": 4,
+        "reversals_added": 2,
+        "review_events": 740
+      },
+      "mpmath/mpmath": {
+        "added": 24,
+        "both": 53,
+        "challenged": 24,
+        "comments_events": 469,
+        "conflict_added": 7,
+        "conflict_only": 13,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 44,
+            "N": 53,
+            "P": 45,
+            "X": 10
+          },
+          "decision": {
+            "-": 150,
+            "R": 4,
+            "V": 4
+          },
+          "early": {
+            "B": 11,
+            "D": 83,
+            "N": 1,
+            "P": 50,
+            "X": 13
+          },
+          "late": {
+            "B": 7,
+            "D": 70,
+            "N": 36,
+            "P": 45
+          },
+          "request": {
+            "B": 3,
+            "D": 59,
+            "N": 1,
+            "P": 86,
+            "X": 9
+          },
+          "timing": {
+            "comments": 32,
+            "later": 24,
+            "request": 62,
+            "uncited": 40
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 155,
+        "firm": 63,
+        "firm_added": 28,
+        "firm_late": 49,
+        "has_review": 122,
+        "has_thread": 110,
+        "joint": 2,
+        "late_direct": 77,
+        "late_events": 884,
+        "missing_pr": 3,
+        "n": 158,
+        "new_early": 32,
+        "no_late": 0,
+        "prior": 94,
+        "projects": 7,
+        "request_events": 158,
+        "reversal": 4,
+        "reversals_added": 2,
+        "review_events": 729
+      },
+      "pallets/click": {
+        "added": 23,
+        "both": 52,
+        "challenged": 25,
+        "comments_events": 468,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 43,
+            "N": 56,
+            "P": 46,
+            "X": 10
+          },
+          "decision": {
+            "-": 153,
+            "R": 4,
+            "V": 4
+          },
+          "early": {
+            "B": 11,
+            "D": 83,
+            "N": 1,
+            "P": 52,
+            "X": 14
+          },
+          "late": {
+            "B": 7,
+            "D": 68,
+            "N": 40,
+            "P": 46
+          },
+          "request": {
+            "B": 3,
+            "D": 60,
+            "N": 1,
+            "P": 87,
+            "X": 10
+          },
+          "timing": {
+            "comments": 31,
+            "later": 23,
+            "request": 63,
+            "uncited": 44
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 158,
+        "firm": 64,
+        "firm_added": 27,
+        "firm_late": 47,
+        "has_review": 126,
+        "has_thread": 110,
+        "joint": 2,
+        "late_direct": 75,
+        "late_events": 891,
+        "missing_pr": 3,
+        "n": 161,
+        "new_early": 31,
+        "no_late": 0,
+        "prior": 94,
+        "projects": 7,
+        "request_events": 161,
+        "reversal": 4,
+        "reversals_added": 2,
+        "review_events": 733
+      },
+      "pydata/xarray": {
+        "added": 21,
+        "both": 48,
+        "challenged": 22,
+        "comments_events": 441,
+        "conflict_added": 5,
+        "conflict_only": 11,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 44,
+            "N": 51,
+            "P": 42,
+            "X": 8
+          },
+          "decision": {
+            "-": 145,
+            "R": 3,
+            "V": 3
+          },
+          "early": {
+            "B": 11,
+            "D": 77,
+            "N": 1,
+            "P": 51,
+            "X": 11
+          },
+          "late": {
+            "B": 5,
+            "D": 64,
+            "N": 39,
+            "P": 43
+          },
+          "request": {
+            "B": 3,
+            "D": 54,
+            "N": 1,
+            "P": 84,
+            "X": 9
+          },
+          "timing": {
+            "comments": 31,
+            "later": 21,
+            "request": 57,
+            "uncited": 42
+          }
+        },
+        "decision_any": 6,
+        "decisions_added": 5,
+        "descriptions": 148,
+        "firm": 59,
+        "firm_added": 26,
+        "firm_late": 44,
+        "has_review": 112,
+        "has_thread": 105,
+        "joint": 2,
+        "late_direct": 69,
+        "late_events": 777,
+        "missing_pr": 3,
+        "n": 151,
+        "new_early": 31,
+        "no_late": 0,
+        "prior": 88,
+        "projects": 7,
+        "request_events": 151,
+        "reversal": 3,
+        "reversals_added": 2,
+        "review_events": 629
+      },
+      "python-attrs/attrs": {
+        "added": 23,
+        "both": 49,
+        "challenged": 21,
+        "comments_events": 433,
+        "conflict_added": 6,
+        "conflict_only": 12,
+        "counts": {
+          "comments": {
+            "B": 5,
+            "D": 42,
+            "N": 55,
+            "P": 45,
+            "X": 9
+          },
+          "decision": {
+            "-": 148,
+            "R": 4,
+            "V": 4
+          },
+          "early": {
+            "B": 9,
+            "D": 81,
+            "N": 1,
+            "P": 53,
+            "X": 12
+          },
+          "late": {
+            "B": 7,
+            "D": 65,
+            "N": 38,
+            "P": 46
+          },
+          "request": {
+            "B": 2,
+            "D": 60,
+            "N": 1,
+            "P": 84,
+            "X": 9
+          },
+          "timing": {
+            "comments": 28,
+            "later": 23,
+            "request": 62,
+            "uncited": 43
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 153,
+        "firm": 62,
+        "firm_added": 27,
+        "firm_late": 47,
+        "has_review": 118,
+        "has_thread": 105,
+        "joint": 2,
+        "late_direct": 72,
+        "late_events": 850,
+        "missing_pr": 3,
+        "n": 156,
+        "new_early": 28,
+        "no_late": 0,
+        "prior": 90,
+        "projects": 7,
+        "request_events": 156,
+        "reversal": 4,
+        "reversals_added": 2,
+        "review_events": 697
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "added": 24,
+        "both": 53,
+        "challenged": 22,
+        "comments_events": 481,
+        "conflict_added": 7,
+        "conflict_only": 13,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 41,
+            "N": 46,
+            "P": 48,
+            "X": 10
+          },
+          "decision": {
+            "-": 143,
+            "R": 4,
+            "V": 4
+          },
+          "early": {
+            "B": 9,
+            "D": 79,
+            "N": 1,
+            "P": 49,
+            "X": 13
+          },
+          "late": {
+            "B": 7,
+            "D": 70,
+            "N": 28,
+            "P": 46
+          },
+          "request": {
+            "B": 3,
+            "D": 56,
+            "N": 1,
+            "P": 84,
+            "X": 7
+          },
+          "timing": {
+            "comments": 29,
+            "later": 24,
+            "request": 59,
+            "uncited": 39
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 148,
+        "firm": 61,
+        "firm_added": 28,
+        "firm_late": 49,
+        "has_review": 127,
+        "has_thread": 110,
+        "joint": 2,
+        "late_direct": 77,
+        "late_events": 889,
+        "missing_pr": 3,
+        "n": 151,
+        "new_early": 29,
+        "no_late": 0,
+        "prior": 88,
+        "projects": 7,
+        "request_events": 151,
+        "reversal": 4,
+        "reversals_added": 2,
+        "review_events": 741
+      },
+      "sympy/sympy": {
+        "added": 10,
+        "both": 16,
+        "challenged": 15,
+        "comments_events": 211,
+        "conflict_added": 3,
+        "conflict_only": 9,
+        "counts": {
+          "comments": {
+            "B": 1,
+            "D": 20,
+            "N": 39,
+            "P": 25,
+            "X": 5
+          },
+          "decision": {
+            "-": 86,
+            "R": 2,
+            "V": 2
+          },
+          "early": {
+            "B": 6,
+            "D": 40,
+            "N": 1,
+            "P": 34,
+            "X": 9
+          },
+          "late": {
+            "B": 4,
+            "D": 22,
+            "N": 41,
+            "P": 23
+          },
+          "request": {
+            "B": 3,
+            "D": 30,
+            "N": 1,
+            "P": 49,
+            "X": 7
+          },
+          "timing": {
+            "comments": 13,
+            "later": 10,
+            "request": 33,
+            "uncited": 34
+          }
+        },
+        "decision_any": 4,
+        "decisions_added": 3,
+        "descriptions": 90,
+        "firm": 33,
+        "firm_added": 7,
+        "firm_late": 14,
+        "has_review": 54,
+        "has_thread": 53,
+        "joint": 1,
+        "late_direct": 26,
+        "late_events": 385,
+        "missing_pr": 0,
+        "n": 90,
+        "new_early": 13,
+        "no_late": 0,
+        "prior": 46,
+        "projects": 7,
+        "request_events": 90,
+        "reversal": 2,
+        "reversals_added": 1,
+        "review_events": 295
+      }
+    },
+    "early_absent": {
+      "added": 24,
+      "both": 0,
+      "challenged": 14,
+      "comments_events": 199,
+      "conflict_added": 7,
+      "conflict_only": 14,
+      "counts": {
+        "comments": {
+          "N": 26,
+          "P": 34,
+          "X": 10
+        },
+        "decision": {
+          "-": 64,
+          "R": 2,
+          "V": 4
+        },
+        "early": {
+          "N": 1,
+          "P": 55,
+          "X": 14
+        },
+        "late": {
+          "B": 5,
+          "D": 19,
+          "N": 18,
+          "P": 28
+        },
+        "request": {
+          "N": 1,
+          "P": 63,
+          "X": 6
+        },
+        "timing": {
+          "later": 24,
+          "uncited": 46
+        }
+      },
+      "decision_any": 6,
+      "decisions_added": 6,
+      "descriptions": 69,
+      "firm": 0,
+      "firm_added": 18,
+      "firm_late": 18,
+      "has_review": 48,
+      "has_thread": 46,
+      "joint": 0,
+      "late_direct": 24,
+      "late_events": 382,
+      "missing_pr": 1,
+      "n": 70,
+      "new_early": 0,
+      "no_late": 0,
+      "prior": 0,
+      "projects": 8,
+      "request_events": 70,
+      "reversal": 2,
+      "reversals_added": 2,
+      "review_events": 313
+    },
+    "no_review": {
+      "added": 1,
+      "both": 2,
+      "challenged": 8,
+      "comments_events": 53,
+      "conflict_added": 0,
+      "conflict_only": 5,
+      "counts": {
+        "comments": {
+          "B": 1,
+          "D": 9,
+          "N": 20,
+          "P": 8,
+          "X": 2
+        },
+        "decision": {
+          "-": 40
+        },
+        "early": {
+          "B": 3,
+          "D": 15,
+          "P": 17,
+          "X": 5
+        },
+        "late": {
+          "D": 3,
+          "N": 29,
+          "P": 8
+        },
+        "request": {
+          "D": 12,
+          "P": 22,
+          "X": 6
+        },
+        "timing": {
+          "comments": 6,
+          "later": 1,
+          "request": 12,
+          "uncited": 21
+        }
+      },
+      "decision_any": 0,
+      "decisions_added": 0,
+      "descriptions": 40,
+      "firm": 12,
+      "firm_added": 2,
+      "firm_late": 2,
+      "has_review": 0,
+      "has_thread": 20,
+      "joint": 0,
+      "late_direct": 3,
+      "late_events": 40,
+      "missing_pr": 0,
+      "n": 40,
+      "new_early": 6,
+      "no_late": 0,
+      "prior": 18,
+      "projects": 8,
+      "request_events": 40,
+      "reversal": 0,
+      "reversals_added": 0,
+      "review_events": 0
+    },
+    "none": {
+      "added": 7,
+      "both": 15,
+      "challenged": 2,
+      "comments_events": 0,
+      "conflict_added": 0,
+      "conflict_only": 2,
+      "counts": {
+        "comments": {
+          "N": 53
+        },
+        "decision": {
+          "-": 52,
+          "R": 1
+        },
+        "early": {
+          "D": 29,
+          "N": 1,
+          "P": 21,
+          "X": 2
+        },
+        "late": {
+          "B": 1,
+          "D": 21,
+          "N": 19,
+          "P": 12
+        },
+        "request": {
+          "D": 29,
+          "N": 1,
+          "P": 21,
+          "X": 2
+        },
+        "timing": {
+          "later": 7,
+          "request": 29,
+          "uncited": 17
+        }
+      },
+      "decision_any": 1,
+      "decisions_added": 0,
+      "descriptions": 53,
+      "firm": 18,
+      "firm_added": 9,
+      "firm_late": 16,
+      "has_review": 33,
+      "has_thread": 0,
+      "joint": 0,
+      "late_direct": 22,
+      "late_events": 243,
+      "missing_pr": 0,
+      "n": 53,
+      "new_early": 0,
+      "no_late": 0,
+      "prior": 29,
+      "projects": 8,
+      "request_events": 53,
+      "reversal": 1,
+      "reversals_added": 0,
+      "review_events": 190
+    },
+    "reviewed": {
+      "added": 23,
+      "both": 51,
+      "challenged": 17,
+      "comments_events": 432,
+      "conflict_added": 7,
+      "conflict_only": 9,
+      "counts": {
+        "comments": {
+          "B": 5,
+          "D": 36,
+          "N": 38,
+          "P": 40,
+          "X": 8
+        },
+        "decision": {
+          "-": 119,
+          "R": 4,
+          "V": 4
+        },
+        "early": {
+          "B": 8,
+          "D": 71,
+          "N": 1,
+          "P": 38,
+          "X": 9
+        },
+        "late": {
+          "B": 7,
+          "D": 67,
+          "N": 13,
+          "P": 40
+        },
+        "request": {
+          "B": 3,
+          "D": 50,
+          "N": 1,
+          "P": 69,
+          "X": 4
+        },
+        "timing": {
+          "comments": 26,
+          "later": 23,
+          "request": 53,
+          "uncited": 25
+        }
+      },
+      "decision_any": 8,
+      "decisions_added": 6,
+      "descriptions": 124,
+      "firm": 54,
+      "firm_added": 26,
+      "firm_late": 47,
+      "has_review": 127,
+      "has_thread": 94,
+      "joint": 2,
+      "late_direct": 74,
+      "late_events": 865,
+      "missing_pr": 3,
+      "n": 127,
+      "new_early": 26,
+      "no_late": 0,
+      "prior": 79,
+      "projects": 7,
+      "request_events": 127,
+      "reversal": 4,
+      "reversals_added": 2,
+      "review_events": 741
+    },
+    "thread": {
+      "added": 17,
+      "both": 38,
+      "challenged": 23,
+      "comments_events": 485,
+      "conflict_added": 7,
+      "conflict_only": 12,
+      "counts": {
+        "comments": {
+          "B": 6,
+          "D": 45,
+          "N": 5,
+          "P": 48,
+          "X": 10
+        },
+        "decision": {
+          "-": 107,
+          "R": 3,
+          "V": 4
+        },
+        "early": {
+          "B": 11,
+          "D": 57,
+          "P": 34,
+          "X": 12
+        },
+        "late": {
+          "B": 6,
+          "D": 49,
+          "N": 23,
+          "P": 36
+        },
+        "request": {
+          "B": 3,
+          "D": 33,
+          "P": 70,
+          "X": 8
+        },
+        "timing": {
+          "comments": 32,
+          "later": 17,
+          "request": 36,
+          "uncited": 29
+        }
+      },
+      "decision_any": 7,
+      "decisions_added": 6,
+      "descriptions": 111,
+      "firm": 48,
+      "firm_added": 19,
+      "firm_late": 33,
+      "has_review": 94,
+      "has_thread": 114,
+      "joint": 2,
+      "late_direct": 55,
+      "late_events": 662,
+      "missing_pr": 3,
+      "n": 114,
+      "new_early": 32,
+      "no_late": 0,
+      "prior": 68,
+      "projects": 8,
+      "request_events": 114,
+      "reversal": 3,
+      "reversals_added": 2,
+      "review_events": 551
+    }
+  },
+  "repeat": {
+    "all": {
+      "agreement": {
+        "added": {
+          "changes": [
+            21
+          ],
+          "same": 70,
+          "tab": {
+            "0/0": 54,
+            "1/0": 1,
+            "1/1": 16
+          }
+        },
+        "all_phases": {
+          "changes": [
+            21,
+            40,
+            59,
+            78,
+            95,
+            103,
+            105,
+            108,
+            146
+          ],
+          "same": 62,
+          "tab": {
+            "BDN/BDN": 2,
+            "BPD/BPD": 1,
+            "DBD/DBD": 1,
+            "DDD/DDD": 5,
+            "DDN/DDN": 3,
+            "DDP/DDP": 1,
+            "DNB/DNB": 1,
+            "DND/DND": 5,
+            "DNN/DNN": 1,
+            "DNP/DND": 1,
+            "DNP/DNN": 1,
+            "DNP/DNP": 1,
+            "DPP/DPP": 1,
+            "PBD/PBD": 2,
+            "PBP/PBP": 1,
+            "PDD/PDD": 1,
+            "PDN/DDN": 1,
+            "PDP/DDP": 1,
+            "PDP/XDP": 1,
+            "PND/DND": 1,
+            "PND/PND": 3,
+            "PNN/PNN": 4,
+            "PNP/DNP": 1,
+            "PNP/PNP": 2,
+            "PPB/PPB": 2,
+            "PPD/PPB": 1,
+            "PPD/PPD": 3,
+            "PPN/PPN": 1,
+            "PPP/PPP": 4,
+            "PXB/PXB": 2,
+            "PXD/PXD": 4,
+            "PXN/PXN": 1,
+            "PXP/PXP": 1,
+            "XBB/XBB": 1,
+            "XBD/XBD": 1,
+            "XDN/PDN": 1,
+            "XDN/XDN": 1,
+            "XNN/XNN": 2,
+            "XPN/XPN": 1,
+            "XPP/XPP": 1,
+            "XXB/XXB": 1,
+            "XXN/XXN": 1
+          }
+        },
+        "challenged": {
+          "changes": [
+            78,
+            95
+          ],
+          "same": 69,
+          "tab": {
+            "0/0": 45,
+            "0/1": 1,
+            "1/0": 1,
+            "1/1": 24
+          }
+        },
+        "comments": {
+          "changes": [],
+          "same": 71,
+          "tab": {
+            "B/B": 6,
+            "D/D": 17,
+            "N/N": 23,
+            "P/P": 15,
+            "X/X": 10
+          }
+        },
+        "decision": {
+          "changes": [
+            25,
+            32,
+            165
+          ],
+          "same": 68,
+          "tab": {
+            "-/-": 62,
+            "-/V": 1,
+            "R/R": 4,
+            "V/-": 1,
+            "V/R": 1,
+            "V/V": 2
+          }
+        },
+        "decision_any": {
+          "changes": [
+            25,
+            32
+          ],
+          "same": 69,
+          "tab": {
+            "0/0": 62,
+            "0/1": 1,
+            "1/0": 1,
+            "1/1": 7
+          }
+        },
+        "early": {
+          "changes": [
+            21,
+            59,
+            78,
+            95
+          ],
+          "same": 67,
+          "tab": {
+            "B/B": 10,
+            "B/D": 1,
+            "D/B": 1,
+            "D/D": 23,
+            "P/D": 2,
+            "P/P": 20,
+            "X/X": 14
+          }
+        },
+        "firm": {
+          "changes": [
+            82,
+            95,
+            131
+          ],
+          "same": 68,
+          "tab": {
+            "0/0": 46,
+            "0/1": 2,
+            "1/0": 1,
+            "1/1": 22
+          }
+        },
+        "firm_added": {
+          "changes": [
+            56,
+            113,
+            114,
+            131
+          ],
+          "same": 67,
+          "tab": {
+            "0/0": 53,
+            "0/1": 1,
+            "1/0": 3,
+            "1/1": 14
+          }
+        },
+        "late": {
+          "changes": [
+            40,
+            105,
+            146
+          ],
+          "same": 68,
+          "tab": {
+            "B/B": 7,
+            "D/B": 1,
+            "D/D": 27,
+            "N/N": 19,
+            "P/D": 1,
+            "P/N": 1,
+            "P/P": 15
+          }
+        },
+        "prior": {
+          "changes": [
+            21,
+            59
+          ],
+          "same": 69,
+          "tab": {
+            "0/0": 34,
+            "0/1": 2,
+            "1/1": 35
+          }
+        },
+        "request": {
+          "changes": [
+            21,
+            59,
+            78,
+            95,
+            103,
+            108
+          ],
+          "same": 65,
+          "tab": {
+            "B/B": 3,
+            "D/D": 21,
+            "P/D": 4,
+            "P/P": 32,
+            "P/X": 1,
+            "X/P": 1,
+            "X/X": 9
+          }
+        },
+        "reversal": {
+          "changes": [
+            165
+          ],
+          "same": 70,
+          "tab": {
+            "0/0": 66,
+            "0/1": 1,
+            "1/1": 4
+          }
+        },
+        "timing": {
+          "changes": [
+            21,
+            59,
+            103,
+            108
+          ],
+          "same": 67,
+          "tab": {
+            "comments/comments": 9,
+            "comments/request": 2,
+            "later/later": 16,
+            "later/request": 1,
+            "request/request": 24,
+            "uncited/request": 1,
+            "uncited/uncited": 18
+          }
+        }
+      },
+      "first": {
+        "added": 17,
+        "both": 18,
+        "challenged": 25,
+        "comments_events": 201,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 17,
+            "N": 23,
+            "P": 15,
+            "X": 10
+          },
+          "decision": {
+            "-": 63,
+            "R": 4,
+            "V": 4
+          },
+          "early": {
+            "B": 11,
+            "D": 24,
+            "P": 22,
+            "X": 14
+          },
+          "late": {
+            "B": 7,
+            "D": 28,
+            "N": 19,
+            "P": 17
+          },
+          "request": {
+            "B": 3,
+            "D": 21,
+            "P": 37,
+            "X": 10
+          },
+          "timing": {
+            "comments": 11,
+            "later": 17,
+            "request": 24,
+            "uncited": 19
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 69,
+        "firm": 23,
+        "firm_added": 17,
+        "firm_late": 24,
+        "has_review": 52,
+        "has_thread": 50,
+        "joint": 0,
+        "late_direct": 35,
+        "late_events": 445,
+        "missing_pr": 2,
+        "n": 71,
+        "new_early": 11,
+        "no_late": 0,
+        "prior": 35,
+        "projects": 8,
+        "request_events": 71,
+        "reversal": 4,
+        "reversals_added": 2,
+        "review_events": 376
+      },
+      "n": 71,
+      "second": {
+        "added": 16,
+        "both": 20,
+        "challenged": 25,
+        "comments_events": 201,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 17,
+            "N": 23,
+            "P": 15,
+            "X": 10
+          },
+          "decision": {
+            "-": 63,
+            "R": 5,
+            "V": 3
+          },
+          "early": {
+            "B": 11,
+            "D": 26,
+            "P": 20,
+            "X": 14
+          },
+          "late": {
+            "B": 8,
+            "D": 28,
+            "N": 20,
+            "P": 15
+          },
+          "request": {
+            "B": 3,
+            "D": 25,
+            "P": 33,
+            "X": 10
+          },
+          "timing": {
+            "comments": 9,
+            "later": 16,
+            "request": 28,
+            "uncited": 18
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 69,
+        "firm": 24,
+        "firm_added": 15,
+        "firm_late": 24,
+        "has_review": 52,
+        "has_thread": 50,
+        "joint": 0,
+        "late_direct": 36,
+        "late_events": 445,
+        "missing_pr": 2,
+        "n": 71,
+        "new_early": 9,
+        "no_late": 0,
+        "prior": 37,
+        "projects": 8,
+        "request_events": 71,
+        "reversal": 5,
+        "reversals_added": 3,
+        "review_events": 376
+      }
+    },
+    "priority": {
+      "agreement": {
+        "added": {
+          "changes": [],
+          "same": 31,
+          "tab": {
+            "0/0": 19,
+            "1/1": 12
+          }
+        },
+        "all_phases": {
+          "changes": [
+            40,
+            95
+          ],
+          "same": 29,
+          "tab": {
+            "BDN/BDN": 2,
+            "BPD/BPD": 1,
+            "DBD/DBD": 1,
+            "DNB/DNB": 1,
+            "PBD/PBD": 2,
+            "PBP/PBP": 1,
+            "PPB/PPB": 2,
+            "PPD/PPB": 1,
+            "PPD/PPD": 2,
+            "PXB/PXB": 2,
+            "PXD/PXD": 4,
+            "PXN/PXN": 1,
+            "PXP/PXP": 1,
+            "XBB/XBB": 1,
+            "XBD/XBD": 1,
+            "XDN/PDN": 1,
+            "XDN/XDN": 1,
+            "XNN/XNN": 2,
+            "XPN/XPN": 1,
+            "XPP/XPP": 1,
+            "XXB/XXB": 1,
+            "XXN/XXN": 1
+          }
+        },
+        "challenged": {
+          "changes": [
+            95
+          ],
+          "same": 30,
+          "tab": {
+            "0/0": 6,
+            "1/0": 1,
+            "1/1": 24
+          }
+        },
+        "comments": {
+          "changes": [],
+          "same": 31,
+          "tab": {
+            "B/B": 6,
+            "D/D": 4,
+            "N/N": 3,
+            "P/P": 8,
+            "X/X": 10
+          }
+        },
+        "decision": {
+          "changes": [
+            25,
+            32,
+            165
+          ],
+          "same": 28,
+          "tab": {
+            "-/-": 22,
+            "-/V": 1,
+            "R/R": 4,
+            "V/-": 1,
+            "V/R": 1,
+            "V/V": 2
+          }
+        },
+        "decision_any": {
+          "changes": [
+            25,
+            32
+          ],
+          "same": 29,
+          "tab": {
+            "0/0": 22,
+            "0/1": 1,
+            "1/0": 1,
+            "1/1": 7
+          }
+        },
+        "early": {
+          "changes": [
+            95
+          ],
+          "same": 30,
+          "tab": {
+            "B/B": 10,
+            "B/D": 1,
+            "D/D": 1,
+            "P/P": 5,
+            "X/X": 14
+          }
+        },
+        "firm": {
+          "changes": [
+            82,
+            95,
+            131
+          ],
+          "same": 28,
+          "tab": {
+            "0/0": 22,
+            "0/1": 2,
+            "1/0": 1,
+            "1/1": 6
+          }
+        },
+        "firm_added": {
+          "changes": [
+            56,
+            113,
+            131
+          ],
+          "same": 28,
+          "tab": {
+            "0/0": 19,
+            "0/1": 1,
+            "1/0": 2,
+            "1/1": 9
+          }
+        },
+        "late": {
+          "changes": [
+            40
+          ],
+          "same": 30,
+          "tab": {
+            "B/B": 7,
+            "D/B": 1,
+            "D/D": 11,
+            "N/N": 9,
+            "P/P": 3
+          }
+        },
+        "prior": {
+          "changes": [],
+          "same": 31,
+          "tab": {
+            "0/0": 19,
+            "1/1": 12
+          }
+        },
+        "request": {
+          "changes": [
+            95
+          ],
+          "same": 30,
+          "tab": {
+            "B/B": 3,
+            "D/D": 2,
+            "P/P": 16,
+            "X/P": 1,
+            "X/X": 9
+          }
+        },
+        "reversal": {
+          "changes": [
+            165
+          ],
+          "same": 30,
+          "tab": {
+            "0/0": 26,
+            "0/1": 1,
+            "1/1": 4
+          }
+        },
+        "timing": {
+          "changes": [],
+          "same": 31,
+          "tab": {
+            "comments/comments": 7,
+            "later/later": 12,
+            "request/request": 5,
+            "uncited/uncited": 7
+          }
+        }
+      },
+      "first": {
+        "added": 12,
+        "both": 7,
+        "challenged": 25,
+        "comments_events": 119,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 4,
+            "N": 3,
+            "P": 8,
+            "X": 10
+          },
+          "decision": {
+            "-": 23,
+            "R": 4,
+            "V": 4
+          },
+          "early": {
+            "B": 11,
+            "D": 1,
+            "P": 5,
+            "X": 14
+          },
+          "late": {
+            "B": 7,
+            "D": 12,
+            "N": 9,
+            "P": 3
+          },
+          "request": {
+            "B": 3,
+            "D": 2,
+            "P": 16,
+            "X": 10
+          },
+          "timing": {
+            "comments": 7,
+            "later": 12,
+            "request": 5,
+            "uncited": 7
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 30,
+        "firm": 7,
+        "firm_added": 11,
+        "firm_late": 13,
+        "has_review": 23,
+        "has_thread": 28,
+        "joint": 0,
+        "late_direct": 19,
+        "late_events": 268,
+        "missing_pr": 1,
+        "n": 31,
+        "new_early": 7,
+        "no_late": 0,
+        "prior": 12,
+        "projects": 6,
+        "request_events": 31,
+        "reversal": 4,
+        "reversals_added": 2,
+        "review_events": 238
+      },
+      "n": 31,
+      "second": {
+        "added": 12,
+        "both": 7,
+        "challenged": 24,
+        "comments_events": 119,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 4,
+            "N": 3,
+            "P": 8,
+            "X": 10
+          },
+          "decision": {
+            "-": 23,
+            "R": 5,
+            "V": 3
+          },
+          "early": {
+            "B": 10,
+            "D": 2,
+            "P": 5,
+            "X": 14
+          },
+          "late": {
+            "B": 8,
+            "D": 11,
+            "N": 9,
+            "P": 3
+          },
+          "request": {
+            "B": 3,
+            "D": 2,
+            "P": 17,
+            "X": 9
+          },
+          "timing": {
+            "comments": 7,
+            "later": 12,
+            "request": 5,
+            "uncited": 7
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 30,
+        "firm": 8,
+        "firm_added": 10,
+        "firm_late": 14,
+        "has_review": 23,
+        "has_thread": 28,
+        "joint": 0,
+        "late_direct": 19,
+        "late_events": 268,
+        "missing_pr": 1,
+        "n": 31,
+        "new_early": 7,
+        "no_late": 0,
+        "prior": 12,
+        "projects": 6,
+        "request_events": 31,
+        "reversal": 5,
+        "reversals_added": 3,
+        "review_events": 238
+      }
+    },
+    "sampled": {
+      "agreement": {
+        "added": {
+          "changes": [
+            21
+          ],
+          "same": 39,
+          "tab": {
+            "0/0": 35,
+            "1/0": 1,
+            "1/1": 4
+          }
+        },
+        "all_phases": {
+          "changes": [
+            21,
+            59,
+            78,
+            103,
+            105,
+            108,
+            146
+          ],
+          "same": 33,
+          "tab": {
+            "DDD/DDD": 5,
+            "DDN/DDN": 3,
+            "DDP/DDP": 1,
+            "DND/DND": 5,
+            "DNN/DNN": 1,
+            "DNP/DND": 1,
+            "DNP/DNN": 1,
+            "DNP/DNP": 1,
+            "DPP/DPP": 1,
+            "PDD/PDD": 1,
+            "PDN/DDN": 1,
+            "PDP/DDP": 1,
+            "PDP/XDP": 1,
+            "PND/DND": 1,
+            "PND/PND": 3,
+            "PNN/PNN": 4,
+            "PNP/DNP": 1,
+            "PNP/PNP": 2,
+            "PPD/PPD": 1,
+            "PPN/PPN": 1,
+            "PPP/PPP": 4
+          }
+        },
+        "challenged": {
+          "changes": [
+            78
+          ],
+          "same": 39,
+          "tab": {
+            "0/0": 39,
+            "0/1": 1
+          }
+        },
+        "comments": {
+          "changes": [],
+          "same": 40,
+          "tab": {
+            "D/D": 13,
+            "N/N": 20,
+            "P/P": 7
+          }
+        },
+        "decision": {
+          "changes": [],
+          "same": 40,
+          "tab": {
+            "-/-": 40
+          }
+        },
+        "decision_any": {
+          "changes": [],
+          "same": 40,
+          "tab": {
+            "0/0": 40
+          }
+        },
+        "early": {
+          "changes": [
+            21,
+            59,
+            78
+          ],
+          "same": 37,
+          "tab": {
+            "D/B": 1,
+            "D/D": 22,
+            "P/D": 2,
+            "P/P": 15
+          }
+        },
+        "firm": {
+          "changes": [],
+          "same": 40,
+          "tab": {
+            "0/0": 24,
+            "1/1": 16
+          }
+        },
+        "firm_added": {
+          "changes": [
+            114
+          ],
+          "same": 39,
+          "tab": {
+            "0/0": 34,
+            "1/0": 1,
+            "1/1": 5
+          }
+        },
+        "late": {
+          "changes": [
+            105,
+            146
+          ],
+          "same": 38,
+          "tab": {
+            "D/D": 16,
+            "N/N": 10,
+            "P/D": 1,
+            "P/N": 1,
+            "P/P": 12
+          }
+        },
+        "prior": {
+          "changes": [
+            21,
+            59
+          ],
+          "same": 38,
+          "tab": {
+            "0/0": 15,
+            "0/1": 2,
+            "1/1": 23
+          }
+        },
+        "request": {
+          "changes": [
+            21,
+            59,
+            78,
+            103,
+            108
+          ],
+          "same": 35,
+          "tab": {
+            "D/D": 19,
+            "P/D": 4,
+            "P/P": 16,
+            "P/X": 1
+          }
+        },
+        "reversal": {
+          "changes": [],
+          "same": 40,
+          "tab": {
+            "0/0": 40
+          }
+        },
+        "timing": {
+          "changes": [
+            21,
+            59,
+            103,
+            108
+          ],
+          "same": 36,
+          "tab": {
+            "comments/comments": 2,
+            "comments/request": 2,
+            "later/later": 4,
+            "later/request": 1,
+            "request/request": 19,
+            "uncited/request": 1,
+            "uncited/uncited": 11
+          }
+        }
+      },
+      "first": {
+        "added": 5,
+        "both": 11,
+        "challenged": 0,
+        "comments_events": 82,
+        "conflict_added": 0,
+        "conflict_only": 0,
+        "counts": {
+          "comments": {
+            "D": 13,
+            "N": 20,
+            "P": 7
+          },
+          "decision": {
+            "-": 40
+          },
+          "early": {
+            "D": 23,
+            "P": 17
+          },
+          "late": {
+            "D": 16,
+            "N": 10,
+            "P": 14
+          },
+          "request": {
+            "D": 19,
+            "P": 21
+          },
+          "timing": {
+            "comments": 4,
+            "later": 5,
+            "request": 19,
+            "uncited": 12
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 39,
+        "firm": 16,
+        "firm_added": 6,
+        "firm_late": 11,
+        "has_review": 29,
+        "has_thread": 22,
+        "joint": 0,
+        "late_direct": 16,
+        "late_events": 177,
+        "missing_pr": 1,
+        "n": 40,
+        "new_early": 4,
+        "no_late": 0,
+        "prior": 23,
+        "projects": 7,
+        "request_events": 40,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 138
+      },
+      "n": 40,
+      "second": {
+        "added": 4,
+        "both": 13,
+        "challenged": 1,
+        "comments_events": 82,
+        "conflict_added": 0,
+        "conflict_only": 0,
+        "counts": {
+          "comments": {
+            "D": 13,
+            "N": 20,
+            "P": 7
+          },
+          "decision": {
+            "-": 40
+          },
+          "early": {
+            "B": 1,
+            "D": 24,
+            "P": 15
+          },
+          "late": {
+            "D": 17,
+            "N": 11,
+            "P": 12
+          },
+          "request": {
+            "D": 23,
+            "P": 16,
+            "X": 1
+          },
+          "timing": {
+            "comments": 2,
+            "later": 4,
+            "request": 23,
+            "uncited": 11
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 39,
+        "firm": 16,
+        "firm_added": 5,
+        "firm_late": 10,
+        "has_review": 29,
+        "has_thread": 22,
+        "joint": 0,
+        "late_direct": 17,
+        "late_events": 177,
+        "missing_pr": 1,
+        "n": 40,
+        "new_early": 2,
+        "no_late": 0,
+        "prior": 25,
+        "projects": 7,
+        "request_events": 40,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 138
+      }
+    }
+  },
+  "replace71": {
+    "added": {
+      "added": 23,
+      "both": 0,
+      "challenged": 7,
+      "comments_events": 66,
+      "conflict_added": 7,
+      "conflict_only": 7,
+      "counts": {
+        "comments": {
+          "N": 6,
+          "P": 10,
+          "X": 7
+        },
+        "decision": {
+          "-": 17,
+          "R": 3,
+          "V": 3
+        },
+        "early": {
+          "P": 16,
+          "X": 7
+        },
+        "late": {
+          "B": 6,
+          "D": 17
+        },
+        "request": {
+          "P": 22,
+          "X": 1
+        },
+        "timing": {
+          "later": 23
+        }
+      },
+      "decision_any": 6,
+      "decisions_added": 6,
+      "descriptions": 22,
+      "firm": 0,
+      "firm_added": 17,
+      "firm_late": 17,
+      "has_review": 22,
+      "has_thread": 17,
+      "joint": 0,
+      "late_direct": 23,
+      "late_events": 244,
+      "missing_pr": 1,
+      "n": 23,
+      "new_early": 0,
+      "no_late": 0,
+      "prior": 0,
+      "projects": 5,
+      "request_events": 23,
+      "reversal": 3,
+      "reversals_added": 3,
+      "review_events": 222
+    },
+    "all": {
+      "added": 23,
+      "both": 55,
+      "challenged": 25,
+      "comments_events": 485,
+      "conflict_added": 7,
+      "conflict_only": 14,
+      "counts": {
+        "comments": {
+          "B": 6,
+          "D": 45,
+          "N": 58,
+          "P": 48,
+          "X": 10
+        },
+        "decision": {
+          "-": 159,
+          "R": 5,
+          "V": 3
+        },
+        "early": {
+          "B": 11,
+          "D": 88,
+          "N": 1,
+          "P": 53,
+          "X": 14
+        },
+        "late": {
+          "B": 8,
+          "D": 70,
+          "N": 43,
+          "P": 46
+        },
+        "request": {
+          "B": 3,
+          "D": 66,
+          "N": 1,
+          "P": 87,
+          "X": 10
+        },
+        "timing": {
+          "comments": 30,
+          "later": 23,
+          "request": 69,
+          "uncited": 45
+        }
+      },
+      "decision_any": 8,
+      "decisions_added": 6,
+      "descriptions": 164,
+      "firm": 67,
+      "firm_added": 26,
+      "firm_late": 49,
+      "has_review": 127,
+      "has_thread": 114,
+      "joint": 2,
+      "late_direct": 78,
+      "late_events": 905,
+      "missing_pr": 3,
+      "n": 167,
+      "new_early": 30,
+      "no_late": 0,
+      "prior": 99,
+      "projects": 8,
+      "request_events": 167,
+      "reversal": 5,
+      "reversals_added": 3,
+      "review_events": 741
+    },
+    "by": {
+      "hypothesisworks/hypothesis": {
+        "added": 5,
+        "both": 6,
+        "challenged": 4,
+        "comments_events": 76,
+        "conflict_added": 0,
+        "conflict_only": 2,
+        "counts": {
+          "comments": {
+            "D": 8,
+            "N": 9,
+            "P": 11,
+            "X": 2
+          },
+          "decision": {
+            "-": 28,
+            "R": 2
+          },
+          "early": {
+            "B": 2,
+            "D": 13,
+            "P": 13,
+            "X": 2
+          },
+          "late": {
+            "B": 2,
+            "D": 9,
+            "N": 10,
+            "P": 9
+          },
+          "request": {
+            "B": 2,
+            "D": 10,
+            "P": 17,
+            "X": 1
+          },
+          "timing": {
+            "comments": 3,
+            "later": 5,
+            "request": 12,
+            "uncited": 10
+          }
+        },
+        "decision_any": 2,
+        "decisions_added": 2,
+        "descriptions": 30,
+        "firm": 11,
+        "firm_added": 3,
+        "firm_late": 5,
+        "has_review": 23,
+        "has_thread": 22,
+        "joint": 1,
+        "late_direct": 11,
+        "late_events": 148,
+        "missing_pr": 0,
+        "n": 30,
+        "new_early": 3,
+        "no_late": 0,
+        "prior": 15,
+        "projects": 1,
+        "request_events": 30,
+        "reversal": 2,
+        "reversals_added": 2,
+        "review_events": 118
+      },
+      "ipython/traitlets": {
+        "added": 0,
+        "both": 0,
+        "challenged": 0,
+        "comments_events": 2,
+        "conflict_added": 0,
+        "conflict_only": 0,
+        "counts": {
+          "comments": {
+            "D": 1,
+            "N": 1
+          },
+          "decision": {
+            "-": 2
+          },
+          "early": {
+            "D": 1,
+            "N": 1
+          },
+          "late": {
+            "N": 2
+          },
+          "request": {
+            "D": 1,
+            "N": 1
+          },
+          "timing": {
+            "request": 1,
+            "uncited": 1
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 2,
+        "firm": 1,
+        "firm_added": 0,
+        "firm_late": 0,
+        "has_review": 1,
+        "has_thread": 1,
+        "joint": 0,
+        "late_direct": 0,
+        "late_events": 3,
+        "missing_pr": 0,
+        "n": 2,
+        "new_early": 0,
+        "no_late": 0,
+        "prior": 1,
+        "projects": 1,
+        "request_events": 2,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 1
+      },
+      "mpmath/mpmath": {
+        "added": 0,
+        "both": 0,
+        "challenged": 1,
+        "comments_events": 16,
+        "conflict_added": 0,
+        "conflict_only": 1,
+        "counts": {
+          "comments": {
+            "D": 1,
+            "N": 5,
+            "P": 3
+          },
+          "decision": {
+            "-": 9
+          },
+          "early": {
+            "D": 3,
+            "P": 5,
+            "X": 1
+          },
+          "late": {
+            "N": 6,
+            "P": 3
+          },
+          "request": {
+            "D": 3,
+            "P": 5,
+            "X": 1
+          },
+          "timing": {
+            "request": 3,
+            "uncited": 6
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 9,
+        "firm": 3,
+        "firm_added": 0,
+        "firm_late": 0,
+        "has_review": 5,
+        "has_thread": 4,
+        "joint": 0,
+        "late_direct": 0,
+        "late_events": 21,
+        "missing_pr": 0,
+        "n": 9,
+        "new_early": 0,
+        "no_late": 0,
+        "prior": 3,
+        "projects": 1,
+        "request_events": 9,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 12
+      },
+      "pallets/click": {
+        "added": 1,
+        "both": 1,
+        "challenged": 0,
+        "comments_events": 17,
+        "conflict_added": 0,
+        "conflict_only": 0,
+        "counts": {
+          "comments": {
+            "D": 2,
+            "N": 2,
+            "P": 2
+          },
+          "decision": {
+            "-": 6
+          },
+          "early": {
+            "D": 3,
+            "P": 3
+          },
+          "late": {
+            "D": 2,
+            "N": 2,
+            "P": 2
+          },
+          "request": {
+            "D": 2,
+            "P": 4
+          },
+          "timing": {
+            "comments": 1,
+            "later": 1,
+            "request": 2,
+            "uncited": 2
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 6,
+        "firm": 2,
+        "firm_added": 1,
+        "firm_late": 2,
+        "has_review": 1,
+        "has_thread": 4,
+        "joint": 0,
+        "late_direct": 2,
+        "late_events": 14,
+        "missing_pr": 0,
+        "n": 6,
+        "new_early": 1,
+        "no_late": 0,
+        "prior": 3,
+        "projects": 1,
+        "request_events": 6,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 8
+      },
+      "pydata/xarray": {
+        "added": 3,
+        "both": 5,
+        "challenged": 3,
+        "comments_events": 44,
+        "conflict_added": 2,
+        "conflict_only": 3,
+        "counts": {
+          "comments": {
+            "D": 1,
+            "N": 7,
+            "P": 6,
+            "X": 2
+          },
+          "decision": {
+            "-": 13,
+            "R": 1,
+            "V": 2
+          },
+          "early": {
+            "D": 9,
+            "P": 4,
+            "X": 3
+          },
+          "late": {
+            "B": 2,
+            "D": 6,
+            "N": 3,
+            "P": 5
+          },
+          "request": {
+            "D": 8,
+            "P": 7,
+            "X": 1
+          },
+          "timing": {
+            "comments": 1,
+            "later": 3,
+            "request": 8,
+            "uncited": 4
+          }
+        },
+        "decision_any": 3,
+        "decisions_added": 2,
+        "descriptions": 16,
+        "firm": 7,
+        "firm_added": 3,
+        "firm_late": 6,
+        "has_review": 15,
+        "has_thread": 9,
+        "joint": 0,
+        "late_direct": 8,
+        "late_events": 128,
+        "missing_pr": 0,
+        "n": 16,
+        "new_early": 1,
+        "no_late": 0,
+        "prior": 9,
+        "projects": 1,
+        "request_events": 16,
+        "reversal": 1,
+        "reversals_added": 0,
+        "review_events": 112
+      },
+      "python-attrs/attrs": {
+        "added": 1,
+        "both": 4,
+        "challenged": 4,
+        "comments_events": 52,
+        "conflict_added": 1,
+        "conflict_only": 2,
+        "counts": {
+          "comments": {
+            "B": 1,
+            "D": 3,
+            "N": 3,
+            "P": 3,
+            "X": 1
+          },
+          "decision": {
+            "-": 11
+          },
+          "early": {
+            "B": 2,
+            "D": 5,
+            "P": 2,
+            "X": 2
+          },
+          "late": {
+            "D": 5,
+            "N": 4,
+            "P": 2
+          },
+          "request": {
+            "B": 1,
+            "D": 3,
+            "P": 6,
+            "X": 1
+          },
+          "timing": {
+            "comments": 3,
+            "later": 1,
+            "request": 4,
+            "uncited": 3
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 11,
+        "firm": 4,
+        "firm_added": 1,
+        "firm_late": 2,
+        "has_review": 9,
+        "has_thread": 9,
+        "joint": 0,
+        "late_direct": 5,
+        "late_events": 55,
+        "missing_pr": 0,
+        "n": 11,
+        "new_early": 3,
+        "no_late": 0,
+        "prior": 7,
+        "projects": 1,
+        "request_events": 11,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 44
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "added": 0,
+        "both": 0,
+        "challenged": 2,
+        "comments_events": 4,
+        "conflict_added": 0,
+        "conflict_only": 1,
+        "counts": {
+          "comments": {
+            "D": 4,
+            "N": 12
+          },
+          "decision": {
+            "-": 16
+          },
+          "early": {
+            "B": 1,
+            "D": 8,
+            "P": 6,
+            "X": 1
+          },
+          "late": {
+            "N": 15,
+            "P": 1
+          },
+          "request": {
+            "D": 6,
+            "P": 8,
+            "X": 2
+          },
+          "timing": {
+            "comments": 3,
+            "request": 6,
+            "uncited": 7
+          }
+        },
+        "decision_any": 0,
+        "decisions_added": 0,
+        "descriptions": 16,
+        "firm": 5,
+        "firm_added": 0,
+        "firm_late": 0,
+        "has_review": 0,
+        "has_thread": 4,
+        "joint": 0,
+        "late_direct": 0,
+        "late_events": 16,
+        "missing_pr": 0,
+        "n": 16,
+        "new_early": 3,
+        "no_late": 0,
+        "prior": 9,
+        "projects": 1,
+        "request_events": 16,
+        "reversal": 0,
+        "reversals_added": 0,
+        "review_events": 0
+      },
+      "sympy/sympy": {
+        "added": 13,
+        "both": 39,
+        "challenged": 11,
+        "comments_events": 274,
+        "conflict_added": 4,
+        "conflict_only": 5,
+        "counts": {
+          "comments": {
+            "B": 5,
+            "D": 25,
+            "N": 19,
+            "P": 23,
+            "X": 5
+          },
+          "decision": {
+            "-": 74,
+            "R": 2,
+            "V": 1
+          },
+          "early": {
+            "B": 6,
+            "D": 46,
+            "P": 20,
+            "X": 5
+          },
+          "late": {
+            "B": 4,
+            "D": 48,
+            "N": 1,
+            "P": 24
+          },
+          "request": {
+            "D": 33,
+            "P": 40,
+            "X": 4
+          },
+          "timing": {
+            "comments": 19,
+            "later": 13,
+            "request": 33,
+            "uncited": 12
+          }
+        },
+        "decision_any": 3,
+        "decisions_added": 2,
+        "descriptions": 74,
+        "firm": 34,
+        "firm_added": 18,
+        "firm_late": 34,
+        "has_review": 73,
+        "has_thread": 61,
+        "joint": 1,
+        "late_direct": 52,
+        "late_events": 520,
+        "missing_pr": 3,
+        "n": 77,
+        "new_early": 19,
+        "no_late": 0,
+        "prior": 52,
+        "projects": 1,
+        "request_events": 77,
+        "reversal": 2,
+        "reversals_added": 1,
+        "review_events": 446
+      }
+    },
+    "decisions": {
+      "added": 6,
+      "both": 2,
+      "challenged": 3,
+      "comments_events": 40,
+      "conflict_added": 2,
+      "conflict_only": 2,
+      "counts": {
+        "comments": {
+          "B": 1,
+          "N": 1,
+          "P": 4,
+          "X": 2
+        },
+        "decision": {
+          "R": 5,
+          "V": 3
+        },
+        "early": {
+          "B": 1,
+          "D": 1,
+          "P": 4,
+          "X": 2
+        },
+        "late": {
+          "B": 7,
+          "D": 1
+        },
+        "request": {
+          "D": 1,
+          "P": 5,
+          "X": 2
+        },
+        "timing": {
+          "comments": 1,
+          "later": 6,
+          "request": 1
+        }
+      },
+      "decision_any": 8,
+      "decisions_added": 6,
+      "descriptions": 7,
+      "firm": 1,
+      "firm_added": 6,
+      "firm_late": 7,
+      "has_review": 8,
+      "has_thread": 7,
+      "joint": 0,
+      "late_direct": 8,
+      "late_events": 173,
+      "missing_pr": 1,
+      "n": 8,
+      "new_early": 1,
+      "no_late": 0,
+      "prior": 2,
+      "projects": 3,
+      "request_events": 8,
+      "reversal": 5,
+      "reversals_added": 3,
+      "review_events": 166
+    },
+    "drop": {
+      "hypothesisworks/hypothesis": {
+        "added": 18,
+        "both": 49,
+        "challenged": 21,
+        "comments_events": 409,
+        "conflict_added": 7,
+        "conflict_only": 12,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 37,
+            "N": 49,
+            "P": 37,
+            "X": 8
+          },
+          "decision": {
+            "-": 131,
+            "R": 3,
+            "V": 3
+          },
+          "early": {
+            "B": 9,
+            "D": 75,
+            "N": 1,
+            "P": 40,
+            "X": 12
+          },
+          "late": {
+            "B": 6,
+            "D": 61,
+            "N": 33,
+            "P": 37
+          },
+          "request": {
+            "B": 1,
+            "D": 56,
+            "N": 1,
+            "P": 70,
+            "X": 9
+          },
+          "timing": {
+            "comments": 27,
+            "later": 18,
+            "request": 57,
+            "uncited": 35
+          }
+        },
+        "decision_any": 6,
+        "decisions_added": 4,
+        "descriptions": 134,
+        "firm": 56,
+        "firm_added": 23,
+        "firm_late": 44,
+        "has_review": 104,
+        "has_thread": 92,
+        "joint": 1,
+        "late_direct": 67,
+        "late_events": 757,
+        "missing_pr": 3,
+        "n": 137,
+        "new_early": 27,
+        "no_late": 0,
+        "prior": 84,
+        "projects": 7,
+        "request_events": 137,
+        "reversal": 3,
+        "reversals_added": 1,
+        "review_events": 623
+      },
+      "ipython/traitlets": {
+        "added": 23,
+        "both": 55,
+        "challenged": 25,
+        "comments_events": 483,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 44,
+            "N": 57,
+            "P": 48,
+            "X": 10
+          },
+          "decision": {
+            "-": 157,
+            "R": 5,
+            "V": 3
+          },
+          "early": {
+            "B": 11,
+            "D": 87,
+            "P": 53,
+            "X": 14
+          },
+          "late": {
+            "B": 8,
+            "D": 70,
+            "N": 41,
+            "P": 46
+          },
+          "request": {
+            "B": 3,
+            "D": 65,
+            "P": 87,
+            "X": 10
+          },
+          "timing": {
+            "comments": 30,
+            "later": 23,
+            "request": 68,
+            "uncited": 44
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 162,
+        "firm": 66,
+        "firm_added": 26,
+        "firm_late": 49,
+        "has_review": 126,
+        "has_thread": 113,
+        "joint": 2,
+        "late_direct": 78,
+        "late_events": 902,
+        "missing_pr": 3,
+        "n": 165,
+        "new_early": 30,
+        "no_late": 0,
+        "prior": 98,
+        "projects": 7,
+        "request_events": 165,
+        "reversal": 5,
+        "reversals_added": 3,
+        "review_events": 740
+      },
+      "mpmath/mpmath": {
+        "added": 23,
+        "both": 55,
+        "challenged": 24,
+        "comments_events": 469,
+        "conflict_added": 7,
+        "conflict_only": 13,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 44,
+            "N": 53,
+            "P": 45,
+            "X": 10
+          },
+          "decision": {
+            "-": 150,
+            "R": 5,
+            "V": 3
+          },
+          "early": {
+            "B": 11,
+            "D": 85,
+            "N": 1,
+            "P": 48,
+            "X": 13
+          },
+          "late": {
+            "B": 8,
+            "D": 70,
+            "N": 37,
+            "P": 43
+          },
+          "request": {
+            "B": 3,
+            "D": 63,
+            "N": 1,
+            "P": 82,
+            "X": 9
+          },
+          "timing": {
+            "comments": 30,
+            "later": 23,
+            "request": 66,
+            "uncited": 39
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 155,
+        "firm": 64,
+        "firm_added": 26,
+        "firm_late": 49,
+        "has_review": 122,
+        "has_thread": 110,
+        "joint": 2,
+        "late_direct": 78,
+        "late_events": 884,
+        "missing_pr": 3,
+        "n": 158,
+        "new_early": 30,
+        "no_late": 0,
+        "prior": 96,
+        "projects": 7,
+        "request_events": 158,
+        "reversal": 5,
+        "reversals_added": 3,
+        "review_events": 729
+      },
+      "pallets/click": {
+        "added": 22,
+        "both": 54,
+        "challenged": 25,
+        "comments_events": 468,
+        "conflict_added": 7,
+        "conflict_only": 14,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 43,
+            "N": 56,
+            "P": 46,
+            "X": 10
+          },
+          "decision": {
+            "-": 153,
+            "R": 5,
+            "V": 3
+          },
+          "early": {
+            "B": 11,
+            "D": 85,
+            "N": 1,
+            "P": 50,
+            "X": 14
+          },
+          "late": {
+            "B": 8,
+            "D": 68,
+            "N": 41,
+            "P": 44
+          },
+          "request": {
+            "B": 3,
+            "D": 64,
+            "N": 1,
+            "P": 83,
+            "X": 10
+          },
+          "timing": {
+            "comments": 29,
+            "later": 22,
+            "request": 67,
+            "uncited": 43
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 158,
+        "firm": 65,
+        "firm_added": 25,
+        "firm_late": 47,
+        "has_review": 126,
+        "has_thread": 110,
+        "joint": 2,
+        "late_direct": 76,
+        "late_events": 891,
+        "missing_pr": 3,
+        "n": 161,
+        "new_early": 29,
+        "no_late": 0,
+        "prior": 96,
+        "projects": 7,
+        "request_events": 161,
+        "reversal": 5,
+        "reversals_added": 3,
+        "review_events": 733
+      },
+      "pydata/xarray": {
+        "added": 20,
+        "both": 50,
+        "challenged": 22,
+        "comments_events": 441,
+        "conflict_added": 5,
+        "conflict_only": 11,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 44,
+            "N": 51,
+            "P": 42,
+            "X": 8
+          },
+          "decision": {
+            "-": 146,
+            "R": 4,
+            "V": 1
+          },
+          "early": {
+            "B": 11,
+            "D": 79,
+            "N": 1,
+            "P": 49,
+            "X": 11
+          },
+          "late": {
+            "B": 6,
+            "D": 64,
+            "N": 40,
+            "P": 41
+          },
+          "request": {
+            "B": 3,
+            "D": 58,
+            "N": 1,
+            "P": 80,
+            "X": 9
+          },
+          "timing": {
+            "comments": 29,
+            "later": 20,
+            "request": 61,
+            "uncited": 41
+          }
+        },
+        "decision_any": 5,
+        "decisions_added": 4,
+        "descriptions": 148,
+        "firm": 60,
+        "firm_added": 23,
+        "firm_late": 43,
+        "has_review": 112,
+        "has_thread": 105,
+        "joint": 2,
+        "late_direct": 70,
+        "late_events": 777,
+        "missing_pr": 3,
+        "n": 151,
+        "new_early": 29,
+        "no_late": 0,
+        "prior": 90,
+        "projects": 7,
+        "request_events": 151,
+        "reversal": 4,
+        "reversals_added": 3,
+        "review_events": 629
+      },
+      "python-attrs/attrs": {
+        "added": 22,
+        "both": 51,
+        "challenged": 21,
+        "comments_events": 433,
+        "conflict_added": 6,
+        "conflict_only": 12,
+        "counts": {
+          "comments": {
+            "B": 5,
+            "D": 42,
+            "N": 55,
+            "P": 45,
+            "X": 9
+          },
+          "decision": {
+            "-": 148,
+            "R": 5,
+            "V": 3
+          },
+          "early": {
+            "B": 9,
+            "D": 83,
+            "N": 1,
+            "P": 51,
+            "X": 12
+          },
+          "late": {
+            "B": 8,
+            "D": 65,
+            "N": 39,
+            "P": 44
+          },
+          "request": {
+            "B": 2,
+            "D": 63,
+            "N": 1,
+            "P": 81,
+            "X": 9
+          },
+          "timing": {
+            "comments": 27,
+            "later": 22,
+            "request": 65,
+            "uncited": 42
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 153,
+        "firm": 63,
+        "firm_added": 25,
+        "firm_late": 47,
+        "has_review": 118,
+        "has_thread": 105,
+        "joint": 2,
+        "late_direct": 73,
+        "late_events": 850,
+        "missing_pr": 3,
+        "n": 156,
+        "new_early": 27,
+        "no_late": 0,
+        "prior": 92,
+        "projects": 7,
+        "request_events": 156,
+        "reversal": 5,
+        "reversals_added": 3,
+        "review_events": 697
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "added": 23,
+        "both": 55,
+        "challenged": 23,
+        "comments_events": 481,
+        "conflict_added": 7,
+        "conflict_only": 13,
+        "counts": {
+          "comments": {
+            "B": 6,
+            "D": 41,
+            "N": 46,
+            "P": 48,
+            "X": 10
+          },
+          "decision": {
+            "-": 143,
+            "R": 5,
+            "V": 3
+          },
+          "early": {
+            "B": 10,
+            "D": 80,
+            "N": 1,
+            "P": 47,
+            "X": 13
+          },
+          "late": {
+            "B": 8,
+            "D": 70,
+            "N": 28,
+            "P": 45
+          },
+          "request": {
+            "B": 3,
+            "D": 60,
+            "N": 1,
+            "P": 79,
+            "X": 8
+          },
+          "timing": {
+            "comments": 27,
+            "later": 23,
+            "request": 63,
+            "uncited": 38
+          }
+        },
+        "decision_any": 8,
+        "decisions_added": 6,
+        "descriptions": 148,
+        "firm": 62,
+        "firm_added": 26,
+        "firm_late": 49,
+        "has_review": 127,
+        "has_thread": 110,
+        "joint": 2,
+        "late_direct": 78,
+        "late_events": 889,
+        "missing_pr": 3,
+        "n": 151,
+        "new_early": 27,
+        "no_late": 0,
+        "prior": 90,
+        "projects": 7,
+        "request_events": 151,
+        "reversal": 5,
+        "reversals_added": 3,
+        "review_events": 741
+      },
+      "sympy/sympy": {
+        "added": 10,
+        "both": 16,
+        "challenged": 14,
+        "comments_events": 211,
+        "conflict_added": 3,
+        "conflict_only": 9,
+        "counts": {
+          "comments": {
+            "B": 1,
+            "D": 20,
+            "N": 39,
+            "P": 25,
+            "X": 5
+          },
+          "decision": {
+            "-": 85,
+            "R": 3,
+            "V": 2
+          },
+          "early": {
+            "B": 5,
+            "D": 42,
+            "N": 1,
+            "P": 33,
+            "X": 9
+          },
+          "late": {
+            "B": 4,
+            "D": 22,
+            "N": 42,
+            "P": 22
+          },
+          "request": {
+            "B": 3,
+            "D": 33,
+            "N": 1,
+            "P": 47,
+            "X": 6
+          },
+          "timing": {
+            "comments": 11,
+            "later": 10,
+            "request": 36,
+            "uncited": 33
+          }
+        },
+        "decision_any": 5,
+        "decisions_added": 4,
+        "descriptions": 90,
+        "firm": 33,
+        "firm_added": 8,
+        "firm_late": 15,
+        "has_review": 54,
+        "has_thread": 53,
+        "joint": 1,
+        "late_direct": 26,
+        "late_events": 385,
+        "missing_pr": 0,
+        "n": 90,
+        "new_early": 11,
+        "no_late": 0,
+        "prior": 47,
+        "projects": 7,
+        "request_events": 90,
+        "reversal": 3,
+        "reversals_added": 2,
+        "review_events": 295
+      }
+    },
+    "early_absent": {
+      "added": 23,
+      "both": 0,
+      "challenged": 14,
+      "comments_events": 198,
+      "conflict_added": 7,
+      "conflict_only": 14,
+      "counts": {
+        "comments": {
+          "N": 24,
+          "P": 34,
+          "X": 10
+        },
+        "decision": {
+          "-": 62,
+          "R": 3,
+          "V": 3
+        },
+        "early": {
+          "N": 1,
+          "P": 53,
+          "X": 14
+        },
+        "late": {
+          "B": 6,
+          "D": 17,
+          "N": 18,
+          "P": 27
+        },
+        "request": {
+          "N": 1,
+          "P": 61,
+          "X": 6
+        },
+        "timing": {
+          "later": 23,
+          "uncited": 45
+        }
+      },
+      "decision_any": 6,
+      "decisions_added": 6,
+      "descriptions": 67,
+      "firm": 0,
+      "firm_added": 17,
+      "firm_late": 17,
+      "has_review": 46,
+      "has_thread": 45,
+      "joint": 0,
+      "late_direct": 23,
+      "late_events": 374,
+      "missing_pr": 1,
+      "n": 68,
+      "new_early": 0,
+      "no_late": 0,
+      "prior": 0,
+      "projects": 8,
+      "request_events": 68,
+      "reversal": 3,
+      "reversals_added": 3,
+      "review_events": 307
+    },
+    "no_review": {
+      "added": 1,
+      "both": 2,
+      "challenged": 7,
+      "comments_events": 53,
+      "conflict_added": 0,
+      "conflict_only": 5,
+      "counts": {
+        "comments": {
+          "B": 1,
+          "D": 9,
+          "N": 20,
+          "P": 8,
+          "X": 2
+        },
+        "decision": {
+          "-": 40
+        },
+        "early": {
+          "B": 2,
+          "D": 16,
+          "P": 17,
+          "X": 5
+        },
+        "late": {
+          "D": 3,
+          "N": 30,
+          "P": 7
+        },
+        "request": {
+          "D": 12,
+          "P": 23,
+          "X": 5
+        },
+        "timing": {
+          "comments": 6,
+          "later": 1,
+          "request": 12,
+          "uncited": 21
+        }
+      },
+      "decision_any": 0,
+      "decisions_added": 0,
+      "descriptions": 40,
+      "firm": 12,
+      "firm_added": 2,
+      "firm_late": 2,
+      "has_review": 0,
+      "has_thread": 20,
+      "joint": 0,
+      "late_direct": 3,
+      "late_events": 40,
+      "missing_pr": 0,
+      "n": 40,
+      "new_early": 6,
+      "no_late": 0,
+      "prior": 18,
+      "projects": 8,
+      "request_events": 40,
+      "reversal": 0,
+      "reversals_added": 0,
+      "review_events": 0
+    },
+    "none": {
+      "added": 6,
+      "both": 17,
+      "challenged": 2,
+      "comments_events": 0,
+      "conflict_added": 0,
+      "conflict_only": 2,
+      "counts": {
+        "comments": {
+          "N": 53
+        },
+        "decision": {
+          "-": 52,
+          "R": 1
+        },
+        "early": {
+          "D": 30,
+          "N": 1,
+          "P": 20,
+          "X": 2
+        },
+        "late": {
+          "B": 1,
+          "D": 22,
+          "N": 20,
+          "P": 10
+        },
+        "request": {
+          "D": 30,
+          "N": 1,
+          "P": 20,
+          "X": 2
+        },
+        "timing": {
+          "later": 6,
+          "request": 30,
+          "uncited": 17
+        }
+      },
+      "decision_any": 1,
+      "decisions_added": 0,
+      "descriptions": 53,
+      "firm": 18,
+      "firm_added": 8,
+      "firm_late": 15,
+      "has_review": 33,
+      "has_thread": 0,
+      "joint": 0,
+      "late_direct": 23,
+      "late_events": 243,
+      "missing_pr": 0,
+      "n": 53,
+      "new_early": 0,
+      "no_late": 0,
+      "prior": 30,
+      "projects": 8,
+      "request_events": 53,
+      "reversal": 1,
+      "reversals_added": 0,
+      "review_events": 190
+    },
+    "reviewed": {
+      "added": 22,
+      "both": 53,
+      "challenged": 18,
+      "comments_events": 432,
+      "conflict_added": 7,
+      "conflict_only": 9,
+      "counts": {
+        "comments": {
+          "B": 5,
+          "D": 36,
+          "N": 38,
+          "P": 40,
+          "X": 8
+        },
+        "decision": {
+          "-": 119,
+          "R": 5,
+          "V": 3
+        },
+        "early": {
+          "B": 9,
+          "D": 72,
+          "N": 1,
+          "P": 36,
+          "X": 9
+        },
+        "late": {
+          "B": 8,
+          "D": 67,
+          "N": 13,
+          "P": 39
+        },
+        "request": {
+          "B": 3,
+          "D": 54,
+          "N": 1,
+          "P": 64,
+          "X": 5
+        },
+        "timing": {
+          "comments": 24,
+          "later": 22,
+          "request": 57,
+          "uncited": 24
+        }
+      },
+      "decision_any": 8,
+      "decisions_added": 6,
+      "descriptions": 124,
+      "firm": 55,
+      "firm_added": 24,
+      "firm_late": 47,
+      "has_review": 127,
+      "has_thread": 94,
+      "joint": 2,
+      "late_direct": 75,
+      "late_events": 865,
+      "missing_pr": 3,
+      "n": 127,
+      "new_early": 24,
+      "no_late": 0,
+      "prior": 81,
+      "projects": 7,
+      "request_events": 127,
+      "reversal": 5,
+      "reversals_added": 3,
+      "review_events": 741
+    },
+    "thread": {
+      "added": 17,
+      "both": 38,
+      "challenged": 23,
+      "comments_events": 485,
+      "conflict_added": 7,
+      "conflict_only": 12,
+      "counts": {
+        "comments": {
+          "B": 6,
+          "D": 45,
+          "N": 5,
+          "P": 48,
+          "X": 10
+        },
+        "decision": {
+          "-": 107,
+          "R": 4,
+          "V": 3
+        },
+        "early": {
+          "B": 11,
+          "D": 58,
+          "P": 33,
+          "X": 12
+        },
+        "late": {
+          "B": 7,
+          "D": 48,
+          "N": 23,
+          "P": 36
+        },
+        "request": {
+          "B": 3,
+          "D": 36,
+          "P": 67,
+          "X": 8
+        },
+        "timing": {
+          "comments": 30,
+          "later": 17,
+          "request": 39,
+          "uncited": 28
+        }
+      },
+      "decision_any": 7,
+      "decisions_added": 6,
+      "descriptions": 111,
+      "firm": 49,
+      "firm_added": 18,
+      "firm_late": 34,
+      "has_review": 94,
+      "has_thread": 114,
+      "joint": 2,
+      "late_direct": 55,
+      "late_events": 662,
+      "missing_pr": 3,
+      "n": 114,
+      "new_early": 30,
+      "no_late": 0,
+      "prior": 69,
+      "projects": 8,
+      "request_events": 114,
+      "reversal": 4,
+      "reversals_added": 3,
+      "review_events": 551
+    }
+  }
+}

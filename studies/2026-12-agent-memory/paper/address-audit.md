@@ -1,0 +1,15 @@
+# A moved selection can still have content
+
+A discrepancy in the [reduced worktree study](projected.md) prompted this audit. In Xarray the full and smaller trees both raised the earlier record at change 4380. Both had one attachment classified in our raw field `unresolved`. Only the full checkout reported unchanged content. Of the 1,406 confirmed raises in [the earlier calendar](change-review.md), 26 were both unchanged and marked this way. Those counts were known before this audit.
+
+In the m3m 0.1.2 source at `936837bca5d8fd777d70e27ebbf4fd8cfefc68ef`, `src/status.rs` includes moves in unsettled endpoints. In `src/review.rs`, an unchanged verdict requires text for every endpoint and no drift. Content at a different address can meet the latter condition. Our historical local file counts named `unresolved` include every resolution except the literal `resolved`. This is an address measure. They overstate missing content if a passage was located at a new address. The original raw tables stay fixed. A revision of the manuscript must use the operational definition wherever only those counts are available.
+
+## What to repeat
+
+Use the locked optimized build of that release. In Xarray isolate the earlier pointer at 3952. Repeat the same registration, parent drift and review in a full screened tree, the original projection and that projection with the known destination of the moved file added. Inspect side states. Follow the same diagnostic approach for any discrepancies on common records in the second projection when feasible.
+
+Use all 952 checked openings, both policies and the complete calendar of earlier releases from [accumulation](accumulation.md). Verify the same checked trees, registrations, historical operations, probes and project prefixes. For every stored record at each opening repeat the status call in the same sparse view and a full checkout. Distinguish a move from a side without a located passage. Reproduce the historical counters. Compare all later returns at the same local reads, explicit ranges and whole files. Report any change in the identity of the records delivered, including displacement. Treat a mismatch on the original sparse view as a reproduction discrepancy. Compare status on the matching single-record probes where used for the interpretation of local returns.
+
+At integration, repeat the full-tree confirmed review on each originally available job. Repeat the parent drift check. Verify the identities, pending sets, change markers and coarse counts. Split the confirmed warnings on moved or missing passages, including the previously assessed cases of a changed decision. Apply the same definitions to cases where both kinds occur. A move does not make the claim current. Unavailable content does not make it false.
+
+Only use the archived local Git objects, disposable profiles and repositories with hooks disabled, and the original tree screen. No model participates and no repository program runs. Report the results as a check on a measurement made after seeing the original results. All original search comparisons and participant grades stand.

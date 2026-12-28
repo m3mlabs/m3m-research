@@ -1,0 +1,23 @@
+46	E	1	The tasks move to parallel writing.
+47	R	3	String formatting follows Django and accommodates noninteger primary keys.
+48	R	5	Filling in the relationship from child to parent generally avoids an extra query on access.
+49	R	5	Converting context values to strings satisfies the report hook’s JSON requirement at a cost in type information.
+50	R	1	Extracting the tests prepares for Scala 3 support.
+51	G	1	Put the closing quote on its own line for a long docstring.
+52	E	1	A worker connection hook is added.
+53	E	1	Several chunk methods change their defaults.
+54	E	1	The HTTP retry condition changes.
+55	R	5	An earlier exception exposed potential data loss in the admin.
+56	G	1	Defer schedule registration when configured through the application builder.
+57	R	8	Handling an invalid source model prevents crashes and allows a helpful error.
+58	G	1	MySQL parsing should accept MODIFY COLUMN.
+59	E	1	Python 3.6 and 3.7 support ends.
+60	R	3	The parser only recognized joined generator flags and silently ignored a two-token selection.
+61	G	1	The endpoint and transport should treat nil hosts consistently.
+62	E	3	A polygon fill changes the rendering.
+63	G	1	Combined querysets should work as subqueries.
+64	E	1	The build separates Scala 2 code.
+65	G	3	Require at least the minimum ABI size plus four bytes for the method identifier.
+66	R	3	The bundled and separate plugins conflict during environment creation.
+67	E	1	The accessor switches to NumPy string functions.
+68	E	1	Release documentation changes its PyPI access checklist.

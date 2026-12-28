@@ -1,0 +1,14 @@
+351	P	0	0	5	Replaces stored information with query-time analysis but omits both reasons.
+352	D	0	0	1,19	Specifies dropping messages with old join references.
+353	P	0	0	1	Identifies reconstruction after pickling without the identity distinction.
+354	D	0	0	6,8,9,10	Links annotation to easier checking of intermediate values.
+355	P	0	0	3	Gives the bounds check without the inconsistent output consequence.
+356	D	0	0	1	Both relation operations must avoid a redundant join.
+357	D	0	0	5,6,7	Deep nesting motivates intermediate caching to save time.
+358	D	0	0	1	States the required relation filtering.
+359	D	0	0	24	The displayed order matches dimensions.
+360	D	0	0	1,3	Names the moved check and the traversal it avoids.
+361	D	0	0	1,3,4	States existing engine acceptance of a single enum value.
+362	D	0	0	5,6,7	Legacy option support and the input risk are stated.
+363	D	0	0	5	Default configurations are derived from sysconfig.
+364	N	0	0	-	Removing inline scripts provides no custom layer rationale.

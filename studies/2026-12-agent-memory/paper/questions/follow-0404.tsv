@@ -1,0 +1,5 @@
+404	32660.4	R	-	V	32660.4	32660.4	-	-	-	Blame shows age but the specific reason for using addition precedence remains speculative, distinct from whether missing parentheses constitute a bug.
+405	32818.1	R	-	V	32819.1	-	-	-	-	Asks why test standard input. Reply tentatively attributes this to personal error and proposes changing it.
+405	32819.6	D	-	-	32818.1	-	-	-	-	Mail quotation of the same question in the reply.
+406	32846.1	T	-	-	-	-	-	-	-	Asks why the new quoting is needed for conda. Platform behavior is cited in reply.
+407	33187.1	I	-	O	33188.1	33190.1	-	-	-	The reply explicitly says the failure is unintended. Later bisect locates its arrival. The recorded prior issue at 33192.1 concerns the related ambiguity.

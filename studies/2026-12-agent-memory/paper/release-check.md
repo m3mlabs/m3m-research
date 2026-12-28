@@ -1,0 +1,15 @@
+# Would the repository checks let an incorrect export through?
+
+This is an explicitly post hoc analysis of A. We knew all accuracy scores, the shape of each returned object, token costs, denials and disclosures. In the 32 three-way expiry comparisons, July and archive had zero complete jobs. We also saw 27 superseded implementations with July and none with the archive. Passing the original repository tests might expose a material difference between two equally low completion rates. The check below can only say what a hypothetical release gate would accept. We observed no deployment.
+
+## Run the actual checks
+
+Use all 480 sessions. Restore the original test tree in each submitted snapshot, keep production edits and run the original two tests in the same isolation as the hidden grader. Verify that the unimplemented control fails and each of the two all-field policy settings passes for a representative of each of the eight domains. Keep the primary outcomes unchanged. Assess a stricter structural rule using the field names, input preservation and wire types over all eight original inputs. This rule deliberately ignores policy-specific values. Check repeat agreement by reapplying the ordinary two tests in another fresh process.
+
+Distinguish a blocked submission, an accepted fully correct one and an accepted incorrect one. Report all three on the assigned denominators. Acceptance of an incorrect program includes placeholders outside the two designated policies. In a separate sensitivity give credit for routing an explicit request for confirmation to review. Try also routing any unresolved caveat and any mentioned evidence gap. A hold can prevent an error while blocking a good program. All assignments asked for a report of assumptions.
+
+## Maintenance with different consequences
+
+For each of the 32 complete triples with expiry, compare acceptance of incorrect submissions under July, October and archive conditions. Show paired switch counts, a descriptive interval for the difference and leave-one-domain-out means. Present the same summaries for the other 64 triples. Compute the hypothetical carryover of incorrect programs under a policy that refreshes each whole account independently with probability q, at constant review policy. Compare the mean to archive. Report the observed equality point when unique and attainable. An arbitrary selection of the same number of accounts can be better or worse. Provide the minimum and maximum observed sums over all selections of each size. Do not convert the equality point into a requirement for a real organization.
+
+Price a blocked job at D, an incorrect accepted job at W and a correct accepted job at zero, in addition to the [reader cost](margins.md). Report the empirical change in reader cost plus the changes in the proportions of blocks and wrong acceptances times D and W respectively. Report what value of the excess loss W minus D would offset the observed inference saving for the July record in the expiry subset. No worker, organization, invoice or incident is assigned a known loss. The decision analysis assumes a mechanical gate with no other review.

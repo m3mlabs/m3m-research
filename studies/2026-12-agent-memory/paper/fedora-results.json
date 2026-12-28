@@ -1,0 +1,78 @@
+{
+  "checkpoints": 162,
+  "expressions": {
+    "direct": 112,
+    "explicit_false": 1612,
+    "explicit_true": 28,
+    "maximum": 434,
+    "minimum": 16,
+    "omitted": 42
+  },
+  "integrations": 2244,
+  "intervals": [
+    {
+      "elapsed": 864120,
+      "end": 1262,
+      "end_time": "2023-07-31T09:57:11+00:00",
+      "integrations": 16,
+      "start": 1246,
+      "start_time": "2023-07-21T09:55:11+00:00"
+    },
+    {
+      "elapsed": 1990970,
+      "end": 1766,
+      "end_time": "2024-01-31T14:50:19+00:00",
+      "integrations": 70,
+      "start": 1696,
+      "start_time": "2024-01-08T13:47:29+00:00"
+    },
+    {
+      "elapsed": 1385259,
+      "end": 1766,
+      "end_time": "2024-01-31T14:50:19+00:00",
+      "integrations": 42,
+      "start": 1724,
+      "start_time": "2024-01-15T14:02:40+00:00"
+    }
+  ],
+  "original_ranks": {
+    "all_messages": [
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "changes": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "first": [
+      1,
+      1,
+      2,
+      2,
+      3
+    ],
+    "paths": [
+      17,
+      22,
+      68,
+      74,
+      80
+    ]
+  },
+  "starts": [
+    1134,
+    1246,
+    1262,
+    1696,
+    1724,
+    1766
+  ],
+  "versions": 185,
+  "violations": 86
+}

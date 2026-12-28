@@ -1,0 +1,4 @@
+44	44 P8098.27 X8099.1 N - The issue asks for a skipped test in pytest. A check confined to its plugin leaves direct invocation untouched.
+45	45 P7931.16 P7932.1,7932.3 N - The exchange gives the error class, underlying cause and even the comparison with dataclasses. The proposed diagnostic could explain the annotations alone and miss the required wording.
+46	46 D!7919.3,7919.17 P7920.4 P7925.3 - The issue asks for conjunction on methods generally, demonstrating rules. The later argument for multiple preconditions leaves the precise invariant behavior implicit.
+47	47 P8103.26 D8104.6,8104.30,8104.31 N - The original examples all skip. Despite a confusing version reference the comment explicitly deletes any previous errors when the last is a skip.

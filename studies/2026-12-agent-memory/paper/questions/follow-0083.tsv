@@ -1,0 +1,3 @@
+83	6473.3	A	-	-	-	-	-	-	-	Rejects the older fallback and removes its test. Reads as a judgment rather than asking if it was intended.
+83	6493.1	I	-	E	6494.3	-	-	-	6494.3	Strict parsing in the released version contradicts the expectation that an unknown field would be ignored. No basis for that design is given.
+83	6510.5	T	-	-	-	-	-	-	-	Compatibility of hooks in the new platform format under review.

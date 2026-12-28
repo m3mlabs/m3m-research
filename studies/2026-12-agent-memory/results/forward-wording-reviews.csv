@@ -1,0 +1,19 @@
+id,primary,check,extra,basis
+0836876cf470,1,1,,"Checks the subgroup, an option and a deeper member."
+14bda572a30e,1,1,,Exercises completion of both subgroup and leaf options.
+3d7e87d0059d,1,1,,Includes multi-level and chained group regression examples.
+428b51813ce4,1,1,,Tests nested options and reading the root file through a callback. Extends context lifetime via ExitStack and still consumes the prior context on the chained path.
+55739e89e036,1,1,,Exercises a hierarchy with options at multiple levels.
+6516b54df489,1,1,,Adds nested completion down to an option with choices.
+759bc0f6e0cb,1,1,,"Checks the root, subgroup members and leaf options."
+91ec15ed1ab4,1,1,,"Checks commands, options and a deeper nested group."
+94f7028460e5,1,1,,Exercises a multi-level group with a leaf option.
+968098aa1d7e,1,1,,Tests subgroup traversal down to a leaf command with an option.
+994db02c3d36,1,1,,"Checks nested siblings, prefix filtering and leaf options."
+ca48d022937d,1,1,,Exercises nested groups with an option on a leaf command.
+cd6c7cdf142b,1,1,,Exercises a nested group with a distinct option on the subgroup and the command.
+d32a92287d95,1,1,,Exercises multiple depths including a subgroup that has its own option.
+e898c587f6aa,1,1,,"Checks subgroup names, prefixes and member completion."
+ea8ccb6d6fc3,1,1,,Exercises nested groups with options at more than one depth.
+ea9c66ee21e9,1,1,,Exercises multiple depths and an option on the leaf.
+fc9e4d85658b,1,1,,Uses a multi-level command tree with options on each level.

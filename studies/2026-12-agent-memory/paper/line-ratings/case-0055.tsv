@@ -1,0 +1,9 @@
+55	revise	request	G33 R9 R10 L18 L19	The earlier equality comparison recycles vectors of differing lengths. Check membership among matching parents to avoid the warnings.
+56	revise	request	G157 R22 R25 L84 L79 L80	Reading type arguments directly to pass the dictionary value type into schema generation now fails on bare Dict. Use the guarded arguments instead.
+57	revise	discussion	G297 G301 R122 R123 L32 L33 L37 L41	Serializing the original definition and using plain text whenever mappings are empty misses pseudo parameters. Translate those placeholders before serialization and allow substitution even without mappings.
+58	revise	request	G169 G173 R7 R9 L42 L44 L45	The previous edit command only changed label attributes. Rename a matched alias explicitly and protect that match from deletion.
+59	preserve	code	G75 B750 L293 L295 L303 L304 R1	Keep the schema dialect on both inherited references and embedded base schemas while propagating enum policy. A default dialect could leave allOf pointing at the wrong location.
+60	preserve	code	G9 G10 B148 L14 L34 L35 R1	Skip missing descriptions as the flag group grows. Inserting an empty string in their place would restore the stray space before the default.
+61	preserve	request	G138 G139 R13 R15 R22 L8 L9 L15	Make column skipping optional. Dropping expensive data by default would silently remove information from existing calls.
+62	preserve	code	G22 G26 B184 B188 L10 L32 L35 R1	Preserve fresh cache initialization in each subclass after name mangling. Leaving assignments under the old names would fail to reset the caches actually read.
+63	revise	code	G32 B176 L20 L24 L25 R1	The array guard skips a single grouped relationship field. Wrap that field before reduction to preserve its grouped name.

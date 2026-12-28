@@ -1,0 +1,16 @@
+194	X00	The dependency entry is for a checkout release.
+195	B01	Restores hidden fields because doing without them led to error-prone manual work.
+196	F01	Creation restrictions for formsets caused a save crash outside the factory.
+197	X10	The cache action version is a separate change.
+198	F01	The spawn adaptation led to a parallel runner crash.
+199	X00	The reference is about pip-tools compatibility.
+200	B11	The new tree format is rolled back pending stability of a dependency.
+201	X00	A formatter update belongs to the external pull request action.
+202	F11	The change intended to limit checks inadvertently defaulted to checking no databases.
+203	B10	Undoes the temporary rollback for a bugfix release.
+204	A00	The grammar correction is repeated in a merged list.
+205	K01	Examples are updated to demonstrate the previously changed default.
+206	A00	The earlier commit is example output for reading HEAD.
+207	X00	The template work here belongs to towncrier.
+208	A10	Only a changelog typo is corrected for the output option.
+209	X00	The cited timeout belongs to proxy.py.

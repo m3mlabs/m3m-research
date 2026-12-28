@@ -1,0 +1,10 @@
+101	revise	request	E1 G216 G224 R10 R11 R28 L8 L9	Calling the exported function bare lost the receiver for a method using its configuration object. The call needs the original module as receiver.
+102	unrelated	-	E1 G79 R1 L25	Rendering an enum case and guarding the offset at the end of a document involve different failure conditions.
+103	unrelated	-	E1 G28 R1 L65	Scoping enum values in the linker does not settle which bytes a lexer accepts in comments.
+104	pointer	-	E1 G614 R4 L80	The type system supports several compound types. An earlier union change gives no decision about resolving an array element by key.
+105	unrelated	-	E6 G65 R1 L348	Flattening grouped relationship results does not govern parsing a variable bound from an expression. A later numerical reference alone is weak evidence.
+106	preserve	code	G164 G166 G167 R1 B9077 B9078 L36 L39 L45 L49	An existing polynomial caller supplies a fixed epoch and unit. Keep explicit offsets authoritative while recentering the mean calculation. Replacing them globally would change polynomial inputs.
+107	pointer	-	E1 G32 G69 R75 L8 L10	Both concern installation failures. An empty YAML value and an invalid subcommand need different diagnostics, despite the issue reference.
+108	preserve	code	G8 G20 G30 R192 B22610 B22614 B22617 L130 L138 L142	Token identity must survive reading an initially empty attribute map. A change that implicitly materializes attributes while hashing can disrupt caching across copies.
+109	unrelated	-	E1 G24 R1 L45	Converting a scalar index does not determine how attributes propagate through a variable operation.
+110	preserve	code	G11 G13 G23 R14 R18 B175 B183 L8 L15 L25	The diagnostic position can precede trailing whitespace. Preserve it when deciding whether input is incomplete. Comparing only to the last character would miss an unfinished call.

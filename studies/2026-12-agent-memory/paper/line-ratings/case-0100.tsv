@@ -1,0 +1,9 @@
+100	preserve	code	G107 B9429 L284 L285 R1	The shared token emitter must still distinguish ambiguous dot multiplication. Mapping all numeric errors to one kind would lose the diagnostic tested for 1.x.
+101	preserve	code	G10 G11 B3025 B3042 L30 L31 L32 R1	Extend the exceptions to explicit modifiers without removing the qualified private case. Counting it again would force an unnecessary val on existing parameters.
+102	pointer	-	G40 G51 L19 L9 R1	Both change schema construction, but set uniqueness does not prescribe the empty schema for Any. The directly touched line adds an import.
+103	revise	request	G19 G24 R4 R5 L8 L54	Installing the local marker only in the AWS plugin excludes other providers. Move that responsibility to the shared hook.
+104	pointer	-	G53 G54 L15 L17 L21 R1	The renamed final type helper still unwraps one argument. It offers no rule for removing None while keeping several union alternatives.
+105	pointer	-	G27 G43 L35 L36 L21 R1	The settings count and builder show how another option was added. The operator setting does not settle where to put the while keyword.
+106	preserve	code	G63 B1153 L15 L16 L18 R1	When collecting nested translation calls keep the tagged template path pushing its own result. Removing the shared entry without that push would lose valid keys.
+107	preserve	code	G106 B1635 L194 L262 L263 R1	Moving the manifest configuration must retain the presence check. An unconditional write could overwrite the user's own main class.
+108	pointer	-	G37 G80 L215 L194 L244 R1	Grouped field context is reimported. Handling several grouped fields does not define how a date function is parsed in sorting.

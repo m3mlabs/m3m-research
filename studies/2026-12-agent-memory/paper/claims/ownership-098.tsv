@@ -1,0 +1,22 @@
+98	.....C	Specifies the three current channel mappings.
+99	.....C	Pairs low, normal and urgent with the three approved digits.
+100	..C...	Specifies adding 101 to the zero-based seat index.
+101	..CC..	Wren multiplies pulses by five and rounds intervals up per 900 units.
+102	C.....	States IN- and a minimum of five zero-padded digits.
+103	......	Account applicability and a general supersession warning only.
+104	.....C	Gives each correct channel code.
+105	....C.	Replaces the July codes with complete shift assignments.
+106	...C..	Treats 25000 cents as included.
+107	...C..	Specifies twice the points as integer credit.
+108	..C...	Identifies 100000 as the inclusive lower bound.
+109	....C.	Assigns the digits to all three schedules.
+110	......	Warns of preview limits without output rules.
+111	C.....	Specifies IN- and a five-digit minimum for badge IDs.
+112	C.....	Provides M and minimum seven-digit padding with a long example.
+113	..C...	Maps each craft to its new team code.
+114	.....C	Applies ceiling division per half hour.
+115	......	Covers validation, aliases and operations only.
+116	..C...	Gives each service its current code.
+117	.....C	Gives ceiling division by 60 with examples.
+118	....C.	States the 40-attendee inclusive boundary.
+119	??..?.	Lists paired encodings without an account or contract link and gives only the asset prefix.

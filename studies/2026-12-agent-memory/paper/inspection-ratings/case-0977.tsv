@@ -1,0 +1,16 @@
+977	preserve	code	G9 G26 R1 B1659 L9	Strip spaces on the comparison string locally or a global cleanup would erase spaces inside quoted fallback values.
+978	unrelated	-	G26 R1 L9	Macro continuation does not define the tokens preceding an extension region.
+979	unrelated	-	G9 R1 L61	Deferred strategy recursion does not affect detection of async tests.
+980	unrelated	-	G456 R1 L118	Conditional operator placement does not define JSX bracket position.
+981	unrelated	-	G177 R1 L87	A strategy mutation error is distinct from positional argument checking.
+982	pointer	-	G23 R1 L9	Bracket parsing overlaps but prior token recovery does not settle missing commas following generators.
+983	unrelated	-	G9 R1 L11	Forward type references do not determine attrs field aliases.
+984	unrelated	-	G17 R1 L23	Explicit example handling does not govern eviction in a cache.
+985	pointer	-	G131 R1 L16	Gateway templates overlap but custom request mapping does not settle response defaults.
+986	unrelated	-	G20 R1 L9	Async validation does not determine from_type resolution for an external package.
+987	pointer	-	G21 R1 L7	Template syntax overlaps but handling indentation does not tell a printer how to display a typed anonymous self.
+988	unrelated	-	G44 R1 L8	Quantiles do not constrain the label collections accepted by drop.
+989	pointer	-	G30 R1 L64	Tuple schema generation uses the same field path but supplies no inheritance rule.
+990	unrelated	-	G122 R1 L12	Character matching does not set zero-run test status.
+991	unrelated	-	G238 R1 L185	Curried arrow functions do not determine ternary operator positioning.
+992	preserve	request	G75 R44 L29 L100	Preserve each derived schema's reference to Base with its own definitions or a second subclass cannot resolve the reference.

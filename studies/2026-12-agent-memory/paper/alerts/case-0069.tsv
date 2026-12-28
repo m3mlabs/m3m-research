@@ -1,0 +1,12 @@
+69	unrelated	-	G18 R1 L9	Braces for an if body are independent of placement of a JSX closing angle bracket.
+70	pointer	-	G29 G32 R1 L117	Both handle empty configuration input. Resetting a whole list does not define what a skipped component in one drive entry means.
+71	revise	request	G182 G189 R1 R14 L9 L186	Inferring one position from the question mark moves the colon when the two operators originally differed. Track each token separately.
+72	unrelated	-	G28 R1 L22	Comparing wildcard bits does not select legal separators in a string representation.
+73	unrelated	-	G31 R1 L9	Rejection of tuple interpolation does not decide where trailing comments end an incomplete let expression.
+74	preserve	request	G11 G21 R1 B1717 L70 L80	Underscores are grouping characters in binary strings. Treating them as digits or rejecting them would break the existing grouped notation.
+75	unrelated	-	G207 R1 L308	Parentheses for curried functions do not determine where to place the operators of a conditional type.
+76	unrelated	-	G10 R1 L70	A custom signature error does not guide the handling of directories for a codemod.
+77	pointer	-	G17 G18 R1 L17	Both lower potentially compound dotted names to expressions. A guard for an operator call cannot decide where the macro suffix belongs.
+78	pointer	-	G28 R1 L27 L80	The earlier conversion controls whether parentheses remain visible. It does not define structural equality or which parent links to hash.
+79	preserve	request	G125 G158 R3 R5 L20 L33	Keep child nodes independent while sharing the underlying data. Copying payloads during alignment would break objects that refuse deep copies.
+80	pointer	-	G14 R1 L181	Both preserve comments around statement boundaries. Indentation before a case does not decide on which line the while keyword belongs.

@@ -1,0 +1,4109 @@
+{
+  "all": {
+    "codes": {
+      "A": 31,
+      "B": 87,
+      "C": 46,
+      "F": 258,
+      "K": 80,
+      "P": 17,
+      "U": 2,
+      "X": 247
+    },
+    "engineering": {
+      "both": 167,
+      "consequence": 333,
+      "n": 384,
+      "projects": 29,
+      "reason": 190,
+      "sources": 338
+    },
+    "reversal": {
+      "both": 19,
+      "consequence": 35,
+      "n": 87,
+      "projects": 28,
+      "reason": 33,
+      "sources": 85
+    },
+    "sample": {
+      "both": 188,
+      "consequence": 370,
+      "n": 768,
+      "projects": 44,
+      "reason": 288,
+      "sources": 687
+    }
+  },
+  "by_category": {
+    "A": {
+      "codes": {
+        "A": 31,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 31,
+        "projects": 17,
+        "reason": 10,
+        "sources": 30
+      }
+    },
+    "B": {
+      "codes": {
+        "A": 0,
+        "B": 87,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      }
+    },
+    "C": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 46,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 14,
+        "consequence": 27,
+        "n": 46,
+        "projects": 14,
+        "reason": 22,
+        "sources": 45
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 14,
+        "consequence": 27,
+        "n": 46,
+        "projects": 14,
+        "reason": 22,
+        "sources": 45
+      }
+    },
+    "F": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 258,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 122,
+        "consequence": 254,
+        "n": 258,
+        "projects": 21,
+        "reason": 123,
+        "sources": 219
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 122,
+        "consequence": 254,
+        "n": 258,
+        "projects": 21,
+        "reason": 123,
+        "sources": 219
+      }
+    },
+    "K": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 80,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 31,
+        "consequence": 52,
+        "n": 80,
+        "projects": 18,
+        "reason": 45,
+        "sources": 79
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 31,
+        "consequence": 52,
+        "n": 80,
+        "projects": 18,
+        "reason": 45,
+        "sources": 79
+      }
+    },
+    "P": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 17,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 2,
+        "consequence": 2,
+        "n": 17,
+        "projects": 10,
+        "reason": 7,
+        "sources": 17
+      }
+    },
+    "U": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 2,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 2,
+        "reason": 0,
+        "sources": 2
+      }
+    },
+    "X": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 247
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 247,
+        "projects": 6,
+        "reason": 48,
+        "sources": 219
+      }
+    }
+  },
+  "by_days": {
+    "180-364": {
+      "codes": {
+        "A": 4,
+        "B": 6,
+        "C": 4,
+        "F": 77,
+        "K": 12,
+        "P": 3,
+        "U": 0,
+        "X": 1
+      },
+      "engineering": {
+        "both": 40,
+        "consequence": 89,
+        "n": 93,
+        "projects": 12,
+        "reason": 41,
+        "sources": 82
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 1,
+        "n": 6,
+        "projects": 2,
+        "reason": 2,
+        "sources": 6
+      },
+      "sample": {
+        "both": 40,
+        "consequence": 90,
+        "n": 107,
+        "projects": 15,
+        "reason": 45,
+        "sources": 95
+      }
+    },
+    "30-179": {
+      "codes": {
+        "A": 10,
+        "B": 36,
+        "C": 15,
+        "F": 97,
+        "K": 22,
+        "P": 4,
+        "U": 0,
+        "X": 3
+      },
+      "engineering": {
+        "both": 51,
+        "consequence": 111,
+        "n": 134,
+        "projects": 23,
+        "reason": 67,
+        "sources": 118
+      },
+      "reversal": {
+        "both": 10,
+        "consequence": 20,
+        "n": 36,
+        "projects": 16,
+        "reason": 15,
+        "sources": 36
+      },
+      "sample": {
+        "both": 62,
+        "consequence": 132,
+        "n": 187,
+        "projects": 31,
+        "reason": 87,
+        "sources": 170
+      }
+    },
+    "365+": {
+      "codes": {
+        "A": 3,
+        "B": 11,
+        "C": 20,
+        "F": 51,
+        "K": 33,
+        "P": 4,
+        "U": 2,
+        "X": 243
+      },
+      "engineering": {
+        "both": 50,
+        "consequence": 93,
+        "n": 104,
+        "projects": 13,
+        "reason": 52,
+        "sources": 102
+      },
+      "reversal": {
+        "both": 4,
+        "consequence": 7,
+        "n": 11,
+        "projects": 6,
+        "reason": 4,
+        "sources": 11
+      },
+      "sample": {
+        "both": 55,
+        "consequence": 101,
+        "n": 367,
+        "projects": 19,
+        "reason": 107,
+        "sources": 337
+      }
+    },
+    "7-29": {
+      "codes": {
+        "A": 14,
+        "B": 34,
+        "C": 7,
+        "F": 33,
+        "K": 13,
+        "P": 6,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 26,
+        "consequence": 40,
+        "n": 53,
+        "projects": 15,
+        "reason": 30,
+        "sources": 53
+      },
+      "reversal": {
+        "both": 5,
+        "consequence": 7,
+        "n": 34,
+        "projects": 20,
+        "reason": 12,
+        "sources": 34
+      },
+      "sample": {
+        "both": 31,
+        "consequence": 47,
+        "n": 107,
+        "projects": 33,
+        "reason": 49,
+        "sources": 106
+      }
+    }
+  },
+  "by_form": {
+    "full": {
+      "codes": {
+        "A": 6,
+        "B": 58,
+        "C": 29,
+        "F": 197,
+        "K": 50,
+        "P": 9,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 106,
+        "consequence": 246,
+        "n": 276,
+        "projects": 8,
+        "reason": 117,
+        "sources": 233
+      },
+      "reversal": {
+        "both": 10,
+        "consequence": 22,
+        "n": 58,
+        "projects": 23,
+        "reason": 19,
+        "sources": 58
+      },
+      "sample": {
+        "both": 118,
+        "consequence": 270,
+        "n": 349,
+        "projects": 28,
+        "reason": 143,
+        "sources": 305
+      }
+    },
+    "link": {
+      "codes": {
+        "A": 6,
+        "B": 0,
+        "C": 1,
+        "F": 10,
+        "K": 5,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 8,
+        "consequence": 12,
+        "n": 16,
+        "projects": 9,
+        "reason": 11,
+        "sources": 16
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 8,
+        "consequence": 12,
+        "n": 24,
+        "projects": 12,
+        "reason": 15,
+        "sources": 24
+      }
+    },
+    "number": {
+      "codes": {
+        "A": 14,
+        "B": 17,
+        "C": 13,
+        "F": 26,
+        "K": 20,
+        "P": 5,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 27,
+        "consequence": 44,
+        "n": 59,
+        "projects": 26,
+        "reason": 35,
+        "sources": 59
+      },
+      "reversal": {
+        "both": 6,
+        "consequence": 8,
+        "n": 17,
+        "projects": 11,
+        "reason": 9,
+        "sources": 17
+      },
+      "sample": {
+        "both": 33,
+        "consequence": 52,
+        "n": 344,
+        "projects": 35,
+        "reason": 98,
+        "sources": 314
+      }
+    },
+    "short": {
+      "codes": {
+        "A": 5,
+        "B": 12,
+        "C": 3,
+        "F": 25,
+        "K": 5,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 26,
+        "consequence": 31,
+        "n": 33,
+        "projects": 6,
+        "reason": 27,
+        "sources": 32
+      },
+      "reversal": {
+        "both": 3,
+        "consequence": 5,
+        "n": 12,
+        "projects": 5,
+        "reason": 5,
+        "sources": 11
+      },
+      "sample": {
+        "both": 29,
+        "consequence": 36,
+        "n": 51,
+        "projects": 11,
+        "reason": 32,
+        "sources": 48
+      }
+    }
+  },
+  "by_intervening": {
+    "0-9": {
+      "codes": {
+        "A": 9,
+        "B": 9,
+        "C": 1,
+        "F": 4,
+        "K": 5,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 5,
+        "consequence": 7,
+        "n": 10,
+        "projects": 8,
+        "reason": 5,
+        "sources": 10
+      },
+      "reversal": {
+        "both": 1,
+        "consequence": 2,
+        "n": 9,
+        "projects": 9,
+        "reason": 4,
+        "sources": 9
+      },
+      "sample": {
+        "both": 6,
+        "consequence": 9,
+        "n": 29,
+        "projects": 18,
+        "reason": 11,
+        "sources": 29
+      }
+    },
+    "10-99": {
+      "codes": {
+        "A": 12,
+        "B": 38,
+        "C": 12,
+        "F": 51,
+        "K": 21,
+        "P": 9,
+        "U": 0,
+        "X": 1
+      },
+      "engineering": {
+        "both": 42,
+        "consequence": 63,
+        "n": 84,
+        "projects": 23,
+        "reason": 53,
+        "sources": 84
+      },
+      "reversal": {
+        "both": 7,
+        "consequence": 12,
+        "n": 38,
+        "projects": 21,
+        "reason": 12,
+        "sources": 38
+      },
+      "sample": {
+        "both": 50,
+        "consequence": 76,
+        "n": 144,
+        "projects": 37,
+        "reason": 73,
+        "sources": 142
+      }
+    },
+    "100-999": {
+      "codes": {
+        "A": 8,
+        "B": 32,
+        "C": 15,
+        "F": 160,
+        "K": 24,
+        "P": 5,
+        "U": 2,
+        "X": 24
+      },
+      "engineering": {
+        "both": 78,
+        "consequence": 183,
+        "n": 199,
+        "projects": 18,
+        "reason": 88,
+        "sources": 164
+      },
+      "reversal": {
+        "both": 8,
+        "consequence": 16,
+        "n": 32,
+        "projects": 10,
+        "reason": 13,
+        "sources": 32
+      },
+      "sample": {
+        "both": 87,
+        "consequence": 200,
+        "n": 270,
+        "projects": 25,
+        "reason": 112,
+        "sources": 233
+      }
+    },
+    "1000+": {
+      "codes": {
+        "A": 2,
+        "B": 8,
+        "C": 18,
+        "F": 43,
+        "K": 30,
+        "P": 2,
+        "U": 0,
+        "X": 222
+      },
+      "engineering": {
+        "both": 42,
+        "consequence": 80,
+        "n": 91,
+        "projects": 5,
+        "reason": 44,
+        "sources": 90
+      },
+      "reversal": {
+        "both": 3,
+        "consequence": 5,
+        "n": 8,
+        "projects": 2,
+        "reason": 4,
+        "sources": 8
+      },
+      "sample": {
+        "both": 45,
+        "consequence": 85,
+        "n": 325,
+        "projects": 7,
+        "reason": 92,
+        "sources": 296
+      }
+    }
+  },
+  "by_project": {
+    "adobe/elixir-styler": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "aio-libs/aiohttp": {
+      "codes": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "F": 2,
+        "K": 1,
+        "P": 0,
+        "U": 0,
+        "X": 225
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 2,
+        "n": 3,
+        "projects": 1,
+        "reason": 1,
+        "sources": 3
+      },
+      "reversal": {
+        "both": 1,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 3,
+        "n": 230,
+        "projects": 1,
+        "reason": 44,
+        "sources": 202
+      }
+    },
+    "analysis-dev/diktat": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "apollographql/apollo-rs": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 1,
+        "F": 1,
+        "K": 1,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 3,
+        "consequence": 3,
+        "n": 3,
+        "projects": 1,
+        "reason": 3,
+        "sources": 3
+      },
+      "reversal": {
+        "both": 1,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "sample": {
+        "both": 4,
+        "consequence": 4,
+        "n": 6,
+        "projects": 1,
+        "reason": 5,
+        "sources": 6
+      }
+    },
+    "apple/swift-syntax": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "F": 0,
+        "K": 1,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 2,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 2,
+        "n": 3,
+        "projects": 1,
+        "reason": 0,
+        "sources": 3
+      }
+    },
+    "argoproj/argo": {
+      "codes": {
+        "A": 1,
+        "B": 5,
+        "C": 1,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 1,
+        "consequence": 2,
+        "n": 5,
+        "projects": 1,
+        "reason": 2,
+        "sources": 5
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 2,
+        "n": 7,
+        "projects": 1,
+        "reason": 2,
+        "sources": 7
+      }
+    },
+    "clap-rs/clap": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "F": 0,
+        "K": 1,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 2,
+        "n": 2,
+        "projects": 1,
+        "reason": 1,
+        "sources": 2
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 2,
+        "n": 2,
+        "projects": 1,
+        "reason": 1,
+        "sources": 2
+      }
+    },
+    "cli/cli": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "dart-lang/pub-dev": {
+      "codes": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      }
+    },
+    "django/django": {
+      "codes": {
+        "A": 3,
+        "B": 24,
+        "C": 27,
+        "F": 193,
+        "K": 46,
+        "P": 4,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 102,
+        "consequence": 238,
+        "n": 266,
+        "projects": 1,
+        "reason": 112,
+        "sources": 221
+      },
+      "reversal": {
+        "both": 4,
+        "consequence": 11,
+        "n": 24,
+        "projects": 1,
+        "reason": 7,
+        "sources": 24
+      },
+      "sample": {
+        "both": 106,
+        "consequence": 249,
+        "n": 297,
+        "projects": 1,
+        "reason": 123,
+        "sources": 251
+      }
+    },
+    "dtolnay/cxx": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      }
+    },
+    "eslint/eslint": {
+      "codes": {
+        "A": 4,
+        "B": 2,
+        "C": 1,
+        "F": 0,
+        "K": 2,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 2,
+        "consequence": 3,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      },
+      "sample": {
+        "both": 2,
+        "consequence": 3,
+        "n": 9,
+        "projects": 1,
+        "reason": 3,
+        "sources": 9
+      }
+    },
+    "fhir/sushi": {
+      "codes": {
+        "A": 2,
+        "B": 2,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 1,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 1,
+        "consequence": 1,
+        "n": 2,
+        "projects": 1,
+        "reason": 2,
+        "sources": 2
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 1,
+        "n": 5,
+        "projects": 1,
+        "reason": 2,
+        "sources": 4
+      }
+    },
+    "getmoto/moto": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 1,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 1
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 1,
+        "n": 2,
+        "projects": 1,
+        "reason": 2,
+        "sources": 2
+      }
+    },
+    "google/yamlfmt": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 1,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "gradleup/shadow": {
+      "codes": {
+        "A": 1,
+        "B": 10,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 1,
+        "n": 10,
+        "projects": 1,
+        "reason": 3,
+        "sources": 9
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 1,
+        "n": 12,
+        "projects": 1,
+        "reason": 3,
+        "sources": 10
+      }
+    },
+    "hdmf-dev/hdmf": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 1,
+        "X": 1
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 3,
+        "projects": 1,
+        "reason": 1,
+        "sources": 3
+      }
+    },
+    "hylo-lang/hylo": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "i18next/i18next-parser": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "jetbrains/exposed": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 2,
+        "K": 1,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 2,
+        "consequence": 3,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 3,
+        "consequence": 4,
+        "n": 4,
+        "projects": 1,
+        "reason": 3,
+        "sources": 4
+      }
+    },
+    "jhump/protoreflect": {
+      "codes": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "jimhester/lintr": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      }
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "codes": {
+        "A": 2,
+        "B": 0,
+        "C": 0,
+        "F": 1,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 1,
+        "n": 3,
+        "projects": 1,
+        "reason": 1,
+        "sources": 3
+      }
+    },
+    "julialang/juliasyntax.jl": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 1,
+        "F": 2,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 2,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 2,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      }
+    },
+    "laravel/framework": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 2,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 2,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 2,
+        "n": 3,
+        "projects": 1,
+        "reason": 0,
+        "sources": 3
+      }
+    },
+    "mpmath/mpmath": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 1,
+        "K": 1,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 1,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 1,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      }
+    },
+    "phoenixframework/phoenix": {
+      "codes": {
+        "A": 1,
+        "B": 3,
+        "C": 0,
+        "F": 6,
+        "K": 3,
+        "P": 3,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 5,
+        "consequence": 8,
+        "n": 9,
+        "projects": 1,
+        "reason": 5,
+        "sources": 9
+      },
+      "reversal": {
+        "both": 2,
+        "consequence": 3,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      },
+      "sample": {
+        "both": 7,
+        "consequence": 11,
+        "n": 16,
+        "projects": 1,
+        "reason": 8,
+        "sources": 15
+      }
+    },
+    "phpactor/phpactor": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 4
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 4,
+        "projects": 1,
+        "reason": 0,
+        "sources": 4
+      }
+    },
+    "psf/black": {
+      "codes": {
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "F": 1,
+        "K": 7,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 5,
+        "consequence": 6,
+        "n": 10,
+        "projects": 1,
+        "reason": 8,
+        "sources": 10
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      },
+      "sample": {
+        "both": 5,
+        "consequence": 6,
+        "n": 14,
+        "projects": 1,
+        "reason": 10,
+        "sources": 14
+      }
+    },
+    "pyccel/pyccel": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 2,
+        "F": 1,
+        "K": 3,
+        "P": 2,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 5,
+        "consequence": 5,
+        "n": 6,
+        "projects": 1,
+        "reason": 6,
+        "sources": 6
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 6,
+        "consequence": 6,
+        "n": 8,
+        "projects": 1,
+        "reason": 8,
+        "sources": 8
+      }
+    },
+    "pydata/xarray": {
+      "codes": {
+        "A": 3,
+        "B": 3,
+        "C": 1,
+        "F": 5,
+        "K": 4,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 7,
+        "consequence": 9,
+        "n": 10,
+        "projects": 1,
+        "reason": 7,
+        "sources": 10
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      },
+      "sample": {
+        "both": 7,
+        "consequence": 9,
+        "n": 16,
+        "projects": 1,
+        "reason": 11,
+        "sources": 16
+      }
+    },
+    "pypa/setuptools": {
+      "codes": {
+        "A": 1,
+        "B": 0,
+        "C": 0,
+        "F": 1,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      }
+    },
+    "pyqtgraph/pyqtgraph": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 1,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      }
+    },
+    "pytest-dev/pytest": {
+      "codes": {
+        "A": 6,
+        "B": 6,
+        "C": 3,
+        "F": 7,
+        "K": 2,
+        "P": 1,
+        "U": 0,
+        "X": 1
+      },
+      "engineering": {
+        "both": 4,
+        "consequence": 10,
+        "n": 12,
+        "projects": 1,
+        "reason": 6,
+        "sources": 12
+      },
+      "reversal": {
+        "both": 2,
+        "consequence": 4,
+        "n": 6,
+        "projects": 1,
+        "reason": 2,
+        "sources": 6
+      },
+      "sample": {
+        "both": 6,
+        "consequence": 14,
+        "n": 26,
+        "projects": 1,
+        "reason": 9,
+        "sources": 26
+      }
+    },
+    "python-attrs/attrs": {
+      "codes": {
+        "A": 1,
+        "B": 1,
+        "C": 0,
+        "F": 5,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 2,
+        "consequence": 5,
+        "n": 5,
+        "projects": 1,
+        "reason": 2,
+        "sources": 5
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 2,
+        "consequence": 6,
+        "n": 7,
+        "projects": 1,
+        "reason": 3,
+        "sources": 7
+      }
+    },
+    "scalameta/scalameta": {
+      "codes": {
+        "A": 1,
+        "B": 0,
+        "C": 1,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 1,
+        "reason": 0,
+        "sources": 2
+      }
+    },
+    "scikit-build/scikit-build-core": {
+      "codes": {
+        "A": 0,
+        "B": 0,
+        "C": 0,
+        "F": 4,
+        "K": 1,
+        "P": 0,
+        "U": 0,
+        "X": 15
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 2,
+        "n": 5,
+        "projects": 1,
+        "reason": 3,
+        "sources": 5
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 2,
+        "n": 20,
+        "projects": 1,
+        "reason": 8,
+        "sources": 20
+      }
+    },
+    "semantic-release/semantic-release": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      }
+    },
+    "serverless/serverless": {
+      "codes": {
+        "A": 0,
+        "B": 4,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 4,
+        "projects": 1,
+        "reason": 0,
+        "sources": 4
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 4,
+        "projects": 1,
+        "reason": 0,
+        "sources": 4
+      }
+    },
+    "sphinx-doc/sphinx": {
+      "codes": {
+        "A": 1,
+        "B": 2,
+        "C": 0,
+        "F": 0,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 0,
+        "projects": 0,
+        "reason": 0,
+        "sources": 0
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 1,
+        "reason": 1,
+        "sources": 2
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      }
+    },
+    "stac-utils/pystac": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 0,
+        "K": 1,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 0,
+        "consequence": 0,
+        "n": 2,
+        "projects": 1,
+        "reason": 1,
+        "sources": 2
+      }
+    },
+    "systemd/mkosi": {
+      "codes": {
+        "A": 0,
+        "B": 4,
+        "C": 0,
+        "F": 1,
+        "K": 2,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 2,
+        "n": 3,
+        "projects": 1,
+        "reason": 2,
+        "sources": 3
+      },
+      "reversal": {
+        "both": 4,
+        "consequence": 4,
+        "n": 4,
+        "projects": 1,
+        "reason": 4,
+        "sources": 4
+      },
+      "sample": {
+        "both": 5,
+        "consequence": 6,
+        "n": 7,
+        "projects": 1,
+        "reason": 6,
+        "sources": 7
+      }
+    },
+    "tobymao/sqlglot": {
+      "codes": {
+        "A": 0,
+        "B": 1,
+        "C": 0,
+        "F": 1,
+        "K": 0,
+        "P": 0,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 1,
+        "consequence": 1,
+        "n": 1,
+        "projects": 1,
+        "reason": 1,
+        "sources": 1
+      },
+      "reversal": {
+        "both": 0,
+        "consequence": 0,
+        "n": 1,
+        "projects": 1,
+        "reason": 0,
+        "sources": 1
+      },
+      "sample": {
+        "both": 1,
+        "consequence": 1,
+        "n": 2,
+        "projects": 1,
+        "reason": 1,
+        "sources": 2
+      }
+    },
+    "vyperlang/vyper": {
+      "codes": {
+        "A": 0,
+        "B": 5,
+        "C": 3,
+        "F": 20,
+        "K": 2,
+        "P": 1,
+        "U": 0,
+        "X": 0
+      },
+      "engineering": {
+        "both": 22,
+        "consequence": 24,
+        "n": 25,
+        "projects": 1,
+        "reason": 23,
+        "sources": 24
+      },
+      "reversal": {
+        "both": 3,
+        "consequence": 5,
+        "n": 5,
+        "projects": 1,
+        "reason": 3,
+        "sources": 4
+      },
+      "sample": {
+        "both": 25,
+        "consequence": 29,
+        "n": 31,
+        "projects": 1,
+        "reason": 26,
+        "sources": 28
+      }
+    }
+  },
+  "repeat": {
+    "category": {
+      "agreed": 77,
+      "confusion": {
+        "A-A": 1,
+        "B-B": 11,
+        "C-C": 5,
+        "F-F": 19,
+        "K-K": 8,
+        "P-P": 3,
+        "X-X": 30
+      },
+      "kappa": 1.0,
+      "mismatches": [],
+      "n": 77
+    },
+    "consequence": {
+      "agreed": 77,
+      "confusion": {
+        "0-0": 46,
+        "1-1": 31
+      },
+      "kappa": 1.0,
+      "mismatches": [],
+      "n": 77
+    },
+    "engineering": {
+      "agreed": 77,
+      "confusion": {
+        "0-0": 45,
+        "1-1": 32
+      },
+      "kappa": 1.0,
+      "mismatches": [],
+      "n": 77
+    },
+    "reason": {
+      "agreed": 76,
+      "confusion": {
+        "0-0": 49,
+        "1-0": 1,
+        "1-1": 27
+      },
+      "kappa": 0.9717,
+      "mismatches": [
+        139
+      ],
+      "n": 77
+    },
+    "whole": {
+      "agreed": 76,
+      "confusion": {
+        "A10-A10": 1,
+        "B00-B00": 4,
+        "B01-B01": 1,
+        "B10-B10": 3,
+        "B11-B11": 3,
+        "C00-C00": 1,
+        "C01-C01": 2,
+        "C11-C11": 2,
+        "F01-F01": 12,
+        "F11-F11": 7,
+        "K00-K00": 1,
+        "K01-K01": 1,
+        "K10-K10": 3,
+        "K11-K11": 3,
+        "P00-P00": 2,
+        "P10-P10": 1,
+        "X00-X00": 25,
+        "X10-X00": 1,
+        "X10-X10": 4
+      },
+      "kappa": 0.9846,
+      "mismatches": [
+        139
+      ],
+      "n": 77
+    }
+  },
+  "reuse": {
+    "inconsistent_reason": 1,
+    "lag_over_year": 104,
+    "links": [
+      [
+        408,
+        52
+      ],
+      [
+        6,
+        146
+      ],
+      [
+        653,
+        152
+      ],
+      [
+        417,
+        259
+      ],
+      [
+        664,
+        354
+      ],
+      [
+        408,
+        386
+      ],
+      [
+        329,
+        529
+      ],
+      [
+        654,
+        599
+      ],
+      [
+        664,
+        704
+      ],
+      [
+        188,
+        708
+      ],
+      [
+        180,
+        761
+      ]
+    ],
+    "max_intervening": 27118,
+    "median_intervening": 389.5,
+    "median_lag_days": 181.8,
+    "over_hundred": 290,
+    "peak_uses": 6,
+    "repeated_sources": 30
+  },
+  "without": {
+    "adobe/elixir-styler": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "aio-libs/aiohttp": {
+      "codes": {
+        "A": 30,
+        "B": 86,
+        "C": 46,
+        "F": 256,
+        "K": 79,
+        "P": 17,
+        "U": 2,
+        "X": 22
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 331,
+        "n": 381,
+        "projects": 28,
+        "reason": 189,
+        "sources": 335
+      },
+      "reversal": {
+        "both": 18,
+        "consequence": 34,
+        "n": 86,
+        "projects": 27,
+        "reason": 32,
+        "sources": 84
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 367,
+        "n": 538,
+        "projects": 43,
+        "reason": 244,
+        "sources": 485
+      }
+    },
+    "analysis-dev/diktat": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "apollographql/apollo-rs": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 45,
+        "F": 257,
+        "K": 79,
+        "P": 15,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 164,
+        "consequence": 330,
+        "n": 381,
+        "projects": 28,
+        "reason": 187,
+        "sources": 335
+      },
+      "reversal": {
+        "both": 18,
+        "consequence": 34,
+        "n": 86,
+        "projects": 27,
+        "reason": 32,
+        "sources": 84
+      },
+      "sample": {
+        "both": 184,
+        "consequence": 366,
+        "n": 762,
+        "projects": 43,
+        "reason": 283,
+        "sources": 681
+      }
+    },
+    "apple/swift-syntax": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 45,
+        "F": 258,
+        "K": 79,
+        "P": 16,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 331,
+        "n": 382,
+        "projects": 28,
+        "reason": 190,
+        "sources": 336
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 368,
+        "n": 765,
+        "projects": 43,
+        "reason": 288,
+        "sources": 684
+      }
+    },
+    "argoproj/argo": {
+      "codes": {
+        "A": 30,
+        "B": 82,
+        "C": 45,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 383,
+        "projects": 28,
+        "reason": 190,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 18,
+        "consequence": 33,
+        "n": 82,
+        "projects": 27,
+        "reason": 31,
+        "sources": 80
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 368,
+        "n": 761,
+        "projects": 43,
+        "reason": 286,
+        "sources": 680
+      }
+    },
+    "clap-rs/clap": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 45,
+        "F": 258,
+        "K": 79,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 331,
+        "n": 382,
+        "projects": 28,
+        "reason": 189,
+        "sources": 336
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 368,
+        "n": 766,
+        "projects": 43,
+        "reason": 287,
+        "sources": 685
+      }
+    },
+    "cli/cli": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "dart-lang/pub-dev": {
+      "codes": {
+        "A": 30,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 766,
+        "projects": 43,
+        "reason": 288,
+        "sources": 685
+      }
+    },
+    "django/django": {
+      "codes": {
+        "A": 28,
+        "B": 63,
+        "C": 19,
+        "F": 65,
+        "K": 34,
+        "P": 13,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 65,
+        "consequence": 95,
+        "n": 118,
+        "projects": 28,
+        "reason": 78,
+        "sources": 117
+      },
+      "reversal": {
+        "both": 15,
+        "consequence": 24,
+        "n": 63,
+        "projects": 27,
+        "reason": 26,
+        "sources": 61
+      },
+      "sample": {
+        "both": 82,
+        "consequence": 121,
+        "n": 471,
+        "projects": 43,
+        "reason": 165,
+        "sources": 436
+      }
+    },
+    "dtolnay/cxx": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 32,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 287,
+        "sources": 686
+      }
+    },
+    "eslint/eslint": {
+      "codes": {
+        "A": 27,
+        "B": 85,
+        "C": 45,
+        "F": 258,
+        "K": 78,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 165,
+        "consequence": 330,
+        "n": 381,
+        "projects": 28,
+        "reason": 188,
+        "sources": 335
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 85,
+        "projects": 27,
+        "reason": 33,
+        "sources": 83
+      },
+      "sample": {
+        "both": 186,
+        "consequence": 367,
+        "n": 759,
+        "projects": 43,
+        "reason": 285,
+        "sources": 678
+      }
+    },
+    "fhir/sushi": {
+      "codes": {
+        "A": 29,
+        "B": 85,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 1,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 18,
+        "consequence": 34,
+        "n": 85,
+        "projects": 27,
+        "reason": 31,
+        "sources": 83
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 369,
+        "n": 763,
+        "projects": 43,
+        "reason": 286,
+        "sources": 683
+      }
+    },
+    "getmoto/moto": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 46,
+        "F": 257,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 246
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 332,
+        "n": 383,
+        "projects": 28,
+        "reason": 189,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 369,
+        "n": 766,
+        "projects": 43,
+        "reason": 286,
+        "sources": 685
+      }
+    },
+    "google/yamlfmt": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 46,
+        "F": 258,
+        "K": 79,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 383,
+        "projects": 28,
+        "reason": 190,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "gradleup/shadow": {
+      "codes": {
+        "A": 30,
+        "B": 77,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 16,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 34,
+        "n": 77,
+        "projects": 27,
+        "reason": 30,
+        "sources": 76
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 369,
+        "n": 756,
+        "projects": 43,
+        "reason": 285,
+        "sources": 677
+      }
+    },
+    "hdmf-dev/hdmf": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 1,
+        "X": 246
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 32,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 765,
+        "projects": 43,
+        "reason": 287,
+        "sources": 684
+      }
+    },
+    "hylo-lang/hylo": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 34,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 369,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "i18next/i18next-parser": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 45,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 383,
+        "projects": 28,
+        "reason": 190,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "jetbrains/exposed": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 46,
+        "F": 256,
+        "K": 79,
+        "P": 16,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 165,
+        "consequence": 330,
+        "n": 381,
+        "projects": 28,
+        "reason": 188,
+        "sources": 335
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 185,
+        "consequence": 366,
+        "n": 764,
+        "projects": 43,
+        "reason": 285,
+        "sources": 683
+      }
+    },
+    "jhump/protoreflect": {
+      "codes": {
+        "A": 30,
+        "B": 87,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "jimhester/lintr": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 32,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 287,
+        "sources": 686
+      }
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "codes": {
+        "A": 29,
+        "B": 87,
+        "C": 46,
+        "F": 257,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 332,
+        "n": 383,
+        "projects": 28,
+        "reason": 189,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 369,
+        "n": 765,
+        "projects": 43,
+        "reason": 287,
+        "sources": 684
+      }
+    },
+    "julialang/juliasyntax.jl": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 45,
+        "F": 256,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 331,
+        "n": 381,
+        "projects": 28,
+        "reason": 188,
+        "sources": 335
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 368,
+        "n": 765,
+        "projects": 43,
+        "reason": 286,
+        "sources": 684
+      }
+    },
+    "laravel/framework": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 256,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 331,
+        "n": 382,
+        "projects": 28,
+        "reason": 190,
+        "sources": 336
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 368,
+        "n": 765,
+        "projects": 43,
+        "reason": 288,
+        "sources": 684
+      }
+    },
+    "mpmath/mpmath": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 46,
+        "F": 257,
+        "K": 79,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 332,
+        "n": 382,
+        "projects": 28,
+        "reason": 190,
+        "sources": 336
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 369,
+        "n": 766,
+        "projects": 43,
+        "reason": 288,
+        "sources": 685
+      }
+    },
+    "phoenixframework/phoenix": {
+      "codes": {
+        "A": 30,
+        "B": 84,
+        "C": 46,
+        "F": 252,
+        "K": 77,
+        "P": 14,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 162,
+        "consequence": 325,
+        "n": 375,
+        "projects": 28,
+        "reason": 185,
+        "sources": 329
+      },
+      "reversal": {
+        "both": 17,
+        "consequence": 32,
+        "n": 84,
+        "projects": 27,
+        "reason": 31,
+        "sources": 82
+      },
+      "sample": {
+        "both": 181,
+        "consequence": 359,
+        "n": 752,
+        "projects": 43,
+        "reason": 280,
+        "sources": 672
+      }
+    },
+    "phpactor/phpactor": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 243
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 764,
+        "projects": 43,
+        "reason": 288,
+        "sources": 683
+      }
+    },
+    "psf/black": {
+      "codes": {
+        "A": 30,
+        "B": 85,
+        "C": 44,
+        "F": 257,
+        "K": 73,
+        "P": 16,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 162,
+        "consequence": 327,
+        "n": 374,
+        "projects": 28,
+        "reason": 182,
+        "sources": 328
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 85,
+        "projects": 27,
+        "reason": 33,
+        "sources": 83
+      },
+      "sample": {
+        "both": 183,
+        "consequence": 364,
+        "n": 754,
+        "projects": 43,
+        "reason": 278,
+        "sources": 673
+      }
+    },
+    "pyccel/pyccel": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 44,
+        "F": 257,
+        "K": 77,
+        "P": 15,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 162,
+        "consequence": 328,
+        "n": 378,
+        "projects": 28,
+        "reason": 184,
+        "sources": 332
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 182,
+        "consequence": 364,
+        "n": 760,
+        "projects": 43,
+        "reason": 280,
+        "sources": 679
+      }
+    },
+    "pydata/xarray": {
+      "codes": {
+        "A": 28,
+        "B": 84,
+        "C": 45,
+        "F": 253,
+        "K": 76,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 160,
+        "consequence": 324,
+        "n": 374,
+        "projects": 28,
+        "reason": 183,
+        "sources": 328
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 84,
+        "projects": 27,
+        "reason": 31,
+        "sources": 82
+      },
+      "sample": {
+        "both": 181,
+        "consequence": 361,
+        "n": 752,
+        "projects": 43,
+        "reason": 277,
+        "sources": 671
+      }
+    },
+    "pypa/setuptools": {
+      "codes": {
+        "A": 30,
+        "B": 87,
+        "C": 46,
+        "F": 257,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 383,
+        "projects": 28,
+        "reason": 190,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 766,
+        "projects": 43,
+        "reason": 288,
+        "sources": 685
+      }
+    },
+    "pyqtgraph/pyqtgraph": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 46,
+        "F": 257,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 332,
+        "n": 383,
+        "projects": 28,
+        "reason": 189,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 369,
+        "n": 767,
+        "projects": 43,
+        "reason": 287,
+        "sources": 686
+      }
+    },
+    "pytest-dev/pytest": {
+      "codes": {
+        "A": 25,
+        "B": 81,
+        "C": 43,
+        "F": 251,
+        "K": 78,
+        "P": 16,
+        "U": 2,
+        "X": 246
+      },
+      "engineering": {
+        "both": 163,
+        "consequence": 323,
+        "n": 372,
+        "projects": 28,
+        "reason": 184,
+        "sources": 326
+      },
+      "reversal": {
+        "both": 17,
+        "consequence": 31,
+        "n": 81,
+        "projects": 27,
+        "reason": 31,
+        "sources": 79
+      },
+      "sample": {
+        "both": 182,
+        "consequence": 356,
+        "n": 742,
+        "projects": 43,
+        "reason": 279,
+        "sources": 661
+      }
+    },
+    "python-attrs/attrs": {
+      "codes": {
+        "A": 30,
+        "B": 86,
+        "C": 46,
+        "F": 253,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 165,
+        "consequence": 328,
+        "n": 379,
+        "projects": 28,
+        "reason": 188,
+        "sources": 333
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 34,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 186,
+        "consequence": 364,
+        "n": 761,
+        "projects": 43,
+        "reason": 285,
+        "sources": 680
+      }
+    },
+    "scalameta/scalameta": {
+      "codes": {
+        "A": 30,
+        "B": 87,
+        "C": 45,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 383,
+        "projects": 28,
+        "reason": 190,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 766,
+        "projects": 43,
+        "reason": 288,
+        "sources": 685
+      }
+    },
+    "scikit-build/scikit-build-core": {
+      "codes": {
+        "A": 31,
+        "B": 87,
+        "C": 46,
+        "F": 254,
+        "K": 79,
+        "P": 17,
+        "U": 2,
+        "X": 232
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 331,
+        "n": 379,
+        "projects": 28,
+        "reason": 187,
+        "sources": 333
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 87,
+        "projects": 28,
+        "reason": 33,
+        "sources": 85
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 368,
+        "n": 748,
+        "projects": 43,
+        "reason": 280,
+        "sources": 667
+      }
+    },
+    "semantic-release/semantic-release": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 767,
+        "projects": 43,
+        "reason": 288,
+        "sources": 686
+      }
+    },
+    "serverless/serverless": {
+      "codes": {
+        "A": 31,
+        "B": 83,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 83,
+        "projects": 27,
+        "reason": 33,
+        "sources": 81
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 764,
+        "projects": 43,
+        "reason": 288,
+        "sources": 683
+      }
+    },
+    "sphinx-doc/sphinx": {
+      "codes": {
+        "A": 30,
+        "B": 85,
+        "C": 46,
+        "F": 258,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 384,
+        "projects": 29,
+        "reason": 190,
+        "sources": 338
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 85,
+        "projects": 27,
+        "reason": 32,
+        "sources": 83
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 765,
+        "projects": 43,
+        "reason": 286,
+        "sources": 684
+      }
+    },
+    "stac-utils/pystac": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 258,
+        "K": 79,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 167,
+        "consequence": 333,
+        "n": 383,
+        "projects": 28,
+        "reason": 189,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 188,
+        "consequence": 370,
+        "n": 766,
+        "projects": 43,
+        "reason": 287,
+        "sources": 685
+      }
+    },
+    "systemd/mkosi": {
+      "codes": {
+        "A": 31,
+        "B": 83,
+        "C": 46,
+        "F": 257,
+        "K": 78,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 331,
+        "n": 381,
+        "projects": 28,
+        "reason": 188,
+        "sources": 335
+      },
+      "reversal": {
+        "both": 15,
+        "consequence": 31,
+        "n": 83,
+        "projects": 27,
+        "reason": 29,
+        "sources": 81
+      },
+      "sample": {
+        "both": 183,
+        "consequence": 364,
+        "n": 761,
+        "projects": 43,
+        "reason": 282,
+        "sources": 680
+      }
+    },
+    "tobymao/sqlglot": {
+      "codes": {
+        "A": 31,
+        "B": 86,
+        "C": 46,
+        "F": 257,
+        "K": 80,
+        "P": 17,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 166,
+        "consequence": 332,
+        "n": 383,
+        "projects": 28,
+        "reason": 189,
+        "sources": 337
+      },
+      "reversal": {
+        "both": 19,
+        "consequence": 35,
+        "n": 86,
+        "projects": 27,
+        "reason": 33,
+        "sources": 84
+      },
+      "sample": {
+        "both": 187,
+        "consequence": 369,
+        "n": 766,
+        "projects": 43,
+        "reason": 287,
+        "sources": 685
+      }
+    },
+    "vyperlang/vyper": {
+      "codes": {
+        "A": 31,
+        "B": 82,
+        "C": 43,
+        "F": 238,
+        "K": 78,
+        "P": 16,
+        "U": 2,
+        "X": 247
+      },
+      "engineering": {
+        "both": 145,
+        "consequence": 309,
+        "n": 359,
+        "projects": 28,
+        "reason": 167,
+        "sources": 314
+      },
+      "reversal": {
+        "both": 16,
+        "consequence": 30,
+        "n": 82,
+        "projects": 27,
+        "reason": 30,
+        "sources": 81
+      },
+      "sample": {
+        "both": 163,
+        "consequence": 341,
+        "n": 737,
+        "projects": 43,
+        "reason": 262,
+        "sources": 659
+      }
+    }
+  },
+  "without_two": {
+    "codes": {
+      "A": 27,
+      "B": 62,
+      "C": 19,
+      "F": 63,
+      "K": 33,
+      "P": 13,
+      "U": 2,
+      "X": 22
+    },
+    "engineering": {
+      "both": 65,
+      "consequence": 93,
+      "n": 115,
+      "projects": 27,
+      "reason": 77,
+      "sources": 114
+    },
+    "reversal": {
+      "both": 14,
+      "consequence": 23,
+      "n": 62,
+      "projects": 26,
+      "reason": 25,
+      "sources": 60
+    },
+    "sample": {
+      "both": 81,
+      "consequence": 118,
+      "n": 241,
+      "projects": 42,
+      "reason": 121,
+      "sources": 234
+    }
+  }
+}

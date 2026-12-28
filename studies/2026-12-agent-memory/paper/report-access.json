@@ -1,0 +1,4429 @@
+{
+  "all": {
+    "after_retirement": 1,
+    "events": 62,
+    "path": 49,
+    "region": {
+      "gains": 0,
+      "losses": 4,
+      "new": {
+        "additional": {
+          "combined": [
+            13,
+            11,
+            8
+          ],
+          "combined_exact": [
+            16,
+            15,
+            12
+          ],
+          "exact": [
+            17,
+            17,
+            14
+          ],
+          "follow": [
+            13,
+            12,
+            9
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 8
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 13,
+        "observed": 20,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 12
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            17,
+            13,
+            9
+          ],
+          "combined_exact": [
+            20,
+            17,
+            13
+          ],
+          "exact": [
+            21,
+            19,
+            15
+          ],
+          "follow": [
+            17,
+            14,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 3
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 17,
+        "observed": 24,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 16,
+          "resolved": 8
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 4,
+      "new": {
+        "additional": {
+          "combined": [
+            13,
+            11,
+            8
+          ],
+          "combined_exact": [
+            16,
+            15,
+            12
+          ],
+          "exact": [
+            17,
+            17,
+            14
+          ],
+          "follow": [
+            13,
+            12,
+            9
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 8
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 13,
+        "observed": 20,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 12
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            17,
+            13,
+            9
+          ],
+          "combined_exact": [
+            20,
+            17,
+            13
+          ],
+          "exact": [
+            21,
+            19,
+            15
+          ],
+          "follow": [
+            17,
+            14,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 3
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 17,
+        "observed": 24,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 16,
+          "resolved": 8
+        }
+      }
+    },
+    "registered": 44,
+    "reports": 25,
+    "single": {
+      "gains": 0,
+      "losses": 5,
+      "new": {
+        "additional": {
+          "combined": [
+            10,
+            9,
+            6
+          ],
+          "combined_exact": [
+            11,
+            10,
+            7
+          ],
+          "exact": [
+            11,
+            11,
+            9
+          ],
+          "follow": [
+            9,
+            9,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 3
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 11,
+        "observed": 14,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 6
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            14,
+            11,
+            7
+          ],
+          "combined_exact": [
+            16,
+            14,
+            10
+          ],
+          "exact": [
+            16,
+            15,
+            12
+          ],
+          "follow": [
+            12,
+            11,
+            8
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11
+          },
+          "combined_exact": {
+            "broken": 14
+          }
+        },
+        "distinct": 8,
+        "earlier_alert": 16,
+        "observed": 19,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 16,
+          "resolved": 3
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 22
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 35
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            30,
+            19,
+            14
+          ],
+          "combined_exact": [
+            38,
+            29,
+            24
+          ],
+          "exact": [
+            41,
+            34,
+            25
+          ],
+          "follow": [
+            32,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 15
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 19,
+        "observed": 44,
+        "side_reports_drift": 3,
+        "states": {
+          "broken": 16,
+          "resolved": 28
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 22
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 35
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            30,
+            19,
+            14
+          ],
+          "combined_exact": [
+            38,
+            29,
+            24
+          ],
+          "exact": [
+            41,
+            34,
+            25
+          ],
+          "follow": [
+            32,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 15
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 19,
+        "observed": 44,
+        "side_reports_drift": 3,
+        "states": {
+          "broken": 16,
+          "resolved": 28
+        }
+      }
+    }
+  },
+  "first": {
+    "after_retirement": 0,
+    "events": 25,
+    "path": 19,
+    "region": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            2,
+            1,
+            1
+          ],
+          "combined_exact": [
+            2,
+            2,
+            2
+          ],
+          "exact": [
+            4,
+            4,
+            2
+          ],
+          "follow": [
+            2,
+            2,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "resolved": 2
+          }
+        },
+        "distinct": 6,
+        "earlier_alert": 1,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 6
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            2,
+            1,
+            1
+          ],
+          "combined_exact": [
+            2,
+            2,
+            2
+          ],
+          "exact": [
+            4,
+            4,
+            2
+          ],
+          "follow": [
+            2,
+            2,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "broken": 1,
+            "resolved": 1
+          }
+        },
+        "distinct": 6,
+        "earlier_alert": 1,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 1,
+          "resolved": 5
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            2,
+            1,
+            1
+          ],
+          "combined_exact": [
+            2,
+            2,
+            2
+          ],
+          "exact": [
+            4,
+            4,
+            2
+          ],
+          "follow": [
+            2,
+            2,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "resolved": 2
+          }
+        },
+        "distinct": 6,
+        "earlier_alert": 1,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 6
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            2,
+            1,
+            1
+          ],
+          "combined_exact": [
+            2,
+            2,
+            2
+          ],
+          "exact": [
+            4,
+            4,
+            2
+          ],
+          "follow": [
+            2,
+            2,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "broken": 1,
+            "resolved": 1
+          }
+        },
+        "distinct": 6,
+        "earlier_alert": 1,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 1,
+          "resolved": 5
+        }
+      }
+    },
+    "registered": 17,
+    "reports": 25,
+    "single": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            1,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 3,
+        "earlier_alert": 0,
+        "observed": 3,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 3
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            1,
+            0,
+            0
+          ],
+          "combined_exact": [
+            1,
+            1,
+            1
+          ],
+          "exact": [
+            2,
+            2,
+            1
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {
+            "broken": 1
+          }
+        },
+        "distinct": 4,
+        "earlier_alert": 1,
+        "observed": 4,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 1,
+          "resolved": 3
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            8,
+            4,
+            3
+          ],
+          "combined_exact": [
+            12,
+            9,
+            8
+          ],
+          "exact": [
+            15,
+            12,
+            7
+          ],
+          "follow": [
+            9,
+            6,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 4
+          },
+          "combined_exact": {
+            "resolved": 9
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 1,
+        "observed": 17,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 17
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            8,
+            4,
+            3
+          ],
+          "combined_exact": [
+            12,
+            9,
+            8
+          ],
+          "exact": [
+            15,
+            12,
+            7
+          ],
+          "follow": [
+            9,
+            6,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 1,
+            "resolved": 8
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 1,
+        "observed": 17,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 1,
+          "resolved": 16
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            8,
+            4,
+            3
+          ],
+          "combined_exact": [
+            12,
+            9,
+            8
+          ],
+          "exact": [
+            15,
+            12,
+            7
+          ],
+          "follow": [
+            9,
+            6,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 4
+          },
+          "combined_exact": {
+            "resolved": 9
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 1,
+        "observed": 17,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 17
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            8,
+            4,
+            3
+          ],
+          "combined_exact": [
+            12,
+            9,
+            8
+          ],
+          "exact": [
+            15,
+            12,
+            7
+          ],
+          "follow": [
+            9,
+            6,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 1,
+            "resolved": 8
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 1,
+        "observed": 17,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 1,
+          "resolved": 16
+        }
+      }
+    }
+  },
+  "from_file": {
+    "after_retirement": 0,
+    "events": 35,
+    "path": 35,
+    "region": {
+      "gains": 0,
+      "losses": 3,
+      "new": {
+        "additional": {
+          "combined": [
+            9,
+            8,
+            6
+          ],
+          "combined_exact": [
+            11,
+            11,
+            9
+          ],
+          "exact": [
+            11,
+            11,
+            10
+          ],
+          "follow": [
+            9,
+            8,
+            6
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 4,
+            "resolved": 7
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 8,
+        "observed": 11,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 7
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            12,
+            10,
+            7
+          ],
+          "combined_exact": [
+            14,
+            13,
+            10
+          ],
+          "exact": [
+            14,
+            13,
+            11
+          ],
+          "follow": [
+            12,
+            10,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 8,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 10,
+            "resolved": 3
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 11,
+        "observed": 14,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 11,
+          "resolved": 3
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 3,
+      "new": {
+        "additional": {
+          "combined": [
+            9,
+            8,
+            6
+          ],
+          "combined_exact": [
+            11,
+            11,
+            9
+          ],
+          "exact": [
+            11,
+            11,
+            10
+          ],
+          "follow": [
+            9,
+            8,
+            6
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 4,
+            "resolved": 7
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 8,
+        "observed": 11,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 7
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            12,
+            10,
+            7
+          ],
+          "combined_exact": [
+            14,
+            13,
+            10
+          ],
+          "exact": [
+            14,
+            13,
+            11
+          ],
+          "follow": [
+            12,
+            10,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 8,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 10,
+            "resolved": 3
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 11,
+        "observed": 14,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 11,
+          "resolved": 3
+        }
+      }
+    },
+    "registered": 31,
+    "reports": 15,
+    "single": {
+      "gains": 0,
+      "losses": 5,
+      "new": {
+        "additional": {
+          "combined": [
+            6,
+            6,
+            4
+          ],
+          "combined_exact": [
+            6,
+            6,
+            4
+          ],
+          "exact": [
+            6,
+            6,
+            5
+          ],
+          "follow": [
+            6,
+            6,
+            4
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 4,
+            "resolved": 2
+          }
+        },
+        "distinct": 4,
+        "earlier_alert": 6,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 2
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            10,
+            8,
+            5
+          ],
+          "combined_exact": [
+            11,
+            10,
+            7
+          ],
+          "exact": [
+            11,
+            10,
+            8
+          ],
+          "follow": [
+            9,
+            8,
+            5
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 8
+          },
+          "combined_exact": {
+            "broken": 10
+          }
+        },
+        "distinct": 5,
+        "earlier_alert": 11,
+        "observed": 11,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 11
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            23,
+            16,
+            12
+          ],
+          "combined_exact": [
+            30,
+            25,
+            21
+          ],
+          "exact": [
+            31,
+            27,
+            21
+          ],
+          "follow": [
+            25,
+            18,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 4,
+            "resolved": 21
+          }
+        },
+        "distinct": 13,
+        "earlier_alert": 13,
+        "observed": 31,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 27
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            23,
+            16,
+            12
+          ],
+          "combined_exact": [
+            30,
+            25,
+            21
+          ],
+          "exact": [
+            31,
+            27,
+            21
+          ],
+          "follow": [
+            25,
+            18,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 8,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 10,
+            "resolved": 15
+          }
+        },
+        "distinct": 13,
+        "earlier_alert": 13,
+        "observed": 31,
+        "side_reports_drift": 2,
+        "states": {
+          "broken": 11,
+          "resolved": 20
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            23,
+            16,
+            12
+          ],
+          "combined_exact": [
+            30,
+            25,
+            21
+          ],
+          "exact": [
+            31,
+            27,
+            21
+          ],
+          "follow": [
+            25,
+            18,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 4,
+            "resolved": 21
+          }
+        },
+        "distinct": 13,
+        "earlier_alert": 13,
+        "observed": 31,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 27
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            23,
+            16,
+            12
+          ],
+          "combined_exact": [
+            30,
+            25,
+            21
+          ],
+          "exact": [
+            31,
+            27,
+            21
+          ],
+          "follow": [
+            25,
+            18,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 8,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 10,
+            "resolved": 15
+          }
+        },
+        "distinct": 13,
+        "earlier_alert": 13,
+        "observed": 31,
+        "side_reports_drift": 2,
+        "states": {
+          "broken": 11,
+          "resolved": 20
+        }
+      }
+    }
+  },
+  "from_messages": {
+    "after_retirement": 1,
+    "events": 27,
+    "path": 14,
+    "region": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            4,
+            3,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            3
+          ],
+          "exact": [
+            6,
+            6,
+            4
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 5,
+        "observed": 9,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 5
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            5,
+            3,
+            2
+          ],
+          "combined_exact": [
+            6,
+            4,
+            3
+          ],
+          "exact": [
+            7,
+            6,
+            4
+          ],
+          "follow": [
+            5,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 6,
+        "observed": 10,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 5,
+          "resolved": 5
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            4,
+            3,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            3
+          ],
+          "exact": [
+            6,
+            6,
+            4
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 5,
+        "observed": 9,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 5
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            5,
+            3,
+            2
+          ],
+          "combined_exact": [
+            6,
+            4,
+            3
+          ],
+          "exact": [
+            7,
+            6,
+            4
+          ],
+          "follow": [
+            5,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 6,
+        "observed": 10,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 5,
+          "resolved": 5
+        }
+      }
+    },
+    "registered": 13,
+    "reports": 17,
+    "single": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            4,
+            3,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            3
+          ],
+          "exact": [
+            5,
+            5,
+            4
+          ],
+          "follow": [
+            3,
+            3,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 6,
+        "earlier_alert": 5,
+        "observed": 8,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 4
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            4,
+            3,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            3
+          ],
+          "exact": [
+            5,
+            5,
+            4
+          ],
+          "follow": [
+            3,
+            3,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 6,
+        "earlier_alert": 5,
+        "observed": 8,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 5,
+          "resolved": 3
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            6,
+            3,
+            2
+          ],
+          "combined_exact": [
+            7,
+            4,
+            3
+          ],
+          "exact": [
+            9,
+            7,
+            4
+          ],
+          "follow": [
+            6,
+            5,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 10,
+        "earlier_alert": 5,
+        "observed": 12,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 8
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            7,
+            3,
+            2
+          ],
+          "combined_exact": [
+            8,
+            4,
+            3
+          ],
+          "exact": [
+            10,
+            7,
+            4
+          ],
+          "follow": [
+            7,
+            5,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 10,
+        "earlier_alert": 6,
+        "observed": 13,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 5,
+          "resolved": 8
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            6,
+            3,
+            2
+          ],
+          "combined_exact": [
+            7,
+            4,
+            3
+          ],
+          "exact": [
+            9,
+            7,
+            4
+          ],
+          "follow": [
+            6,
+            5,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 10,
+        "earlier_alert": 5,
+        "observed": 12,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 8
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            7,
+            3,
+            2
+          ],
+          "combined_exact": [
+            8,
+            4,
+            3
+          ],
+          "exact": [
+            10,
+            7,
+            4
+          ],
+          "follow": [
+            7,
+            5,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 10,
+        "earlier_alert": 6,
+        "observed": 13,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 5,
+          "resolved": 8
+        }
+      }
+    }
+  },
+  "gap": {
+    "after_retirement": 0,
+    "events": 10,
+    "path": 10,
+    "region": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            5,
+            4,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            2
+          ],
+          "exact": [
+            5,
+            5,
+            3
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3,
+            "resolved": 1
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 2
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            5,
+            4,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            2
+          ],
+          "exact": [
+            5,
+            5,
+            3
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 5,
+          "resolved": 1
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            5,
+            4,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            2
+          ],
+          "exact": [
+            5,
+            5,
+            3
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3,
+            "resolved": 1
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 2
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            5,
+            4,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            2
+          ],
+          "exact": [
+            5,
+            5,
+            3
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 5,
+          "resolved": 1
+        }
+      }
+    },
+    "registered": 7,
+    "reports": 3,
+    "single": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            5,
+            4,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            2
+          ],
+          "exact": [
+            5,
+            5,
+            3
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3,
+            "resolved": 1
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 2
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            5,
+            4,
+            2
+          ],
+          "combined_exact": [
+            5,
+            4,
+            2
+          ],
+          "exact": [
+            5,
+            5,
+            3
+          ],
+          "follow": [
+            4,
+            4,
+            3
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4
+          },
+          "combined_exact": {
+            "broken": 4
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 6,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 5,
+          "resolved": 1
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            6,
+            5,
+            3
+          ],
+          "combined_exact": [
+            6,
+            5,
+            3
+          ],
+          "exact": [
+            6,
+            6,
+            4
+          ],
+          "follow": [
+            5,
+            5,
+            4
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 2
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 7,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 3
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            6,
+            5,
+            3
+          ],
+          "combined_exact": [
+            6,
+            5,
+            3
+          ],
+          "exact": [
+            6,
+            6,
+            4
+          ],
+          "follow": [
+            5,
+            5,
+            4
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4,
+            "resolved": 1
+          },
+          "combined_exact": {
+            "broken": 4,
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 7,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 5,
+          "resolved": 2
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            6,
+            5,
+            3
+          ],
+          "combined_exact": [
+            6,
+            5,
+            3
+          ],
+          "exact": [
+            6,
+            6,
+            4
+          ],
+          "follow": [
+            5,
+            5,
+            4
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 3,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 3,
+            "resolved": 2
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 7,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 4,
+          "resolved": 3
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            6,
+            5,
+            3
+          ],
+          "combined_exact": [
+            6,
+            5,
+            3
+          ],
+          "exact": [
+            6,
+            6,
+            4
+          ],
+          "follow": [
+            5,
+            5,
+            4
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 4,
+            "resolved": 1
+          },
+          "combined_exact": {
+            "broken": 4,
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 5,
+        "observed": 7,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 5,
+          "resolved": 2
+        }
+      }
+    }
+  },
+  "gap_first": {
+    "after_retirement": 0,
+    "events": 3,
+    "path": 3,
+    "region": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            1,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 0,
+        "observed": 1,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 1
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            1,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 0,
+        "observed": 1,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 1
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            1,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 0,
+        "observed": 1,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 1
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            1,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 0,
+        "observed": 1,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 1
+        }
+      }
+    },
+    "registered": 2,
+    "reports": 3,
+    "single": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            1,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 0,
+        "observed": 1,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 1
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            1,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 0,
+        "observed": 1,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 1
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            1,
+            1,
+            1
+          ],
+          "combined_exact": [
+            1,
+            1,
+            1
+          ],
+          "exact": [
+            2,
+            2,
+            1
+          ],
+          "follow": [
+            1,
+            1,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 0,
+        "observed": 2,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 2
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            1,
+            1,
+            1
+          ],
+          "combined_exact": [
+            1,
+            1,
+            1
+          ],
+          "exact": [
+            2,
+            2,
+            1
+          ],
+          "follow": [
+            1,
+            1,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 0,
+        "observed": 2,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 2
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            1,
+            1,
+            1
+          ],
+          "combined_exact": [
+            1,
+            1,
+            1
+          ],
+          "exact": [
+            2,
+            2,
+            1
+          ],
+          "follow": [
+            1,
+            1,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 0,
+        "observed": 2,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 2
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            1,
+            1,
+            1
+          ],
+          "combined_exact": [
+            1,
+            1,
+            1
+          ],
+          "exact": [
+            2,
+            2,
+            1
+          ],
+          "follow": [
+            1,
+            1,
+            1
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "resolved": 1
+          },
+          "combined_exact": {
+            "resolved": 1
+          }
+        },
+        "distinct": 2,
+        "earlier_alert": 0,
+        "observed": 2,
+        "side_reports_drift": 0,
+        "states": {
+          "resolved": 2
+        }
+      }
+    }
+  },
+  "landed": {
+    "after_retirement": 1,
+    "events": 56,
+    "path": 49,
+    "region": {
+      "gains": 0,
+      "losses": 4,
+      "new": {
+        "additional": {
+          "combined": [
+            13,
+            11,
+            8
+          ],
+          "combined_exact": [
+            16,
+            15,
+            12
+          ],
+          "exact": [
+            17,
+            17,
+            14
+          ],
+          "follow": [
+            13,
+            12,
+            9
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 8
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 13,
+        "observed": 20,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 12
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            17,
+            13,
+            9
+          ],
+          "combined_exact": [
+            20,
+            17,
+            13
+          ],
+          "exact": [
+            21,
+            19,
+            15
+          ],
+          "follow": [
+            17,
+            14,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 3
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 17,
+        "observed": 24,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 16,
+          "resolved": 8
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 4,
+      "new": {
+        "additional": {
+          "combined": [
+            13,
+            11,
+            8
+          ],
+          "combined_exact": [
+            16,
+            15,
+            12
+          ],
+          "exact": [
+            17,
+            17,
+            14
+          ],
+          "follow": [
+            13,
+            12,
+            9
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 8
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 13,
+        "observed": 20,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 12
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            17,
+            13,
+            9
+          ],
+          "combined_exact": [
+            20,
+            17,
+            13
+          ],
+          "exact": [
+            21,
+            19,
+            15
+          ],
+          "follow": [
+            17,
+            14,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 3
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 17,
+        "observed": 24,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 16,
+          "resolved": 8
+        }
+      }
+    },
+    "registered": 44,
+    "reports": 19,
+    "single": {
+      "gains": 0,
+      "losses": 5,
+      "new": {
+        "additional": {
+          "combined": [
+            10,
+            9,
+            6
+          ],
+          "combined_exact": [
+            11,
+            10,
+            7
+          ],
+          "exact": [
+            11,
+            11,
+            9
+          ],
+          "follow": [
+            9,
+            9,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 3
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 11,
+        "observed": 14,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 6
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            14,
+            11,
+            7
+          ],
+          "combined_exact": [
+            16,
+            14,
+            10
+          ],
+          "exact": [
+            16,
+            15,
+            12
+          ],
+          "follow": [
+            12,
+            11,
+            8
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11
+          },
+          "combined_exact": {
+            "broken": 14
+          }
+        },
+        "distinct": 8,
+        "earlier_alert": 16,
+        "observed": 19,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 16,
+          "resolved": 3
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 22
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 35
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            30,
+            19,
+            14
+          ],
+          "combined_exact": [
+            38,
+            29,
+            24
+          ],
+          "exact": [
+            41,
+            34,
+            25
+          ],
+          "follow": [
+            32,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 15
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 19,
+        "observed": 44,
+        "side_reports_drift": 3,
+        "states": {
+          "broken": 16,
+          "resolved": 28
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 22
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 35
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            30,
+            19,
+            14
+          ],
+          "combined_exact": [
+            38,
+            29,
+            24
+          ],
+          "exact": [
+            41,
+            34,
+            25
+          ],
+          "follow": [
+            32,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 15
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 19,
+        "observed": 44,
+        "side_reports_drift": 3,
+        "states": {
+          "broken": 16,
+          "resolved": 28
+        }
+      }
+    }
+  },
+  "retired": {
+    "after_retirement": 1,
+    "events": 1,
+    "path": 1,
+    "region": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 0,
+        "earlier_alert": 0,
+        "observed": 0,
+        "side_reports_drift": 0,
+        "states": {}
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            1,
+            0,
+            0
+          ],
+          "combined_exact": [
+            1,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            0,
+            0
+          ],
+          "follow": [
+            1,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 1,
+        "observed": 1,
+        "side_reports_drift": 1,
+        "states": {
+          "resolved": 1
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 0,
+        "earlier_alert": 0,
+        "observed": 0,
+        "side_reports_drift": 0,
+        "states": {}
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            1,
+            0,
+            0
+          ],
+          "combined_exact": [
+            1,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            0,
+            0
+          ],
+          "follow": [
+            1,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 1,
+        "observed": 1,
+        "side_reports_drift": 1,
+        "states": {
+          "resolved": 1
+        }
+      }
+    },
+    "registered": 1,
+    "reports": 1,
+    "single": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 0,
+        "earlier_alert": 0,
+        "observed": 0,
+        "side_reports_drift": 0,
+        "states": {}
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 0,
+        "earlier_alert": 0,
+        "observed": 0,
+        "side_reports_drift": 0,
+        "states": {}
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 0,
+        "earlier_alert": 0,
+        "observed": 0,
+        "side_reports_drift": 0,
+        "states": {}
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            1,
+            0,
+            0
+          ],
+          "combined_exact": [
+            1,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            0,
+            0
+          ],
+          "follow": [
+            1,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 1,
+        "observed": 1,
+        "side_reports_drift": 1,
+        "states": {
+          "resolved": 1
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            0,
+            0,
+            0
+          ],
+          "combined_exact": [
+            0,
+            0,
+            0
+          ],
+          "exact": [
+            0,
+            0,
+            0
+          ],
+          "follow": [
+            0,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 0,
+        "earlier_alert": 0,
+        "observed": 0,
+        "side_reports_drift": 0,
+        "states": {}
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            1,
+            0,
+            0
+          ],
+          "combined_exact": [
+            1,
+            0,
+            0
+          ],
+          "exact": [
+            1,
+            0,
+            0
+          ],
+          "follow": [
+            1,
+            0,
+            0
+          ]
+        },
+        "additional_at_five": {
+          "combined": {},
+          "combined_exact": {}
+        },
+        "distinct": 1,
+        "earlier_alert": 1,
+        "observed": 1,
+        "side_reports_drift": 1,
+        "states": {
+          "resolved": 1
+        }
+      }
+    }
+  },
+  "through": {
+    "after_retirement": 0,
+    "events": 61,
+    "path": 48,
+    "region": {
+      "gains": 0,
+      "losses": 3,
+      "new": {
+        "additional": {
+          "combined": [
+            13,
+            11,
+            8
+          ],
+          "combined_exact": [
+            16,
+            15,
+            12
+          ],
+          "exact": [
+            17,
+            17,
+            14
+          ],
+          "follow": [
+            13,
+            12,
+            9
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 8
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 13,
+        "observed": 20,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 12
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            16,
+            13,
+            9
+          ],
+          "combined_exact": [
+            19,
+            17,
+            13
+          ],
+          "exact": [
+            20,
+            19,
+            15
+          ],
+          "follow": [
+            16,
+            14,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 3
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 16,
+        "observed": 23,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 16,
+          "resolved": 7
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 3,
+      "new": {
+        "additional": {
+          "combined": [
+            13,
+            11,
+            8
+          ],
+          "combined_exact": [
+            16,
+            15,
+            12
+          ],
+          "exact": [
+            17,
+            17,
+            14
+          ],
+          "follow": [
+            13,
+            12,
+            9
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 4
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 8
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 13,
+        "observed": 20,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 12
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            16,
+            13,
+            9
+          ],
+          "combined_exact": [
+            19,
+            17,
+            13
+          ],
+          "exact": [
+            20,
+            19,
+            15
+          ],
+          "follow": [
+            16,
+            14,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 3
+          }
+        },
+        "distinct": 11,
+        "earlier_alert": 16,
+        "observed": 23,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 16,
+          "resolved": 7
+        }
+      }
+    },
+    "registered": 43,
+    "reports": 25,
+    "single": {
+      "gains": 0,
+      "losses": 5,
+      "new": {
+        "additional": {
+          "combined": [
+            10,
+            9,
+            6
+          ],
+          "combined_exact": [
+            11,
+            10,
+            7
+          ],
+          "exact": [
+            11,
+            11,
+            9
+          ],
+          "follow": [
+            9,
+            9,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 3
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 11,
+        "observed": 14,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 6
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            14,
+            11,
+            7
+          ],
+          "combined_exact": [
+            16,
+            14,
+            10
+          ],
+          "exact": [
+            16,
+            15,
+            12
+          ],
+          "follow": [
+            12,
+            11,
+            8
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11
+          },
+          "combined_exact": {
+            "broken": 14
+          }
+        },
+        "distinct": 8,
+        "earlier_alert": 16,
+        "observed": 19,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 16,
+          "resolved": 3
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 22
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 35
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 15
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 2,
+        "states": {
+          "broken": 16,
+          "resolved": 27
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 0,
+      "new": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 7,
+            "resolved": 12
+          },
+          "combined_exact": {
+            "broken": 7,
+            "resolved": 22
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 8,
+          "resolved": 35
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            29,
+            19,
+            14
+          ],
+          "combined_exact": [
+            37,
+            29,
+            24
+          ],
+          "exact": [
+            40,
+            34,
+            25
+          ],
+          "follow": [
+            31,
+            23,
+            13
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 11,
+            "resolved": 8
+          },
+          "combined_exact": {
+            "broken": 14,
+            "resolved": 15
+          }
+        },
+        "distinct": 17,
+        "earlier_alert": 18,
+        "observed": 43,
+        "side_reports_drift": 2,
+        "states": {
+          "broken": 16,
+          "resolved": 27
+        }
+      }
+    }
+  },
+  "traffic": {
+    "all": {
+      "actual_calls": 5881,
+      "new": {
+        "calls": 4360,
+        "region": 107,
+        "region_here": 107,
+        "regional_states": {
+          "broken": 42,
+          "resolved": 65
+        },
+        "single": 72,
+        "states": {
+          "": 282,
+          "broken": 42,
+          "resolved": 1604
+        },
+        "whole": 1646,
+        "whole_here": 1646
+      },
+      "old": {
+        "calls": 5098,
+        "region": 397,
+        "region_here": 397,
+        "regional_states": {
+          "broken": 356,
+          "resolved": 41
+        },
+        "single": 376,
+        "states": {
+          "": 18,
+          "broken": 356,
+          "resolved": 1554
+        },
+        "whole": 1910,
+        "whole_here": 1910
+      },
+      "visits": 1928
+    },
+    "no_largest": {
+      "actual_calls": 3807,
+      "new": {
+        "calls": 2286,
+        "region": 107,
+        "region_here": 107,
+        "regional_states": {
+          "broken": 42,
+          "resolved": 65
+        },
+        "single": 72,
+        "states": {
+          "": 282,
+          "broken": 42,
+          "resolved": 693
+        },
+        "whole": 735,
+        "whole_here": 735
+      },
+      "old": {
+        "calls": 3024,
+        "region": 397,
+        "region_here": 397,
+        "regional_states": {
+          "broken": 356,
+          "resolved": 41
+        },
+        "single": 376,
+        "states": {
+          "": 18,
+          "broken": 356,
+          "resolved": 643
+        },
+        "whole": 999,
+        "whole_here": 999
+      },
+      "visits": 1017
+    },
+    "through": {
+      "actual_calls": 5143,
+      "new": {
+        "calls": 4360,
+        "region": 107,
+        "region_here": 107,
+        "regional_states": {
+          "broken": 42,
+          "resolved": 65
+        },
+        "single": 72,
+        "states": {
+          "": 18,
+          "broken": 42,
+          "resolved": 1604
+        },
+        "whole": 1646,
+        "whole_here": 1646
+      },
+      "old": {
+        "calls": 4360,
+        "region": 188,
+        "region_here": 188,
+        "regional_states": {
+          "broken": 150,
+          "resolved": 38
+        },
+        "single": 169,
+        "states": {
+          "": 18,
+          "broken": 150,
+          "resolved": 1496
+        },
+        "whole": 1646,
+        "whole_here": 1646
+      },
+      "visits": 1664
+    },
+    "with_activity": {
+      "actual_calls": 193,
+      "new": {
+        "calls": 143,
+        "region": 20,
+        "region_here": 20,
+        "regional_states": {
+          "broken": 8,
+          "resolved": 12
+        },
+        "single": 14,
+        "states": {
+          "": 6,
+          "broken": 8,
+          "resolved": 35
+        },
+        "whole": 43,
+        "whole_here": 43
+      },
+      "old": {
+        "calls": 146,
+        "region": 24,
+        "region_here": 24,
+        "regional_states": {
+          "broken": 16,
+          "resolved": 8
+        },
+        "single": 19,
+        "states": {
+          "": 5,
+          "broken": 16,
+          "resolved": 28
+        },
+        "whole": 44,
+        "whole_here": 44
+      },
+      "visits": 49
+    }
+  },
+  "why": {
+    "after_retirement": 1,
+    "events": 55,
+    "path": 45,
+    "region": {
+      "gains": 0,
+      "losses": 4,
+      "new": {
+        "additional": {
+          "combined": [
+            10,
+            8,
+            5
+          ],
+          "combined_exact": [
+            13,
+            12,
+            9
+          ],
+          "exact": [
+            14,
+            14,
+            11
+          ],
+          "follow": [
+            10,
+            9,
+            6
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 6,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 6,
+            "resolved": 6
+          }
+        },
+        "distinct": 9,
+        "earlier_alert": 12,
+        "observed": 17,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 7,
+          "resolved": 10
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            14,
+            10,
+            6
+          ],
+          "combined_exact": [
+            17,
+            14,
+            10
+          ],
+          "exact": [
+            18,
+            16,
+            12
+          ],
+          "follow": [
+            14,
+            11,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 10
+          },
+          "combined_exact": {
+            "broken": 13,
+            "resolved": 1
+          }
+        },
+        "distinct": 9,
+        "earlier_alert": 16,
+        "observed": 21,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 15,
+          "resolved": 6
+        }
+      }
+    },
+    "region_here": {
+      "gains": 0,
+      "losses": 4,
+      "new": {
+        "additional": {
+          "combined": [
+            10,
+            8,
+            5
+          ],
+          "combined_exact": [
+            13,
+            12,
+            9
+          ],
+          "exact": [
+            14,
+            14,
+            11
+          ],
+          "follow": [
+            10,
+            9,
+            6
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 6,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 6,
+            "resolved": 6
+          }
+        },
+        "distinct": 9,
+        "earlier_alert": 12,
+        "observed": 17,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 7,
+          "resolved": 10
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            14,
+            10,
+            6
+          ],
+          "combined_exact": [
+            17,
+            14,
+            10
+          ],
+          "exact": [
+            18,
+            16,
+            12
+          ],
+          "follow": [
+            14,
+            11,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 10
+          },
+          "combined_exact": {
+            "broken": 13,
+            "resolved": 1
+          }
+        },
+        "distinct": 9,
+        "earlier_alert": 16,
+        "observed": 21,
+        "side_reports_drift": 1,
+        "states": {
+          "broken": 15,
+          "resolved": 6
+        }
+      }
+    },
+    "registered": 40,
+    "reports": 21,
+    "single": {
+      "gains": 0,
+      "losses": 5,
+      "new": {
+        "additional": {
+          "combined": [
+            9,
+            8,
+            5
+          ],
+          "combined_exact": [
+            10,
+            9,
+            6
+          ],
+          "exact": [
+            10,
+            10,
+            8
+          ],
+          "follow": [
+            8,
+            8,
+            6
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 6,
+            "resolved": 2
+          },
+          "combined_exact": {
+            "broken": 6,
+            "resolved": 3
+          }
+        },
+        "distinct": 6,
+        "earlier_alert": 10,
+        "observed": 13,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 7,
+          "resolved": 6
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            13,
+            10,
+            6
+          ],
+          "combined_exact": [
+            15,
+            13,
+            9
+          ],
+          "exact": [
+            15,
+            14,
+            11
+          ],
+          "follow": [
+            11,
+            10,
+            7
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 10
+          },
+          "combined_exact": {
+            "broken": 13
+          }
+        },
+        "distinct": 7,
+        "earlier_alert": 15,
+        "observed": 18,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 15,
+          "resolved": 3
+        }
+      }
+    },
+    "whole": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            25,
+            15,
+            10
+          ],
+          "combined_exact": [
+            33,
+            25,
+            20
+          ],
+          "exact": [
+            36,
+            30,
+            22
+          ],
+          "follow": [
+            27,
+            19,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 6,
+            "resolved": 9
+          },
+          "combined_exact": {
+            "broken": 6,
+            "resolved": 19
+          }
+        },
+        "distinct": 15,
+        "earlier_alert": 17,
+        "observed": 39,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 7,
+          "resolved": 32
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            26,
+            15,
+            10
+          ],
+          "combined_exact": [
+            34,
+            25,
+            20
+          ],
+          "exact": [
+            37,
+            30,
+            22
+          ],
+          "follow": [
+            28,
+            19,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 10,
+            "resolved": 5
+          },
+          "combined_exact": {
+            "broken": 13,
+            "resolved": 12
+          }
+        },
+        "distinct": 15,
+        "earlier_alert": 18,
+        "observed": 40,
+        "side_reports_drift": 3,
+        "states": {
+          "broken": 15,
+          "resolved": 25
+        }
+      }
+    },
+    "whole_here": {
+      "gains": 0,
+      "losses": 1,
+      "new": {
+        "additional": {
+          "combined": [
+            25,
+            15,
+            10
+          ],
+          "combined_exact": [
+            33,
+            25,
+            20
+          ],
+          "exact": [
+            36,
+            30,
+            22
+          ],
+          "follow": [
+            27,
+            19,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 6,
+            "resolved": 9
+          },
+          "combined_exact": {
+            "broken": 6,
+            "resolved": 19
+          }
+        },
+        "distinct": 15,
+        "earlier_alert": 17,
+        "observed": 39,
+        "side_reports_drift": 0,
+        "states": {
+          "broken": 7,
+          "resolved": 32
+        }
+      },
+      "old": {
+        "additional": {
+          "combined": [
+            26,
+            15,
+            10
+          ],
+          "combined_exact": [
+            34,
+            25,
+            20
+          ],
+          "exact": [
+            37,
+            30,
+            22
+          ],
+          "follow": [
+            28,
+            19,
+            10
+          ]
+        },
+        "additional_at_five": {
+          "combined": {
+            "broken": 10,
+            "resolved": 5
+          },
+          "combined_exact": {
+            "broken": 13,
+            "resolved": 12
+          }
+        },
+        "distinct": 15,
+        "earlier_alert": 18,
+        "observed": 40,
+        "side_reports_drift": 3,
+        "states": {
+          "broken": 15,
+          "resolved": 25
+        }
+      }
+    }
+  }
+}

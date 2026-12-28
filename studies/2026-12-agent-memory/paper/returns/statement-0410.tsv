@@ -1,0 +1,22 @@
+410	E	1	Migration prompts are updated.
+411	E	1	The message concerns snapshot attributes and cluster parameters.
+412	R	3	The command rename implements the decision in DEP 16.
+413	E	1	Double-dot lookups are deprecated.
+414	G	1	SQL generation should preserve timestamp precision for Databricks.
+415	R	4	The parser still accepts a removed option with implications for untrusted input.
+416	E	3	Documentation builds pin dependencies.
+417	R	7	Promoting some accesses to variables eliminates memory reads and writes.
+418	G	1	Generated macros should work with the nightly formatter.
+419	R	11	Additional annotations improve type inference.
+420	R	14	An apparent tooling failure motivates restoring the exclusion.
+421	G	1	Entering a timer context must leave tasks uncancelled.
+422	G	1	Close the socket if starting a connection fails.
+423	E	1	The fix concerns primary keys using one-to-one fields and nested relations.
+424	E	1	Admin submit buttons are reordered.
+425	R	3	Batch definitions allow different option groups to share handling.
+426	G	1	Apply default ordering after union.
+427	R	5	SQLite loses index use on integer-backed Booleans if literal equality is omitted.
+428	R	23	The former module name shadowed the plot method.
+429	G	1	The ECMAScript setting should default to version five.
+430	R	3	Calling the interactive hook registers readline and enables history by default.
+431	E	1	Admin inlines crash with a database default on the parent key.

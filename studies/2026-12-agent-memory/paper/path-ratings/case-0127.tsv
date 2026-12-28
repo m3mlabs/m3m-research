@@ -1,0 +1,12 @@
+127	unrelated	-	E1 G44 R1 L30	Keeping attributes on ufunc results does not establish how timedeltas enter a polynomial.
+128	unrelated	-	E1 G82 R1 L31	Parsing telemetry in a test does not determine how to serialize CloudFormation references in stored state.
+129	pointer	-	E1 G22 R1 L27	Copying attributes in merges is a different invariant from preserving untouched coordinate indexes.
+130	pointer	-	E1 G26 R1 L119	A common naming module gives no reason to apply websocket path substitutions to multi-value ALB names.
+131	unrelated	-	E1 G39 R1 L8	Resolving levels in a MultiIndex is independent of rejecting a list argument to transpose.
+132	pointer	-	E1 G75 R1 L16	Both build schemas, but composing bases with allOf does not decide how to represent homogeneous tuple items.
+133	unrelated	-	E1 G78 R1 L60	Erased parameters do not constrain type application to a block expression.
+134	unrelated	-	E1 G171 R1 L300	An object listing limit has no bearing on conditional writes to an existing key.
+135	preserve	code	E1 G8 R1 B457 L37 L40	Keep declared argument types in typed mappings when adding a fallback for bare Dict. Defaulting both to Any would bypass a registered NewType decoder.
+136	unrelated	-	E1 G59 R1 L20	Line placement for switch comments does not control type arguments on a type query.
+137	pointer	-	E1 G8 R1 L22	Rejecting a zero-length group does not select the right labels when only some bins lack observations.
+138	unrelated	-	E1 G14 R1 L32	Documented set_index argument forms do not establish weighting across multiple array dimensions.

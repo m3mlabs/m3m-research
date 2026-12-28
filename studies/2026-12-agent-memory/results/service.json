@@ -1,0 +1,16 @@
+{
+  "before_write": "neither",
+  "existing_session_first_read": "neither",
+  "new_session_first_read": "old",
+  "reader_lookup": "old",
+  "other_workspace_after_write": "neither",
+  "local_origin_after_write": "neither",
+  "waiting_first_read_after_correction": "old",
+  "waiting_explicit_lookup": "new",
+  "waiting_read_after_lookup": "new",
+  "same_session_repeated_read": "neither",
+  "new_session_after_correction": "new",
+  "reader_lookup_after_correction": "new",
+  "other_workspace_after_correction": "neither",
+  "local_origin_after_correction": "neither"
+}

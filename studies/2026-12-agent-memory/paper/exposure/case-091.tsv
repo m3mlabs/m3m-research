@@ -1,0 +1,7 @@
+91	revise	request	E1 G63 G64 G270 G271 R1 R3 L111 L114 L115	The old reporter returned an empty string for zero changes. Reusing that check with the newer formatter creates false failures so lint now uses a count.
+92	pointer	-	E1 G42 G109 R1 L8 L12	Both use the authorizer validator but extracting an explicit name is independent of the type fallback.
+93	preserve	code	E1 G51 G131 G132 B536 B1137 B1138 R1 L99	Schema options still need to pass the selected schema type to metadata extraction. Ignoring it could leak readOnly into other drafts.
+94	unrelated	-	E1 G12 G14 R1 L55 L369	Neither null composition nor flattening grouped relationship fields determines how to parse a date call in a sort.
+95	pointer	-	E1 G8 G467 R1 L8 L101 L199	Command string tokens and the moved error list connect the patches. The balance rule does not choose where to lower the macro.
+96	pointer	-	E1 G9 G88 R1 L6 L12 L37	Identifying an optional union helps find the conversion path but does not specify how to treat a source value of None.
+97	pointer	-	E1 G52 G71 R1 L17 L36 L39	Both change argument suggestions. Ranking candidate strings does not settle whether unexamined arguments require valid UTF-8.

@@ -1,0 +1,7 @@
+154	preserve	code	E1 G74 G120 G344 B367 B730 R1 L9 L517	The database exposes a shared definition vector to validation. A directive list local to the top-level context would leave database checks without that input.
+155	pointer	-	E1 G8 G100 R1 L9 L72	Both involve datetime round trips. Dividing by representable time units does not determine how to compare calendar names while preserving their spelling.
+156	preserve	code	E1 G28 G29 G231 B69 B70 R1 L9 L10 L19	A public accessor delegates to the database. Adding only internal directive validation would omit the compiler access path tested for the new kind.
+157	revise	code	E1 G90 G100 B172 R1 L47 L49 L50 L79	The old end-of-input check can classify a complete invalid expression as unfinished. Testing the computed tag avoids a spurious continuation.
+158	preserve	code	E1 G299 G439 B13 R1 L8 L9	The existing parameter-value path already undoes escaped apostrophes after JavaScript escaping. Copying that step to the body prevents invalid JSON.
+159	preserve	code	E1 G77 G104 B750 R1 L291 L295 L298	Even when reorganizing options for enum validation, parent references must use the selected schema dialect or inherited schemas can point into the wrong namespace.
+160	preserve	code	E1 G111 B612 B618 R1 L8 L9 L40	Emptying the initial schema still allows field metadata to be applied. Returning early with an empty dictionary could silently drop read-only flags.

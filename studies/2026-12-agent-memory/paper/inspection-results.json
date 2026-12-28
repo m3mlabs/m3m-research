@@ -1,0 +1,777 @@
+{
+  "automatic": {
+    "decisions": 86,
+    "jobs": 140,
+    "labels": {
+      "pointer": 54,
+      "preserve": 53,
+      "revise": 33,
+      "unrelated": 18
+    },
+    "n": 158,
+    "support": {
+      "code": 59,
+      "discussion": 4,
+      "request": 23
+    },
+    "with_any": 80
+  },
+  "automatic_budget": {
+    "jobs": 140,
+    "methods": {
+      "bm25": {
+        "decisions": 78.0,
+        "gained": 12.0,
+        "inspected": 152.0,
+        "jobs": 71.0,
+        "lost": 21.0,
+        "plain": 24.0,
+        "plain_jobs": 24.0,
+        "revisions": 23.0,
+        "slots": 158.0,
+        "uncertain": 0.0
+      },
+      "code": {
+        "decisions": 75.0,
+        "gained": 9.0,
+        "inspected": 152.0,
+        "jobs": 69.0,
+        "lost": 20.0,
+        "plain": 25.0,
+        "plain_jobs": 25.0,
+        "revisions": 25.0,
+        "slots": 158.0,
+        "uncertain": 0.0
+      },
+      "combined": {
+        "decisions": 74.0,
+        "gained": 9.0,
+        "inspected": 152.0,
+        "jobs": 68.0,
+        "lost": 21.0,
+        "plain": 27.0,
+        "plain_jobs": 27.0,
+        "revisions": 25.0,
+        "slots": 158.0,
+        "uncertain": 0.0
+      },
+      "observed": {
+        "decisions": 86.0,
+        "gained": 0.0,
+        "inspected": 158.0,
+        "jobs": 80.0,
+        "lost": 0.0,
+        "plain": 27.0,
+        "plain_jobs": 27.0,
+        "revisions": 33.0,
+        "slots": 158.0,
+        "uncertain": 0.0
+      },
+      "path_depth": {
+        "decisions": 73.0,
+        "gained": 9.0,
+        "inspected": 152.0,
+        "jobs": 68.0,
+        "lost": 21.0,
+        "plain": 19.0,
+        "plain_jobs": 19.0,
+        "revisions": 21.0,
+        "slots": 158.0,
+        "uncertain": 0.0
+      },
+      "uniform": {
+        "decisions": 65.47254260187697,
+        "gained": 10.025396825396825,
+        "inspected": 152.0,
+        "jobs": 61.36378191811628,
+        "lost": 28.66161490728054,
+        "plain": 18.52857142857143,
+        "plain_jobs": 18.52857142857143,
+        "revisions": 16.99108669108669,
+        "slots": 158.0,
+        "uncertain": 0.0
+      }
+    },
+    "omitted": {
+      "apollographql/apollo-rs": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "apple/swift-argument-parser": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "argoproj/argo": {
+        "decisions": -13.0,
+        "jobs": -13.0,
+        "plain": -1.0,
+        "plain_jobs": -1.0
+      },
+      "clap-rs/clap": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "cli/cli": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "devexpress/devextreme-react": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "dprint/dprint-plugin-typescript": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 1.0,
+        "plain_jobs": 1.0
+      },
+      "elastic/curator": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "google/yamlfmt": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": -1.0,
+        "plain_jobs": -1.0
+      },
+      "horike37/serverless-step-functions": {
+        "decisions": -14.0,
+        "jobs": -13.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "hypothesisworks/hypothesis": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "i18next/i18next-parser": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "intel/rohd": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 1.0,
+        "plain_jobs": 1.0
+      },
+      "jimhester/lintr": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "joshuakgoldberg/template-typescript-node-package": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "julialang/juliasyntax.jl": {
+        "decisions": -9.0,
+        "jobs": -9.0,
+        "plain": 1.0,
+        "plain_jobs": 1.0
+      },
+      "neurodatawithoutborders/pynwb": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "paustint/soql-parser-js": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "phpactor/phpactor": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "projectevergreen/wcc": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "pyccel/pyccel": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "pydata/xarray": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "raphlinus/pulldown-cmark": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "decisions": -10.0,
+        "jobs": -11.0,
+        "plain": -2.0,
+        "plain_jobs": -2.0
+      },
+      "scalameta/scalameta": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "semantic-release/semantic-release": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "serverless/serverless": {
+        "decisions": -11.0,
+        "jobs": -11.0,
+        "plain": 1.0,
+        "plain_jobs": 1.0
+      },
+      "systemd/mkosi": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      },
+      "theacodes/nox": {
+        "decisions": -12.0,
+        "jobs": -12.0,
+        "plain": 0.0,
+        "plain_jobs": 0.0
+      }
+    }
+  },
+  "by_study": {
+    "content-review": {
+      "decisions": 10,
+      "jobs": 22,
+      "labels": {
+        "pointer": 5,
+        "preserve": 8,
+        "revise": 2,
+        "unrelated": 7
+      },
+      "n": 22,
+      "support": {
+        "code": 6,
+        "discussion": 1,
+        "request": 3
+      },
+      "with_any": 10
+    },
+    "exposure-review": {
+      "decisions": 131,
+      "jobs": 160,
+      "labels": {
+        "pointer": 60,
+        "preserve": 82,
+        "revise": 49,
+        "unrelated": 21
+      },
+      "n": 212,
+      "support": {
+        "code": 90,
+        "discussion": 5,
+        "request": 36
+      },
+      "with_any": 105
+    },
+    "inspection": {
+      "decisions": 173,
+      "jobs": 370,
+      "labels": {
+        "pointer": 255,
+        "preserve": 162,
+        "revise": 11,
+        "unrelated": 706
+      },
+      "n": 1134,
+      "support": {
+        "code": 149,
+        "discussion": 4,
+        "request": 20
+      },
+      "with_any": 131
+    },
+    "path-review": {
+      "decisions": 101,
+      "jobs": 272,
+      "labels": {
+        "pointer": 340,
+        "preserve": 99,
+        "revise": 2,
+        "uncertain": 1,
+        "unrelated": 571
+      },
+      "n": 1013,
+      "support": {
+        "code": 91,
+        "discussion": 2,
+        "request": 8
+      },
+      "with_any": 76
+    }
+  },
+  "calendar": {
+    "decisions": 411,
+    "jobs": 496,
+    "labels": {
+      "pointer": 639,
+      "preserve": 347,
+      "revise": 64,
+      "uncertain": 1,
+      "unrelated": 873
+    },
+    "n": 1924,
+    "support": {
+      "code": 334,
+      "discussion": 12,
+      "request": 65
+    },
+    "with_any": 245
+  },
+  "field": {
+    "decisions": 62,
+    "jobs": 54,
+    "labels": {
+      "pointer": 84,
+      "preserve": 61,
+      "revise": 1,
+      "unrelated": 468
+    },
+    "n": 614,
+    "support": {
+      "code": 55,
+      "discussion": 1,
+      "request": 6
+    },
+    "with_any": 24
+  },
+  "file_index": {
+    "decisions": 408,
+    "jobs": 491,
+    "labels": {
+      "pointer": 632,
+      "preserve": 346,
+      "revise": 62,
+      "uncertain": 1,
+      "unrelated": 872
+    },
+    "n": 1913,
+    "support": {
+      "code": 332,
+      "discussion": 12,
+      "request": 64
+    },
+    "with_any": 243
+  },
+  "regional": {
+    "decisions": 247,
+    "jobs": 359,
+    "labels": {
+      "pointer": 318,
+      "preserve": 195,
+      "revise": 52,
+      "unrelated": 357
+    },
+    "n": 922,
+    "support": {
+      "code": 196,
+      "discussion": 7,
+      "request": 44
+    },
+    "with_any": 167
+  },
+  "regional_budget": {
+    "jobs": 359,
+    "methods": {
+      "bm25": {
+        "decisions": 253.0,
+        "gained": 16.0,
+        "inspected": 915.0,
+        "jobs": 166.0,
+        "lost": 17.0,
+        "plain": 53.0,
+        "plain_jobs": 50.0,
+        "revisions": 46.0,
+        "slots": 922.0,
+        "uncertain": 0.0
+      },
+      "code": {
+        "decisions": 232.0,
+        "gained": 14.0,
+        "inspected": 915.0,
+        "jobs": 160.0,
+        "lost": 21.0,
+        "plain": 49.0,
+        "plain_jobs": 46.0,
+        "revisions": 46.0,
+        "slots": 922.0,
+        "uncertain": 0.0
+      },
+      "combined": {
+        "decisions": 252.0,
+        "gained": 15.0,
+        "inspected": 915.0,
+        "jobs": 168.0,
+        "lost": 14.0,
+        "plain": 54.0,
+        "plain_jobs": 51.0,
+        "revisions": 48.0,
+        "slots": 922.0,
+        "uncertain": 0.0
+      },
+      "hybrid": {
+        "decisions": 259.0,
+        "gained": 13.0,
+        "inspected": 922.0,
+        "jobs": 171.0,
+        "lost": 9.0,
+        "plain": 55.0,
+        "plain_jobs": 52.0,
+        "revisions": 52.0,
+        "slots": 922.0,
+        "uncertain": 0.0
+      },
+      "observed": {
+        "decisions": 247.0,
+        "gained": 0.0,
+        "inspected": 922.0,
+        "jobs": 167.0,
+        "lost": 0.0,
+        "plain": 51.0,
+        "plain_jobs": 49.0,
+        "revisions": 52.0,
+        "slots": 922.0,
+        "uncertain": 0.0
+      },
+      "path_depth": {
+        "decisions": 233.0,
+        "gained": 14.0,
+        "inspected": 915.0,
+        "jobs": 151.0,
+        "lost": 30.0,
+        "plain": 41.0,
+        "plain_jobs": 40.0,
+        "revisions": 38.0,
+        "slots": 922.0,
+        "uncertain": 0.0
+      },
+      "uniform": {
+        "decisions": 224.73545648537907,
+        "gained": 12.452192982456143,
+        "inspected": 915.0,
+        "jobs": 151.51523954463448,
+        "lost": 27.93695343782165,
+        "plain": 44.58376851906264,
+        "plain_jobs": 41.97086125089221,
+        "revisions": 40.005455655455656,
+        "slots": 922.0,
+        "uncertain": 0.0
+      }
+    },
+    "omitted": {
+      "apiflask/apiflask": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "apollographql/apollo-rs": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "apple/swift-argument-parser": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "argoproj/argo": {
+        "decisions": 4.0,
+        "jobs": 0.0,
+        "plain": 2.0,
+        "plain_jobs": 1.0
+      },
+      "clap-rs/clap": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "cli/cli": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "dart-lang/pub-dev": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "devexpress/devextreme-react": {
+        "decisions": 6.0,
+        "jobs": 2.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "dprint/dprint-plugin-typescript": {
+        "decisions": 3.0,
+        "jobs": -1.0,
+        "plain": 3.0,
+        "plain_jobs": 1.0
+      },
+      "elastic/curator": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "getmoto/moto": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "google/yamlfmt": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "gradleup/shadow": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "horike37/serverless-step-functions": {
+        "decisions": 4.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "hypothesisworks/hypothesis": {
+        "decisions": 3.0,
+        "jobs": -1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "i18next/i18next-parser": {
+        "decisions": 6.0,
+        "jobs": 2.0,
+        "plain": 2.0,
+        "plain_jobs": 1.0
+      },
+      "intel/rohd": {
+        "decisions": 7.0,
+        "jobs": 1.0,
+        "plain": 4.0,
+        "plain_jobs": 3.0
+      },
+      "jhillyerd/enmime": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "jhump/protoreflect": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "jimhester/lintr": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "joshuakgoldberg/template-typescript-node-package": {
+        "decisions": 6.0,
+        "jobs": 2.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "julialang/juliasyntax.jl": {
+        "decisions": 10.0,
+        "jobs": 2.0,
+        "plain": 5.0,
+        "plain_jobs": 4.0
+      },
+      "neurodatawithoutborders/pynwb": {
+        "decisions": 6.0,
+        "jobs": 2.0,
+        "plain": 4.0,
+        "plain_jobs": 3.0
+      },
+      "paustint/soql-parser-js": {
+        "decisions": 6.0,
+        "jobs": 2.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "phpactor/phpactor": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "projectevergreen/wcc": {
+        "decisions": 4.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "pyccel/pyccel": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "pydata/xarray": {
+        "decisions": 2.0,
+        "jobs": -2.0,
+        "plain": 1.0,
+        "plain_jobs": 0.0
+      },
+      "raphlinus/pulldown-cmark": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "decisions": -2.0,
+        "jobs": 0.0,
+        "plain": -1.0,
+        "plain_jobs": -1.0
+      },
+      "sanctuary-js/sanctuary": {
+        "decisions": 6.0,
+        "jobs": 2.0,
+        "plain": 4.0,
+        "plain_jobs": 3.0
+      },
+      "scalameta/scalameta": {
+        "decisions": 4.0,
+        "jobs": 0.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "semantic-release/semantic-release": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "serverless/serverless": {
+        "decisions": 6.0,
+        "jobs": 4.0,
+        "plain": 3.0,
+        "plain_jobs": 3.0
+      },
+      "sphinx-doc/sphinx": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "systemd/mkosi": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "theacodes/nox": {
+        "decisions": 4.0,
+        "jobs": 0.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      },
+      "vyperlang/vyper": {
+        "decisions": 5.0,
+        "jobs": 1.0,
+        "plain": 3.0,
+        "plain_jobs": 2.0
+      }
+    }
+  },
+  "repeats": {
+    "action": {
+      "match": 81,
+      "n": 96,
+      "table": {
+        "no": {
+          "no": 60,
+          "yes": 4
+        },
+        "yes": {
+          "no": 11,
+          "yes": 21
+        }
+      }
+    },
+    "all": {
+      "match": 69,
+      "n": 96,
+      "table": {
+        "pointer": {
+          "pointer": 21,
+          "preserve": 3,
+          "unrelated": 8
+        },
+        "preserve": {
+          "pointer": 11,
+          "preserve": 21
+        },
+        "unrelated": {
+          "pointer": 4,
+          "preserve": 1,
+          "unrelated": 27
+        }
+      }
+    },
+    "revision": {
+      "match": 96,
+      "n": 96,
+      "table": {
+        "no": {
+          "no": 96
+        }
+      }
+    }
+  }
+}

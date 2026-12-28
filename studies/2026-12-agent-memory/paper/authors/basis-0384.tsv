@@ -1,0 +1,6 @@
+384	supported	direct	-	S6.16 S2.7 S8.7 T30 T33 T39	Both generation paths consult the same comment predicate and fixtures distinguish a harmless inline block from comments requiring new lines.
+385	supported	direct	-	S2.7 S2.14 S3.5 D6 D17 D22 T20	The two queries exclude subsetting names while retaining the assignment target, including the quoted case identified during review.
+386	supported	direct	-	S2.3 S2.4 D16 I33 T24 T26	The no change update records use of a later flag and the report documents the error when the parser failed to consume it.
+387	exceeds	direct	-	S1.4 I6 I10 T13 T21	The guard and fixture distinguish the actual name from the value but do not demonstrate the asserted cause of the corrupted record.
+388	supported	direct	-	S6.4 S6.5 S2.6 S4.3 T8 T14	External identifiers suppress local resource creation so the permission dependencies conditionally keep the reference while preserving the Lambda dependency.
+389	supported	direct	-	S2.5 S2.6 S1.6 S3.3 D11 D13 D21 T12	The exposed runtime name collides with a property and both renderers now share explicit qualified forms including the older Struct exception.

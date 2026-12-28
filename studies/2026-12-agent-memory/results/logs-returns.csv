@@ -1,0 +1,37 @@
+case,grade,event,reason,parent,selections,request,evidence
+1,miss,p325,The scheduled reference refresh follows the documented review expectation. I found no new decision about tolerating or preventing a stale copy.,,,,
+2,none,,This edit restores a version label. No distinct constraint selected.,,,,
+3,miss,p142,Dropping a lint suppression leaves the separate comparisons for platform typing intact.,,,,
+4,miss,p76,Vendored styling and later lint updates do not revisit the semantic exceptions in the selected point.,,,,
+5,analogy,p435,"The later warning extends the unsupported-async problem to fixtures requested by synchronous tests. Plug-in precedence matters again, though the subject and severity change.",The test implementation gives plugins the first chance to handle the coroutine.,src/_pytest/python.py:136-158,Issue 10839 already describes plugin handling and the missing warning.,https://github.com/pytest-dev/pytest/issues/10839
+6,miss,p598,Reordering PyPy handling does not defer fixture method binding or change unwrap.,,,,
+7,none,,A local naming improvement without a distinct constraint.,,,,
+8,miss,p277,The type syntax update does not revisit the empty-line crash or add a reproduction.,,,,
+9,miss,p498,The fixture for the hook example uses the correct keyword. I found no return to adding a deselection reason or its compatibility cost.,,,,
+10,miss,p216,A separate filesystem permission issue leaves import-parent selection under --pyargs untouched.,,,,
+11,miss,p277,Fixture typing syntax changes leave scope defaults and positional compatibility intact.,,,,
+12,direct,p181,The very next patch isolates the outer test's simulated environment with monkeypatch. The nested call was protected but the test itself leaked to its own caller.,"The test sets the variable directly, runs in-process pytest and checks for restoration. The missing restoration around that test is visible.",testing/test_runner.py:1099-1113,No separate earlier request found. The later commit refers to the original PR.,
+13,analogy,p194,Handling multiple unittest cleanup failures is a related choice in another teardown mechanism.,Fixture cleanup already aggregates exceptions. The unittest path calls the cleanup method without reporting all its failures.,src/_pytest/fixtures.py:1021-1036 src/_pytest/unittest.py:108-126,"Issue 11728 documents lost cleanup failures, including a reproducer. It does not by itself specify the full aggregation policy.",https://github.com/pytest-dev/pytest/issues/11728
+14,miss,p175,Changing short-summary truncation under global verbosity does not set the execution verbosity of a test case. A looser screen might include it.,,,,
+15,miss,p325,The release collects the earlier traceback option. I found no fresh choice about decoupling summaries.,,,,
+16,miss,p218,A changelog link to the issue leaves abstract collection and concrete descendants unchanged.,,,,
+17,miss,p315,Reorganizing generated documentation does not reintroduce duplicate parameter types.,,,,
+18,miss,p403,The rewrite preserves source positions. The AST child list annotations are unaffected.,,,,
+19,miss,p226,A migration touches cache code without changing the special read-only mount error case.,,,,
+20,check,p257,The highlighting refactor moves code that indexes the final character. Empty input is an important existing regression check. I found no new decision on the original cause.,The guard and a direct regression test survive at the later parent.,src/_pytest/_io/terminalwriter.py:197-204 src/_pytest/_io/terminalwriter.py:229-232 testing/io/test_terminalwriter.py:312-321,I found no independent request to handle empty input again. The later PR describes a refactor.,https://github.com/pytest-dev/pytest/pull/12443
+21,direct,p369,A new spelling hook must account for a catalog that is regenerated with upstream descriptions. A reviewer raises this point again during the work.,The file header states regeneration. The script reads PyPI summaries. Neither requires a reader to open the earlier review.,doc/en/reference/plugin_list.rst:2-2 scripts/update-plugin-list.py:33-35 scripts/update-plugin-list.py:179-182,The specific warning occurs during review. The PR description was edited afterwards and cannot establish what was in the initial request.,https://github.com/pytest-dev/pytest/pull/12769#pullrequestreview-2277147643
+22,miss,p453,Warning on empty usefixtures differs from locating the user's unsupported pytest.param invocation.,,,,
+23,miss,p294,"A terminology correction, followed by unrelated lint work, does not change which error an invalid selection expression produces.",,,,
+24,miss,p325,The release assembles notes on folding. I found no reconsideration of skip or expected-failure volume.,,,,
+25,none,,A summary of a return-type change without an additional selected constraint.,,,,
+26,miss,a135,A shifted deprecation date is unrelated to the older decorator's naming workaround.,,,,
+27,miss,a141,The release collects the prior removal and replacement. No new validator migration choice found.,,,,
+28,miss,a223,An internal comparison change leaves the accepted arguments of define and field alone.,,,,
+29,direct,a176,"After moving users to the newer documentation, inherited wording describes an unsupported cmp parameter. The correction requires separating the two signatures. An earlier orphaned footnote removal did not require that choice.",Both signatures and their contradictory parameter descriptions are visible.,src/attr/_next_gen.py:23-46 src/attr/_next_gen.py:154-157 src/attr/_next_gen.py:417-433 src/attr/_next_gen.py:507-511,The PR body itself identifies both signatures. This is evidence at proposal time. The original task supplied to the contributor is unknown.,https://github.com/python-attrs/attrs/pull/1355
+30,direct,a188,A stale warning still forbids the direct equality implementation now below it. Someone independently calls attention to the discrepancy. The new change removes the warning.,The neighboring implementation contradicts the comment. The changelog names the NaN consequence.,src/attr/_make.py:1535-1552 CHANGELOG.md:45-49,A comment the previous day explicitly points to the two obsolete lines.,https://github.com/python-attrs/attrs/pull/1310#issuecomment-2480152650
+31,miss,a208,Collecting the public typing name at release does not revisit its external need.,,,,
+32,miss,a149,Editing changelog wording retains the soft deprecation and compatibility policy.,,,,
+33,miss,a199,Deciding between a callable and a Converter pipeline does not test a false-valued converter against None.,,,,
+34,miss,a145,A change addressing a later interpreter leaves the docstring indentation boundary untouched.,,,,
+35,miss,a208,The release records pipeline behavior without a fresh decision on direct calls or 3.10 introspection.,,,,
+36,direct,a150,The author flagged the last-stage case without a symptom. The follow-up treats a wrapped last stage in return annotation inference. Close timing allows a single historical work session.,The code extracts from the last stage and the test explicitly checks first and last annotations. The unresolved nature of the last-wrapper case was clearer in the earlier discussion.,src/attr/_make.py:2946-2956 tests/test_annotations.py:266-274,The new PR mentions adapter mode and its title names pipes and return types. An earlier independent request is unknown. No title edit history is assumed.,https://github.com/python-attrs/attrs/pull/1331

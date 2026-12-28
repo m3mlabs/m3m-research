@@ -1,0 +1,2 @@
+7	supported	direct	-	S1.3 S3.11 S7.19 D13	The default is explicit and the restricted path raises the stated exception.
+8	wrong	direct	-	S8.3 S8.15 S8.18 S8.24 S6.4	This file imports the shared package. It defines the creator, contradicting the claimed definition site for the shared type. The specific status code also falls outside the excerpt.

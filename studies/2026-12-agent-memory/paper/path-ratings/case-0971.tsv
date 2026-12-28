@@ -1,0 +1,16 @@
+971	unrelated	-	G62 R1 L86	A newline before an exception handler imposes no condition on erased constructor syntax.
+972	unrelated	-	G17 R1 L29	A wildcard equality operation does not specify how zero is printed in another radix.
+973	unrelated	-	G40 R1 L56	Indexing with a scalar variable does not determine which stored components enter the distributed token.
+974	preserve	code	G66 R1 B685 L86	The sampling API accepts the enum class directly. Calling the class to obtain elements first would reproduce the missing argument error.
+975	pointer	-	G20 R1 L57	Stateful execution is common, but the order of printing values does not govern the point at which a run reaches its byte limit.
+976	unrelated	-	G18 R1 L49	The multiline conditional body policy cannot decide which parentheses around a name are safe to remove.
+977	pointer	-	G8 R1 L115	Both contain polymorphic syntax, but a type in a case pattern and a term after a blank line need different recognition rules.
+978	unrelated	-	G8 R1 L30	Removing missing resampling positions does not depend on the API for dropping a set of variable names.
+979	pointer	-	G19 R1 L21	Both consider application to another term, but preserving an infix operand position does not decide whether to recurse through a single-term block.
+980	unrelated	-	G42 R1 L40	Choosing names for an ARN-based authorizer is independent of accepting single header strings.
+981	unrelated	-	G29 R1 L45	An illegal constructor declaration is unrelated to the range including parentheses on a postfix operand.
+982	pointer	-	G258 R1 L9	Grouped reductions can produce datasets but the shape of quantiles does not resolve the incompatible keyword in index replacement.
+983	pointer	-	G145 R1 L55	Stateful rule selection is shared. Enforcing each predicate does not determine when a large example must stop drawing bytes.
+984	preserve	code	G126 G128 R1 B388 L15	A typed tuple must round-trip through JSON arrays. Constructing directly from the decoded mapping would leave a list in that field.
+985	pointer	-	G20 R1 L9	An inherited field could also be optional but the inheritance policy does not identify a failed conversion as an unknown enum.
+986	preserve	code	G9 G25 R1 B991 L10	Pass the request's credentials into the dynamically selected service. Reusing shared credentials with a region override could change later requests.

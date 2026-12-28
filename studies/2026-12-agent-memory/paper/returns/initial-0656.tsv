@@ -1,0 +1,16 @@
+656	X00	The compatibility change belongs to async-timeout.
+657	F01	The generated field support broke a migration with Boolean output.
+658	F01	The driver change led to crashes on parameters containing a percent sign.
+659	B11	Tracking the latest image broke compatibility with older system libraries.
+660	P10	Corner styling is related but the earlier change is one of several leads.
+661	K11	Correct empty aggregation made a null check unreachable.
+662	X00	The link concerns badges in librt.
+663	X00	The number refers to an option in proxy.py.
+664	F11	Explicit ordering by alias led to ambiguities on collisions.
+665	K00	Documentation follows the earlier change to key generation.
+666	X00	The release cites a tomli version update.
+667	B00	The automated update configuration is rolled back.
+668	A00	A contributor acknowledgment links the earlier request.
+669	X00	The merge entry belongs to identify.
+670	X00	The reference names version lookup in the sigstore action.
+671	X10	The imported change is for gateways and the local record concerns queues.

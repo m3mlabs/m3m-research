@@ -1,0 +1,9 @@
+1	preserve	code	G63 B316 B717 L157 L162 R1	Preserve exclusion of inherited fields from the local schema as the field representation changes for properties. Emitting them again would duplicate definitions already referenced in allOf.
+2	pointer	-	G138 L362 L259 R1	The label importer shares the moved JSON reader. Its label matching logic gives no rule for retaining dependency fields.
+3	revise	code	G439 B292 L8 L9 R1	Escaping the full JSON body for JavaScript leaves an invalid apostrophe escape. The mapping must undo that escape while keeping the others.
+4	revise	request	G19 G20 R3 R7 L35 L38	The raw serialized node used for a missing translation key carries escaped characters that the runtime will never match. Unescape the fallback before using it.
+5	revise	discussion	G162 G166 R153 R155 R156 L8 L16 L18	Converting durations with the datetime epoch subtraction mixes incompatible types. Keep the timestamp procedure and cast durations separately.
+6	preserve	code	G26 G31 B5918 B5924 L156 L382 L389 L393 R1	When expanding group conflicts, exclude conflicting arguments from the usage example even when pulling in requirements. Listing them again would recommend a conflicting invocation.
+7	preserve	code	G37 G149 B22278 L212 L131 L245 R1	Keep the location expression option while generalizing ORDER BY to date functions. Replacing the specialized branch outright would reject distance sorts.
+8	unrelated	-	G32 G290 L79 L23 R1	A debugger comment now points at a different test. The null and grouping guards do not govern date functions on the left side of WHERE.
+9	preserve	code	G130 B127 B234 L30 L31 L27 R1	Apply emoji decoding without losing configured CRLF conversion. Returning decoded content immediately would bypass the line ending guarantee.

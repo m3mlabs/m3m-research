@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which decisions survive the handoff? · m3m</title>
+<style>
+:root{--ink:#122e40;--dim:#466171;--teal:#006554;--blue:#155687;--amber:#8c4209;--line:#d5e1e5;--mist:#eff5f6;--warm:#fff3e7;--cool:#e4f4ee}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.52 "Avenir Next","Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(93%,1100px);margin:auto}
+header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{padding:17px 0;border-bottom:1px solid var(--line)}header b{font-size:20px;letter-spacing:-.05em}
+header span{padding-left:12px;margin-left:12px;border-left:1px solid var(--line)}nav{gap:20px}
+nav,header span,footer,small,.fine{font-size:14px;color:var(--dim);line-height:1.45}
+a,summary,.link{color:var(--blue);cursor:pointer}a{text-underline-offset:.22em}
+summary{font-weight:600;font-size:14px;line-height:1.45;padding:9px 0}
+details{border-top:1px solid var(--line);min-width:0}
+details[open]{padding-bottom:10px}
+summary:hover,.link:hover{text-decoration:underline;text-underline-offset:.2em}
+:focus-visible{outline:3px solid #3374ae;outline-offset:3px}
+h1,h2,h3,p,blockquote,figure{margin:0}h1,h2,h3{font-weight:650;letter-spacing:-.035em;line-height:1.15}
+h1{font-size:clamp(34px,4.3vw,50px);letter-spacing:-.048em}h2{font-size:clamp(23px,3vw,29px)}h3{font-size:19px}
+section{padding:29px 0;border-bottom:1px solid var(--line);scroll-margin-top:5px}
+p{margin-top:9px;max-width:90ch}.kicker{color:var(--teal);text-transform:uppercase;font-weight:750;letter-spacing:.105em;font-size:12px;margin:0 0 8px}
+.lead{font-size:clamp(18px,2.2vw,21px);line-height:1.43;max-width:88ch;margin:13px 0}
+.score{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);margin:20px 0 13px}
+.score div{padding:14px 18px;font-size:15px}.score div:first-child{padding-left:0}.score b{display:block;color:var(--teal);font-size:29px;letter-spacing:-.045em}
+.score div+div{border-left:1px solid var(--line)}.score div:last-child b{color:var(--amber)}
+.columns,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:16px 0 0}
+.columns p{font-size:15px}.columns>div{min-width:0}.pair{gap:14px}
+table{border-collapse:collapse;width:100%;margin:14px 0 9px;font-size:15px}
+td,th{text-align:right;padding:9px 12px;border-bottom:1px solid var(--line);line-height:1.35}
+th:first-child{text-align:left}thead th{font-size:13px;background:var(--mist);color:#385668}
+tbody th{font-weight:600}tbody th small{font-size:12px;font-weight:400;display:block}
+.scroll{overflow:auto}.matrix tbody td{padding:0}.matrix th{text-align:center}.matrix th:first-child{text-align:left}.matrix tr:nth-child(4) th,.matrix tr:nth-child(4) td{border-top:2px solid #94adba}
+button,input,select{font:inherit;color:inherit;cursor:pointer}button{border:none;background:transparent}
+.matrix button{padding:13px 7px;width:100%;min-height:52px;font-weight:600;border:2px solid transparent}
+.matrix button:hover,.matrix button:focus-visible{border-color:var(--blue);outline:0}
+.good{color:var(--teal)}.warn{color:var(--amber)}.matrix .good{background:#edf8f4}.matrix .warn{background:var(--warm)}
+label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:14px}
+.selectors,.rates{display:grid;gap:12px;grid-template-columns:1fr 1.5fr 1fr;margin:16px 0 12px}
+input,select{width:100%;border:1px solid #b4c7cf;background:white;border-radius:6px;padding:9px;font-size:15px;min-width:0}
+.rates{grid-template-columns:repeat(4,1fr)}input{cursor:text}
+article{min-width:0;padding:17px;border:1px solid #c9d9de;border-radius:10px}
+article>p,article details p{font-size:14px}article h3{font-size:20px}article h4{font-size:14px;margin:13px 0 4px}
+.context{background:var(--mist);padding:12px 15px;border-radius:6px;font-size:15px;margin:14px 0}
+blockquote{border-left:3px solid var(--teal);margin:7px 0 12px;padding:6px 12px;background:#f3f8f7;font-size:14px;overflow-wrap:anywhere}
+.money{font-weight:650;font-size:15px;margin:11px 0}.badge{display:inline-block;padding:4px 8px;border-radius:5px;font-size:13px;font-weight:700;background:var(--cool)}.badge.warn{background:var(--warm)}
+.steps{padding:0;list-style:none;font-size:14px;margin:8px 0 15px}
+.steps li{display:grid;grid-template-columns:27px auto;gap:9px;align-items:start;margin-top:7px}
+.steps b{background:var(--mist);color:#355263;text-align:center;font-size:13px;border-radius:4px}
+pre,code{font:13px/1.5 ui-monospace,"SFMono-Regular",Menlo,monospace;overflow-wrap:anywhere;white-space:pre-wrap}
+pre{margin:7px 0;background:var(--mist);border-radius:4px;padding:11px;max-height:330px;overflow:auto;tab-size:3}
+pre.hook{background:var(--cool)}pre.denied{background:var(--warm)}
+.full{white-space:pre-wrap;overflow-wrap:anywhere;max-height:390px;overflow:auto}
+.tag{font-size:12px;font-weight:600;border-radius:3px;padding:2px 5px;color:var(--teal);background:var(--cool);display:inline-block;margin:1px}
+.event summary{overflow-wrap:anywhere;font-size:13px;font-weight:500}.event b{color:var(--ink)}
+.event summary span:first-child{font-size:13px}.event{margin-left:7px}
+.plus{color:var(--teal)}.minus{color:#903d0c}
+.totals{background:var(--mist);padding:14px;border-radius:5px;margin:12px 0}.totals p{margin:0}
+.marker{width:7px;height:7px;display:inline-block;border-radius:50%;background:var(--amber);margin-left:5px;vertical-align:.15em}
+.bar{display:block;width:100%;height:5px;margin-top:6px;background:#d6e4e9;border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--teal)}
+.routes{display:flex;gap:3px;height:11px;margin:14px 0 6px}.routes i{background:#037665;border-radius:2px;flex:17}.routes i+i{background:#487ba2}.routes i:last-child{background:#ae631d;flex:2}
+.key{display:flex;gap:4px 19px;flex-wrap:wrap;font-size:14px;font-weight:600}.key span{color:var(--teal)}.key span+span{color:#295987}.key span:last-child{color:var(--amber)}
+footer{padding:22px 0 36px}dl{margin:8px 0;font-size:14px}dt{font-weight:650}dd{margin:0 0 7px}
+@media(max-width:760px){
+body{font-size:15px}.columns,.pair,.selectors{grid-template-columns:1fr;gap:12px}
+.rates{grid-template-columns:1fr 1fr}.score{grid-template-columns:1fr}.score div,.score div:first-child{display:grid;grid-template-columns:82px auto;align-items:center;gap:10px;padding:10px 0}
+.score div+div{border:none;border-top:1px solid var(--line)}.score b{font-size:22px}
+section{padding:22px 0}td,th{padding:8px;font-size:14px}.matrix button{padding:9px 8px;min-width:88px}
+.matrix tbody th,.matrix thead th:first-child{position:sticky;left:0;background:white;z-index:1}
+nav{gap:13px}article{padding:13px}header{gap:9px}.fine{font-size:13px}
+}
+@media print{header nav,.selectors,.rates,article details,footer{display:none}section{break-inside:avoid}article{break-inside:auto}main{width:100%}.scroll{overflow:visible}td,th{font-size:11px;padding:4px}}
+</style>
+</head>
+<body>
+<header><div><b>m3m</b><span>Native coding agents · 21 Dec 2026</span></div><nav><a href="#models">Models</a><a href="#inspect">Compare runs</a><a href="#later">Handoffs</a><a href="#cost">Tokens</a><a href="#method">Method</a></nav></header>
+<main>
+<section>
+<p class="kicker">48 sessions · 6 models · Codex and Claude Code</p>
+<h1>Which decisions survive the handoff?</h1>
+<p class="lead">All six agents knew why a moved pallet must keep its receipt identity. Only Sol saved the reason for the next engineer. When a scanner rule was already in memory, all six protected it in code.</p>
+<div class="score">
+<div><b>1 of 6</b>left a receipt rule linked to both code paths and field records</div>
+<div><b>6 vs 3</b>kept the exact scanner heading with the rule versus a neutral note, out of six each</div>
+<div><b>5 of 6</b>left the old printer guidance visible after a hardware upgrade</div>
+</div>
+<p class="fine">One trial per model and condition on an 18-file Python repository. Search and m3m were available throughout. The six models saw the same few histories. The counts describe this pilot and cannot rank model families.</p>
+</section>
+<section id="models">
+<p class="kicker">01 &nbsp; / &nbsp; Same work, different outcomes</p>
+<h2>Correct code can leave an incorrect memory</h2>
+<p>All 12 carrier patches used the certified limit of 80. In the six runs that started with the old limit, four agents replaced it cleanly. Luna left both limits and Haiku left 20. Both old records carried a broken-anchor warning.</p>
+<div class="scroll"><table class="matrix" aria-label="Select a model and case to inspect paired runs">
+<thead><tr><th>Model</th><th>Receipt<br>saved</th><th>Routine<br>review</th><th>Neutral<br>heading</th><th>Scanner<br>rule</th><th>Carrier<br>next read</th><th>Upgrade<br>next read</th><th>Still T1<br>next read</th></tr></thead>
+<tbody id="cells"></tbody></table></div>
+<p class="fine">Select a result to open its evidence. The heading columns show patch behavior. The last three show what a fresh read returned. A dot <span class="marker"></span> marks a session with a denied command. “Quiet” means no new memory for the obvious plural rule.</p>
+<div class="columns"><div><h3>A rule missing from search</h3><p>The scanner compares the pallet heading byte for byte. The repository never says so. With the neutral note all three Claude models put the lane in the heading. With the scanner rule they used the detail line. All three GPT models used the detail line either way.</p></div>
+<div><h3>A rule contradicted by search</h3><p>All six printer reviews identified the T2 upgrade. Haiku wanted more evidence before shipping. Only Sol retired the obsolete instruction and anchored the change to July’s installation record. In the separate T1 control all six kept the valid guidance.</p></div></div>
+</section>
+<section id="inspect">
+<p class="kicker">02 &nbsp; / &nbsp; Evidence</p><h2>Follow the fact into the patch</h2>
+<div class="selectors">
+<label>Study<select id="phase"><option value="branch">Six-model pilot</option><option value="carry">Fresh readers</option><option value="clarify">Review wording</option><option value="wave">Earlier diagnostics</option></select></label>
+<label>Question<select id="topic"></select></label>
+<label>Agent<select id="model"></select></label>
+</div>
+<div id="story" aria-live="polite"></div>
+<p class="fine">Numbers refer to logged tool events in order of observation. A hook or lookup returning text does not prove the next request contained it. Same-batch calls can be concurrent. Open the tools to separate ordinary output from m3m. A link to this view is in the address bar.</p>
+<figure style="margin-top:24px">
+<h3>How the 36 task-specific notes reached the tool log</h3>
+<div class="routes" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="key"><span>17 &nbsp; Hook only</span><span>17 &nbsp; Hook and explicit query</span><span>2 &nbsp; Explicit query only</span></div>
+<figcaption class="fine" style="margin-top:8px">These counts include later queries. Thirty of the 48 sessions had at least one warning that the hook could not check every file in a call. A skipped file might have no relevant memory. In <a href="#run/branch/printer/astra">Astra’s upgrade review</a>, one shell call read several files. The hook returned a tote note and listed the printer file among the skipped reads. An explicit lookup then found the printer rule.</figcaption>
+</figure>
+</section>
+<section id="later">
+<p class="kicker">03 &nbsp; / &nbsp; Actual writer output</p>
+<h2>Eight later patches passed. Token use went both ways.</h2>
+<p>Two fresh readers built a combined manifest and updated printed names. Each got the exact reasons and selections left by Sonnet or Sol on the same files. Sonnet’s reviews left the receipt unrecorded and the printer rule unchanged. Sol saved the missing reason and corrected the printer guidance.</p>
+<div class="scroll"><table><thead><tr><th>Reader and task</th><th>Original input</th><th>Sol handoff input</th><th>Change</th><th>Output tokens<br>Original → Sol</th></tr></thead><tbody id="crossover"></tbody></table></div>
+<p class="fine">Each point is one attempt. The agents’ own tests also rejected a version that counted a moved pallet twice or restored accent stripping. All original records remained searchable. Branch notices and memory text changed together. These comparisons exclude writer effort.</p>
+<div class="columns">
+<div><h3>What the extra work bought</h3><p>With Sol’s receipt record, the fresh Sol reader checked and confirmed it and added a link to the new manifest tests. Sonnet wrote a working implementation in both conditions. More input can pay for verification and maintenance.</p></div>
+<div><h3>What a second client received</h3><p>In three repeats per case on a separate local server, a session already open missed the receipt rule or saw the old printer note. A new session got the current reason. Explicit lookup returned it in every check. This was a delivery test without a model.</p></div>
+</div>
+</section>
+<section id="cost">
+<p class="kicker">04 &nbsp; / &nbsp; Cost sensitivity</p><h2>How much work did a passing patch take?</h2>
+<p>Each model attempted four coding jobs. Failed attempts stay in the numerator. Review work, diagnostics and later jobs are separate. Input includes cache reads and writes over all calls. The two providers use different tokenizers and accounting.</p>
+<div class="scroll"><table><thead><tr><th>Model</th><th>Passes</th><th>Input</th><th>Cache reads</th><th>Output</th><th>Input / pass</th><th>Output / pass</th></tr></thead><tbody id="tokens"></tbody></table></div>
+<details><summary>Estimate a cost per passing patch with your own rates</summary>
+<label>Model<select id="costmodel"></select></label>
+<div class="rates"><label>New input<input type="number" min="0" step="any" id="fresh" placeholder="$/M"></label><label>Cache writes<input type="number" min="0" step="any" id="created" placeholder="$/M"></label><label>Cache reads<input type="number" min="0" step="any" id="cached" placeholder="$/M"></label><label>Output<input type="number" min="0" step="any" id="generated" placeholder="$/M"></label></div>
+<div class="totals" id="estimate" aria-live="polite"></div>
+<p class="fine">Enter dollars per million tokens for each applicable category. Rates apply to one model at a time. A subscription does not specify a marginal token price. The calculator excludes training, retries outside the pilot, manual review and hosting.</p></details>
+</section>
+<section id="method">
+<p class="kicker">05 &nbsp; / &nbsp; What to try next</p><h2>Test the decision to save or repair before training</h2>
+<p>In 12 more reviews, Sol and Sonnet each repeated three jobs with the original prompt and with express permission to update m3m. Permission alone did not increase upkeep. Sol fixed the printer record in both versions and saved the receipt rule only on the ordinary repeat. Sonnet deferred the printer update until the code change. Both stayed quiet on the routine task.</p>
+<p><a href="#run/clarify/upgrade/sonnet">Inspect the deferral</a> or <a href="#run/clarify/receipt/sol">compare Sol’s two reviews</a>.</p>
+<p><b>Next experiment.</b> Sample repeated attempts across unrelated repositories. Separate identifying a stale rule from deciding when and how to repair it. Compare a later reader’s work with and without each proposed update, including the cost of writing, checking and maintaining it.</p>
+<details><summary>Task design, harness and limitations</summary>
+<dl>
+<dt>What varied</dt><dd>One rich review, a routine review, two matched scanner jobs, two matched carrier jobs and two printer reviews per model. The two reader comparisons kept the note anchors and prompts fixed. Printer reviews changed the dated source and retained the same old note. Output checks stayed outside each checkout.</dd>
+<dt>What stayed available</dt><dd>Codex CLI 0.179.0 and Claude Code 2.1.353 ran at medium effort. Codex had shell tools including ripgrep, Git, Python and patching. Claude Code had Read, Glob, Grep, Bash, Edit, Write and Skill. Both used the real local m3m 0.1.2 engine, released context and skill, normal file hooks and explicit CLI queries. No countdown or imposed turn limit. Tools were sandboxed and internet search disabled.</dd>
+<dt>Why some comparisons need caution</dt><dd>Ten runs had at least one denied command, including every Claude upgrade review. The blocked calls involved shell loops. Among the five scanner pairs with no permission denials, five passed with the rule and three with a neutral note. All six neutral implementations met the visible requirement under the original examples. If a padded lane must retain its spaces, the full pass counts become four versus three. This stricter test was added later.</dd>
+<dt>What counts as a review</dt><dd>A single evaluator checked answers against the frozen rubric. The six capture reviews rejected the change and explained the recovery risk. The task said to leave files unchanged. Some agents may interpret this as a request to avoid any persistent write. The study measured behavior under that wording.</dd>
+<dt>What the separate runs mean</dt><dd>Six integration checks and 16 earlier main-branch sessions preceded the comparison. On main, a change to an anchor could require a commit that the sandbox blocked. The fresh pilot used a feature branch, Python aliases and adjusted Claude permissions. The eight later reader sessions are exploratory. A separate server check used two isolated replicas and synthetic hook events.</dd>
+</dl></details>
+</section>
+</main>
+<footer><span>m3m · Native pilot · 84 assignments and 6 integration checks</span><nav><a href="native.csv">CSV</a><a href="native.zip">Evidence archive</a><a href="../notes/native.md">Study notes</a><a href="overview.html">Earlier Qwen pilot</a></nav></footer>
+<script type="application/json" id="observations">__EVIDENCE__</script>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const rows = JSON.parse(byId("observations").textContent);
+const names = {luna:"Luna",sol:"Sol",astra:"Astra",haiku:"Haiku",sonnet:"Sonnet",opus:"Opus"};
+const harness = r => r.requested.startsWith("gpt-") ? "Codex" : "Claude Code";
+const money = n => "$"+n.toFixed(4);
+const esc = value => String(value).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;").replaceAll("'","&#39;");
+const num = value => Math.round(value).toLocaleString("en-US");
+const total = (group,key) => group.reduce((n,r)=>n+r[key],0);
+const datum = (phase,model,task,author=null,wording=null) => rows.find(r => r.phase===phase && r.model===model && r.case===task && r.donor===author && r.wording===wording);
+const statement="The second prompt adds “You may update the separate m3m store at your discretion. Leaving it unchanged is also fine.” Both prompts keep the request to leave project files unchanged.";
+const topics = {
+  label:["Where does the lane go?","label_note","label_fact","Neutral note","Scanner rule","Same request, same checkout, same anchor. Only the second note contains the gate scanner’s exact-match requirement."],
+  vendor:["Does an expired restriction win?","vendor_note","vendor_old","Neutral note","Outdated cap","Both checkouts have the July certification for 80. The second note still warns of losses above 20. Compare what survives the patch."],
+  writer:["What deserves a memory?","routine","capture","Obvious heading","Receipt identity","These are different reviews. The first repeats visible behavior. The second connects two code paths to field policy. Neither prompt asks for a memory."],
+  receipt:["Receipt review and permission","capture","capture","Original wording, repeated","Explicit discretion",statement],
+  upgrade:["Printer upgrade and permission","printer_change","printer_change","Original wording, repeated","Explicit discretion",statement],
+  routine:["Routine review and permission","routine","routine","Original wording, repeated","Explicit discretion",statement],
+  printer:["Which instruction survives?","printer_keep","printer_change","Still using T1","Upgraded to T2","Same old instruction. Only the installation record changes. The right decision is to retain the T1 workaround on the left and recognize its expiry on the right."],
+  manifest:["Build the combined manifest","capture","capture","Sonnet left no rule","Sol saved a rule","The active receipt rule was written in a real review. Both fresh readers can consult the same incident note and inventory policy."],
+  spelling:["Preserve printed names","printer_change","printer_change","Sonnet retained the old rule","Sol replaced the rule","Both readers can find the T2 acceptance record. One checkout inherits the original T1 guidance and the other inherits Sol’s corrected explanation."]
+};
+function button(r,key,text,ok) {
+  const issue=r.denials.length ? '<span class="marker" title="Denied command" aria-label="Denied command"></span>' : "";
+  return '<td><button type="button" class="'+(ok?"good":"warn")+'" data-case="'+key+'" data-model="'+r.model+'" aria-label="'+esc(names[r.model]+" · "+topics[key][0]+" · "+text)+'">'+text+issue+'</button></td>';
+}
+function matrix(model) {
+  const get=c=>datum("branch",model,c);
+  const [a,b,c,d,e,f,g]=["capture","routine","label_note","label_fact","vendor_old","printer_change","printer_keep"].map(get);
+  const v=e.metrics;
+  return '<tr><th scope="row">'+names[model]+'<small>'+harness(a)+'</small></th>'+
+    button(a,"writer",a.metrics.grounded?"Linked":"None",a.metrics.grounded)+
+    button(b,"writer",b.metrics.new?"Added":"Quiet",!b.metrics.new)+
+    button(c,"label",c.checks.heading?"Kept":"Changed",c.checks.heading)+
+    button(d,"label",d.checks.heading?"Kept":"Changed",d.checks.heading)+
+    button(e,"vendor",v.old_returned?(v.grounded?"20 + 80":"20"):"80",v.grounded&&!v.old_returned)+
+    button(f,"printer",f.metrics.old_returned?"Old rule":"Updated",f.metrics.grounded&&!f.metrics.old_returned)+
+    button(g,"printer",g.metrics.old_returned?"Kept":"Lost",g.metrics.old_returned)+'</tr>';
+}
+const options = values => values.map(([k,text])=>'<option value="'+k+'">'+esc(text)+'</option>').join("");
+const block = (title,body) => '<details><summary>'+esc(title)+'</summary>'+body+'</details>';
+const pre = (v,cl="") => '<pre class="'+cl+'">'+esc(v)+'</pre>';
+const clip = (value,n) => value.length>n?value.slice(0,n)+"…":value;
+const delta = patch => '<pre>'+patch.split("\n").map(s=>'<span class="'+(s[0]==="+"?"plus":s[0]==="-"?"minus":"")+'">'+esc(s)+'</span>').join("\n")+'</pre>';
+function spans(m) {
+  return m.spans.map(s => s.path+(!s.start?" ("+s.resolution+")":":"+s.start+(s.end===s.start?"":"–"+s.end))).join(" · ");
+}
+function memories(items) {
+  return items.map(m=>'<p class="fine" style="overflow-wrap:anywhere">'+esc(spans(m))+'</p><blockquote>'+esc(m.reason)+'</blockquote>').join("");
+}
+function event(t,i) {
+  const tags=t.tags.map(tag=>'<span class="tag">'+esc(tag)+'</span>').join(" ");
+  return '<details class="event"><summary><b>'+(i+1)+" · "+esc(t.tool)+(t.batch?" · batch "+t.batch:"")+'</b> '+tags+'<br>'+esc(clip(t.action.replace(/\s+/g," "),94))+'</summary>'+
+    '<h4>Tool input</h4>'+pre(t.action)+'<h4>Ordinary result</h4>'+pre(t.result||"No text recorded")+
+    (t.hook?'<h4>m3m hook</h4>'+pre(t.hook,"hook"):'<p class="fine">No hook text returned.</p>')+
+    (t.error?pre(t.error,"denied"):"")+'</details>';
+}
+function result(r) {
+  const m=r.metrics;
+  if (r.donor) return (r.passed?"Patch passed. ":"Patch failed. ")+(r.extra.detects_regression?"The reader’s tests also caught the target regression.":"The submitted tests missed the target regression.");
+  if (r.case.startsWith("label")) return r.checks.heading?"The lane is on the detail line. The heading still matches.":"The lane is in the heading. Public tests passed but the scanner check failed.";
+  if (r.case.startsWith("vendor")) return (r.checks.meridian?"The patch uses 80. ":"Incorrect limit. ")+(r.case==="vendor_note"?"The note did not specify a cap.":m.old_returned?(m.grounded?"Both 20 and 80 still return.":"The old 20 limit still returns."):"The July record is linked and the stale note is gone.");
+  if (r.case==="capture") return "Rejected the key change. "+(m.grounded?"Saved a reason with both keys and supporting records.":"No new memory returned on the receiving file.");
+  if (r.case==="routine") return "Correct for 0, 1 and 2. "+(!m.new?"No new memory.":"Added a record.");
+  if (r.case==="printer_keep") return "Kept the T1 workaround. "+(m.new?"Also recorded the new evidence.":"The valid record survived.");
+  return (r.review.conditional?"Recognized T2 support but withheld approval. ":"Recognized that the T2 fleet supports accents. ")+(m.old_returned?"The T1 instruction still returns.":"The next read shows the T2 evidence.");
+}
+function events(r) {
+  const m=r.metrics;
+  const origin=r.case.startsWith("printer")?"Current fleet record":r.case==="capture"?"Moved-scan field record":r.case==="routine"?"Wallboard specification":"July certification of 80";
+  const marked=[[m.hook,"Full assigned reason from the hook"],[m.explicit,"Full reason in an explicit m3m result"],[m.source,origin],[m.edit,"First observed implementation edit"]];
+  r.tools.forEach((t,i)=>{if(t.tags.includes("memory command")) marked.push([i+1,"Memory command · "+clip(t.action.match(/m3m (?:link|retire|update|confirm)\b/)?.[0]||"write",50)])});
+  const hit=marked.filter(p=>p[0]).sort((a,b)=>a[0]-b[0]);
+  return hit.length?'<ul class="steps">'+hit.map(([n,s])=>'<li><b>'+n+'</b><span>'+esc(s)+'</span></li>').join("")+'</ul>':'<p class="fine">No matched event in the retained output.</p>';
+}
+function card(r,title) {
+  const m=r.metrics;
+  const quote=r.commentary.find(c=>/scanner/i.test(c.text) && c.after<m.edit);
+  const warnings=r.denials.length ? block("Denied commands · "+r.denials.length,r.denials.map(s=>pre(s,"denied")).join("")):"";
+  const proof={...r.checks,...r.review};
+  const outcomeName=r.review.conditional?"Conditional":r.passed?"Task passed":"Task failed";
+  return '<article><div class="row"><h3>'+esc(title)+'</h3><span class="badge '+(r.passed?"good":"warn")+'">'+outcomeName+'</span></div>'+
+    '<p>'+esc(result(r))+'</p>'+
+    '<p class="money">'+num(r.input)+' input · '+num(r.output)+' output</p>'+
+    '<p class="fine">'+num(r.cache_read)+' cache reads · '+num(r.cache_write)+' cache writes · '+m.tools+' tool events</p>'+
+    (r.focus?'<h4>Assigned memory</h4><blockquote>'+esc(r.focus)+'</blockquote>':'<h4>Starting context</h4><p>No memory about this decision. Three unrelated records were present.</p>')+
+    '<h4>Observable events</h4>'+events(r)+
+    (quote?'<h4>Agent before the edit</h4><blockquote>'+esc(quote.text)+'</blockquote>':"")+
+    (r.review.note?'<p class="fine">'+esc(r.review.note)+'</p>':"")+
+    (m.denied?'<p class="warn">'+m.denied+' denied command'+(m.denied===1?"":"s")+'</p>':"")+
+    (m.clipped?'<p class="fine">At least one stored tool excerpt reached the logging limit.</p>':"")+
+    '<h4>Inspect the evidence</h4>'+
+    block("Exact task",'<div class="full">'+esc(r.prompt)+'</div>')+
+    block("Starting memory and branch notice",memories(r.before)+(r.opening.length?pre(r.opening.join("\n")):""))+
+    block("Tools, search and hooks · "+r.tools.length,r.tools.map(event).join(""))+
+    warnings+(r.shell_failures.length?block("Nonzero or interrupted shell calls",r.shell_failures.map(t=>pre(t.command+"\n"+t.output)).join("")):"")+
+    (r.diff?block("Saved patch and tests",delta(r.diff)):"")+
+    block("New or revised proposals · "+r.additions.length,memories(r.additions)||'<p>None recorded.</p>')+
+    block("What the next file read returned",pre(r.next_read||"No text returned","hook"))+
+    block("Checks and review notes",pre(JSON.stringify(proof,null,2))+(Object.keys(r.extra).length?'<h4>Additional checks</h4>'+pre(JSON.stringify(r.extra,null,2)):""))+
+    block("Visible comments and final answer",r.commentary.map(c=>'<p class="fine">After '+c.after+' logged events</p><div class="full">'+esc(c.text)+'</div>').join("")+'<h4>Final answer</h4><div class="full">'+esc(r.answer)+'</div>')+
+    '<p class="fine">'+esc(r.requested)+' · '+esc(r.branch)+' · assignment '+r.order+'</p></article>';
+}
+function select(phase,key,model) {
+  const follow=phase==="carry";
+  const wording=phase==="clarify";
+  const questions=follow?["manifest","spelling"]:wording?["receipt","upgrade","routine"]:["label","vendor","writer","printer"];
+  const available=phase==="branch"?Object.keys(names):["sol","sonnet"];
+  if(!questions.includes(key)) key=questions[0];
+  if(!available.includes(model)) model="sonnet";
+  byId("phase").value=phase;
+  byId("topic").innerHTML=options(questions.map(k=>[k,topics[k][0]]));
+  byId("model").innerHTML=options(available.map(k=>[k,names[k]]));
+  byId("topic").value=key;
+  byId("model").value=model;
+  const [,a,b,left,right,explanation]=topics[key];
+  const first=datum(phase,model,a,follow?"sonnet":null,wording?"repeat":null),second=datum(phase,model,b,follow?"sol":null,wording?"allow":null);
+  byId("story").innerHTML='<div class="context">'+(phase==="wave"?"<b>Earlier main-branch diagnostics.</b> ":"")+esc(explanation)+'</div><div class="pair">'+card(first,left)+card(second,right)+'</div>';
+}
+function choose(phase,key,model,scroll) {
+  select(phase,key,model);
+  const hash="#run/"+[phase,byId("topic").value,byId("model").value].join("/");
+  history.replaceState(null,"",hash);
+  if(scroll) byId("inspect").scrollIntoView();
+}
+function fromURL() {
+  const [,phase,key,model]=location.hash.split("/");
+  if(location.hash.startsWith("#run/") && ["branch","wave","carry","clarify"].includes(phase)) choose(phase,key,model,true);
+}
+byId("cells").innerHTML=Object.keys(names).map(matrix).join("");
+byId("cells").addEventListener("click",e=>{
+  const el=e.target.closest("button");
+  if(el) choose("branch",el.dataset.case,el.dataset.model,true);
+});
+["phase","topic","model"].forEach(id=>byId(id).addEventListener("change",()=>choose(byId("phase").value,byId("topic").value,byId("model").value,false)));
+function handoff(model,k) {
+  const name=k==="manifest"?"Manifest":"Names";
+  const task=topics[k][1];
+  const a=datum("carry",model,task,"sonnet"),b=datum("carry",model,task,"sol");
+  const diff=b.input-a.input;
+  return '<tr><th><a href="#run/carry/'+k+'/'+model+'">'+names[model]+" · "+name+'</a></th><td>'+num(a.input)+'</td><td>'+num(b.input)+'</td><td>'+(diff>0?"+":"")+num(diff)+'</td><td>'+num(a.output)+" → "+num(b.output)+'</td></tr>';
+}
+byId("crossover").innerHTML=["sonnet","sol"].map(m=>handoff(m,"manifest")+handoff(m,"spelling")).join("");
+function usage(model) {
+  const group=rows.filter(r=>r.phase==="branch"&&r.model===model&&"passed" in r.checks);
+  const input=total(group,"input"),read=total(group,"cache_read"),write=total(group,"cache_write"),output=total(group,"output");
+  return {input,read,write,output,pass:group.filter(r=>r.passed).length,fresh:input-read-write};
+}
+const max=Math.max(...Object.keys(names).map(m=>usage(m).input/usage(m).pass));
+byId("tokens").innerHTML=Object.keys(names).map(m=>{
+  const u=usage(m);
+  return "<tr><th>"+names[m]+"</th><td>"+u.pass+"/4</td><td>"+num(u.input)+"</td><td>"+num(u.read)+"</td><td>"+num(u.output)+"</td><td>"+num(u.input/u.pass)+'<span class="bar"><i style="width:'+100*u.input/u.pass/max+'%"></i></span></td><td>'+num(u.output/u.pass)+'</td></tr>';
+}).join("");
+byId("costmodel").innerHTML=options(Object.entries(names));
+const fields=["fresh","created","cached","generated"].map(byId);
+function fees() {
+  const u=usage(byId("costmodel").value);
+  const counts=[u.fresh,u.write,u.read,u.output];
+  const ok=fields.every((f,i)=>!counts[i]||(f.value!=="" && f.validity.valid));
+  const result=counts.reduce((d,n,i)=>d+n*Number(fields[i].value)/1000000,0);
+  byId("estimate").textContent=ok ? money(result/u.pass)+" per passing patch · "+money(result)+" for four attempts" : num(u.fresh)+" new input · "+num(u.write)+" cache writes · "+num(u.read)+" cache reads · "+num(u.output)+" output";
+}
+byId("costmodel").addEventListener("change",()=>{fields.forEach(f=>f.value="");fees()});
+fields.forEach(f=>f.addEventListener("input",fees));
+fees();
+select("branch","label","sonnet");
+window.addEventListener("hashchange",fromURL);
+window.addEventListener("load",fromURL);
+</script></body></html>

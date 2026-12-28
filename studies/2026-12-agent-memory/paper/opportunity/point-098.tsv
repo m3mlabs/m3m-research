@@ -1,0 +1,7 @@
+98	visible	H13 H16 C54 C56 T74	Invalid tests fail when called so a filtered run can avoid them. The packet already documents the reason to retain delayed errors.
+99	visible	H16 C119 P34	Guard against an empty report without removing the verbose conversion to Trying. That presentation is also in the displayed code.
+100	visible	H24 C124 P27	Preserve the original options representation in errors even if storage changes. The visible message format shows what would change with tuple formatting.
+101	visible	H21 C92 T10	Bessel expansion has a self fallback outside the recursive cases. The displayed method already supplies an alternative to recurring forever for infinite order.
+102	visible	H70 C131 P16	Do not replace the reduction with a broadcasted product for all weights. The code already states the cost that the dot approach avoids.
+103	visible	H38 C129 P18	Keep the type conflict a ValueError when improving its detail. Both the packet and the old excerpt identify the existing exception.
+104	none	H12 P23	The sparse polynomial precedence rules do not specify the relative binding strength of a wrapper around an unevaluated sum.

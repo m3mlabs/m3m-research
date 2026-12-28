@@ -1,0 +1,12 @@
+16	yes	-	Both arities are clearly linked to the ex flag.
+17	no	-	There was no text about the finite tolerance.
+18	no	-	Alignment in fillna supplies no reduction dimension.
+19	yes	-	It explicitly preserves the sentinel despite an overbroad layout claim.
+20	yes	-	It specifies the component index and preserves the other entries.
+22	yes	-	The guard for Boolean right operands is explicitly preserved.
+23	yes	-	The constant base case is described with its logarithm formula.
+24	no	-	It mentions checking group size but omits the exception to raise for that condition.
+25	no	-	No text arrived to identify the default name.
+26	no	-	No handoff was provided about the full matrices.
+27	weak	-	It distinguishes count_ops and names the node helper but does not state what the latter counts.
+28	no	-	It gives the unknown case without the positive exponent rule.

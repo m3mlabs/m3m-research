@@ -1,0 +1,324 @@
+{
+  "by_period": {
+    "older": {
+      "attrs": {
+        "changes": 129,
+        "cross_file": 0,
+        "numbered_tests": 73,
+        "reference": 2,
+        "same_file": 123,
+        "same_line": 52,
+        "tests": 75,
+        "three_step": 17,
+        "three_step_tests": 10
+      },
+      "black": {
+        "changes": 316,
+        "cross_file": 0,
+        "numbered_tests": 115,
+        "reference": 5,
+        "same_file": 314,
+        "same_line": 213,
+        "tests": 120,
+        "three_step": 99,
+        "three_step_tests": 43
+      },
+      "click": {
+        "changes": 105,
+        "cross_file": 0,
+        "numbered_tests": 50,
+        "reference": 0,
+        "same_file": 105,
+        "same_line": 73,
+        "tests": 63,
+        "three_step": 46,
+        "three_step_tests": 31
+      },
+      "django": {
+        "changes": 1786,
+        "cross_file": 159,
+        "numbered_tests": 1196,
+        "reference": 414,
+        "same_file": 1655,
+        "same_line": 635,
+        "tests": 1289,
+        "three_step": 211,
+        "three_step_tests": 158
+      },
+      "flask": {
+        "changes": 156,
+        "cross_file": 0,
+        "numbered_tests": 47,
+        "reference": 0,
+        "same_file": 155,
+        "same_line": 85,
+        "tests": 60,
+        "three_step": 41,
+        "three_step_tests": 18
+      },
+      "pytest": {
+        "changes": 411,
+        "cross_file": 0,
+        "numbered_tests": 228,
+        "reference": 4,
+        "same_file": 408,
+        "same_line": 191,
+        "tests": 231,
+        "three_step": 86,
+        "three_step_tests": 49
+      },
+      "pytest-xdist": {
+        "changes": 38,
+        "cross_file": 0,
+        "numbered_tests": 25,
+        "reference": 0,
+        "same_file": 36,
+        "same_line": 14,
+        "tests": 25,
+        "three_step": 3,
+        "three_step_tests": 2
+      },
+      "total": {
+        "changes": 2941,
+        "cross_file": 159,
+        "numbered_tests": 1734,
+        "reference": 425,
+        "same_file": 2796,
+        "same_line": 1263,
+        "tests": 1863,
+        "three_step": 503,
+        "three_step_tests": 311
+      }
+    },
+    "recent": {
+      "attrs": {
+        "changes": 30,
+        "cross_file": 0,
+        "numbered_tests": 21,
+        "reference": 0,
+        "same_file": 26,
+        "same_line": 7,
+        "tests": 23,
+        "three_step": 2,
+        "three_step_tests": 2
+      },
+      "black": {
+        "changes": 136,
+        "cross_file": 0,
+        "numbered_tests": 29,
+        "reference": 2,
+        "same_file": 135,
+        "same_line": 49,
+        "tests": 29,
+        "three_step": 11,
+        "three_step_tests": 4
+      },
+      "click": {
+        "changes": 94,
+        "cross_file": 0,
+        "numbered_tests": 66,
+        "reference": 2,
+        "same_file": 94,
+        "same_line": 47,
+        "tests": 70,
+        "three_step": 17,
+        "three_step_tests": 12
+      },
+      "django": {
+        "changes": 608,
+        "cross_file": 39,
+        "numbered_tests": 429,
+        "reference": 107,
+        "same_file": 569,
+        "same_line": 186,
+        "tests": 479,
+        "three_step": 51,
+        "three_step_tests": 41
+      },
+      "flask": {
+        "changes": 25,
+        "cross_file": 0,
+        "numbered_tests": 7,
+        "reference": 0,
+        "same_file": 24,
+        "same_line": 10,
+        "tests": 11,
+        "three_step": 2,
+        "three_step_tests": 2
+      },
+      "pytest": {
+        "changes": 235,
+        "cross_file": 0,
+        "numbered_tests": 154,
+        "reference": 4,
+        "same_file": 234,
+        "same_line": 93,
+        "tests": 155,
+        "three_step": 29,
+        "three_step_tests": 24
+      },
+      "pytest-xdist": {
+        "changes": 8,
+        "cross_file": 0,
+        "numbered_tests": 6,
+        "reference": 0,
+        "same_file": 7,
+        "same_line": 1,
+        "tests": 6,
+        "three_step": 0,
+        "three_step_tests": 0
+      },
+      "total": {
+        "changes": 1136,
+        "cross_file": 39,
+        "numbered_tests": 712,
+        "reference": 115,
+        "same_file": 1089,
+        "same_line": 393,
+        "tests": 773,
+        "three_step": 112,
+        "three_step_tests": 85
+      }
+    },
+    "set_aside": {
+      "attrs": {
+        "changes": 67,
+        "cross_file": 0,
+        "numbered_tests": 31,
+        "reference": 2,
+        "same_file": 65,
+        "same_line": 41,
+        "tests": 39,
+        "three_step": 15,
+        "three_step_tests": 9
+      },
+      "black": {
+        "changes": 77,
+        "cross_file": 0,
+        "numbered_tests": 24,
+        "reference": 3,
+        "same_file": 76,
+        "same_line": 32,
+        "tests": 24,
+        "three_step": 19,
+        "three_step_tests": 8
+      },
+      "click": {
+        "changes": 37,
+        "cross_file": 0,
+        "numbered_tests": 26,
+        "reference": 0,
+        "same_file": 37,
+        "same_line": 10,
+        "tests": 28,
+        "three_step": 1,
+        "three_step_tests": 1
+      },
+      "django": {
+        "changes": 692,
+        "cross_file": 50,
+        "numbered_tests": 491,
+        "reference": 130,
+        "same_file": 615,
+        "same_line": 174,
+        "tests": 530,
+        "three_step": 35,
+        "three_step_tests": 24
+      },
+      "flask": {
+        "changes": 30,
+        "cross_file": 0,
+        "numbered_tests": 8,
+        "reference": 0,
+        "same_file": 29,
+        "same_line": 17,
+        "tests": 12,
+        "three_step": 9,
+        "three_step_tests": 3
+      },
+      "pytest": {
+        "changes": 253,
+        "cross_file": 0,
+        "numbered_tests": 147,
+        "reference": 9,
+        "same_file": 253,
+        "same_line": 126,
+        "tests": 147,
+        "three_step": 37,
+        "three_step_tests": 28
+      },
+      "pytest-xdist": {
+        "changes": 24,
+        "cross_file": 0,
+        "numbered_tests": 17,
+        "reference": 0,
+        "same_file": 22,
+        "same_line": 10,
+        "tests": 17,
+        "three_step": 2,
+        "three_step_tests": 2
+      },
+      "total": {
+        "changes": 1180,
+        "cross_file": 50,
+        "numbered_tests": 744,
+        "reference": 144,
+        "same_file": 1097,
+        "same_line": 410,
+        "tests": 797,
+        "three_step": 118,
+        "three_step_tests": 75
+      }
+    }
+  },
+  "sha256": "67c6c21ccb69738a42a817e67c23dd0d4291824afb601b01e41691ab4c668dfc",
+  "tips": {
+    "attrs": [
+      "35eb9d15f8ed9523426c4179016e82fb40b29ea0",
+      [
+        "src/attr/",
+        "src/attrs/"
+      ]
+    ],
+    "black": [
+      "c518f0f3ee40638905451910a193891d7d969e77",
+      [
+        "src/black/",
+        "black.py"
+      ]
+    ],
+    "click": [
+      "656c391b60c93f2cb052967f7e9c66a8d678900d",
+      [
+        "src/click/",
+        "click/"
+      ]
+    ],
+    "django": [
+      "75c356457b9c742933124e6dc2eb7422135c5c30",
+      [
+        "django/"
+      ]
+    ],
+    "flask": [
+      "49943b5a94413a530761350f04e896f76e8d620e",
+      [
+        "src/flask/"
+      ]
+    ],
+    "pytest": [
+      "1ea3d2a3d4b1d1f58907e2764291d3149d44c242",
+      [
+        "src/_pytest/",
+        "src/pytest/"
+      ]
+    ],
+    "pytest-xdist": [
+      "826abc766a86e7e3a4b9ebc39941a71a61d8c279",
+      [
+        "src/xdist/",
+        "xdist/"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+199	L	3	It revises whitespace handling in detection without saying where an error should point.
+200	S	14	The catch moves to stages with the context needed for line information.
+201	L	3	Restoring templates does not address import names.
+202	L	4	The deprecation is cited but the chunk size requirement is unstated.
+203	L	3	The rollback does not say which name variants must load.
+204	L	5	Generator support is restored without specifying the ordering of checks.
+205	L	1	The import side effect does not establish which classes the package must export.
+206	L	1	The test addresses bare dates and leaves parsing speed open.
+207	L	3	The testing failure does not describe error accumulation.
+208	L	3	The obsolete hook is removed without identifying what superseded the old node.
+209	L	1	Correctness for a particular field is at issue but the join requirement is unstated.
+210	L	3	Restoring a test skip does not imply restored support for a different framework.
+211	L	3	The global check returns for performance with no claim about which selectors require it.
+212	Q	5	A crash disproves redundancy and leads to additional regression tests.
+213	L	1	The new case concerns an inline relation without stating the condition on defaults.
+214	L	5	Reverting the removal leaves the assumed set of classes unexamined.
+215	L	4	The explanation concerns mutation while iterating and says nothing about join predicates.

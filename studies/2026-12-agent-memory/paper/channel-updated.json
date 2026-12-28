@@ -1,0 +1,863 @@
+{
+  "agreed": {
+    "branch": {
+      "choices": 4,
+      "explanations": 2,
+      "paired": {
+        "00": 31,
+        "10": 2,
+        "11": 2
+      }
+    },
+    "branch_records": 52,
+    "copies_only": [
+      239,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "description": {
+      "choices": 8,
+      "explanations": 8,
+      "paired": {
+        "00": 26,
+        "01": 1,
+        "10": 1,
+        "11": 7
+      }
+    },
+    "distinct": {
+      "choices": 33,
+      "explanations": 20,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 18
+      }
+    },
+    "early": {
+      "choices": 13,
+      "explanations": 12,
+      "paired": {
+        "00": 21,
+        "01": 1,
+        "10": 2,
+        "11": 11
+      }
+    },
+    "early_records": 153,
+    "excluded": 4,
+    "extended": {
+      "choices": 34,
+      "explanations": 28,
+      "paired": {
+        "01": 1,
+        "10": 7,
+        "11": 27
+      }
+    },
+    "found_after": [
+      262,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "host_records": 101,
+    "issue": {
+      "choices": 1,
+      "explanations": 1,
+      "paired": {
+        "00": 34,
+        "11": 1
+      }
+    },
+    "issues_found": 2,
+    "leads": 5,
+    "matched": 12,
+    "merged": 10,
+    "n": 35,
+    "original": {
+      "choices": 34,
+      "explanations": 28,
+      "paired": {
+        "01": 1,
+        "10": 7,
+        "11": 27
+      }
+    },
+    "partial": 0,
+    "reasons": 35,
+    "review": {
+      "choices": 3,
+      "explanations": 4,
+      "paired": {
+        "00": 31,
+        "01": 1,
+        "11": 3
+      }
+    },
+    "thread": {
+      "choices": 9,
+      "explanations": 10,
+      "paired": {
+        "00": 25,
+        "01": 1,
+        "11": 9
+      }
+    },
+    "unresolved": [
+      150,
+      201,
+      1031,
+      1337,
+      1539,
+      1655,
+      1882
+    ],
+    "wide": {
+      "choices": 33,
+      "explanations": 20,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 18
+      }
+    }
+  },
+  "all": {
+    "branch": {
+      "choices": 5,
+      "explanations": 2,
+      "paired": {
+        "00": 33,
+        "10": 2,
+        "11": 2
+      }
+    },
+    "branch_records": 58,
+    "copies_only": [
+      239,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "description": {
+      "choices": 10,
+      "explanations": 8,
+      "paired": {
+        "00": 28,
+        "01": 1,
+        "10": 1,
+        "11": 7
+      }
+    },
+    "distinct": {
+      "choices": 47,
+      "explanations": 22,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 20
+      }
+    },
+    "early": {
+      "choices": 18,
+      "explanations": 12,
+      "paired": {
+        "00": 23,
+        "01": 1,
+        "10": 2,
+        "11": 11
+      }
+    },
+    "early_records": 183,
+    "excluded": 7,
+    "extended": {
+      "choices": 48,
+      "explanations": 30,
+      "paired": {
+        "01": 1,
+        "10": 7,
+        "11": 29
+      }
+    },
+    "found_after": [
+      262,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "host_records": 125,
+    "issue": {
+      "choices": 2,
+      "explanations": 1,
+      "paired": {
+        "00": 36,
+        "11": 1
+      }
+    },
+    "issues_found": 3,
+    "leads": 6,
+    "matched": 17,
+    "merged": 13,
+    "n": 55,
+    "original": {
+      "choices": 48,
+      "explanations": 30,
+      "paired": {
+        "01": 1,
+        "10": 7,
+        "11": 29
+      }
+    },
+    "partial": 0,
+    "reasons": 37,
+    "review": {
+      "choices": 5,
+      "explanations": 4,
+      "paired": {
+        "00": 33,
+        "01": 1,
+        "11": 3
+      }
+    },
+    "thread": {
+      "choices": 13,
+      "explanations": 10,
+      "paired": {
+        "00": 27,
+        "01": 1,
+        "11": 9
+      }
+    },
+    "unresolved": [
+      150,
+      201,
+      1031,
+      1337,
+      1539,
+      1655,
+      1882
+    ],
+    "wide": {
+      "choices": 47,
+      "explanations": 22,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 20
+      }
+    }
+  },
+  "confirmed": {
+    "branch": {
+      "choices": 5,
+      "explanations": 2,
+      "paired": {
+        "00": 25,
+        "10": 2,
+        "11": 2
+      }
+    },
+    "branch_records": 36,
+    "copies_only": [
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "description": {
+      "choices": 10,
+      "explanations": 8,
+      "paired": {
+        "00": 20,
+        "01": 1,
+        "10": 1,
+        "11": 7
+      }
+    },
+    "distinct": {
+      "choices": 36,
+      "explanations": 16,
+      "paired": {
+        "01": 1,
+        "10": 13,
+        "11": 15
+      }
+    },
+    "early": {
+      "choices": 17,
+      "explanations": 11,
+      "paired": {
+        "00": 16,
+        "01": 1,
+        "10": 2,
+        "11": 10
+      }
+    },
+    "early_records": 151,
+    "excluded": 7,
+    "extended": {
+      "choices": 37,
+      "explanations": 23,
+      "paired": {
+        "10": 6,
+        "11": 23
+      }
+    },
+    "found_after": [
+      262,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "host_records": 115,
+    "issue": {
+      "choices": 2,
+      "explanations": 1,
+      "paired": {
+        "00": 28,
+        "11": 1
+      }
+    },
+    "issues_found": 3,
+    "leads": 6,
+    "matched": 16,
+    "merged": 8,
+    "n": 37,
+    "original": {
+      "choices": 37,
+      "explanations": 23,
+      "paired": {
+        "10": 6,
+        "11": 23
+      }
+    },
+    "partial": 0,
+    "reasons": 29,
+    "review": {
+      "choices": 4,
+      "explanations": 3,
+      "paired": {
+        "00": 26,
+        "01": 1,
+        "11": 2
+      }
+    },
+    "thread": {
+      "choices": 12,
+      "explanations": 9,
+      "paired": {
+        "00": 20,
+        "01": 1,
+        "11": 8
+      }
+    },
+    "unresolved": [
+      201,
+      1031,
+      1337,
+      1539,
+      1655,
+      1882
+    ],
+    "wide": {
+      "choices": 37,
+      "explanations": 15,
+      "paired": {
+        "10": 14,
+        "11": 15
+      }
+    }
+  },
+  "conversation": {
+    "branch": {
+      "choices": 4,
+      "explanations": 2,
+      "paired": {
+        "00": 21,
+        "10": 2,
+        "11": 2
+      }
+    },
+    "branch_records": 57,
+    "copies_only": [
+      239
+    ],
+    "description": {
+      "choices": 0,
+      "explanations": 0,
+      "paired": {
+        "00": 25
+      }
+    },
+    "distinct": {
+      "choices": 30,
+      "explanations": 19,
+      "paired": {
+        "01": 2,
+        "10": 6,
+        "11": 17
+      }
+    },
+    "early": {
+      "choices": 4,
+      "explanations": 2,
+      "paired": {
+        "00": 21,
+        "10": 2,
+        "11": 2
+      }
+    },
+    "early_records": 57,
+    "excluded": 0,
+    "extended": {
+      "choices": 31,
+      "explanations": 20,
+      "paired": {
+        "01": 1,
+        "10": 5,
+        "11": 19
+      }
+    },
+    "found_after": [],
+    "host_records": 0,
+    "issue": {
+      "choices": 0,
+      "explanations": 0,
+      "paired": {
+        "00": 25
+      }
+    },
+    "issues_found": 0,
+    "leads": 0,
+    "matched": 0,
+    "merged": 12,
+    "n": 38,
+    "original": {
+      "choices": 31,
+      "explanations": 20,
+      "paired": {
+        "01": 1,
+        "10": 5,
+        "11": 19
+      }
+    },
+    "partial": 0,
+    "reasons": 25,
+    "review": {
+      "choices": 0,
+      "explanations": 0,
+      "paired": {
+        "00": 25
+      }
+    },
+    "thread": {
+      "choices": 0,
+      "explanations": 0,
+      "paired": {
+        "00": 25
+      }
+    },
+    "unresolved": [
+      150,
+      201,
+      1031,
+      1337,
+      1539
+    ],
+    "wide": {
+      "choices": 31,
+      "explanations": 20,
+      "paired": {
+        "01": 1,
+        "10": 5,
+        "11": 19
+      }
+    }
+  },
+  "git": {
+    "branch": {
+      "choices": 1,
+      "explanations": 0,
+      "paired": {
+        "00": 12
+      }
+    },
+    "branch_records": 1,
+    "copies_only": [
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "description": {
+      "choices": 10,
+      "explanations": 8,
+      "paired": {
+        "00": 3,
+        "01": 1,
+        "10": 1,
+        "11": 7
+      }
+    },
+    "distinct": {
+      "choices": 17,
+      "explanations": 3,
+      "paired": {
+        "10": 9,
+        "11": 3
+      }
+    },
+    "early": {
+      "choices": 14,
+      "explanations": 10,
+      "paired": {
+        "00": 2,
+        "01": 1,
+        "11": 9
+      }
+    },
+    "early_records": 126,
+    "excluded": 7,
+    "extended": {
+      "choices": 17,
+      "explanations": 10,
+      "paired": {
+        "10": 2,
+        "11": 10
+      }
+    },
+    "found_after": [
+      262,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "host_records": 125,
+    "issue": {
+      "choices": 2,
+      "explanations": 1,
+      "paired": {
+        "00": 11,
+        "11": 1
+      }
+    },
+    "issues_found": 3,
+    "leads": 6,
+    "matched": 17,
+    "merged": 1,
+    "n": 17,
+    "original": {
+      "choices": 17,
+      "explanations": 10,
+      "paired": {
+        "10": 2,
+        "11": 10
+      }
+    },
+    "partial": 0,
+    "reasons": 12,
+    "review": {
+      "choices": 5,
+      "explanations": 4,
+      "paired": {
+        "00": 8,
+        "01": 1,
+        "11": 3
+      }
+    },
+    "thread": {
+      "choices": 13,
+      "explanations": 10,
+      "paired": {
+        "00": 2,
+        "01": 1,
+        "11": 9
+      }
+    },
+    "unresolved": [
+      1655,
+      1882
+    ],
+    "wide": {
+      "choices": 16,
+      "explanations": 2,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      }
+    }
+  },
+  "omitting": {
+    "branch": {
+      "choices": 5,
+      "explanations": 2,
+      "paired": {
+        "00": 24,
+        "10": 2,
+        "11": 2
+      }
+    },
+    "branch_records": 58,
+    "copies_only": [
+      239,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "description": {
+      "choices": 9,
+      "explanations": 8,
+      "paired": {
+        "00": 19,
+        "01": 1,
+        "10": 1,
+        "11": 7
+      }
+    },
+    "distinct": {
+      "choices": 34,
+      "explanations": 14,
+      "paired": {
+        "01": 2,
+        "10": 14,
+        "11": 12
+      }
+    },
+    "early": {
+      "choices": 17,
+      "explanations": 12,
+      "paired": {
+        "00": 14,
+        "01": 1,
+        "10": 2,
+        "11": 11
+      }
+    },
+    "early_records": 174,
+    "excluded": 6,
+    "extended": {
+      "choices": 35,
+      "explanations": 22,
+      "paired": {
+        "01": 1,
+        "10": 6,
+        "11": 21
+      }
+    },
+    "found_after": [
+      262,
+      304,
+      972,
+      1190,
+      1271,
+      1404,
+      1446,
+      1709
+    ],
+    "host_records": 116,
+    "issue": {
+      "choices": 1,
+      "explanations": 1,
+      "paired": {
+        "00": 27,
+        "11": 1
+      }
+    },
+    "issues_found": 2,
+    "leads": 5,
+    "matched": 16,
+    "merged": 13,
+    "n": 39,
+    "original": {
+      "choices": 35,
+      "explanations": 22,
+      "paired": {
+        "01": 1,
+        "10": 6,
+        "11": 21
+      }
+    },
+    "partial": 0,
+    "reasons": 28,
+    "review": {
+      "choices": 5,
+      "explanations": 4,
+      "paired": {
+        "00": 24,
+        "01": 1,
+        "11": 3
+      }
+    },
+    "thread": {
+      "choices": 12,
+      "explanations": 10,
+      "paired": {
+        "00": 18,
+        "01": 1,
+        "11": 9
+      }
+    },
+    "unresolved": [
+      150,
+      201,
+      1337,
+      1539,
+      1655,
+      1882
+    ],
+    "wide": {
+      "choices": 34,
+      "explanations": 14,
+      "paired": {
+        "01": 2,
+        "10": 14,
+        "11": 12
+      }
+    }
+  },
+  "returned": {
+    "branch": {
+      "choices": 0,
+      "explanations": 0,
+      "paired": {
+        "00": 14
+      }
+    },
+    "branch_records": 31,
+    "copies_only": [
+      239,
+      304,
+      1190
+    ],
+    "description": {
+      "choices": 4,
+      "explanations": 3,
+      "paired": {
+        "00": 10,
+        "10": 1,
+        "11": 3
+      }
+    },
+    "distinct": {
+      "choices": 16,
+      "explanations": 9,
+      "paired": {
+        "10": 5,
+        "11": 9
+      }
+    },
+    "early": {
+      "choices": 5,
+      "explanations": 4,
+      "paired": {
+        "00": 10,
+        "11": 4
+      }
+    },
+    "early_records": 102,
+    "excluded": 1,
+    "extended": {
+      "choices": 16,
+      "explanations": 12,
+      "paired": {
+        "10": 2,
+        "11": 12
+      }
+    },
+    "found_after": [
+      262,
+      304,
+      1190
+    ],
+    "host_records": 71,
+    "issue": {
+      "choices": 1,
+      "explanations": 1,
+      "paired": {
+        "00": 13,
+        "11": 1
+      }
+    },
+    "issues_found": 1,
+    "leads": 3,
+    "matched": 6,
+    "merged": 2,
+    "n": 17,
+    "original": {
+      "choices": 16,
+      "explanations": 12,
+      "paired": {
+        "10": 2,
+        "11": 12
+      }
+    },
+    "partial": 0,
+    "reasons": 14,
+    "review": {
+      "choices": 3,
+      "explanations": 3,
+      "paired": {
+        "00": 11,
+        "01": 1,
+        "11": 2
+      }
+    },
+    "thread": {
+      "choices": 5,
+      "explanations": 4,
+      "paired": {
+        "00": 10,
+        "11": 4
+      }
+    },
+    "unresolved": [
+      1539,
+      1655
+    ],
+    "wide": {
+      "choices": 16,
+      "explanations": 9,
+      "paired": {
+        "10": 5,
+        "11": 9
+      }
+    }
+  }
+}

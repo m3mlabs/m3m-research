@@ -1,0 +1,2623 @@
+{
+  "all": {
+    "assignments": 334896,
+    "before_week": 2491,
+    "early": 3865,
+    "eligibility": {
+      "-": 11958,
+      "ok": 3870,
+      "size": 4
+    },
+    "exact": 9129,
+    "exposed": 672,
+    "fate": {
+      "delete": 948,
+      "edit": 9215,
+      "move": 2324,
+      "other": 2,
+      "untouched": 3343
+    },
+    "later": 3327,
+    "moves": 1688,
+    "n": 15832,
+    "projects": 71,
+    "removed": 43442,
+    "reused": 519,
+    "reversed": 0,
+    "risk": 3071,
+    "similarity100": 9133,
+    "week": 9998,
+    "week_fate": {
+      "delete": 836,
+      "edit": 7692,
+      "move": 1468,
+      "other": 2
+    }
+  },
+  "delete": {
+    "assignments": 21815,
+    "before_week": 45,
+    "early": 339,
+    "eligibility": {
+      "-": 2,
+      "ok": 341
+    },
+    "exact": 125,
+    "exposed": 339,
+    "fate": {
+      "delete": 343
+    },
+    "later": 97,
+    "moves": 86,
+    "n": 343,
+    "projects": 23,
+    "removed": 21815,
+    "reused": 2,
+    "reversed": 0,
+    "risk": 339,
+    "similarity100": 125,
+    "week": 298,
+    "week_fate": {
+      "delete": 298
+    }
+  },
+  "delete_early": {
+    "assignments": 21815,
+    "before_week": 45,
+    "early": 339,
+    "eligibility": {
+      "ok": 339
+    },
+    "exact": 123,
+    "exposed": 339,
+    "fate": {
+      "delete": 339
+    },
+    "later": 94,
+    "moves": 84,
+    "n": 339,
+    "projects": 23,
+    "removed": 21815,
+    "reused": 2,
+    "reversed": 0,
+    "risk": 339,
+    "similarity100": 123,
+    "week": 294,
+    "week_fate": {
+      "delete": 294
+    }
+  },
+  "delete_early_week": {
+    "assignments": 19585,
+    "before_week": 0,
+    "early": 294,
+    "eligibility": {
+      "ok": 294
+    },
+    "exact": 93,
+    "exposed": 294,
+    "fate": {
+      "delete": 294
+    },
+    "later": 73,
+    "moves": 68,
+    "n": 294,
+    "projects": 20,
+    "removed": 19585,
+    "reused": 1,
+    "reversed": 0,
+    "risk": 294,
+    "similarity100": 93,
+    "week": 294,
+    "week_fate": {
+      "delete": 294
+    }
+  },
+  "delete_risk": {
+    "assignments": 21815,
+    "before_week": 45,
+    "early": 339,
+    "eligibility": {
+      "ok": 339
+    },
+    "exact": 123,
+    "exposed": 339,
+    "fate": {
+      "delete": 339
+    },
+    "later": 94,
+    "moves": 84,
+    "n": 339,
+    "projects": 23,
+    "removed": 21815,
+    "reused": 2,
+    "reversed": 0,
+    "risk": 339,
+    "similarity100": 123,
+    "week": 294,
+    "week_fate": {
+      "delete": 294
+    }
+  },
+  "delete_risk_week": {
+    "assignments": 19585,
+    "before_week": 0,
+    "early": 294,
+    "eligibility": {
+      "ok": 294
+    },
+    "exact": 93,
+    "exposed": 294,
+    "fate": {
+      "delete": 294
+    },
+    "later": 73,
+    "moves": 68,
+    "n": 294,
+    "projects": 20,
+    "removed": 19585,
+    "reused": 1,
+    "reversed": 0,
+    "risk": 294,
+    "similarity100": 93,
+    "week": 294,
+    "week_fate": {
+      "delete": 294
+    }
+  },
+  "edit": {
+    "assignments": 313081,
+    "before_week": 843,
+    "early": 3526,
+    "eligibility": {
+      "ok": 3529,
+      "size": 4
+    },
+    "exact": 1391,
+    "exposed": 333,
+    "fate": {
+      "edit": 3533
+    },
+    "later": 1410,
+    "moves": 669,
+    "n": 3533,
+    "projects": 57,
+    "removed": 21627,
+    "reused": 3,
+    "reversed": 0,
+    "risk": 2732,
+    "similarity100": 1393,
+    "week": 2690,
+    "week_fate": {
+      "edit": 2690
+    }
+  },
+  "edit_early": {
+    "assignments": 313081,
+    "before_week": 838,
+    "early": 3526,
+    "eligibility": {
+      "ok": 3526
+    },
+    "exact": 1388,
+    "exposed": 333,
+    "fate": {
+      "edit": 3526
+    },
+    "later": 1408,
+    "moves": 667,
+    "n": 3526,
+    "projects": 57,
+    "removed": 21627,
+    "reused": 3,
+    "reversed": 0,
+    "risk": 2732,
+    "similarity100": 1390,
+    "week": 2688,
+    "week_fate": {
+      "edit": 2688
+    }
+  },
+  "edit_early_week": {
+    "assignments": 194203,
+    "before_week": 0,
+    "early": 2688,
+    "eligibility": {
+      "ok": 2688
+    },
+    "exact": 1095,
+    "exposed": 246,
+    "fate": {
+      "edit": 2688
+    },
+    "later": 1034,
+    "moves": 468,
+    "n": 2688,
+    "projects": 54,
+    "removed": 9248,
+    "reused": 1,
+    "reversed": 0,
+    "risk": 2103,
+    "similarity100": 1096,
+    "week": 2688,
+    "week_fate": {
+      "edit": 2688
+    }
+  },
+  "edit_risk": {
+    "assignments": 243667,
+    "before_week": 629,
+    "early": 2732,
+    "eligibility": {
+      "ok": 2732
+    },
+    "exact": 1096,
+    "exposed": 333,
+    "fate": {
+      "edit": 2732
+    },
+    "later": 1030,
+    "moves": 527,
+    "n": 2732,
+    "projects": 52,
+    "removed": 21627,
+    "reused": 2,
+    "reversed": 0,
+    "risk": 2732,
+    "similarity100": 1097,
+    "week": 2103,
+    "week_fate": {
+      "edit": 2103
+    }
+  },
+  "edit_risk_week": {
+    "assignments": 154184,
+    "before_week": 0,
+    "early": 2103,
+    "eligibility": {
+      "ok": 2103
+    },
+    "exact": 887,
+    "exposed": 246,
+    "fate": {
+      "edit": 2103
+    },
+    "later": 741,
+    "moves": 373,
+    "n": 2103,
+    "projects": 50,
+    "removed": 9248,
+    "reused": 1,
+    "reversed": 0,
+    "risk": 2103,
+    "similarity100": 887,
+    "week": 2103,
+    "week_fate": {
+      "edit": 2103
+    }
+  },
+  "production": {
+    "assignments": 334896,
+    "before_week": 1352,
+    "early": 3865,
+    "eligibility": {
+      "-": 1430,
+      "ok": 3870,
+      "size": 4
+    },
+    "exact": 2568,
+    "exposed": 672,
+    "fate": {
+      "delete": 343,
+      "edit": 3533,
+      "move": 660,
+      "other": 1,
+      "untouched": 767
+    },
+    "later": 1527,
+    "moves": 754,
+    "n": 5304,
+    "projects": 58,
+    "removed": 43442,
+    "reused": 52,
+    "reversed": 0,
+    "risk": 3071,
+    "similarity100": 2570,
+    "week": 3185,
+    "week_fate": {
+      "delete": 298,
+      "edit": 2690,
+      "move": 196,
+      "other": 1
+    }
+  },
+  "projects": {
+    "absinthe-graphql/absinthe": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {
+        "-": 5
+      },
+      "exact": 1,
+      "exposed": 0,
+      "fate": {
+        "edit": 2,
+        "untouched": 3
+      },
+      "later": 2,
+      "moves": 5,
+      "n": 5,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 1,
+      "week": 2,
+      "week_fate": {
+        "edit": 2
+      }
+    },
+    "adobe/elixir-styler": {
+      "assignments": 31,
+      "before_week": 2,
+      "early": 1,
+      "eligibility": {
+        "-": 2,
+        "ok": 1
+      },
+      "exact": 0,
+      "exposed": 0,
+      "fate": {
+        "edit": 2,
+        "untouched": 1
+      },
+      "later": 2,
+      "moves": 3,
+      "n": 3,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "aio-libs/aiohttp": {
+      "assignments": 0,
+      "before_week": 2,
+      "early": 0,
+      "eligibility": {
+        "-": 33
+      },
+      "exact": 30,
+      "exposed": 0,
+      "fate": {
+        "delete": 2,
+        "edit": 6,
+        "untouched": 25
+      },
+      "later": 6,
+      "moves": 6,
+      "n": 33,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 30,
+      "week": 6,
+      "week_fate": {
+        "delete": 1,
+        "edit": 5
+      }
+    },
+    "alteryx/woodwork": {
+      "assignments": 452,
+      "before_week": 14,
+      "early": 3,
+      "eligibility": {
+        "-": 43,
+        "ok": 3
+      },
+      "exact": 28,
+      "exposed": 0,
+      "fate": {
+        "delete": 1,
+        "edit": 41,
+        "move": 1,
+        "untouched": 3
+      },
+      "later": 29,
+      "moves": 15,
+      "n": 46,
+      "projects": 1,
+      "removed": 65,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 3,
+      "similarity100": 28,
+      "week": 29,
+      "week_fate": {
+        "edit": 29
+      }
+    },
+    "analysis-dev/diktat": {
+      "assignments": 15271,
+      "before_week": 54,
+      "early": 168,
+      "eligibility": {
+        "-": 402,
+        "ok": 168
+      },
+      "exact": 101,
+      "exposed": 16,
+      "fate": {
+        "delete": 19,
+        "edit": 270,
+        "move": 25,
+        "untouched": 256
+      },
+      "later": 61,
+      "moves": 21,
+      "n": 570,
+      "projects": 1,
+      "removed": 978,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 150,
+      "similarity100": 101,
+      "week": 260,
+      "week_fate": {
+        "delete": 14,
+        "edit": 225,
+        "move": 21
+      }
+    },
+    "apiflask/apiflask": {
+      "assignments": 2493,
+      "before_week": 51,
+      "early": 29,
+      "eligibility": {
+        "-": 61,
+        "ok": 29
+      },
+      "exact": 43,
+      "exposed": 3,
+      "fate": {
+        "delete": 8,
+        "edit": 57,
+        "move": 19,
+        "untouched": 6
+      },
+      "later": 52,
+      "moves": 24,
+      "n": 90,
+      "projects": 1,
+      "removed": 89,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 18,
+      "similarity100": 45,
+      "week": 33,
+      "week_fate": {
+        "delete": 6,
+        "edit": 25,
+        "move": 2
+      }
+    },
+    "apollographql/apollo-rs": {
+      "assignments": 6845,
+      "before_week": 78,
+      "early": 75,
+      "eligibility": {
+        "-": 101,
+        "ok": 76
+      },
+      "exact": 111,
+      "exposed": 14,
+      "fate": {
+        "delete": 2,
+        "edit": 156,
+        "move": 1,
+        "untouched": 18
+      },
+      "later": 61,
+      "moves": 37,
+      "n": 177,
+      "projects": 1,
+      "removed": 671,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 63,
+      "similarity100": 111,
+      "week": 81,
+      "week_fate": {
+        "delete": 2,
+        "edit": 79
+      }
+    },
+    "apple/swift-argument-parser": {
+      "assignments": 221,
+      "before_week": 2,
+      "early": 5,
+      "eligibility": {
+        "-": 10,
+        "ok": 5
+      },
+      "exact": 3,
+      "exposed": 0,
+      "fate": {
+        "edit": 15
+      },
+      "later": 10,
+      "moves": 5,
+      "n": 15,
+      "projects": 1,
+      "removed": 6,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 4,
+      "similarity100": 3,
+      "week": 13,
+      "week_fate": {
+        "edit": 13
+      }
+    },
+    "apple/swift-syntax": {
+      "assignments": 30324,
+      "before_week": 249,
+      "early": 277,
+      "eligibility": {
+        "-": 274,
+        "ok": 277,
+        "size": 4
+      },
+      "exact": 331,
+      "exposed": 43,
+      "fate": {
+        "delete": 39,
+        "edit": 343,
+        "move": 155,
+        "untouched": 18
+      },
+      "later": 191,
+      "moves": 109,
+      "n": 555,
+      "projects": 1,
+      "removed": 1893,
+      "reused": 11,
+      "reversed": 0,
+      "risk": 191,
+      "similarity100": 331,
+      "week": 288,
+      "week_fate": {
+        "delete": 33,
+        "edit": 223,
+        "move": 32
+      }
+    },
+    "argoproj/argo": {
+      "assignments": 41861,
+      "before_week": 13,
+      "early": 727,
+      "eligibility": {
+        "-": 520,
+        "ok": 727
+      },
+      "exact": 272,
+      "exposed": 151,
+      "fate": {
+        "delete": 228,
+        "edit": 688,
+        "move": 120,
+        "untouched": 211
+      },
+      "later": 142,
+      "moves": 54,
+      "n": 1247,
+      "projects": 1,
+      "removed": 7719,
+      "reused": 74,
+      "reversed": 0,
+      "risk": 682,
+      "similarity100": 272,
+      "week": 1023,
+      "week_fate": {
+        "delete": 228,
+        "edit": 675,
+        "move": 120
+      }
+    },
+    "babel/minify": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {},
+      "exact": 0,
+      "exposed": 0,
+      "fate": {},
+      "later": 0,
+      "moves": 0,
+      "n": 0,
+      "projects": 0,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "clap-rs/clap": {
+      "assignments": 27346,
+      "before_week": 100,
+      "early": 125,
+      "eligibility": {
+        "-": 308,
+        "ok": 125
+      },
+      "exact": 256,
+      "exposed": 15,
+      "fate": {
+        "delete": 31,
+        "edit": 357,
+        "move": 27,
+        "other": 1,
+        "untouched": 17
+      },
+      "later": 133,
+      "moves": 40,
+      "n": 433,
+      "projects": 1,
+      "removed": 1581,
+      "reused": 2,
+      "reversed": 0,
+      "risk": 107,
+      "similarity100": 256,
+      "week": 316,
+      "week_fate": {
+        "delete": 29,
+        "edit": 269,
+        "move": 17,
+        "other": 1
+      }
+    },
+    "cli/cli": {
+      "assignments": 2518,
+      "before_week": 29,
+      "early": 41,
+      "eligibility": {
+        "-": 56,
+        "ok": 41
+      },
+      "exact": 46,
+      "exposed": 10,
+      "fate": {
+        "delete": 21,
+        "edit": 65,
+        "move": 5,
+        "untouched": 6
+      },
+      "later": 36,
+      "moves": 26,
+      "n": 97,
+      "projects": 1,
+      "removed": 319,
+      "reused": 4,
+      "reversed": 0,
+      "risk": 30,
+      "similarity100": 46,
+      "week": 62,
+      "week_fate": {
+        "delete": 20,
+        "edit": 39,
+        "move": 3
+      }
+    },
+    "dart-lang/pub-dev": {
+      "assignments": 3382,
+      "before_week": 20,
+      "early": 47,
+      "eligibility": {
+        "-": 68,
+        "ok": 47
+      },
+      "exact": 40,
+      "exposed": 6,
+      "fate": {
+        "delete": 15,
+        "edit": 89,
+        "move": 4,
+        "untouched": 7
+      },
+      "later": 71,
+      "moves": 51,
+      "n": 115,
+      "projects": 1,
+      "removed": 368,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 26,
+      "similarity100": 40,
+      "week": 88,
+      "week_fate": {
+        "delete": 15,
+        "edit": 70,
+        "move": 3
+      }
+    },
+    "decorators-squad/eo-yaml": {
+      "assignments": 24,
+      "before_week": 0,
+      "early": 1,
+      "eligibility": {
+        "-": 2,
+        "ok": 1
+      },
+      "exact": 0,
+      "exposed": 0,
+      "fate": {
+        "edit": 1,
+        "untouched": 2
+      },
+      "later": 1,
+      "moves": 3,
+      "n": 3,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 1,
+      "week_fate": {
+        "edit": 1
+      }
+    },
+    "devexpress/devextreme-react": {
+      "assignments": 967,
+      "before_week": 1,
+      "early": 17,
+      "eligibility": {
+        "-": 57,
+        "ok": 17
+      },
+      "exact": 51,
+      "exposed": 2,
+      "fate": {
+        "delete": 2,
+        "edit": 37,
+        "untouched": 35
+      },
+      "later": 18,
+      "moves": 1,
+      "n": 74,
+      "projects": 1,
+      "removed": 52,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 13,
+      "similarity100": 51,
+      "week": 38,
+      "week_fate": {
+        "delete": 2,
+        "edit": 36
+      }
+    },
+    "django/django": {
+      "assignments": 286,
+      "before_week": 2,
+      "early": 2,
+      "eligibility": {
+        "-": 13,
+        "ok": 2
+      },
+      "exact": 11,
+      "exposed": 1,
+      "fate": {
+        "delete": 1,
+        "edit": 10,
+        "untouched": 4
+      },
+      "later": 10,
+      "moves": 11,
+      "n": 15,
+      "projects": 1,
+      "removed": 22,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 2,
+      "similarity100": 11,
+      "week": 9,
+      "week_fate": {
+        "delete": 1,
+        "edit": 8
+      }
+    },
+    "doctrine/migrations": {
+      "assignments": 2085,
+      "before_week": 3,
+      "early": 29,
+      "eligibility": {
+        "-": 305,
+        "ok": 29
+      },
+      "exact": 329,
+      "exposed": 2,
+      "fate": {
+        "delete": 1,
+        "edit": 97,
+        "move": 1,
+        "untouched": 235
+      },
+      "later": 30,
+      "moves": 5,
+      "n": 334,
+      "projects": 1,
+      "removed": 58,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 19,
+      "similarity100": 329,
+      "week": 96,
+      "week_fate": {
+        "delete": 1,
+        "edit": 94,
+        "move": 1
+      }
+    },
+    "dprint/dprint-plugin-typescript": {
+      "assignments": 6595,
+      "before_week": 0,
+      "early": 16,
+      "eligibility": {
+        "-": 69,
+        "ok": 16
+      },
+      "exact": 58,
+      "exposed": 1,
+      "fate": {
+        "edit": 28,
+        "move": 2,
+        "untouched": 55
+      },
+      "later": 20,
+      "moves": 12,
+      "n": 85,
+      "projects": 1,
+      "removed": 51,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 14,
+      "similarity100": 58,
+      "week": 30,
+      "week_fate": {
+        "edit": 28,
+        "move": 2
+      }
+    },
+    "dtolnay/cxx": {
+      "assignments": 10,
+      "before_week": 73,
+      "early": 1,
+      "eligibility": {
+        "-": 345,
+        "ok": 1
+      },
+      "exact": 7,
+      "exposed": 0,
+      "fate": {
+        "delete": 27,
+        "edit": 149,
+        "move": 169,
+        "untouched": 1
+      },
+      "later": 86,
+      "moves": 91,
+      "n": 346,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 7,
+      "week": 272,
+      "week_fate": {
+        "delete": 9,
+        "edit": 117,
+        "move": 146
+      }
+    },
+    "elastic/curator": {
+      "assignments": 0,
+      "before_week": 9,
+      "early": 0,
+      "eligibility": {
+        "-": 35
+      },
+      "exact": 5,
+      "exposed": 0,
+      "fate": {
+        "delete": 6,
+        "edit": 28,
+        "untouched": 1
+      },
+      "later": 10,
+      "moves": 3,
+      "n": 35,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 5,
+      "week": 25,
+      "week_fate": {
+        "edit": 25
+      }
+    },
+    "ember-cli/eslint-plugin-ember": {
+      "assignments": 0,
+      "before_week": 1,
+      "early": 0,
+      "eligibility": {
+        "-": 1
+      },
+      "exact": 0,
+      "exposed": 0,
+      "fate": {
+        "edit": 1
+      },
+      "later": 1,
+      "moves": 1,
+      "n": 1,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "eslint/doctrine": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {},
+      "exact": 0,
+      "exposed": 0,
+      "fate": {},
+      "later": 0,
+      "moves": 0,
+      "n": 0,
+      "projects": 0,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "eslint/eslint": {
+      "assignments": 1416,
+      "before_week": 7,
+      "early": 20,
+      "eligibility": {
+        "-": 503,
+        "ok": 20
+      },
+      "exact": 459,
+      "exposed": 8,
+      "fate": {
+        "delete": 1,
+        "edit": 486,
+        "move": 26,
+        "untouched": 10
+      },
+      "later": 43,
+      "moves": 21,
+      "n": 523,
+      "projects": 1,
+      "removed": 209,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 18,
+      "similarity100": 460,
+      "week": 506,
+      "week_fate": {
+        "edit": 480,
+        "move": 26
+      }
+    },
+    "fhir/sushi": {
+      "assignments": 430,
+      "before_week": 0,
+      "early": 2,
+      "eligibility": {
+        "-": 477,
+        "ok": 2
+      },
+      "exact": 473,
+      "exposed": 0,
+      "fate": {
+        "edit": 28,
+        "move": 268,
+        "untouched": 183
+      },
+      "later": 10,
+      "moves": 8,
+      "n": 479,
+      "projects": 1,
+      "removed": 1,
+      "reused": 268,
+      "reversed": 0,
+      "risk": 1,
+      "similarity100": 473,
+      "week": 296,
+      "week_fate": {
+        "edit": 28,
+        "move": 268
+      }
+    },
+    "getmoto/moto": {
+      "assignments": 10252,
+      "before_week": 40,
+      "early": 116,
+      "eligibility": {
+        "-": 96,
+        "ok": 116
+      },
+      "exact": 117,
+      "exposed": 15,
+      "fate": {
+        "delete": 3,
+        "edit": 163,
+        "move": 1,
+        "untouched": 45
+      },
+      "later": 51,
+      "moves": 28,
+      "n": 212,
+      "projects": 1,
+      "removed": 573,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 109,
+      "similarity100": 117,
+      "week": 127,
+      "week_fate": {
+        "delete": 3,
+        "edit": 123,
+        "move": 1
+      }
+    },
+    "google/yamlfmt": {
+      "assignments": 156,
+      "before_week": 6,
+      "early": 8,
+      "eligibility": {
+        "-": 5,
+        "ok": 8
+      },
+      "exact": 2,
+      "exposed": 1,
+      "fate": {
+        "delete": 1,
+        "edit": 10,
+        "untouched": 2
+      },
+      "later": 8,
+      "moves": 6,
+      "n": 13,
+      "projects": 1,
+      "removed": 14,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 4,
+      "similarity100": 2,
+      "week": 5,
+      "week_fate": {
+        "edit": 5
+      }
+    },
+    "gradleup/shadow": {
+      "assignments": 4319,
+      "before_week": 125,
+      "early": 88,
+      "eligibility": {
+        "-": 129,
+        "ok": 88
+      },
+      "exact": 164,
+      "exposed": 13,
+      "fate": {
+        "delete": 25,
+        "edit": 143,
+        "move": 47,
+        "untouched": 2
+      },
+      "later": 85,
+      "moves": 31,
+      "n": 217,
+      "projects": 1,
+      "removed": 321,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 65,
+      "similarity100": 164,
+      "week": 90,
+      "week_fate": {
+        "delete": 19,
+        "edit": 60,
+        "move": 11
+      }
+    },
+    "hdmf-dev/hdmf": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {
+        "-": 4
+      },
+      "exact": 0,
+      "exposed": 0,
+      "fate": {
+        "edit": 4
+      },
+      "later": 4,
+      "moves": 4,
+      "n": 4,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 4,
+      "week_fate": {
+        "edit": 4
+      }
+    },
+    "helm/helm": {
+      "assignments": 9009,
+      "before_week": 246,
+      "early": 124,
+      "eligibility": {
+        "-": 1221,
+        "ok": 124
+      },
+      "exact": 1099,
+      "exposed": 3,
+      "fate": {
+        "delete": 8,
+        "edit": 270,
+        "move": 240,
+        "untouched": 827
+      },
+      "later": 105,
+      "moves": 24,
+      "n": 1345,
+      "projects": 1,
+      "removed": 389,
+      "reused": 5,
+      "reversed": 0,
+      "risk": 75,
+      "similarity100": 1099,
+      "week": 272,
+      "week_fate": {
+        "delete": 8,
+        "edit": 246,
+        "move": 18
+      }
+    },
+    "horike37/serverless-step-functions": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {},
+      "exact": 0,
+      "exposed": 0,
+      "fate": {},
+      "later": 0,
+      "moves": 0,
+      "n": 0,
+      "projects": 0,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "hylo-lang/hylo": {
+      "assignments": 37597,
+      "before_week": 493,
+      "early": 626,
+      "eligibility": {
+        "-": 671,
+        "ok": 627
+      },
+      "exact": 989,
+      "exposed": 148,
+      "fate": {
+        "delete": 80,
+        "edit": 796,
+        "move": 314,
+        "other": 1,
+        "untouched": 107
+      },
+      "later": 255,
+      "moves": 118,
+      "n": 1298,
+      "projects": 1,
+      "removed": 5403,
+      "reused": 33,
+      "reversed": 0,
+      "risk": 506,
+      "similarity100": 989,
+      "week": 698,
+      "week_fate": {
+        "delete": 64,
+        "edit": 573,
+        "move": 60,
+        "other": 1
+      }
+    },
+    "hypothesisworks/hypothesis": {
+      "assignments": 185,
+      "before_week": 7,
+      "early": 2,
+      "eligibility": {
+        "-": 79,
+        "ok": 2
+      },
+      "exact": 29,
+      "exposed": 0,
+      "fate": {
+        "delete": 1,
+        "edit": 57,
+        "move": 8,
+        "untouched": 15
+      },
+      "later": 34,
+      "moves": 16,
+      "n": 81,
+      "projects": 1,
+      "removed": 4,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 1,
+      "similarity100": 29,
+      "week": 59,
+      "week_fate": {
+        "delete": 1,
+        "edit": 50,
+        "move": 8
+      }
+    },
+    "i18next/i18next-parser": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {
+        "-": 5
+      },
+      "exact": 2,
+      "exposed": 0,
+      "fate": {
+        "edit": 2,
+        "untouched": 3
+      },
+      "later": 2,
+      "moves": 1,
+      "n": 5,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 2,
+      "week": 2,
+      "week_fate": {
+        "edit": 2
+      }
+    },
+    "intel/rohd": {
+      "assignments": 837,
+      "before_week": 1,
+      "early": 15,
+      "eligibility": {
+        "-": 20,
+        "ok": 15
+      },
+      "exact": 13,
+      "exposed": 3,
+      "fate": {
+        "edit": 22,
+        "untouched": 13
+      },
+      "later": 15,
+      "moves": 13,
+      "n": 35,
+      "projects": 1,
+      "removed": 140,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 13,
+      "similarity100": 13,
+      "week": 21,
+      "week_fate": {
+        "edit": 21
+      }
+    },
+    "ipython/traitlets": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {
+        "-": 14
+      },
+      "exact": 7,
+      "exposed": 0,
+      "fate": {
+        "delete": 1,
+        "edit": 11,
+        "untouched": 2
+      },
+      "later": 6,
+      "moves": 3,
+      "n": 14,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 7,
+      "week": 12,
+      "week_fate": {
+        "delete": 1,
+        "edit": 11
+      }
+    },
+    "jetbrains/exposed": {
+      "assignments": 10660,
+      "before_week": 8,
+      "early": 104,
+      "eligibility": {
+        "-": 1055,
+        "ok": 104
+      },
+      "exact": 36,
+      "exposed": 7,
+      "fate": {
+        "delete": 9,
+        "edit": 1086,
+        "move": 5,
+        "untouched": 59
+      },
+      "later": 83,
+      "moves": 36,
+      "n": 1159,
+      "projects": 1,
+      "removed": 215,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 49,
+      "similarity100": 36,
+      "week": 1092,
+      "week_fate": {
+        "delete": 9,
+        "edit": 1078,
+        "move": 5
+      }
+    },
+    "jhillyerd/enmime": {
+      "assignments": 216,
+      "before_week": 0,
+      "early": 1,
+      "eligibility": {
+        "-": 4,
+        "ok": 1
+      },
+      "exact": 5,
+      "exposed": 0,
+      "fate": {
+        "edit": 5
+      },
+      "later": 2,
+      "moves": 2,
+      "n": 5,
+      "projects": 1,
+      "removed": 1,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 1,
+      "similarity100": 5,
+      "week": 5,
+      "week_fate": {
+        "edit": 5
+      }
+    },
+    "jhump/protoreflect": {
+      "assignments": 6007,
+      "before_week": 152,
+      "early": 28,
+      "eligibility": {
+        "-": 204,
+        "ok": 28
+      },
+      "exact": 128,
+      "exposed": 10,
+      "fate": {
+        "delete": 7,
+        "edit": 189,
+        "move": 2,
+        "untouched": 34
+      },
+      "later": 15,
+      "moves": 6,
+      "n": 232,
+      "projects": 1,
+      "removed": 1224,
+      "reused": 2,
+      "reversed": 0,
+      "risk": 26,
+      "similarity100": 128,
+      "week": 46,
+      "week_fate": {
+        "edit": 44,
+        "move": 2
+      }
+    },
+    "jimhester/lintr": {
+      "assignments": 324,
+      "before_week": 5,
+      "early": 7,
+      "eligibility": {
+        "-": 25,
+        "ok": 7
+      },
+      "exact": 10,
+      "exposed": 0,
+      "fate": {
+        "edit": 22,
+        "move": 1,
+        "untouched": 9
+      },
+      "later": 19,
+      "moves": 20,
+      "n": 32,
+      "projects": 1,
+      "removed": 6,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 4,
+      "similarity100": 10,
+      "week": 18,
+      "week_fate": {
+        "edit": 18
+      }
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "assignments": 4416,
+      "before_week": 128,
+      "early": 176,
+      "eligibility": {
+        "-": 185,
+        "ok": 176
+      },
+      "exact": 184,
+      "exposed": 51,
+      "fate": {
+        "delete": 33,
+        "edit": 259,
+        "move": 61,
+        "untouched": 8
+      },
+      "later": 119,
+      "moves": 41,
+      "n": 361,
+      "projects": 1,
+      "removed": 640,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 126,
+      "similarity100": 184,
+      "week": 225,
+      "week_fate": {
+        "delete": 13,
+        "edit": 194,
+        "move": 18
+      }
+    },
+    "julialang/juliasyntax.jl": {
+      "assignments": 5099,
+      "before_week": 3,
+      "early": 12,
+      "eligibility": {
+        "-": 9,
+        "ok": 12
+      },
+      "exact": 16,
+      "exposed": 0,
+      "fate": {
+        "edit": 15,
+        "move": 1,
+        "untouched": 5
+      },
+      "later": 10,
+      "moves": 5,
+      "n": 21,
+      "projects": 1,
+      "removed": 126,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 10,
+      "similarity100": 16,
+      "week": 13,
+      "week_fate": {
+        "edit": 13
+      }
+    },
+    "laravel/framework": {
+      "assignments": 1094,
+      "before_week": 4,
+      "early": 24,
+      "eligibility": {
+        "-": 37,
+        "ok": 24
+      },
+      "exact": 12,
+      "exposed": 1,
+      "fate": {
+        "edit": 52,
+        "move": 3,
+        "untouched": 6
+      },
+      "later": 45,
+      "moves": 28,
+      "n": 61,
+      "projects": 1,
+      "removed": 15,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 10,
+      "similarity100": 12,
+      "week": 51,
+      "week_fate": {
+        "edit": 50,
+        "move": 1
+      }
+    },
+    "microsoft/kiota": {
+      "assignments": 7282,
+      "before_week": 75,
+      "early": 165,
+      "eligibility": {
+        "-": 278,
+        "ok": 166
+      },
+      "exact": 209,
+      "exposed": 32,
+      "fate": {
+        "delete": 42,
+        "edit": 246,
+        "move": 42,
+        "untouched": 114
+      },
+      "later": 115,
+      "moves": 43,
+      "n": 444,
+      "projects": 1,
+      "removed": 929,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 120,
+      "similarity100": 209,
+      "week": 255,
+      "week_fate": {
+        "delete": 34,
+        "edit": 180,
+        "move": 41
+      }
+    },
+    "mozilla/nunjucks": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {},
+      "exact": 0,
+      "exposed": 0,
+      "fate": {},
+      "later": 0,
+      "moves": 0,
+      "n": 0,
+      "projects": 0,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "mpmath/mpmath": {
+      "assignments": 152,
+      "before_week": 1,
+      "early": 1,
+      "eligibility": {
+        "-": 131,
+        "ok": 1
+      },
+      "exact": 110,
+      "exposed": 0,
+      "fate": {
+        "delete": 3,
+        "edit": 30,
+        "untouched": 99
+      },
+      "later": 19,
+      "moves": 3,
+      "n": 132,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 110,
+      "week": 32,
+      "week_fate": {
+        "delete": 3,
+        "edit": 29
+      }
+    },
+    "neurodatawithoutborders/pynwb": {
+      "assignments": 0,
+      "before_week": 4,
+      "early": 0,
+      "eligibility": {
+        "-": 15
+      },
+      "exact": 5,
+      "exposed": 0,
+      "fate": {
+        "edit": 11,
+        "untouched": 4
+      },
+      "later": 11,
+      "moves": 11,
+      "n": 15,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 5,
+      "week": 7,
+      "week_fate": {
+        "edit": 7
+      }
+    },
+    "nix-community/nixpkgs-fmt": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {},
+      "exact": 0,
+      "exposed": 0,
+      "fate": {},
+      "later": 0,
+      "moves": 0,
+      "n": 0,
+      "projects": 0,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "pallets/click": {
+      "assignments": 0,
+      "before_week": 1,
+      "early": 0,
+      "eligibility": {
+        "-": 11
+      },
+      "exact": 5,
+      "exposed": 0,
+      "fate": {
+        "edit": 8,
+        "move": 1,
+        "untouched": 2
+      },
+      "later": 9,
+      "moves": 11,
+      "n": 11,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 5,
+      "week": 8,
+      "week_fate": {
+        "edit": 7,
+        "move": 1
+      }
+    },
+    "pallets/flask": {
+      "assignments": 406,
+      "before_week": 1,
+      "early": 1,
+      "eligibility": {
+        "-": 13,
+        "ok": 1
+      },
+      "exact": 10,
+      "exposed": 0,
+      "fate": {
+        "delete": 2,
+        "edit": 4,
+        "untouched": 8
+      },
+      "later": 6,
+      "moves": 9,
+      "n": 14,
+      "projects": 1,
+      "removed": 28,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 1,
+      "similarity100": 10,
+      "week": 5,
+      "week_fate": {
+        "delete": 2,
+        "edit": 3
+      }
+    },
+    "paustint/soql-parser-js": {
+      "assignments": 22,
+      "before_week": 0,
+      "early": 1,
+      "eligibility": {
+        "-": 4,
+        "ok": 1
+      },
+      "exact": 4,
+      "exposed": 0,
+      "fate": {
+        "edit": 2,
+        "untouched": 3
+      },
+      "later": 2,
+      "moves": 2,
+      "n": 5,
+      "projects": 1,
+      "removed": 2,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 1,
+      "similarity100": 4,
+      "week": 2,
+      "week_fate": {
+        "edit": 2
+      }
+    },
+    "phoenixframework/phoenix": {
+      "assignments": 1432,
+      "before_week": 11,
+      "early": 8,
+      "eligibility": {
+        "-": 45,
+        "ok": 8
+      },
+      "exact": 29,
+      "exposed": 1,
+      "fate": {
+        "delete": 4,
+        "edit": 44,
+        "move": 4,
+        "untouched": 1
+      },
+      "later": 34,
+      "moves": 20,
+      "n": 53,
+      "projects": 1,
+      "removed": 33,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 8,
+      "similarity100": 29,
+      "week": 41,
+      "week_fate": {
+        "delete": 4,
+        "edit": 33,
+        "move": 4
+      }
+    },
+    "phpactor/phpactor": {
+      "assignments": 2372,
+      "before_week": 34,
+      "early": 68,
+      "eligibility": {
+        "-": 132,
+        "ok": 68
+      },
+      "exact": 73,
+      "exposed": 5,
+      "fate": {
+        "delete": 4,
+        "edit": 94,
+        "move": 9,
+        "untouched": 93
+      },
+      "later": 53,
+      "moves": 45,
+      "n": 200,
+      "projects": 1,
+      "removed": 162,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 43,
+      "similarity100": 73,
+      "week": 73,
+      "week_fate": {
+        "delete": 3,
+        "edit": 63,
+        "move": 7
+      }
+    },
+    "platers/obsidian-linter": {
+      "assignments": 644,
+      "before_week": 7,
+      "early": 10,
+      "eligibility": {
+        "-": 35,
+        "ok": 10
+      },
+      "exact": 10,
+      "exposed": 0,
+      "fate": {
+        "edit": 44,
+        "untouched": 1
+      },
+      "later": 35,
+      "moves": 10,
+      "n": 45,
+      "projects": 1,
+      "removed": 4,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 4,
+      "similarity100": 10,
+      "week": 37,
+      "week_fate": {
+        "edit": 37
+      }
+    },
+    "projectevergreen/wcc": {
+      "assignments": 225,
+      "before_week": 6,
+      "early": 7,
+      "eligibility": {
+        "-": 17,
+        "ok": 7
+      },
+      "exact": 8,
+      "exposed": 0,
+      "fate": {
+        "edit": 23,
+        "move": 1
+      },
+      "later": 14,
+      "moves": 9,
+      "n": 24,
+      "projects": 1,
+      "removed": 16,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 4,
+      "similarity100": 8,
+      "week": 18,
+      "week_fate": {
+        "edit": 18
+      }
+    },
+    "psf/black": {
+      "assignments": 54,
+      "before_week": 11,
+      "early": 1,
+      "eligibility": {
+        "-": 290,
+        "ok": 1
+      },
+      "exact": 191,
+      "exposed": 0,
+      "fate": {
+        "edit": 121,
+        "move": 91,
+        "untouched": 79
+      },
+      "later": 64,
+      "moves": 16,
+      "n": 291,
+      "projects": 1,
+      "removed": 1,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 1,
+      "similarity100": 191,
+      "week": 201,
+      "week_fate": {
+        "edit": 111,
+        "move": 90
+      }
+    },
+    "pyccel/pyccel": {
+      "assignments": 572,
+      "before_week": 4,
+      "early": 8,
+      "eligibility": {
+        "-": 63,
+        "ok": 8
+      },
+      "exact": 49,
+      "exposed": 2,
+      "fate": {
+        "delete": 5,
+        "edit": 60,
+        "move": 6
+      },
+      "later": 33,
+      "moves": 39,
+      "n": 71,
+      "projects": 1,
+      "removed": 124,
+      "reused": 5,
+      "reversed": 0,
+      "risk": 6,
+      "similarity100": 49,
+      "week": 67,
+      "week_fate": {
+        "delete": 5,
+        "edit": 56,
+        "move": 6
+      }
+    },
+    "pydata/xarray": {
+      "assignments": 6440,
+      "before_week": 18,
+      "early": 27,
+      "eligibility": {
+        "-": 59,
+        "ok": 27
+      },
+      "exact": 29,
+      "exposed": 2,
+      "fate": {
+        "delete": 1,
+        "edit": 77,
+        "move": 7,
+        "untouched": 1
+      },
+      "later": 62,
+      "moves": 26,
+      "n": 86,
+      "projects": 1,
+      "removed": 782,
+      "reused": 6,
+      "reversed": 0,
+      "risk": 15,
+      "similarity100": 29,
+      "week": 67,
+      "week_fate": {
+        "delete": 1,
+        "edit": 65,
+        "move": 1
+      }
+    },
+    "pypa/setuptools": {
+      "assignments": 14637,
+      "before_week": 17,
+      "early": 80,
+      "eligibility": {
+        "-": 367,
+        "ok": 80
+      },
+      "exact": 341,
+      "exposed": 23,
+      "fate": {
+        "delete": 102,
+        "edit": 142,
+        "move": 183,
+        "untouched": 20
+      },
+      "later": 62,
+      "moves": 37,
+      "n": 447,
+      "projects": 1,
+      "removed": 3513,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 76,
+      "similarity100": 341,
+      "week": 410,
+      "week_fate": {
+        "delete": 95,
+        "edit": 132,
+        "move": 183
+      }
+    },
+    "pyqtgraph/pyqtgraph": {
+      "assignments": 900,
+      "before_week": 16,
+      "early": 9,
+      "eligibility": {
+        "-": 330,
+        "ok": 9
+      },
+      "exact": 175,
+      "exposed": 6,
+      "fate": {
+        "delete": 7,
+        "edit": 205,
+        "move": 2,
+        "untouched": 125
+      },
+      "later": 48,
+      "moves": 14,
+      "n": 339,
+      "projects": 1,
+      "removed": 497,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 7,
+      "similarity100": 175,
+      "week": 198,
+      "week_fate": {
+        "delete": 7,
+        "edit": 189,
+        "move": 2
+      }
+    },
+    "pytest-dev/pytest": {
+      "assignments": 604,
+      "before_week": 16,
+      "early": 3,
+      "eligibility": {
+        "-": 49,
+        "ok": 3
+      },
+      "exact": 29,
+      "exposed": 0,
+      "fate": {
+        "delete": 8,
+        "edit": 36,
+        "move": 7,
+        "untouched": 1
+      },
+      "later": 32,
+      "moves": 17,
+      "n": 52,
+      "projects": 1,
+      "removed": 14,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 2,
+      "similarity100": 29,
+      "week": 35,
+      "week_fate": {
+        "delete": 7,
+        "edit": 28
+      }
+    },
+    "pytest-dev/pytest-xdist": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {},
+      "exact": 0,
+      "exposed": 0,
+      "fate": {},
+      "later": 0,
+      "moves": 0,
+      "n": 0,
+      "projects": 0,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "python-attrs/attrs": {
+      "assignments": 80,
+      "before_week": 1,
+      "early": 1,
+      "eligibility": {
+        "-": 20,
+        "ok": 1
+      },
+      "exact": 17,
+      "exposed": 0,
+      "fate": {
+        "delete": 8,
+        "edit": 10,
+        "move": 3
+      },
+      "later": 14,
+      "moves": 13,
+      "n": 21,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 17,
+      "week": 20,
+      "week_fate": {
+        "delete": 8,
+        "edit": 10,
+        "move": 2
+      }
+    },
+    "raphlinus/pulldown-cmark": {
+      "assignments": 4428,
+      "before_week": 5,
+      "early": 18,
+      "eligibility": {
+        "-": 113,
+        "ok": 19
+      },
+      "exact": 125,
+      "exposed": 0,
+      "fate": {
+        "delete": 1,
+        "edit": 48,
+        "move": 31,
+        "untouched": 52
+      },
+      "later": 23,
+      "moves": 4,
+      "n": 132,
+      "projects": 1,
+      "removed": 51,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 12,
+      "similarity100": 125,
+      "week": 75,
+      "week_fate": {
+        "delete": 1,
+        "edit": 43,
+        "move": 31
+      }
+    },
+    "s-knibbs/dataclasses-jsonschema": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {},
+      "exact": 0,
+      "exposed": 0,
+      "fate": {},
+      "later": 0,
+      "moves": 0,
+      "n": 0,
+      "projects": 0,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 0,
+      "week": 0,
+      "week_fate": {}
+    },
+    "sanctuary-js/sanctuary": {
+      "assignments": 0,
+      "before_week": 1,
+      "early": 0,
+      "eligibility": {
+        "-": 2
+      },
+      "exact": 2,
+      "exposed": 0,
+      "fate": {
+        "edit": 1,
+        "untouched": 1
+      },
+      "later": 1,
+      "moves": 1,
+      "n": 2,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 2,
+      "week": 0,
+      "week_fate": {}
+    },
+    "scalameta/scalameta": {
+      "assignments": 4256,
+      "before_week": 4,
+      "early": 83,
+      "eligibility": {
+        "-": 219,
+        "ok": 83
+      },
+      "exact": 269,
+      "exposed": 8,
+      "fate": {
+        "delete": 12,
+        "edit": 205,
+        "move": 47,
+        "untouched": 38
+      },
+      "later": 87,
+      "moves": 27,
+      "n": 302,
+      "projects": 1,
+      "removed": 252,
+      "reused": 3,
+      "reversed": 0,
+      "risk": 67,
+      "similarity100": 269,
+      "week": 260,
+      "week_fate": {
+        "delete": 12,
+        "edit": 201,
+        "move": 47
+      }
+    },
+    "scikit-build/scikit-build-core": {
+      "assignments": 404,
+      "before_week": 13,
+      "early": 13,
+      "eligibility": {
+        "-": 70,
+        "ok": 13
+      },
+      "exact": 62,
+      "exposed": 1,
+      "fate": {
+        "delete": 4,
+        "edit": 40,
+        "move": 8,
+        "untouched": 31
+      },
+      "later": 38,
+      "moves": 17,
+      "n": 83,
+      "projects": 1,
+      "removed": 44,
+      "reused": 6,
+      "reversed": 0,
+      "risk": 8,
+      "similarity100": 62,
+      "week": 39,
+      "week_fate": {
+        "delete": 4,
+        "edit": 27,
+        "move": 8
+      }
+    },
+    "sdv-dev/rdt": {
+      "assignments": 0,
+      "before_week": 1,
+      "early": 0,
+      "eligibility": {
+        "-": 25
+      },
+      "exact": 7,
+      "exposed": 0,
+      "fate": {
+        "edit": 23,
+        "move": 1,
+        "untouched": 1
+      },
+      "later": 8,
+      "moves": 5,
+      "n": 25,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 7,
+      "week": 23,
+      "week_fate": {
+        "edit": 22,
+        "move": 1
+      }
+    },
+    "semantic-release/semantic-release": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {
+        "-": 10
+      },
+      "exact": 1,
+      "exposed": 0,
+      "fate": {
+        "delete": 2,
+        "edit": 7,
+        "untouched": 1
+      },
+      "later": 5,
+      "moves": 2,
+      "n": 10,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 1,
+      "week": 9,
+      "week_fate": {
+        "delete": 2,
+        "edit": 7
+      }
+    },
+    "serverless/serverless": {
+      "assignments": 21806,
+      "before_week": 143,
+      "early": 276,
+      "eligibility": {
+        "-": 1004,
+        "ok": 277
+      },
+      "exact": 1015,
+      "exposed": 42,
+      "fate": {
+        "delete": 139,
+        "edit": 723,
+        "move": 221,
+        "untouched": 198
+      },
+      "later": 266,
+      "moves": 201,
+      "n": 1281,
+      "projects": 1,
+      "removed": 1151,
+      "reused": 4,
+      "reversed": 0,
+      "risk": 223,
+      "similarity100": 1016,
+      "week": 940,
+      "week_fate": {
+        "delete": 139,
+        "edit": 669,
+        "move": 132
+      }
+    },
+    "sphinx-doc/sphinx": {
+      "assignments": 16148,
+      "before_week": 60,
+      "early": 18,
+      "eligibility": {
+        "-": 354,
+        "ok": 18
+      },
+      "exact": 266,
+      "exposed": 5,
+      "fate": {
+        "delete": 4,
+        "edit": 227,
+        "move": 78,
+        "untouched": 63
+      },
+      "later": 111,
+      "moves": 38,
+      "n": 372,
+      "projects": 1,
+      "removed": 11338,
+      "reused": 77,
+      "reversed": 0,
+      "risk": 16,
+      "similarity100": 266,
+      "week": 249,
+      "week_fate": {
+        "delete": 4,
+        "edit": 168,
+        "move": 77
+      }
+    },
+    "stac-utils/pystac": {
+      "assignments": 0,
+      "before_week": 5,
+      "early": 0,
+      "eligibility": {
+        "-": 187
+      },
+      "exact": 86,
+      "exposed": 0,
+      "fate": {
+        "delete": 1,
+        "edit": 134,
+        "move": 7,
+        "untouched": 45
+      },
+      "later": 11,
+      "moves": 15,
+      "n": 187,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 86,
+      "week": 137,
+      "week_fate": {
+        "delete": 1,
+        "edit": 129,
+        "move": 7
+      }
+    },
+    "sympy/sympy": {
+      "assignments": 2341,
+      "before_week": 11,
+      "early": 11,
+      "eligibility": {
+        "-": 120,
+        "ok": 11
+      },
+      "exact": 92,
+      "exposed": 0,
+      "fate": {
+        "delete": 3,
+        "edit": 74,
+        "move": 8,
+        "untouched": 46
+      },
+      "later": 55,
+      "moves": 28,
+      "n": 131,
+      "projects": 1,
+      "removed": 16,
+      "reused": 3,
+      "reversed": 0,
+      "risk": 8,
+      "similarity100": 92,
+      "week": 74,
+      "week_fate": {
+        "delete": 3,
+        "edit": 63,
+        "move": 8
+      }
+    },
+    "systemd/mkosi": {
+      "assignments": 2143,
+      "before_week": 46,
+      "early": 21,
+      "eligibility": {
+        "-": 176,
+        "ok": 21
+      },
+      "exact": 115,
+      "exposed": 0,
+      "fate": {
+        "delete": 6,
+        "edit": 112,
+        "move": 23,
+        "untouched": 56
+      },
+      "later": 80,
+      "moves": 46,
+      "n": 197,
+      "projects": 1,
+      "removed": 73,
+      "reused": 3,
+      "reversed": 0,
+      "risk": 17,
+      "similarity100": 115,
+      "week": 95,
+      "week_fate": {
+        "delete": 6,
+        "edit": 69,
+        "move": 20
+      }
+    },
+    "theacodes/nox": {
+      "assignments": 0,
+      "before_week": 0,
+      "early": 0,
+      "eligibility": {
+        "-": 1
+      },
+      "exact": 1,
+      "exposed": 0,
+      "fate": {
+        "edit": 1
+      },
+      "later": 1,
+      "moves": 1,
+      "n": 1,
+      "projects": 1,
+      "removed": 0,
+      "reused": 0,
+      "reversed": 0,
+      "risk": 0,
+      "similarity100": 1,
+      "week": 1,
+      "week_fate": {
+        "edit": 1
+      }
+    },
+    "tobymao/sqlglot": {
+      "assignments": 418,
+      "before_week": 18,
+      "early": 8,
+      "eligibility": {
+        "-": 19,
+        "ok": 8
+      },
+      "exact": 3,
+      "exposed": 0,
+      "fate": {
+        "delete": 2,
+        "edit": 23,
+        "move": 2
+      },
+      "later": 23,
+      "moves": 17,
+      "n": 27,
+      "projects": 1,
+      "removed": 18,
+      "reused": 2,
+      "reversed": 0,
+      "risk": 7,
+      "similarity100": 3,
+      "week": 9,
+      "week_fate": {
+        "delete": 1,
+        "edit": 8
+      }
+    },
+    "vyperlang/vyper": {
+      "assignments": 14402,
+      "before_week": 33,
+      "early": 110,
+      "eligibility": {
+        "-": 346,
+        "ok": 110
+      },
+      "exact": 323,
+      "exposed": 21,
+      "fate": {
+        "delete": 16,
+        "edit": 378,
+        "move": 36,
+        "untouched": 26
+      },
+      "later": 122,
+      "moves": 27,
+      "n": 456,
+      "projects": 1,
+      "removed": 1241,
+      "reused": 1,
+      "reversed": 0,
+      "risk": 85,
+      "similarity100": 323,
+      "week": 397,
+      "week_fate": {
+        "delete": 15,
+        "edit": 347,
+        "move": 35
+      }
+    }
+  },
+  "warnings": {
+    "jetbrains/exposed": 1
+  }
+}

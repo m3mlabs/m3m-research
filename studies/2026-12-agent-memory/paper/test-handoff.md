@@ -1,0 +1,17 @@
+# Does a writer preserve the requirement a test will check?
+
+The [earlier timing audit](specification-time.md) chose one initially failing test per public repair by a digest and classified the obligation at its point of failure. In 32 of the 114 repairs with pre-opening comments, the request left it open and the comments supplied direct support. That is an opportunity to preserve something in a handoff. The [24 calibrated choices](triage-decisions.md) were nominated from the discussions. This audit starts from the tests. It complements the fixed choices by including behavior that seems unimportant to the humans in the discussion.
+
+We know the original grades for the earlier packet and checkout, the timing audit and example notes, the 60 masked readings of ordinary returns in the new [unannounced study](unmarked.md) and collection progress. The new participant grades are being computed. We have not opened them, inspected their patches or joined the new conditions to any outcome. These additional readings cannot change a grade or any main analysis.
+
+## Keep the whole frame
+
+Read all 114 notes, including abstentions. Show only the previously worded test obligation and the earlier handoff, in order of the digest of `carry-test|` followed by the issue assignment identifier. Hide the source label, request, thread, code, grade, new reader trace and other evidence. Content can reveal the identity of a job. The same AI assessor has read several of these texts before.
+
+Apply the direct, competing, both, partial, none and unjudgeable distinctions of the timing audit. Use the note alone. Proposals count if they explicitly recommend or unequivocally exemplify the required action. Include clear consequences of specified rules. Questions that leave the choice unresolved and failures that give only the trigger count at most as partial. A conflicting behavior for a different case does not count against a direct statement. Mark sensitive interpretations of direct support. Treat abstentions as none. Give a short reason. Repeat in another order on the first forty by digest of `reread-test|` and identifier, hiding earlier marks. Retain the original grades and all disagreements. Save both readings before inspecting the new repair grades.
+
+## Link the test back to the history
+
+First give a table by the original first support time, including the 32 opportunities. Check narrower readings, replacement with the second assessments and stability when omitting each project. Keep any note that states a behavior missing from the earlier language separate from a verified transfer. An invention or inference by a writer can match a later requirement.
+
+For each group compare the selected test itself and the whole job in all four unannounced conditions, first execution and two passes. Show the note's gains and losses with the discussion absent and present, and the effect of the discussion alone. Divide the 32 according to whether the note was direct, and show full note and discussion delivery before editing in each assignment. Report technical uncertainty. Use the initial committed schedule, including the ten reused reader assignments. Compare to the packet and the checkout with an explicit discussion path descriptively. The set of potentially helpful decisions is not itself a random sample, and a test may still depend on other behavior. Seeing a full source does not establish that the reader needed it.

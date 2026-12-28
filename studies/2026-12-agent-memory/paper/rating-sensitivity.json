@@ -1,0 +1,120 @@
+{
+  "named": {
+    "all": {
+      "all": {
+        "histories_to_erase": 10,
+        "labels": 1984,
+        "labels_to_erase": 30,
+        "lower": -0.796875,
+        "upper": 0.9791666666666666
+      },
+      "generous": 0.21354166666666666,
+      "n": 64,
+      "observed": 0.22916666666666666,
+      "switch": {
+        "histories_to_erase": 14,
+        "labels": 345,
+        "labels_to_erase": 30,
+        "lower": -0.734375,
+        "upper": 0.9479166666666666
+      }
+    },
+    "capture": {
+      "all": {
+        "histories_to_erase": 6,
+        "labels": 694,
+        "labels_to_erase": 22,
+        "lower": -0.71875,
+        "upper": 0.96875
+      },
+      "generous": 0.3125,
+      "n": 32,
+      "observed": 0.34375,
+      "switch": {
+        "histories_to_erase": 10,
+        "labels": 120,
+        "labels_to_erase": 22,
+        "lower": -0.59375,
+        "upper": 0.90625
+      }
+    },
+    "upkeep": {
+      "all": {
+        "histories_to_erase": 4,
+        "labels": 1290,
+        "labels_to_erase": 11,
+        "lower": -0.875,
+        "upper": 0.9895833333333334
+      },
+      "generous": 0.11458333333333333,
+      "n": 32,
+      "observed": 0.11458333333333333,
+      "switch": {
+        "histories_to_erase": 4,
+        "labels": 225,
+        "labels_to_erase": 11,
+        "lower": -0.875,
+        "upper": 0.9895833333333334
+      }
+    }
+  },
+  "responsible": {
+    "all": {
+      "all": {
+        "histories_to_erase": 46,
+        "labels": 857,
+        "labels_to_erase": 119,
+        "lower": -0.015625,
+        "upper": 0.796875
+      },
+      "generous": 0.7265625,
+      "n": 64,
+      "observed": 0.71875,
+      "switch": {
+        "histories_to_erase": 47,
+        "labels": 157,
+        "labels_to_erase": 123,
+        "lower": -0.0078125,
+        "upper": 0.734375
+      }
+    },
+    "capture": {
+      "all": {
+        "histories_to_erase": 18,
+        "labels": 260,
+        "labels_to_erase": 36,
+        "lower": -0.03125,
+        "upper": 0.71875
+      },
+      "generous": 0.578125,
+      "n": 32,
+      "observed": 0.5625,
+      "switch": {
+        "histories_to_erase": 19,
+        "labels": 50,
+        "labels_to_erase": 36,
+        "lower": -0.015625,
+        "upper": 0.59375
+      }
+    },
+    "upkeep": {
+      "all": {
+        "histories_to_erase": 28,
+        "labels": 597,
+        "labels_to_erase": 84,
+        "lower": 0.0,
+        "upper": 0.875
+      },
+      "generous": 0.875,
+      "n": 32,
+      "observed": 0.875,
+      "switch": {
+        "histories_to_erase": 28,
+        "labels": 107,
+        "labels_to_erase": 88,
+        "lower": 0.0,
+        "upper": 0.875
+      }
+    }
+  }
+}

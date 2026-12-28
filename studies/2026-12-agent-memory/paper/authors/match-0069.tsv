@@ -1,0 +1,12 @@
+69	other	-	na		The inheritance cache covers base fields and gives no rule for traversing dictionary arguments to register nested definitions.
+70	states	yes	na	S3.3 S3.4 T15	The explanation and example explicitly protect an integer receiver from swallowing the member dot.
+71	other	-	na		Recognizing parenthesized signatures gives no calling convention for the shared bracket parser.
+72	states	yes	na	I3 D4 S4.13	The incomplete expression and its role in continuing multiline input provide the earlier rule behind the whitespace case.
+73	states	yes	na	S1.4	The note explicitly requires case-insensitive membership checks to select a calendar implementation.
+74	states	yes	na	S2.4 S2.5	The note says to remove the null arm alone and reconstruct the remaining union.
+75	other	-	neutral		The alias and rename advice concerns label equivalence and deletion without identifying where desired labels are read from.
+76	other	-	na		The unit token's category gives no distinction between a field name and a nested function in a parameter list.
+77	other	-	neutral		Describing minimal logging features and stage creation leaves the actual contents of the log group properties unspecified.
+78	states	yes	na	D13 T26 S1.2	The note explicitly requires the common quantile method to handle Dataset results as well as DataArray.
+79	states	yes	na	T16 T17 S2.11	The dotted argument tuple's distinct keyword treatment is explicit and would be lost by generic quoting.
+80	other	-	na		The note does not address closing token diagnostics or the optional comma hint in other blocks.

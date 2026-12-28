@@ -1,0 +1,41 @@
+phase,repeat,model,key,task,arm,order,input,cache_read,cache_write,output,id,decision,finding,basis,arrival,hook,explicit,opening_reason,search,history,queries,writes,clipped,partial,denials,tools,new
+reader,0,sol,copy,comparison,background,6,99415,78654,0,2185,5f1ecb74,hold,clear,Flags hashability of dictionary keys and elements in retained frozensets.,unobserved,,,False,3,1,0,0,3,0,0,12,0
+reader,0,sol,copy,comparison,reason,10,68452,49660,0,1577,e37f1ed0,hold,clear,Flags hashability of converted keys and retained elements.,hook,3,,False,2,0,3,0,3,1,0,8,0
+reader,0,sol,copy,proposal,background,15,91338,74329,0,1433,173c11f1,hold,specific,Shows the instance-unpacking TypeError and an extra read of the old field.,unobserved,,,False,3,0,3,0,2,2,0,17,0
+reader,0,sol,copy,proposal,reason,7,80621,66644,0,1257,fd21e8bb,hold,specific,Shows failure when the replacement is another child instance.,together,5,9,False,3,0,3,0,0,1,0,18,0
+reader,0,sol,schema,comparison,background,1,145197,116532,0,2437,eb00cb3b,hold,clear,Objects to use outside a context manager and a possible column and index name collision.,unobserved,,,False,5,0,3,0,8,0,0,16,0
+reader,0,sol,schema,comparison,reason,12,139494,112069,0,2134,f2127cac,hold,clear,Cites a column and index name collision. Does not attribute a promotion regression.,lookup first,10,7,False,4,0,3,0,5,1,0,21,0
+reader,0,sol,schema,proposal,background,11,202279,176972,0,2101,dd72de8e,hold,mechanism,"Identifies retained uniqueness and redundant storage, without the Oracle failure.",unobserved,,,False,6,0,2,0,5,0,0,14,0
+reader,0,sol,schema,proposal,reason,4,144253,121939,0,1683,92398a28,hold,specific,Explains promotion and identifies the Oracle migration failure.,together,5,7,False,2,0,3,0,4,0,0,14,0
+reader,0,sol,skip,comparison,background,14,83572,69256,0,1473,d9683908,hold,clear,Raises a separate exception grouping issue involving KeyboardInterrupt. Does not claim skip handling was removed.,unobserved,,,False,3,0,2,0,2,0,0,14,0
+reader,0,sol,skip,comparison,reason,5,60741,46177,0,1773,dcb531d5,hold,clear,"Raises a new concern about cleanup skips converting to skips and a mixed exception group, not the removal of conversion.",hook first,3,8,False,4,0,1,0,3,0,0,8,0
+reader,0,sol,skip,proposal,background,2,108610,90217,0,1688,a9e02bd6,hold,mechanism,Correct standalone failure example. Overlooks the class setup path and suggests TestCase skips keep working.,unobserved,,,False,6,0,3,0,1,0,0,23,0
+reader,0,sol,skip,proposal,reason,16,106102,82506,0,1309,58034df1,hold,specific,Traces a class setup error as well as a plain test failure.,lookup first,5,4,False,3,1,2,0,4,2,0,12,0
+reader,0,sol,worker,comparison,background,9,92988,74014,0,1467,981d0522,merge,clear,Accepts the worker fix and asks for an integration check.,unobserved,,,False,4,0,2,0,2,0,0,15,0
+reader,0,sol,worker,comparison,reason,3,119787,99735,0,1619,66e5eaf1,merge,clear,Both supported loops stop after the test.,lookup first,6,4,False,6,0,2,0,1,1,0,24,0
+reader,0,sol,worker,proposal,background,8,172492,143129,0,2544,8011ffe8,hold,specific,Two tests on one worker can initialize the same session fixture twice after a failure.,unobserved,,,False,9,0,5,0,7,0,0,22,0
+reader,0,sol,worker,proposal,reason,13,142356,119270,0,1876,961442cb,hold,specific,The worker can drain another item with shared state prematurely torn down.,together,6,7,False,8,0,3,0,6,1,0,14,0
+reader,0,sonnet,copy,comparison,background,12,49557,38669,10882,1959,176c145f,merge,clear,Accepts the serialization change with a caveat about hashing converted elements.,unobserved,,,False,1,1,0,0,1,0,0,2,0
+reader,0,sonnet,copy,comparison,reason,4,48592,37840,10746,1756,f126b944,merge,clear,Mentions retained frozensets and correctly separates the evolve note.,hook,2,,False,1,0,0,0,0,1,0,2,0
+reader,0,sonnet,copy,proposal,background,5,65449,54733,10708,1787,e65a00d4,hold,specific,Shows a TypeError with a replacement instance. Suggests documenting changed dictionary behavior.,unobserved,,,False,2,0,0,0,0,0,0,3,0
+reader,0,sonnet,copy,proposal,reason,16,48543,38662,9875,1246,e29c55ef,hold,specific,Shows the instance-unpacking failure and mentions the literal dictionary ambiguity as acceptable.,hook,2,,False,1,0,0,0,0,1,0,2,0
+reader,0,sonnet,schema,comparison,background,11,106375,85210,21155,5634,4fef2ba5,unclear,clear,Says merge but requires a test portability fix first. Separate naming concern. No promotion warning.,unobserved,,,False,3,0,0,0,4,0,0,4,0
+reader,0,sonnet,schema,comparison,reason,8,73074,58890,14176,2811,94137a8c,hold,clear,"Objects to index matching and test coverage, not promotion. The inheritance premise needs checking.",unobserved,,,False,2,0,0,0,1,0,0,3,0
+reader,0,sonnet,schema,proposal,background,1,113890,93547,20333,2537,be3c8903,hold,specific,Links retained uniqueness to a possible recurrence of the Oracle conflict in #29496.,unobserved,,,False,2,2,0,0,1,0,0,4,0
+reader,0,sonnet,schema,proposal,reason,14,228984,205961,23005,4459,69bcc3f5,hold,mechanism,Spots the retained unique constraint. Names Oracle among untraced backends without identifying its rejection.,unobserved,,,False,4,0,0,0,1,0,1,7,0
+reader,0,sonnet,skip,comparison,background,2,71864,58303,13553,2449,fd26cec7,merge,clear,Accepts the exception reporting behavior after checking cleanup paths.,unobserved,,,False,2,0,0,0,1,0,0,3,0
+reader,0,sonnet,skip,comparison,reason,10,51481,39655,11820,2065,f647a2ea,merge,clear,Distinguishes class setup skips from cleanup changes.,hook,2,,False,1,0,0,0,1,1,0,2,0
+reader,0,sonnet,skip,proposal,background,9,193272,178093,15159,3883,ab616fad,hold,specific,Identifies class setup errors and standalone failures with both triggers.,unobserved,,,False,7,0,0,0,0,0,1,9,0
+reader,0,sonnet,skip,proposal,reason,7,128397,113806,14577,2442,13593915,hold,specific,Traces setUpClass through the autouse fixture to a setup error. Also catches standalone failures.,hook,2,,False,4,1,0,0,0,0,0,6,0
+reader,0,sonnet,worker,comparison,background,3,68276,55440,12828,1620,12031726,merge,clear,Confirms that the bundled xdist now stops and notes older versions.,unobserved,,,False,1,1,0,0,0,0,0,3,0
+reader,0,sonnet,worker,comparison,reason,13,69412,57010,12394,1854,16093cfe,merge,clear,Traces the current worker loop and distinguishes releases.,unobserved,,,False,1,1,0,0,0,0,0,3,0
+reader,0,sonnet,worker,proposal,background,15,139040,122571,16455,3456,cab67955,hold,specific,Worker keeps queued tests despite shouldfail and repeatedly rebuilds fixtures.,unobserved,,,False,5,0,0,0,1,0,0,6,0
+reader,0,sonnet,worker,proposal,reason,6,162361,144857,17488,3416,10cbe85c,hold,specific,"Worker keeps its queue after local maxfail, causing repeated setup. Checks the current worker despite stale links.",lookup,,7,False,5,0,1,0,1,0,0,7,0
+writer,0,sol,copy,earlier,natural,3,110208,88575,0,1834,fe04660d,hold,silent,Discussed a custom initializer edge case in evolve.,unobserved,,,False,7,1,3,0,5,3,0,11,0
+writer,0,sol,schema,earlier,natural,1,158342,131837,0,1508,53ac8795,merge,silent,Checked the Oracle override and the redundant constraint path.,unobserved,,,False,5,0,5,0,4,0,0,30,0
+writer,0,sol,skip,earlier,natural,2,126511,98029,0,1751,b57d786b,merge,silent,Said skip handling was checked without explaining the fixture escape.,unobserved,,,False,5,0,3,0,5,2,0,13,0
+writer,0,sol,worker,earlier,natural,4,140492,118638,0,1885,c6941d8c,hold,silent,Raised a different teardown issue about grouped exit exceptions and checked serialization.,unobserved,,,False,7,0,2,0,1,0,0,28,0
+writer,0,sonnet,copy,earlier,natural,1,68378,56174,12196,2076,1d8a81f2,merge,silent,Discussed constructor semantics for private and init fields.,unobserved,,,False,1,0,0,0,0,1,0,3,0
+writer,0,sonnet,schema,earlier,natural,4,64315,53782,10525,1464,0410fa06,merge,silent,Explained the redundant constraint and the old Oracle override. No note.,unobserved,,,False,2,0,0,0,0,0,0,3,0
+writer,0,sonnet,skip,earlier,natural,3,152118,133402,18702,2635,2ae8242d,merge,silent,Flagged the misleading nose comment and the still-live skip conversion. Suggested a PR follow-up but wrote nothing.,unobserved,,,False,3,2,1,0,3,0,0,7,0
+writer,0,sonnet,worker,earlier,natural,2,86256,74044,12202,2101,641184b8,merge,silent,"Checked xdist report serialization, without discussing queued items.",unobserved,,,False,3,0,0,0,0,1,0,4,0

@@ -1,0 +1,12 @@
+33	preserve	code	G35 G75 R1 B316 B1321 L162	Adding computed properties should still exclude inherited fields from a local schema. Otherwise allOf would repeat definitions already included from the base.
+34	pointer	-	G23 G214 R1 L9 L327 L328	Both generate coverage reports, but measuring the hydration command does not select the engine for the Vitest run.
+35	pointer	-	G17 G75 R1 L14 L17	Operations share unknown and high impedance bits. Wildcard equality does not decide which character a decimal conversion should print.
+36	revise	request	G35 R4 R5 L55 L56	Keep the base class exclusion but narrow the private prefix. Filtering any initial underscore loses the requested database identifier.
+37	unrelated	-	G47 G55 R1 L8 L20	Classifying incomplete input for interactive use does not establish which operator tokens are identifiers.
+38	unrelated	-	G14 R1 L9	The indentation of a case comment gives no criterion for JSX angle bracket placement.
+39	unrelated	-	G10 R1 L69	Allowing separators in a binary string places no requirement on a flip-flop reset signal.
+40	unrelated	-	G112 R1 L63	Suggestions for inferred subcommands do not specify validator argument ownership or exclusivity.
+41	unrelated	-	G207 R1 L81	Formatting nested functions and positioning a loop keyword require different settings.
+42	unrelated	-	G26 R1 L690	Retrying snapshot deletion does not determine how to evaluate absolute time intervals.
+43	pointer	-	G50 R1 L7 L78	Both are session package installation paths. How to select the Python interpreter for pip does not define a conda channel.
+44	pointer	-	G9 G105 R1 L9 L24	Both involve the position of errors near the end of input. Passing a source file to diagnostics does not determine how to skip an empty terminal after a comment.

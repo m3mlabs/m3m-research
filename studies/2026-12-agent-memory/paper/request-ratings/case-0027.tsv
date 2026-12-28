@@ -1,0 +1,16 @@
+27	pointer	-	G54 G59 L17 L19 R1	Both handle error expressions. The hook's distinction between incomplete and invalid input does not settle the treatment of a malformed operator inside a dot call.
+28	pointer	-	G9 G36 G39 L10 L16 R1	A test loads a variable from a configured service directory. Its receiver binding fix does not specify how to find the service config or cache when no path is given.
+29	pointer	-	G9 G10 L42 L45 R1	Both concern plugin failures. Preserving exceptions while loading under debug does not determine whether registry membership is required for installation.
+30	unrelated	-	G27 R5 L82	Recursive expansion under a custom variable syntax does not constrain the types allowed for unquoted environment values.
+31	unrelated	-	G130 L18 R1	Choosing a default service directory has no bearing on a string authorizer's fields.
+32	unrelated	-	G29 L42 R1	Gateway log configuration and plugin registry checks solve separate problems.
+33	unrelated	-	G110 L14 R1	Compiling gateway logging resources does not address SSM reference syntax or region selection.
+34	pointer	-	G9 G78 L9 L11 R1	Both change builds. Enum guidance on construction failure does not imply how to map a private attrs field to its constructor parameter.
+35	unrelated	-	G11 G61 L8 R1	The hashing fix for distributed computation provides no rule about in-place modification by weighted regression.
+36	unrelated	-	G37 L11 R1	A DataFrame table interface is independent of reading optional birth dates from a builder.
+37	unrelated	-	G91 L69 R1	Escaping Unicode in comments is independent of recognizing qualified paths in export clauses.
+38	unrelated	-	G39 L173 R1	The receiver for file-based variables does not control case preservation for S3 key filters.
+39	pointer	-	G58 G60 L31 L42 R1	Error nodes matter to both parsing paths. Converting a parser exception for Meta.parse does not determine the grammar of tuples in interpolations.
+40	pointer	-	G9 G11 L41 L42 R1	Both changes cover positioned diagnostics from the proto parser. A fallback for a missing first node does not define valid field-number boundaries.
+41	unrelated	-	G111 L252 R1	Remembering previous clock values across triggers does not constrain how to construct an empty vector.
+42	unrelated	-	G9 L31 L70 R1	Binding the receiver for file variable calls is independent of serializing references in template state.

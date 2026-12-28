@@ -1,0 +1,13 @@
+1	states	yes	na	D12 S2.13	Reading to the end of the stream is explicitly required to avoid losing valid documents.
+2	states	yes	na	S7.6	The wrapper removes the already bound first argument and the note identifies why that matters for inline method calls.
+3	states	yes	na	S1.6 I7	The exact tail length is given along with the failed label validation when the subject is too long.
+4	other	-	neutral		The note describes which label matches and whether it is ultimately deleted without describing how to load the label definitions.
+5	hints	yes	na	S3.6	The access test gives a lead but the note never identifies a requirement for both consumers to use one collection.
+6	other	-	na		The broken apostrophe example concerns tokenization without a requirement to propagate errors when lowering a character.
+7	other	-	na		The unit lexer and allowed strings give no indication that location functions are valid in an ordering clause.
+8	states	yes	check	S1.6 T8	The note says to take the last 63 characters and to check validity after truncation but does not identify the problematic leading character.
+9	other	-	na		The treatment of a closing token as a missing atom does not specify whether equals can be read as an identifier.
+10	states	yes	na	T37 S4.6	The port exception explicitly forbids an empty name as a substitute for a proper port identifier.
+11	states	yes	na	T13	The example places the diagnostic at the end of the previous item before whitespace and a comment.
+12	states	yes	na	S1.5 I10	The note requires a throw before an invalid port identifier can be silently rewritten.
+13	states	yes	na	S2.12	Per-subclass cache allocation at initialization is expressly required to keep sibling results independent.

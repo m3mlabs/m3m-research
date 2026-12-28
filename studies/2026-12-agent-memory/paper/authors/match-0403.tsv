@@ -1,0 +1,13 @@
+403	other	-	na		A literal's permitted values give no guidance on aliases for a schema version.
+404	states	yes	na	S3.4	The note requires all decorators to pass together and explicitly includes invariants.
+405	states	yes	na	S1.3	The note requires waiting for the previous loop to finish before clearing state during reset.
+406	states	yes	na	T7 S1.5	The example shows a retained error expression and the note rejects assuming that malformed input has normal arity.
+407	states	yes	boundary	S5.4 S6.4 S6.7	The note names the earlier position check and specifically singles out an unfinished multiline comment as the exception.
+408	states	yes	na	S2.6 S2.7	The note distinguishes an attached value from a missing one and specifies breaking rather than raising.
+409	states	yes	na	S2.5 S3.4 S6.4	The note gives the normalized flag consumed by downstream checks and requires that those checks use the merged options.
+410	states	yes	check	S5.5 I6	The surrounding-comment condition and a detection recheck are explicit without naming a separate trailing comma attachment.
+411	other	-	neutral		Valid separator characters and the default separator do not address indexing an empty digit sequence after removing zeros.
+412	states	yes	na	T23	The unrestricted schema for Any and the failure from substituting an object requirement are explicit.
+413	other	-	neutral		A leading comment on an arrow signature affects its layout here without any instruction on bare parameter parentheses.
+414	hints	yes	na	T19 T40	The note explains incomplete tags and the mapping function but omits the case of an unfinished multiline comment.
+415	other	-	neutral		Polynomial degrees and coordinate lookup give no account of the origin used for dates or for durations.

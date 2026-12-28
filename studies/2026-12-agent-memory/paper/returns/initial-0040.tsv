@@ -1,0 +1,13 @@
+40	X00	This is a build setting in yarl and has nothing to do with cookie jars.
+41	F01	Adding validation resulted in a crash when the validation exception lacked a code.
+42	X00	A CodeQL action bump belongs to urllib3.
+43	F01	Serialization optimization broke use of a related base queryset.
+44	F01	The earlier move left configuration in the wrong section.
+45	F11	The accessibility change displaced the add link on narrow screens.
+46	C10	The test requirements follow the scheduled removal of the cache.
+47	K11	The new exclusion test preserves behavior attributed to the preparation fix.
+48	X00	The version support was added by urllib3, not the grammar edit.
+49	C11	The iterator became redundant when the iterable abstraction was introduced.
+50	X00	The pre-commit update is a platformdirs change.
+51	X00	The setuptools upgrade was in virtualenv.
+52	F01	The precision fix led to a crash on formatted zero.

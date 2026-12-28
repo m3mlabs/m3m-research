@@ -1,0 +1,7 @@
+244	20153.1	A	-	-	-	-	-	20153.1	20153.1	Revises direction citing 128. Expressly doubts the merits, while prior uncertainty about intent is only implicit. See case check.
+245	20164.7	T	-	-	-	-	-	-	-	Asks about the meaning of the new comment on resetting a setter in 4875590.
+245	20168.1	T	-	-	-	-	-	-	-	The change to immediate bases is in this submission. Its parent still used the full order.
+245	20173.17	A	-	-	-	-	-	-	-	Defends the new approach with a rhetorical explanation of the computed attribute.
+245	20177.3	I	-	C	20180.5	-	-	-	20180.5	Questions the inherited marker on B. This marker predates the change and the reply explains it should be false because B has no setter of its own.
+245	20184.28	I	-	C	20187.1	20184.3	-	-	-	Asks separately about resetting the intermediate user setter in a nonslotted child. This path already existed before 4875590. Reply explains rule and conflation of setter origins.
+246	20198.52	I	-	E	20199.1	-	-	-	-	Asks whether the truth value was intentional, apparently reversing the value in the question. Reply reports trying change and passing tests.

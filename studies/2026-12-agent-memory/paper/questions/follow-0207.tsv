@@ -1,0 +1,3 @@
+207	17510.1	X	-	-	-	17512.1	-	17511.1	-	The question asks about Zarr's two store interfaces. The review waits for an explanation which also addresses safety of xarray region writes. The reviewer requests an inline comment.
+208	17531.26	R	-	E	17536.1	-	-	-	-	The author knows the general motivation for squeezing but explicitly lacks the reason for the unusual condition. The later deprecation work addresses the default.
+209	17544.1	T	-	-	-	17544.1	-	-	-	Asking for examples after reading pandas concerns a newly proposed method.

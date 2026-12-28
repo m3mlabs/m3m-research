@@ -1,0 +1,12 @@
+45	states	yes	na	S3.6 S3.7 D12	Re-encoding each document explicitly covers all nodes as opposed to formatting only the first one.
+46	hints	yes	na	S1.13 S1.17	Rebuilding the original with substitutions points toward preserving its form but gives no rule about the cleaned inner text or delimiters.
+47	states	yes	na	S1.4 T8	The shared credential mutation risk and the per-request copy needed to avoid it are explicit.
+48	states	yes	na	S2.5 I9	The note states which configuration to initialize and describes losing the intended indentation on a partial input.
+49	states	yes	na	S1.11 T9	The namespace argument is explicitly resolved for each entry in the default callback.
+50	states	yes	na	S3.6 S3.11	The required order is given with a concrete example of the unbound name caused by printing after registration.
+51	states	yes	na	T12 T13	The requirement to make selection by the old level work after combining dimensions implies that the name is still in use.
+52	states	yes	na	I4 S2.13	The loop through end of input and the danger of using a single unmarshal are explicit.
+53	hints	yes	na	I3 D22 D29	Parenthesized signatures are preserved as valid syntax but the note does not require explicit grouping nodes to remain for conversion.
+54	other	-	neutral		Fallback arguments for unsubscripted lists and dictionaries give no previous rule for constructing tuple item schemas.
+55	hints	yes	neutral	S1.4 T8	The earlier substitution of an ARN is identified but the partition literal is missing and the advice concerns a different suffix.
+56	states	yes	na	S2.12 S2.13	The rule initializes fresh schema caches per subclass and spells out the risk of cross-class reuse.

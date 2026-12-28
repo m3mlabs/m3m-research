@@ -1,0 +1,423 @@
+{
+  "counts": {
+    "file": 712,
+    "selection": 423,
+    "signal": 195,
+    "within": 6326
+  },
+  "distinct": 8,
+  "events": 837,
+  "extra": {
+    "1": [
+      "p476",
+      "p451",
+      "p315"
+    ],
+    "2": [
+      "p334",
+      "p325",
+      "p278"
+    ],
+    "3": [
+      "p274",
+      "p119",
+      "p135"
+    ],
+    "4": [
+      "p312",
+      "p131",
+      "p325"
+    ],
+    "5": [
+      "p560",
+      "p540",
+      "p460"
+    ],
+    "6": [
+      "p612",
+      "p468",
+      "p560"
+    ],
+    "7": [
+      "p122",
+      "p48",
+      "p285"
+    ],
+    "8": [
+      "p220",
+      "p343",
+      "p325"
+    ],
+    "9": [
+      "p435",
+      "p460",
+      "p476"
+    ],
+    "10": [
+      "p173",
+      "p260",
+      "p220"
+    ],
+    "11": [
+      "p325",
+      "p260",
+      "p312"
+    ],
+    "12": [
+      "p231",
+      "p343",
+      "p260"
+    ],
+    "13": [
+      "p131",
+      "p312",
+      "p343"
+    ],
+    "14": [
+      "p195",
+      "p122",
+      "p145"
+    ],
+    "15": [
+      "p244",
+      "p307",
+      "p372"
+    ],
+    "16": [
+      "p297",
+      "p312",
+      "p260"
+    ],
+    "17": [
+      "p123",
+      "p34",
+      "p191"
+    ],
+    "18": [
+      "p325",
+      "p312",
+      "p385"
+    ],
+    "19": [
+      "p312",
+      "p260",
+      "p325"
+    ],
+    "20": [
+      "p220",
+      "p191",
+      "p195"
+    ],
+    "21": [
+      "p344",
+      "p315",
+      "p421"
+    ],
+    "22": [
+      "p456",
+      "p451",
+      "p485"
+    ],
+    "23": [
+      "p312",
+      "p476",
+      "p456"
+    ],
+    "24": [
+      "p312",
+      "p451",
+      "p343"
+    ],
+    "25": [
+      "a174",
+      "a154",
+      "a202"
+    ],
+    "26": [
+      "a88",
+      "a153",
+      "a102"
+    ],
+    "27": [
+      "a102",
+      "a106",
+      "a88"
+    ],
+    "28": [
+      "a222",
+      "a183",
+      "a204"
+    ],
+    "29": [
+      "a183",
+      "a154",
+      "a175"
+    ],
+    "30": [
+      "a174",
+      "a173",
+      "a176"
+    ],
+    "31": [
+      "a233",
+      "a203",
+      "a235"
+    ],
+    "32": [
+      "a173",
+      "a176",
+      "a190"
+    ],
+    "33": [
+      "a192",
+      "a235",
+      "a233"
+    ],
+    "34": [
+      "a129",
+      "a106",
+      "a102"
+    ],
+    "35": [
+      "a233",
+      "a248",
+      "a203"
+    ],
+    "36": [
+      "a173",
+      "a174",
+      "a157"
+    ]
+  },
+  "groups": {
+    "attrs": {
+      "changes": 221,
+      "file": 198,
+      "grades": {
+        "direct": 3,
+        "miss": 8,
+        "none": 1
+      },
+      "levels": {
+        "behavior": 1,
+        "none": 1,
+        "stated": 9,
+        "thread": 1
+      },
+      "origins": 12,
+      "selection": 151,
+      "signal": 50,
+      "within": 1018
+    },
+    "pytest": {
+      "changes": 616,
+      "file": 514,
+      "grades": {
+        "analogy": 2,
+        "check": 1,
+        "direct": 2,
+        "miss": 17,
+        "none": 2
+      },
+      "levels": {
+        "behavior": 8,
+        "git": 3,
+        "none": 2,
+        "stated": 9,
+        "thread": 2
+      },
+      "origins": 24,
+      "selection": 272,
+      "signal": 145,
+      "within": 5308
+    }
+  },
+  "returns": [
+    {
+      "anchors": {
+        "src/_pytest/python.py:136-158": "https://github.com/pytest-dev/pytest/blob/8691ff1f368620c112983a5ef7c5ad82b46d9d34/src/_pytest/python.py#L136-L158"
+      },
+      "at": "2024-11-17T19:14:39Z",
+      "before": "8691ff1f368620c112983a5ef7c5ad82b46d9d34",
+      "case": 5,
+      "commit": "5611bddf6068dd7db6f710c10684b21f21344be7",
+      "distance": 16,
+      "event": "p435",
+      "evidence": "https://github.com/pytest-dev/pytest/issues/10839",
+      "grade": "analogy",
+      "hours": 552.98,
+      "level": "stated",
+      "parent": "The test implementation gives plugins the first chance to handle the coroutine.",
+      "reason": "The later warning extends the unsupported-async problem to fixtures requested by synchronous tests. Plug-in precedence matters again, though the subject and severity change.",
+      "request": "Issue 10839 already describes plugin handling and the missing warning.",
+      "selections": "src/_pytest/python.py:136-158",
+      "shared_selection": false,
+      "signal": true,
+      "url": "https://github.com/pytest-dev/pytest/commit/5611bddf6068dd7db6f710c10684b21f21344be7"
+    },
+    {
+      "anchors": {
+        "testing/test_runner.py:1099-1113": "https://github.com/pytest-dev/pytest/blob/48b6d188349b426a34e013820df6542087f0d08b/testing/test_runner.py#L1099-L1113"
+      },
+      "at": "2024-04-19T02:05:29Z",
+      "before": "48b6d188349b426a34e013820df6542087f0d08b",
+      "case": 12,
+      "commit": "ad95d59d6158076768cccd0000b968cd691cb62a",
+      "distance": 0,
+      "event": "p181",
+      "evidence": "",
+      "grade": "direct",
+      "hours": 15.33,
+      "level": "stated",
+      "parent": "The test sets the variable directly, runs in-process pytest and checks for restoration. The missing restoration around that test is visible.",
+      "reason": "The very next patch isolates the outer test's simulated environment with monkeypatch. The nested call was protected but the test itself leaked to its own caller.",
+      "request": "No separate earlier request found. The later commit refers to the original PR.",
+      "selections": "testing/test_runner.py:1099-1113",
+      "shared_selection": true,
+      "signal": true,
+      "url": "https://github.com/pytest-dev/pytest/commit/ad95d59d6158076768cccd0000b968cd691cb62a"
+    },
+    {
+      "anchors": {
+        "src/_pytest/fixtures.py:1021-1036": "https://github.com/pytest-dev/pytest/blob/d208c1d4a5652931a747733223b3f903791c6040/src/_pytest/fixtures.py#L1021-L1036",
+        "src/_pytest/unittest.py:108-126": "https://github.com/pytest-dev/pytest/blob/d208c1d4a5652931a747733223b3f903791c6040/src/_pytest/unittest.py#L108-L126"
+      },
+      "at": "2024-04-27T12:49:05Z",
+      "before": "d208c1d4a5652931a747733223b3f903791c6040",
+      "case": 13,
+      "commit": "7e7503c0b015f61d9d21d3b5f55990b7fcd683f7",
+      "distance": 72,
+      "event": "p194",
+      "evidence": "https://github.com/pytest-dev/pytest/issues/11728",
+      "grade": "analogy",
+      "hours": 1319.66,
+      "level": "stated",
+      "parent": "Fixture cleanup already aggregates exceptions. The unittest path calls the cleanup method without reporting all its failures.",
+      "reason": "Handling multiple unittest cleanup failures is a related choice in another teardown mechanism.",
+      "request": "Issue 11728 documents lost cleanup failures, including a reproducer. It does not by itself specify the full aggregation policy.",
+      "selections": "src/_pytest/fixtures.py:1021-1036 src/_pytest/unittest.py:108-126",
+      "shared_selection": false,
+      "signal": true,
+      "url": "https://github.com/pytest-dev/pytest/commit/7e7503c0b015f61d9d21d3b5f55990b7fcd683f7"
+    },
+    {
+      "anchors": {
+        "src/_pytest/_io/terminalwriter.py:197-204": "https://github.com/pytest-dev/pytest/blob/3d91e422293c9fa811348a9f4602632a66d758eb/src/_pytest/_io/terminalwriter.py#L197-L204",
+        "src/_pytest/_io/terminalwriter.py:229-232": "https://github.com/pytest-dev/pytest/blob/3d91e422293c9fa811348a9f4602632a66d758eb/src/_pytest/_io/terminalwriter.py#L229-L232",
+        "testing/io/test_terminalwriter.py:312-321": "https://github.com/pytest-dev/pytest/blob/3d91e422293c9fa811348a9f4602632a66d758eb/testing/io/test_terminalwriter.py#L312-L321"
+      },
+      "at": "2024-06-10T11:13:46Z",
+      "before": "3d91e422293c9fa811348a9f4602632a66d758eb",
+      "case": 20,
+      "commit": "f3946dce0790d9d253a64ac2f3ec45536470dd8d",
+      "distance": 255,
+      "event": "p257",
+      "evidence": "https://github.com/pytest-dev/pytest/pull/12443",
+      "grade": "check",
+      "hours": 3819.59,
+      "level": "git",
+      "parent": "The guard and a direct regression test survive at the later parent.",
+      "reason": "The highlighting refactor moves code that indexes the final character. Empty input is an important existing regression check. I found no new decision on the original cause.",
+      "request": "I found no independent request to handle empty input again. The later PR describes a refactor.",
+      "selections": "src/_pytest/_io/terminalwriter.py:197-204 src/_pytest/_io/terminalwriter.py:229-232 testing/io/test_terminalwriter.py:312-321",
+      "shared_selection": true,
+      "signal": true,
+      "url": "https://github.com/pytest-dev/pytest/commit/f3946dce0790d9d253a64ac2f3ec45536470dd8d"
+    },
+    {
+      "anchors": {
+        "doc/en/reference/plugin_list.rst:2-2": "https://github.com/pytest-dev/pytest/blob/c6a0ef175a802efd01115454e8d18d0711ca350d/doc/en/reference/plugin_list.rst#L2-L2",
+        "scripts/update-plugin-list.py:179-182": "https://github.com/pytest-dev/pytest/blob/c6a0ef175a802efd01115454e8d18d0711ca350d/scripts/update-plugin-list.py#L179-L182",
+        "scripts/update-plugin-list.py:33-35": "https://github.com/pytest-dev/pytest/blob/c6a0ef175a802efd01115454e8d18d0711ca350d/scripts/update-plugin-list.py#L33-L35"
+      },
+      "at": "2024-09-03T20:26:49Z",
+      "before": "c6a0ef175a802efd01115454e8d18d0711ca350d",
+      "case": 21,
+      "commit": "09e386e3e0df5a58ef9ab4f8e43f55c650633be7",
+      "distance": 148,
+      "event": "p369",
+      "evidence": "https://github.com/pytest-dev/pytest/pull/12769#pullrequestreview-2277147643",
+      "grade": "direct",
+      "hours": 2667.62,
+      "level": "stated",
+      "parent": "The file header states regeneration. The script reads PyPI summaries. Neither requires a reader to open the earlier review.",
+      "reason": "A new spelling hook must account for a catalog that is regenerated with upstream descriptions. A reviewer raises this point again during the work.",
+      "request": "The specific warning occurs during review. The PR description was edited afterwards and cannot establish what was in the initial request.",
+      "selections": "doc/en/reference/plugin_list.rst:2-2 scripts/update-plugin-list.py:33-35 scripts/update-plugin-list.py:179-182",
+      "shared_selection": false,
+      "signal": true,
+      "url": "https://github.com/pytest-dev/pytest/commit/09e386e3e0df5a58ef9ab4f8e43f55c650633be7"
+    },
+    {
+      "anchors": {
+        "src/attr/_next_gen.py:154-157": "https://github.com/python-attrs/attrs/blob/a59c5d7292228dfec5480388b5f6a14ecdf0626c/src/attr/_next_gen.py#L154-L157",
+        "src/attr/_next_gen.py:23-46": "https://github.com/python-attrs/attrs/blob/a59c5d7292228dfec5480388b5f6a14ecdf0626c/src/attr/_next_gen.py#L23-L46",
+        "src/attr/_next_gen.py:417-433": "https://github.com/python-attrs/attrs/blob/a59c5d7292228dfec5480388b5f6a14ecdf0626c/src/attr/_next_gen.py#L417-L433",
+        "src/attr/_next_gen.py:507-511": "https://github.com/python-attrs/attrs/blob/a59c5d7292228dfec5480388b5f6a14ecdf0626c/src/attr/_next_gen.py#L507-L511"
+      },
+      "at": "2024-10-04T05:12:03Z",
+      "before": "a59c5d7292228dfec5480388b5f6a14ecdf0626c",
+      "case": 29,
+      "commit": "0e8e82a7a0dc2e4e2786e7e683daa763aac72ade",
+      "distance": 46,
+      "event": "a176",
+      "evidence": "https://github.com/python-attrs/attrs/pull/1355",
+      "grade": "direct",
+      "hours": 1511.15,
+      "level": "stated",
+      "parent": "Both signatures and their contradictory parameter descriptions are visible.",
+      "reason": "After moving users to the newer documentation, inherited wording describes an unsupported cmp parameter. The correction requires separating the two signatures. An earlier orphaned footnote removal did not require that choice.",
+      "request": "The PR body itself identifies both signatures. This is evidence at proposal time. The original task supplied to the contributor is unknown.",
+      "selections": "src/attr/_next_gen.py:23-46 src/attr/_next_gen.py:154-157 src/attr/_next_gen.py:417-433 src/attr/_next_gen.py:507-511",
+      "shared_selection": false,
+      "signal": false,
+      "url": "https://github.com/python-attrs/attrs/commit/0e8e82a7a0dc2e4e2786e7e683daa763aac72ade"
+    },
+    {
+      "anchors": {
+        "CHANGELOG.md:45-49": "https://github.com/python-attrs/attrs/blob/13e9a6aaeac156bf792878eceaba10321728fa36/CHANGELOG.md#L45-L49",
+        "src/attr/_make.py:1535-1552": "https://github.com/python-attrs/attrs/blob/13e9a6aaeac156bf792878eceaba10321728fa36/src/attr/_make.py#L1535-L1552"
+      },
+      "at": "2024-11-16T09:59:32Z",
+      "before": "13e9a6aaeac156bf792878eceaba10321728fa36",
+      "case": 30,
+      "commit": "cf6af79d9b7bba5ba5ed8b3383d246b34f9cf5f8",
+      "distance": 82,
+      "event": "a188",
+      "evidence": "https://github.com/python-attrs/attrs/pull/1310#issuecomment-2480152650",
+      "grade": "direct",
+      "hours": 2832.1,
+      "level": "stated",
+      "parent": "The neighboring implementation contradicts the comment. The changelog names the NaN consequence.",
+      "reason": "A stale warning still forbids the direct equality implementation now below it. Someone independently calls attention to the discrepancy. The new change removes the warning.",
+      "request": "A comment the previous day explicitly points to the two obsolete lines.",
+      "selections": "src/attr/_make.py:1535-1552 CHANGELOG.md:45-49",
+      "shared_selection": true,
+      "signal": true,
+      "url": "https://github.com/python-attrs/attrs/commit/cf6af79d9b7bba5ba5ed8b3383d246b34f9cf5f8"
+    },
+    {
+      "anchors": {
+        "src/attr/_make.py:2946-2956": "https://github.com/python-attrs/attrs/blob/876528893a10dc7cd866e5fa0e1165cb2ac5b83b/src/attr/_make.py#L2946-L2956",
+        "tests/test_annotations.py:266-274": "https://github.com/python-attrs/attrs/blob/876528893a10dc7cd866e5fa0e1165cb2ac5b83b/tests/test_annotations.py#L266-L274"
+      },
+      "at": "2024-08-06T14:01:28Z",
+      "before": "876528893a10dc7cd866e5fa0e1165cb2ac5b83b",
+      "case": 36,
+      "commit": "5d6d21aa5e598c600a3610a4721a63e58d89dc5e",
+      "distance": 2,
+      "event": "a150",
+      "evidence": "https://github.com/python-attrs/attrs/pull/1331",
+      "grade": "direct",
+      "hours": 2.2,
+      "level": "thread",
+      "parent": "The code extracts from the last stage and the test explicitly checks first and last annotations. The unresolved nature of the last-wrapper case was clearer in the earlier discussion.",
+      "reason": "The author flagged the last-stage case without a symptom. The follow-up treats a wrapped last stage in return annotation inference. Close timing allows a single historical work session.",
+      "request": "The new PR mentions adapter mode and its title names pipes and return types. An earlier independent request is unknown. No title edit history is assumed.",
+      "selections": "src/attr/_make.py:2946-2956 tests/test_annotations.py:266-274",
+      "shared_selection": true,
+      "signal": true,
+      "url": "https://github.com/python-attrs/attrs/commit/5d6d21aa5e598c600a3610a4721a63e58d89dc5e"
+    }
+  ]
+}

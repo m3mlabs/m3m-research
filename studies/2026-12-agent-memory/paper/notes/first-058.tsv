@@ -1,0 +1,4 @@
+58	wrong	A missing or falsy precondition does not skip the invariant. Only a truthy predicate returning false takes the continue path.
+59	wrong	The branch permits a factory when the default is None as well as when it is MISSING. The note rules that case out.
+60	overreach	The imports have moved to module scope, but the excerpt does not establish eager evaluation of every annotation or the asserted test coverage.
+61	overreach	The left join and same return type are documented. With ordinary broadcasting allowed, exact shape preservation for arbitrary fill inputs goes beyond that statement.

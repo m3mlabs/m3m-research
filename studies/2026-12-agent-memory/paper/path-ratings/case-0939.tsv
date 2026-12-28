@@ -1,0 +1,16 @@
+939	preserve	code	G28 R1 B416 L54	Preserve the break on an attached value before emitting the new diagnostic. Otherwise a valid equals form is reported as missing its value.
+940	pointer	-	G124 R1 L8	Handler dispatch is common, but catching an intentional failure says nothing about which dot separates a file name and export.
+941	pointer	-	G33 R1 L14	Both use variable substitution. Quoting an unset fallback does not determine region selection for a remote parameter.
+942	unrelated	-	G185 R1 L52	The placement of a conditional operator does not govern preservation of comments at a removed comma.
+943	unrelated	-	G8 R1 L378	Quoting the names of properties and terminating an index signature involve separate tokens and settings.
+944	pointer	-	G179 R1 L9	Both can involve finite sets of allowed values, but a schema for a literal type does not dictate recovery for an unknown enum member.
+945	unrelated	-	G30 R1 L11	Warnings on a transpose shortcut do not govern the availability of weak references.
+946	unrelated	-	G37 R1 L21	Preserving an infix layout under indentation is independent of admitting a new class modifier.
+947	pointer	-	G61 R1 L199 L207	The reset path uses conditional logic, but the chosen sequential reset API does not construct a list starting with Else.
+948	preserve	code	G17 R1 B1519 L26 L55	Preserve the configured delimiters through nested expansion. Special-casing only the default outer syntax for the boolean conversion could strand a deep reference.
+949	unrelated	-	G348 R1 L314	Checking directional control characters in literals and changing the kind of operator tokens use different token categories.
+950	unrelated	-	G17 R1 L19	A global cluster endpoint does not determine whether the snapshot created on stop is manual.
+951	unrelated	-	G9 R1 L163	Retaining type arguments in a type query has no consequence for quote selection on keys.
+952	pointer	-	G40 R1 L18	Both derive policy from line structure, but forcing imports onto one line cannot distinguish a multiline header from a multiline body.
+953	preserve	code	G30 G32 R1 B599 L19 L42	Extend the shared sequence branch without absorbing fixed tuples into it. Otherwise length limits and positional schemas would be lost.
+954	pointer	-	G72 R1 L105	Explicit registration can supply referenced schemas, but an extra response entry need not register anything and the old method gives no merge rule.

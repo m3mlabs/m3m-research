@@ -1,0 +1,16 @@
+891	preserve	code	G9 G33 R1 B600 B1784 L9	Add module metadata to the named enum branch only among these fields, or an unrestricted Any field would acquire a spurious module entry.
+892	pointer	-	G10 R1 L20	Reading files participates in variable expansion but the nonexistent file fallback says nothing about a continuation on a successful read.
+893	pointer	-	G65 R1 L48	Both configure the Lambda resource. Tagging does not distinguish a concurrency limit of zero from no limit.
+894	pointer	-	G85 R1 L84	Both operate on command tokens, but hiding entrypoints from help does not tell option data from an extra command.
+895	preserve	code	G36 G37 R1 B101 L25 L35	Preserve the exclusion of an already bound receiver when adjusting signature traversal, or an inline decorator can again require an extra argument.
+896	pointer	-	G45 R1 L19	Prior nested expansion reaches the same resolver without determining how textual boolean values should be coerced.
+897	pointer	-	G14 R1 R10 L183	The direct dictionary conversion is also reached via JSON, but the wrapper offers no handling rule for absent type arguments.
+898	pointer	-	G14 R1 L9	Scanner lookahead matters in both, yet the macro exception after equals cannot decide whether a token can start an infix argument.
+899	unrelated	-	G43 R1 L46	Escaping non-ASCII characters and accepting an odd indentation width involve different formatter settings.
+900	pointer	-	G8 R1 L33	A block comment can occur inside a parameter list but its internal spacing gives no rule for keeping the enclosing parentheses.
+901	pointer	-	G140 R1 L14	Detecting multiline comments in imports does not determine alignment between consecutive comments at a case boundary.
+902	unrelated	-	G29 R1 L8	A reduction threshold on integer data and overflow of time offsets use different arithmetic.
+903	unrelated	-	G91 R1 L56	An optional union on a field does not dictate whether an object admits keys outside its schema.
+904	unrelated	-	G61 R1 L26	Postfix prime syntax and recovery from damage to an expression have no established common parsing rule.
+905	unrelated	-	G92 R1 L60	The name of a type consisting of stars has no bearing on applying a type to the output of a block.
+906	pointer	-	G17 R1 L83	Error recovery around a closing delimiter is relevant but the choice of which punctuation to name does not classify an unfinished input.

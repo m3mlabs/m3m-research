@@ -1,0 +1,13 @@
+# Which files could the worker have seen?
+
+## Why the replay needs a second pass
+
+During the [direct inspection](record-state.md) of [returned pointers](neighbor-lookups.md), three comparisons of the number of selections with changed text failed. Django 80fe2f43 had zero on lookup and one on isolated inspection. xarray aa73c1ed had four and two, and 371fcfb4 had one and zero. The two methods agreed on counts of selections outside `resolved` and whether all original text remained in place, wherever lookup returned the target.
+
+In m3m 0.1.2, `--at` selects the contents of a file. The continuity search for text that moved to another file takes its candidate names from the current Git index. See `src/connector/git.rs` at `resolve_endpoint` and `GitTree::candidates` in that release. Our first replay advanced HEAD and set the index on registration. A read therefore looked for moves among paths indexed on the most recent registration attempt. The separate direct check carried only the index from the target registration. Varying only the index in an isolated store reproduced the three differences. On xarray 371fcfb4 it also changed whether the file returned the record. This can affect retrieval itself.
+
+## Reconstruct the checkout as of the review
+
+Keep both original ledgers. Repeat all 90 policy histories over 986 assignments with a clean scratch index populated from the review parent before each group of lookups. Repeat all 847 one-record histories with that same policy for direct inspection. Verify the Git tree object after populating the index. Keep the allowed worktree files, binary, empty isolated profiles, prompts, locations, times, verification, registrations and analysis fixed. Use the same safety restrictions and no project code. Require exact agreement on registration, read list and historical target, plus agreement on the returned state counts between both methods in the corrected run. Investigate any remaining discrepancy. Report corrected values and all changes in returned membership and selection states, including non-target records. Do not count these two runs as independent observations.
+
+Check for the same issue in the separate single-report histories. Repeat dated drift, maintenance and pre-edit lookup with the candidate list set on each read, retaining earlier evidence. Test the continuous SQLGlot case with the same convention. The separate Bash-read experiment already places the index as of the event and reads the worktree. Reconcile any changes that affect the messages in view. Preserve failures, avoid outcome-dependent retries and leave earlier inference schedules intact. This is a correction to the historical measurement and requires no model calls.

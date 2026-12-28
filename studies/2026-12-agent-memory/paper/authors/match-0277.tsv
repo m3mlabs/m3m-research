@@ -1,0 +1,14 @@
+277	states	yes	na	S8.5 S3.4 S3.5	The note specifies both the allowed values in the schema and the decoding behavior for primitive literals.
+278	states	yes	na	S4.13 S4.15	The note explicitly reserves the continuation result for input that ends early, distinguishing it from a complete parse failure.
+279	other	-	neutral		Wrapping a field as a quoted node supplies no rule for testing operator kinds during dot coalescence.
+280	states	yes	na	I6 S1.4	The parenthesized signature example and the need to find its inner call describe how to avoid anonymous classification.
+281	hints	yes	na	T20 S4.11	The note names the character-specific incomplete message but does not identify a lone quote as an unfinished character.
+282	states	yes	na	S2.7 T16	The note identifies the shared field metadata copy and the read-only flag that must survive it.
+283	states	yes	na	D3 S3.3	The unlowered command node is named explicitly and distinguished from the result of converting it later.
+284	states	yes	na	T10 I19 I23	The note protects quoted whitespace and gives the exact corruption caused by removing spaces globally.
+285	states	yes	na	S3.7 S3.9	The named parameter representation is explicitly required to retain its collected erased modifier.
+286	states	yes	na	S1.4 D3	Skipping an empty position and the collision with a real symbol when it is indexed are explicit.
+287	states	yes	na	S4.4 I6	The missing atom must leave a node for lookbehind and the note warns against a diagnostic alone.
+288	states	yes	boundary	S1.3 D21 D22 D26	The flag value is explicit and extending the implementation to other providers is identified as a separate outstanding change.
+289	states	yes	na	S1.6	The substitute table hash key and the failure of paging without it are explicit.
+290	states	yes	na	S3.8 S3.13	The note requires returning an existing successor instead of recomputing it across outdents.

@@ -1,0 +1,16 @@
+218	A00	A changelog entry simply lists the version update.
+219	F01	A backend failure is described as an omission in the original change.
+220	P00	The follow-up concerns a different comment operation without explaining the connection.
+221	X10	The lint change belongs to build.
+222	F11	A previous crash fix is linked to losing unrelated deferred statements.
+223	F01	The writer connects a performance problem to the parser used in the earlier change.
+224	X00	The automation entry is from build.
+225	X00	The path change is from platformdirs.
+226	F11	Missing relation handling is identified as a flaw in the new fetch feature.
+227	X00	The ABI entry belongs to cibuildwheel.
+228	X00	The merge reference is to identify.
+229	X00	The dependency log quotes sphinxcontrib-jsmath.
+230	P00	The test restoration names a source without clarifying whether it was added or removed there.
+231	X00	The Markdown style belonged to Rich.
+232	X00	The version lookup is from Babel.
+233	X00	The instrumentation rename belongs to pytest-codspeed.

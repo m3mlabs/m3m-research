@@ -1,0 +1,45 @@
+event_format,action,status,tool_output,memory_response
+claude-code,rg -n retry .,0,source fact,silent
+claude-code,rg -n retry support.txt api/limits.py,0,source fact,reason
+claude-code,rg -n retry api/limits.py || true,0,empty,reason
+claude-code,rg -n retry api || true,0,empty,silent
+claude-code,rg -n 'Too many requests' .,0,code,silent
+claude-code,rg -n message api,0,code,silent
+claude-code,rg -n message api/limits.py,0,code,reason
+claude-code,rg -n browser api/limits.py,0,code,reason
+claude-code,rg -n nonexistent api/limits.py,1,empty,reason
+claude-code,rg -n nonexistent api/limits.py || true,0,empty,reason
+claude-code,grep -n message api/limits.py,0,code,reason
+claude-code,git grep -n message,0,source fact,silent
+claude-code,cat api/limits.py,0,code,reason
+claude-code,sed -n '1p' api/limits.py,0,code,lookup hint
+claude-code,sed -n '3p' api/limits.py,0,code,reason
+claude-code,Read file,0,code,reason
+claude-code,Grep content with file path,0,code,silent
+claude-code,sequence: rg -n 'Too many requests' .,0,code,silent
+claude-code,sequence: cat api/limits.py,0,code,reason
+claude-code,sequence: cat api/limits.py,0,code,silent
+claude-code,lookup without search,0,reason,direct
+claude-code,before lookup: rg -n nonexistent . || true,0,empty,silent
+claude-code,lookup after miss,0,reason,direct
+codex,rg -n retry .,0,source fact,silent
+codex,rg -n retry support.txt api/limits.py,0,source fact,reason
+codex,rg -n retry api/limits.py || true,0,empty,reason
+codex,rg -n retry api || true,0,empty,silent
+codex,rg -n 'Too many requests' .,0,code,silent
+codex,rg -n message api,0,code,silent
+codex,rg -n message api/limits.py,0,code,reason
+codex,rg -n browser api/limits.py,0,code,reason
+codex,rg -n nonexistent api/limits.py,1,empty,reason
+codex,rg -n nonexistent api/limits.py || true,0,empty,reason
+codex,grep -n message api/limits.py,0,code,reason
+codex,git grep -n message,0,source fact,silent
+codex,cat api/limits.py,0,code,reason
+codex,sed -n '1p' api/limits.py,0,code,lookup hint
+codex,sed -n '3p' api/limits.py,0,code,reason
+codex,sequence: rg -n 'Too many requests' .,0,code,silent
+codex,sequence: cat api/limits.py,0,code,reason
+codex,sequence: cat api/limits.py,0,code,silent
+codex,lookup without search,0,reason,direct
+codex,before lookup: rg -n nonexistent . || true,0,empty,silent
+codex,lookup after miss,0,reason,direct

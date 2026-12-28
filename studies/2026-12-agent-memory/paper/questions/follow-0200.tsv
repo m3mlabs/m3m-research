@@ -1,0 +1,3 @@
+200	16758.3	I	-	E	16763.3	-	-	-	-	The user asks if operating without bottleneck preserves results, citing an earlier pandas discrepancy. Some functions have no fallback and a new option is discussed.
+201	16916.1	R	-	Z	-	-	-	-	-	The writer expresses confusion over two apparent ways of handling missing values and an inconsistent comment. The separate lazy integer bug is explained later.
+201	16920.1	B	-	-	-	-	-	-	-	The reported failure of an existing test to catch this bug is traced to a module skip. The additional question seeks instructions for editing release notes.

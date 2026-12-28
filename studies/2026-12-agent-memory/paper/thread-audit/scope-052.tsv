@@ -1,0 +1,10 @@
+52	approach	1	na	1	Bypass the repeated-variable check when processing derivatives of different functions. The second comment removes the guard outright.
+53	repeat	1	na	0	The discussion confirms a library bug. A suggested change to the user's test strategies is explicitly for unrelated speed, with no cache diagnosis.
+54	approach	1	na	1	Signal a pole when substitution for the leading term gives nan, allowing gruntz to handle the limit.
+55	approach	4	na	4	Form a multiplication by symbolic negative one in Add.__neg__ instead of distributing over arguments. The thread distinguishes the expression from its printing.
+56	choice	2	yes	2	Rename the public decorator to result_callback as well as making the backing field private. The reporter proposes changing only the field.
+57	evidence	1	na	0	The marker's hash changes on a pickle round trip. The stack alone reports a failed lookup during distributed execution.
+58	choice	2	open	2	Distinguish filtering solutions in the public function from warning about the internal solver. The user originally expected both functions to filter.
+59	repeat	1	na	0	This is encouragement to implement the already specified composition feature.
+60	approach	1	na	1	Return cmd.name directly from command resolution in place of the local name. An alternative would change only creation of the help context.
+61	logistics	1	na	0	The reply redirects discussion to a ticket already referenced in the deprecation warning.

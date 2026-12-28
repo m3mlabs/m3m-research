@@ -1,0 +1,14 @@
+375	states	yes	na	T14 S1.5	The requirement to reject invalid port names before silent renaming is explicit.
+376	states	yes	na	S1.3 S1.4	The note gives the earlier spacing regression and requires separation even when help itself spans lines.
+377	states	yes	na	T9 T26	The note explains that the opt-in preserves parentheses for structural tests despite default elision.
+378	hints	yes	neutral	S1.3 S8.7	The note places URL rewriting on the parsed HTML tree but says nothing about exempting anchors without a URL.
+379	states	yes	na	S1.3 S3.3 S6.4	The separate index collection and lookup by its own name distinguish it from lookup of the target column.
+380	states	yes	na	S2.4	The note identifies the count among numeric fields requiring coercion from environment text.
+381	other	-	na		Layout of curried signatures and leading comments gives no rule for retaining parentheses on a typed parameter.
+382	states	yes	na	T20 S4.11 S4.13	The note describes the recoverable incomplete expression and its character-specific message when input ends early.
+383	states	yes	na	T25 S3.3	The note requires oneof names in the same symbol pool as fields and makes the conflict explicit.
+384	states	yes	na	S2.3 S2.4	The note states the set-specific condition for adding the uniqueness flag instead of applying it to every sequence.
+385	other	-	neutral		The indexed degree requirement and use of actual coordinate values give no rule about operand order in the initial accumulator.
+386	other	-	na		Group field cardinality does not identify an aggregate flag on a nested expression.
+387	states	yes	na	S3.6 S3.7	The per-document processing and emission rule explicitly includes all documents in the stream.
+388	states	yes	na	T18 S1.4	The note describes legitimate null values and why intrinsic checks must handle them safely.

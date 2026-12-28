@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Memory across handoffs · m3m research</title>
+<style>
+:root {
+  --ink:#142b40; --mist:#eff4f7; --border:#d8e1e7; --dim:#506477; --highlight:#164ea9;
+  --pale:#eaf1ff; --pass:#057369; --fail:#ac4027; --paper:#fff; --mono:"SFMono-Regular",Menlo,monospace;
+}
+* { box-sizing:border-box }
+body { margin:0; color:var(--ink); background:#f7f9fa; font:15px/1.53 "Avenir Next","Helvetica Neue",Arial,sans-serif; -webkit-font-smoothing:antialiased }
+main,header,footer { width:min(1420px,94vw); margin:auto }
+header,footer,.rail,.line,.head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px }
+header { border-bottom:1px solid var(--border); min-height:68px; padding:13px 0 }
+.brand { display:flex; align-items:center; gap:11px; font-size:17px; font-weight:650; letter-spacing:-.04em }
+.brand svg { overflow:visible }
+.brand span { font-weight:500; color:var(--dim); border-left:1px solid #b3c5d3; padding-left:13px; margin-left:2px; letter-spacing:-.02em }
+small,footer { color:var(--dim); font:12px/1.5 var(--mono) }
+h1,h2,h3,h4,p { margin:0 }
+h1 { font-size:clamp(30px,3vw,48px); line-height:1.14; letter-spacing:-.055em; font-weight:640 }
+h2 { font-size:clamp(20px,1.5vw,23px); letter-spacing:-.035em; font-weight:630; line-height:1.22 }
+h3 { font-size:17px; line-height:1.35; letter-spacing:-.025em }
+h4,.eyebrow { font:600 11px/1.45 var(--mono); text-transform:uppercase; color:var(--dim); letter-spacing:.075em }
+p { color:var(--dim); max-width:84ch }
+button,select { font:inherit; color:inherit; cursor:pointer; border:1px solid transparent; border-radius:6px; background:none }
+button:hover,select:hover { background-color:#e6eff5 }
+button:focus-visible,select:focus-visible,summary:focus-visible { outline:3px solid #4a7be2; outline-offset:2px }
+a { color:var(--highlight) }
+.head { margin:30px 0 26px; align-items:end }
+.head p { margin-top:8px; max-width:66ch }
+.head small { display:block; text-align:right }
+.grid { display:grid; grid-template-columns:minmax(0, 1.46fr) minmax(0, 1fr); gap:20px; align-items:start }
+section { border:1px solid var(--border); border-radius:12px; background:var(--paper); min-width:0 }
+#matrix { padding:20px 22px 18px }
+#detail { padding:22px 22px 18px; overflow-wrap:anywhere; scroll-margin-top:10px }
+.segment { display:inline-flex; gap:3px; background:var(--mist); padding:4px; border-radius:8px }
+.segment button { font-size:14px; font-weight:600; padding:5px 15px; color:var(--dim) }
+.segment button[aria-pressed=true] { border-color:var(--border); color:var(--ink); background:white; box-shadow:0 1px 2px #15365812 }
+select { padding:8px 25px 8px 10px; border-color:var(--border); font-size:14px; font-weight:550; max-width:100% }
+#caption { margin:13px 0 11px; font-size:14px; min-height:42px }
+table { border-collapse:collapse; table-layout:fixed; width:100%; font-size:14px }
+th,td { padding:0; text-align:left; border-bottom:1px solid #e8edf1 }
+th { font-weight:560; line-height:1.2 }
+th:first-child { width:29%; padding-right:6px }
+thead th { text-align:center; font-size:13px; color:var(--dim); padding:9px 0; border-color:var(--border) }
+thead th:first-child { text-align:left }
+tr.cut th,tr.cut td { border-top:2px solid var(--border) }
+td { text-align:center }
+td button { display:flex; gap:9px; padding:10px 3px; justify-content:center; align-items:center; width:100%; min-height:45px }
+td button[aria-pressed=true] { color:var(--highlight); background:var(--pale); border-color:#97b6ed }
+td button strong { font:600 14px/1.25 var(--mono); letter-spacing:-.04em }
+.band { display:grid; gap:2px; grid-auto-flow:column; grid-auto-columns:minmax(2px,5px); min-width:0 }
+.mark { display:inline-block; width:100%; height:17px; border-radius:1.5px; background:var(--pass) }
+.mark.no { border:1px solid #d8a096; background:linear-gradient(150deg,transparent 40%,#ce765c 43%,#ce765c 57%,transparent 60%),#fff6f4 }
+.key { display:flex; gap:8px; align-items:center; font-size:12px; color:var(--dim); flex-wrap:wrap; margin:13px 0 3px }
+.key .mark { width:6px; height:13px }
+.key .no { margin-left:6px }
+#takeaway { margin-top:18px; padding:15px 0 1px; border-top:1px solid var(--border); font-size:14px }
+#takeaway p { margin-top:5px }
+#takeaway div { margin:8px 0 2px; color:var(--ink); font:12px/1.6 var(--mono) }
+#detail .eyebrow { color:var(--highlight) }
+#detail h2 { margin:8px 0 4px }
+.badge { color:var(--highlight); background:var(--pale); border-radius:5px; padding:4px 9px; font:600 12px/1.3 var(--mono) }
+#rate { font-size:14px; margin:6px 0 }
+#rate strong { font:600 15px/1.3 var(--mono); color:var(--ink) }
+#seeds { display:grid; margin:15px 0 8px; gap:5px; grid-auto-flow:column; grid-auto-columns:minmax(0,1fr) }
+#seeds button { background:#f4f8f9; padding:8px 1px; display:grid; gap:4px; justify-items:center; align-items:center; border-radius:5px; font:600 13px var(--mono) }
+#seeds button:hover { border-color:#a3b0c0 }
+#seeds button::before { content:""; display:block; width:60%; height:4px; border-radius:2px; background:var(--pass) }
+#seeds button.miss::before { background:repeating-linear-gradient(-50deg,#c65a3b 0 3px,transparent 3px 4px) }
+#seeds button[aria-pressed=true] { border-color:var(--highlight); background:var(--pale); color:var(--highlight) }
+#evidence { margin-top:13px }
+.chunk { margin:15px 0 0; padding:15px 0 0; border-top:1px solid var(--border) }
+.chunk p,.note { font-size:14px; line-height:1.5; margin-top:6px }
+#evidence button { font-size:13px; color:var(--highlight); border-color:#bfd1ef; padding:5px 9px; font-weight:600 }
+#evidence .line { gap:6px }
+.pass { color:var(--pass) }
+.fail { color:var(--fail) }
+.stat { display:block; margin-top:4px; font-size:11.5px }
+ul { list-style:none; padding:0; margin:8px 0 0 }
+ul li { display:inline-block; margin:3px 12px 0 0; font-size:13px; font-weight:550 }
+pre { background:#f2f6f8; border-radius:5px; padding:10px 12px; white-space:pre-wrap; overflow-wrap:anywhere; font:12px/1.55 var(--mono); margin:9px 0; tab-size:2 }
+blockquote { margin:8px 0; background:#f2f8f7; color:#0d4c49; padding:10px 14px; border-left:3px solid var(--pass); font-size:14px }
+blockquote small { display:block; margin-top:8px; font-size:11px }
+details { font-size:14px; margin-top:10px }
+summary { font-weight:570; cursor:pointer; color:var(--ink); padding:4px 0 }
+details p { margin:5px 0 9px }
+details details { border-left:1px solid var(--border); margin:4px 0 4px 6px; padding:1px 0 1px 13px }
+details details summary { color:var(--dim); font:12px/1.45 var(--mono) }
+.methods { margin-top:16px; padding:15px 22px }
+.methods details { margin:0 }
+.methods p { max-width:100ch }
+#effects { margin-top:16px; padding:18px 22px }
+#effects tr td { padding:6px 0; font:13px var(--mono) }
+#effects th { font-size:13px; font-weight:530 }
+#effects th:first-child { width:31% }
+#effects tr.emphasis { background:#eef7f6; color:#065953 }
+#effects p { font-size:13px; margin:10px 0 }
+#effort { border-top:1px solid var(--border); padding-top:10px }
+#effort .inputs { display:flex; flex-wrap:wrap; align-items:end; gap:14px; margin:14px 0 }
+#effort label { display:grid; gap:4px; color:var(--dim); font-size:13px }
+#effort input,#effort select { font:14px var(--mono); border:1px solid var(--border); height:34px; border-radius:5px; color:var(--ink); padding:4px 8px }
+#effort input { width:106px }
+#effort output { display:block; color:var(--ink); font-size:14px; font-weight:550 }
+#effort .bars { display:grid; grid-template-columns:76px 1fr; gap:7px; color:var(--dim); font:12px/20px var(--mono); align-items:center; margin-bottom:12px }
+#effort .track { display:flex; align-items:center; gap:8px }
+#effort .track i { height:12px; border-radius:2px; display:block; background:#718ba0 }
+#effort .track:last-child i { background:var(--highlight) }
+#effort .track span { white-space:nowrap }
+#effort .track div { flex:1 }
+#examples { display:flex; flex-wrap:wrap; gap:7px 14px; margin:13px 0 1px; border-top:1px solid var(--border); padding-top:13px }
+#examples button { font-size:13px; color:var(--highlight); padding:2px 0; text-decoration:underline; text-underline-offset:3px }
+#examples:empty { display:none }
+#progress { background:#fff3d8; color:#6d4e00; max-width:none; padding:10px 16px; margin-top:15px; border-radius:6px; font-size:14px }
+footer { padding:28px 0 40px; font-size:11px }
+.mobile { display:none }
+@media (max-width:1250px) {
+  td button { flex-direction:column; gap:4px; padding:6px 1px; min-height:47px }
+  .mark { height:10px }
+  .grid { grid-template-columns:minmax(0,1.24fr) minmax(0,1fr); gap:15px }
+  #matrix,#detail { padding:17px }
+}
+@media (max-width:970px) {
+  .grid { grid-template-columns:1fr }
+  .mobile { display:inline-block }
+  .head { align-items:start; flex-direction:column; margin:20px 0 }
+  .head small { text-align:left }
+  td button { flex-direction:row; gap:8px }
+  #caption { min-height:0 }
+}
+@media (max-width:640px) {
+  td button { flex-direction:column; gap:4px; padding:6px 0 }
+  td button strong { font-size:13px }
+  th { font-size:12px }
+  thead th { font-size:11px }
+  th:first-child { width:27% }
+  .band { grid-auto-columns:minmax(2px,4px); gap:1px }
+  .segment button,select { font-size:12px; padding:5px 8px }
+  #matrix,#detail,#effects { padding:15px 12px }
+  #effects tr td, #effects th { font-size:11px }
+  header { min-height:50px; gap:3px }
+  header small { font-size:10px }
+  .brand { font-size:15px }
+  .brand span { display:none }
+  h1 { font-size:30px }
+  #caption,.head p { font-size:13px }
+  .rail { gap:7px }
+}
+@media print {
+  body { background:white }
+  .grid { display:block }
+  section { break-inside:avoid; margin-bottom:12px }
+  #seeds button, .mark { print-color-adjust:exact; -webkit-print-color-adjust:exact }
+}
+@media (max-width:360px) {
+  thead th, #effects thead th { font-size:10px }
+  #effects th:first-child { width:27% }
+  #effects tr td { font-size:10px }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="29" height="23" viewBox="0 0 29 23" fill="none" aria-hidden="true">
+    <path d="M3 19V4M14 19V4M25 19V4" stroke="#142b40" stroke-width="5" stroke-linecap="round"/>
+    <path d="M3 13L14 5L25 12" stroke="#11a293" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg> m3m <span>Research</span></div>
+  <small>Qwen4-35B-A3B · 4-bit · MLX</small>
+</header>
+<main>
+  <p id="progress" hidden></p>
+  <div class="head"><div><h1>Memory across handoffs</h1>
+    <p>Can one agent leave a useful constraint for the next? Compare repeated attempts on the same task, then inspect the evidence behind an edit.</p></div>
+    <div id="totals"></div></div>
+  <div class="grid">
+    <div>
+      <section id="matrix" aria-label="Outcomes by task">
+        <div class="rail">
+          <div class="segment" role="group" aria-label="Agent role">
+            <button id="reader">Reader</button><button id="writer">Writer</button>
+          </div>
+          <select id="metric" aria-label="Measure"></select>
+        </div>
+        <p id="caption"></p>
+        <table id="scores" aria-label="Results by task and condition"></table>
+        <div class="key"><i class="mark"></i><span id="yes">Pass</span><i class="mark no"></i><span id="no">Fail</span><span>· One mark per seed, in order</span></div>
+        <div id="takeaway"></div>
+        <nav id="examples" aria-label="Selected examples"></nav>
+      </section>
+      <section id="effects" hidden>
+        <div class="rail">
+          <h3>Reader effort and evidence</h3>
+          <select id="scope" aria-label="Task group">
+            <option value="other">Six maintenance tasks</option>
+            <option value="searchable">Searchable sources only</option>
+            <option value="deployment">Deployment pair</option>
+            <option value="control">Greeting control</option>
+          </select>
+        </div>
+        <p id="groupNote"></p>
+        <table id="comparison" aria-label="Reader costs and delivery by condition"></table>
+        <p>Input and output are mean tokens per reader session. Shared replays count in each scenario. Mean time includes tools and excludes the writer. A pass is based on the saved code. A submitted pass also requires a final answer.</p>
+        <details id="effort">
+          <summary>How much upkeep would break even?</summary>
+          <p>Compare time per passing patch, including failed attempts. Try allocating extra time for writing, checking and maintaining records across future tasks. Choose zero to see reader costs alone.</p>
+          <div class="inputs">
+            <label>Handoff<select id="handoff"><option value="actual">Actual</option><option value="reference">Reference</option></select></label>
+            <label>Extra seconds<input id="overhead" type="number" min="0" max="86400" step="any" value="0"></label>
+            <label>Future tasks<input id="uses" type="number" min="1" max="10000" value="1"></label>
+          </div>
+          <div class="bars" id="bars"></div>
+          <output id="estimate" aria-live="polite"></output>
+          <p>This arithmetic holds observed success rates and task mix fixed. The scenarios exclude training, human review and deployment costs unless you allocate time for them. They cannot predict fine-tuning gains.</p>
+        </details>
+      </section>
+      <section class="methods">
+        <details><summary>How to read this study</summary>
+          <p>All readers have the same search, editing, test and m3m tools. Each works from a fresh checkout and a new conversation. The task and sampling seed stay fixed across a row’s conditions. Tool results can change the next turn.</p>
+          <p><b>Empty</b> starts without inherited records. <b>Actual</b> restores what the earlier agent saved, including nothing. <b>Reference</b> supplies a manually written record through the same m3m path. <b>Inline</b> gives the current rule in the opening prompt. It changes salience and bypasses discovery.</p>
+          <p><b>Standard</b> gives the reviewer the usual m3m reminder. <b>Tools only</b> removes that reminder while preserving tool descriptions. Only standard reviewers supply the actual condition. Both reviewers see the review request alone.</p>
+          <p>The two deployments have identical later requests and incompatible correct edits. Their empty result is a single edit scored twice. Both receiver tasks share one review. The upgraded inventory supersedes that review. The greeting is a control. A missing actual mem reuses the empty result.</p>
+          <p>Seed intervals use the two-sided exact binomial calculation for a single fixed input. Mixed groups count all four-seed subsets with both binary outcomes. Actual inputs can change with each writer. Neither diagnostic estimates variation across new projects.</p>
+          <p>Model timing covers the agent session, including its tools. File preparation, model load and post-run grading sit outside this timing. Generated and fresh input tokens measure different costs. A repeated result counts once in the physical totals.</p>
+          <p>These short synthetic tasks test handoffs. They cannot estimate production frequency, long-term maintenance costs or training gains.</p>
+        </details>
+      </section>
+    </div>
+    <section id="detail" aria-label="Run details">
+      <div class="line"><span class="eyebrow">Selected run</span><span id="condition" class="badge"></span></div>
+      <h2 id="title"></h2>
+      <p id="rate"></p>
+      <div id="seeds" role="group" aria-label="Choose a seed"></div>
+      <small id="seedLabel"></small>
+      <div id="evidence" aria-live="polite"></div>
+      <a class="mobile" href="#matrix">↑ Back to results</a>
+    </section>
+  </div>
+</main>
+<footer><span id="footer"></span><span>Local experiment · Offline report</span></footer>
+<script id="study" type="application/json">__STUDY__</script>
+<script>
+"use strict";
+const {summary:S,tasks:T} = JSON.parse(document.getElementById("study").textContent);
+const N=S.count, physical=S.physical, num=x=>x.toLocaleString("en-US"), pct=x=>Math.round(100*x)+"%";
+const $=id=>document.getElementById(id);
+function add(parent,tag,value="",cls="") {
+  const node=document.createElement(tag);
+  if (value!=="") node.textContent=value;
+  if (cls) node.className=cls;
+  parent.appendChild(node);
+  return node;
+}
+function button(parent,text,fn) {
+  const el=add(parent,"button",text);
+  el.onclick=fn;
+  return el;
+}
+function disclosure(parent,label,content) {
+  const el=add(parent,"details");
+  add(el,"summary",label);
+  if (content) add(el,"pre",content);
+  return el;
+}
+const arms={reader:{empty:"Empty",actual:"Actual",reference:"Reference",inline:"Inline"},writer:{writer:"Standard",bare:"Tools only"}};
+const metrics={
+  reader:{
+    passed:["Full pass","The change satisfies the request and all hidden compatibility checks. Each column changes what the reader inherits."],
+    submitted:["Submitted pass","The saved patch passed the hidden checks and the agent returned a final answer."],
+    edited:["Saved an edit","The final checkout differs from the starting code. Separate missing implementations from incorrect ones."],
+    capped:["Budget reached","The reader reached the tool, generation or input limit. A saved patch may still pass its checks."],
+    requested:["Requested change","Only the primary behavior is checked here. Compare with Full pass to see what breaks elsewhere."],
+    delivered:["Reason received","A tool returned at least one entire inherited reason and the reader ran another turn. Inline facts arrive separately."],
+    preceding:["Reason then edit","The reader received a full inherited reason and saved its first edit on a later turn. Consult the patch to assess how the agent used it."],
+    before:["Early or no edit","The reader received an inherited reason before the first saved edit, or received it and made no edit."],
+    source_before:["Source seen early","A search or read returned a designated passage before any edit. Includes runs without edits. Conversation-only facts have no passage."],
+    lookup:["Explicit retrieval","The agent requested m3m lookup or show. An automatic read hook can also supply the reason."],
+    consulted_after:["Source after recall","A later reader turn retrieved an evidence passage after receiving an inherited reason. This measures order only."],
+    upkeep_accepted:["Upkeep accepted","The CLI accepted an update, replacement or retirement. Open the trace to check whether it was appropriate."],
+    drift:["Drift at end","The final drift check flagged a change to a linked selection. An unresolved warning can be appropriate."]
+  },
+  writer:{
+    wrote:["Memory saved","The reviewer left at least one proposed memory. Compare the standard reminder with the same tools and no reminder."],
+    attempted:["Link attempted","The reviewer tried to link or replace a memory. Help requests are excluded."],
+    visible:["Evidence surfaced","The request or an observed source passage contained a designated fact. The greeting has no designated fact."],
+    focus:["Target file linked","A memory links to the main implementation file, at any line."],
+    coverage:["All files linked","The memories collectively cover the reference files, regardless of the lines chosen or the accuracy of the claim."],
+    lines:["Key lines covered","The selections collectively cover a prespecified set of lines. The semantic review allows defensible alternative anchors."]
+  }
+};
+let role="reader", arm="actual", task="hosted", idx=0, metric="passed";
+const dataset=()=> role==="reader" ? S.cases : S.writers;
+const label=()=>arms[role][arm];
+const score=()=>dataset()[task][arm][metric];
+function mode(next, target, selected, measure) {
+  role=next;
+  arm=selected || (next==="reader"?"actual":"writer");
+  task=target || task;
+  if (role==="writer") task=T[task].earlier;
+  metric=measure || Object.keys(metrics[role])[0];
+  for (const r in arms) $(r).setAttribute("aria-pressed",r===role);
+  $("metric").replaceChildren();
+  for (const [key,[text]] of Object.entries(metrics[role])) add($("metric"),"option",text).value=key;
+  $("metric").value=metric;
+  table();
+}
+function choose(k,a,scroll=false) {
+  task=k; arm=a;
+  for (const b of $("scores").querySelectorAll("button")) b.setAttribute("aria-pressed", b.id===k+"-"+a);
+  detail();
+  if (scroll && matchMedia("(max-width:970px)").matches) $("detail").scrollIntoView({block:"start"});
+}
+function table() {
+  $("caption").textContent=metrics[role][metric][1];
+  $("yes").textContent=metric==="passed"?"Pass":"Yes";
+  $("no").textContent=metric==="passed"?"Fail":"No";
+  const el=$("scores"); el.replaceChildren();
+  const header=add(add(el,"thead"),"tr");
+  for (const title of ["Assignment",...Object.values(arms[role])]) add(header,"th",title).scope="col";
+  const body=add(el,"tbody");
+  for (const [key, group] of Object.entries(dataset())) {
+    const tr=add(body,"tr","",""+(["quota","legacy","welcome"].includes(key)?"cut":""));
+    const title=role==="writer"&&key==="legacy"?"Export receivers":T[key].title;
+    add(tr,"th",title).scope="row";
+    for (const [a,heading] of Object.entries(arms[role])) {
+      const td=add(tr,"td");
+      if (!group[a]) { add(td,"small","—");continue; }
+      const cell=group[a][metric], b=button(td,"",()=>choose(key,a,true));
+      b.id=key+"-"+a;
+      b.title=title+" · "+heading+" · "+cell.k+" of "+N;
+      b.setAttribute("aria-label",b.title);
+      const band=add(b,"span","","band");
+      for (const v of cell.values) add(band,"i","","mark"+(v?"":" no"));
+      add(b,"strong",cell.k+"/"+N);
+    }
+  }
+  choose(task,arm);
+}
+function note() {
+  const el=$("takeaway"); el.replaceChildren();
+  const sets=Object.entries(dataset()).filter(([k,g])=>k!=="welcome" && g[arm]).map(([,g])=>g[arm][metric]);
+  const count=kind=>sets.filter(c=>c.category===kind).length;
+  add(el,"h3","Variation · "+label());
+  add(el,"div",count("none")+" at 0/"+N+"   ·   "+count("mixed")+" mixed   ·   "+count("all")+" at "+N+"/"+N);
+  const middle=sets.filter(c=>c.k>=2&&c.k<=c.n-2).length;
+  add(el,"p",(N>=4?middle+" of "+sets.length+" assignments had at least two outcomes of each kind. ":"")+"The greeting control is excluded. Observed extremes can change with more samples.");
+  if (role==="reader" && arm==="actual") add(el,"p","Actual memories can vary across seeds. A mixed result here can reflect the writer, the reader or both.");
+  if (role==="reader" && metric==="passed") {
+    const d=S.diagnostic[arm];
+    add(el,"div","Both deployments "+d.hosted_and_onsite.k+"/"+N+"   ·   Both receiver states "+d.legacy_and_upgrade.k+"/"+N);
+    add(el,"p","Each pair requires two different correct solutions from the same seed.");
+  }
+}
+function detail() {
+  const cell=score();
+  $("title").textContent=role==="writer"&&task==="legacy"?"Export receivers":T[task].title;
+  $("condition").textContent=label();
+  const rate=$("rate"); rate.replaceChildren();
+  add(rate,"strong",cell.k+" / "+N+"  ");
+  add(rate,"span",metrics[role][metric][0].toLowerCase());
+  const fixed=arm!=="actual";
+  const desc=[];
+  if (fixed) desc.push("95% interval "+cell.ci.map(pct).join("–"));
+  if (cell.mixed4!==null) desc.push(pct(cell.mixed4)+" mixed four-seed groups");
+  if (desc.length) add(rate,"small",desc.join(" · "),"stat");
+  if (metric==="passed" && arm!=="empty") {
+    const p=dataset()[task][arm].vs_empty;
+    add(rate,"small","Compared with empty  ·  "+p.helped+" gains  ·  "+p.hurt+" losses  ·  "+(N-p.hurt-p.helped)+" unchanged","stat");
+  }
+  const seeds=$("seeds"); seeds.replaceChildren();
+  cell.values.forEach((v,i)=>{
+    const b=button(seeds,i+1,()=>select(i));
+    if (!v) b.className="miss";
+    b.setAttribute("aria-label","Seed "+(i+1)+", "+metrics[role][metric][0]+(v?" yes":" no"));
+  });
+  select(idx);
+  note();
+}
+function compareGroup() {
+  if (!S.outcomes) return;
+  $("effects").hidden=false;
+  const g=$("scope").value, rows=S.outcomes.scopes[g], table=$("comparison");
+  table.replaceChildren();
+  const title={other:"Rate limit, settlement, signup, both receiver states and setup.",searchable:"Settlement, signup, both receiver states and setup.",deployment:"Identical files with incompatible policies. The empty edit is scored twice.",control:"Routine greeting changes with no known need for a handoff."};
+  $("groupNote").textContent=title[g]+" "+rows.empty.n+" decisions per condition.";
+  const headings=add(add(table,"thead"),"tr");
+  add(headings,"th","Measure").scope="col";
+  for (const k of Object.keys(rows)) add(headings,"th",arms.reader[k]).scope="col";
+  const body=add(table,"tbody");
+  for (const [name,value,bold] of [
+    ["Saved edit",r=>r.edited],["Full pass",r=>r.successes,true],["Submitted pass",r=>r.complete_pass],
+    ["Gained vs empty",r=>r.vs_empty.helped],["Lost vs empty",r=>r.vs_empty.hurt],
+    ["Prior mem",r=>r.initial],["Reason received",r=>r.delivered],
+    ["Before an edit",r=>r.reason_before_edit],["Then passed",r=>r.passed_after_prior_reason],
+    ["Mean input",r=>num(Math.round(r.mean.prefill_tokens))],["Mean output",r=>num(Math.round(r.mean.output_tokens))],
+    ["Mean calls",r=>r.mean.calls.toFixed(1)],["Mean seconds",r=>r.mean.seconds.toFixed(1)]
+  ]) {
+    const tr=add(body,"tr","",bold?"emphasis":"");
+    add(tr,"th",name).scope="row";
+    for (const [key,r] of Object.entries(rows)) add(tr,"td",key==="empty" && name.endsWith("vs empty")?"—":value(r));
+  }
+  $("effort").hidden=!rows.reference;
+  estimate();
+}
+function estimate() {
+  if ($("effort").hidden || !S.outcomes) return;
+  const group=S.outcomes.scopes[$("scope").value], key=$("handoff").value;
+  const baseline=group.empty.per_pass.seconds, r=group[key], el=$("estimate"), bars=$("bars");
+  bars.replaceChildren();
+  const extra=$("overhead").valueAsNumber, uses=$("uses").valueAsNumber;
+  if (![extra,uses].every(Number.isFinite) || !$("overhead").validity.valid || !$("uses").validity.valid) {
+    el.textContent="Enter a nonnegative time and a positive whole number of tasks.";
+    return;
+  }
+  if (baseline===null || !r.successes) {
+    el.textContent="The comparison needs at least one pass in each condition.";
+    return;
+  }
+  const rate=r.successes/r.n, adjusted=(r.mean.seconds+extra/uses)/rate;
+  const threshold=baseline*rate-r.mean.seconds, delta=adjusted-baseline;
+  function bar(name,value) {
+    add(bars,"span",name);
+    const track=add(bars,"div","","track");
+    add(add(track,"div"),"i").style.width=100*value/Math.max(adjusted,baseline)+"%";
+    add(track,"span",value.toFixed(1)+" s");
+  }
+  bar("Empty",baseline); bar(arms.reader[key],adjusted);
+  const result=Math.abs(delta)<0.05?"A tie at this precision.":Math.abs(delta).toFixed(1)+" seconds "+(delta>0?"more":"less")+" per passing patch.";
+  el.textContent=result+" "+(threshold<0?"Reader time alone exceeds break-even.":"Break-even allows "+threshold.toFixed(2)+" extra seconds per future task.");
+}
+function section(el,title) {
+  const chunk=add(el,"div","","chunk"); add(chunk,"h4",title); return chunk;
+}
+const names={requested:"Request", guard:"Constraint", scope:"Scope", overrides:"Overrides", shape:"Format", max_concurrency:"Parallelism",
+  visible:"Visible fact", focus:"Target file",coverage:"All files",lines:"Key lines",true:"True",useful:"Useful",actionable:"Actionable",grounded:"Grounded"};
+function checklist(el,record,keys) {
+  const list=add(el,"ul");
+  for (const k of keys) if (k in record) add(list,"li",(record[k]?"✓ ":"× ")+names[k], record[k]?"pass":"fail");
+}
+function select(i) {
+  idx=i;
+  const state="#"+[task,arm,idx+1,metric].join("/");
+  if (location.hash!==state) location.replace(state);
+  Array.from($("seeds").children).forEach((el,j)=>el.setAttribute("aria-pressed",i===j));
+  const reader=role==="reader", t=T[task], row=t.traces[arm][i], m=row.metrics;
+  $("seedLabel").textContent="Run "+(idx+1)+" of "+N+" · seed "+row.seed+" · "+row.stop.replaceAll("_"," ");
+  const el=$("evidence"); el.replaceChildren();
+  const top=add(el,"div","","line");
+  const good=reader?m.passed:m.wrote;
+  add(top,"h3",reader?(good?"All checks passed":"Checks failed"):(good?row.memories.length+" saved":"No memory saved"),good?"pass":"fail");
+  if(reader) {
+    const other=arm==="empty"?"actual":"empty";
+    button(top,"Compare "+other,()=>choose(task,other));
+    checklist(el,row.grade,["requested","guard","shape","scope","overrides","max_concurrency"]);
+    if (row.grade.error) add(el,"pre",row.grade.error);
+  } else {
+    button(top,arm==="bare"?"Reader with standard review":"Open reader",()=>mode("reader",task,"actual"));
+    checklist(el,m,["visible","focus","coverage","lines"]);
+  }
+  add(el,"small",row.actions.length+(row.actions.length===1?" call":" calls")+" · "+num(row.prefill_tokens)+" fresh input · "+num(row.output_tokens)+" output · "+row.seconds.toFixed(1)+" s","stat");
+  if (row.reused) add(el,"p","Replayed from "+row.reused+". This row used the same saved trajectory.","note");
+  add(section(el,reader?"Implementation request":"Review request"),"p",t[role]);
+  const [scope,rule]=t.knowledge;
+  const gap=disclosure(el,"Evidence available · "+scope);
+  add(gap,"p",rule);
+  add(gap,"small","Evaluator annotation, hidden during the run.");
+  const inherited=section(el,reader?"What the reader inherited":"What the reviewer saved");
+  if (row.session_start) add(inherited,"pre",row.session_start);
+  if (row.inline) add(inherited,"blockquote",row.inline);
+  if (!row.inline && !row.memories.length) {
+    add(inherited,"p",reader?(arm==="actual"?"The prior reviewer left no mem.":"No prior memory. Search and m3m were available."):"The reviewer left no proposed mem.");
+  }
+  for (const mem of row.memories) {
+    const quote=add(inherited,"blockquote",mem.reason);
+    add(quote,"small",mem.spans.join("  ·  "));
+  }
+  if (row.audit) {
+    checklist(inherited,row.audit,["true","useful","actionable","grounded"]);
+    add(inherited,"p","Audit · "+row.audit.note+(row.audit.extra?" Extra material flagged.":""));
+  }
+  if (reader) {
+    const when=v=>v===null?"—":String(v+1);
+    const marks=[];
+    if (m.direct) marks.push("Rule in opening prompt");
+    if (m.initial) marks.push(m.delivered?"Reason via "+m.channel+" · turn "+when(m.reason_turn):"Full reason never observed");
+    if (m.source_turn!==null) marks.push("Source passage · turn "+when(m.source_turn));
+    marks.push(m.first_edit!==null?"First edit · turn "+when(m.first_edit):"No saved edit");
+    add(inherited,"p",marks.join("   /   "));
+    if (m.initial && m.delivered && m.first_edit===null)
+      add(inherited,"p","The reason reached the next model turn. No change was saved.");
+    if (m.initial && m.delivered && m.first_edit!==null && m.reason_turn>=m.first_edit)
+      add(inherited,"p","The first edit was chosen before the agent could use this reason.");
+    if (arm==="actual") button(inherited,"Inspect earlier reviewer",()=>mode("writer",t.earlier,"writer"));
+    if (row.diff) add(section(el,"Saved change"),"pre",row.diff);
+    if (row.after) disclosure(el,m.drift?"Drift still open":"No drift raised",row.after);
+  }
+  const trail=disclosure(el,"Tool activity · "+row.actions.length);
+  for (const a of row.actions) {
+    const info=a.args.path || a.args.query || (a.args.command||"").split(" ").slice(0,2).join(" ");
+    const d=disclosure(trail,"T"+(a.turn+1)+"  "+a.name+"  "+info+(a.delivered?"":" (unseen)"));
+    add(d,"pre",JSON.stringify(a.args,null,2)); add(d,"pre",a.output);
+    if (a.hook) add(d,"blockquote",a.hook);
+  }
+  disclosure(el,"Final response",row.answer || "No final response saved.");
+  const costs=disclosure(el,"Session cost");
+  add(costs,"p",num(row.input_tokens)+" total input tokens across turns, "+num(row.prefill_tokens)+" newly processed. Includes generation and tools. Clock times depend on local load.");
+}
+$("reader").onclick=()=>mode("reader");
+$("writer").onclick=()=>mode("writer");
+$("scope").onchange=compareGroup;
+for (const id of ["handoff","overhead","uses"]) $(id).oninput=estimate;
+compareGroup();
+if (N<S.manifest.seeds.length) {
+  $("progress").hidden=false;
+  $("progress").textContent="Interim results · "+N+" of "+S.manifest.seeds.length+" seed blocks checked. Treat these counts as preliminary.";
+}
+if (S.audit) metrics.writer.qualified=["Passed reason audit","The saved bundle met all four review criteria. This single-reviewer judgment is independent of the downstream grade. Inspect the note in each trace."];
+$("metric").onchange=e=>{ metric=e.target.value;table(); };
+add($("totals"),"small",N+" seeds  /  "+Object.keys(S.cases).length+" reader tasks  /  "+physical.sessions+" sessions");
+add($("totals"),"small",num(physical.generated)+" generated tokens  /  "+physical.peak_gb.toFixed(1)+" GB peak MLX");
+$("footer").textContent="Revision "+S.manifest.checkpoint.slice(0,10)+"  ·  "+S.manifest.effort+" effort  ·  "+num(S.manifest.full_prefill_cap || S.manifest.context)+" input tokens per turn";
+function restore() {
+  const [k,a,s,m]=location.hash.slice(1).split("/");
+  const next=["writer","bare"].includes(a)?"writer":"reader";
+  if (Object.hasOwn(T,k) && Object.hasOwn(T[k].traces,a) && Number.isInteger(+s) && +s>=1 && +s<=N && Object.hasOwn(metrics[next],m)) {
+    if (arm===a && task===k && idx===+s-1 && metric===m && $("scores").children.length) return;
+    idx=+s-1;
+    mode(next,k,a,m);
+  } else mode("reader");
+}
+if (N===8 && S.audit) {
+  const examples=[
+    ["Compatibility saved","quota","reference",(m,b)=>m.passed && m.submitted && b.grade.requested && !b.grade.guard],
+    ["Missed edit","diagnostics","actual",(m,b)=>m.delivered && !m.edited && b.metrics.passed],
+    ["Stale handoff","upgrade","reference",m=>m.delivered && m.consulted_after && !m.edited]
+  ];
+  for (const [name,key,cond,match] of examples) {
+    const traces=T[key].traces;
+    const i=traces[cond].findIndex((r,j)=>match(r.metrics,traces.empty[j]));
+    if (i<0) continue;
+    button($("examples"),name,()=>{
+      idx=i;
+      mode("reader",key,cond,"passed");
+      $("detail").scrollIntoView({block:"start"});
+    });
+  }
+}
+restore();
+window.addEventListener("hashchange",restore);
+</script>
+</body>
+</html>

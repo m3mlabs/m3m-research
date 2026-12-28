@@ -1,0 +1,7 @@
+70	visible	H45 I34 C130 P9	Keep first-object precedence while copying its dictionary. The request identifies the object and the adjacent code already demonstrates shallow copying.
+71	visible	H18 C109 T18	Keep the complex result when the input is complex even if its imaginary component is zero. The previous unconditional conversion is visible before the fix.
+72	none	H23 T144	Which BosonOp is an annihilator provides no decision on scalar or operator representation of identity.
+73	open	H6 I12 C61 P10 T52	The old rationale assigns parentheses to the enclosing operation. It favors fixing Mul over making a custom printer wrap itself. Positive output and current dispatch may already imply this.
+74	visible	H9 C68 T19	An admissible trivial solution should survive. Eliminating the null tuple altogether would drop a fallback already in the window.
+75	visible	H22 C19 P99	Retain the NaN sentinel for an undefined branch rather than inventing a value when rebuilding the cases. The packet already defines it.
+76	visible	H25 C19 P24	Index printing should delegate to the label printer. That behavior is already present in specialized backends before being shared.

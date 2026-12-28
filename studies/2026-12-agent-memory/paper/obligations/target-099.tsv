@@ -1,0 +1,11 @@
+99	391	R	Zero testing on unevaluated cos of zero returns False.
+100	461	R	Formatting random large and small mpf values at default precision must match the native float formatting across the sampled specifications.
+101	610	R	The argument of the exponential of i times pi over seven simplifies to pi over seven.
+102	2717	R	Setting an index to a missing variable raises ValueError naming bar and saying it is not the name of an existing variable.
+103	104	R	A given test with a positional integer strategy must work through a replacement inner function accepting only keyword arguments.
+104	2132	R	The real exponential equation with a product of bases two and 615 against a power of 2726 must return the single specified logarithmic solution.
+105	847	R	C printing must surround the unevaluated sum with parentheses when adding it to z.
+106	473	R	Rationalizing the reciprocal of x plus the square root of its square must leave that expression unchanged.
+107	566	R	DataTree constructed from a mapping with children before parents must equal the tree with parents supplied first.
+108	449	R	A field with a set passed to in_ must support hashing for the include filter during conversion to a dictionary.
+109	97	R	Appending a value to the original list after creating sampled_from must not make it available in a draw.

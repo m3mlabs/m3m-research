@@ -1,0 +1,4 @@
+104	104 P30128.1 P30129.16 P30130.1 - The crash and repeated example omit a restriction to real solutions and the required logarithmic form.
+105	105 D30797.19,30797.22 N P30798.7 - The request calls for parentheses in code printers with the exact example. The description gives the motivation only.
+106	106 D!30757.2,30757.4 N D30759.13 - The issue argues that this expression cannot be rationalized. Leaving it unchanged is implicit there and explicit in the pull request.
+107	107 D17885.17,17885.82 N D17886.7,17890.1,17892.1 - Both sorts achieve parent-first equivalence. The switch to a depth sort protects sibling order in an additional assertion beyond the selected behavior.

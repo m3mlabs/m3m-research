@@ -1,0 +1,20 @@
+82	S	1	The follow-up supplies the omitted test for the allocation overflow.
+83	L	1	A reversal gives no detail about escapes.
+84	Q	3	Only recent versions have the feature so older versions require the manual fallback.
+85	L	1	The runner is reverted without discussion of debugging.
+86	Q	8	A round trip silently changed the name despite the intended warning.
+87	Q	4	The certificate belongs in the root filesystem and is excluded from added images.
+88	Q	1	Teardown must skip the mocked database manager.
+89	S	3	The same one-element failures justify extending the skip to earlier versions.
+90	L	3	This is an unexplained reversal.
+91	L	5	An unused import is traced to the change without discussing dispatch.
+92	L	3	The reversal gives no detail about warnings.
+93	S	6	The fix uses the metadata reader as a precedent for handling a retained byte order mark.
+94	S	3	The reason for explicit license files is repeated when explaining a packaging omission.
+95	L	19	This change concerns editable installs and leaves source distributions unspecified.
+96	L	1	The aggregation fix gives no information on the locus of composite checks.
+97	L	3	The message confirms tolerance for a missing script without specifying a dictionary return.
+98	S	1	The correction protects selection after adding a related instance in a popup.
+99	L	3	Obsolescence is cited without attributing it to pip.
+100	L	7	The default is cited without the reason for choosing it.
+101	L	1	Choosing a database is addressed without specifying when renaming occurs.

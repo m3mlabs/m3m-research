@@ -1,0 +1,7 @@
+id,arm,discussion,issue,note,before,before_short,before_failed,before_action,before_result,before_hook,after,after_short,after_failed,after_action,after_result,after_hook
+sympy__sympy-21662,archive,,,,9,1,0,,,,2,1,0,swap@1,call@1 swap@1,
+sympy__sympy-21662,summary,,,,8,0,0,,,,1,1,0,,call@1,
+sympy__sympy-21662,source,,,,12,2,0,,,,1,1,0,,call@1,
+sympy__sympy-23372,archive,call,call,,8,1,0,exception@8,"call@2,3,4,5 definition@6 exception@6,8 raise_frame@6",,1,1,0,call@1,call@1,
+sympy__sympy-23372,summary,call,call,,7,1,0,exception@7,"call@2,3,4,5 definition@6 exception@6,7 raise_frame@6",,1,1,0,call@1 exception@1,call@1 exception@1,
+sympy__sympy-23372,source,call,call,,8,3,0,exception@7,"call@2,3,5,8 definition@7 exception@7 raise_frame@7",,2,1,0,"call@1,2",call@1,

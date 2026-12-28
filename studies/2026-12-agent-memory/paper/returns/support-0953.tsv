@@ -1,0 +1,14 @@
+953	D	0	0	1	The nullable default and MySQL addition are explicit.
+954	P	0	0	1	The script removal is named but the header rationale is missing.
+955	D	0	0	5	The batch assertion and cross table identifier requirement are clear.
+956	D	0	0	1,3	Both descriptions support copying across types.
+957	D	0	0	3,4	The field limit is tied directly to avoiding extra joins.
+958	P	0	0	1	The shorter rename appears without the security rationale.
+959	D	0	0	7,65,67	The error on a cftime calendar call is explicit.
+960	D	0	0	1,3	The builder and registration deferral are given.
+961	P	0	0	5	The deprecation covers omitted dimensions but gives no ordering reason.
+962	D	0	0	3,4	The author names the external behavior pagination is intended to match.
+963	D	0	0	1	The exclusion validation and strict comparisons are stated.
+964	P	0	0	1,5	The class refactor is stated without the customization benefit.
+965	D	0	0	3,4,5	Both verification goals are explicitly given for removing skips.
+966	D	0	0	1,9	The index and the last modification lookup are named.

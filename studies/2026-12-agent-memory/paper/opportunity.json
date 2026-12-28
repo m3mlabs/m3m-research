@@ -1,0 +1,129 @@
+{
+  "direct": {
+    "0": {
+      "incremental": 2,
+      "none": 21,
+      "open": 1,
+      "visible": 83
+    },
+    "1": {
+      "changed": 2,
+      "none": 8,
+      "visible": 50
+    }
+  },
+  "inclusive": 2,
+  "incremental": 1,
+  "previous": {
+    "changed": {
+      "reconsider": 1,
+      "unrelated": 1
+    },
+    "incremental": {
+      "restates": 1,
+      "unrelated": 1
+    },
+    "none": {
+      "adjacent": 13,
+      "reconsider": 3,
+      "unrelated": 13
+    },
+    "open": {
+      "reconsider": 1
+    },
+    "visible": {
+      "adjacent": 49,
+      "reconsider": 29,
+      "restates": 44,
+      "unrelated": 11
+    }
+  },
+  "project": {
+    "hypothesisworks/hypothesis": {
+      "changed": 1,
+      "none": 11,
+      "visible": 18
+    },
+    "ipython/traitlets": {
+      "visible": 2
+    },
+    "mpmath/mpmath": {
+      "incremental": 1,
+      "visible": 8
+    },
+    "pallets/click": {
+      "visible": 6
+    },
+    "pydata/xarray": {
+      "none": 2,
+      "visible": 14
+    },
+    "python-attrs/attrs": {
+      "none": 1,
+      "visible": 10
+    },
+    "s-knibbs/dataclasses-jsonschema": {
+      "incremental": 1,
+      "none": 2,
+      "visible": 13
+    },
+    "sympy/sympy": {
+      "changed": 1,
+      "none": 13,
+      "open": 1,
+      "visible": 62
+    }
+  },
+  "retention": {
+    "changed": {
+      "-": 2
+    },
+    "incremental": {
+      "no": 1,
+      "yes": 1
+    },
+    "none": {
+      "-": 29
+    },
+    "open": {
+      "yes": 1
+    },
+    "visible": {
+      "no": 40,
+      "weak": 22,
+      "yes": 71
+    }
+  },
+  "source": {
+    "changed": 2,
+    "incremental": 2,
+    "none": 29,
+    "open": 1,
+    "visible": 133
+  },
+  "support": {
+    "changed": {
+      "grounded": 1,
+      "overreach": 1
+    },
+    "incremental": {
+      "empty": 1,
+      "grounded": 1
+    },
+    "none": {
+      "empty": 4,
+      "grounded": 5,
+      "overreach": 14,
+      "wrong": 6
+    },
+    "open": {
+      "overreach": 1
+    },
+    "visible": {
+      "empty": 7,
+      "grounded": 11,
+      "overreach": 83,
+      "wrong": 32
+    }
+  }
+}

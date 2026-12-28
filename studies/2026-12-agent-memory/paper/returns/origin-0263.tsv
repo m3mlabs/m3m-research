@@ -1,0 +1,25 @@
+263	R	3	The replacement for the deprecated call helper follows wrappers and handles decorated functions better.
+264	E	1	The fix concerns disconnects in streaming responses.
+265	E	1	A multi-argument exception crashed the test client.
+266	R	3	Model identification in migrations already uses case-insensitive labels.
+267	R	3	The build image is being phased out so tracking the latest version avoids manual updates.
+268	E	1	A helper combines a parameterized test with a boolean source.
+269	R	3	Guarded functions implicitly use state and must enter module use analysis.
+270	G	1	A tools configuration file should enable the default tools tree.
+271	R	4	Replacing syntax queries with analysis improves tracking of iterator reads and writes.
+272	G	1	The migration questioner should accept time deltas.
+273	E	1	The subject mentions documentation changes.
+274	R	1	The standard ISO parser is intended to speed up date parsing.
+275	G	3	The summation should accumulate error across intervals.
+276	G	3	A subcommand should allow direct nesting of more subcommands.
+277	E	1	The layout failed with several fields on one line.
+278	G	1	A raw query should support composite primary keys.
+279	R	7	A stray annotation causes tests to fail on Python 2.
+280	R	3	Support for percent in aliases was accidental and specific to two backends.
+281	R	3	Dropping forced empty values follows the deprecation schedule.
+282	E	1	The package installer enables build isolation.
+283	R	3	An installation check cannot rely on importing the site model once absent apps forbid that import.
+284	E	1	A geographic information branch was merged.
+285	G	3	A setting should accept the namespaced spelling as well as the short one.
+286	R	5	Examining module metadata lets other packages run the server from their own entry point.
+287	R	4	The new query tree logic should be easier to follow and generate leaner conditions.

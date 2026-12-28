@@ -1,0 +1,14 @@
+179	other	-	neutral		A restriction on secondary constructors in traits does not identify a restriction on lazy declarations.
+180	states	yes	na	S1.14 S1.15	The note explicitly uses the signature default to restore an optional annotation.
+181	hints	yes	check	D3 S4.4	Recovery at a closing token is identified for rechecking without stating that the diagnostic used a generic token description.
+182	states	yes	na	D7 S1.4 S1.5	The explicit authorizer name takes precedence over derivation from the ARN under the stated rule.
+183	states	yes	na	I3 S2.6	The note expressly bans multiple hosts in master-only mode and explains why a list must be detected.
+184	hints	yes	na	T19 S8.3	The note mentions preserving enum representations but does not say the class can itself be the argument to sampling.
+185	other	-	neutral		The self-type and extension block regression gives no information about the type of an empty collection in a constructor call.
+186	other	-	neutral		The rules for deciding which properties need quotes do not specify how delimiters and contents are emitted.
+187	hints	yes	na	T12 T21	The examples show character tokenization after a word operator but omit the boundary for a backtick in malformed input.
+188	hints	yes	na	S7.6 S5.3	The note ties reuse to the no-install flag but does not explain the skip in the installation path.
+189	states	yes	na	S2.7 T16	The universal metadata copy into the field schema explicitly identifies the operation an early return would bypass.
+190	states	yes	check	D4 S3.3	The backward scan to the last non-whitespace token and a relevant regression check are present without mentioning synthetic errors.
+191	hints	yes	check	S8.4 S1.5	The note calls for rechecking both hash keys in pagination but does not establish their comparison order relative to the range key.
+192	states	yes	na	D5 D6	The note identifies separate validation rules for custom and built-in scalars, the earlier distinction behind the new input exception.

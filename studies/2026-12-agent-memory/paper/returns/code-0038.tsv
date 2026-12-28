@@ -1,0 +1,5 @@
+38	P	0	1.173,1.183	The position before whitespace is explicitly used but no prior failure is described.
+39	D	0	1.253,1.387	Asynchronous handlers are dispatched and awaited.
+40	P	0	1.471	The code classifies external calls as risky without giving the scope of affected state.
+41	D	0	1.179,1.184	The deployment loop states the reliance on the dead code eliminator in a comment.
+42	N	0	-	The material covers argument parsing and types without the install constraint.

@@ -1,0 +1,7 @@
+56	visible	H4 C152 P55	Reverse the decorator list when joining it to supplied parameters. A plain append in generation order would undo the established order.
+57	visible	H14 C45 P10	A result that is a polynomial in the Flint wrapper should keep that representation. Returning the original zero preserves the type instead of leaking a Python backend object.
+58	visible	H24 C150 P37 P40	Preserve the association between outputs and the recently recorded variable names when fixing unpacking. The current code already shows how names reach the bundles.
+59	visible	H35 C18 P7 P77	Decomposing powers still has to return an integer exponent. A broader rational canonicalization should preserve that separate helper contract.
+60	visible	H2 S3 C141 P18	Keep the context manager during completion so files close when traversing subcommands. The archive hit already names the resource leak.
+61	visible	H5 C99 P24	Keep the same normalized magnitude bounds while repairing the numerical power calculation. The window explicitly states the normalization.
+62	visible	H54 H60 C18 P17	Keep the public pipe converter when adding the Converter import. The export list already promises it.

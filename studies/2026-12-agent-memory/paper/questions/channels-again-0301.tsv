@@ -1,0 +1,24 @@
+301	P	M	0	2	Reports sending mail about the exchange without restating content.
+302	P	T	0	1	Positive response in chat without specifics.
+303	P	T	0	1	Reproduction of a problem raised in a chat thread.
+304	R	T	0	3	Uses a configuration extension suggested in chat so the publisher can handle missing fields.
+305	N	?	0	0	-
+306	N	?	0	0	-
+307	U	?	0	1	Comments in unspecified links report a successful rollback.
+308	P	T	0	1	Specific chat example of a user making a mistake.
+309	N	?	0	0	-
+310	N	?	0	0	-
+311	U	?	0	4	Discussion of numeric arguments without a confirmed location.
+312	P	T	0	29	Specific chat reference follows a reproduction of false warnings.
+313	P	T	0	1	A thread is cited for another occurrence of the problem.
+314	N	?	0	0	-
+315	S	T	0	3	Snapshot replacement for aggregation with more background in a specific chat.
+316	P	T	0	3	Direct chat link about incorrect package identifiers.
+317	S	C	0	1	In person agreement on a specific value set representation.
+318	N	?	0	0	-
+319	R	C	1	1	Check Swift version since an always enabled experiment defeats the feature check.
+320	P	T	0	30	Chat supports an expected behavior but the exact outcome in the skipped test is not given.
+321	P	T	0	1	Points to a chat example of user error.
+322	S	T	0	1	Chat referenced for the constraint on version syntax in reference assignments.
+323	N	?	0	0	-
+324	U	?	0	1	Mentions discussing this again at a meeting without identifying the earlier forum.

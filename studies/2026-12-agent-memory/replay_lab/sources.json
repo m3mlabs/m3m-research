@@ -1,0 +1,63 @@
+{
+  "chain": {
+    "dataset": "C-lister/ChainSWE",
+    "revision": "dcaa484eca5b38caca71420712b1b194c1235d6e",
+    "files": {
+      "data/unique.parquet": "f7de0d66b64a9d5c28921fba2bbd51b5131dae8d5c789e03e61c09e67fc355fe"
+    }
+  },
+  "bench": {
+    "dataset": "SWE-bench/SWE-bench",
+    "revision": "c6fe717fd7a4c3ac1daa4055a4fd082c6a1d28a2",
+    "files": {
+      "data/dev-00000-of-00001.parquet": "7812438935be9cbe36049b93c73412d523fb07251bd255813168c38c5fc92454",
+      "data/test-00000-of-00001.parquet": "d4f5a245c75319fa8240c540674958c4d491e82edf274b144d43836bdcbc4567"
+    }
+  },
+  "verified": {
+    "dataset": "SWE-bench/SWE-bench_Verified",
+    "revision": "78f471bf655a3137b2e8a75af1501690ec009ec3",
+    "files": {
+      "data/test-00000-of-00001.parquet": "030cfd7f2a704c4c0226e7f104c725a3b41230b1d3517f9c915ad7ea5be3fa25"
+    }
+  },
+  "multi": {
+    "dataset": "SWE-bench/SWE-bench_Multilingual",
+    "revision": "846e647b9f33c0b51b739d005d13d85493c9af09",
+    "files": {
+      "data/test-00000-of-00001.parquet": "92abca7cb527b41a9f66d03a26ce441ff7319e3a49f985998fd56be4bb9b08b2"
+    }
+  },
+  "rebench": {
+    "dataset": "nebius/SWE-rebench",
+    "revision": "89cdfbab4ab1bd8f5a658bb212d1b63624f4f881",
+    "files": {
+      "data/test-00000-of-00002.parquet": "39d4791f12cf5ee2a2e56d47eeef559642a800534ff053e1ae3acab0a0c87067",
+      "data/test-00001-of-00002.parquet": "c50af8bffbfe70fc3a89b2e47825f299bc04c1058318fe2263b7e4857f8193d7"
+    }
+  },
+  "v2": {
+    "dataset": "PrimeIntellect/SWE-rebench-V2",
+    "revision": "8851474cc41be8bce981362d1363d9f92e247b4b",
+    "files": {
+      "data/train-00000-of-00006.parquet": "69e77126270913308b0ef57aeb75713a84ffa206b878bb9424f635a1bd2fcb90",
+      "data/train-00001-of-00006.parquet": "ffcffe01e7447f39e95a0ad5a438b878ff911a79f81ba82d096b988b6b91dfaa",
+      "data/train-00002-of-00006.parquet": "7ec934878c94e2072f2ef612c1b6b19e6b57f6035ab75ef3f8a89417a9b93339",
+      "data/train-00003-of-00006.parquet": "816f77b6461ad7fe60241d7d9ca9bcf9b1e629c079d6786a2e351047990a8499",
+      "data/train-00004-of-00006.parquet": "467f142d65ecb676ad91850937bd05cc0c8c52270e3b4d006e7de3ef139eedb5",
+      "data/train-00005-of-00006.parquet": "d740fae91722e1140a640e4670bca0128d0e6a560535f15926a5760f82162d4c"
+    }
+  },
+  "vibe": {
+    "dataset": "Tongyi-ConvAI/VibeMemBench",
+    "revision": "11164976b4f920cdb0d0cd570ca572e49acea1e8",
+    "files": {
+      "history/go/argoproj__argo/argoproj__argo-4742/argoproj__argo-4742.traj.json": "4fb8eeeb9d71e9cb4ea62779ccf1ea2b139368562d80e80fcf05153ecd54b618",
+      "history/python/Qiskit__qiskit-terra/qiskit__qiskit-terra-8741/qiskit__qiskit-terra-8741.traj.json": "78b39bf8393b3e7be15084e36721ad8f36ee569f4b1685251a85c4618394a214",
+      "history/python/aws-cloudformation__cfn-lint/aws-cloudformation__cfn-lint-2927/aws-cloudformation__cfn-lint-2927.traj.json": "98d306bae1914486a2518d4737edf8baa34bee1ba77c8f71b72f7be49bc60cb1",
+      "history/python/pallets__click/pallets__click-1836/pallets__click-1836.traj.json": "66a526fef984a95e7ac5446257ed2ff9c525b6528e0a9826c5809b58e059f623",
+      "history/ts/platers__obsidian-linter/platers__obsidian-linter-1157/platers__obsidian-linter-1157.traj.json": "60e7b8c5b0b878e639d186f51059df1e3c18e32d7dd8e9935d10785aa59812d8",
+      "test.parquet": "22238743ca143276e3ff4616f569b3921c42945bfee1a6aa8fa376a02feebb98"
+    }
+  }
+}

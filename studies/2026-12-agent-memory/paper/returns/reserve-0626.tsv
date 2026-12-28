@@ -1,0 +1,19 @@
+626	F11	Avoiding a rebuild broke a nullable unique case.
+627	B11	Restores path precedence after a middleware regression.
+628	P00	Comment reference alone does not specify the change.
+629	A10	Only a release fragment filename is corrected.
+630	P10	The checklist does not connect links to duplicate dispatch.
+631	F11	An old workaround left double escaping after interpolation stopped.
+632	K11	Automatic word population obsoleted manual additions.
+633	K11	Retiring aliases rendered the check unnecessary.
+634	F11	Changing the source of names broke the debug page.
+635	X00	The year update belongs to cffi.
+636	F01	Facets crashed without a primary key.
+637	X00	Packaging changes belong to frozenlist.
+638	X00	Workflow updates belong to packaging.
+639	X00	Hook changes belong to sphinxcontrib-towncrier.
+640	F01	Facets included an incorrect right-to-left icon.
+641	B11	Reverses a workaround attributed to overly strict checks.
+642	C11	Adapts enum handling after upstream changed its schedule.
+643	F01	Documentation still claimed retired runtime support.
+644	K11	Documents the new async decorator support.

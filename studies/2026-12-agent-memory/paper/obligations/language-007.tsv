@@ -1,0 +1,4 @@
+7	7 P32383.33 D32387.7,32388.9,32390.25 D32395.3 - The issue flags a lost factor but also puts it outside the remainder. Early comments identify the unstated integer assumption and give this exact output.
+8	8 P20262.24 X20263.13,20264.1 D20266.3,20268.15 - The original replacement uses an instance. The proposed mapping guard would still recurse. Reverting a numbered change leaves the dict outcome implicit until review.
+9	9 P8058.16,8058.30 N N - The report suggests this explanation but leaves the exception type open and the pull request cites the upstream change.
+10	10 X19996.15,19996.16 N N - The issue asks for the field name and proposes specific wording that fails exact matching. The accepted sentence puts the quoted field last.

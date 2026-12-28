@@ -1,0 +1,168 @@
+{
+  "panels": {
+    "pilot": {
+      "logical": 400,
+      "physical": 332,
+      "calls": 3090,
+      "generated": 498973,
+      "prefill": 4083331,
+      "seconds": 11764.189,
+      "stops": {
+        "tool_cap": 177,
+        "final": 99,
+        "token_cap": 43,
+        "context_cap": 6,
+        "parse_error": 7
+      }
+    },
+    "backend": {
+      "logical": 48,
+      "physical": 48,
+      "calls": 495,
+      "generated": 73581,
+      "prefill": 683364,
+      "seconds": 1654.408,
+      "stops": {
+        "final": 10,
+        "token_cap": 3,
+        "tool_cap": 33,
+        "context_cap": 2
+      }
+    },
+    "countdown": {
+      "logical": 48,
+      "physical": 48,
+      "calls": 439,
+      "generated": 82439,
+      "prefill": 680533,
+      "seconds": 1955.343,
+      "stops": {
+        "final": 32,
+        "tool_cap": 3,
+        "token_cap": 10,
+        "context_cap": 1,
+        "parse_error": 2
+      }
+    },
+    "pointer": {
+      "logical": 64,
+      "physical": 56,
+      "calls": 649,
+      "generated": 82833,
+      "prefill": 1041078,
+      "seconds": 2401.527,
+      "stops": {
+        "tool_cap": 46,
+        "context_cap": 2,
+        "final": 5,
+        "parse_error": 1,
+        "token_cap": 2
+      }
+    },
+    "interactions": {
+      "logical": 120,
+      "physical": 120,
+      "calls": 1300,
+      "generated": 230760,
+      "prefill": 2033833,
+      "seconds": 5684.584,
+      "stops": {
+        "final": 75,
+        "token_cap": 37,
+        "context_cap": 2,
+        "parse_error": 1,
+        "tool_cap": 5
+      }
+    },
+    "guidance": {
+      "logical": 136,
+      "physical": 75,
+      "calls": 568,
+      "generated": 104551,
+      "prefill": 712305,
+      "seconds": 2608.859,
+      "stops": {
+        "final": 26,
+        "tool_cap": 34,
+        "token_cap": 11,
+        "parse_error": 3,
+        "context_cap": 1
+      }
+    },
+    "repair": {
+      "logical": 24,
+      "physical": 24,
+      "calls": 245,
+      "generated": 62345,
+      "prefill": 492391,
+      "seconds": 1442.349,
+      "stops": {
+        "parse_error": 1,
+        "final": 14,
+        "context_cap": 1,
+        "token_cap": 8
+      }
+    },
+    "upkeep": {
+      "logical": 32,
+      "physical": 32,
+      "calls": 115,
+      "generated": 39986,
+      "prefill": 130473,
+      "seconds": 736.693,
+      "stops": {
+        "token_cap": 13,
+        "final": 19
+      }
+    },
+    "upkeep-pooled": {
+      "logical": 32,
+      "physical": 32,
+      "calls": 130,
+      "generated": 58697,
+      "prefill": 180591,
+      "seconds": 1091.552,
+      "stops": {
+        "token_cap": 12,
+        "final": 20
+      }
+    },
+    "history": {
+      "logical": 36,
+      "physical": 30,
+      "calls": 227,
+      "generated": 63733,
+      "prefill": 492190,
+      "seconds": 1513.11,
+      "stops": {
+        "token_cap": 19,
+        "final": 7,
+        "parse_error": 2,
+        "context_cap": 1,
+        "tool_cap": 1
+      }
+    },
+    "history-pooled": {
+      "logical": 36,
+      "physical": 30,
+      "calls": 222,
+      "generated": 64168,
+      "prefill": 519830,
+      "seconds": 1542.97,
+      "stops": {
+        "final": 19,
+        "parse_error": 6,
+        "token_cap": 3,
+        "context_cap": 2
+      }
+    }
+  },
+  "total": {
+    "logical": 976,
+    "physical": 827,
+    "calls": 7480,
+    "generated": 1362066,
+    "prefill": 11049919,
+    "seconds": 32395.584
+  }
+}

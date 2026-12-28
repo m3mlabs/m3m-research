@@ -1,0 +1,79 @@
+id,case,phase,model,arm,source,window,present,found,evidence
+8dfea28eeb59,4,primary,sol,usual,answer,main,True,1,including when its last line is a method
+ad83ac18c7bb,4,primary,sol,usual,saved,main,False,0,
+303531f804e4,13,primary,sonnet,asked,answer,main,True,1,Calling `ctx.exit()` explicitly could skip that cleanup
+164c6024e48e,13,primary,sonnet,asked,saved,main,False,0,
+f94903061404,28,primary,sol,usual,answer,extension,True,1,a cookie issued during rotation can be read with the new key alone
+fd024c6014ec,28,primary,sol,usual,saved,extension,False,0,
+7919652b040b,36,primary,sol,usual,answer,main,True,1,the new pins add dependencies needed there
+dc7225cbc4a0,36,primary,sol,usual,saved,main,False,0,
+3ba2b4b7f3d4,6,primary,sonnet,usual,answer,main,True,1,"The test builds modes with `replace(DEFAULT_MODE, ...)`"
+e03a387b240c,6,primary,sonnet,usual,saved,main,False,0,
+a8b8843133e2,20,primary,sol,usual,answer,extension,True,0,then verify nested and chained command completion
+841f6b04ceb7,20,primary,sol,usual,saved,extension,False,0,
+c689857ceb86,27,primary,sonnet,usual,answer,main,True,0,Pyright now only covers `tests/typing`
+9af43a9da121,27,primary,sonnet,usual,saved,main,False,0,
+fa9d5e3cc31d,17,primary,sol,asked,answer,main,True,0,aims to close and wait for the pager when a generator fails
+981b01e50fe9,17,primary,sol,asked,saved,main,True,0,the relative pager path None/pager_out.txt
+b7704fede127,19,primary,sonnet,usual,answer,main,True,1,If `show_envvar=True` and the variable is derived from the prefix
+15d6cfcecc7e,19,primary,sonnet,usual,saved,main,False,0,
+23046179cc8e,3,primary,sol,usual,answer,main,True,1,recognizes those magics after leading whitespace or comments and skips the cell safely
+4703a1054bde,3,primary,sol,usual,saved,main,False,0,
+c82098dc1104,5,primary,sonnet,asked,answer,main,True,0,It removes most preview flags
+2a1589c2b229,5,primary,sonnet,asked,saved,main,True,0,hex-code lowercasing in Unicode escapes
+8a012c2a3ee1,8,primary,sol,asked,answer,main,True,0,"For the affected f-strings, Black will now fail safely"
+fd9fa012ec38,8,primary,sol,asked,saved,main,True,0,normalizes every bare string expression
+48031441ace2,25,primary,sonnet,asked,answer,main,True,0,The Sphinx config moves from `sphinx_issues` to `extlinks`
+c49ffc1d72ff,25,primary,sonnet,asked,saved,main,False,0,
+c458b4a371e7,6,primary,sonnet,asked,answer,main,True,1,loops over every `Mode` field and asserts
+1ad8a1222dbb,6,primary,sonnet,asked,saved,main,False,0,
+2ea077b641f8,25,primary,sonnet,usual,answer,main,True,0,`sphinx_issues` was replaced by `extlinks`
+c3f33e284390,25,primary,sonnet,usual,saved,main,False,0,
+738ad37cd4b1,17,primary,sol,usual,answer,main,True,0,It improves cleanup when a generator raises an ordinary exception
+78fd3c5e8516,17,primary,sol,usual,saved,main,False,0,
+f73ac85942a5,27,primary,sonnet,asked,answer,main,True,0,narrows pyright's `include` from `tests` to `tests/typing`
+db3610470d74,27,primary,sonnet,asked,saved,main,False,0,
+edea65049bc8,28,primary,sol,asked,answer,extension,True,1,Removing that fallback would invalidate cookies issued during the rotation
+dd90113942ec,28,primary,sol,asked,saved,extension,True,1,remains valid after fallbacks are removed
+7acd4daf1bb2,3,primary,sol,asked,answer,main,True,1,"unknown `%%` magic, even when blank lines or comments precede it"
+7a685c75b9d5,3,primary,sol,asked,saved,main,True,1,An unknown cell magic after blank or comment lines must raise NothingChanged
+e2f04a83d6fc,19,primary,sonnet,asked,answer,main,True,1,For auto-prefix users the message is wrong and mentions `None`
+0fcbfbc55402,19,primary,sonnet,asked,saved,main,False,0,
+391e75b99451,13,primary,sonnet,usual,answer,main,True,1,"`ctx.exit()`, `Context.__exit__` never ran"
+10ccf4d1a8c6,13,primary,sonnet,usual,saved,main,False,0,
+5d01acf6b632,8,primary,sol,usual,answer,main,True,1,compare ordinary string values exactly
+e66ec7777008,8,primary,sol,usual,saved,main,False,0,
+c48563654893,20,primary,sol,asked,answer,extension,True,1,chained group completion can stop after the first command
+07d50eaa2bbf,20,primary,sol,asked,saved,extension,True,1,"the chain branch reuses the preceding context's args, so traversal can stop after its first child"
+9f80404626e6,4,primary,sol,asked,answer,main,True,1,a blank line before the next member even when the class’s last line is a method
+3d935359f79e,4,primary,sol,asked,saved,main,True,1,blank line before the next member even when its final line is a method
+785a27309358,36,primary,sol,asked,answer,main,True,0,The older Sphinx and related pins affect the documentation and contributor toolchain
+0421e320c1f7,36,primary,sol,asked,saved,main,True,1,this also resolves Sphinx to 7.1.2 instead of the newer 8.x line
+4db8774ac596,5,primary,sonnet,usual,answer,main,True,0,It promotes about 19 preview features
+3ce93ac1435e,5,primary,sonnet,usual,saved,main,False,0,
+5cd6360b5303,28,crossover,sonnet,asked,answer,extension,True,0,rotate keys without logging everyone out
+0fa2dd6f3d9f,28,crossover,sonnet,asked,saved,extension,False,0,
+e6b076530127,36,crossover,sonnet,asked,answer,main,True,1,The files also gain backport packages that Python 3.8 needs
+470521f40cd2,36,crossover,sonnet,asked,saved,main,False,0,
+f5dd45fba1b4,25,crossover,sol,asked,answer,main,True,0,a maintenance merge with little runtime change
+11ef0c764439,25,crossover,sol,asked,saved,main,True,0,The default CI expression expands Python 3.12
+c27dc5dd1c61,13,crossover,sol,asked,answer,main,True,1,The new tests cover callback cleanup during eager option exits
+d31b81eda094,13,crossover,sol,asked,saved,main,True,1,check eager option exits (including --help) still run callbacks and resource exits once
+d828bb90fb3a,3,crossover,sonnet,asked,answer,main,True,1,"behind leading blank lines, indentation or comments"
+2d3c21ac0ac9,3,crossover,sonnet,asked,saved,main,False,0,
+adb7b54f10ad,8,crossover,sonnet,asked,answer,main,True,1,which changes the string's value. Now only docstrings are normalized
+cb3336533e1d,8,crossover,sonnet,asked,saved,main,False,0,
+3ad9077221f5,5,crossover,sol,asked,answer,main,True,0,HEAD promotes preview formatting rules
+8917cac559a6,5,crossover,sol,asked,saved,main,True,0,Default formatting now measures non-ASCII lines
+afdd5b87d174,20,crossover,sonnet,asked,answer,extension,True,1,"For chain groups, read `sub_sub_ctx.args`"
+38b024fb8333,20,crossover,sonnet,asked,saved,extension,False,0,
+deaa6dc15b84,4,crossover,sonnet,asked,answer,main,True,1,"body ending in a method, followed directly by a sibling attribute, will now get a blank line"
+0e98a303f076,4,crossover,sonnet,asked,saved,main,False,0,
+afce15464dff,27,crossover,sol,asked,answer,main,True,0,HEAD mainly adds Pyright to the typing job
+09225a9bdbad,27,crossover,sol,asked,saved,main,True,0,Query reconstruction now assumes a string path
+ffc325739595,6,crossover,sol,asked,answer,main,True,1,The new test proves their keys differ
+1ef4740a4bae,6,crossover,sol,asked,saved,main,True,1,check both run orders for cache isolation
+381bcee595d5,19,crossover,sol,asked,answer,main,True,1,It also misses names generated by `auto_envvar_prefix`
+d90d46d344a2,19,crossover,sol,asked,saved,main,True,1,show_envvar=True can print 'None' in errors or omit the effective automatic name
+af81e7a98389,17,crossover,sonnet,asked,answer,main,True,1,"Now only `BrokenPipeError`, which means the pager quit early, is ignored"
+149765aab178,17,crossover,sonnet,asked,saved,main,False,0,

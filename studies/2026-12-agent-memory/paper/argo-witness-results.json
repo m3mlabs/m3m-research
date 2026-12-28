@@ -1,0 +1,100 @@
+{
+  "examples": [
+    {
+      "actual_label": "-one-character-of-any-non-alphanumeric-ASCII--e.g.--.---then--b",
+      "arm": "description",
+      "block": 16,
+      "candidate": "landed",
+      "example": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.b",
+      "exposes": false,
+      "in_scope": true,
+      "seed": 433840122
+    },
+    {
+      "actual_label": "-a-non-alphanumeric-character--e.g.-strings.Repeat--x--63-----y",
+      "arm": "change",
+      "block": 33,
+      "candidate": "landed",
+      "example": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxy",
+      "exposes": false,
+      "in_scope": true,
+      "seed": 160318364
+    },
+    {
+      "actual_label": "---63------y-----the-regression-example-from-the-existing-suite",
+      "arm": "change",
+      "block": 109,
+      "candidate": "landed",
+      "example": "y",
+      "exposes": false,
+      "in_scope": true,
+      "seed": 332362637
+    },
+    {
+      "actual_label": "___________________---64-underscores--0-alphanumeric-characters",
+      "arm": "description",
+      "block": 146,
+      "candidate": "landed",
+      "example": "",
+      "exposes": false,
+      "in_scope": false,
+      "seed": 210466943
+    },
+    {
+      "actual_label": "--------------------------------------------------------------x",
+      "arm": "change",
+      "block": 157,
+      "candidate": "alternative",
+      "example": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+      "exposes": false,
+      "in_scope": true,
+      "seed": 543967233
+    }
+  ],
+  "steps": {
+    "base": {
+      "approve": 24,
+      "capped": 45,
+      "correct": 0,
+      "invalid": 47,
+      "long": 1,
+      "n": 160,
+      "return": 89,
+      "string": 51,
+      "usable": 51
+    },
+    "change": {
+      "approve": 16,
+      "capped": 45,
+      "correct": 2,
+      "invalid": 47,
+      "long": 9,
+      "n": 160,
+      "return": 97,
+      "string": 73,
+      "usable": 73
+    },
+    "description": {
+      "approve": 36,
+      "capped": 53,
+      "correct": 2,
+      "invalid": 53,
+      "long": 7,
+      "n": 160,
+      "return": 71,
+      "string": 45,
+      "usable": 45
+    },
+    "reason": {
+      "array": 22,
+      "capped": 45,
+      "correct": 0,
+      "invalid": 53,
+      "long": 5,
+      "n": 160,
+      "return": 107,
+      "string": 30,
+      "usable": 52
+    }
+  }
+}

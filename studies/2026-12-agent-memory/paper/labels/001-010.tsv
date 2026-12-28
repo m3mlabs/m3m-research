@@ -1,0 +1,10 @@
+1	unrelated	-	E1 G190 R10 R14 L251	The first change hooks template disposal. The later fault comes from reassigning stable option callbacks on render.
+2	pointer	-	E1 G59 G68 R1 L69 L76	Both work inside field schema generation. Tuple item types give no rule for handling read-only metadata and defaults.
+3	unrelated	-	E1 G58 R1 L9	An invalid conditional block and the value of a packed signal involve separate APIs.
+4	pointer	-	E1 G89 R7 L55 L58	The old snapshot illustrates long help formatting. The decision to advertise distinct help modes needs a separate condition.
+5	pointer	-	E1 G255 R1 L8 L18	Both parse annotated types. Introducing loop variable types supplies no decision about parsing a variable in a generic type argument.
+6	preserve	discussion	E1 G9 G10 G11 R30 B4876 L148 L152 L154	A missing source position can be represented by a placeholder. Use it to keep reporting a duplicate symbol without dereferencing a missing node or losing the diagnostic.
+7	unrelated	-	E1 G18 R1 L41 L50	The library warning workaround gives no policy for two variables with inconsistent chunk sizes.
+8	empty	-	R1	No older candidate in the discussion ranking.
+9	preserve	discussion	E1 G30 G33 G34 R1 R57 B4499 L28 L32	Keep the deprecation warning on direct access to Dataset.T. Hiding T during name discovery stops noisy completion without silently undoing the warning.
+10	unrelated	-	E1 G9 R1 L56 L100	Resolving a member for a size query gives no rule for protecting the collection being iterated.

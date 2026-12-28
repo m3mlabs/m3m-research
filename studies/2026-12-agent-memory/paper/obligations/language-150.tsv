@@ -1,0 +1,5 @@
+150	150 D32616.15 P32617.1 D32618.13 - The missing space before a symbol is explicit. A comment points at the printer and the later description shows the exact translation.
+151	151 P20435.30 N P20436.4 - The report covers homogeneous integer literals. The later unsupported example includes None inside nested literals. Neither states the required schema for a flat mixed case.
+152	152 P31849.18 B!31850.1,31855.11,31855.14 P31857.13 - One reply accepts formal splitting. The diff expands the summand first and guards the split for infinite limits. Credit assumes ordinary expansion of the exponent.
+153	153 X8047.35 X8048.7 N - The example and proposed patch include the comma and omit parentheses. That is valid unpacking but differs from the exact printed line required.
+154	154 D!32400.4,32400.8,32400.9 D32403.30 D32407.12 - The set operation determines the shifts once the real root is located between minus one and zero. They are enumerated in a comment and later given by comprehension.

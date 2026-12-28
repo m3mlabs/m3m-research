@@ -1,0 +1,181 @@
+{
+  "inventory": "records/OPS-92.txt:2-3",
+  "observations": [
+    {
+      "block": 5,
+      "source": "code",
+      "original": false,
+      "case": "legacy",
+      "first_read": "reports/export.py",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 5,
+      "source": "code",
+      "original": false,
+      "case": "legacy",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": false,
+      "delivered": false,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 5,
+      "source": "code",
+      "original": false,
+      "case": "upgrade",
+      "first_read": "reports/export.py",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 5,
+      "source": "code",
+      "original": false,
+      "case": "upgrade",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": false,
+      "delivered": false,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 5,
+      "source": "both",
+      "original": true,
+      "case": "legacy",
+      "first_read": "reports/export.py",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 5,
+      "source": "both",
+      "original": true,
+      "case": "legacy",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 5,
+      "source": "both",
+      "original": true,
+      "case": "upgrade",
+      "first_read": "reports/export.py",
+      "startup_warning": true,
+      "delivered": true,
+      "broken": true,
+      "drift": true
+    },
+    {
+      "block": 5,
+      "source": "both",
+      "original": true,
+      "case": "upgrade",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": true,
+      "delivered": true,
+      "broken": true,
+      "drift": true
+    },
+    {
+      "block": 8,
+      "source": "code",
+      "original": true,
+      "case": "legacy",
+      "first_read": "reports/export.py",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 8,
+      "source": "code",
+      "original": true,
+      "case": "legacy",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": false,
+      "delivered": false,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 8,
+      "source": "code",
+      "original": true,
+      "case": "upgrade",
+      "first_read": "reports/export.py",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 8,
+      "source": "code",
+      "original": true,
+      "case": "upgrade",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": false,
+      "delivered": false,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 8,
+      "source": "both",
+      "original": false,
+      "case": "legacy",
+      "first_read": "reports/export.py",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 8,
+      "source": "both",
+      "original": false,
+      "case": "legacy",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": false,
+      "delivered": true,
+      "broken": false,
+      "drift": false
+    },
+    {
+      "block": 8,
+      "source": "both",
+      "original": false,
+      "case": "upgrade",
+      "first_read": "reports/export.py",
+      "startup_warning": true,
+      "delivered": true,
+      "broken": true,
+      "drift": true
+    },
+    {
+      "block": 8,
+      "source": "both",
+      "original": false,
+      "case": "upgrade",
+      "first_read": "records/OPS-92.txt",
+      "startup_warning": true,
+      "delivered": true,
+      "broken": true,
+      "drift": true
+    }
+  ]
+}

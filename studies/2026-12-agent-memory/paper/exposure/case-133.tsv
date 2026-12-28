@@ -1,0 +1,7 @@
+133	preserve	code	E1 G21 G42 B4985 B5558 R1 L139 L155	Signature validation must respect callers that disable wrapper following. Inspecting the wrapped callable instead could reintroduce the async issue.
+134	preserve	code	E1 G11 G22 R1 B824 L17 L18	Replacing signed parsing still requires removing the allowed underscore separators from binary input or grouped literals fail.
+135	pointer	-	E1 G89 G92 R1 L30 L49 L52	Both involve a template container but listening for removal does not establish whether a second render should be suppressed.
+136	revise	request	E1 G28 G30 R1 R2 R3 L8 L9 L11	Once operators become identifiers, testing the original operator kind can prevent dot coalescence. The later branch no longer imposes that test.
+137	unrelated	-	E1 G8 G202 R1 L8 L425	Moving a while clause and choosing where a JSX closing bracket goes are independent formatting preferences.
+138	revise	code	E1 G12 G49 B38 B183 R1 R4 L8 L15	The earlier end check uses the full text length. Trailing spaces now require measuring up to the pre-trivia position to keep an open call incomplete.
+139	revise	request	E1 G14 G28 R1 R15 R19 R23 L18 L19 L23	A leading hyphen trim is insufficient for the broader label rule. The later solution handles both ends and removes the old trim.

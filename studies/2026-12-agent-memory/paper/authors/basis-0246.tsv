@@ -1,0 +1,6 @@
+246	supported	direct	-	S1.4 S1.8 D3 D10 T26	The removed Boolean filter matches the desired and asserted logging help including its false default.
+247	supported	direct	-	S1.4 S2.4 D22 T11	The two separators retain escapes and the regression fixture requires a literal t in exactly that position.
+248	supported	direct	-	S1.6 S1.9 I26 T24 T35 T42	The new gate avoids registering a mere suggestion as command-line input and the test checks the default source.
+249	wrong	direct	-	S1.5 S1.7 I36 I39 T10	The prefix scopes values to their immediate parent. A nested message and its package have different prefixes and can reuse the same value name.
+250	wrong	direct	-	S1.7 S1.9 S1.10 T13	The replacement appends Var to the captured name. The isolated braced example produces VarpathVar despite the different expected string shown without its input.
+251	supported	direct	-	S2.6 S2.9 S1.3 S4.3 T19 T22	Both flag assignments support the new termination rule and the positional assertion matches the intervening option example.

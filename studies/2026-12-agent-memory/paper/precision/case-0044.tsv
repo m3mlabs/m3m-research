@@ -1,0 +1,19 @@
+44	other	Computed property serialization gives no clue about alias keys in the enum fallback.
+45	locates	The unrecognized enum case is named but the validation flag and raw value rule are missing.
+46	locates	Failure to call a custom encoder is explicit but its priority over enum fallback is not specified.
+47	locates	Optional union detection is named but preservation of the non-null arms is implicit.
+48	locates	Passing a null input is the topic but its relation to the annotation and decoder needs reconstruction.
+49	locates	The title identifies literal types but the specific null choice is missing.
+50	locates	The allOf mechanism is named but scope of the base definitions is implicit.
+51	other	Inheritance via allOf does not disclose the old prefix filter.
+52	locates	The subclass regression is named but cache initialization is implicit.
+53	other	The title covers Literal support and gives no lead on dialect aliases.
+54	states	The title explicitly prescribes allOf composition for inheritance.
+55	locates	Multiple derived classes are identified but cache reset is unstated.
+56	states	The new double-underscore convention is explicit and the test identifies underscore fields.
+57	locates	Inheritance is named but the difference between full and local fields is unstated.
+58	locates	The pointer identifies sibling classes but does not specify class-relative dispatch.
+59	locates	The private naming change identifies the field family but delegating to the dictionary serializer is unstated.
+60	locates	The feature is named but the from_dict dispatch is missing.
+61	locates	The title identifies Literal types but their element conversion path is implicit.
+62	locates	The title identifies JSON callers but not their use of to_dict or the required list form.

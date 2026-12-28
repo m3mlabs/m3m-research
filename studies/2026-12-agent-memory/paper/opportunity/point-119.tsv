@@ -1,0 +1,7 @@
+119	visible	H15 C50 P37	A fresh residue variable must preserve coverage of both integer and noninteger roots. The current classification already separates both.
+120	visible	H25 H26 C138 P11	Do not keep part of an unsupported disjunction. The same reason for abandoning a clause on mismatch is already written in the current loop.
+121	none	H12 P87	The import list mentions annotations but does not specify dtype field titles or the typing of the signature tuple. The historical shape declaration is clipped.
+122	none	H14 P65	Coroutine annotations provide no decision about the result of a test when no example runs.
+123	incremental	H3 P10 P42	The old method shows the exact nested location of context precision in _ctxdata. None of the packet mentions that attribute. The patch reads that slot for percent scaling instead of assuming fixed precision.
+124	visible	H9 C84 T22	A derivative takes the variable before the frame. The method signature already establishes why swapping them should give a frame error.
+125	visible	H25 C135 P10	A half must contribute a denominator of two to the evenness shortcut. The packet already contains that exact comparison.

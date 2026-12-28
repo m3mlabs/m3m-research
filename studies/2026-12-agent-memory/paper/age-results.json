@@ -1,0 +1,5154 @@
+{
+  "both": [
+    "argoproj__argo-3758",
+    "dart-lang__pub-dev-7901",
+    "devexpress__devextreme-react-100",
+    "dprint__dprint-plugin-typescript-396",
+    "getmoto__moto-7484",
+    "horike37__serverless-step-functions-202",
+    "hypothesisworks__hypothesis-2695",
+    "i18next__i18next-parser-871",
+    "intel__rohd-535",
+    "julialang__juliasyntax.jl-102",
+    "julialang__juliasyntax.jl-12",
+    "julialang__juliasyntax.jl-261",
+    "julialang__juliasyntax.jl-325",
+    "julialang__juliasyntax.jl-47",
+    "neurodatawithoutborders__pynwb-637",
+    "pydata__xarray-4684",
+    "s-knibbs__dataclasses-jsonschema-11",
+    "s-knibbs__dataclasses-jsonschema-53",
+    "s-knibbs__dataclasses-jsonschema-75",
+    "sanctuary-js__sanctuary-289",
+    "scalameta__scalameta-2530",
+    "semantic-release__semantic-release-586",
+    "semantic-release__semantic-release-678",
+    "serverless__serverless-3842",
+    "serverless__serverless-4947",
+    "serverless__serverless-6402",
+    "theacodes__nox-418"
+  ],
+  "days": {
+    "0": {
+      "all": {
+        "jobs": 582,
+        "n": 1396,
+        "projects": 44,
+        "releases": 585
+      },
+      "preserve": {
+        "jobs": 45,
+        "n": 54,
+        "projects": 19,
+        "releases": 47
+      },
+      "reviewed": {
+        "jobs": 152,
+        "n": 235,
+        "projects": 31,
+        "releases": 154
+      },
+      "revise": {
+        "jobs": 19,
+        "n": 19,
+        "projects": 14,
+        "releases": 18
+      }
+    },
+    "30": {
+      "all": {
+        "jobs": 602,
+        "n": 1974,
+        "projects": 41,
+        "releases": 612
+      },
+      "preserve": {
+        "jobs": 43,
+        "n": 63,
+        "projects": 16,
+        "releases": 45
+      },
+      "reviewed": {
+        "jobs": 153,
+        "n": 247,
+        "projects": 29,
+        "releases": 149
+      },
+      "revise": {
+        "jobs": 12,
+        "n": 12,
+        "projects": 8,
+        "releases": 11
+      }
+    },
+    "365": {
+      "all": {
+        "jobs": 521,
+        "n": 9361,
+        "projects": 36,
+        "releases": 618
+      },
+      "preserve": {
+        "jobs": 69,
+        "n": 99,
+        "projects": 20,
+        "releases": 76
+      },
+      "reviewed": {
+        "jobs": 242,
+        "n": 777,
+        "projects": 30,
+        "releases": 267
+      },
+      "revise": {
+        "jobs": 12,
+        "n": 14,
+        "projects": 8,
+        "releases": 13
+      }
+    },
+    "90": {
+      "all": {
+        "jobs": 731,
+        "n": 6667,
+        "projects": 43,
+        "releases": 772
+      },
+      "preserve": {
+        "jobs": 103,
+        "n": 131,
+        "projects": 28,
+        "releases": 104
+      },
+      "reviewed": {
+        "jobs": 293,
+        "n": 665,
+        "projects": 35,
+        "releases": 298
+      },
+      "revise": {
+        "jobs": 19,
+        "n": 19,
+        "projects": 12,
+        "releases": 18
+      }
+    }
+  },
+  "median_days": {
+    "preserve": 175,
+    "revise": 110.5
+  },
+  "multiple": 84,
+  "newer": {
+    "0": {
+      "all": {
+        "jobs": 899,
+        "n": 899,
+        "projects": 48,
+        "releases": 821
+      },
+      "preserve": {
+        "jobs": 44,
+        "n": 44,
+        "projects": 19,
+        "releases": 44
+      },
+      "reviewed": {
+        "jobs": 190,
+        "n": 190,
+        "projects": 36,
+        "releases": 183
+      },
+      "revise": {
+        "jobs": 15,
+        "n": 15,
+        "projects": 10,
+        "releases": 14
+      }
+    },
+    "1": {
+      "all": {
+        "jobs": 848,
+        "n": 3123,
+        "projects": 46,
+        "releases": 850
+      },
+      "preserve": {
+        "jobs": 79,
+        "n": 99,
+        "projects": 26,
+        "releases": 78
+      },
+      "reviewed": {
+        "jobs": 276,
+        "n": 502,
+        "projects": 38,
+        "releases": 277
+      },
+      "revise": {
+        "jobs": 23,
+        "n": 24,
+        "projects": 17,
+        "releases": 24
+      }
+    },
+    "10": {
+      "all": {
+        "jobs": 512,
+        "n": 12346,
+        "projects": 25,
+        "releases": 512
+      },
+      "preserve": {
+        "jobs": 84,
+        "n": 116,
+        "projects": 18,
+        "releases": 83
+      },
+      "reviewed": {
+        "jobs": 245,
+        "n": 848,
+        "projects": 22,
+        "releases": 243
+      },
+      "revise": {
+        "jobs": 18,
+        "n": 19,
+        "projects": 9,
+        "releases": 16
+      }
+    },
+    "5": {
+      "all": {
+        "jobs": 676,
+        "n": 3030,
+        "projects": 37,
+        "releases": 678
+      },
+      "preserve": {
+        "jobs": 69,
+        "n": 88,
+        "projects": 25,
+        "releases": 69
+      },
+      "reviewed": {
+        "jobs": 202,
+        "n": 384,
+        "projects": 30,
+        "releases": 198
+      },
+      "revise": {
+        "jobs": 6,
+        "n": 6,
+        "projects": 6,
+        "releases": 6
+      }
+    }
+  },
+  "routes": {
+    "automatic": {
+      "alone": {
+        "absinthe-graphql/absinthe": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apiflask/apiflask": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apollographql/apollo-rs": {
+          "pairs": 5,
+          "preserve": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 3,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apple/swift-argument-parser": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apple/swift-syntax": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "argoproj/argo": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "clap-rs/clap": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "cli/cli": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "dart-lang/pub-dev": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "devexpress/devextreme-react": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "dprint/dprint-plugin-typescript": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "elastic/curator": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "eslint/eslint": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "getmoto/moto": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "google/yamlfmt": {
+          "pairs": 10,
+          "preserve": {
+            "jobs": 4,
+            "lost": 1,
+            "n": 5,
+            "remove": 1
+          },
+          "remove": 5,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "gradleup/shadow": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "helm/helm": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "horike37/serverless-step-functions": {
+          "pairs": 7,
+          "preserve": {
+            "jobs": 4,
+            "lost": 0,
+            "n": 4,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "hypothesisworks/hypothesis": {
+          "pairs": 5,
+          "preserve": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "i18next/i18next-parser": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "intel/rohd": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "jetbrains/exposed": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jhillyerd/enmime": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jhump/protoreflect": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jimhester/lintr": {
+          "pairs": 1,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "joshuakgoldberg/template-typescript-node-package": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "julialang/juliasyntax.jl": {
+          "pairs": 17,
+          "preserve": {
+            "jobs": 4,
+            "lost": 4,
+            "n": 4,
+            "remove": 4
+          },
+          "remove": 15,
+          "revise": {
+            "jobs": 4,
+            "lost": 3,
+            "n": 5,
+            "remove": 4
+          }
+        },
+        "mozilla/nunjucks": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "neurodatawithoutborders/pynwb": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "nix-community/nixpkgs-fmt": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "paustint/soql-parser-js": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 3,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "phoenixframework/phoenix": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "phpactor/phpactor": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "projectevergreen/wcc": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "pyccel/pyccel": {
+          "pairs": 1,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "pydata/xarray": {
+          "pairs": 9,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "pypa/setuptools": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "raphlinus/pulldown-cmark": {
+          "pairs": 1,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "pairs": 18,
+          "preserve": {
+            "jobs": 9,
+            "lost": 3,
+            "n": 10,
+            "remove": 3
+          },
+          "remove": 7,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "sanctuary-js/sanctuary": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "scalameta/scalameta": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 3,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "scikit-build/scikit-build-core": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "semantic-release/semantic-release": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "serverless/serverless": {
+          "pairs": 27,
+          "preserve": {
+            "jobs": 8,
+            "lost": 5,
+            "n": 8,
+            "remove": 5
+          },
+          "remove": 16,
+          "revise": {
+            "jobs": 8,
+            "lost": 3,
+            "n": 8,
+            "remove": 3
+          }
+        },
+        "sphinx-doc/sphinx": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "systemd/mkosi": {
+          "pairs": 1,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "theacodes/nox": {
+          "pairs": 5,
+          "preserve": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          },
+          "remove": 3,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "vyperlang/vyper": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        }
+      },
+      "days": {
+        "30": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 32,
+            "n": 53,
+            "remove": 33
+          },
+          "remove": 109,
+          "revise": {
+            "jobs": 32,
+            "lost": 19,
+            "n": 33,
+            "remove": 20
+          }
+        },
+        "365": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 11,
+            "n": 53,
+            "remove": 11
+          },
+          "remove": 43,
+          "revise": {
+            "jobs": 32,
+            "lost": 5,
+            "n": 33,
+            "remove": 5
+          }
+        },
+        "90": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        }
+      },
+      "newest": {
+        "10": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 11,
+            "n": 53,
+            "remove": 11
+          },
+          "remove": 40,
+          "revise": {
+            "jobs": 32,
+            "lost": 7,
+            "n": 33,
+            "remove": 8
+          }
+        },
+        "5": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 23,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 71,
+          "revise": {
+            "jobs": 32,
+            "lost": 9,
+            "n": 33,
+            "remove": 10
+          }
+        }
+      },
+      "omit": {
+        "absinthe-graphql/absinthe": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "apiflask/apiflask": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "apollographql/apollo-rs": {
+          "pairs": 153,
+          "preserve": {
+            "jobs": 48,
+            "lost": 24,
+            "n": 50,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "apple/swift-argument-parser": {
+          "pairs": 156,
+          "preserve": {
+            "jobs": 47,
+            "lost": 24,
+            "n": 51,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "apple/swift-syntax": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "argoproj/argo": {
+          "pairs": 156,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 31,
+            "lost": 12,
+            "n": 32,
+            "remove": 13
+          }
+        },
+        "clap-rs/clap": {
+          "pairs": 155,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 80,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "cli/cli": {
+          "pairs": 155,
+          "preserve": {
+            "jobs": 47,
+            "lost": 24,
+            "n": 51,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "dart-lang/pub-dev": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "devexpress/devextreme-react": {
+          "pairs": 154,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 79,
+          "revise": {
+            "jobs": 31,
+            "lost": 12,
+            "n": 32,
+            "remove": 13
+          }
+        },
+        "dprint/dprint-plugin-typescript": {
+          "pairs": 154,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 79,
+          "revise": {
+            "jobs": 30,
+            "lost": 11,
+            "n": 31,
+            "remove": 12
+          }
+        },
+        "elastic/curator": {
+          "pairs": 156,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 80,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "eslint/eslint": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "getmoto/moto": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "google/yamlfmt": {
+          "pairs": 148,
+          "preserve": {
+            "jobs": 45,
+            "lost": 23,
+            "n": 48,
+            "remove": 23
+          },
+          "remove": 76,
+          "revise": {
+            "jobs": 31,
+            "lost": 12,
+            "n": 32,
+            "remove": 13
+          }
+        },
+        "gradleup/shadow": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "helm/helm": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "horike37/serverless-step-functions": {
+          "pairs": 151,
+          "preserve": {
+            "jobs": 45,
+            "lost": 24,
+            "n": 49,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 31,
+            "lost": 12,
+            "n": 32,
+            "remove": 13
+          }
+        },
+        "hypothesisworks/hypothesis": {
+          "pairs": 153,
+          "preserve": {
+            "jobs": 47,
+            "lost": 22,
+            "n": 51,
+            "remove": 22
+          },
+          "remove": 77,
+          "revise": {
+            "jobs": 31,
+            "lost": 11,
+            "n": 32,
+            "remove": 12
+          }
+        },
+        "i18next/i18next-parser": {
+          "pairs": 154,
+          "preserve": {
+            "jobs": 47,
+            "lost": 22,
+            "n": 51,
+            "remove": 22
+          },
+          "remove": 79,
+          "revise": {
+            "jobs": 31,
+            "lost": 12,
+            "n": 32,
+            "remove": 13
+          }
+        },
+        "intel/rohd": {
+          "pairs": 152,
+          "preserve": {
+            "jobs": 48,
+            "lost": 24,
+            "n": 52,
+            "remove": 24
+          },
+          "remove": 77,
+          "revise": {
+            "jobs": 30,
+            "lost": 11,
+            "n": 31,
+            "remove": 12
+          }
+        },
+        "jetbrains/exposed": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "jhillyerd/enmime": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "jhump/protoreflect": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "jimhester/lintr": {
+          "pairs": 157,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 31,
+            "lost": 12,
+            "n": 32,
+            "remove": 13
+          }
+        },
+        "joshuakgoldberg/template-typescript-node-package": {
+          "pairs": 154,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 30,
+            "lost": 12,
+            "n": 31,
+            "remove": 13
+          }
+        },
+        "julialang/juliasyntax.jl": {
+          "pairs": 141,
+          "preserve": {
+            "jobs": 45,
+            "lost": 20,
+            "n": 49,
+            "remove": 20
+          },
+          "remove": 66,
+          "revise": {
+            "jobs": 28,
+            "lost": 9,
+            "n": 28,
+            "remove": 9
+          }
+        },
+        "mozilla/nunjucks": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "neurodatawithoutborders/pynwb": {
+          "pairs": 155,
+          "preserve": {
+            "jobs": 48,
+            "lost": 23,
+            "n": 52,
+            "remove": 23
+          },
+          "remove": 80,
+          "revise": {
+            "jobs": 30,
+            "lost": 12,
+            "n": 31,
+            "remove": 13
+          }
+        },
+        "nix-community/nixpkgs-fmt": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "paustint/soql-parser-js": {
+          "pairs": 155,
+          "preserve": {
+            "jobs": 48,
+            "lost": 23,
+            "n": 52,
+            "remove": 23
+          },
+          "remove": 78,
+          "revise": {
+            "jobs": 31,
+            "lost": 11,
+            "n": 32,
+            "remove": 12
+          }
+        },
+        "phoenixframework/phoenix": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "phpactor/phpactor": {
+          "pairs": 155,
+          "preserve": {
+            "jobs": 47,
+            "lost": 23,
+            "n": 51,
+            "remove": 23
+          },
+          "remove": 79,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "projectevergreen/wcc": {
+          "pairs": 156,
+          "preserve": {
+            "jobs": 48,
+            "lost": 23,
+            "n": 52,
+            "remove": 23
+          },
+          "remove": 80,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "pyccel/pyccel": {
+          "pairs": 157,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "pydata/xarray": {
+          "pairs": 149,
+          "preserve": {
+            "jobs": 48,
+            "lost": 23,
+            "n": 52,
+            "remove": 23
+          },
+          "remove": 75,
+          "revise": {
+            "jobs": 30,
+            "lost": 11,
+            "n": 31,
+            "remove": 12
+          }
+        },
+        "pypa/setuptools": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "raphlinus/pulldown-cmark": {
+          "pairs": 157,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 31,
+            "lost": 12,
+            "n": 32,
+            "remove": 13
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "pairs": 140,
+          "preserve": {
+            "jobs": 40,
+            "lost": 21,
+            "n": 43,
+            "remove": 21
+          },
+          "remove": 74,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "sanctuary-js/sanctuary": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "scalameta/scalameta": {
+          "pairs": 155,
+          "preserve": {
+            "jobs": 48,
+            "lost": 23,
+            "n": 52,
+            "remove": 23
+          },
+          "remove": 78,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "scikit-build/scikit-build-core": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "semantic-release/semantic-release": {
+          "pairs": 155,
+          "preserve": {
+            "jobs": 47,
+            "lost": 23,
+            "n": 51,
+            "remove": 23
+          },
+          "remove": 79,
+          "revise": {
+            "jobs": 31,
+            "lost": 11,
+            "n": 32,
+            "remove": 12
+          }
+        },
+        "serverless/serverless": {
+          "pairs": 131,
+          "preserve": {
+            "jobs": 41,
+            "lost": 19,
+            "n": 45,
+            "remove": 19
+          },
+          "remove": 65,
+          "revise": {
+            "jobs": 24,
+            "lost": 9,
+            "n": 25,
+            "remove": 10
+          }
+        },
+        "sphinx-doc/sphinx": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "systemd/mkosi": {
+          "pairs": 157,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 80,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "theacodes/nox": {
+          "pairs": 153,
+          "preserve": {
+            "jobs": 48,
+            "lost": 24,
+            "n": 52,
+            "remove": 24
+          },
+          "remove": 78,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        },
+        "vyperlang/vyper": {
+          "pairs": 158,
+          "preserve": {
+            "jobs": 49,
+            "lost": 24,
+            "n": 53,
+            "remove": 24
+          },
+          "remove": 81,
+          "revise": {
+            "jobs": 32,
+            "lost": 12,
+            "n": 33,
+            "remove": 13
+          }
+        }
+      }
+    },
+    "regional": {
+      "alone": {
+        "absinthe-graphql/absinthe": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apiflask/apiflask": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apollographql/apollo-rs": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 3,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apple/swift-argument-parser": {
+          "pairs": 5,
+          "preserve": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 3,
+            "remove": 0
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apple/swift-syntax": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "argoproj/argo": {
+          "pairs": 7,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 5,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "clap-rs/clap": {
+          "pairs": 26,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          },
+          "remove": 21,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "cli/cli": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "dart-lang/pub-dev": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 2,
+            "remove": 2
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "devexpress/devextreme-react": {
+          "pairs": 9,
+          "preserve": {
+            "jobs": 3,
+            "lost": 2,
+            "n": 4,
+            "remove": 3
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "dprint/dprint-plugin-typescript": {
+          "pairs": 52,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          },
+          "remove": 33,
+          "revise": {
+            "jobs": 3,
+            "lost": 1,
+            "n": 3,
+            "remove": 1
+          }
+        },
+        "elastic/curator": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 3,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "eslint/eslint": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "getmoto/moto": {
+          "pairs": 13,
+          "preserve": {
+            "jobs": 4,
+            "lost": 2,
+            "n": 5,
+            "remove": 3
+          },
+          "remove": 9,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "google/yamlfmt": {
+          "pairs": 17,
+          "preserve": {
+            "jobs": 4,
+            "lost": 1,
+            "n": 5,
+            "remove": 1
+          },
+          "remove": 10,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "gradleup/shadow": {
+          "pairs": 5,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 3,
+            "remove": 2
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "helm/helm": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "horike37/serverless-step-functions": {
+          "pairs": 11,
+          "preserve": {
+            "jobs": 6,
+            "lost": 0,
+            "n": 8,
+            "remove": 2
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "hypothesisworks/hypothesis": {
+          "pairs": 38,
+          "preserve": {
+            "jobs": 7,
+            "lost": 7,
+            "n": 7,
+            "remove": 7
+          },
+          "remove": 37,
+          "revise": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          }
+        },
+        "i18next/i18next-parser": {
+          "pairs": 7,
+          "preserve": {
+            "jobs": 3,
+            "lost": 2,
+            "n": 3,
+            "remove": 2
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "intel/rohd": {
+          "pairs": 28,
+          "preserve": {
+            "jobs": 8,
+            "lost": 7,
+            "n": 10,
+            "remove": 9
+          },
+          "remove": 26,
+          "revise": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "jetbrains/exposed": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jhillyerd/enmime": {
+          "pairs": 3,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 3,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jhump/protoreflect": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jimhester/lintr": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "joshuakgoldberg/template-typescript-node-package": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "julialang/juliasyntax.jl": {
+          "pairs": 99,
+          "preserve": {
+            "jobs": 15,
+            "lost": 14,
+            "n": 23,
+            "remove": 22
+          },
+          "remove": 91,
+          "revise": {
+            "jobs": 8,
+            "lost": 7,
+            "n": 10,
+            "remove": 9
+          }
+        },
+        "mozilla/nunjucks": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "neurodatawithoutborders/pynwb": {
+          "pairs": 14,
+          "preserve": {
+            "jobs": 3,
+            "lost": 3,
+            "n": 4,
+            "remove": 4
+          },
+          "remove": 11,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "nix-community/nixpkgs-fmt": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "paustint/soql-parser-js": {
+          "pairs": 8,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 8,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "phoenixframework/phoenix": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "phpactor/phpactor": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          },
+          "remove": 5,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "projectevergreen/wcc": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 3,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "pyccel/pyccel": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "pydata/xarray": {
+          "pairs": 81,
+          "preserve": {
+            "jobs": 8,
+            "lost": 7,
+            "n": 8,
+            "remove": 7
+          },
+          "remove": 73,
+          "revise": {
+            "jobs": 3,
+            "lost": 1,
+            "n": 3,
+            "remove": 1
+          }
+        },
+        "pypa/setuptools": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "raphlinus/pulldown-cmark": {
+          "pairs": 11,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 9,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "pairs": 136,
+          "preserve": {
+            "jobs": 18,
+            "lost": 9,
+            "n": 51,
+            "remove": 30
+          },
+          "remove": 98,
+          "revise": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          }
+        },
+        "sanctuary-js/sanctuary": {
+          "pairs": 9,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 9,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 2,
+            "remove": 2
+          }
+        },
+        "scalameta/scalameta": {
+          "pairs": 164,
+          "preserve": {
+            "jobs": 7,
+            "lost": 7,
+            "n": 9,
+            "remove": 9
+          },
+          "remove": 158,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "scikit-build/scikit-build-core": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "semantic-release/semantic-release": {
+          "pairs": 7,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 3,
+            "remove": 2
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          }
+        },
+        "serverless/serverless": {
+          "pairs": 88,
+          "preserve": {
+            "jobs": 20,
+            "lost": 14,
+            "n": 23,
+            "remove": 17
+          },
+          "remove": 72,
+          "revise": {
+            "jobs": 9,
+            "lost": 4,
+            "n": 9,
+            "remove": 4
+          }
+        },
+        "sphinx-doc/sphinx": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "systemd/mkosi": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "theacodes/nox": {
+          "pairs": 25,
+          "preserve": {
+            "jobs": 5,
+            "lost": 3,
+            "n": 5,
+            "remove": 3
+          },
+          "remove": 21,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "vyperlang/vyper": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 3,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        }
+      },
+      "days": {
+        "30": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 113,
+            "n": 195,
+            "remove": 168
+          },
+          "remove": 844,
+          "revise": {
+            "jobs": 48,
+            "lost": 33,
+            "n": 52,
+            "remove": 37
+          }
+        },
+        "365": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 40,
+            "n": 195,
+            "remove": 61
+          },
+          "remove": 467,
+          "revise": {
+            "jobs": 48,
+            "lost": 11,
+            "n": 52,
+            "remove": 13
+          }
+        },
+        "90": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        }
+      },
+      "newest": {
+        "10": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 45,
+            "n": 195,
+            "remove": 74
+          },
+          "remove": 497,
+          "revise": {
+            "jobs": 48,
+            "lost": 16,
+            "n": 52,
+            "remove": 18
+          }
+        },
+        "5": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 79,
+            "n": 195,
+            "remove": 128
+          },
+          "remove": 678,
+          "revise": {
+            "jobs": 48,
+            "lost": 19,
+            "n": 52,
+            "remove": 22
+          }
+        }
+      },
+      "omit": {
+        "absinthe-graphql/absinthe": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "apiflask/apiflask": {
+          "pairs": 916,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 753,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "apollographql/apollo-rs": {
+          "pairs": 916,
+          "preserve": {
+            "jobs": 134,
+            "lost": 92,
+            "n": 192,
+            "remove": 136
+          },
+          "remove": 758,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "apple/swift-argument-parser": {
+          "pairs": 917,
+          "preserve": {
+            "jobs": 133,
+            "lost": 92,
+            "n": 192,
+            "remove": 136
+          },
+          "remove": 757,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "apple/swift-syntax": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "argoproj/argo": {
+          "pairs": 915,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 754,
+          "revise": {
+            "jobs": 47,
+            "lost": 25,
+            "n": 51,
+            "remove": 29
+          }
+        },
+        "clap-rs/clap": {
+          "pairs": 896,
+          "preserve": {
+            "jobs": 133,
+            "lost": 91,
+            "n": 193,
+            "remove": 135
+          },
+          "remove": 738,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "cli/cli": {
+          "pairs": 919,
+          "preserve": {
+            "jobs": 133,
+            "lost": 92,
+            "n": 193,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "dart-lang/pub-dev": {
+          "pairs": 916,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 193,
+            "remove": 134
+          },
+          "remove": 753,
+          "revise": {
+            "jobs": 47,
+            "lost": 24,
+            "n": 51,
+            "remove": 28
+          }
+        },
+        "devexpress/devextreme-react": {
+          "pairs": 913,
+          "preserve": {
+            "jobs": 132,
+            "lost": 90,
+            "n": 191,
+            "remove": 133
+          },
+          "remove": 753,
+          "revise": {
+            "jobs": 47,
+            "lost": 25,
+            "n": 50,
+            "remove": 28
+          }
+        },
+        "dprint/dprint-plugin-typescript": {
+          "pairs": 870,
+          "preserve": {
+            "jobs": 133,
+            "lost": 91,
+            "n": 193,
+            "remove": 135
+          },
+          "remove": 726,
+          "revise": {
+            "jobs": 45,
+            "lost": 24,
+            "n": 49,
+            "remove": 28
+          }
+        },
+        "elastic/curator": {
+          "pairs": 918,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 756,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "eslint/eslint": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "getmoto/moto": {
+          "pairs": 909,
+          "preserve": {
+            "jobs": 131,
+            "lost": 90,
+            "n": 190,
+            "remove": 133
+          },
+          "remove": 750,
+          "revise": {
+            "jobs": 47,
+            "lost": 24,
+            "n": 51,
+            "remove": 28
+          }
+        },
+        "google/yamlfmt": {
+          "pairs": 905,
+          "preserve": {
+            "jobs": 131,
+            "lost": 91,
+            "n": 190,
+            "remove": 135
+          },
+          "remove": 749,
+          "revise": {
+            "jobs": 46,
+            "lost": 25,
+            "n": 50,
+            "remove": 29
+          }
+        },
+        "gradleup/shadow": {
+          "pairs": 917,
+          "preserve": {
+            "jobs": 133,
+            "lost": 91,
+            "n": 192,
+            "remove": 134
+          },
+          "remove": 755,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "helm/helm": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "horike37/serverless-step-functions": {
+          "pairs": 911,
+          "preserve": {
+            "jobs": 129,
+            "lost": 92,
+            "n": 187,
+            "remove": 134
+          },
+          "remove": 757,
+          "revise": {
+            "jobs": 47,
+            "lost": 25,
+            "n": 51,
+            "remove": 29
+          }
+        },
+        "hypothesisworks/hypothesis": {
+          "pairs": 884,
+          "preserve": {
+            "jobs": 128,
+            "lost": 85,
+            "n": 188,
+            "remove": 129
+          },
+          "remove": 722,
+          "revise": {
+            "jobs": 46,
+            "lost": 23,
+            "n": 50,
+            "remove": 27
+          }
+        },
+        "i18next/i18next-parser": {
+          "pairs": 915,
+          "preserve": {
+            "jobs": 132,
+            "lost": 90,
+            "n": 192,
+            "remove": 134
+          },
+          "remove": 755,
+          "revise": {
+            "jobs": 47,
+            "lost": 25,
+            "n": 51,
+            "remove": 29
+          }
+        },
+        "intel/rohd": {
+          "pairs": 894,
+          "preserve": {
+            "jobs": 127,
+            "lost": 85,
+            "n": 185,
+            "remove": 127
+          },
+          "remove": 733,
+          "revise": {
+            "jobs": 46,
+            "lost": 24,
+            "n": 50,
+            "remove": 28
+          }
+        },
+        "jetbrains/exposed": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "jhillyerd/enmime": {
+          "pairs": 919,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 756,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "jhump/protoreflect": {
+          "pairs": 918,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 755,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "jimhester/lintr": {
+          "pairs": 920,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 758,
+          "revise": {
+            "jobs": 47,
+            "lost": 25,
+            "n": 51,
+            "remove": 29
+          }
+        },
+        "joshuakgoldberg/template-typescript-node-package": {
+          "pairs": 918,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 46,
+            "lost": 25,
+            "n": 50,
+            "remove": 29
+          }
+        },
+        "julialang/juliasyntax.jl": {
+          "pairs": 823,
+          "preserve": {
+            "jobs": 120,
+            "lost": 78,
+            "n": 172,
+            "remove": 114
+          },
+          "remove": 668,
+          "revise": {
+            "jobs": 40,
+            "lost": 18,
+            "n": 42,
+            "remove": 20
+          }
+        },
+        "mozilla/nunjucks": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "neurodatawithoutborders/pynwb": {
+          "pairs": 908,
+          "preserve": {
+            "jobs": 132,
+            "lost": 89,
+            "n": 191,
+            "remove": 132
+          },
+          "remove": 748,
+          "revise": {
+            "jobs": 46,
+            "lost": 25,
+            "n": 50,
+            "remove": 29
+          }
+        },
+        "nix-community/nixpkgs-fmt": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "paustint/soql-parser-js": {
+          "pairs": 914,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 751,
+          "revise": {
+            "jobs": 47,
+            "lost": 24,
+            "n": 51,
+            "remove": 28
+          }
+        },
+        "phoenixframework/phoenix": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "phpactor/phpactor": {
+          "pairs": 916,
+          "preserve": {
+            "jobs": 133,
+            "lost": 91,
+            "n": 193,
+            "remove": 135
+          },
+          "remove": 754,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "projectevergreen/wcc": {
+          "pairs": 918,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 756,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "pyccel/pyccel": {
+          "pairs": 920,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 758,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "pydata/xarray": {
+          "pairs": 841,
+          "preserve": {
+            "jobs": 127,
+            "lost": 85,
+            "n": 187,
+            "remove": 129
+          },
+          "remove": 686,
+          "revise": {
+            "jobs": 45,
+            "lost": 24,
+            "n": 49,
+            "remove": 28
+          }
+        },
+        "pypa/setuptools": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "raphlinus/pulldown-cmark": {
+          "pairs": 911,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 750,
+          "revise": {
+            "jobs": 47,
+            "lost": 25,
+            "n": 51,
+            "remove": 29
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "pairs": 786,
+          "preserve": {
+            "jobs": 117,
+            "lost": 83,
+            "n": 144,
+            "remove": 106
+          },
+          "remove": 661,
+          "revise": {
+            "jobs": 46,
+            "lost": 23,
+            "n": 50,
+            "remove": 27
+          }
+        },
+        "sanctuary-js/sanctuary": {
+          "pairs": 913,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 750,
+          "revise": {
+            "jobs": 47,
+            "lost": 24,
+            "n": 50,
+            "remove": 27
+          }
+        },
+        "scalameta/scalameta": {
+          "pairs": 758,
+          "preserve": {
+            "jobs": 128,
+            "lost": 85,
+            "n": 186,
+            "remove": 127
+          },
+          "remove": 601,
+          "revise": {
+            "jobs": 47,
+            "lost": 24,
+            "n": 51,
+            "remove": 28
+          }
+        },
+        "scikit-build/scikit-build-core": {
+          "pairs": 922,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 759,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "semantic-release/semantic-release": {
+          "pairs": 915,
+          "preserve": {
+            "jobs": 133,
+            "lost": 91,
+            "n": 192,
+            "remove": 134
+          },
+          "remove": 753,
+          "revise": {
+            "jobs": 46,
+            "lost": 23,
+            "n": 50,
+            "remove": 27
+          }
+        },
+        "serverless/serverless": {
+          "pairs": 834,
+          "preserve": {
+            "jobs": 115,
+            "lost": 78,
+            "n": 172,
+            "remove": 119
+          },
+          "remove": 687,
+          "revise": {
+            "jobs": 39,
+            "lost": 21,
+            "n": 43,
+            "remove": 25
+          }
+        },
+        "sphinx-doc/sphinx": {
+          "pairs": 920,
+          "preserve": {
+            "jobs": 134,
+            "lost": 91,
+            "n": 194,
+            "remove": 135
+          },
+          "remove": 757,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "systemd/mkosi": {
+          "pairs": 916,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 753,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "theacodes/nox": {
+          "pairs": 897,
+          "preserve": {
+            "jobs": 130,
+            "lost": 89,
+            "n": 190,
+            "remove": 133
+          },
+          "remove": 738,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        },
+        "vyperlang/vyper": {
+          "pairs": 918,
+          "preserve": {
+            "jobs": 135,
+            "lost": 92,
+            "n": 195,
+            "remove": 136
+          },
+          "remove": 756,
+          "revise": {
+            "jobs": 48,
+            "lost": 25,
+            "n": 52,
+            "remove": 29
+          }
+        }
+      }
+    },
+    "reviewed": {
+      "alone": {
+        "absinthe-graphql/absinthe": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 3,
+            "lost": 2,
+            "n": 3,
+            "remove": 2
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apiflask/apiflask": {
+          "pairs": 12,
+          "preserve": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          },
+          "remove": 11,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apollographql/apollo-rs": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 3,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apple/swift-argument-parser": {
+          "pairs": 7,
+          "preserve": {
+            "jobs": 3,
+            "lost": 1,
+            "n": 4,
+            "remove": 1
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "apple/swift-syntax": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "argoproj/argo": {
+          "pairs": 16,
+          "preserve": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          },
+          "remove": 10,
+          "revise": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "clap-rs/clap": {
+          "pairs": 52,
+          "preserve": {
+            "jobs": 4,
+            "lost": 2,
+            "n": 5,
+            "remove": 2
+          },
+          "remove": 31,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "cli/cli": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "dart-lang/pub-dev": {
+          "pairs": 11,
+          "preserve": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 3,
+            "remove": 3
+          },
+          "remove": 8,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "devexpress/devextreme-react": {
+          "pairs": 11,
+          "preserve": {
+            "jobs": 3,
+            "lost": 2,
+            "n": 4,
+            "remove": 3
+          },
+          "remove": 7,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "dprint/dprint-plugin-typescript": {
+          "pairs": 240,
+          "preserve": {
+            "jobs": 5,
+            "lost": 3,
+            "n": 6,
+            "remove": 4
+          },
+          "remove": 155,
+          "revise": {
+            "jobs": 5,
+            "lost": 1,
+            "n": 5,
+            "remove": 1
+          }
+        },
+        "elastic/curator": {
+          "pairs": 26,
+          "preserve": {
+            "jobs": 3,
+            "lost": 3,
+            "n": 3,
+            "remove": 3
+          },
+          "remove": 24,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "eslint/eslint": {
+          "pairs": 1,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "getmoto/moto": {
+          "pairs": 31,
+          "preserve": {
+            "jobs": 7,
+            "lost": 3,
+            "n": 9,
+            "remove": 4
+          },
+          "remove": 17,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "google/yamlfmt": {
+          "pairs": 21,
+          "preserve": {
+            "jobs": 5,
+            "lost": 2,
+            "n": 6,
+            "remove": 2
+          },
+          "remove": 14,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "gradleup/shadow": {
+          "pairs": 8,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 3,
+            "remove": 2
+          },
+          "remove": 5,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "helm/helm": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "horike37/serverless-step-functions": {
+          "pairs": 24,
+          "preserve": {
+            "jobs": 9,
+            "lost": 1,
+            "n": 16,
+            "remove": 4
+          },
+          "remove": 5,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "hypothesisworks/hypothesis": {
+          "pairs": 109,
+          "preserve": {
+            "jobs": 15,
+            "lost": 14,
+            "n": 16,
+            "remove": 15
+          },
+          "remove": 98,
+          "revise": {
+            "jobs": 3,
+            "lost": 3,
+            "n": 3,
+            "remove": 3
+          }
+        },
+        "i18next/i18next-parser": {
+          "pairs": 17,
+          "preserve": {
+            "jobs": 5,
+            "lost": 4,
+            "n": 6,
+            "remove": 5
+          },
+          "remove": 14,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "intel/rohd": {
+          "pairs": 56,
+          "preserve": {
+            "jobs": 11,
+            "lost": 7,
+            "n": 17,
+            "remove": 12
+          },
+          "remove": 44,
+          "revise": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 2,
+            "remove": 1
+          }
+        },
+        "jetbrains/exposed": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jhillyerd/enmime": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jhump/protoreflect": {
+          "pairs": 15,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 13,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "jimhester/lintr": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "joshuakgoldberg/template-typescript-node-package": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "julialang/juliasyntax.jl": {
+          "pairs": 211,
+          "preserve": {
+            "jobs": 20,
+            "lost": 15,
+            "n": 39,
+            "remove": 34
+          },
+          "remove": 172,
+          "revise": {
+            "jobs": 8,
+            "lost": 6,
+            "n": 11,
+            "remove": 9
+          }
+        },
+        "mozilla/nunjucks": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 2,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "neurodatawithoutborders/pynwb": {
+          "pairs": 28,
+          "preserve": {
+            "jobs": 3,
+            "lost": 3,
+            "n": 4,
+            "remove": 4
+          },
+          "remove": 21,
+          "revise": {
+            "jobs": 2,
+            "lost": 0,
+            "n": 2,
+            "remove": 0
+          }
+        },
+        "nix-community/nixpkgs-fmt": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "paustint/soql-parser-js": {
+          "pairs": 22,
+          "preserve": {
+            "jobs": 5,
+            "lost": 3,
+            "n": 7,
+            "remove": 5
+          },
+          "remove": 19,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "phoenixframework/phoenix": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "phpactor/phpactor": {
+          "pairs": 18,
+          "preserve": {
+            "jobs": 6,
+            "lost": 5,
+            "n": 6,
+            "remove": 5
+          },
+          "remove": 17,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "projectevergreen/wcc": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 2,
+            "remove": 2
+          },
+          "remove": 5,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "pyccel/pyccel": {
+          "pairs": 2,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 1,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "pydata/xarray": {
+          "pairs": 139,
+          "preserve": {
+            "jobs": 17,
+            "lost": 10,
+            "n": 18,
+            "remove": 11
+          },
+          "remove": 121,
+          "revise": {
+            "jobs": 3,
+            "lost": 1,
+            "n": 3,
+            "remove": 1
+          }
+        },
+        "pypa/setuptools": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "raphlinus/pulldown-cmark": {
+          "pairs": 28,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 16,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "pairs": 228,
+          "preserve": {
+            "jobs": 19,
+            "lost": 7,
+            "n": 84,
+            "remove": 44
+          },
+          "remove": 140,
+          "revise": {
+            "jobs": 3,
+            "lost": 2,
+            "n": 4,
+            "remove": 3
+          }
+        },
+        "sanctuary-js/sanctuary": {
+          "pairs": 28,
+          "preserve": {
+            "jobs": 4,
+            "lost": 2,
+            "n": 5,
+            "remove": 3
+          },
+          "remove": 21,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 2,
+            "remove": 2
+          }
+        },
+        "scalameta/scalameta": {
+          "pairs": 258,
+          "preserve": {
+            "jobs": 10,
+            "lost": 9,
+            "n": 13,
+            "remove": 12
+          },
+          "remove": 218,
+          "revise": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          }
+        },
+        "scikit-build/scikit-build-core": {
+          "pairs": 0,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 0,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "semantic-release/semantic-release": {
+          "pairs": 7,
+          "preserve": {
+            "jobs": 2,
+            "lost": 1,
+            "n": 3,
+            "remove": 2
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 2,
+            "lost": 2,
+            "n": 2,
+            "remove": 2
+          }
+        },
+        "serverless/serverless": {
+          "pairs": 194,
+          "preserve": {
+            "jobs": 30,
+            "lost": 21,
+            "n": 43,
+            "remove": 32
+          },
+          "remove": 157,
+          "revise": {
+            "jobs": 11,
+            "lost": 5,
+            "n": 11,
+            "remove": 5
+          }
+        },
+        "sphinx-doc/sphinx": {
+          "pairs": 4,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 4,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "systemd/mkosi": {
+          "pairs": 6,
+          "preserve": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          },
+          "remove": 6,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        },
+        "theacodes/nox": {
+          "pairs": 49,
+          "preserve": {
+            "jobs": 6,
+            "lost": 4,
+            "n": 8,
+            "remove": 5
+          },
+          "remove": 40,
+          "revise": {
+            "jobs": 1,
+            "lost": 0,
+            "n": 1,
+            "remove": 0
+          }
+        },
+        "vyperlang/vyper": {
+          "pairs": 7,
+          "preserve": {
+            "jobs": 1,
+            "lost": 1,
+            "n": 1,
+            "remove": 1
+          },
+          "remove": 5,
+          "revise": {
+            "jobs": 0,
+            "lost": 0,
+            "n": 0,
+            "remove": 0
+          }
+        }
+      },
+      "days": {
+        "30": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 167,
+            "n": 347,
+            "remove": 293
+          },
+          "remove": 1689,
+          "revise": {
+            "jobs": 56,
+            "lost": 37,
+            "n": 64,
+            "remove": 45
+          }
+        },
+        "365": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 51,
+            "n": 347,
+            "remove": 99
+          },
+          "remove": 777,
+          "revise": {
+            "jobs": 56,
+            "lost": 10,
+            "n": 64,
+            "remove": 14
+          }
+        },
+        "90": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        }
+      },
+      "newest": {
+        "10": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 59,
+            "n": 347,
+            "remove": 116
+          },
+          "remove": 848,
+          "revise": {
+            "jobs": 56,
+            "lost": 13,
+            "n": 64,
+            "remove": 19
+          }
+        },
+        "5": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 106,
+            "n": 347,
+            "remove": 204
+          },
+          "remove": 1232,
+          "revise": {
+            "jobs": 56,
+            "lost": 18,
+            "n": 64,
+            "remove": 25
+          }
+        }
+      },
+      "omit": {
+        "absinthe-graphql/absinthe": {
+          "pairs": 1918,
+          "preserve": {
+            "jobs": 209,
+            "lost": 135,
+            "n": 344,
+            "remove": 228
+          },
+          "remove": 1438,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "apiflask/apiflask": {
+          "pairs": 1912,
+          "preserve": {
+            "jobs": 210,
+            "lost": 135,
+            "n": 345,
+            "remove": 228
+          },
+          "remove": 1431,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "apollographql/apollo-rs": {
+          "pairs": 1918,
+          "preserve": {
+            "jobs": 211,
+            "lost": 137,
+            "n": 344,
+            "remove": 230
+          },
+          "remove": 1441,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "apple/swift-argument-parser": {
+          "pairs": 1917,
+          "preserve": {
+            "jobs": 209,
+            "lost": 136,
+            "n": 343,
+            "remove": 229
+          },
+          "remove": 1438,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "apple/swift-syntax": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "argoproj/argo": {
+          "pairs": 1908,
+          "preserve": {
+            "jobs": 210,
+            "lost": 135,
+            "n": 345,
+            "remove": 228
+          },
+          "remove": 1432,
+          "revise": {
+            "jobs": 54,
+            "lost": 24,
+            "n": 62,
+            "remove": 32
+          }
+        },
+        "clap-rs/clap": {
+          "pairs": 1872,
+          "preserve": {
+            "jobs": 208,
+            "lost": 135,
+            "n": 342,
+            "remove": 228
+          },
+          "remove": 1411,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "cli/cli": {
+          "pairs": 1920,
+          "preserve": {
+            "jobs": 210,
+            "lost": 137,
+            "n": 345,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "dart-lang/pub-dev": {
+          "pairs": 1913,
+          "preserve": {
+            "jobs": 210,
+            "lost": 135,
+            "n": 344,
+            "remove": 227
+          },
+          "remove": 1434,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 62,
+            "remove": 32
+          }
+        },
+        "devexpress/devextreme-react": {
+          "pairs": 1913,
+          "preserve": {
+            "jobs": 209,
+            "lost": 135,
+            "n": 343,
+            "remove": 227
+          },
+          "remove": 1435,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 62,
+            "remove": 32
+          }
+        },
+        "dprint/dprint-plugin-typescript": {
+          "pairs": 1684,
+          "preserve": {
+            "jobs": 207,
+            "lost": 134,
+            "n": 341,
+            "remove": 226
+          },
+          "remove": 1287,
+          "revise": {
+            "jobs": 51,
+            "lost": 24,
+            "n": 59,
+            "remove": 32
+          }
+        },
+        "elastic/curator": {
+          "pairs": 1898,
+          "preserve": {
+            "jobs": 209,
+            "lost": 134,
+            "n": 344,
+            "remove": 227
+          },
+          "remove": 1418,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "eslint/eslint": {
+          "pairs": 1923,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1441,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "getmoto/moto": {
+          "pairs": 1893,
+          "preserve": {
+            "jobs": 205,
+            "lost": 134,
+            "n": 338,
+            "remove": 226
+          },
+          "remove": 1425,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 62,
+            "remove": 32
+          }
+        },
+        "google/yamlfmt": {
+          "pairs": 1903,
+          "preserve": {
+            "jobs": 207,
+            "lost": 135,
+            "n": 341,
+            "remove": 228
+          },
+          "remove": 1428,
+          "revise": {
+            "jobs": 54,
+            "lost": 25,
+            "n": 62,
+            "remove": 33
+          }
+        },
+        "gradleup/shadow": {
+          "pairs": 1916,
+          "preserve": {
+            "jobs": 210,
+            "lost": 136,
+            "n": 344,
+            "remove": 228
+          },
+          "remove": 1437,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "helm/helm": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "horike37/serverless-step-functions": {
+          "pairs": 1900,
+          "preserve": {
+            "jobs": 203,
+            "lost": 136,
+            "n": 331,
+            "remove": 226
+          },
+          "remove": 1437,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 63,
+            "remove": 33
+          }
+        },
+        "hypothesisworks/hypothesis": {
+          "pairs": 1815,
+          "preserve": {
+            "jobs": 197,
+            "lost": 123,
+            "n": 331,
+            "remove": 215
+          },
+          "remove": 1344,
+          "revise": {
+            "jobs": 53,
+            "lost": 22,
+            "n": 61,
+            "remove": 30
+          }
+        },
+        "i18next/i18next-parser": {
+          "pairs": 1907,
+          "preserve": {
+            "jobs": 207,
+            "lost": 133,
+            "n": 341,
+            "remove": 225
+          },
+          "remove": 1428,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 63,
+            "remove": 33
+          }
+        },
+        "intel/rohd": {
+          "pairs": 1868,
+          "preserve": {
+            "jobs": 201,
+            "lost": 130,
+            "n": 330,
+            "remove": 218
+          },
+          "remove": 1398,
+          "revise": {
+            "jobs": 54,
+            "lost": 24,
+            "n": 62,
+            "remove": 32
+          }
+        },
+        "jetbrains/exposed": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "jhillyerd/enmime": {
+          "pairs": 1920,
+          "preserve": {
+            "jobs": 211,
+            "lost": 136,
+            "n": 346,
+            "remove": 229
+          },
+          "remove": 1438,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "jhump/protoreflect": {
+          "pairs": 1909,
+          "preserve": {
+            "jobs": 211,
+            "lost": 136,
+            "n": 346,
+            "remove": 229
+          },
+          "remove": 1429,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "jimhester/lintr": {
+          "pairs": 1922,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1441,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 63,
+            "remove": 33
+          }
+        },
+        "joshuakgoldberg/template-typescript-node-package": {
+          "pairs": 1918,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 54,
+            "lost": 25,
+            "n": 62,
+            "remove": 33
+          }
+        },
+        "julialang/juliasyntax.jl": {
+          "pairs": 1713,
+          "preserve": {
+            "jobs": 192,
+            "lost": 122,
+            "n": 308,
+            "remove": 196
+          },
+          "remove": 1270,
+          "revise": {
+            "jobs": 48,
+            "lost": 19,
+            "n": 53,
+            "remove": 24
+          }
+        },
+        "mozilla/nunjucks": {
+          "pairs": 1920,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1440,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "neurodatawithoutborders/pynwb": {
+          "pairs": 1896,
+          "preserve": {
+            "jobs": 209,
+            "lost": 134,
+            "n": 343,
+            "remove": 226
+          },
+          "remove": 1421,
+          "revise": {
+            "jobs": 54,
+            "lost": 25,
+            "n": 62,
+            "remove": 33
+          }
+        },
+        "nix-community/nixpkgs-fmt": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "paustint/soql-parser-js": {
+          "pairs": 1902,
+          "preserve": {
+            "jobs": 207,
+            "lost": 134,
+            "n": 340,
+            "remove": 225
+          },
+          "remove": 1423,
+          "revise": {
+            "jobs": 55,
+            "lost": 24,
+            "n": 63,
+            "remove": 32
+          }
+        },
+        "phoenixframework/phoenix": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "phpactor/phpactor": {
+          "pairs": 1906,
+          "preserve": {
+            "jobs": 206,
+            "lost": 132,
+            "n": 341,
+            "remove": 225
+          },
+          "remove": 1425,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "projectevergreen/wcc": {
+          "pairs": 1918,
+          "preserve": {
+            "jobs": 211,
+            "lost": 136,
+            "n": 345,
+            "remove": 228
+          },
+          "remove": 1437,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "pyccel/pyccel": {
+          "pairs": 1922,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1441,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "pydata/xarray": {
+          "pairs": 1785,
+          "preserve": {
+            "jobs": 195,
+            "lost": 127,
+            "n": 329,
+            "remove": 219
+          },
+          "remove": 1321,
+          "revise": {
+            "jobs": 53,
+            "lost": 24,
+            "n": 61,
+            "remove": 32
+          }
+        },
+        "pypa/setuptools": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "raphlinus/pulldown-cmark": {
+          "pairs": 1896,
+          "preserve": {
+            "jobs": 211,
+            "lost": 136,
+            "n": 346,
+            "remove": 229
+          },
+          "remove": 1426,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 63,
+            "remove": 33
+          }
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "pairs": 1696,
+          "preserve": {
+            "jobs": 193,
+            "lost": 130,
+            "n": 263,
+            "remove": 186
+          },
+          "remove": 1302,
+          "revise": {
+            "jobs": 53,
+            "lost": 23,
+            "n": 60,
+            "remove": 30
+          }
+        },
+        "sanctuary-js/sanctuary": {
+          "pairs": 1896,
+          "preserve": {
+            "jobs": 208,
+            "lost": 135,
+            "n": 342,
+            "remove": 227
+          },
+          "remove": 1421,
+          "revise": {
+            "jobs": 55,
+            "lost": 24,
+            "n": 62,
+            "remove": 31
+          }
+        },
+        "scalameta/scalameta": {
+          "pairs": 1666,
+          "preserve": {
+            "jobs": 202,
+            "lost": 128,
+            "n": 334,
+            "remove": 218
+          },
+          "remove": 1224,
+          "revise": {
+            "jobs": 55,
+            "lost": 24,
+            "n": 63,
+            "remove": 32
+          }
+        },
+        "scikit-build/scikit-build-core": {
+          "pairs": 1924,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1442,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "semantic-release/semantic-release": {
+          "pairs": 1917,
+          "preserve": {
+            "jobs": 210,
+            "lost": 136,
+            "n": 344,
+            "remove": 228
+          },
+          "remove": 1436,
+          "revise": {
+            "jobs": 54,
+            "lost": 23,
+            "n": 62,
+            "remove": 31
+          }
+        },
+        "serverless/serverless": {
+          "pairs": 1730,
+          "preserve": {
+            "jobs": 182,
+            "lost": 116,
+            "n": 304,
+            "remove": 198
+          },
+          "remove": 1285,
+          "revise": {
+            "jobs": 45,
+            "lost": 20,
+            "n": 53,
+            "remove": 28
+          }
+        },
+        "sphinx-doc/sphinx": {
+          "pairs": 1920,
+          "preserve": {
+            "jobs": 211,
+            "lost": 136,
+            "n": 346,
+            "remove": 229
+          },
+          "remove": 1438,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "systemd/mkosi": {
+          "pairs": 1918,
+          "preserve": {
+            "jobs": 212,
+            "lost": 137,
+            "n": 347,
+            "remove": 230
+          },
+          "remove": 1436,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        },
+        "theacodes/nox": {
+          "pairs": 1875,
+          "preserve": {
+            "jobs": 206,
+            "lost": 133,
+            "n": 339,
+            "remove": 225
+          },
+          "remove": 1402,
+          "revise": {
+            "jobs": 55,
+            "lost": 25,
+            "n": 63,
+            "remove": 33
+          }
+        },
+        "vyperlang/vyper": {
+          "pairs": 1917,
+          "preserve": {
+            "jobs": 211,
+            "lost": 136,
+            "n": 346,
+            "remove": 229
+          },
+          "remove": 1437,
+          "revise": {
+            "jobs": 56,
+            "lost": 25,
+            "n": 64,
+            "remove": 33
+          }
+        }
+      }
+    }
+  },
+  "totals": {
+    "all": {
+      "jobs": 899,
+      "n": 19398,
+      "projects": 48,
+      "releases": 898
+    },
+    "preserve": {
+      "jobs": 212,
+      "n": 347,
+      "projects": 35,
+      "releases": 210
+    },
+    "reviewed": {
+      "jobs": 496,
+      "n": 1924,
+      "projects": 41,
+      "releases": 495
+    },
+    "revise": {
+      "jobs": 56,
+      "n": 64,
+      "projects": 23,
+      "releases": 56
+    }
+  }
+}

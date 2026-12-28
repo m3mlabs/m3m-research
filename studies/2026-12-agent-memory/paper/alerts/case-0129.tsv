@@ -1,0 +1,12 @@
+129	revise	request	G9 G19 R1 R103 L8 L9	Testing length alone still fails on a string authorizer with no claims array. Guard existence before checking its size.
+130	unrelated	-	G9 R1 L252	Generation of subnormal floats does not control database directory permissions.
+131	preserve	code	G112 G119 R1 B189 B200 L10 L91	Feed Map tasks back through normal permission discovery. Handling only literal function names in an iterator would miss intrinsic references to local functions.
+132	preserve	code	G32 G35 R1 B703 B709 L74 L252	When inserting version information keep the repeatable option markers in the Zsh generator. Single-use suppression would hide later array completions.
+133	preserve	code	G17 G43 R1 B12 B90 L9	Keep filtering out short or empty values when fixing escaping of encoded strings. Including them would mask ordinary output.
+134	unrelated	-	G9 R1 L10	Comment retention on arrow parameters does not decide whether an accessor has a definite assignment assertion.
+135	unrelated	-	G10 R1 L226	Numeric member access spacing does not constrain angle bracket layout.
+136	preserve	request	G50 G60 G63 R1 L24 L26	Default values do not count as explicit user input. Testing only whether the matcher is empty would hide required help.
+137	pointer	-	G94 R1 L9 L20	Commands can be nested. Recursively building subcommands does not define the meaning of multiple names in a help request.
+138	preserve	code	G19 G23 R1 B384 B565 L410 L417	Preserve the whole document stream while filtering directives. Returning data only through the first document would truncate valid input files.
+139	revise	request	G10 G14 R1 L8 L9	Stopping for an unavailable plugin blocks discovery commands as well. Exempt the plugin command path from that failure.
+140	unrelated	-	G9 R1 L25	Propagating a version setting has no bearing on whether a subcommand cancels a required argument.

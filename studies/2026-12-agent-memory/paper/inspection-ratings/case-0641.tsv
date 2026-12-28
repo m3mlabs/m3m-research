@@ -1,0 +1,16 @@
+641	preserve	code	G21 G22 R7 B5555 B779 L10	Malformed character literals can carry multiple errors so always requiring one argument risks an internal assertion.
+642	unrelated	-	G22 R1 L43	Recovery for malformed leaves does not determine which assignment operators are legal identifiers.
+643	pointer	-	G12 R1 L51	Conversion of children to Expr is shared but tuple reconstruction does not choose the lowering stage for command macros.
+644	unrelated	-	G11 R1 L9	The stateful entropy limit does not set bounds on the integers strategy.
+645	unrelated	-	G84 R1 L12	Identifying a oneof in linker errors does not prescribe spelling of aggregate options.
+646	unrelated	-	G55 R1 L202	Rendering variable units is independent of copying tree children.
+647	pointer	-	G47 R1 L20	Serialization is shared but a class tag does not define the JSON representation of a set.
+648	unrelated	-	G11 R1 L39	Weak reference support is irrelevant to dimension remapping during selection.
+649	preserve	code	G28 R1 B781 L19	Keep module metadata outside declared properties and preserve the closed-object flag or the extension can change accepted payloads.
+650	unrelated	-	G247 R1 L50	Deployment bucket encryption does not choose the constructor for a nested SDK client.
+651	unrelated	-	G8 R1 L137	Dropping a set of names does not classify inherited coordinates.
+652	preserve	code	G98 R1 B677 L16	Derive a common tuple item through the field schema helper or repeated literal types can lose allowed values.
+653	preserve	code	G61 R1 B3960 L15 L22	Reject failed parses while retaining recognized X and Z decimal strings or a numeric-only guard breaks valid round trips.
+654	unrelated	-	G20 R1 L31	Balancing Unicode directions does not determine tuple admissibility in interpolation.
+655	pointer	-	G13 R1 L38	Lexer input handling is shared but a leading byte order marker gives no rule for NUL bytes within comments.
+656	unrelated	-	G18 R1 L9	Bracing an if body does not determine parentheses for a numeric receiver.

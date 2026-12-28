@@ -1,0 +1,958 @@
+{
+  "checks": {
+    "action": {
+      "match": 55,
+      "n": 60,
+      "table": {
+        "no": {
+          "no": 38,
+          "yes": 2
+        },
+        "yes": {
+          "no": 3,
+          "yes": 17
+        }
+      }
+    },
+    "all": {
+      "match": 44,
+      "n": 60,
+      "table": {
+        "pointer": {
+          "pointer": 15,
+          "preserve": 1,
+          "unrelated": 4
+        },
+        "preserve": {
+          "pointer": 3,
+          "preserve": 13
+        },
+        "revise": {
+          "revise": 4
+        },
+        "unrelated": {
+          "pointer": 7,
+          "preserve": 1,
+          "unrelated": 12
+        }
+      }
+    },
+    "revision": {
+      "match": 60,
+      "n": 60,
+      "table": {
+        "no": {
+          "no": 56
+        },
+        "yes": {
+          "yes": 4
+        }
+      }
+    }
+  },
+  "counts": {
+    "existing": {
+      "decisions": 142,
+      "jobs": 190,
+      "labels": {
+        "pointer": 178,
+        "preserve": 114,
+        "revise": 28,
+        "unrelated": 190
+      },
+      "n": 510,
+      "support": {
+        "code": 115,
+        "discussion": 2,
+        "request": 25
+      },
+      "with_any": 91
+    },
+    "existing/extra": {
+      "decisions": 43,
+      "jobs": 114,
+      "labels": {
+        "pointer": 103,
+        "preserve": 40,
+        "revise": 3,
+        "unrelated": 139
+      },
+      "n": 285,
+      "support": {
+        "code": 39,
+        "request": 4
+      },
+      "with_any": 30
+    },
+    "first/additional/lookup": {
+      "decisions": 36,
+      "jobs": 110,
+      "labels": {
+        "pointer": 103,
+        "preserve": 34,
+        "revise": 2,
+        "unrelated": 127
+      },
+      "n": 266,
+      "support": {
+        "code": 33,
+        "request": 3
+      },
+      "with_any": 25
+    },
+    "first/additional/read": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "first/any/lookup": {
+      "decisions": 95,
+      "jobs": 178,
+      "labels": {
+        "pointer": 161,
+        "preserve": 76,
+        "revise": 19,
+        "unrelated": 169
+      },
+      "n": 425,
+      "support": {
+        "code": 75,
+        "discussion": 1,
+        "request": 19
+      },
+      "with_any": 62
+    },
+    "first/any/read": {
+      "decisions": 25,
+      "jobs": 45,
+      "labels": {
+        "pointer": 16,
+        "preserve": 15,
+        "revise": 10,
+        "unrelated": 8
+      },
+      "n": 49,
+      "support": {
+        "code": 14,
+        "discussion": 1,
+        "request": 10
+      },
+      "with_any": 24
+    },
+    "first/beyond_text/lookup": {
+      "decisions": 49,
+      "jobs": 128,
+      "labels": {
+        "pointer": 114,
+        "preserve": 43,
+        "revise": 6,
+        "unrelated": 135
+      },
+      "n": 298,
+      "support": {
+        "code": 42,
+        "request": 7
+      },
+      "with_any": 33
+    },
+    "first/beyond_text/read": {
+      "decisions": 8,
+      "jobs": 19,
+      "labels": {
+        "pointer": 7,
+        "preserve": 6,
+        "revise": 2,
+        "unrelated": 4
+      },
+      "n": 19,
+      "support": {
+        "code": 6,
+        "request": 2
+      },
+      "with_any": 8
+    },
+    "fresh": {
+      "decisions": 28,
+      "jobs": 215,
+      "labels": {
+        "pointer": 112,
+        "preserve": 25,
+        "revise": 3,
+        "uncertain": 1,
+        "unrelated": 261
+      },
+      "n": 402,
+      "support": {
+        "code": 13,
+        "discussion": 1,
+        "request": 14
+      },
+      "with_any": 27
+    },
+    "fresh/extra": {
+      "decisions": 12,
+      "jobs": 143,
+      "labels": {
+        "pointer": 62,
+        "preserve": 10,
+        "revise": 2,
+        "uncertain": 1,
+        "unrelated": 200
+      },
+      "n": 275,
+      "support": {
+        "code": 7,
+        "discussion": 1,
+        "request": 4
+      },
+      "with_any": 12
+    },
+    "issue/additional/lookup": {
+      "decisions": 55,
+      "jobs": 224,
+      "labels": {
+        "pointer": 165,
+        "preserve": 50,
+        "revise": 5,
+        "uncertain": 1,
+        "unrelated": 339
+      },
+      "n": 560,
+      "support": {
+        "code": 46,
+        "discussion": 1,
+        "request": 8
+      },
+      "with_any": 41
+    },
+    "issue/additional/read": {
+      "decisions": 0,
+      "jobs": 2,
+      "labels": {
+        "pointer": 1,
+        "unrelated": 1
+      },
+      "n": 2,
+      "support": {},
+      "with_any": 0
+    },
+    "issue/any/lookup": {
+      "decisions": 170,
+      "jobs": 335,
+      "labels": {
+        "pointer": 290,
+        "preserve": 139,
+        "revise": 31,
+        "uncertain": 1,
+        "unrelated": 451
+      },
+      "n": 912,
+      "support": {
+        "code": 128,
+        "discussion": 3,
+        "request": 39
+      },
+      "with_any": 113
+    },
+    "issue/any/read": {
+      "decisions": 42,
+      "jobs": 103,
+      "labels": {
+        "pointer": 35,
+        "preserve": 29,
+        "revise": 13,
+        "unrelated": 36
+      },
+      "n": 113,
+      "support": {
+        "code": 26,
+        "discussion": 1,
+        "request": 15
+      },
+      "with_any": 38
+    },
+    "issue/beyond_text/lookup": {
+      "decisions": 87,
+      "jobs": 251,
+      "labels": {
+        "pointer": 196,
+        "preserve": 75,
+        "revise": 12,
+        "uncertain": 1,
+        "unrelated": 373
+      },
+      "n": 657,
+      "support": {
+        "code": 67,
+        "discussion": 1,
+        "request": 19
+      },
+      "with_any": 63
+    },
+    "issue/beyond_text/read": {
+      "decisions": 16,
+      "jobs": 54,
+      "labels": {
+        "pointer": 18,
+        "preserve": 13,
+        "revise": 3,
+        "unrelated": 22
+      },
+      "n": 56,
+      "support": {
+        "code": 11,
+        "request": 5
+      },
+      "with_any": 15
+    },
+    "matched/additional/lookup": {
+      "decisions": 42,
+      "jobs": 131,
+      "labels": {
+        "pointer": 123,
+        "preserve": 40,
+        "revise": 2,
+        "unrelated": 166
+      },
+      "n": 331,
+      "support": {
+        "code": 38,
+        "request": 4
+      },
+      "with_any": 30
+    },
+    "matched/additional/read": {
+      "decisions": 0,
+      "jobs": 1,
+      "labels": {
+        "unrelated": 1
+      },
+      "n": 1,
+      "support": {},
+      "with_any": 0
+    },
+    "matched/any/lookup": {
+      "decisions": 115,
+      "jobs": 201,
+      "labels": {
+        "pointer": 192,
+        "preserve": 95,
+        "revise": 20,
+        "unrelated": 221
+      },
+      "n": 528,
+      "support": {
+        "code": 89,
+        "discussion": 2,
+        "request": 24
+      },
+      "with_any": 77
+    },
+    "matched/any/read": {
+      "decisions": 30,
+      "jobs": 53,
+      "labels": {
+        "pointer": 17,
+        "preserve": 20,
+        "revise": 10,
+        "unrelated": 12
+      },
+      "n": 59,
+      "support": {
+        "code": 17,
+        "discussion": 1,
+        "request": 12
+      },
+      "with_any": 27
+    },
+    "matched/beyond_text/lookup": {
+      "decisions": 60,
+      "jobs": 149,
+      "labels": {
+        "pointer": 138,
+        "preserve": 54,
+        "revise": 6,
+        "unrelated": 179
+      },
+      "n": 377,
+      "support": {
+        "code": 51,
+        "request": 9
+      },
+      "with_any": 42
+    },
+    "matched/beyond_text/read": {
+      "decisions": 11,
+      "jobs": 28,
+      "labels": {
+        "pointer": 9,
+        "preserve": 9,
+        "revise": 2,
+        "unrelated": 8
+      },
+      "n": 28,
+      "support": {
+        "code": 8,
+        "request": 3
+      },
+      "with_any": 11
+    },
+    "missed/filtered5": {
+      "decisions": 23,
+      "jobs": 84,
+      "labels": {
+        "pointer": 72,
+        "preserve": 21,
+        "revise": 2,
+        "unrelated": 133
+      },
+      "n": 228,
+      "support": {
+        "code": 21,
+        "request": 2
+      },
+      "with_any": 14
+    },
+    "missed/last100": {
+      "decisions": 2,
+      "jobs": 40,
+      "labels": {
+        "pointer": 25,
+        "preserve": 2,
+        "unrelated": 103
+      },
+      "n": 130,
+      "support": {
+        "code": 2
+      },
+      "with_any": 2
+    },
+    "missed/last20": {
+      "decisions": 29,
+      "jobs": 171,
+      "labels": {
+        "pointer": 115,
+        "preserve": 26,
+        "revise": 3,
+        "uncertain": 1,
+        "unrelated": 264
+      },
+      "n": 409,
+      "support": {
+        "code": 23,
+        "request": 6
+      },
+      "with_any": 24
+    },
+    "missed/lastall": {
+      "decisions": 0,
+      "jobs": 2,
+      "labels": {
+        "pointer": 1,
+        "unrelated": 1
+      },
+      "n": 2,
+      "support": {},
+      "with_any": 0
+    },
+    "missed/paths": {
+      "decisions": 0,
+      "jobs": 2,
+      "labels": {
+        "pointer": 1,
+        "unrelated": 1
+      },
+      "n": 2,
+      "support": {},
+      "with_any": 0
+    },
+    "outside": {
+      "decisions": 29,
+      "jobs": 217,
+      "labels": {
+        "pointer": 115,
+        "preserve": 26,
+        "revise": 3,
+        "uncertain": 1,
+        "unrelated": 279
+      },
+      "n": 424,
+      "support": {
+        "code": 14,
+        "discussion": 1,
+        "request": 14
+      },
+      "with_any": 28
+    },
+    "outside/extra": {
+      "decisions": 12,
+      "jobs": 144,
+      "labels": {
+        "pointer": 63,
+        "preserve": 10,
+        "revise": 2,
+        "uncertain": 1,
+        "unrelated": 216
+      },
+      "n": 292,
+      "support": {
+        "code": 7,
+        "discussion": 1,
+        "request": 4
+      },
+      "with_any": 12
+    },
+    "previous": {
+      "decisions": 141,
+      "jobs": 179,
+      "labels": {
+        "pointer": 175,
+        "preserve": 113,
+        "revise": 28,
+        "unrelated": 172
+      },
+      "n": 488,
+      "support": {
+        "code": 114,
+        "discussion": 2,
+        "request": 25
+      },
+      "with_any": 90
+    },
+    "previous/extra": {
+      "decisions": 43,
+      "jobs": 107,
+      "labels": {
+        "pointer": 102,
+        "preserve": 40,
+        "revise": 3,
+        "unrelated": 123
+      },
+      "n": 268,
+      "support": {
+        "code": 39,
+        "request": 4
+      },
+      "with_any": 30
+    }
+  },
+  "projects": {
+    "apiflask/apiflask": {
+      "decisions": 0,
+      "jobs": 4,
+      "labels": {
+        "pointer": 2,
+        "unrelated": 2
+      },
+      "n": 4,
+      "support": {},
+      "with_any": 0
+    },
+    "apollographql/apollo-rs": {
+      "decisions": 0,
+      "jobs": 1,
+      "labels": {
+        "unrelated": 4
+      },
+      "n": 4,
+      "support": {},
+      "with_any": 0
+    },
+    "apple/swift-argument-parser": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "argoproj/argo": {
+      "decisions": 0,
+      "jobs": 3,
+      "labels": {
+        "pointer": 2,
+        "unrelated": 3
+      },
+      "n": 5,
+      "support": {},
+      "with_any": 0
+    },
+    "clap-rs/clap": {
+      "decisions": 0,
+      "jobs": 9,
+      "labels": {
+        "pointer": 2,
+        "unrelated": 10
+      },
+      "n": 12,
+      "support": {},
+      "with_any": 0
+    },
+    "cli/cli": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "dart-lang/pub-dev": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "dprint/dprint-plugin-typescript": {
+      "decisions": 0,
+      "jobs": 2,
+      "labels": {
+        "unrelated": 3
+      },
+      "n": 3,
+      "support": {},
+      "with_any": 0
+    },
+    "elastic/curator": {
+      "decisions": 1,
+      "jobs": 3,
+      "labels": {
+        "pointer": 1,
+        "preserve": 1,
+        "unrelated": 1
+      },
+      "n": 3,
+      "support": {
+        "code": 1
+      },
+      "with_any": 1
+    },
+    "getmoto/moto": {
+      "decisions": 1,
+      "jobs": 1,
+      "labels": {
+        "pointer": 2,
+        "preserve": 1
+      },
+      "n": 3,
+      "support": {
+        "code": 1
+      },
+      "with_any": 1
+    },
+    "google/yamlfmt": {
+      "decisions": 0,
+      "jobs": 1,
+      "labels": {
+        "pointer": 1
+      },
+      "n": 1,
+      "support": {},
+      "with_any": 0
+    },
+    "gradleup/shadow": {
+      "decisions": 0,
+      "jobs": 7,
+      "labels": {
+        "pointer": 5,
+        "unrelated": 8
+      },
+      "n": 13,
+      "support": {},
+      "with_any": 0
+    },
+    "horike37/serverless-step-functions": {
+      "decisions": 1,
+      "jobs": 2,
+      "labels": {
+        "preserve": 1,
+        "unrelated": 3
+      },
+      "n": 4,
+      "support": {
+        "code": 1
+      },
+      "with_any": 1
+    },
+    "hypothesisworks/hypothesis": {
+      "decisions": 1,
+      "jobs": 16,
+      "labels": {
+        "pointer": 13,
+        "preserve": 1,
+        "unrelated": 22
+      },
+      "n": 36,
+      "support": {
+        "code": 1
+      },
+      "with_any": 1
+    },
+    "i18next/i18next-parser": {
+      "decisions": 1,
+      "jobs": 2,
+      "labels": {
+        "pointer": 1,
+        "preserve": 1
+      },
+      "n": 2,
+      "support": {
+        "code": 1
+      },
+      "with_any": 1
+    },
+    "intel/rohd": {
+      "decisions": 5,
+      "jobs": 15,
+      "labels": {
+        "pointer": 8,
+        "preserve": 5,
+        "unrelated": 13
+      },
+      "n": 26,
+      "support": {
+        "code": 4,
+        "request": 1
+      },
+      "with_any": 3
+    },
+    "jetbrains/exposed": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "jhump/protoreflect": {
+      "decisions": 0,
+      "jobs": 1,
+      "labels": {
+        "pointer": 1
+      },
+      "n": 1,
+      "support": {},
+      "with_any": 0
+    },
+    "jimhester/lintr": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "julialang/juliasyntax.jl": {
+      "decisions": 11,
+      "jobs": 24,
+      "labels": {
+        "pointer": 34,
+        "preserve": 9,
+        "revise": 2,
+        "unrelated": 28
+      },
+      "n": 73,
+      "support": {
+        "code": 8,
+        "request": 3
+      },
+      "with_any": 11
+    },
+    "neurodatawithoutborders/pynwb": {
+      "decisions": 0,
+      "jobs": 3,
+      "labels": {
+        "pointer": 2,
+        "unrelated": 4
+      },
+      "n": 6,
+      "support": {},
+      "with_any": 0
+    },
+    "paustint/soql-parser-js": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "phpactor/phpactor": {
+      "decisions": 0,
+      "jobs": 1,
+      "labels": {
+        "unrelated": 1
+      },
+      "n": 1,
+      "support": {},
+      "with_any": 0
+    },
+    "projectevergreen/wcc": {
+      "decisions": 0,
+      "jobs": 1,
+      "labels": {
+        "pointer": 1
+      },
+      "n": 1,
+      "support": {},
+      "with_any": 0
+    },
+    "pyccel/pyccel": {
+      "decisions": 0,
+      "jobs": 1,
+      "labels": {
+        "unrelated": 1
+      },
+      "n": 1,
+      "support": {},
+      "with_any": 0
+    },
+    "pydata/xarray": {
+      "decisions": 3,
+      "jobs": 30,
+      "labels": {
+        "pointer": 12,
+        "preserve": 3,
+        "unrelated": 68
+      },
+      "n": 83,
+      "support": {
+        "code": 3
+      },
+      "with_any": 3
+    },
+    "raphlinus/pulldown-cmark": {
+      "decisions": 0,
+      "jobs": 3,
+      "labels": {
+        "unrelated": 3
+      },
+      "n": 3,
+      "support": {},
+      "with_any": 0
+    },
+    "s-knibbs/dataclasses-jsonschema": {
+      "decisions": 19,
+      "jobs": 14,
+      "labels": {
+        "pointer": 34,
+        "preserve": 19,
+        "unrelated": 10
+      },
+      "n": 63,
+      "support": {
+        "code": 19
+      },
+      "with_any": 8
+    },
+    "sanctuary-js/sanctuary": {
+      "decisions": 1,
+      "jobs": 2,
+      "labels": {
+        "preserve": 1,
+        "unrelated": 4
+      },
+      "n": 5,
+      "support": {
+        "request": 1
+      },
+      "with_any": 1
+    },
+    "scalameta/scalameta": {
+      "decisions": 2,
+      "jobs": 19,
+      "labels": {
+        "pointer": 21,
+        "preserve": 1,
+        "revise": 1,
+        "unrelated": 65
+      },
+      "n": 88,
+      "support": {
+        "code": 1,
+        "request": 1
+      },
+      "with_any": 2
+    },
+    "scikit-build/scikit-build-core": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "semantic-release/semantic-release": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "serverless/serverless": {
+      "decisions": 6,
+      "jobs": 46,
+      "labels": {
+        "pointer": 17,
+        "preserve": 4,
+        "revise": 2,
+        "unrelated": 72
+      },
+      "n": 95,
+      "support": {
+        "code": 5,
+        "request": 1
+      },
+      "with_any": 5
+    },
+    "sphinx-doc/sphinx": {
+      "decisions": 0,
+      "jobs": 2,
+      "labels": {
+        "pointer": 1,
+        "unrelated": 1
+      },
+      "n": 2,
+      "support": {},
+      "with_any": 0
+    },
+    "systemd/mkosi": {
+      "decisions": 0,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "support": {},
+      "with_any": 0
+    },
+    "theacodes/nox": {
+      "decisions": 3,
+      "jobs": 11,
+      "labels": {
+        "pointer": 5,
+        "preserve": 3,
+        "uncertain": 1,
+        "unrelated": 13
+      },
+      "n": 22,
+      "support": {
+        "code": 1,
+        "discussion": 1,
+        "request": 1
+      },
+      "with_any": 3
+    }
+  },
+  "work": {
+    "filtered5": 1959,
+    "last100": 66833,
+    "last20": 30462,
+    "last5": 10610,
+    "lastall": 88729,
+    "paths": 1976
+  }
+}

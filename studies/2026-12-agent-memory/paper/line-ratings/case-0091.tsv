@@ -1,0 +1,9 @@
+91	revise	request	G103 R8 L8 L11 L14	Treating every anchor as a link for URL rewriting breaks empty named targets. Leave the name-only anchor intact.
+92	revise	discussion	G78 R32 R33 R40 L124 L126 L128	A single stream permission list cannot represent consumer-specific subscription permissions. Route enhanced consumer resources separately from ordinary streams.
+93	revise	discussion	G73 G75 R38 R39 R41 L81 L69 L82	Signature annotations can replace a resolved type with a forward reference. Resolve that conflict before deriving optional hints or recursion can fail.
+94	pointer	-	G152 L24 L28 L114 R1	Creation emits the numeric identifier used to view a link. Coloring that output provides no rule for view lookup or rendering.
+95	revise	request	G70 G82 R2 L40 L43 L47 L48	Checking the nearest existing directory can itself raise. Treat permission denial during the walk as an unusable path.
+96	preserve	code	G33 G34 B22612 B22614 B22617 L105 L136 L138 R1	Reading empty attributes must leave the token unchanged. Hashing the raw distinction between None and an empty dictionary would break that invariant.
+97	pointer	-	G48 G49 L276 L278 R1	A shared position enum gets renamed. The existing body comparison is unchanged and does not decide placement of JSX brackets.
+98	revise	request	G276 R1 R23 R31 L8 L9	Measuring from the header start counts a long condition as a multiline body. Compare against the header end to avoid spurious braces.
+99	unrelated	-	G9 G20 L26 L9 R1	An import list is extended. Empty schemas for unconstrained fields do not govern decoder precedence on a custom type.

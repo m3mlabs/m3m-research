@@ -1,0 +1,14 @@
+1345	D	0	0	5	The split into integer and floating implementations is motivated by precision errors.
+1346	P	0	0	3	The optional validation is stated but the reference implementation is missing.
+1347	N	0	0	-	Compiler reorganization alone does not identify the source of defaults.
+1348	D	0	0	3,4,5,6	The restriction is directly connected to handling specialized types safely.
+1349	D	0	0	5	The mismatch warning gives the expected alignment of quotes.
+1350	D	0	0	13	The precise pattern, version and rejected input are explicit.
+1351	P	0	0	1	The type merger appears without the temporary workarounds.
+1352	D	0	0	1	The subject specifically protects Markdown link input.
+1353	D	0	0	5	The markup restriction is explicit.
+1354	D	0	0	1	Both model comparison and inheritance appear.
+1355	D	0	0	3	Replacing the single field branch with the two named lookups covers this case.
+1356	D	0	0	1	The workflow explicitly provides the pull request summary.
+1357	D	0	0	1	The option removal is tied to its schedule.
+1358	D	0	0	5	Both the call timing and uncalled fallback are stated.

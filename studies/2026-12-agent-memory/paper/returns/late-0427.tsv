@@ -1,0 +1,18 @@
+427	K11	A previous encoding fix supplies the same solution for a different file.
+428	X10	The environment upgrade comes from pytest-asyncio.
+429	X10	The release merge belongs to idna.
+430	P00	The writer identifies a permissions failure but the backport documentation link is unexplained.
+431	X00	The preference directory entry comes from platformdirs.
+432	X00	The Windows fallback is a change in platformdirs.
+433	X00	The number is in the external setuptools changelog.
+434	X00	The implementation naming entry belongs to python-discovery.
+435	X10	The mock reset entry is from pytest-mock.
+436	P00	No specific connection is described beyond post-merge review.
+437	X00	The quoted changelog work is in build.
+438	F01	The earlier result update is blamed for the wrong example.
+439	C10	The explanation of the deprecation is moved into the version history.
+440	A00	The related changelog entry moves because the merge missed a release.
+441	X10	The cited release entry belongs to uvloop.
+442	X00	The support entry comes from virtualenv.
+443	F01	The earlier diagram export broke the publication build.
+444	X00	The seeding entry is from virtualenv.

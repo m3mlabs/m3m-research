@@ -1,0 +1,12 @@
+189	preserve	code	G38 G46 R1 B105 B108 L9 L13	Keep extracting a literal default even when a spread attribute is present. Assuming every attribute has a name could fail before the fallback.
+190	pointer	-	G9 R1 L94 L113	Version propagation and recursion both affect subcommand building. Unsetting one inherited flag is insufficient to determine the build order.
+191	revise	request	G19 G59 R4 R5 L12 L95	Blanket rejection of nonstrings breaks unquoted numeric environment values. Convert those inputs on deployment.
+192	pointer	-	G637 G779 R1 L259 L260	Both touch dependency handling during setup. Removing a template-only instrumentation reference does not determine which preexisting dependencies hydration should preserve.
+193	unrelated	-	G73 R1 L71	Checking for a missing generator separator does not determine macro qualification.
+194	preserve	code	G21 G26 R1 B2119 B2131 L31 L33	Keep the standard bundle reference path for ordinary rule drawing. Resolving everything to values can lose the distinction between input names and newly assigned outputs in printed steps.
+195	revise	request	G92 R1 L11 L12 L54	The earlier conversion contract excluded decimal output for invalid bits. The later request expects X or Z output in this case.
+196	unrelated	-	G8 R1 L231	Choosing the first repeated flag is separate from locating an option group for completion.
+197	unrelated	-	G9 R1 L21	Retaining type parameters has no bearing on line placement in a loop.
+198	unrelated	-	G73 R1 L77	Proxy request removal is distinct from the set of permitted CORS response headers.
+199	unrelated	-	G22 R1 L71	An unfinished character escape does not govern lowering of a string macro name.
+200	unrelated	-	G19 G66 R1 L40	Avoiding concurrent strategy cache failures does not specify when pytest should skip a temporary directory.

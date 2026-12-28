@@ -1,0 +1,7 @@
+126	visible	H20 C148 P8	Keep a distinct negative leading exponent path when resolving sign at infinity. The displayed direction branches already sit in that case.
+127	visible	H12 C105 P42	Use the norm of the three vector components separately from the scalar part. The existing implementation shows the same decomposition to preserve on renaming.
+128	visible	H11 C109 P25	Canonicalization should still orient numeric arguments on the right. The packet already states this convention before extending it recursively.
+129	visible	H19 C113 T10	Keep the no-break marker in the indexed interval. The existing string makes adding separation an alternative to removing the command.
+130	visible	H15 C104 P42	Preserve propagation of the direction during expansion on a branch cut. The current leading-term calls already pass it.
+131	visible	H23 C26 P33 P35	A chained command passes a collection of processors to its callback. The current example already uses this convention, which must survive the rename.
+132	visible	H16 C75 P10	Treat derivative boundary data separately when relaxing the restriction on function values. The packet already has a distinct derivative branch.

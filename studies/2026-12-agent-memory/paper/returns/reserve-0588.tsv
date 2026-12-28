@@ -1,0 +1,19 @@
+588	F01	Generic prefetching broke fallback behavior.
+589	X00	The hook update belongs to cibuildwheel.
+590	X00	Width optimizations belong to Rich.
+591	C11	Removes dead code added during the indentation fix.
+592	F11	The duplicate check mishandled the same module appearing twice.
+593	C11	Retires assertions made obsolete by a subsequent revision.
+594	F01	The flex change exposed help for hidden fields.
+595	B10	Rolls back use of the colored runner.
+596	F11	Prefetching likely missed a cache assignment condition.
+597	F11	Aggregation optimization broke grouping references.
+598	F01	The action upgrade stopped coverage uploads.
+599	F01	Switching error APIs masked some exceptions.
+600	F11	The earlier lookup fix broke other key types.
+601	F01	The guide rewrite apparently missed a term.
+602	X00	The coverage update belongs to multidict.
+603	B11	Host expectations conflict with embedded release selection.
+604	X00	Standalone mock support is from pytest-mock.
+605	F11	The new copy optimization failed on overlapping buffers.
+606	X00	The testing change is from yarl.

@@ -1,0 +1,14 @@
+71	P	0	0	1	Permits definitions but omits the reference implementation rationale.
+72	D	0	0	6,7,8	States how CSS avoids the click-dependent class.
+73	D	0	1	1,3	Both get fractional seconds but microsecond precision overstates SQLite output.
+74	D	0	0	8,9,10,11	Gives the ordering requirement and the mixed query rationale.
+75	N	0	0	-	General modernization says nothing about status information.
+76	P	0	0	1	Names the behavioral change without the deprecation schedule.
+77	D	0	0	3,4,5	Describes the wrapper mechanism and resulting decorator support.
+78	D	0	0	1	Explicitly combines applying and recording atomically.
+79	P	0	0	5	Annotation changes are identified without explaining improved inference.
+80	D	0	0	1,23,24	Async handlers are expressly allowed.
+81	D	0	0	5	Identifies alignment with content as the reason for the title change.
+82	D	0	0	3,4	States the alias option for the leftmost selection.
+83	P	0	0	15,16	Abandoning graph traversal is a lead but optimizer cleanup is absent.
+84	D	0	0	1	Both language source and pattern condition are explicit.

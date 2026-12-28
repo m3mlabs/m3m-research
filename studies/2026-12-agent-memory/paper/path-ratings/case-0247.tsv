@@ -1,0 +1,12 @@
+247	unrelated	-	E1 G104 R1 L13	Import line breaking does not set parentheses around member expressions.
+248	unrelated	-	E1 G20 R1 L8	Recovering missing delimiters does not determine leading trivia consumption for line reporting.
+249	preserve	code	E1 G10 G22 R1 B26 L28 L33	Keep a shared token reference when indentation regions are unchanged. Regenerating its cached successor can lose an outdent already attached during lookahead.
+250	preserve	code	E1 G28 R1 B227 B370 L10	Pass resolved credentials to the nested SDK constructor too. Taking default credentials directly can ignore a command-line profile.
+251	pointer	-	E1 G32 R1 L24	Both take predicates but negating one does not determine which Either constructor carries a matching value.
+252	pointer	-	E1 G58 R1 L15	A field default in schema metadata does not decide whether to invoke object conversion on a missing nested instance.
+253	pointer	-	E1 G25 R1 L52	Aligning a block of comments does not specify where to attach a comment when a comma disappears.
+254	unrelated	-	E1 G70 R1 L11	A stimulus round trip does not determine slice behavior in a table region.
+255	unrelated	-	E1 G87 R1 L60	Session exit reasons do not decide whether positional argument changes should propagate.
+256	unrelated	-	E1 G20 R1 L18	Profile resolution is independent of validating special characters in stage names.
+257	preserve	code	E1 G17 R1 B1106 B1110 L10	Filter inherited coordinates before calling the row-limited formatter. Filtering rendered text afterwards could have already displaced local coordinates.
+258	pointer	-	E1 G38 R1 L8	Both concern container arguments, but accepting sets in drop does not imply accepting lists as one transpose dimension.

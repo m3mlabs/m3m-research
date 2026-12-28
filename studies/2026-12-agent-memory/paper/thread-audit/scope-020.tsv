@@ -1,0 +1,5 @@
+20	approach	2	na	2	Subtract intervals already covered and reconstruct a cascade of conditions in a separate helper. The issue only compares the two outputs.
+21	approach	11	na	11	Supply the class module dictionary during initializer code execution. Earlier snippets change callers of get_type_hints or resolve fields after the fact.
+22	approach	1	na	1	Test sentinel identity to avoid invoking array equality. The trace shows a comparison but leaves the replacement open.
+23	choice	3	open	1	Permit a new representation if old data remain compatible. The reporter also considered just rejecting mismatches. Comment 1 proposes trying the dictionary.
+24	choice	1	yes	0	Make the display limit configurable through set_options instead of a fixed cap. Comment 2 welcomes the feature without settling the example keyword.

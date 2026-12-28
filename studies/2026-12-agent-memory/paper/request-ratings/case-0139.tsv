@@ -1,0 +1,16 @@
+139	revise	request	G56 R2 R6 R14 L23 L24	Passing bare Nil to Init as in the earlier annotation example now makes overload resolution ambiguous. The discussion and the typed helper in the later patch show how to disambiguate it, although the edited lines concern literals.
+140	unrelated	-	G78 L20 R1	A decimal value that cannot be hashed has no bearing on generating a negative slice index.
+141	unrelated	-	G44 L106 R1	Recursion under a custom variable syntax gives no rule for passing local credentials to Docker.
+142	pointer	-	G23 R41 L69 L72	Both concern unresolved recursive annotations. Improving the error for a literal string does not determine precedence between a signature and resolved type hints.
+143	unrelated	-	G39 L87 R1	Binding functions in a JS variable file does not establish where to get local invocation credentials.
+144	preserve	code	G264 G266 B647 B1005 L31 L49 R1	The function expression carries the aggregate flag. A check limited to the outer function would miss the same marker when a formatter wraps the aggregate.
+145	unrelated	-	G18 L8 R1	Transpose deprecation and validity of a multidimensional coordinate are independent.
+146	unrelated	-	G20 L15 R1	An indent token for a class in a Scala block gives no rule for whitespace offsets in the documentation parser.
+147	unrelated	-	G30 L33 R1	A deprecated dataset shortcut is unrelated to distinguishing inherited tree coordinates.
+148	unrelated	-	G29 L9 R1	Handling absent aliases during close does not determine where a regular expression may match an index.
+149	unrelated	-	G38 L111 R1	Invalid port names do not specify which portions of a radix string can be empty.
+150	unrelated	-	G45 L8 R1	A separator for merged files gives no guidance on resolving dependencies during minimization.
+151	revise	request	G205 G209 R5 R7 B72 B76 L24 L26	The original gateway log resource set only a group name. Copying that helper unchanged for websockets would reproduce the missing retention property when the provider specifies a duration.
+152	unrelated	-	G8 L106 R1	Matching a polymorphic function type does not determine how to parse infix operators across a line break.
+153	pointer	-	G160 L10 L14 R1	Platform checks are shared by environment setup, but rules for skipping a requested interpreter do not supply conda's DLL search directories.
+154	preserve	code	G17 G55 B63 B67 L38 L43 R1	The diagnostic still needs the supplied filename and line. Dropping the entire location on a failed URL conversion would discard source information that survives without a hyperlink.

@@ -1,0 +1,9 @@
+# Stress check for the export grader
+
+The primary export evaluator tries eight inputs per task. A field must match across all eight, with the required type. There are 192 paired histories, regardless of how many input rows the grader executes. The number of probes changes the quality of the behavioral check.
+
+This sensitivity is set during A collection before inspecting behavioral results. Use all submitted programs from the native export panels. Do not change a primary grade, reward a lucky repeat or remove a flawed submission. Derive a second evaluator from the written signoffs. Parse the plain-language rules, including direction and rounding, separately from the expected-output arrays used by the original grader. Check both alternatives on all original inputs. Refuse ambiguous parses.
+
+Generate 64 additional input records for each history with a new fixed seed. Cover all categorical values, zero, boundaries on either side of thresholds and integer multiples, and decimal identifiers shorter and longer than the requested padding. Add random integers to vary combinations. These checks concern exact program behavior, without making a claim about realistic distributions of quantities. Hold all inputs fixed within a history.
+
+Use a fresh isolated execution with the original eight records followed by the additional probes. Compare the original primary results to an independent scoring of the original inputs and to their second execution. Also report results requiring both the original and expanded tests to pass. A failure to reproduce a previously correct field may be due to instability, so distinguish disagreements already present on repeated inputs from disagreements on new ones. Keep exact field and full-job counts for each panel and compare changes in the primary paired differences. Identical-store shortcuts add zero differences as in the main design.

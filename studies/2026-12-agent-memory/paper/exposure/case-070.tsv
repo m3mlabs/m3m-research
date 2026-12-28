@@ -1,0 +1,7 @@
+70	pointer	-	E1 G10 G47 R1 L20 L73	Preserving a custom index in coordinate assignment does not settle whether a coordinate may share a dimension name while spanning two dimensions.
+71	preserve	code	E1 G9 G20 R1 B788 B792 B796 L7 L9 L11	Trimming whitespace must keep the configured delimiters. Emitting a fixed wrapper would lose the syntax already supported for deep continuations.
+72	pointer	-	E1 G27 R1 L8 L9 L10	Set reconstruction uses the same decoder dispatch but does not order registered encoders relative to NewType fallback.
+73	preserve	code	E1 G173 G185 R1 B1095 B1101 L9 L66	A literal can include None as an enum value. Treating every annotation containing a null alternative as an optional union would lose that literal schema.
+74	preserve	code	E1 G16 G40 R1 B370 B406 L43 L44 L45 L46	Moving line endings to command configuration still needs the Windows default. Uniform LF output would override the earlier CRLF choice.
+75	preserve	code	E1 E5 G55 G56 R1 B283 L8 L68	Single underscores remain available to user fields. Storing discriminator flags under that prefix would reintroduce the naming conflict.
+76	preserve	code	E1 G24 G27 R1 B693 B696 L197 L200	Supporting a JavaScript config still needs both service shapes. Always wrapping the value as a name would lose the object form.

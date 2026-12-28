@@ -1,0 +1,14 @@
+151	X00	The header accessors are an upstream urllib3 change.
+152	F11	An explicit allow list unintentionally lost the optimization on foreign keys.
+153	F11	Preserving selected order broke related updates using a subquery.
+154	X00	The external wheel builder cites a documentation update.
+155	F11	The scheduled iterator restriction broke serialization for prefetching managers.
+156	F01	The accessibility change affected the pagination link on hover.
+157	F11	Moving slicing logic to support expression resolution broke sliced unions.
+158	K11	The new change reuses the rationale about character sets and dash positions.
+159	F01	Instructions for determining whether a module was requested were wrong.
+160	X00	The cited coroutine warning came from exceptiongroup.
+161	B00	Undo of the teardown reporting change.
+162	B11	Partial reversal prevents an expensive image read without dimension fields.
+163	B00	Part of the smoke test switch is undone without specifying its own effect.
+164	F11	Type checking for non-structures broke after the front end overhaul.

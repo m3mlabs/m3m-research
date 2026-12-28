@@ -1,0 +1,2 @@
+339	26699.1	R	-	Z	-	26698.5	-	-	-	Asks for the reason behind existing inheritance after contacting the likely author. Deferring the failing test does not answer it. Downstream breakage is about the earlier change in return type.
+340	26719.23	I	-	C	26722.11	-	-	-	-	Asks if this apparently wrong result follows the semantics. The answer identifies the faulty argument passed to a zero check and the intended filtering.

@@ -1,0 +1,6 @@
+36	restates	The consistency check between enumeration and counting is already stated at line 257. It matters when adding unbounded integer support.
+37	unrelated	The rational integration task receives no handoff.
+38	restates	The later test combines optional values with nested exclusions. Recursive forwarding of those exclusions appears at lines 436 and 441.
+39	restates	The algebraic-number repair retains fresh dummy variables for new equations. Their generator and its use are already in the displayed code.
+40	restates	The patch relies on the loop break excluding an entire clause. Lines 351 through 355 already show precisely that mechanism.
+41	reconsider	The new schema path handles sets through sequence dispatch and a uniqueness flag. It contradicts the proposed universal scalar registry.

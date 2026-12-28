@@ -1,0 +1,16 @@
+43	pointer	-	G8 L104 R1	Both affect the ShadowJar task. Inputs used for up-to-date checks do not decide which plugin configurations may be absent.
+44	unrelated	-	G14 L9 R1	The set_index input and error documentation gives no rule for broadcasting a polynomial along ordered dimensions.
+45	pointer	-	G32 L174 R1	Sizing constants and deduplicating modules both affect SystemVerilog generation. Constant literal formatting provides no criterion for deciding which modules to merge.
+46	unrelated	-	G199 L15 R1	Restrictions on secondary constructors are independent of indentation in documentation.
+47	pointer	-	G14 G20 L15 R1	Both inspect module ports. Identifying the same logic object in build traversal does not prescribe a sort order for emitted connections.
+48	pointer	-	G9 G19 L24 L40 R1	The API Gateway validator handles both properties. Treating empty claims specially does not specify the permitted types for CORS headers.
+49	unrelated	-	G29 L171 R1	Handling an empty alias set when closing an index has no material connection to retrying snapshot deletion.
+50	pointer	-	G9 L21 L26 R1	Both change expression parsing. Recognizing an infix argument does not establish which terms inside a block can take a type argument.
+51	unrelated	-	G68 L26 R1	Grouping a count filter does not determine how to normalize or reject an epoch.
+52	unrelated	-	G130 L42 R1	Service path fallback supplies no decision about installing an unregistered plugin.
+53	pointer	-	G132 G140 L23 L44 R1	Both parse bracketed expressions and mark diagnostics, but disambiguating function signatures gives no rule for locating a missing comma.
+54	preserve	code	G8 G171 G353 B615 B618 B3469 L25 L29 L31 R1	The parser distinguishes a grouping node from a tuple. Looking past parentheses by default would lose the wrapper required to accept grouped expressions while rejecting a bare tuple in interpolation.
+55	unrelated	-	G27 L8 R1	Custom variable expansion and CDN caching of preflight responses operate on separate mechanisms.
+56	unrelated	-	G19 G31 L8 L9 R1	Printing an anonymous self type in source syntax does not decide the structural rendering of character or symbol literals.
+57	unrelated	-	G10 L9 R1	Restrictions on initializers in type extensions are independent of documentation indentation.
+58	unrelated	-	G48 L14 R1	Generating target group names across services does not specify regional parameter resolution.

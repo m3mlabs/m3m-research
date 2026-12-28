@@ -1,0 +1,152 @@
+{
+  "audit": {
+    "any_projects": 17,
+    "cells": {
+      "calendar": 11,
+      "different": 3,
+      "none": 69,
+      "same": 10,
+      "single": 7
+    },
+    "covered": 49,
+    "decisions": 46,
+    "found": 31,
+    "jobs": 100,
+    "jobs_with_decision": 24,
+    "pairs": 164,
+    "possible": 31,
+    "projects": 32,
+    "unmatched": {
+      "eligible": 3,
+      "outside": 4
+    }
+  },
+  "combined_labels": {
+    "preserve": 362,
+    "revise": 69
+  },
+  "combined_pairs": 431,
+  "combined_support": {
+    "code": 345,
+    "discussion": 15,
+    "request": 71
+  },
+  "frame": {
+    "any_projects": 37,
+    "cells": {
+      "calendar": 16,
+      "different": 7,
+      "none": 81,
+      "not_sampled": 825,
+      "same": 10,
+      "single": 13
+    },
+    "covered": 496,
+    "decisions": 411,
+    "found": 258,
+    "jobs": 952,
+    "jobs_with_decision": 245,
+    "pairs": 1924,
+    "possible": 259,
+    "projects": 51,
+    "unmatched": {
+      "eligible": 6,
+      "outside": 7
+    }
+  },
+  "lead": {
+    "any_projects": 8,
+    "cells": {
+      "calendar": 5,
+      "different": 4,
+      "none": 12,
+      "single": 6
+    },
+    "covered": 18,
+    "decisions": 21,
+    "found": 15,
+    "jobs": 27,
+    "jobs_with_decision": 9,
+    "pairs": 83,
+    "possible": 15,
+    "projects": 12,
+    "unmatched": {
+      "eligible": 3,
+      "outside": 3
+    }
+  },
+  "pooled": {
+    "any_projects": 21,
+    "cells": {
+      "calendar": 16,
+      "different": 7,
+      "none": 81,
+      "same": 10,
+      "single": 13
+    },
+    "covered": 67,
+    "decisions": 67,
+    "found": 46,
+    "jobs": 127,
+    "jobs_with_decision": 33,
+    "pairs": 247,
+    "possible": 46,
+    "projects": 34,
+    "unmatched": {
+      "eligible": 6,
+      "outside": 7
+    }
+  },
+  "reporting_sensitivity": {
+    "0": {
+      "audit": 0,
+      "fraction": 0.0,
+      "interval": [
+        0.0,
+        0.032563025210084036
+      ],
+      "lead": 0
+    },
+    "1": {
+      "audit": 1,
+      "fraction": 0.009716386554621849,
+      "interval": [
+        0.0010504201680672268,
+        0.05042016806722689
+      ],
+      "lead": 0
+    },
+    "10": {
+      "audit": 10,
+      "fraction": 0.09716386554621849,
+      "interval": [
+        0.05042016806722689,
+        0.16701680672268907
+      ],
+      "lead": 0
+    },
+    "2": {
+      "audit": 2,
+      "fraction": 0.019432773109243698,
+      "interval": [
+        0.0031512605042016808,
+        0.06512605042016807
+      ],
+      "lead": 0
+    },
+    "5": {
+      "audit": 5,
+      "fraction": 0.048581932773109245,
+      "interval": [
+        0.017857142857142856,
+        0.10609243697478991
+      ],
+      "lead": 0
+    }
+  },
+  "support": {
+    "code": 334,
+    "discussion": 12,
+    "request": 65
+  }
+}

@@ -1,0 +1,14 @@
+221	other	-	na		Extending a text range at the end to include diagnostics gives no rule about the starting offset of an empty result.
+222	states	yes	na	S1.6 S1.10	The missing creation key explicitly excludes the index from further age-based action.
+223	states	yes	na	S1.3 S1.4	The note identifies the exact registered type as essential to selecting a NewType decoder over generic handling.
+224	states	yes	na	T16 T17	The note restricts read-only metadata to the selected OpenAPI schema and requires its omission in draft output.
+225	states	yes	na	T7 S1.5	The example explicitly propagates malformed syntax as an error expression in place of an assumption that would crash conversion.
+226	states	yes	na	S1.3 S1.9	The note describes skipping the rejected example to allow valid combinations to proceed, distinguishing rejection from raising.
+227	states	yes	na	T7 S3.4	Mapping within any Functor through the generic map operation explicitly extends the result beyond arrays.
+228	states	yes	na	T37 S4.6	Empty names are explicitly forbidden for ports even though other logic can receive generated names.
+229	other	-	na		The distinction between repeated and positional tuple items gives no schema representation for floats.
+230	states	yes	na	S5.5 S3.5	The note explicitly writes the concrete type name when serializing and ties it to polymorphic dispatch.
+231	states	yes	na	T22 S8.5	The note specifies directly copying raw literal values into the enumeration with no exception for a null member.
+232	other	-	neutral		The table key mismatch checks give no account of what passing a null tag list does to epoch creation.
+233	other	-	na		Indexed degree coordinates and missing coefficients do not specify the epoch or units used for converting times.
+234	states	yes	na	S2.6 I3	The two defaults that make a field optional are named and the failure from requiring them is explicit.

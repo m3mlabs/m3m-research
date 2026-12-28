@@ -1,0 +1,788 @@
+{
+  "426d471c7d0a": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "83 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestConverterAnnotations::test_converter_infers_types",
+          "FAILED tests/test_annotations.py::TestConverterAnnotations::test_converter_unannotated",
+          "FAILED tests/test_annotations.py::TestConverterAnnotations::test_pipe_with_converter_ends",
+          "FAILED tests/test_annotations.py::TestConverterAnnotations::test_nested_pipe"
+        ],
+        "summary": "4 failed, 79 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "5e9b9ec921ba": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "86 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe[False-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_first_in_pipe",
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_are_per_instance",
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_survive_pickle"
+        ],
+        "summary": "7 failed, 79 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "60894e81931a": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "89 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[True-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations_isolated",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter"
+        ],
+        "summary": "6 failed, 83 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "6a74b7273851": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "86 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": false
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation[False-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation_is_per_instance",
+          "FAILED tests/test_converters.py::TestConverter::test_none_return_annotation",
+          "FAILED tests/test_converters.py::TestPipe::test_return_annotation_from_last_converter",
+          "FAILED tests/test_converters.py::TestPipe::test_none_return_annotation_from_last_converter"
+        ],
+        "summary": "8 failed, 78 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "78773969bcd5": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "85 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[True-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations_not_shared",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter"
+        ],
+        "summary": "6 failed, 79 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "8b2c4e5ea82f": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "85 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_infers_types[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_infers_types[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_infers_types[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_infers_types[False-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_no_annotations",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle_keeps_return_type",
+          "FAILED tests/test_converters.py::TestPipe::test_infers_types"
+        ],
+        "summary": "7 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "961d02960766": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "86 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[True-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type_not_shared",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type_pickle",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converters",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_init_annotations"
+        ],
+        "summary": "8 failed, 78 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "b06a64c346e8": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "86 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle[False-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_type[False-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_type[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_type[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_type[True-True]"
+        ],
+        "summary": "12 failed, 74 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "c0a48a3d47b1": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_setattr.py::TestSetAttr::test_pipe_converter_on_setattr"
+        ],
+        "summary": "1 failed, 117 passed, 1 xfailed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_infers_types",
+          "FAILED tests/test_converters.py::TestPipe::test_infers_return_type",
+          "FAILED tests/test_setattr.py::TestSetAttr::test_pipe_converter_on_setattr"
+        ],
+        "summary": "3 failed, 115 passed, 1 xfailed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "daff747f98bc": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_infers_wrapped_return_type",
+          "FAILED tests/test_converters.py::TestPipe::test_annotations_with_wrapped_converters"
+        ],
+        "summary": "2 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "ee7ef65cd173": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "81 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotated_signature",
+          "FAILED tests/test_converters.py::TestPipe::test_annotated_wrapped_converters"
+        ],
+        "summary": "2 failed, 79 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "fe5001af17e7": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "83 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation_inferred[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation_inferred[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation_inferred[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation_inferred[False-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_return_annotation_pipe"
+        ],
+        "summary": "5 failed, 78 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  }
+}

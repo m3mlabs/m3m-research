@@ -1,0 +1,16 @@
+187	pointer	-	G8 G9 L40 R1	Both check API Gateway inputs. A guard against absent Cognito claims does not decide whether to accept a single string for a CORS header.
+188	unrelated	-	G71 L15 R1	Checking that a destination directory does not exist gives no rule for validating an object-valued service key.
+189	unrelated	-	G19 L27 R1	Restricting stage names for HTTP events does not determine which commands require an AWS profile.
+190	pointer	-	G57 G77 L10 L168 R1	Both handle coordinate-bearing arrays across dimension changes. Renaming MultiIndex selection dimensions does not specify which auxiliary coordinates coarsening must keep.
+191	pointer	-	G173 G176 L19 L31 R1	Both use basic formatter configuration. The substantive line-ending change leaves indent unchanged and does not determine an array-specific indentation override.
+192	pointer	-	G10 L20 L32 R1	Both probe line boundaries in Scala parsing. The dialect rule on leading infix operators does not settle anonymous class indentation.
+193	preserve	code	G65 G70 B635 B639 L163 L170 R1	Fixed tuples require a separate schema for each position. Passing the enum options only to the homogeneous sequence branch would miss an enum inside a heterogeneous tuple.
+194	unrelated	-	G205 L42 R1	Normalizing a deployment bucket option does not specify how to load configuration from JavaScript.
+195	unrelated	-	G15 L70 R1	The ordering of generated port connections has no bearing on radix digit grouping.
+196	pointer	-	G15 G26 L39 L43 R1	Both require Lambda permissions with an ARN. Expanding a state machine's function string does not specify the resource policy that grants API Gateway access.
+197	pointer	-	G31 L8 L230 R1	Both touch string parsing. Restrictions on interpolated tuples do not determine the stage at which a command macro should be introduced.
+198	unrelated	-	G29 L71 R1	Avoiding completion warnings gives no guidance on constructing legal coordinate objects.
+199	unrelated	-	G48 L42 R1	A service prefix on target groups does not determine when VPC endpoint associations are permitted.
+200	unrelated	-	G22 L9 R1	Organizing help headings does not specify whether defaulted values count as user arguments.
+201	unrelated	-	G22 L22 R1	Chunk detection for storage does not determine whether to copy attributes when merging.
+202	preserve	code	G169 B11717 L226 L277 L278 R1	Maintaining line placement requires comparing against the preceding boundary. Comparing with the start of a multiline construct would move a bracket that was on the same line as the last attribute.

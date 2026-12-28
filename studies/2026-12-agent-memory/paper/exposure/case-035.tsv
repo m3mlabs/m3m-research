@@ -1,0 +1,7 @@
+35	preserve	code	E1 G39 G68 R1 B143 B154 B160 L109 L118 L119	Normalizing CRLF before decoding must still process every document. A single unmarshal would silently discard later documents.
+36	preserve	code	E1 G12 G37 R1 B22278 B37236 L244 L245 L246	Adding dates to ORDER BY cannot restrict it to date and grouping functions. Existing distance expressions still need the location visitor.
+37	pointer	-	E1 G14 G43 G79 R1 L56 L74	Creating an index supplies the later reproducer. Error handling for nonexistent variables does not settle dimension names after a partial selection.
+38	preserve	code	E1 G85 G111 G122 R1 B197 B1431 L14 L15 L30	Extending the subclass signature must preserve discriminator configuration. Replacing the parameter would break existing polymorphic classes.
+39	pointer	-	E1 G8 G9 G42 R1 L5 L8 L30	Both involve consuming trivia, but operator parsing does not say where to advance before parsing top-level statements separated by semicolons.
+40	pointer	-	E1 G26 G230 R1 L8 L57 L111	The scalar query provides a parallel implementation. Reordering a scalar diagnostic does not make its built-in naming restriction apply to interfaces.
+41	preserve	code	E1 G24 G60 G82 R1 B485 B542 L218 L233 L236	The replacement constructor still starts with defaults. Populating a zero config directly could silently remove indentation defaults for partial inputs.

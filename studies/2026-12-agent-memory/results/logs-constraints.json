@@ -1,0 +1,881 @@
+{
+  "counts": {
+    "attrs": {
+      "behavior": 1,
+      "none": 1,
+      "stated": 9,
+      "thread": 1
+    },
+    "pytest": {
+      "behavior": 8,
+      "git": 3,
+      "none": 2,
+      "stated": 9,
+      "thread": 2
+    }
+  },
+  "rows": [
+    {
+      "case": 1,
+      "cutoff": "2024-07-08T13:26:59Z",
+      "level": "thread",
+      "locations": [
+        {
+          "selection": "doc/en/reference/reference.rst:1931-1933",
+          "sha256": "68236838c0c292aaba40fb62d81255f21c4b6f56efc00a8fc710520d3b52ba25",
+          "url": "https://github.com/pytest-dev/pytest/blob/6933bef0b0f193a32a3716a72a26e7184542376b/doc/en/reference/reference.rst#L1931-L1933"
+        }
+      ],
+      "pr": 12578,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12578#issuecomment-2210752454",
+        "https://github.com/pytest-dev/pytest/pull/12578#issuecomment-2210768720",
+        "https://github.com/pytest-dev/pytest/pull/12578#issuecomment-2210778814"
+      ]
+    },
+    {
+      "case": 2,
+      "cutoff": "2024-03-11T16:36:17Z",
+      "level": "none",
+      "locations": [
+        {
+          "selection": "src/_pytest/stash.py:17-23",
+          "sha256": "34ea328804fb6204f728da6a06ccab0491156591d27cf735159a7eda74416aea",
+          "url": "https://github.com/pytest-dev/pytest/blob/14437788f07584fcf0578bdb952c720e0b9dd2ab/src/_pytest/stash.py#L17-L23"
+        }
+      ],
+      "pr": 12108,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/12107",
+        "https://github.com/pytest-dev/pytest/issues/12107#issuecomment-1988762180",
+        "https://github.com/pytest-dev/pytest/pull/12108"
+      ]
+    },
+    {
+      "case": 3,
+      "cutoff": "2024-02-17T19:10:21Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/compat.py:289-295",
+          "sha256": "dada68f9698a785ad5cfa145560512d9815a3c9821102c365b1b2e4cf5e1e074",
+          "url": "https://github.com/pytest-dev/pytest/blob/5f241f388be3aaf4faa5e5e0029548863413014f/src/_pytest/compat.py#L289-L295"
+        }
+      ],
+      "pr": 11998,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/11998"
+      ]
+    },
+    {
+      "case": 4,
+      "cutoff": "2024-02-05T08:37:37Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "pyproject.toml:191-193",
+          "sha256": "61fa16d9205e9b7b16fc7c4e86db9d2ff618e786a4f10ed2ef92f347d767c374",
+          "url": "https://github.com/pytest-dev/pytest/blob/0d1f4c63fad83b02d0619976e008eec1ee8eff9c/pyproject.toml#L191-L193"
+        }
+      ],
+      "pr": 11914,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/11914#discussion_r1476718570",
+        "https://github.com/pytest-dev/pytest/pull/11914#discussion_r1477278270"
+      ]
+    },
+    {
+      "case": 5,
+      "cutoff": "2024-10-25T18:15:46Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/python.py:136-158",
+          "sha256": "b273ba0577932deed416296c41372e264f51b04232b54ea35d74b46337b38dd6",
+          "url": "https://github.com/pytest-dev/pytest/blob/5d3a3ac029162e5ded18470084d6a8285c335f0c/src/_pytest/python.py#L136-L158"
+        },
+        {
+          "selection": "changelog/11372.improvement.rst:1",
+          "sha256": "35343191df14da57ede91b08f32aa1f8131f94c7bcc98dba170a256ffd8a3e9e",
+          "url": "https://github.com/pytest-dev/pytest/blob/5d3a3ac029162e5ded18470084d6a8285c335f0c/changelog/11372.improvement.rst#L1"
+        }
+      ],
+      "pr": 12346,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/11372",
+        "https://github.com/pytest-dev/pytest/pull/12346#discussion_r1816526482",
+        "https://github.com/pytest-dev/pytest/pull/12346#issuecomment-2437730996"
+      ]
+    },
+    {
+      "case": 6,
+      "cutoff": "2024-12-07T11:51:26Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/_pytest/fixtures.py:1236-1244",
+          "sha256": "57b6da642e7902baf31575d7b04d6f77654e3f53a23c4b58a38d89e1251ff4e2",
+          "url": "https://github.com/pytest-dev/pytest/blob/ecde993e17efb3f34157642a111ba20f476aa80a/src/_pytest/fixtures.py#L1236-L1244"
+        },
+        {
+          "selection": "testing/python/fixtures.py:1609-1610",
+          "sha256": "0f3f40b7eaaa6886eb64c9335a9634a85a6d9049d4dd47b774471a622a791fae",
+          "url": "https://github.com/pytest-dev/pytest/blob/ecde993e17efb3f34157642a111ba20f476aa80a/testing/python/fixtures.py#L1609-L1610"
+        }
+      ],
+      "pr": 12473,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12473#discussion_r1858705634",
+        "https://github.com/pytest-dev/pytest/pull/12473#discussion_r1872265444",
+        "https://github.com/pytest-dev/pytest/pull/12473#discussion_r1873553212",
+        "https://github.com/pytest-dev/pytest/pull/12473#discussion_r1873887739",
+        "https://github.com/pytest-dev/pytest/pull/12473#discussion_r1874385087"
+      ]
+    },
+    {
+      "case": 7,
+      "cutoff": "2024-01-15T07:47:00Z",
+      "level": "none",
+      "locations": [
+        {
+          "selection": "src/_pytest/nodes.py:259",
+          "sha256": "10dce17bbb0d5cd9d6f888ac4ce1d42bfeba755ed1b2e1a483ad83da6b3fc512",
+          "url": "https://github.com/pytest-dev/pytest/blob/6e74601466d47a401d209a58855d584c74fae856/src/_pytest/nodes.py#L259"
+        }
+      ],
+      "pr": 11815,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/11815"
+      ]
+    },
+    {
+      "case": 8,
+      "cutoff": "2024-02-17T16:59:10Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/_pytest/_code/source.py:195-203",
+          "sha256": "bd9a57748a94e1706c095b4a83ed48d59772eff10ae6ab73a052b6e87871f8d7",
+          "url": "https://github.com/pytest-dev/pytest/blob/aebeb33137c556d3ddcc9316a014f76933ee02c2/src/_pytest/_code/source.py#L195-L203"
+        },
+        {
+          "selection": "changelog/11953.bugfix.rst:1",
+          "sha256": "a62c93f2991aa454a8347cb436886c29f7629062f0aa5117b88ebe12616218c5",
+          "url": "https://github.com/pytest-dev/pytest/blob/aebeb33137c556d3ddcc9316a014f76933ee02c2/changelog/11953.bugfix.rst#L1"
+        }
+      ],
+      "pr": 11996,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/11953",
+        "https://github.com/pytest-dev/pytest/issues/11953#issuecomment-1936387265",
+        "https://github.com/pytest-dev/pytest/pull/11996",
+        "https://github.com/pytest-dev/pytest/issues/11953#issuecomment-1949931821"
+      ]
+    },
+    {
+      "case": 9,
+      "cutoff": "2024-08-22T15:55:35Z",
+      "level": "thread",
+      "locations": [
+        {
+          "selection": "src/_pytest/hookspec.py:277-280",
+          "sha256": "46914e6d63178409b86d8912c0fe3a1836bd2f0c6be5a0278837b6b5b6fb64bb",
+          "url": "https://github.com/pytest-dev/pytest/blob/51845fc70dba0fba27387e21e2db39d583892dec/src/_pytest/hookspec.py#L277-L280"
+        },
+        {
+          "selection": "src/_pytest/hookspec.py:464-466",
+          "sha256": "a98a6e700b4289940b9366f1a5b9eed9a29e85940e38d97f36281472f2ddb1e0",
+          "url": "https://github.com/pytest-dev/pytest/blob/51845fc70dba0fba27387e21e2db39d583892dec/src/_pytest/hookspec.py#L464-L466"
+        }
+      ],
+      "pr": 12729,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/12663#issuecomment-2301931579",
+        "https://github.com/pytest-dev/pytest/issues/12663#issuecomment-2302207538",
+        "https://github.com/pytest-dev/pytest/issues/12663#issuecomment-2303006301",
+        "https://github.com/pytest-dev/pytest/issues/12663#issuecomment-2304056253"
+      ]
+    },
+    {
+      "case": 10,
+      "cutoff": "2024-03-02T19:09:20Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/main.py:849-870",
+          "sha256": "8ce902da5ae0107605d22e44af2c6872129e9fab4d4c12f550330f1291aa86b7",
+          "url": "https://github.com/pytest-dev/pytest/blob/6ed005161d329cc079e6439a17e7ac935c7c02e0/src/_pytest/main.py#L849-L870"
+        },
+        {
+          "selection": "testing/test_collection.py:1792-1797",
+          "sha256": "b0c9b7e694a489670320d319468583f2591cb87e7c9f6f96ad273b9413efefe5",
+          "url": "https://github.com/pytest-dev/pytest/blob/6ed005161d329cc079e6439a17e7ac935c7c02e0/testing/test_collection.py#L1792-L1797"
+        }
+      ],
+      "pr": 12043,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/11904#issuecomment-1944086944",
+        "https://github.com/pytest-dev/pytest/pull/12043",
+        "https://github.com/pytest-dev/pytest/pull/12043#discussion_r1510002163"
+      ]
+    },
+    {
+      "case": 11,
+      "cutoff": "2024-06-07T09:11:56Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/_pytest/fixtures.py:950-964",
+          "sha256": "558a72dc02f4f82ead66fc27fb6cd7d4275a1e35c1f70ef494550d92124fdc95",
+          "url": "https://github.com/pytest-dev/pytest/blob/db6710709007eba084833a371bc4401b0bd4441b/src/_pytest/fixtures.py#L950-L964"
+        },
+        {
+          "selection": "src/_pytest/fixtures.py:987-989",
+          "sha256": "0abd8ddc8ecada3deaed23c7170834faf6ff50de44b6d529420881b190cbaafe",
+          "url": "https://github.com/pytest-dev/pytest/blob/db6710709007eba084833a371bc4401b0bd4441b/src/_pytest/fixtures.py#L987-L989"
+        },
+        {
+          "selection": "src/_pytest/fixtures.py:1632-1640",
+          "sha256": "6b01966ceb3119736ccd3c5533c8898537ae60b72680089338ca29c098351969",
+          "url": "https://github.com/pytest-dev/pytest/blob/db6710709007eba084833a371bc4401b0bd4441b/src/_pytest/fixtures.py#L1632-L1640"
+        }
+      ],
+      "pr": 12434,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12434#issuecomment-2154367889",
+        "https://github.com/pytest-dev/pytest/pull/12434#issuecomment-2154425405"
+      ]
+    },
+    {
+      "case": 12,
+      "cutoff": "2024-04-18T10:45:48Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/config/__init__.py:193-196",
+          "sha256": "b209564744d5164237b534d6216bd7114f4ec00a028b557baf17825c90b2b8b7",
+          "url": "https://github.com/pytest-dev/pytest/blob/48b6d188349b426a34e013820df6542087f0d08b/src/_pytest/config/__init__.py#L193-L196"
+        },
+        {
+          "selection": "testing/test_runner.py:1099-1113",
+          "sha256": "2d667ad5d8effb8db8740032a53aa0cc9199c4cb6b4a8fd828650def8ed55311",
+          "url": "https://github.com/pytest-dev/pytest/blob/48b6d188349b426a34e013820df6542087f0d08b/testing/test_runner.py#L1099-L1113"
+        }
+      ],
+      "pr": 12190,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12190#discussion_r1554577493",
+        "https://github.com/pytest-dev/pytest/pull/12190#discussion_r1555008414",
+        "https://github.com/pytest-dev/pytest/pull/12190#discussion_r1555008557",
+        "https://github.com/pytest-dev/pytest/pull/12190#pullrequestreview-1985128765",
+        "https://github.com/pytest-dev/pytest/pull/12190#discussion_r1557634958"
+      ]
+    },
+    {
+      "case": 13,
+      "cutoff": "2024-03-03T13:09:36Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/fixtures.py:1039-1043",
+          "sha256": "f9e66ce03d858f83d758cd0bb2852acc9a4a76ae8caf42ec267875a25c19817d",
+          "url": "https://github.com/pytest-dev/pytest/blob/f4e10251a4a003495b5228cea421d4de5fa0ce89/src/_pytest/fixtures.py#L1039-L1043"
+        },
+        {
+          "selection": "src/_pytest/runner.py:550-557",
+          "sha256": "065c334d320e1ee8768f4f191cda52ef67a6d38f459ba589ba8fcd7b638ef466",
+          "url": "https://github.com/pytest-dev/pytest/blob/f4e10251a4a003495b5228cea421d4de5fa0ce89/src/_pytest/runner.py#L550-L557"
+        },
+        {
+          "selection": "changelog/12047.improvement.rst:1",
+          "sha256": "2bdeb7e4796ce297bf341fb58a926ff9e819e5ec10fc0159c236ddac96c766d1",
+          "url": "https://github.com/pytest-dev/pytest/blob/f4e10251a4a003495b5228cea421d4de5fa0ce89/changelog/12047.improvement.rst#L1"
+        }
+      ],
+      "pr": 12048,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/12047",
+        "https://github.com/pytest-dev/pytest/pull/12048"
+      ]
+    },
+    {
+      "case": 14,
+      "cutoff": "2024-02-24T19:27:54Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/_pytest/config/__init__.py:1660-1661",
+          "sha256": "6490733283ecc34cbd1c6b06d8b55d1042f78d60d75b187c889f274ddadf70cb",
+          "url": "https://github.com/pytest-dev/pytest/blob/84bd31de649eea0f7ea1cb5d9269fa184dc59a97/src/_pytest/config/__init__.py#L1660-L1661"
+        },
+        {
+          "selection": "src/_pytest/terminal.py:418-428",
+          "sha256": "3171da2df314d8b036e67bdbb12cee70457307d864c2c68c2e1436b6240b84f9",
+          "url": "https://github.com/pytest-dev/pytest/blob/84bd31de649eea0f7ea1cb5d9269fa184dc59a97/src/_pytest/terminal.py#L418-L428"
+        },
+        {
+          "selection": "doc/en/reference/reference.rst:1868-1875",
+          "sha256": "c1626d40402b414dc21fce5fbff3b7ba64ed052e57fd4d5d663b2292d1a09af8",
+          "url": "https://github.com/pytest-dev/pytest/blob/84bd31de649eea0f7ea1cb5d9269fa184dc59a97/doc/en/reference/reference.rst#L1868-L1875"
+        }
+      ],
+      "pr": 11653,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/11653#discussion_r1412911445",
+        "https://github.com/pytest-dev/pytest/pull/11653#issuecomment-1855962344",
+        "https://github.com/pytest-dev/pytest/pull/11653#issuecomment-1866853616",
+        "https://github.com/pytest-dev/pytest/pull/11653#issuecomment-1961960711",
+        "https://github.com/pytest-dev/pytest/pull/11653#issuecomment-1962095527"
+      ]
+    },
+    {
+      "case": 15,
+      "cutoff": "2024-05-07T17:37:00Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/terminal.py:1099-1102",
+          "sha256": "af3bf7cc9dbe7878852eb9349f53a5282b7317628c5be1b5242450098f8182f4",
+          "url": "https://github.com/pytest-dev/pytest/blob/8efbefb2d7968e44ea3e220ab102872c0f96ccff/src/_pytest/terminal.py#L1099-L1102"
+        },
+        {
+          "selection": "changelog/12231.feature.rst:1-11",
+          "sha256": "cab8f7092c9d1ee5a15989e1b41deddf3a17eac4c963a7ed9afecd3eb1daaaae",
+          "url": "https://github.com/pytest-dev/pytest/blob/8efbefb2d7968e44ea3e220ab102872c0f96ccff/changelog/12231.feature.rst#L1-L11"
+        }
+      ],
+      "pr": 12280,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/12231",
+        "https://github.com/pytest-dev/pytest/issues/12231#issuecomment-2081389233",
+        "https://github.com/pytest-dev/pytest/issues/12231#issuecomment-2083209471"
+      ]
+    },
+    {
+      "case": 16,
+      "cutoff": "2024-05-13T17:22:10Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/unittest.py:64-65",
+          "sha256": "80bd79d3435c40da10ec435f93a4846ff2dcb013795455ea5b3f5b56d9e5aeca",
+          "url": "https://github.com/pytest-dev/pytest/blob/d4223b9ae22cfab318a30683ec4ed242d5806469/src/_pytest/unittest.py#L64-L65"
+        },
+        {
+          "selection": "src/_pytest/python.py:371-374",
+          "sha256": "d7cd2ef186a64e4eb31431b3c4549726df0bbc1cfa64bff2b2bce075265c0852",
+          "url": "https://github.com/pytest-dev/pytest/blob/d4223b9ae22cfab318a30683ec4ed242d5806469/src/_pytest/python.py#L371-L374"
+        },
+        {
+          "selection": "testing/test_unittest.py:1646-1652",
+          "sha256": "45a533aeb768e93579e0021b6cca9c4930306d4e87a5913271b448f5e6d6c27a",
+          "url": "https://github.com/pytest-dev/pytest/blob/d4223b9ae22cfab318a30683ec4ed242d5806469/testing/test_unittest.py#L1646-L1652"
+        },
+        {
+          "selection": "testing/python/collect.py:266-271",
+          "sha256": "9d472f92153964b25170b4be3536a7e64174097e30325a81165a21a72485f07d",
+          "url": "https://github.com/pytest-dev/pytest/blob/d4223b9ae22cfab318a30683ec4ed242d5806469/testing/python/collect.py#L266-L271"
+        }
+      ],
+      "pr": 12318,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/12275",
+        "https://github.com/pytest-dev/pytest/issues/12275#issuecomment-2085070111",
+        "https://github.com/pytest-dev/pytest/issues/12275#issuecomment-2096751244"
+      ]
+    },
+    {
+      "case": 17,
+      "cutoff": "2024-01-16T16:34:34Z",
+      "level": "git",
+      "locations": [
+        {
+          "selection": "src/_pytest/hookspec.py:52-57",
+          "sha256": "ee42bfd5486a623d3635934fa18550ed184c0986283a16a976ce0f224541d49b",
+          "url": "https://github.com/pytest-dev/pytest/blob/a6708b92542eb886d3ba7b809213b2068a7988a6/src/_pytest/hookspec.py#L52-L57"
+        },
+        {
+          "selection": "doc/en/conf.py:38-39",
+          "sha256": "64019df39dd97f920ae1618b484736bcd0da7e5202958848f3c1fd0902e9f6ad",
+          "url": "https://github.com/pytest-dev/pytest/blob/a6708b92542eb886d3ba7b809213b2068a7988a6/doc/en/conf.py#L38-L39"
+        }
+      ],
+      "pr": 11822,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/9496#discussion_r780858040",
+        "https://github.com/pytest-dev/pytest/pull/9496#discussion_r780964077",
+        "https://github.com/pytest-dev/pytest/pull/11822"
+      ]
+    },
+    {
+      "case": 18,
+      "cutoff": "2024-05-18T16:07:07Z",
+      "level": "git",
+      "locations": [
+        {
+          "selection": "src/_pytest/assertion/rewrite.py:838",
+          "sha256": "f55afc39ee9de6abeafab399434c1c50f9cdf8cd999290d8a9a3a55a33f938fc",
+          "url": "https://github.com/pytest-dev/pytest/blob/ee9ea703f98df811738e7ea58bffe6c1bc660371/src/_pytest/assertion/rewrite.py#L838"
+        },
+        {
+          "selection": "src/_pytest/assertion/rewrite.py:929-935",
+          "sha256": "4f27a4097ad3d772f2f06ba07884160a15c969f78e0f6642ecee5a6816a65bde",
+          "url": "https://github.com/pytest-dev/pytest/blob/ee9ea703f98df811738e7ea58bffe6c1bc660371/src/_pytest/assertion/rewrite.py#L929-L935"
+        }
+      ],
+      "pr": 12337,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12337"
+      ]
+    },
+    {
+      "case": 19,
+      "cutoff": "2024-05-09T18:04:58Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/_pytest/assertion/rewrite.py:1173-1179",
+          "sha256": "70db5326a0669e8c3bcaf83b09761c3a3e60d73ddc35c88a57da9813e82f44ff",
+          "url": "https://github.com/pytest-dev/pytest/blob/5af46f3d4e8264c50ffd635dbb395199670e70b7/src/_pytest/assertion/rewrite.py#L1173-L1179"
+        },
+        {
+          "selection": "testing/test_assertrewrite.py:1976",
+          "sha256": "773685ac4659beb7a8ac80367837878d4c41769f5f2377de3bc270b13ff6782e",
+          "url": "https://github.com/pytest-dev/pytest/blob/5af46f3d4e8264c50ffd635dbb395199670e70b7/testing/test_assertrewrite.py#L1976"
+        }
+      ],
+      "pr": 12301,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/12300",
+        "https://github.com/pytest-dev/pytest/pull/12301",
+        "https://github.com/pytest-dev/pytest/pull/12301#pullrequestreview-2048109227"
+      ]
+    },
+    {
+      "case": 20,
+      "cutoff": "2024-01-03T07:38:29Z",
+      "level": "git",
+      "locations": [
+        {
+          "selection": "src/_pytest/_io/terminalwriter.py:203",
+          "sha256": "309f64caaaa3ff027cee92b1bf51c4734f422de8b721c9182840124f47e58c33",
+          "url": "https://github.com/pytest-dev/pytest/blob/2c5c97b6d150b21860ac18a40856f960b5fbcbf8/src/_pytest/_io/terminalwriter.py#L203"
+        },
+        {
+          "selection": "testing/io/test_terminalwriter.py:311-314",
+          "sha256": "102d5b4b7aff2eda90a280090c716472b11e7d4336e146fbe896d635f608eaa4",
+          "url": "https://github.com/pytest-dev/pytest/blob/2c5c97b6d150b21860ac18a40856f960b5fbcbf8/testing/io/test_terminalwriter.py#L311-L314"
+        }
+      ],
+      "pr": 11760,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/11758",
+        "https://github.com/pytest-dev/pytest/pull/11760"
+      ]
+    },
+    {
+      "case": 21,
+      "cutoff": "2024-05-15T16:49:35Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "doc/en/reference/plugin_list.rst:2",
+          "sha256": "a76b7769c81d0644115ac67d2ccb887a2bf8ef2cf9847cbe4b31a74fe10b0750",
+          "url": "https://github.com/pytest-dev/pytest/blob/8d0081182266a38cf7e4abd1d3cebb74a622469a/doc/en/reference/plugin_list.rst#L2"
+        },
+        {
+          "selection": "scripts/update-plugin-list.py:24-31",
+          "sha256": "2f2718db4817c564dd37630cb78d318cff1c4dea17f58f0549122f3a53fa381d",
+          "url": "https://github.com/pytest-dev/pytest/blob/8d0081182266a38cf7e4abd1d3cebb74a622469a/scripts/update-plugin-list.py#L24-L31"
+        }
+      ],
+      "pr": 12122,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12122#discussion_r1526628748",
+        "https://github.com/pytest-dev/pytest/pull/12122#discussion_r1527175886"
+      ]
+    },
+    {
+      "case": 22,
+      "cutoff": "2024-10-09T19:13:56Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/_pytest/mark/structures.py:91-95",
+          "sha256": "3fcf8ba8ec06484003682315ebd20263294beef271c3472d23039d68758153ed",
+          "url": "https://github.com/pytest-dev/pytest/blob/23256dd9677db448a36c9e863cd1591d68c8ce94/src/_pytest/mark/structures.py#L91-L95"
+        },
+        {
+          "selection": "testing/python/integration.py:410-425",
+          "sha256": "b20334ab27f53fa81be8c9e7e2d1c922e554cfdfe0f6d90f6a513b6eaad56563",
+          "url": "https://github.com/pytest-dev/pytest/blob/23256dd9677db448a36c9e863cd1591d68c8ce94/testing/python/integration.py#L410-L425"
+        }
+      ],
+      "pr": 12828,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12828#discussion_r1787418656",
+        "https://github.com/pytest-dev/pytest/pull/12828#discussion_r1788144138",
+        "https://github.com/pytest-dev/pytest/pull/12828#discussion_r1788284475"
+      ]
+    },
+    {
+      "case": 23,
+      "cutoff": "2024-06-21T20:24:34Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/_pytest/mark/__init__.py:187-189",
+          "sha256": "f5c878fbaee2b678304e8f58e268e80655ad5077f2d6be4d03ad19afc1576856",
+          "url": "https://github.com/pytest-dev/pytest/blob/9f134fc6adf725cc6f126009b04604e2e5748549/src/_pytest/mark/__init__.py#L187-L189"
+        },
+        {
+          "selection": "testing/test_mark.py:423-440",
+          "sha256": "3af0a195b901a4c067f0a4ba1c0d947adc7953017842e5083f8d648cd4f39db9",
+          "url": "https://github.com/pytest-dev/pytest/blob/9f134fc6adf725cc6f126009b04604e2e5748549/testing/test_mark.py#L423-L440"
+        }
+      ],
+      "pr": 12500,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/pull/12500#discussion_r1648896738",
+        "https://github.com/pytest-dev/pytest/pull/12500#discussion_r1649072413"
+      ]
+    },
+    {
+      "case": 24,
+      "cutoff": "2024-07-05T12:19:07Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/_pytest/terminal.py:1243-1268",
+          "sha256": "9d24ced4ac3c5104c8e180c34fb76a851f8084264d44293b46358b4ef72a7ff3",
+          "url": "https://github.com/pytest-dev/pytest/blob/cf5369db0f14df40c6145b0a90a85577782a13c3/src/_pytest/terminal.py#L1243-L1268"
+        },
+        {
+          "selection": "doc/en/how-to/output.rst:557-558",
+          "sha256": "59710358569ab6325ca7b5ac2fbb790c57d96f8586ef0bad19e2e8e94cd043f5",
+          "url": "https://github.com/pytest-dev/pytest/blob/cf5369db0f14df40c6145b0a90a85577782a13c3/doc/en/how-to/output.rst#L557-L558"
+        }
+      ],
+      "pr": 12567,
+      "project": "pytest",
+      "urls": [
+        "https://github.com/pytest-dev/pytest/issues/9876",
+        "https://github.com/pytest-dev/pytest/issues/9876#issuecomment-1105172444",
+        "https://github.com/pytest-dev/pytest/pull/12567#discussion_r1664355491",
+        "https://github.com/pytest-dev/pytest/pull/12567#issuecomment-2208824902"
+      ]
+    },
+    {
+      "case": 25,
+      "cutoff": "2024-08-06T14:04:11Z",
+      "level": "none",
+      "locations": [
+        {
+          "selection": "tests/test_converters.py:95-113",
+          "sha256": "be900bea3774f667bc5883c819c35ea1db7d031c6d22bbe581b938251d1be280",
+          "url": "https://github.com/python-attrs/attrs/blob/5d6d21aa5e598c600a3610a4721a63e58d89dc5e/tests/test_converters.py#L95-L113"
+        }
+      ],
+      "pr": 1331,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1331"
+      ]
+    },
+    {
+      "case": 26,
+      "cutoff": "2024-03-16T15:58:34Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/attr/_make.py:1355-1358",
+          "sha256": "aa1193a055c6d2ee5113e149bf9725aea3712651c8ffe2f1d6106ad890646481",
+          "url": "https://github.com/python-attrs/attrs/blob/d9ed5937fe0c2621c53e53e8c7a5ff4bd559de65/src/attr/_make.py#L1355-L1358"
+        },
+        {
+          "selection": "src/attr/_make.py:1601-1604",
+          "sha256": "3255d50a62c0488cf936f44175c5b146b1a8da44c31bf55b067be7242d2b592f",
+          "url": "https://github.com/python-attrs/attrs/blob/d9ed5937fe0c2621c53e53e8c7a5ff4bd559de65/src/attr/_make.py#L1601-L1604"
+        }
+      ],
+      "pr": 1263,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1263"
+      ]
+    },
+    {
+      "case": 27,
+      "cutoff": "2024-03-16T21:19:15Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "changelog.d/1265.breaking.md:1-2",
+          "sha256": "4d9f23943f74eefddeaeab567ea01794671c53c1adc2c1a58c700970838557d6",
+          "url": "https://github.com/python-attrs/attrs/blob/8460190b29de93621012599ef65605a83baf591b/changelog.d/1265.breaking.md#L1-L2"
+        },
+        {
+          "selection": "CHANGELOG.md:55",
+          "sha256": "134162d0b7014985875694cd41725bff01f651050e4a3a484d3965a1175eeb04",
+          "url": "https://github.com/python-attrs/attrs/blob/8460190b29de93621012599ef65605a83baf591b/CHANGELOG.md#L55"
+        }
+      ],
+      "pr": 1265,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1265"
+      ]
+    },
+    {
+      "case": 28,
+      "cutoff": "2024-10-04T05:15:06Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/attr/_next_gen.py:23-45",
+          "sha256": "d446cba5474a1c21d66685c339d7a12fc791dd23f8257f143ba84e740a39e5e8",
+          "url": "https://github.com/python-attrs/attrs/blob/0e8e82a7a0dc2e4e2786e7e683daa763aac72ade/src/attr/_next_gen.py#L23-L45"
+        },
+        {
+          "selection": "src/attr/_next_gen.py:413-431",
+          "sha256": "db790048241c5e0217f09dace13559862683c96810d4d26a8b7eae94ed18207f",
+          "url": "https://github.com/python-attrs/attrs/blob/0e8e82a7a0dc2e4e2786e7e683daa763aac72ade/src/attr/_next_gen.py#L413-L431"
+        },
+        {
+          "selection": "docs/api-attr.rst:17",
+          "sha256": "105b02d9c7c956ce998287f4ffb82cf813938b65c803004b230cafd437868fe4",
+          "url": "https://github.com/python-attrs/attrs/blob/0e8e82a7a0dc2e4e2786e7e683daa763aac72ade/docs/api-attr.rst#L17"
+        }
+      ],
+      "pr": 1355,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1355",
+        "https://github.com/python-attrs/attrs/pull/1355#pullrequestreview-2347150381"
+      ]
+    },
+    {
+      "case": 29,
+      "cutoff": "2024-08-02T06:03:14Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/attr/_make.py:117-122",
+          "sha256": "666722d89a111e96e42fdd99fc29dc9154aa17ce78497853d031cd6d42366001",
+          "url": "https://github.com/python-attrs/attrs/blob/42c954869d2b5ac526d25ba3d57412ce1f81f92f/src/attr/_make.py#L117-L122"
+        },
+        {
+          "selection": "docs/api.rst:17",
+          "sha256": "9008285be9bca127258c6cd8847f3e48f3de6c96e18a553e9fbe47f118cbf1d9",
+          "url": "https://github.com/python-attrs/attrs/blob/42c954869d2b5ac526d25ba3d57412ce1f81f92f/docs/api.rst#L17"
+        }
+      ],
+      "pr": 1316,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1316",
+        "https://github.com/python-attrs/attrs/pull/1316#issuecomment-2260637224",
+        "https://github.com/python-attrs/attrs/pull/1316#issuecomment-2260843847"
+      ]
+    },
+    {
+      "case": 30,
+      "cutoff": "2024-07-21T10:03:30Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "changelog.d/1310.breaking.md:1-3",
+          "sha256": "14212aa67b7446bc3d3201a8c424c70188d82772cb017c7e465d60bfc019ab6c",
+          "url": "https://github.com/python-attrs/attrs/blob/a8808a2b3ed2fd1b7c129908fd28ee7b7106a730/changelog.d/1310.breaking.md#L1-L3"
+        },
+        {
+          "selection": "src/attr/_make.py:1873-1878",
+          "sha256": "dcbffcb9a8e94a98bd3112cb5229be1d131705d384fd15c12e613d644a059adb",
+          "url": "https://github.com/python-attrs/attrs/blob/a8808a2b3ed2fd1b7c129908fd28ee7b7106a730/src/attr/_make.py#L1873-L1878"
+        }
+      ],
+      "pr": 1310,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1310",
+        "https://github.com/python-attrs/attrs/pull/1310#discussion_r1685285965",
+        "https://github.com/python-attrs/attrs/pull/1310#discussion_r1685327585"
+      ]
+    },
+    {
+      "case": 31,
+      "cutoff": "2024-12-10T10:28:00Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/attr/_make.py:83",
+          "sha256": "556cf3c89e6bb7fadbc42bb0522f5f2b071e3586753bab331f4c81ed0bbe73ad",
+          "url": "https://github.com/python-attrs/attrs/blob/d18763cac8be06707eee07ec506b0f7cbb913c6b/src/attr/_make.py#L83"
+        },
+        {
+          "selection": "src/attr/__init__.py:40",
+          "sha256": "7e392ea77345830d9f3d4d3d362767fe299fb2df66a92113ec9e5e0168e9bde2",
+          "url": "https://github.com/python-attrs/attrs/blob/d18763cac8be06707eee07ec506b0f7cbb913c6b/src/attr/__init__.py#L40"
+        },
+        {
+          "selection": "tests/test_mypy.yml:1476-1480",
+          "sha256": "b6ef315ca32eb86339c22f5f0fb7a9c24cb0ff53af9e192d411964f73ffda5ae",
+          "url": "https://github.com/python-attrs/attrs/blob/d18763cac8be06707eee07ec506b0f7cbb913c6b/tests/test_mypy.yml#L1476-L1480"
+        }
+      ],
+      "pr": 1358,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1358",
+        "https://github.com/python-attrs/attrs/pull/1358#issuecomment-2410174766",
+        "https://github.com/python-attrs/attrs/pull/1358#issuecomment-2530473977"
+      ]
+    },
+    {
+      "case": 32,
+      "cutoff": "2024-08-06T11:30:30Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "changelog.d/1330.deprecation.md:1-2",
+          "sha256": "76ce1b1bdfcd5e0e753b0ec5adc23349972b1897010feac2a0856e7dab9a16ec",
+          "url": "https://github.com/python-attrs/attrs/blob/f520d9a89f1fde6fdc5310ffe6c5d4c7467fb10b/changelog.d/1330.deprecation.md#L1-L2"
+        },
+        {
+          "selection": "src/attr/_make.py:1287",
+          "sha256": "a7d044bcf90001139cb23396c4a06a49dcfa201fc2c1c5c090fde48755e86a68",
+          "url": "https://github.com/python-attrs/attrs/blob/f520d9a89f1fde6fdc5310ffe6c5d4c7467fb10b/src/attr/_make.py#L1287"
+        }
+      ],
+      "pr": 1330,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1330"
+      ]
+    },
+    {
+      "case": 33,
+      "cutoff": "2024-11-25T07:58:44Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "src/attr/_make.py:2024",
+          "sha256": "148707d20350da81a2356d71a46ae16eaed2a83820cce49312360a4f15949ff6",
+          "url": "https://github.com/python-attrs/attrs/blob/13105a64f2de2e257a537ad20c06ffdd1c9d7f94/src/attr/_make.py#L2024"
+        },
+        {
+          "selection": "tests/test_converters.py:115-129",
+          "sha256": "4294096cbe51c586f9dca3be4ec167ed7f7d3188e60252c8eec3fca5f274ceae",
+          "url": "https://github.com/python-attrs/attrs/blob/13105a64f2de2e257a537ad20c06ffdd1c9d7f94/tests/test_converters.py#L115-L129"
+        }
+      ],
+      "pr": 1374,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1374"
+      ]
+    },
+    {
+      "case": 34,
+      "cutoff": "2024-03-07T09:26:47Z",
+      "level": "stated",
+      "locations": [
+        {
+          "selection": "tests/test_cmp.py:57-58",
+          "sha256": "8dac3a5c3020c7f6b5254860dbd51ab692880f58fd9e7fe3c4080609d6deba42",
+          "url": "https://github.com/python-attrs/attrs/blob/f9ff9135b472c78a7333d6272c62b92217897464/tests/test_cmp.py#L57-L58"
+        },
+        {
+          "selection": "src/attr/_compat.py:17",
+          "sha256": "959d8c169580e5472b338533e4af6b42a1c549b6fb9299688d31f0ab113a1dfd",
+          "url": "https://github.com/python-attrs/attrs/blob/f9ff9135b472c78a7333d6272c62b92217897464/src/attr/_compat.py#L17"
+        }
+      ],
+      "pr": 1255,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/issues/1228",
+        "https://github.com/python-attrs/attrs/issues/1228#issuecomment-1915074079",
+        "https://github.com/python-attrs/attrs/pull/1255"
+      ]
+    },
+    {
+      "case": 35,
+      "cutoff": "2024-12-10T06:10:11Z",
+      "level": "behavior",
+      "locations": [
+        {
+          "selection": "src/attr/_make.py:2935-2943",
+          "sha256": "bb92008b49278dfcb16d98c3ea5cb3dcfb9d8e78ecf9d96b24cc20de42766ebd",
+          "url": "https://github.com/python-attrs/attrs/blob/1e07f46897488350bb44ed88f1c70d4d7461dde0/src/attr/_make.py#L2935-L2943"
+        },
+        {
+          "selection": "tests/test_annotations.py:281-295",
+          "sha256": "3b4ac5a0d361049dd6d509b40dad1a1564245f3d979260d02e2059c7c8e3715b",
+          "url": "https://github.com/python-attrs/attrs/blob/1e07f46897488350bb44ed88f1c70d4d7461dde0/tests/test_annotations.py#L281-L295"
+        }
+      ],
+      "pr": 1380,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/pull/1380",
+        "https://github.com/python-attrs/attrs/pull/1380#issuecomment-2528487650",
+        "https://github.com/python-attrs/attrs/pull/1380#issuecomment-2528616698",
+        "https://github.com/python-attrs/attrs/pull/1380#issuecomment-2528699715"
+      ]
+    },
+    {
+      "case": 36,
+      "cutoff": "2024-08-06T11:49:43Z",
+      "level": "thread",
+      "locations": [
+        {
+          "selection": "src/attr/_make.py:2947-2956",
+          "sha256": "e95eaf4cb26a8fc5de9c6135099ab2050c1382b89f489788e82648f20a85fc63",
+          "url": "https://github.com/python-attrs/attrs/blob/6fda0a4e086b56d7058855e4c15112c8f58de74c/src/attr/_make.py#L2947-L2956"
+        },
+        {
+          "selection": "tests/test_annotations.py:266-269",
+          "sha256": "97b8002ab5286739d2c5c8b6c83ac174ac7f90c3f1baaf235be7a23ee4cc4d05",
+          "url": "https://github.com/python-attrs/attrs/blob/6fda0a4e086b56d7058855e4c15112c8f58de74c/tests/test_annotations.py#L266-L269"
+        },
+        {
+          "selection": "changelog.d/1328.change.md:1",
+          "sha256": "9bf866e8803bdc57280b768452f92cb6ca1a27007ddcfbdad403d3f43753b4ca",
+          "url": "https://github.com/python-attrs/attrs/blob/6fda0a4e086b56d7058855e4c15112c8f58de74c/changelog.d/1328.change.md#L1"
+        }
+      ],
+      "pr": 1328,
+      "project": "attrs",
+      "urls": [
+        "https://github.com/python-attrs/attrs/issues/1327",
+        "https://github.com/python-attrs/attrs/pull/1328",
+        "https://github.com/python-attrs/attrs/pull/1328#discussion_r1704311861",
+        "https://github.com/python-attrs/attrs/pull/1328#discussion_r1704930852"
+      ]
+    }
+  ]
+}

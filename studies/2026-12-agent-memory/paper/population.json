@@ -1,0 +1,545 @@
+{
+  "checked": {
+    "archival_docs_median": 65.5,
+    "archive_above128k": 213,
+    "control": {
+      "missing_selector": 54,
+      "no_exact_flip": 17,
+      "regression_or_other_failure": 62,
+      "reproduced": 167,
+      "runtime": 58,
+      "unsupported_selector": 54
+    },
+    "cut": {
+      "original": 328,
+      "rewound": 84
+    },
+    "earlier": 407,
+    "languages": {
+      "python": 412
+    },
+    "max_open": "2025-05-20T20:12:59+00:00",
+    "median_tokens": 143939.0,
+    "min_open": "2016-08-04T13:41:29+00:00",
+    "n": 412,
+    "older": 388,
+    "partition": {
+      "development": 226,
+      "reserve": 8,
+      "screen": 178
+    },
+    "passed_twice": 167,
+    "prior_mentioned": 17,
+    "project": {
+      "apiflask/apiflask": 9,
+      "hypothesisworks/hypothesis": 52,
+      "ipython/traitlets": 8,
+      "mpmath/mpmath": 18,
+      "pallets/click": 18,
+      "pallets/flask": 5,
+      "psf/black": 10,
+      "pydata/xarray": 77,
+      "python-attrs/attrs": 25,
+      "s-knibbs/dataclasses-jsonschema": 23,
+      "sympy/sympy": 150,
+      "wntrblm/nox": 17
+    },
+    "projects": 12,
+    "revisit": 331,
+    "sources": {
+      "bench": 71,
+      "rebench": 140,
+      "v2": 170,
+      "verified": 31
+    },
+    "two_hops": 11,
+    "witness": 57
+  },
+  "eligible": {
+    "archival_docs_median": 18.0,
+    "archive_above128k": 176,
+    "control": {
+      "missing_selector": 33,
+      "no_exact_flip": 10,
+      "regression_or_other_failure": 42,
+      "reproduced": 59,
+      "runtime": 26,
+      "untested": 782
+    },
+    "cut": {
+      "original": 806,
+      "rewound": 146
+    },
+    "earlier": 911,
+    "languages": {
+      "dart": 55,
+      "elixir": 12,
+      "go": 68,
+      "java": 1,
+      "js": 190,
+      "julia": 36,
+      "kotlin": 26,
+      "php": 63,
+      "python": 311,
+      "r": 14,
+      "rust": 85,
+      "scala": 51,
+      "swift": 18,
+      "ts": 22
+    },
+    "max_open": "2025-10-10T17:31:20+00:00",
+    "median_tokens": 31380.0,
+    "min_open": "2016-04-25T15:18:49+00:00",
+    "n": 952,
+    "older": 729,
+    "partition": {
+      "screen": 952
+    },
+    "passed_twice": 59,
+    "prior_mentioned": 27,
+    "project": {
+      "absinthe-graphql/absinthe": 9,
+      "apiflask/apiflask": 9,
+      "apollographql/apollo-rs": 9,
+      "apple/swift-argument-parser": 14,
+      "argoproj/argo-workflows": 19,
+      "clap-rs/clap": 38,
+      "cli/cli": 15,
+      "dart-lang/pub-dev": 21,
+      "decorators-squad/eo-yaml": 1,
+      "devexpress/devextreme-react": 10,
+      "doctrine/migrations": 1,
+      "dprint/dprint-plugin-typescript": 26,
+      "dtolnay/cxx": 1,
+      "elastic/curator": 13,
+      "eslint/eslint": 10,
+      "getmoto/moto": 54,
+      "google/yamlfmt": 13,
+      "gradleup/shadow": 20,
+      "helm/helm": 2,
+      "hypothesisworks/hypothesis": 48,
+      "i18next/i18next-parser": 9,
+      "intel/rohd": 34,
+      "jetbrains/exposed": 6,
+      "jetstreamapp/soql-parser-js": 11,
+      "jhillyerd/enmime": 6,
+      "jhump/protoreflect": 13,
+      "joshuakgoldberg/create-typescript-app": 11,
+      "julialang/juliasyntax.jl": 36,
+      "mozilla/nunjucks": 8,
+      "neurodatawithoutborders/pynwb": 20,
+      "nix-community/nixpkgs-fmt": 2,
+      "phoenixframework/phoenix": 3,
+      "phpactor/phpactor": 62,
+      "projectevergreen/wcc": 5,
+      "pulldown-cmark/pulldown-cmark": 9,
+      "pyccel/pyccel": 5,
+      "pydata/xarray": 74,
+      "pypa/setuptools": 3,
+      "r-lib/lintr": 14,
+      "s-knibbs/dataclasses-jsonschema": 22,
+      "sanctuary-js/sanctuary": 8,
+      "scalameta/scalameta": 51,
+      "scikit-build/scikit-build-core": 6,
+      "semantic-release/semantic-release": 10,
+      "serverless-operations/serverless-step-functions": 18,
+      "serverless/serverless": 112,
+      "sphinx-doc/sphinx": 20,
+      "swiftlang/swift-syntax": 4,
+      "systemd/mkosi": 4,
+      "vyperlang/vyper": 16,
+      "wntrblm/nox": 17
+    },
+    "projects": 51,
+    "revisit": 573,
+    "sources": {
+      "bench": 41,
+      "rebench": 52,
+      "v2": 848,
+      "verified": 11
+    },
+    "two_hops": 13,
+    "witness": 107
+  },
+  "field": {
+    "archival_docs_median": 33,
+    "archive_above128k": 12,
+    "control": {
+      "reproduced": 59
+    },
+    "cut": {
+      "original": 49,
+      "rewound": 10
+    },
+    "earlier": 59,
+    "languages": {
+      "python": 59
+    },
+    "max_open": "2025-04-07T23:25:35+00:00",
+    "median_tokens": 78378,
+    "min_open": "2019-06-30T10:40:10+00:00",
+    "n": 59,
+    "older": 54,
+    "partition": {
+      "screen": 59
+    },
+    "passed_twice": 59,
+    "prior_mentioned": 3,
+    "project": {
+      "hypothesisworks/hypothesis": 29,
+      "pydata/xarray": 15,
+      "s-knibbs/dataclasses-jsonschema": 15
+    },
+    "projects": 3,
+    "revisit": 48,
+    "sources": {
+      "bench": 5,
+      "rebench": 7,
+      "v2": 44,
+      "verified": 3
+    },
+    "two_hops": 4,
+    "witness": 15
+  },
+  "metadata": {
+    "bench": {},
+    "rebench": {
+      "difficulty_score": {
+        "0": 32,
+        "1": 43,
+        "2": 10
+      },
+      "issue_text_score": {
+        "0": 52,
+        "1": 22,
+        "2": 9,
+        "3": 2
+      },
+      "test_score": {
+        "0": 49,
+        "1": 6,
+        "2": 15,
+        "3": 15
+      }
+    },
+    "v2": {
+      "alignment": {
+        "0": 72,
+        "1": 2
+      },
+      "code": {
+        "A": 72,
+        "B4": 2
+      },
+      "difficulty": {
+        "easy": 30,
+        "hard": 2,
+        "medium": 42
+      },
+      "intent_completeness": {
+        "complete": 69,
+        "partial": 5
+      }
+    },
+    "verified": {}
+  },
+  "opening": {
+    "archival_docs_median": 35.0,
+    "archive_above128k": 760,
+    "control": {
+      "missing_selector": 54,
+      "no_exact_flip": 17,
+      "regression_or_other_failure": 62,
+      "reproduced": 167,
+      "runtime": 58,
+      "unsupported_selector": 54,
+      "untested": 1756
+    },
+    "cut": {
+      "original": 1779,
+      "rewound": 389
+    },
+    "earlier": 2108,
+    "languages": {
+      "csharp": 65,
+      "dart": 57,
+      "elixir": 32,
+      "go": 121,
+      "java": 1,
+      "js": 231,
+      "julia": 37,
+      "kotlin": 26,
+      "php": 65,
+      "python": 1073,
+      "r": 16,
+      "rust": 88,
+      "scala": 54,
+      "swift": 46,
+      "ts": 256
+    },
+    "max_open": "2025-10-17T20:51:09+00:00",
+    "median_tokens": 63088.5,
+    "min_open": "2016-03-22T13:32:56+00:00",
+    "n": 2168,
+    "older": 1787,
+    "partition": {
+      "development": 726,
+      "reserve": 292,
+      "screen": 1150
+    },
+    "passed_twice": 167,
+    "prior_mentioned": 48,
+    "project": {
+      "absinthe-graphql/absinthe": 10,
+      "adobe/elixir-styler": 17,
+      "aio-libs/aiohttp": 8,
+      "alteryx/woodwork": 6,
+      "apiflask/apiflask": 9,
+      "apollographql/apollo-rs": 9,
+      "apple/swift-argument-parser": 15,
+      "argoproj/argo-workflows": 19,
+      "babel/minify": 7,
+      "clap-rs/clap": 38,
+      "cli/cli": 15,
+      "dart-lang/pub-dev": 21,
+      "decorators-squad/eo-yaml": 1,
+      "devexpress/devextreme-react": 10,
+      "doctrine/migrations": 1,
+      "dprint/dprint-plugin-typescript": 28,
+      "dtolnay/cxx": 1,
+      "elastic/curator": 13,
+      "ember-cli/eslint-plugin-ember": 28,
+      "eslint/eslint": 11,
+      "fhir/sushi": 125,
+      "getmoto/moto": 123,
+      "google/yamlfmt": 15,
+      "gradleup/shadow": 20,
+      "hdmf-dev/hdmf": 15,
+      "helm/helm": 51,
+      "hylo-lang/hylo-old": 27,
+      "hypothesisworks/hypothesis": 52,
+      "i18next/i18next-parser": 9,
+      "intel/rohd": 36,
+      "ipython/traitlets": 8,
+      "jetbrains/exposed": 6,
+      "jetstreamapp/soql-parser-js": 11,
+      "jhillyerd/enmime": 7,
+      "jhump/protoreflect": 14,
+      "joshuakgoldberg/create-typescript-app": 11,
+      "julialang/juliasyntax.jl": 37,
+      "microsoft/kiota": 65,
+      "mozilla/nunjucks": 8,
+      "mpmath/mpmath": 18,
+      "neurodatawithoutborders/pynwb": 29,
+      "nix-community/nixpkgs-fmt": 2,
+      "pallets/click": 18,
+      "pallets/flask": 5,
+      "phoenixframework/phoenix": 5,
+      "phpactor/phpactor": 64,
+      "platers/obsidian-linter": 109,
+      "projectevergreen/wcc": 5,
+      "psf/black": 10,
+      "pulldown-cmark/pulldown-cmark": 10,
+      "pyccel/pyccel": 14,
+      "pydata/xarray": 77,
+      "pypa/setuptools": 4,
+      "pyqtgraph/pyqtgraph": 5,
+      "pytest-dev/pytest": 71,
+      "pytest-dev/pytest-xdist": 4,
+      "python-attrs/attrs": 25,
+      "r-lib/lintr": 16,
+      "s-knibbs/dataclasses-jsonschema": 23,
+      "sanctuary-js/sanctuary": 8,
+      "scalameta/scalameta": 54,
+      "scikit-build/scikit-build-core": 6,
+      "semantic-release/semantic-release": 10,
+      "serverless-operations/serverless-step-functions": 18,
+      "serverless/serverless": 117,
+      "sphinx-doc/sphinx": 22,
+      "stac-utils/pystac": 20,
+      "swiftlang/swift-syntax": 4,
+      "sympy/sympy": 450,
+      "systemd/mkosi": 4,
+      "vyperlang/vyper": 17,
+      "wntrblm/nox": 17
+    },
+    "projects": 72,
+    "revisit": 1421,
+    "sources": {
+      "bench": 272,
+      "rebench": 293,
+      "v2": 1516,
+      "verified": 87
+    },
+    "two_hops": 31,
+    "witness": 256
+  },
+  "public": {
+    "archival_docs_median": 70,
+    "archive_above128k": 91,
+    "control": {
+      "reproduced": 167
+    },
+    "cut": {
+      "original": 143,
+      "rewound": 24
+    },
+    "earlier": 166,
+    "languages": {
+      "python": 167
+    },
+    "max_open": "2025-05-20T20:12:59+00:00",
+    "median_tokens": 217766,
+    "min_open": "2016-08-04T13:41:29+00:00",
+    "n": 167,
+    "older": 157,
+    "partition": {
+      "development": 103,
+      "reserve": 2,
+      "screen": 62
+    },
+    "passed_twice": 167,
+    "prior_mentioned": 5,
+    "project": {
+      "hypothesisworks/hypothesis": 30,
+      "ipython/traitlets": 2,
+      "mpmath/mpmath": 9,
+      "pallets/click": 6,
+      "pydata/xarray": 16,
+      "python-attrs/attrs": 11,
+      "s-knibbs/dataclasses-jsonschema": 16,
+      "sympy/sympy": 77
+    },
+    "projects": 8,
+    "revisit": 128,
+    "sources": {
+      "bench": 5,
+      "rebench": 85,
+      "v2": 74,
+      "verified": 3
+    },
+    "two_hops": 5,
+    "witness": 24
+  },
+  "queue": {
+    "archival_docs_median": 19.0,
+    "archive_above128k": 190,
+    "control": {
+      "missing_selector": 33,
+      "no_exact_flip": 10,
+      "regression_or_other_failure": 42,
+      "reproduced": 59,
+      "runtime": 26,
+      "untested": 830
+    },
+    "cut": {
+      "original": 844,
+      "rewound": 156
+    },
+    "earlier": 959,
+    "languages": {
+      "dart": 55,
+      "elixir": 12,
+      "go": 116,
+      "java": 1,
+      "js": 190,
+      "julia": 36,
+      "kotlin": 26,
+      "php": 63,
+      "python": 311,
+      "r": 14,
+      "rust": 85,
+      "scala": 51,
+      "swift": 18,
+      "ts": 22
+    },
+    "max_open": "2025-10-10T17:31:20+00:00",
+    "median_tokens": 34020.5,
+    "min_open": "2016-04-25T15:18:49+00:00",
+    "n": 1000,
+    "older": 766,
+    "partition": {
+      "screen": 1000
+    },
+    "passed_twice": 59,
+    "prior_mentioned": 27,
+    "project": {
+      "absinthe-graphql/absinthe": 9,
+      "apiflask/apiflask": 9,
+      "apollographql/apollo-rs": 9,
+      "apple/swift-argument-parser": 14,
+      "argoproj/argo-workflows": 19,
+      "clap-rs/clap": 38,
+      "cli/cli": 15,
+      "dart-lang/pub-dev": 21,
+      "decorators-squad/eo-yaml": 1,
+      "devexpress/devextreme-react": 10,
+      "doctrine/migrations": 1,
+      "dprint/dprint-plugin-typescript": 26,
+      "dtolnay/cxx": 1,
+      "elastic/curator": 13,
+      "eslint/eslint": 10,
+      "getmoto/moto": 54,
+      "google/yamlfmt": 13,
+      "gradleup/shadow": 20,
+      "helm/helm": 50,
+      "hypothesisworks/hypothesis": 48,
+      "i18next/i18next-parser": 9,
+      "intel/rohd": 34,
+      "jetbrains/exposed": 6,
+      "jetstreamapp/soql-parser-js": 11,
+      "jhillyerd/enmime": 6,
+      "jhump/protoreflect": 13,
+      "joshuakgoldberg/create-typescript-app": 11,
+      "julialang/juliasyntax.jl": 36,
+      "mozilla/nunjucks": 8,
+      "neurodatawithoutborders/pynwb": 20,
+      "nix-community/nixpkgs-fmt": 2,
+      "phoenixframework/phoenix": 3,
+      "phpactor/phpactor": 62,
+      "projectevergreen/wcc": 5,
+      "pulldown-cmark/pulldown-cmark": 9,
+      "pyccel/pyccel": 5,
+      "pydata/xarray": 74,
+      "pypa/setuptools": 3,
+      "r-lib/lintr": 14,
+      "s-knibbs/dataclasses-jsonschema": 22,
+      "sanctuary-js/sanctuary": 8,
+      "scalameta/scalameta": 51,
+      "scikit-build/scikit-build-core": 6,
+      "semantic-release/semantic-release": 10,
+      "serverless-operations/serverless-step-functions": 18,
+      "serverless/serverless": 112,
+      "sphinx-doc/sphinx": 20,
+      "swiftlang/swift-syntax": 4,
+      "systemd/mkosi": 4,
+      "vyperlang/vyper": 16,
+      "wntrblm/nox": 17
+    },
+    "projects": 51,
+    "revisit": 594,
+    "sources": {
+      "bench": 41,
+      "rebench": 52,
+      "v2": 896,
+      "verified": 11
+    },
+    "two_hops": 14,
+    "witness": 110
+  },
+  "starts": {
+    "issues": 2902,
+    "opening": {
+      "changed_input": 734,
+      "original": 1779,
+      "rewound": 389
+    },
+    "projects": 72,
+    "source": {
+      "bench": 336,
+      "rebench": 474,
+      "v2": 1993,
+      "verified": 99
+    }
+  }
+}

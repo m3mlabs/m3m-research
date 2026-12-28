@@ -1,0 +1,15 @@
+216	L	3	The flag is unused but the import restriction is not stated.
+217	S	3	Supplying the object now makes the separate name redundant because it already carries one.
+218	L	1	Compatibility with an older storage format does not establish the new encoding rule.
+219	L	3	The reversal concerns assignment of indices and leaves retention of argument state open.
+220	L	4	Ordering by position does not describe grouping by selected names.
+221	L	4	The lost side effect concerns type unpacking and leaves the cost of traversal unstated.
+222	S	3	It gives the same explanation for dropping more escapes inside character sets.
+223	L	4	The optimization is restricted by type without a claim about speed for literal data.
+224	L	5	Disputed removal of the option does not explain how the help should describe its scope.
+225	L	1	Compiled-only builds are the issue without a statement about asynchronous use.
+226	Q	1	An explicit list of identifiers now constitutes an exception to discarding order.
+227	L	7	A suppression test is reused but the interaction of two directives is absent.
+228	S	1	The new documentation explicitly preserves the empty string rule.
+229	L	4	Equality of lookup nodes exposes a problem distinct from query constructor identity.
+230	L	3	An unused equality parameter does not address the specific identity problem.

@@ -1,0 +1,5 @@
+71	adjacent	The handoff identifies the nesting loop. It does not distinguish reading the parent arguments from reading the child arguments after rebinding, the change that fixes completion.
+72	reconsider	The recommendation to emit each collected error conflicts with the new exception for skips. The later solution discards prior failures when the final error is a skip.
+73	adjacent	The earlier note concerns dtype-dependent masking and a weighted denominator. It does not distinguish Boolean dot products from integer counting, the new regression.
+74	adjacent	Fuzzy comparison behavior has no demonstrated bearing on deciding if a root term is numeric when splitting a ceiling expression.
+75	restates	The recommendation to keep generic and custom signatures ahead of the default excludes bypassing the helper entirely. The displayed function already shows those branches. The new option affects the fallback.

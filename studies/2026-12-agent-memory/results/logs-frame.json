@@ -1,0 +1,516 @@
+{
+  "counts": {
+    "attrs": [
+      54,
+      32,
+      12
+    ],
+    "pytest": [
+      192,
+      187,
+      24
+    ]
+  },
+  "rows": [
+    {
+      "case": 1,
+      "commit": "6933bef0b0f193a32a3716a72a26e7184542376b",
+      "merged": "2024-07-08T13:26:59Z",
+      "paths": [
+        "src/_pytest/helpconfig.py"
+      ],
+      "pr": 12578,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1720445219,
+      "title": "New docs about CI/BUILD_NUMBER env vars (#12578)"
+    },
+    {
+      "case": 2,
+      "commit": "14437788f07584fcf0578bdb952c720e0b9dd2ab",
+      "merged": "2024-03-11T16:36:16Z",
+      "paths": [
+        "src/_pytest/stash.py"
+      ],
+      "pr": 12108,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1710174976,
+      "title": "Merge pull request #12108 from pytest-dev/bluetech-patch-1"
+    },
+    {
+      "case": 3,
+      "commit": "5f241f388be3aaf4faa5e5e0029548863413014f",
+      "merged": "2024-02-17T19:10:21Z",
+      "paths": [
+        "src/_pytest/compat.py"
+      ],
+      "pr": 11998,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1708197021,
+      "title": "Revert sys.platform verification to simple comparison (#11998)"
+    },
+    {
+      "case": 4,
+      "commit": "0d1f4c63fad83b02d0619976e008eec1ee8eff9c",
+      "merged": "2024-02-05T08:37:37Z",
+      "paths": [
+        "src/_pytest/_io/terminalwriter.py",
+        "src/_pytest/capture.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/unittest.py"
+      ],
+      "pr": 11914,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1707122257,
+      "title": "Merge pull request #11914 - Activate flake8-bugbear and flake8-pyi"
+    },
+    {
+      "case": 5,
+      "commit": "5d3a3ac029162e5ded18470084d6a8285c335f0c",
+      "merged": "2024-10-25T18:15:46Z",
+      "paths": [
+        "src/_pytest/python.py",
+        "src/_pytest/warning_types.py",
+        "src/pytest/__init__.py"
+      ],
+      "pr": 12346,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1729880146,
+      "title": "Merge pull request #12346 from polkapolka/async-tests-issue-warning"
+    },
+    {
+      "case": 6,
+      "commit": "ecde993e17efb3f34157642a111ba20f476aa80a",
+      "merged": "2024-12-07T11:51:26Z",
+      "paths": [
+        "src/_pytest/assertion/rewrite.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/fixtures.py"
+      ],
+      "pr": 12473,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1733572286,
+      "title": "fixtures: replace fixture representation with a class (#12473)"
+    },
+    {
+      "case": 7,
+      "commit": "6e74601466d47a401d209a58855d584c74fae856",
+      "merged": "2024-01-15T07:46:59Z",
+      "paths": [
+        "src/_pytest/fixtures.py",
+        "src/_pytest/nodes.py",
+        "src/_pytest/python.py"
+      ],
+      "pr": 11815,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1705304819,
+      "title": "Merge pull request #11815 from bluetech/iter_parents-rename"
+    },
+    {
+      "case": 8,
+      "commit": "aebeb33137c556d3ddcc9316a014f76933ee02c2",
+      "merged": "2024-02-17T16:59:10Z",
+      "paths": [
+        "src/_pytest/_code/source.py"
+      ],
+      "pr": 11996,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1708189150,
+      "title": "Merge pull request #11996 from bluetech/getstatementrange-index-error"
+    },
+    {
+      "case": 9,
+      "commit": "51845fc70dba0fba27387e21e2db39d583892dec",
+      "merged": "2024-08-22T15:55:35Z",
+      "paths": [
+        "src/_pytest/hookspec.py"
+      ],
+      "pr": 12729,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1724342135,
+      "title": "docs: clarify `pytest_deselected`/`pytest_collection_modifyitems` usage (#12729)"
+    },
+    {
+      "case": 10,
+      "commit": "6ed005161d329cc079e6439a17e7ac935c7c02e0",
+      "merged": "2024-03-02T19:09:20Z",
+      "paths": [
+        "src/_pytest/main.py"
+      ],
+      "pr": 12043,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1709406560,
+      "title": "Merge pull request #12043 from bluetech/pyargs-root"
+    },
+    {
+      "case": 11,
+      "commit": "db6710709007eba084833a371bc4401b0bd4441b",
+      "merged": "2024-06-07T09:11:56Z",
+      "paths": [
+        "src/_pytest/fixtures.py"
+      ],
+      "pr": 12434,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1717751516,
+      "title": "Merge pull request #12434 from bluetech/register-fixture-scope-none"
+    },
+    {
+      "case": 12,
+      "commit": "48b6d188349b426a34e013820df6542087f0d08b",
+      "merged": "2024-04-18T10:45:47Z",
+      "paths": [
+        "src/_pytest/config/__init__.py"
+      ],
+      "pr": 12190,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1713437147,
+      "title": "Add PYTEST_VERSION environment variable (#12190)"
+    },
+    {
+      "case": 13,
+      "commit": "f4e10251a4a003495b5228cea421d4de5fa0ce89",
+      "merged": "2024-03-03T13:09:36Z",
+      "paths": [
+        "src/_pytest/fixtures.py"
+      ],
+      "pr": 12048,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1709471376,
+      "title": "Merge pull request #12048 from bluetech/fixture-teardown-excgroup"
+    },
+    {
+      "case": 14,
+      "commit": "84bd31de649eea0f7ea1cb5d9269fa184dc59a97",
+      "merged": "2024-02-24T19:27:54Z",
+      "paths": [
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/terminal.py"
+      ],
+      "pr": 11653,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1708802874,
+      "title": "New verbosity_test_case ini option (#11653)"
+    },
+    {
+      "case": 15,
+      "commit": "8efbefb2d7968e44ea3e220ab102872c0f96ccff",
+      "merged": "2024-05-07T17:37:00Z",
+      "paths": [
+        "src/_pytest/terminal.py"
+      ],
+      "pr": 12280,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1715103420,
+      "title": "New --xfail-tb flag (#12280)"
+    },
+    {
+      "case": 16,
+      "commit": "d4223b9ae22cfab318a30683ec4ed242d5806469",
+      "merged": "2024-05-13T17:22:10Z",
+      "paths": [
+        "src/_pytest/python.py",
+        "src/_pytest/unittest.py"
+      ],
+      "pr": 12318,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1715620930,
+      "title": "Merge pull request #12318 from bluetech/unittest-abc"
+    },
+    {
+      "case": 17,
+      "commit": "a6708b92542eb886d3ba7b809213b2068a7988a6",
+      "merged": "2024-01-16T16:34:33Z",
+      "paths": [
+        "src/_pytest/hookspec.py"
+      ],
+      "pr": 11822,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1705422873,
+      "title": "Merge pull request #11822 from bluetech/doc-hookspec"
+    },
+    {
+      "case": 18,
+      "commit": "ee9ea703f98df811738e7ea58bffe6c1bc660371",
+      "merged": "2024-05-18T16:07:06Z",
+      "paths": [
+        "src/_pytest/assertion/rewrite.py"
+      ],
+      "pr": 12337,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1716048426,
+      "title": "Fix new typing issues in AST code (#12337)"
+    },
+    {
+      "case": 19,
+      "commit": "5af46f3d4e8264c50ffd635dbb395199670e70b7",
+      "merged": "2024-05-09T18:04:58Z",
+      "paths": [
+        "src/_pytest/assertion/rewrite.py"
+      ],
+      "pr": 12301,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1715277898,
+      "title": "Fix crashing under squashfuse_ll read-only mounts (#12301)"
+    },
+    {
+      "case": 20,
+      "commit": "2c5c97b6d150b21860ac18a40856f960b5fbcbf8",
+      "merged": "2024-01-03T07:38:29Z",
+      "paths": [
+        "src/_pytest/_io/terminalwriter.py"
+      ],
+      "pr": 11760,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1704267509,
+      "title": "Merge pull request #11760 from bluetech/fix-highlight-empty-source"
+    },
+    {
+      "case": 21,
+      "commit": "8d0081182266a38cf7e4abd1d3cebb74a622469a",
+      "merged": "2024-05-15T16:49:34Z",
+      "paths": [
+        "src/_pytest/_py/error.py",
+        "src/_pytest/_py/path.py",
+        "src/_pytest/assertion/rewrite.py",
+        "src/_pytest/assertion/util.py",
+        "src/_pytest/cacheprovider.py",
+        "src/_pytest/compat.py",
+        "src/_pytest/config/__init__.py",
+        "src/_pytest/fixtures.py",
+        "src/_pytest/hookspec.py",
+        "src/_pytest/legacypath.py",
+        "src/_pytest/mark/__init__.py",
+        "src/_pytest/pathlib.py",
+        "src/_pytest/stepwise.py"
+      ],
+      "pr": 12122,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1715791774,
+      "title": "Spelling and minor changes (#12122)"
+    },
+    {
+      "case": 22,
+      "commit": "23256dd9677db448a36c9e863cd1591d68c8ce94",
+      "merged": "2024-10-09T19:13:56Z",
+      "paths": [
+        "src/_pytest/mark/__init__.py",
+        "src/_pytest/mark/structures.py"
+      ],
+      "pr": 12828,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1728501236,
+      "title": "Prohibit pytest.mark.usefixtures in pytest.param (#12828)"
+    },
+    {
+      "case": 23,
+      "commit": "9f134fc6adf725cc6f126009b04604e2e5748549",
+      "merged": "2024-06-21T20:24:34Z",
+      "paths": [
+        "src/_pytest/mark/__init__.py",
+        "src/_pytest/mark/expression.py"
+      ],
+      "pr": 12500,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1719001474,
+      "title": "Merge pull request #12500 from lovetheguitar/feat/support_marker_kwarg_in_marker_expressions"
+    },
+    {
+      "case": 24,
+      "commit": "cf5369db0f14df40c6145b0a90a85577782a13c3",
+      "merged": "2024-07-05T12:19:07Z",
+      "paths": [
+        "src/_pytest/terminal.py"
+      ],
+      "pr": 12567,
+      "project": "pytest",
+      "repo": "pytest-dev/pytest",
+      "stamp": 1720181947,
+      "title": "Add --no-fold-skipped cli option (#12567)"
+    },
+    {
+      "case": 25,
+      "commit": "5d6d21aa5e598c600a3610a4721a63e58d89dc5e",
+      "merged": "2024-08-06T14:01:28Z",
+      "paths": [
+        "src/attr/_compat.py",
+        "src/attr/_make.py"
+      ],
+      "pr": 1331,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1722952888,
+      "title": "Make Converter (including pipe) correctly infer the return type (#1331)"
+    },
+    {
+      "case": 26,
+      "commit": "d9ed5937fe0c2621c53e53e8c7a5ff4bd559de65",
+      "merged": "2024-03-16T15:55:37Z",
+      "paths": [
+        "src/attr/_make.py"
+      ],
+      "pr": 1263,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1710604537,
+      "title": "Deprecate attr.s's repr_ns (#1263)"
+    },
+    {
+      "case": 27,
+      "commit": "8460190b29de93621012599ef65605a83baf591b",
+      "merged": "2024-03-16T21:15:47Z",
+      "paths": [
+        "src/attr/validators.py"
+      ],
+      "pr": 1265,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1710623747,
+      "title": "Remove attrs.validators.provides (#1265)"
+    },
+    {
+      "case": 28,
+      "commit": "0e8e82a7a0dc2e4e2786e7e683daa763aac72ade",
+      "merged": "2024-10-04T05:12:03Z",
+      "paths": [
+        "src/attr/_next_gen.py"
+      ],
+      "pr": 1355,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1728018723,
+      "title": "Remove mention of cmp= from next gen docs (#1355)"
+    },
+    {
+      "case": 29,
+      "commit": "42c954869d2b5ac526d25ba3d57412ce1f81f92f",
+      "merged": "2024-08-02T06:03:14Z",
+      "paths": [
+        "src/attr/_make.py",
+        "src/attr/_next_gen.py"
+      ],
+      "pr": 1316,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1722578594,
+      "title": "Invert API docs to point from NG to OG (#1316)"
+    },
+    {
+      "case": 30,
+      "commit": "a8808a2b3ed2fd1b7c129908fd28ee7b7106a730",
+      "merged": "2024-07-21T09:53:35Z",
+      "paths": [
+        "src/attr/_make.py"
+      ],
+      "pr": 1310,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1721555615,
+      "title": "Speed up __eq__ (#1310)"
+    },
+    {
+      "case": 31,
+      "commit": "d18763cac8be06707eee07ec506b0f7cbb913c6b",
+      "merged": "2024-12-10T10:24:46Z",
+      "paths": [
+        "src/attr/__init__.py",
+        "src/attr/_make.py",
+        "src/attrs/__init__.py"
+      ],
+      "pr": 1358,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1733826286,
+      "title": "Introduce NothingType (#1358)"
+    },
+    {
+      "case": 32,
+      "commit": "f520d9a89f1fde6fdc5310ffe6c5d4c7467fb10b",
+      "merged": "2024-08-06T11:30:30Z",
+      "paths": [
+        "src/attr/_make.py"
+      ],
+      "pr": 1330,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1722943830,
+      "title": "Only soft-deprecate hash (#1330)"
+    },
+    {
+      "case": 33,
+      "commit": "13105a64f2de2e257a537ad20c06ffdd1c9d7f94",
+      "merged": "2024-11-25T07:54:00Z",
+      "paths": [
+        "src/attr/_make.py"
+      ],
+      "pr": 1374,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1732521240,
+      "title": "Use an explicit comparison to None for the converter of a field (#1374)"
+    },
+    {
+      "case": 34,
+      "commit": "f9ff9135b472c78a7333d6272c62b92217897464",
+      "merged": "2024-03-07T09:23:46Z",
+      "paths": [
+        "src/attr/_compat.py"
+      ],
+      "pr": 1255,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1709803426,
+      "title": "Fix test_ne in test_cmp.py for Python 3.13 (#1255)"
+    },
+    {
+      "case": 35,
+      "commit": "1e07f46897488350bb44ed88f1c70d4d7461dde0",
+      "merged": "2024-12-10T06:05:32Z",
+      "paths": [
+        "src/attr/_make.py"
+      ],
+      "pr": 1380,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1733810732,
+      "title": "Make attrs.converters.pipe only return a Converter instance if one is passed (#1380)"
+    },
+    {
+      "case": 36,
+      "commit": "6fda0a4e086b56d7058855e4c15112c8f58de74c",
+      "merged": "2024-08-06T11:49:43Z",
+      "paths": [
+        "src/attr/_make.py",
+        "src/attr/setters.py"
+      ],
+      "pr": 1328,
+      "project": "attrs",
+      "repo": "python-attrs/attrs",
+      "stamp": 1722944983,
+      "title": "Make Converter a kind of adapter, fix converters.pipe (#1328)"
+    }
+  ],
+  "seed": "searchable-history.2026-12-22.v1."
+}

@@ -1,0 +1,1 @@
+167	reconsider	The later code retries internally in RecursiveStrategy.do_draw. The repair retains that loop and restores the outer cap after a nested strategy.

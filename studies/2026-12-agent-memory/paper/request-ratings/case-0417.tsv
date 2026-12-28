@@ -1,0 +1,16 @@
+417	unrelated	-	G84 L30 R1	Rejecting an invalid port name does not determine when signal access may construct packed hardware.
+418	pointer	-	G10 L83 L85 R1	Both refer to a configured service directory. Config file discovery does not determine how to eliminate duplicate archive entries.
+419	pointer	-	G34 L9 R1	Both concern syntax diagnostics. Incompleteness classification does not establish how to identify an extra comma.
+420	unrelated	-	G11 L20 R1	A distributed compute error gives no guidance on dimension order in polynomial broadcasting.
+421	preserve	code	G41 G47 B1867 B1946 L160 L164 R1	The event source mapping already carries the requested parallelization factor. Rebuilding it with only the consumer ARN would drop the concurrency setting, whereas updating its ARN in place retains it.
+422	unrelated	-	G8 L21 R1	List parsing for SSM does not specify how to limit the artifacts retained in a deployment bucket.
+423	unrelated	-	G42 L8 R1	Argument lists permitted on type initialization are separate from dialect-specific treatment of a unit literal following an infix operator.
+424	unrelated	-	G29 L30 R1	Filtering names during autocompletion is unrelated to converting a duration into seconds.
+425	pointer	-	G9 G68 L9 R1	Both affect from_type. Preserving an iterable's element type does not prescribe comparison rewriting for dates.
+426	unrelated	-	G30 L35 R1	A transpose shortcut deprecation gives no guidance on exposing backend encoding helpers.
+427	unrelated	-	G19 L101 R1	Buffering version text in a parser error is independent of the ownership of validator input.
+428	unrelated	-	G37 L50 R1	Resolving a JavaScript variable function is independent of requesting a nested AWS client.
+429	unrelated	-	G62 L45 R1	Integration request templates do not decide how nested file references are expanded.
+430	pointer	-	G14 G43 L71 L73 R1	Both involve named coordinates, but restrictions on the inputs to set_index do not determine whether an unindexed multidimensional coordinate can share a dimension's name.
+431	preserve	request	G671 G674 R15 R22 B1933 L9 L70 L85	Existing round trips retain time series objects by default. Silently omitting that expensive column for all calls would lose the data, so the omission needs to be explicit.
+432	unrelated	-	G10 L70 R1	Case-insensitive regular expressions are independent of forward references in model annotations.

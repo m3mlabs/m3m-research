@@ -1,0 +1,430 @@
+{
+  "all": {
+    "after_only": {
+      "jobs": 2,
+      "pairs": 3,
+      "sources": 3
+    },
+    "archive": {
+      "jobs": 54,
+      "pairs": 613,
+      "sources": 56
+    },
+    "archive_reset": {
+      "jobs": 54,
+      "pairs": 612,
+      "sources": 55
+    },
+    "base": {
+      "jobs": 54,
+      "pairs": 614,
+      "sources": 56
+    },
+    "ever": {
+      "jobs": 43,
+      "pairs": 189,
+      "sources": 46
+    },
+    "ever_full": {
+      "jobs": 43,
+      "pairs": 186,
+      "sources": 45
+    },
+    "explicit": {
+      "jobs": 33,
+      "pairs": 161,
+      "sources": 43
+    },
+    "no_edit": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "prior": {
+      "jobs": 43,
+      "pairs": 186,
+      "sources": 46
+    },
+    "prior_full": {
+      "jobs": 43,
+      "pairs": 183,
+      "sources": 45
+    },
+    "read_hook": {
+      "jobs": 22,
+      "pairs": 44,
+      "sources": 23
+    },
+    "search_hook": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "unsure": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "written": {
+      "jobs": 54,
+      "pairs": 614,
+      "sources": 56
+    }
+  },
+  "by_category": {
+    "pointer": 84,
+    "preserve": 61,
+    "revise": 1,
+    "unrelated": 468
+  },
+  "by_job": {
+    "any_full": {
+      "down": 0,
+      "n": 24,
+      "up": 2
+    },
+    "any_pre": {
+      "down": 2,
+      "n": 43,
+      "up": 3
+    },
+    "decisions": {
+      "down": 0,
+      "n": 24,
+      "up": 2
+    },
+    "prior": {
+      "down": 0,
+      "n": 24,
+      "up": 2
+    },
+    "prior_full": {
+      "down": 0,
+      "n": 24,
+      "up": 2
+    },
+    "stated_full": {
+      "down": 0,
+      "n": 6,
+      "up": 1
+    },
+    "states": {
+      "down": 0,
+      "n": 7,
+      "up": 1
+    },
+    "total": {
+      "down": 2,
+      "n": 54,
+      "up": 3
+    },
+    "written": {
+      "down": 0,
+      "n": 24,
+      "up": 2
+    }
+  },
+  "content_or_lead": {
+    "after_only": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "archive": {
+      "jobs": 21,
+      "pairs": 55,
+      "sources": 23
+    },
+    "archive_reset": {
+      "jobs": 21,
+      "pairs": 55,
+      "sources": 23
+    },
+    "base": {
+      "jobs": 22,
+      "pairs": 56,
+      "sources": 24
+    },
+    "ever": {
+      "jobs": 21,
+      "pairs": 50,
+      "sources": 20
+    },
+    "ever_full": {
+      "jobs": 21,
+      "pairs": 49,
+      "sources": 20
+    },
+    "explicit": {
+      "jobs": 13,
+      "pairs": 40,
+      "sources": 17
+    },
+    "no_edit": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "prior": {
+      "jobs": 21,
+      "pairs": 49,
+      "sources": 20
+    },
+    "prior_full": {
+      "jobs": 21,
+      "pairs": 48,
+      "sources": 20
+    },
+    "read_hook": {
+      "jobs": 14,
+      "pairs": 15,
+      "sources": 12
+    },
+    "search_hook": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "unsure": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "written": {
+      "jobs": 22,
+      "pairs": 56,
+      "sources": 24
+    }
+  },
+  "decisions": {
+    "after_only": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "archive": {
+      "jobs": 23,
+      "pairs": 61,
+      "sources": 25
+    },
+    "archive_reset": {
+      "jobs": 23,
+      "pairs": 60,
+      "sources": 24
+    },
+    "base": {
+      "jobs": 24,
+      "pairs": 62,
+      "sources": 25
+    },
+    "ever": {
+      "jobs": 24,
+      "pairs": 56,
+      "sources": 21
+    },
+    "ever_full": {
+      "jobs": 24,
+      "pairs": 55,
+      "sources": 21
+    },
+    "explicit": {
+      "jobs": 15,
+      "pairs": 44,
+      "sources": 17
+    },
+    "no_edit": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "prior": {
+      "jobs": 24,
+      "pairs": 55,
+      "sources": 21
+    },
+    "prior_full": {
+      "jobs": 24,
+      "pairs": 54,
+      "sources": 21
+    },
+    "read_hook": {
+      "jobs": 18,
+      "pairs": 20,
+      "sources": 14
+    },
+    "search_hook": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "unsure": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "written": {
+      "jobs": 24,
+      "pairs": 62,
+      "sources": 25
+    }
+  },
+  "precision": {
+    "locates": 46,
+    "other": 6,
+    "states": 10
+  },
+  "relevant": {
+    "jobs": 24,
+    "pairs": 62,
+    "sources": 25
+  },
+  "revise": {
+    "after_only": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "archive": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "archive_reset": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "base": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "ever": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "ever_full": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "explicit": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "no_edit": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "prior": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "prior_full": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "read_hook": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "search_hook": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "unsure": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "written": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    }
+  },
+  "states": {
+    "after_only": {
+      "jobs": 1,
+      "pairs": 1,
+      "sources": 1
+    },
+    "archive": {
+      "jobs": 7,
+      "pairs": 10,
+      "sources": 6
+    },
+    "archive_reset": {
+      "jobs": 7,
+      "pairs": 10,
+      "sources": 6
+    },
+    "base": {
+      "jobs": 7,
+      "pairs": 10,
+      "sources": 6
+    },
+    "ever": {
+      "jobs": 7,
+      "pairs": 10,
+      "sources": 6
+    },
+    "ever_full": {
+      "jobs": 7,
+      "pairs": 10,
+      "sources": 6
+    },
+    "explicit": {
+      "jobs": 6,
+      "pairs": 9,
+      "sources": 6
+    },
+    "no_edit": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "prior": {
+      "jobs": 6,
+      "pairs": 9,
+      "sources": 6
+    },
+    "prior_full": {
+      "jobs": 6,
+      "pairs": 9,
+      "sources": 6
+    },
+    "read_hook": {
+      "jobs": 2,
+      "pairs": 2,
+      "sources": 2
+    },
+    "search_hook": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "unsure": {
+      "jobs": 0,
+      "pairs": 0,
+      "sources": 0
+    },
+    "written": {
+      "jobs": 7,
+      "pairs": 10,
+      "sources": 6
+    }
+  },
+  "total": {
+    "jobs": 54,
+    "pairs": 614,
+    "sources": 56
+  }
+}

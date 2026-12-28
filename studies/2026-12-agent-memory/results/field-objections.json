@@ -1,0 +1,25 @@
+{
+  "class_cleanups": {
+    "escaped": "KeyboardInterrupt",
+    "recorded": [
+      "ValueError"
+    ]
+  },
+  "frozenset_comparison": {
+    "key": "unhashable type: 'list'",
+    "member": "unhashable type: 'dict'"
+  },
+  "frozenset_parent": {
+    "key": "accepted",
+    "member": "accepted"
+  },
+  "index_reference": {
+    "colliding_column": true,
+    "inherits_table": true,
+    "neither": false,
+    "other_table": false,
+    "own_index": true
+  },
+  "skip_cleanup_comparison": "1 passed, 1 skipped",
+  "skip_cleanup_parent": "1 passed"
+}

@@ -1,0 +1,12 @@
+57	unrelated	-	G27 R1 L29	Escaping parts of an HTTP path does not determine how to enable request logging.
+58	unrelated	-	G19 R1 L55	Generating slices for empty sequences does not affect signature inspection for reserved names.
+59	unrelated	-	G175 R1 L23	Exceptions to the assignment rule for struct fields do not explain the location of a following statement.
+60	pointer	-	G11 R1 L17 L164	Both traverse oneof descriptors. Resolving explicit custom options gives no rule for an absent source location on a synthetic oneof.
+61	revise	request	G39 R1 L10 L25	Requiring literal Action and Resource keys rejects valid inverse conditions. Accept either member of each pair.
+62	preserve	code	G15 G26 R1 B1372 B1377 L112 L116 L119	Translate local logical names inside intrinsic functions while retaining the distinction between names and complete Lambda identifiers. Prefixing an existing ARN would corrupt it.
+63	preserve	code	G20 G45 R1 B1437 B3011 L63 L64	Keep the proxy request removal for Lambda when revising the HTTP template defaults. Recreating a request for every integration would restore discarded configuration.
+64	unrelated	-	G47 R1 L69	The list of accepted pluck containers offers no rule for the order of division arguments.
+65	revise	request	G11 G12 R1 R2 L24 L25	Splitting every function identifier as a string would fail on a join expression. Restrict string handling to the literal case.
+66	preserve	request	G35 G47 R9 L9 L66	Preserve the mapped container type when generalizing beyond arrays. Flattening an object to an array would lose its surviving keys.
+67	unrelated	-	G28 G30 R1 L33	Hiding a deprecated name during completion does not determine whether objects support weak references.
+68	preserve	code	G9 G251 R1 B9793 L119	Keep side-effect-only imports out of sortable groups while forcing single lines. Reordering the imports can change evaluation order.

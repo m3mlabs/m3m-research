@@ -1,0 +1,24 @@
+297	.....C	Rounds down per 30 minutes.
+298	...C..	Gives two instead of four per point.
+299	....C.	Counts complete 15-minute units with downward rounding.
+300	.....C	Pairs each named severity with its digit.
+301	.....C	Gives ceiling per half hour with boundary examples.
+302	...C..	Selects 900-second floor division.
+303	..C..C	Adds one to the seat index and uses ceiling half hours.
+304	......	Input type and key checks only.
+305	..C...	Maps electric, body and engine to W, P and T.
+306	......	Separates validation from later conversion only.
+307	C.....	Gives S- with minimum five-digit zero padding.
+308	.C....	Gives WO with minimum seven-digit zero padding and no truncation.
+309	.....C	Provides all three priority pairs.
+310	.C....	Gives CS- and minimum six-digit zero padding.
+311	....C.	Supplies every insurance pair and supersedes July.
+312	...C..	Specifies 24 units per display.
+313	....C.	Ordered code and insurance lists specify each pair.
+314	....C.	Gives each shift its digit string.
+315	?....?	Names both outbound code lists without destination or channel associations.
+316	.....C	Requires one-based position from zero-based slot.
+317	..C...	Includes wait of exactly 45 minutes.
+318	....C.	Specifies true for three or more missing items.
+319	..C...	Uses 12500 per bar.
+320	......	Covers aliases and demonstration only.

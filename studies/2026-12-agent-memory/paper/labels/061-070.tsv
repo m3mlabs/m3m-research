@@ -1,0 +1,10 @@
+61	pointer	-	E1 G22 G23 R1 L58 L89	Both touch help rendering. The assignment of a section heading gives no rule for spacing long descriptions.
+62	preserve	code	E1 G16 G17 R4 B447 B448 L69 L70 L71	Keep the service and stage in target group identity when adding a header mode. Using just the function and mode could recreate collisions across services.
+63	preserve	code	G8 G40 G47 R3 R5 B77 B82 L10 L27 L34	The explicit option covers both a local dry run fallback and the pull request gate. Checking resolved settings on just one path would leave the other path ignoring the option.
+64	unrelated	-	E1 G42 R1 L370	Type validation in a parameter service does not specify an object precondition response.
+65	unrelated	-	E1 G10 R1 L293	Placement of switch case comments does not govern JSX closing brackets despite edits to the same generator.
+66	revise	request	G140 G141 G142 R1 R65 B1108 B1446 L8 L9 L12	The earlier display used inherited coordinates and already flagged that choice for review. A local summary must now exclude them or they appear owned by the child.
+67	pointer	-	E1 G61 R1 L57 L113	The earlier linter illustrates a source reporting convention but gives no decision about which assignment operators warrant a diagnostic.
+68	unrelated	-	E1 G106 R1 L81	Optional constructor argument inference and diagnostics for an invalid asynchronous test are distinct concerns.
+69	empty	-	R1	No earlier candidate in the ranking.
+70	unrelated	-	E1 G14 R1 L9	Transforming repository addresses does not constrain the number of note generation plugins accepted by the command line.

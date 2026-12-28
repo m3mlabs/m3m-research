@@ -1,0 +1,7 @@
+77	visible	H2 H21 C25 C30 P23 P94	Renamed caches still need initialization per subclass. The current setup already shows why a shared class dictionary would be different.
+78	visible	H52 C143 T49 T51	Pass the remaining width to the inline renderer. An unrestricted repr would ignore the space already used by the prefix as shown in the packet.
+79	none	H2 T20	Reformatting the public imports gives no constraint on structural protocol support for AttrsInstance.
+80	visible	H23 C130 T53	Preserve case-insensitive conversion when extending the Boolean vocabulary. The packet already lowercases string inputs.
+81	visible	H12 C97 P14 P61	Keep the separate lazy enumeration instead of materializing children for a count. The original space concern is repeated in the current comments.
+82	visible	H23 C164 P42	Retain pretty printing as a fallback when no custom conversion succeeds. That path is already present after the specialized handlers.
+83	none	H12 P9 T31	The reformatted reflection imports provide no rule about ordering target scores and failing examples in output.

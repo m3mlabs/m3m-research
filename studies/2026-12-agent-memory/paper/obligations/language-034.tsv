@@ -1,0 +1,1 @@
+34	34 P7795.7,7795.12 D7797.3,7798.6 D7812.3,7812.4 - The failure uses a class directly. The early lookup by name in module globals also resolves a same-module alias, which the later general rule covers.

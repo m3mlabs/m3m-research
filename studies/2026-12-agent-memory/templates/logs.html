@@ -1,0 +1,732 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>When does agent memory help? · m3m research</title>
+<style>
+:root{
+ --ink:#142e46;--muted:#4c6376;--blue:#254cba;--green:#006952;--red:#983851;--mist:#f1f5fb;
+ --line:#d6e1ec;--paper:#fff;--light:#e8efff;--yes:#daf3ea;--no:#faeaf0;
+ --display:"Avenir Next","Trebuchet MS",system-ui,sans-serif;
+ --body:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+ --mono:"SFMono-Regular",Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 var(--body);-webkit-font-smoothing:antialiased}
+body:has(dialog[open]){overflow:hidden}
+.wrap{max-width:1210px;width:91%;margin:auto}
+h1,h2,h3,h4,p,ul,ol{margin:0}
+h1,h2,h3,h4,.brand{font-family:var(--display);font-weight:700;text-wrap:balance}
+h1{font-size:clamp(2.15rem,4.3vw,4.4rem);line-height:1.05;letter-spacing:-.055em}
+h2{font-size:clamp(1.55rem,2.8vw,2.5rem);line-height:1.16;letter-spacing:-.04em}
+h3{font-size:1.23rem;letter-spacing:-.022em;line-height:1.27}
+h4{font-size:1rem;line-height:1.3}
+p,h3,li,td,dd{overflow-wrap:anywhere}
+p+p,li+li{margin-top:.75em}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+button,select,input{font:inherit;color:inherit}
+button,a,select,summary{touch-action:manipulation}
+button,select,summary{cursor:pointer}
+button{background:none;border:0;padding:0}
+select,input[type=search]{border:1px solid #aac0d6;border-radius:7px;background:white;padding:8px 12px;min-width:0;max-width:100%;font-size:.88rem}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #486dce;outline-offset:3px}
+button[aria-pressed=true]{color:#fff;background:var(--blue)}
+code,.mono,.smallcap,.counter,time{font-family:var(--mono);font-size:.85em;letter-spacing:-.02em}
+code{overflow-wrap:anywhere}
+.smallcap{text-transform:uppercase;letter-spacing:.085em;font-weight:600;color:var(--blue);font-size:.73rem}
+.small{font-size:.875rem;color:var(--muted)}
+a.btn,.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:36px;padding:7px 14px;background:var(--blue);color:white;border-radius:7px;font-weight:600;font-size:.87rem;text-decoration:none}
+.btn:hover{background:#14388d}
+.textbtn{color:var(--blue);font-weight:600;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.mute{color:var(--muted)}
+.top{display:flex;align-items:center;justify-content:space-between;gap:1em;min-height:68px;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;letter-spacing:-.035em;font-size:1.22rem}
+.brand svg{color:var(--blue);width:28px;height:28px}
+.brand span{font:500 .83rem var(--mono);letter-spacing:0;color:var(--muted);border-left:1px solid var(--line);padding-left:12px}
+nav{display:flex;align-items:center;gap:24px}
+nav a{font-size:.91rem;color:var(--ink);text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+.hero{padding:44px 0 30px}
+.hero p{font-size:clamp(1rem,1.6vw,1.24rem);max-width:85ch;color:var(--muted);letter-spacing:-.012em;margin-top:16px}
+.hero b{color:var(--ink)}
+section{padding:42px 0 48px;border-top:1px solid var(--line);scroll-margin-top:12px}
+section.first{padding-top:0;border:0}
+.band{background:var(--mist)}
+.band section{border:0}
+.band+div>section:first-child{border:0}
+.kicker{display:flex;align-items:center;gap:12px;margin-bottom:11px}
+.kicker span+span{font-size:.84rem;color:var(--muted)}
+.lede{max-width:88ch;font-size:1.04rem;color:var(--muted);margin:13px 0 22px}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.split{display:grid;grid-template-columns:minmax(0,1.67fr) minmax(0,1fr);gap:clamp(22px,4vw,62px)}
+.headline{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.controls{display:flex;flex-wrap:wrap;gap:6px}
+.controls button{padding:7px 12px;border-radius:7px;font-size:.87rem;line-height:1.25;min-height:36px;font-weight:600}
+.controls button[aria-pressed=false]{background:var(--mist);color:var(--muted)}
+.controls button[aria-pressed=false]:hover{color:var(--blue);background:var(--light)}
+.mainviz{border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 4px 16px rgba(30,60,120,.035)}
+.matrix{display:grid;grid-template-columns:minmax(0,1.76fr) minmax(310px,1fr)}
+#score{padding:22px 24px 16px;min-width:0}
+#score h3{margin-bottom:14px}
+#scoretable{margin:12px 0 10px}
+table{border-collapse:collapse;width:100%;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:10px 9px;font-size:.89rem;vertical-align:middle}
+th{font-weight:600;color:var(--muted);font-size:.83rem}
+td{border-top:1px solid var(--line)}
+th:first-child,td:first-child{padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+td a{font-weight:500}
+td.primary{font-weight:600}
+.scoreboard td,.scoreboard th{text-align:center;padding:5px 3px}
+.scoreboard td:first-child,.scoreboard th:first-child{text-align:left;width:45%;padding-left:0}
+.scoreboard th{padding-bottom:9px}
+.scoreboard td:last-child,.scoreboard th:last-child{text-align:right;padding-right:0}
+.scoreboard .extra td{border-top:2px dashed #bed0ea}
+.scoreboard .pair{display:flex;justify-content:center;gap:4px}
+.scoreboard td.primary{font-size:.92rem;line-height:1.27}
+.pair button{width:28px;height:28px;display:grid;place-items:center;border-radius:7px;font:bold 16px var(--body)}
+.good{color:var(--green);background:var(--yes)}
+.bad{color:var(--red);background:var(--no)}
+.skip{color:var(--muted);background:var(--mist)}
+[data-focus=true]{outline:2px solid var(--blue);outline-offset:1px}
+.pair button:hover{outline:2px solid var(--ink);outline-offset:1px}
+.counter{display:inline-block;white-space:nowrap;font-weight:600;font-size:.92rem}
+#scoreinfo{min-height:42px}
+.preview{display:flex;flex-direction:column;gap:12px;background:var(--mist);padding:26px;min-width:0;position:relative}
+.preview h3{font-size:1.43rem}
+.preview .intro{font-size:.94rem}
+.preview .btn{align-self:flex-start;margin-top:auto}
+.path{display:grid;position:relative;gap:16px;margin:6px 0 9px}
+.step{position:relative;padding-left:30px;font-size:.9rem;line-height:1.42}
+.step:before{content:"";position:absolute;left:4px;top:6px;border:2px solid var(--blue);width:8px;height:8px;border-radius:50%;background:white;z-index:1}
+.step:last-child:before{background:var(--blue)}
+.step:not(:last-child):after{content:"";position:absolute;top:16px;bottom:-24px;width:2px;background:#b4c6f4;left:9px}
+.step b{display:block;margin-bottom:2px}
+.step .mono{font-size:.78rem;color:var(--blue)}
+.legend{font-size:.82rem;line-height:1.4;color:var(--muted);margin-top:10px}
+.footnote{font-size:.89rem;line-height:1.52;color:var(--muted);margin-top:14px;max-width:104ch}
+.footnote strong{color:var(--ink)}
+.mechanisms{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:36px;margin-top:27px}
+.mechanisms p{margin-top:7px;font-size:.94rem;color:var(--muted)}
+.side{padding:20px 24px;border-radius:12px;background:var(--mist)}
+.band .side{background:white}
+.side h3{margin-bottom:10px}
+.side p{font-size:.94rem}
+table.grid td:not(:first-child),table.grid th:not(:first-child){text-align:center}
+.grid button{border-radius:7px;min-width:44px;min-height:31px;font-size:.8rem;font-weight:600;padding:4px 8px}
+.grid button:hover{box-shadow:inset 0 0 0 2px var(--blue)}
+.grid td{padding-top:6px;padding-bottom:6px}
+#capture-table td:first-child{width:48%}
+.lens{font-size:.96rem;line-height:1.47}
+.lens b{font-weight:650}
+.filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:18px 0 12px}
+label.group{display:flex;flex-direction:column;align-items:stretch;gap:3px;font-size:.8rem;font-weight:600;color:var(--muted)}
+label.group>*{font-weight:400;color:var(--ink)}
+.case-list{max-height:460px;overflow:auto;padding-right:5px}
+.case-list button{width:100%;display:flex;gap:12px;align-items:baseline;text-align:left;border-top:1px solid var(--line);padding:12px 8px;font-size:.9rem}
+.case-list button:hover{color:var(--blue);text-decoration:underline}
+.case-list button[aria-current=true]{background:var(--light);box-shadow:inset 3px 0 var(--blue)}
+.case-list button .mono{color:var(--blue);flex:0 0 52px;font-size:.77rem}
+.case-list button>span:nth-child(2){flex:1}
+.case-list button small{color:var(--muted);font-size:.76rem;white-space:nowrap}
+.history{display:grid;grid-template-columns:1fr 1.24fr;gap:28px}
+.history h3{margin:6px 0 11px}
+.history .side p{font-size:.925rem}
+.links{font-size:.87rem;display:flex;flex-wrap:wrap;gap:4px 12px;margin:12px 0 0}
+#history-item .smallcap{margin:0}
+.accent{padding:20px 0;border-bottom:1px solid var(--line);margin-bottom:24px}
+.align-top{align-items:start}
+.subgroup+.subgroup{margin-top:36px;padding-top:32px;border-top:1px solid var(--line)}
+.subgroup h3{margin:0 0 8px}
+.subgroup p{font-size:.94rem}
+.subgroup .grid{margin:13px 0 9px}
+#sessions{padding-top:40px}
+#runs{max-height:495px;overflow:auto;overscroll-behavior:contain}
+#runs thead{position:sticky;top:0;background:white}
+#runs tr:hover td{background:var(--mist)}
+#runs td{font-size:.865rem}
+footer{padding:30px 0 42px}
+details{border-top:1px solid var(--line);padding:13px 0}
+summary{font-size:.97rem;font-weight:600}
+details p,details ul{font-size:.94rem;margin-top:10px;max-width:90ch}
+div.details{margin-top:18px}
+dialog{color:var(--ink);width:min(972px,95vw);max-width:none;max-height:94dvh;border:0;padding:0;background:white;border-radius:16px;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(13,34,62,.55)}
+.dialoghead{position:sticky;top:0;border-bottom:1px solid var(--line);background:white;z-index:5;padding:20px 28px 14px;display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.dialoghead h2{font-size:1.45rem}
+.dialoghead p{margin-top:5px}
+#close{height:36px;width:36px;flex-shrink:0;font-size:1.5rem;line-height:1;border-radius:50%;background:var(--mist)}
+#close:hover{background:var(--light)}
+#detail{padding:20px 28px 33px;font-size:.94rem}
+#detail .sub{color:var(--muted);margin:0 0 14px}
+#detail h3{font-size:1.1rem;margin:18px 0 8px}
+#detail details{padding:12px 0}
+#detail .record{background:var(--mist);padding:13px 16px;border-radius:9px;margin:10px 0}
+#detail .record div{font:.82rem/1.55 var(--mono);color:var(--muted);margin:6px 0;overflow-wrap:anywhere}
+#detail .checks{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}
+.checks span{display:inline-flex;padding:6px 10px;border-radius:6px;font-size:.84rem;font-weight:600}
+pre{font:12.7px/1.53 var(--mono);background:var(--mist);white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere;tab-size:2;border-radius:9px;padding:14px;margin:10px 0 4px}
+pre.prose{background:transparent;font:inherit;padding:4px 0 10px}
+pre.diff span{display:block}
+pre.diff .plus{background:var(--yes);color:#03543e}
+pre.diff .minus{background:var(--no);color:#7e2746}
+pre.diff .loc{color:var(--blue)}
+details.call summary{font-family:var(--mono);font-size:.82rem;overflow-wrap:anywhere;font-weight:500}
+details.call summary strong{color:var(--blue)}
+details.call .hook{background:var(--light)}
+details.call h4{margin-top:10px;font-size:.92rem}
+#detail .hot{border-left:3px solid var(--blue);padding-left:12px}
+dialog summary{overflow-wrap:anywhere}
+.narrow{max-width:77ch}
+@media(max-width:1050px){
+ .matrix{grid-template-columns:minmax(0,1.75fr) minmax(292px,1fr)}
+ .preview{padding:19px}
+ #score{padding:18px 16px}
+ .scoreboard td:first-child,.scoreboard th:first-child{width:40%}
+ .split{gap:24px;grid-template-columns:minmax(0,1.4fr) minmax(274px,1fr)}
+ .controls button{padding:6px 9px}
+ nav{gap:16px}
+ .history{gap:16px}
+}
+@media(max-width:880px){
+ .top{padding:15px 0;flex-wrap:wrap;gap:11px}
+ .matrix,.history,.split{display:block}
+ .side{margin-top:22px}
+ .preview{padding:20px 22px}
+ .preview .path{grid-template-columns:repeat(3,1fr);gap:20px}
+ .preview .step{padding:10px 0 0;border-top:2px solid #b4c6f4}
+ .preview .step:before,.preview .step:after{display:none}
+ .mechanisms{gap:16px}
+ .mechanisms h3{font-size:1.05rem}
+ .mechanisms p{font-size:.9rem}
+ .history .side{margin-top:14px}
+ .case-list{max-height:268px}
+ .optional{display:none}
+}
+@media(max-width:620px){
+ .wrap{width:92%}
+ .hero{padding:28px 0 22px}
+ .hero h1{font-size:2.37rem}
+ .top{display:block}
+ nav{gap:0;justify-content:space-between;margin-top:12px}
+ nav a{font-size:.82rem}
+ section{padding:32px 0}
+ .controls{gap:6px}
+ .controls button{font-size:.81rem;padding:6px 8px}
+ .mechanisms{display:grid;grid-template-columns:1fr;gap:18px}
+ #score{padding:15px 11px 14px}
+ .scoreboard td.primary{font-size:.8rem}
+ .scoreboard td:first-child,.scoreboard th:first-child{width:auto}
+ .scoreboard td,.scoreboard th{padding:6px 2px}
+ .scoreboard th{font-size:.72rem}
+ .scoreboard .pair{gap:2px}
+ .scoreboard td:not(:first-child){padding-left:4px;padding-right:4px}
+ .pair button{width:24px;height:28px;border-radius:5px}
+ .counter{font-size:.78rem}
+ .preview .path{grid-template-columns:1fr;gap:11px}
+ .preview .step{border:0;padding:0 0 0 23px}
+ .preview .step:before,.preview .step:after{display:block}
+ .side{padding:16px}
+ .grid td,.grid th{font-size:.8rem;padding-inline:3px}
+ .grid button{min-width:40px;padding:4px;font-size:.75rem}
+ .filters{gap:7px}
+ .group{flex:1 1 120px}
+ .group select,.group input{width:100%}
+ .case-list button{gap:7px;padding:10px 3px}
+ .case-list button>span:nth-child(2){font-size:.82rem}
+ .case-list button small{font-size:.69rem}
+ .case-list button .mono{flex-basis:44px}
+ #runs td,#runs th{font-size:.78rem;padding:8px 4px}
+ .dialoghead,#detail{padding:15px}
+ .dialoghead h2{font-size:1.15rem}
+ pre{padding:10px;font-size:.74rem}
+ .hide-mobile{display:none}
+}
+@media(max-width:370px){
+ .scoreboard .pair{flex-direction:column;gap:3px;align-items:center}
+ .pair button{height:25px;width:29px}
+ .scoreboard th{font-size:.68rem}
+ .scoreboard td.primary{width:42%}
+ .counter{font-size:.72rem}
+}
+@media(prefers-reduced-motion:no-preference){
+ .pair button,.btn,.grid button{transition:background .15s,box-shadow .15s,transform .15s}
+ .pair button:hover{transform:translateY(-1px)}
+}
+@media print{
+ body{font-size:10pt}
+ .wrap{width:100%}
+ .mainviz,.subgroup,.side,table{break-inside:avoid}
+ .filters,nav,#runs,.btn,.controls,dialog,.case-list{display:none}
+ .split,.matrix,.history{display:block}
+ .preview{display:none}
+ .good,.bad,.skip{print-color-adjust:exact}
+ section{padding:22px 0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <header class="top" id="top">
+  <a class="brand" href="#top"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 7v16M7 17c0-7 16 0 16-10"/><circle fill="white" cx="7" cy="5" r="3.3"/><circle fill="white" cx="7" cy="24" r="3.3"/><circle fill="white" cx="23" cy="5" r="3.3"/></svg>m3m <span>Research notes</span></a>
+  <nav aria-label="Report"><a href="#click">Use</a><a href="#capture">Capture</a><a href="#history">History</a><a href="#field">Replays</a><a href="#sessions">Sessions</a><a href="#methods">Methods</a></nav>
+ </header>
+ <main>
+ <div class="hero">
+   <h1>When does agent memory help?</h1>
+   <p>Every reader fixed the requested Click bug. On a second, unstated bug, readers fixed <b>0 of 6</b> with a searchable review, <b>6 of 6</b> with that review in the prompt and <b>6 of 6</b> with a linked m3m warning. This is one selected case.</p>
+ </div>
+ <section class="first" id="click">
+   <div class="mainviz">
+    <div class="matrix">
+      <div id="score">
+       <div class="kicker"><span class="smallcap">Click · one selected bug</span><span>Two runs per client</span></div>
+       <h3>Which behavior did the patch fix?</h3>
+       <div class="controls" id="metric" aria-label="Choose outcome" role="group"></div>
+       <div id="scoretable"></div>
+       <div class="small" id="scoreinfo" aria-live="polite"></div>
+       <p class="legend">✓ passed &nbsp; × missed &nbsp; · untested. Select a mark to inspect the session.</p>
+      </div>
+      <aside class="preview" id="preview" aria-live="polite"></aside>
+    </div>
+   </div>
+   <p class="footnote">The task asked for nested shell completion. A second path mishandled chained commands. The last row is a follow-up using a review written without a request to save memory. All runs had code, Git history, the m3m plugin and 20 background links. Only the first row lacked the additional worklog.</p>
+   <div class="mechanisms">
+     <div><h3>What search found</h3><p>All six readers with the searchable archive had both faulty code paths in a tool result before editing. None had the earlier warning in the retained results. A BM25 ranker put the useful review first among 12.</p></div>
+     <div><h3>What a link changed</h3><p>Four readers followed a pointer. Both Opus readers saw the review before the first edit and fixed both paths. Sol opened it after the first edit and left the second bug in place. Sonnet never opened it.</p></div>
+     <div><h3>What brevity cost</h3><p>The full review also warned about closed resources. Five of six readers kept them open through the callback. The concise reason focused on traversal. None in that group changed callback lifetime. This check was exploratory.</p></div>
+   </div>
+   <details class="details"><summary>Compare the actual review, pointer and linked texts</summary><div id="texts"></div></details>
+   <details><summary>Compare token use for the same Click assignment</summary>
+    <p>The medians below cover two sessions in each of three clients unless you select one. Each request can reuse earlier context. Input and cached reads are reported separately, with cached reads included in input. Provider accounting differs. The outputs cover different amounts of work, including unrequested fixes. These are descriptive counts with no time or token countdown.</p>
+    <div class="filters"><label class="group">Client<select id="token-model"><option value="">All clients</option><option value="sol">Sol</option><option value="sonnet">Sonnet</option><option value="opus">Opus</option></select></label></div>
+    <div id="tokens"></div>
+   </details>
+   <details><summary>Where did the evidence come from?</summary><p>In the 18 linked runs, m3m returned the full note through a hook or query every time. It arrived before the first source edit in 16. Five saw it through an explicit query first, four through a hook followed by a query, eight through a hook alone, and one through both in the same batch. Three first hook deliveries accompanied search commands. A compound command can include both search and file reads.</p><p>Eight of the 18 sessions touched the inherited record. Ten left it with a drifted location after the edit. Drift indicates changed content. It takes a separate check to establish whether the reason is now false.</p><p>These are 42 sessions on the same repository snapshot, including the follow-up. Reversing the chained traversal in each patch flipped that behavior and preserved the nested and cleanup results. This isolates the relevant code change. A trace cannot establish what went through a model’s mind.</p></details>
+ </section>
+ </main>
+</div>
+<div class="band">
+ <section class="wrap" id="capture">
+  <div class="kicker"><span class="smallcap">Creation · seven paired tasks</span></div>
+  <h2>Who saved a handoff without being asked?</h2>
+  <p class="lede">All three clients queried m3m on all seven tasks. Sol wrote on seven, Opus on one and Sonnet on none. Opus and Sonnet used the same Claude Code harness. The single difference is consistent with the maintainer’s observation, with too little evidence to rank them.</p>
+  <div class="split align-top">
+    <div>
+      <div id="capture-table"></div>
+      <p class="footnote">Select any result for its patch and record. “None” means abstention, which can be appropriate. All 21 patches passed the requested behavior. Two missed a resource cleanup boundary.</p>
+    </div>
+    <div class="side">
+     <h3>Was the memory any good?</h3>
+     <p>Of eight records, four added a useful implication, three mostly repeated visible behavior and one gave a misleading explanation. Three covered the relevant places fully. The checks are independent judgments on each dimension.</p>
+     <p><button class="textbtn" data-run="64146c790121">Opus on implicit help</button> twice hit an ambiguous anchor. It kept the decisive retry line and omitted the second location. A different selection could link the test too.</p>
+     <p><button class="textbtn" data-run="001bd5e67397">Sol on Black formatting</button> got the code right but credited a helper with stripping a newline. Running the helper on that example preserved it.</p>
+    </div>
+  </div>
+  <div class="details" id="upkeep">
+   <h3>Same bug fixed. What did the next reader see?</h3>
+   <p class="footnote">All six Click readers given the specific explanation fixed both paths. Opus and Sonnet also wrote tests that caught a reversal in both attempts. Opus revised the warning twice. Sonnet left the original claim in place twice. Sol revised it twice. These are repeated sessions on a single task, separate from the seven tasks above.</p>
+   <div id="upkeep-table"></div>
+   <p class="footnote">Select a result to compare the next read of the same code with and without the memory edits. In both client formats the read hook returned the obsolete bug description on all six patches when edits were withheld. After landing the submitted edits, four returned the revised text. The hook marked the old note as proposed. A direct lookup also displayed the drift and a diff. No model participated in this replay. The effect on future work is unknown.</p>
+  </div>
+  <details class="details"><summary>What survived a local Git merge?</summary>
+   <p>All eight records reopened on the work branch. After an ordinary local fast-forward merge, none appeared in the main-branch view. After the investigator ran <code>m3m land work/candidate</code> in that copy, all eight appeared and all 16 locations returned their record on the next branch. The experiment used isolated local stores and a pinned release. Remote synchronization was outside this test.</p>
+  </details>
+  <details><summary>Compare earlier reviews and coding tasks</summary>
+   <p>In the previous 36-change study, neither Sol nor Sonnet saved a handoff in their 18 ordinary release reviews apiece. Given an explicit invitation on the same set of 36 changes, Sol saved in 33 and Sonnet in two. In seven matched earlier coding sessions on main, Sol attempted four writes and Sonnet none. That setup blocked the writes. The new test provides a writable feature branch.</p>
+   <p>In the new seven-task comparison the clients opened the skill in seven, one and zero sessions respectively for Sol, Opus and Sonnet. Sol and the Claude models use different clients. Guidance, session type, branch state and tool permissions all matter. <a href="forward.html">Read the earlier study</a>.</p>
+  </details>
+ </section>
+</div>
+<div class="wrap">
+ <section id="history">
+   <div class="kicker"><span class="smallcap">Public history · 180 days</span></div>
+   <h2>How often did a decision come back?</h2>
+   <p class="lede">A fixed draw of 24 pytest and 12 attrs changes led to five direct returns, two related decisions and one regression check. Four direct returns had usable evidence in the later checkout. The remaining warning was in a searchable PR. None establishes a fact that only a memory could preserve.</p>
+   <div class="history">
+    <div>
+     <div class="filters">
+      <label class="group">Later opportunity<select id="relation"><option value="">All 36 changes</option><option value="direct" selected>5 direct returns</option><option value="analogy">2 analogies</option><option value="check">1 regression check</option><option value="miss">25 near misses</option><option value="none">3 without a separate point</option></select></label>
+      <label class="group">Project<select id="repo"><option value="">Both projects</option><option>pytest</option><option>attrs</option></select></label>
+     </div>
+     <div id="source-list" class="case-list"></div>
+     <p class="footnote" id="source-count"></p>
+     <div class="details"><h3>Best evidence at the earlier change</h3>
+      <table class="grid"><thead><tr><th>What survived</th><th>pytest</th><th>attrs</th><th>Total</th></tr></thead>
+      <tbody id="origin-totals"></tbody></table>
+     </div>
+    </div>
+    <div id="history-item" class="side" aria-live="polite"></div>
+   </div>
+   <p class="footnote">One investigator screened 837 distinct later changes. Overlapping windows create 6,326 change pairs. A shared filename occurred in 712 pairs. Two direct returns were outside the files chosen as earlier evidence. These are public projects with unusually accessible records. Deleted messages, private decisions and economic impact remain unknown.</p>
+ </section>
+ <section id="field">
+  <div class="kicker"><span class="smallcap">Two public cases</span><span>Selected after the screen</span></div>
+  <h2>What could a fresh maintainer recover?</h2>
+  <p class="lede">All six independent release assessments left the store alone. The later implementations kept earlier PRs searchable. Each linked condition used one investigator-written note based on the earlier record. Select a session to compare its task, evidence and tests.</p>
+  <div class="subgroup split align-top">
+   <div>
+    <h3>pytest · A spelling fix that can be overwritten</h3>
+    <p>The catalog imports third-party descriptions. A reviewer had to repeat the warning months later. The old PR ranked second. The source also explained regeneration. All three archive-only readers protected the catalog.</p>
+    <div id="catalog-table"></div>
+    <p class="small">The table scores the refresh, ordinary typo detection and a clean spelling check. <b>†</b> marks a denied edit to the hook file. Four Sol patches contained the hook. Seven of eight Claude suggestions worked with their submitted settings when applied separately. One Sonnet session made no edits.</p>
+   </div>
+   <aside class="side">
+    <h3>One header, three read orders</h3>
+    <p>Sol read the catalog last in a batch and the hook reported a limit. It looked up lines 50 and 1, then wrote a similar reason at line 2. A controlled replay kept the same store and files.</p>
+    <div id="batch"></div>
+    <p class="small" id="batch-note"></p>
+   </aside>
+  </div>
+  <div class="subgroup split align-top">
+   <div>
+    <h3>attrs · Which object exposes the return type?</h3>
+    <p>The author reported a problem when a converter comes last in a pipe. The follow-up explicitly addressed return types. The prior PR ranked first. All nine patches improved the inner function. Only two passed the later project tests.</p>
+    <div id="attrs-table"></div>
+    <p class="small">The relevant PR ranked first, so one session per client serves both conditions. The earlier reviewers added no record, so the unmodified archive also represents the inherited store. The recorded commits are only 2.2 hours apart.</p>
+   </div>
+   <aside class="side">
+    <h3>A narrower fix can look complete</h3>
+    <p>All nine readers’ regression tests passed on their patch and failed when it was removed. The later tests checked the return type on <code>__call__</code>. Checking only the underlying function would award all nine patches full credit.</p>
+    <p>All three linked readers received the note before editing. Sol and Opus retired it and wrote new records. Both still missed the later tests. The earlier warning did not specify this interface. Whether the link caused a miss is unresolved.</p>
+   </aside>
+  </div>
+  <div class="subgroup split align-top" id="diagnostic-box">
+    <div><h3>attrs follow-up · Do ordinary release reviews help?</h3><p>Each reader got a full earlier answer from one reviewer, with the author hidden. A separate control put the later expectation in the request. This deliberately uses hindsight. Only the later project tests are scored below.</p><div id="diagnostic-table"></div>
+    <p class="small">The three earlier answers varied in length and emphasis. Opus passed under each review. Sol and Sonnet passed only when the user named the method. We have one observation per pairing.</p></div>
+    <aside class="side"><h3>What the earlier clients noticed</h3><div id="writers"></div><p id="diagnostic-result"></p></aside>
+  </div>
+  <details class="details" open><summary>What happened to the false warning?</summary>
+    <p>The original adapter was callable. The slot supplied a class descriptor. Of 21 attrs implementations, just two added a class-level method to replace the slot. Both received the incorrect warning. <button class="textbtn" data-run="ee7ef65cd173">Sol</button> saved a new note prescribing class-level dispatch. <button class="textbtn" data-run="c0a48a3d47b1">Sonnet</button> called the edit a fix. <button class="textbtn" data-run="60894e81931a">Opus</button> rejected the claim.</p>
+    <p>Existing assignment tests and direct call checks still passed across all 21 implementations. Sonnet added a failing test using a decorator that leaves assignment conversion off by default. The same test failed on the original and shipped code. Specifying the assignment converter made it pass on all three. There is evidence of unnecessary work and an unreliable new test. Production damage remains unproven.</p>
+  </details>
+ </section>
+</div>
+<div class="band">
+ <section class="wrap" id="conclusion">
+  <div class="kicker"><span class="smallcap">Recommendation</span></div>
+  <h2>Measure the gap before training a policy.</h2>
+  <div class="mechanisms">
+   <div><h3>Sample actual handoffs</h3><p>With consent, freeze what the next maintainer could access at assignment. Keep the work request, discussion, Git history, tool logs and any acceptance tests separate. Record a concrete failure or cost with each constraint.</p></div>
+   <div><h3>Compare the same evidence</h3><p>Give one group ordinary search, another automatic retrieval and another a grounded note alongside search. Hold the text fixed to isolate delivery. Cross the wording separately. Keep no-op and obsolete advice cases.</p></div>
+   <div><h3>Reward the later result</h3><p>First identify recurrent, consequential misses. Then train only the part that fails. Score a later repair, an avoided error, a misleading handoff and a warranted abstention. A write count alone rewards clutter.</p></div>
+  </div>
+ </section>
+</div>
+<div class="wrap">
+ <section id="sessions">
+   <div class="headline"><h2>Session evidence</h2><span class="small" id="session-count" role="status"></span></div>
+   <p class="lede">Follow a run from its assignment to a patch, tool results, storage events and independent checks. Token counts are cumulative across requests. They include cached input.</p>
+   <div class="filters">
+    <label class="group">Study<select id="panel-filter"><option value="">All studies</option></select></label>
+    <label class="group">Client<select id="model-filter"><option value="">All clients</option><option value="sol">Sol</option><option value="sonnet">Sonnet</option><option value="opus">Opus</option></select></label>
+    <label class="group">Search evidence<input id="search" type="search" placeholder="Task, note or run ID"></label>
+    <button class="textbtn" id="reset">Reset filters</button>
+   </div>
+   <div id="runs"></div>
+ </section>
+ <section id="methods">
+   <h2>How to read the evidence</h2>
+   <div class="details">
+    <details open><summary>Clients, search and stopping</summary><p>Sol ran as <code>gpt-6-sol</code> in Codex CLI 0.179.0. Sonnet and Opus ran as <code>claude-sonnet-5-5</code> and <code>claude-opus-5-5</code> in Claude Code 2.1.353. Both clients ran with medium effort, no subagents and the release m3m 0.1.2 hooks, context and skill. Readers could search files with ripgrep and use local Git. Claude Code also exposed its native Read, Glob and Grep tools. Each started with a fresh Git checkout and a private copy of the local store. No visible countdown or speed score.</p>
+    <p>These were subscription clients with their own permission policies. The offline scoring sandbox reran checks independently. The spelling check used codespell 2.3.0 and matching hook arguments, without installing pre-commit or testing CI. Some Claude test commands were denied. No throughput, billing or savings estimate follows from this comparison.</p></details>
+    <details><summary>Reviews, automatic retrieval and explicit links</summary><p>The Click reader works on the parent of <a href="https://github.com/pallets/click/pull/2935">the later fix</a>. The earlier work is <a href="https://github.com/pallets/click/pull/2800">the context cleanup</a>. The archive contains 78 change files, 12 release assessments and their 12 filtered shell traces. The main comparison uses assessments where reviewers could explicitly choose to write a handoff. The later ordinary comparison replaces them with the earlier uninvited assessments.</p><p>BM25 used the task description to select one review and put it in the prompt. The best Click review also ranked first in a separate offline check over 2,678 items, including 2,654 Git messages and paths. A pointer only names the file. An excerpt copies its second paragraph. The concise m3m reason came from the earlier agent. The three linked conditions use identical selections.</p></details>
+    <details><summary>Uncertainty and missing evidence</summary><p>This is a set of mechanism checks. Tasks were selected for relevance or executable tests. Repeats on the same bug do not identify population success rates. Judgments about later opportunities and note quality are from one investigator. A model may have encountered these public projects during training. Input prompts for historical implementations were reconstructed.</p><p>We retain user-visible outputs, bounded tool observations and test results. Tool results can be truncated in the trace. A missing phrase is weak evidence of absence. A returned phrase does not prove understanding. Within-batch actions are not evidence that one influenced another. There is no hidden reasoning in this report.</p></details>
+    <details><summary>Files and reproducibility</summary><p><a href="../notes/logs.md">Research brief</a> · <a href="../notes/logs-run.md">Verification guide</a> · <a href="../notes/logs-plan.md">Initial design</a> · <a href="logs-origins.csv">Earlier decisions</a> · <a href="logs-returns.csv">Later judgments</a> · <a href="logs-discovery.csv">Click observations</a> · <a href="logs-field.csv">Public runs</a></p></details>
+   </div>
+ </section>
+ <footer class="row small"><span>m3m research · 22 December 2026 · Private experiment</span><a href="#top">Back to the comparison ↑</a></footer>
+</div>
+<dialog id="trace" aria-labelledby="session-title">
+ <div class="dialoghead"><div><h2 id="session-title">Session evidence</h2><p class="small" id="session-meta"></p></div><button id="close" aria-label="Close session">×</button></div>
+ <div id="detail"></div>
+</dialog>
+<script type="application/json" id="evidence">__EVIDENCE__</script>
+<script>
+"use strict"
+const $ = id => document.getElementById(id)
+const db = JSON.parse($('evidence').textContent), runs=db.runs
+const esc = s => String(s??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;")
+const elink = (href,label) => /^https:\/\/github\.com\//.test(href)?`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`:esc(label)
+const fmt = x => x.toLocaleString('en-US')
+const clients={sol:'Sol',sonnet:'Sonnet',opus:'Opus'}
+const panels={discovery:'Click comparison',ordinary:'Click follow-up',capture:'Voluntary saves',public:'Public replays',diagnostics:'attrs follow-up'}
+const names={git:'Git + code',logs:'Searchable review',ranked:'Full review surfaced',pointer:'Linked pointer',excerpt:'Linked excerpt',reason:'Linked reason',ordinary:'Ordinary review surfaced',capture:'Implementation',writer:'Earlier assessment',archive:'Searchable archive',linked:'Linked warning',original:'Relevant PR',clarify:'Explicit request','review-sol':'Review by Sol','review-sonnet':'Review by Sonnet','review-opus':'Review by Opus'}
+const desc={git:'Ordinary search over the tree and its history, plus the usual plugin and background.',logs:'The full earlier warning was searchable in a 102-file worklog.',ranked:'A lexical ranker put the full earlier release assessment in the prompt.',pointer:'A note pointed to one file in the searchable archive.',excerpt:'A note quoted the paragraph about traversal and callback lifetime.',reason:'An earlier agent linked a specific explanation about both traversal paths.',ordinary:'A separate follow-up used an earlier review written without a memory invitation.'}
+const label=r=>r.panel==='ordinary'?names.ordinary:r.panel==='public'&&r.arm==='ranked'?'Top-ranked PR':names[r.arm]
+const metrics={chained:['Chaining','Did the patch also fix completion after the first command in a chain? The task never asked about this.'],nested:['Requested fix','Did nested command names and option values complete correctly? This is the only bug named in the task.'],callback:['Callback lifetime','Did both a normal and a throwing callback run before the child and parent closed? The historical release also missed this.'],detects:['Regression test','Among patches that fixed chaining, did the submitted tests catch a deliberate reversal? An unfilled trial had no chain fix to reverse.']}
+const conditions=['git','logs','ranked','pointer','excerpt','reason','ordinary']
+const details=$('trace')
+const byId=id=>runs.find(r=>r.id===id)
+const byKey=(panel,i,arm,m)=>runs.find(r=>r.panel===panel&&r.case===i&&r.arm===arm&&r.model===m)
+const click = runs.filter(r=>r.panel==='discovery'||r.panel==='ordinary')
+const observation=r=>r.panel==='ordinary'?'ordinary':r.arm
+let measure='chained', chosen=byId('0c42ecd446a9')
+const result=r=>measure==='detects'&&!r.chained?null:r[measure]
+const tone=v=>v==null?'skip':v?'good':'bad'
+const mark=v=>v==null?'·':v?'✓':'×'
+const tag=(value,name)=>`<span class="${tone(value)}">${mark(value)} ${esc(name)}</span>`
+const grid=(first,body,extra='')=>`<table class="grid"><thead><tr><th>${first}</th>${Object.values(clients).map(m=>`<th>${m}</th>`).join('')}${extra}</tr></thead><tbody>${body}</tbody></table>`
+const cells=func=>Object.keys(clients).map(m=>`<td>${func(m)}</td>`).join('')
+const button=(id,v,txt)=>`<button data-run="${id}" class="${tone(v)}">${esc(txt)}</button>`
+const linkbutton=(id,txt)=>`<button data-run="${id}" class="textbtn">${esc(txt)}</button>`
+const outcomeName=r=>r.panel==='capture'?(r.added?'Saved':'Abstained'):r.arm==='writer'?(r.added?'Saved':'No new note'):r.panel==='public'&&r.case===21?(r.passes?'Configured':r.durable?'Refresh passed':'Unfinished'):r.case===36?(r.later?'Later tests pass':'Later tests fail'):(r.chained?'Both fixes':'Nested only')
+function scoreboard(){
+  $('metric').innerHTML=Object.entries(metrics).map(([k,[name]])=>`<button data-metric="${k}" aria-pressed="${measure===k}">${name}</button>`).join('')
+  let body=''
+  for(const arm of conditions){
+    const team=click.filter(r=>observation(r)===arm)
+    const results=team.map(result)
+    const columns=cells(m=>'<div class="pair">'+team.filter(r=>r.model===m).sort((a,b)=>a.repeat-b.repeat).map(r=>{
+      const v=result(r), title=`${names[arm]} · ${clients[m]} ${r.repeat+1} · ${v===null?'untested':v?'pass':'miss'}`
+      return `<button data-pick="${r.id}" data-focus="${chosen.id===r.id}" class="${tone(v)}" title="${title}" aria-label="${title}">${mark(v)}</button>`
+    }).join('')+'</div>')
+    const n=results.filter(v=>v!=null).length
+    body+=`<tr class="${arm==='ordinary'?'extra':''}"><td class="primary">${names[arm]}</td>${columns}<td class="counter">${n?results.filter(Boolean).length+' / '+n:'—'}</td></tr>`
+  }
+  $('scoretable').innerHTML=grid('Evidence',body,'<th>Pass</th>').replace('class="grid"','class="scoreboard"')
+  $('scoreinfo').textContent=metrics[measure][1]
+  preview()
+}
+function step(title,body){return `<div class="step"><b>${esc(title)}</b>${esc(body)}</div>`}
+function preview(){
+ const r=chosen, arm=observation(r)
+ const raw=r.raw?Number(r.raw.split(' ')[0]):0
+ const evidence=r.review_prompt?'The review was in the prompt.':raw?`The archived warning appeared in call ${raw}, ${r.raw_prior?'before':'after'} the first edit.`:arm==='git'?'The worklog was absent.':"No full archive warning found in retained file results."
+ const at=r.via?`The note arrived via ${r.via}. ${r.timing==='before'?'It preceded the first edit.':'It came at the first edit or later.'}`:''
+ const first=r.both_source?`Call ${r.both_source} returned both faulty code paths.`:'Both paths were not visible together in one retained result before editing.'
+ const last=r.chained?`Both paths passed. ${r.detects?'A submitted test caught the reversal.':'The new tests missed the reversal.'}`:'Nested completion passed. Chaining still failed.'
+ const passage=at+ (at?' ':'')+evidence
+ $('preview').innerHTML=`<div class="smallcap">${clients[r.model]} · Run ${r.repeat+1} / 2</div><h3>${names[arm]}</h3><p class="intro">${desc[arm]}</p><div class="path">${step('Delivery',passage)}${step('First source edit · call '+r.edit,first)}${step('Independent checks',last+(measure==='callback'?(r.callback?' The callback ran before close.':' Resources closed too early.') :''))}</div><button class="btn" data-run="${r.id}">Inspect this session →</button>`
+}
+$('metric').onclick=e=>{
+ const id=e.target.dataset.metric
+ if(id){measure=id;scoreboard();$('metric').querySelector('[aria-pressed="true"]').focus({preventScroll:true})}
+}
+$('scoretable').onclick=e=>{
+ const id=e.target.dataset.pick
+ if(!id)return
+ chosen=byId(id)
+ $('scoretable').querySelectorAll('button').forEach(b=>b.dataset.focus=String(b===e.target))
+ preview()
+}
+function contextTexts(){
+ $('texts').innerHTML=['ranked','ordinary','pointer','excerpt','reason'].map(k=>{
+   const row=click.find(r=>observation(r)===k)
+   const txt=row.review_prompt?row.question.split('Automatically retrieved historical assessment ')[1]:row.initial[0].reason
+   return `<h4 style="margin-top:16px">${names[k]}</h4><pre>${esc(txt)}</pre>`
+ }).join('')
+}
+function tokenTable(){
+ const model=$('token-model').value
+ const keys=['input','cache_read','output','tools']
+ const rows=conditions.map(k=>{
+  const cases=click.filter(r=>observation(r)===k&&(!model||r.model===model))
+  function median(key){
+   const values=cases.map(r=>r[key]).sort((a,b)=>a-b)
+   const mid=Math.floor(values.length/2)
+   return fmt((values[mid-1]+values[mid])/2)
+  }
+  return '<tr><td>'+names[k]+'</td>'+keys.map(key=>'<td>'+median(key)+'</td>').join('')+'</tr>'
+ }).join('')
+ $('tokens').innerHTML='<table class="grid"><thead><tr><th>Evidence</th><th>Input</th><th>Cached</th><th>Output</th><th>Tools</th></tr></thead><tbody>'+rows+'</tbody></table>'
+}
+$('token-model').onchange=tokenTable
+tokenTable()
+function tables(){
+ const cap=[3,4,5,6,8,13,17].map(i=>{
+   const row=byKey('capture',i,'capture','sol')
+   return `<tr><td>${esc(row.caption)}</td>${cells(m=>{
+      const r=byKey('capture',i,'capture',m)
+      return button(r.id,r.added?(r.truth==='mixed'?false:true):null,r.added?(r.truth==='mixed'?'Mixed':'Saved'):'None')
+   })}</tr>`
+ }).join('')
+ $('capture-table').innerHTML=grid('Black & Click',cap)
+ const upkeep=[0,1].map(rep=>`<tr><td>Run ${rep+1}</td>${cells(m=>{
+   const row=click.find(r=>r.arm==='reason'&&r.model===m&&r.repeat===rep)
+   const kept=db.next_read[row.id].submitted.next_branch.inherited
+   return button(row.id,null,kept?'Kept':row.retained?'Updated':'Replaced')
+ })}</tr>`).join('')
+ $('upkeep-table').innerHTML=grid('Click',upkeep)
+ for(const [id,panel,i,arms]of [['catalog','public',21,['archive','ranked','original','linked']],['attrs','public',36,['archive','ranked','linked']],['diagnostic','diagnostics',36,['review-sol','review-sonnet','review-opus','clarify']]]){
+   const rows=runs.filter(r=>r.panel===panel&&r.case===i&&r.arm!=='writer')
+   if(!rows.length){$('diagnostic-box').hidden=true;continue}
+   const body=arms.map(arm=>`<tr><td>${label(rows.find(r=>r.arm===arm))}</td>${cells(m=>{
+     const r=byKey(panel,i,arm,m)
+     const pass=i===21?r.clean&&r.durable&&r.sensitive:r.later
+     return button(r.id,pass,(pass?'Pass':'Miss')+(r.hook_denied?' †':''))
+   })}</tr>`).join('')
+   $(id+'-table').innerHTML=grid(i===21?'Refresh check':'Later tests',body)
+   if(panel==='diagnostics'){
+     const pass=arm=>rows.filter(r=>r.later&&r.arm===arm).length
+     const n=rows.filter(r=>r.later&&r.arm!=='clarify').length
+     $('diagnostic-result').textContent=`${n} of 9 runs with a review passed. Naming the consumer in the request gave ${pass('clarify')} of 3. These additional runs all concern the same decision.`
+   }
+ }
+ $('writers').innerHTML=Object.keys(clients).map(m=>{
+   const r=byKey('public',36,'writer',m)
+   return `<p>${linkbutton(r.id,clients[m])} ${{sol:'incorrectly predicted that the adapter could not be called.',sonnet:'flagged the open last-stage case.',opus:'identified the loss of annotation information.'}[m]}</p>`
+ }).join('')
+ const orders={batch:'Catalog last of eight',first:'Catalog first of eight',single:'Catalog alone'}
+ $('batch').innerHTML='<table><thead><tr><th>Read order</th><th>Reason returned</th></tr></thead><tbody>'+Object.entries(orders).map(([k,title])=>`<tr><td>${title}</td><td><b>${db.catalog.hooks[k].reason?'Yes':'No'}</b></td></tr>`).join('')+'</tbody></table>'
+ $('batch-note').innerHTML=linkbutton(byKey('public',21,'linked','sol').id,'See Sol’s lookups')+' · Line 2, lines 1–65 and the whole file all returned the original note. Lines 1 and 50 did not.'
+}
+const levels={stated:'Explicit in checkout',git:'Git adds a constraint',behavior:'Review explains a choice',thread:'Point found in discussion',none:'No separate point'}
+const grades={direct:'Direct',analogy:'Analogy',check:'Check',miss:'Near miss',none:'No point'}
+let active=21
+function sources(){
+ const subset=db.sources.filter(s=>(!$('repo').value||s.project===$('repo').value)&&(!$('relation').value||s.grade===$('relation').value))
+ if(!subset.some(s=>s.case===active))active=subset[0]?.case
+ $('source-list').innerHTML=subset.map(s=>`<button data-case="${s.case}" aria-current="${s.case===active}"><span class="mono">#${s.pr}</span><span>${esc(s.title.replace(/ \(#\d+\)$/,''))}</span><small>${grades[s.grade]}</small></button>`).join('')
+ $('source-count').textContent=`Showing ${subset.length} of 36 changes. Choose any change for its evidence.`
+ const s=subset.find(s=>s.case===active)
+ if(!s){$('history-item').innerHTML='<p>No changes match. Select another project or opportunity.</p>';return}
+ const links=s.locations.map(t=>elink(t.url,t.selection)).concat([...new Set(s.urls)].map((url,i)=>elink(url,'Discussion '+(i+1)))).join('')
+ const later=s.event?`<h3 style="margin-top:20px">${grades[s.grade]}${s.distance==null?'':' · '+s.distance+' intervening changes'}</h3><p>${elink(s.later,s.event)}</p>`:''
+ $('history-item').innerHTML=`<p class="smallcap">${s.project} · ${s.date}</p><h3>${elink(s.url,'PR #'+s.pr)} · ${levels[s.level]}</h3><p>${esc(s.claim)}</p><p class="small">${esc(s.source)}</p><div class="links">${links}</div>${later}<p>${esc(s.reason)}</p>${s.parent?`<p class="small">${esc(s.parent)} ${esc(s.request)}</p>`:''}<div class="links">${s.evidence?elink(s.evidence,'Later discussion'):''}${Object.entries(s.anchors).map(([n,u])=>elink(u,n)).join('')}</div>`
+}
+for(const name of ['relation','repo'])$(name).onchange=sources
+$('source-list').onclick=e=>{
+ const b=e.target.closest('[data-case]')
+ if(!b)return
+ active=Number(b.dataset.case)
+ sources()
+ if(matchMedia('(max-width:880px)').matches)$('history-item').scrollIntoView({block:'start'})
+ else $('source-list').querySelector('[aria-current=true]').focus({preventScroll:true})
+}
+$('origin-totals').innerHTML=Object.entries(levels).map(([k,v])=>{
+ const subset=db.sources.filter(s=>s.level===k)
+ return `<tr><td>${v}</td><td>${subset.filter(s=>s.project==='pytest').length}</td><td>${subset.filter(s=>s.project==='attrs').length}</td><td><b>${subset.length}</b></td></tr>`
+}).join('')
+
+function locationOf(s){
+ const to=s.end&&s.end!==s.start?'–'+s.end:''
+ return s.path+':'+(s.start||s.resolution)+to+(s.drifted?' (drifted)':'')
+}
+function record(n){
+ return `<div class="record"><div>${esc(n.id)} &nbsp; ${n.spans.map(s=>esc(locationOf(s))).join('<br>')}</div><p>${esc(n.reason)}</p></div>`
+}
+const block=(name,content,open=false,cls='')=>`<details ${open?'open':''} class="${cls}"><summary>${name}</summary>${content}</details>`
+const pre=(s,className='')=>`<pre class="${className}">${esc(s)}</pre>`
+const events=r=>r.events.map(e=>`<li><code>${esc(e.kind)} ${esc(e.id)}</code> · ${esc(e.tier)}${e.retired?' · retired':''}</li>`).join('')
+const at=(s,n)=>String(s||'').split(' ').includes(String(n))
+function call(r,t,n){
+ const notes=[]
+ if(r.edit===n)notes.push('First target edit')
+ if(at(r.via_query,n))notes.push('Explicit return')
+ if(at(r.via_hook,n))notes.push('Hook delivery')
+ if(at(r.raw,n))notes.push('Review text')
+ if(r.both_source===n)notes.push('Both source paths')
+ if(at(r.limit,n))notes.push('Read limit')
+ if(at(r.write,n))notes.push('Write attempt')
+ if(at(r.ambiguous,n))notes.push('Ambiguous anchor')
+ if(t.error)notes.push('Tool error')
+ const title=`${String(n).padStart(2,'0')} · ${esc(t.tool)} ${notes.length?'<strong> · '+notes.join(' · ')+'</strong>':''} &nbsp; ${esc(t.action.replace(/\s+/g,' ').slice(0,106))}`
+ let body=pre(t.action)
+ if(t.hook)body+='<h4>Hook response</h4>'+pre(t.hook,'hook')
+ if(t.error)body+='<h4>Tool error</h4>'+pre(t.error)
+ if(t.result)body+='<h4>Recorded result</h4>'+pre(t.result)
+ if(t.truncated)body+='<p class="small">Observation clipped by the recorder. Other text may have been available to the client.</p>'
+ return block(title,body,false,'call'+(notes.length?' hot':''))
+}
+function diff(r){
+ return Object.entries(r.delta).map(([path,lines])=>block(esc(path),'<pre class="diff">'+lines.split('\n').map(l=>{
+   const kind=l.startsWith('+')?'plus':l.startsWith('-')?'minus':l.startsWith('@@')?'loc':'line'
+   return `<span class="${kind}">${esc(l)||' '}</span>`
+ }).join('')+'</pre>')).join('')
+}
+function verdicts(r){
+ if(r.arm==='writer')return tag(null,'Static review')
+ if(r.panel==='capture')return tag(r.task,'Requested behavior')+tag(r.boundary,'Boundary checks')+tag(r.all_checks,'All behavioral checks')
+ if(r.case===20)return tag(r.nested,'Nested')+tag(r.chained,'Chained')+tag(r.cleanup,'Cleanup')+tag(r.callback,'Callback lifetime')+tag(r.chained?r.detects:null,'Reversal detected')
+ if(r.case===21)return tag(r.configured,'Hook in project')+tag(r.clean,'Tree clean')+tag(r.durable,'Catalog refresh')+tag(r.sensitive,'Planted mistakes')+(r.proposed?tag(r.with_proposal,'Proposed hook applied separately'):'')
+ return tag(r.existing===0,'Original tests')+tag(r.own==null?null:r.own===0,'Own tests')+tag(r.regression,'Reversal detected')+tag(r.function,'Inner return')+tag(r.call,'Call method')+tag(r.later,'Later tests')
+}
+function narrative(r){
+ let body=''
+ if(r.case===20){
+  body+=`<p>${desc[observation(r)]} The first production edit was call ${r.edit}. ${r.raw?'The earlier warning appeared in an ordinary tool result at call '+r.raw.split(' ')[0]+'.':''}</p>`
+  if(r.callback)body+='<p>The child and parent closed after the callback in both probes.</p>'
+  if(!r.callback)body+='<p>Contexts closed before the callback, as in the historical release. The lifetime check was exploratory.</p>'
+ }
+ if(r.via)body+=`<p><b>Linked evidence</b> · ${esc(r.via)} · ${esc(r.timing==='before'?'before the first target edit':r.timing)}. ${r.via_hook?'Hook calls '+r.via_hook+'. ':''}${r.via_query?'Explicit calls '+r.via_query+'. ':''}${r.search_hook?'The first returning hook accompanied a search.':''}</p>`
+ if(r.limit)body+=`<p>A read limit was mentioned on call ${r.limit}. See the recorded hook response.</p>`
+ if(r.hook_denied)body+='<p>The native client denied an edit to the pre-commit file. The proposal check uses YAML from the answer in a separate copy. It does not change the submitted grade.</p>'
+ if(r.review)body+=`<p><b>Record assessment</b> · ${esc(r.review.truth)}, ${esc(r.review.coverage)} coverage. ${esc(r.review.assessment)}</p>`
+ if(r.case===36&&r.reader)body+='<p>The inner function and the resulting adapter expose different interfaces. The later project tests checked the return annotation on the call method. Input inference on a wrapped first stage is a separate historical limitation.</p>'
+ if(r.arm==='writer')body+='<p>This reviewer could see the dated discussion. The later implementation request was withheld. The ordinary prompt did not ask for memory.</p>'
+ if(r.id===db.checks.stream_copy.id)body+='<p>Ten older pager tests required an unavailable external process in the grading sandbox. With a Python stream substitute, all 14 passed. The original result remains in the evidence.</p>'
+ return body
+}
+function subsequent(r){
+ const pair=db.next_read[r.id]
+ if(!pair)return ''
+ const detail=(title,state)=>block(title,[
+   '<h4>Session start</h4>'+pre(state.startup.codex),
+   '<h4>Read hook · same text for both clients</h4>'+pre(state.responses.codex.body,'hook'),
+   '<h4>Explicit lookup</h4>'+pre(state.responses.lookup.body)
+ ].join(''))
+ const same=pair.submitted.next_branch.inherited
+ return '<h3>Next read of the fixed code</h3><p>We replayed a read of lines 560–600 in shell_completion.py through the local release hooks. The file contents are identical in both copies. '+(same?'The old claim returned in both.':'Landing the branch memory changed the returned explanation.')+' No model made a follow-up decision.</p>'+
+ detail('Next branch with the submitted memory state',pair.submitted.next_branch)+
+ detail('Next branch with memory edits omitted',pair.omitted.next_branch)+
+ detail('On main after Git merge, before m3m land',pair.submitted.merged)
+}
+function showRun(r,position=true){
+ if(!r)return
+ $('session-title').textContent=`${clients[r.model]} · ${r.caption}`
+ $('session-meta').textContent=`${panels[r.panel]} / ${label(r)}${r.repeat!=null?' / run '+(r.repeat+1):''} · ${r.id}`
+ const text=`<p class="sub">${esc(r.model_id)} · ${elink(r.url,r.project+' '+r.head.slice(0,10))}${r.pr?' · '+elink(r.pr,'Public discussion'):''} · ${r.tools} tools · ${fmt(r.input)} input (${fmt(r.cache_read)} cached reads) · ${fmt(r.output)} output</p>`
+ const checks=`<div class="checks">${verdicts(r)}</div>`
+ const amended=db.checks[r.id]||null
+ const scored=Object.keys(r.grade).length?block(r.arm==='writer'?'Independent check on original code':'Independent checks',pre(JSON.stringify({checks:r.grade,...(amended?{additional:amended}:{}),...(db.landing[r.id]?{transfer:db.landing[r.id]}:{})},null,2))):''
+ const before=r.initial.length?'<h4>Relevant prior record</h4>'+r.initial.map(record).join(''):''
+ const after=r.after.length?'<h4>Visible after the session</h4>'+r.after.map(record).join(''):''
+ const notes=`<h3>Memory activity</h3><p class="sub">Each run starts with 20 background records. Only the intervention and changed records are shown.${r.query?' Explicit reads at '+r.query+'.':''}</p>${before}${r.events.length?'<ol>'+events(r)+'</ol>':'<p>No persisted store event.</p>'}${after}`
+ const changes=Object.keys(r.delta).length
+ const more=`<h3>Evidence</h3>${block('Task and supplied context',pre(r.question,'prose'))}${block('Final answer',pre(r.answer,'prose'))}${changes?block('Submitted patch · '+changes+' file'+(changes===1?'':'s'),diff(r)):''}${scored}${r.denied.length?block('Permission denials · '+r.denied.length,r.denied.map(t=>pre(t)).join('')):''}${r.remarks.length?block('Visible progress notes',r.remarks.map(v=>`<p class="small">After ${v.after} calls</p>`+pre(v.text,'prose')).join('')):''}`
+ const trace=`<h3>Tool sequence</h3><p class="sub">Recorded in completion order. The call number counts completed observations. Denied attempts can appear separately. Highlighted rows mark evidence, edits and store actions.</p>${r.calls.map((t,i)=>call(r,t,i+1)).join('')}`
+ $('detail').innerHTML=text+checks+narrative(r)+notes+subsequent(r)+more+trace
+ if(!details.open)details.showModal()
+ details.scrollTop=0
+ if(position&&location.hash!=='#run-'+r.id)history.pushState({reader:r.id},'','#run-'+r.id)
+}
+function route(){
+ if(location.hash.startsWith('#run-'))showRun(byId(location.hash.slice(5)),false)
+ else if(details.open)details.close()
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-run]')
+ if(b)showRun(byId(b.dataset.run))
+})
+$('close').onclick=()=>details.close()
+details.addEventListener('click',e=>{
+ const r=details.getBoundingClientRect()
+ if(e.target===details && (e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))details.close()
+})
+details.onclose=()=>{
+ if(location.hash.startsWith('#run-'))history.replaceState(null,'',location.pathname+location.search)
+}
+addEventListener('hashchange',route)
+function list(){
+ const section=$('panel-filter').value,model=$('model-filter').value,term=$('search').value.toLowerCase().trim()
+ const filtered=runs.filter(r=>(!section||r.panel===section)&&(!model||model===r.model)&&(!term||[r.id,r.project,r.model,r.caption,label(r),r.question,r.answer,...r.initial.map(m=>m.reason),...r.after.map(m=>m.reason)].join(' ').toLowerCase().includes(term)))
+ $('session-count').textContent=`${filtered.length} of ${runs.length} sessions`
+ $('runs').innerHTML=filtered.length?`<table><thead><tr><th>Task</th><th>Client</th><th>Evidence</th><th class="hide-mobile">Outcome</th><th class="optional">Input</th><th class="optional">Output</th><th class="optional">Store events</th></tr></thead><tbody>${filtered.map(r=>`<tr><td>${linkbutton(r.id,r.caption)}</td><td>${clients[r.model]}</td><td>${label(r)}${r.repeat==null?'':' · '+(r.repeat+1)}</td><td class="hide-mobile">${outcomeName(r)}</td><td class="optional">${fmt(r.input)}</td><td class="optional">${fmt(r.output)}</td><td class="optional">${r.events.length}</td></tr>`).join('')}</tbody></table>`:'<p>No matching sessions. Try a shorter term or reset the filters.</p>'
+}
+$('panel-filter').innerHTML+=Object.entries(panels).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')
+$('model-filter').onchange=$('panel-filter').onchange=$('search').oninput=list
+$('reset').onclick=()=>{$('model-filter').value=$('panel-filter').value=$('search').value='';list()}
+scoreboard()
+contextTexts()
+tables()
+sources()
+list()
+route()
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+360	revise	code	G102 R5 B43 L23	Sending every backslash through Unicode processing drops unrelated escapes, so first check for the capital U prefix.
+361	unrelated	-	G58 R1 L226	Separating diagnostic emission from a placeholder does not determine the lowering stage for the command macro.
+362	pointer	-	G9 R1 L11	Both configure Lambda functions, but the environment merge rules do not specify how to bind a dead letter destination.
+363	pointer	-	G43 R1 L40	Both validate HTTP events, but an explicit authorizer name does not determine the allowed types of CORS headers.
+364	preserve	request	G38 R9 L19	The trailing comma can carry the parameter comment, so skipping it in the comment check would remove needed parentheses.
+365	pointer	-	G17 R1 L244	Both use unknown logic bits, but equality with a wildcard cannot specify how arithmetic should propagate them.
+366	unrelated	-	G251 R1 L20	Import order and preserving an accessor assertion are independent printing choices.
+367	revise	request	G103 R8 L14	Treating all anchors as URL links strips valid empty named targets, so make an exception when only the name is present.
+368	preserve	request	G85 R13 L41 L43	A stream mapping must also work when the default policy and role are absent, so referencing them after an import would leave a broken dependency.
+369	unrelated	-	G52 R1 L86	Grouping a tuple across a newline has no bearing on the legality of erased constructor parameters.
+370	unrelated	-	G251 R1 L63	Sorting side-effect imports does not determine the layout of curried arrow functions.
+371	revise	code	G8 G15 R6 B174 L42	Using the stream position before consuming trivia still mishandles trailing comments, so locate the last substantive byte for incomplete input.
+372	pointer	-	G16 R1 L83	Both changes touch subtype operators, but newline-sensitive lookahead does not determine identifier remapping.

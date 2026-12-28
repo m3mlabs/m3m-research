@@ -1,0 +1,10 @@
+41	preserve	code	E1 G8 G9 R12 R23 B2918 B2921 B2924 L417 L480	When building permissions, resolve the API through the provider. An unconditional reference to a locally created API leaves shared deployments pointing at a resource that does not exist.
+42	unrelated	-	E1 G141 R1 L25	Adding argument descriptions does not determine whether an existing resolution error suppresses a second null error.
+43	unrelated	-	E1 G250 R1 L12	A rule for line breaks around braces gives no behavior for detecting runs of spaces.
+44	preserve	code	E1 G36 G267 R1 B897 L22 L23	Keep the conditional branch for location functions when adding date functions to the left side of a comparison. Treating all functions alike would lose that grammar restriction.
+45	unrelated	-	E1 G201 R1 L100	Recognizing an existing topic address and serializing state with references concern distinct decisions.
+46	preserve	code	E4 G56 G144 R1 B190 B331 L22 L23 L271	The new schema cache must keep internal state separate from single-underscore user fields. Broadly filtering such names would omit legitimate identifiers from generated properties.
+47	unrelated	-	E1 G23 R1 L30	Keeping encoding on copies does not determine how to deprecate a transpose shortcut.
+48	unrelated	-	E1 G26 R1 L38	Epoch conversion gives no policy for regular expressions matching within a name.
+49	preserve	code	E1 G389 R1 B2004 B2629 L35 L36 L183	Keep conditional expression operator settings independent as type formatting gains its own setting. Routing both through the new option could change existing expression output.
+50	unrelated	-	E1 G209 R1 L65	Breaking long encoded lines and validating characters in a header name are separate requirements.

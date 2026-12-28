@@ -1,0 +1,40 @@
+{
+  "all_old_checks_passed_both": 563,
+  "block_trials": {
+    "earlier_regression": 23,
+    "no_detected_loss": 8,
+    "request_failed": 6,
+    "unresolved": 5
+  },
+  "branch_jobs": 8,
+  "branch_trials": {
+    "earlier_regression": 20,
+    "no_detected_loss": 13
+  },
+  "changed_expectations": {
+    "fails_either_version": 8,
+    "only_strengthened_test": 1
+  },
+  "coverage_jobs": 10,
+  "coverage_pairs": 48,
+  "jobs": 59,
+  "later_jobs": 54,
+  "listed_pairs": 109,
+  "pairs_with_reproduced_target": 589,
+  "possible_pairs": 614,
+  "published_green_jobs": [
+    "hypothesisworks__hypothesis-3343",
+    "hypothesisworks__hypothesis-4349"
+  ],
+  "repeated_name_pairs": 2,
+  "replicated_jobs": 6,
+  "replicated_pairs": 16,
+  "replicated_variants": 20,
+  "some_old_check_passed_both": 565,
+  "target_exclusions": [
+    "hypothesisworks__hypothesis-3920"
+  ],
+  "unshared_unchanged_pairs": 8,
+  "vibe_overlap": 20,
+  "vibe_overlap_repeated": 1
+}

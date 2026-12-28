@@ -1,0 +1,35 @@
+72	required	3	Removing the marker might restore the reported error. The original function must also be reachable via the new handle on an invalid wrapper.
+73	compatible	0	The formula is used. The target checks moments and the generating function, without directly checking the proposed density at k.
+74	required	1	The issue has only skips. The test queues a failure before a skip under native traceback handling and requires one skip, ruling out a fix for groups containing skips alone.
+75	conflicts	0	The target explicitly requires an unknown result for the multiargument positive predicate. Raising would fail it.
+76	compatible	0	The fix isolates caches. A locking change could pass the threaded strategy construction check without defining a policy for intra-test threads.
+77	compatible	0	The patch matches the proposed node calculation. The check asks only for successful simplification without changing the expression.
+78	compatible	0	The default remains unchanged. The tuple-key check does not distinguish retaining all input collection types from special handling of keys.
+79	uncertain	0	The patch works inside rational integration. Its checks call ratint directly and do not establish what exception a separate Risch entry point can raise.
+80	compatible	0	The change addresses rare differences in strategy labels. The test compares labels without establishing where the original reproducer fails.
+81	na	0	The tested roots follow the condition already proposed in the ticket.
+82	na	0	The target covers infinite values in the converter already identified in the issue.
+83	required	3	The issue requests two NaNs on this input. The test instead enforces the C example's zero real part and NaN imaginary part.
+84	compatible	0	The patch repeatedly folds nested expressions. The check uses a reduced expression without those range-start objects or an environment constraint.
+85	compatible	0	The patch simplifies powers first. The test wants the limit from the issue and does not enforce a particular explanation of the prior failure.
+86	required	1	Returning unknown values unconditionally could meet the request. The test requires the validate_enums keyword to disable validation. It does not check the default in this example.
+87	compatible	0	The implementation exits early for two zeros. The sole added case uses two zeros and would also fit the broader guard.
+88	na	0	The public name called in the target already appears in the issue.
+89	compatible	0	The generator output becomes a tuple. The test asks only that a field survive, which a list could also accomplish.
+90	compatible	0	The target exercises a limit. The change uses a tractable rewrite without testing general NumberSymbol arguments to rewrite.
+91	uncertain	0	The accepted fix removes the already bound argument from the signature. The check requires an instance in the method but does not say what the internal selfy variable should contain.
+92	compatible	0	The patch follows the proposed dummy substitution. Only the resulting sum is checked.
+93	conflicts	0	The accepted implementation keeps ordinary matrix transposition positional and applies adjoint separately. Transposing each entry as well would change operator entries before this second step.
+94	required	2	Guarding recursion to accept only mappings could fix the issue's object case. The target also passes a mapping and expects direct replacement without nested evolution.
+95	compatible	0	Indeterminate comparisons must raise ValueError when used with the builtins. New interval functions could coexist with that behavior but are not implemented here.
+96	conflicts	0	The contrasted non-iterable expression used literally as a dispatch condition would exclude sets. The accepted condition tests positive membership in Iterable.
+97	conflicts	0	The zero polynomial is returned as its own primitive part with zero content. Raising would fail the check.
+98	compatible	0	The patch adjusts a directional limit outside gruntz. The check constrains the result, not a ban on any particular call.
+99	conflicts	0	The tests call exsqrt across domains. Substituting try_sqrt for that name would fail despite the correct None convention.
+100	compatible	0	The proposed predicate is implemented directly. The target checks several zero queries without requiring that specific guard.
+101	compatible	0	The historical fix alters the fallback return. The assertion on the inverse allows other ways of obtaining the same blocks.
+102	conflicts	0	Both classifying the initial condition and solving with it must succeed. Continued rejection directly contradicts those checks.
+103	conflicts	0	The tests invoke functions directly and expect unittest.SkipTest. An implementation that skips only in a pytest plugin would fail.
+104	compatible	0	The patch inspects annotations. The message check does not require a particular namespace access or the exact detection method.
+105	compatible	0	The patch matches the suggested branch. The target checks a solution set without inspecting the call to checksol.
+106	required	1	A geometry-specific change could address the original commutators. The check directly expects the sum of coefficients for the smaller core expression.

@@ -1,0 +1,5 @@
+39	approach	1	na	1	Guard coefficient extraction by Expr membership, beyond the issue's proposed special case for Boolean constants. The next response raises checking both sides.
+40	choice	8	yes	5	Recognize the additional linear regression case as Bernoulli despite a downstream integral error. Comments 11 and 12 separate the issues. The thread contains rival patches.
+41	choice	4	yes	2	Restore named argument passage to wrappers while allowing signature inspection to follow the chain. Comment 5 confirms. A change in the external async plugin is an alternative.
+42	choice	1	open	1	Offer serialise_properties as a class keyword for all or selected properties instead of requiring a new property decorator. Inspection code is supplied too.
+43	approach	1	na	1	Return nested Basic atoms unchanged before reconstructing them. Comment 3 refines the guard to check for absent arguments.

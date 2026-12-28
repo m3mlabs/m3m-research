@@ -1,0 +1,6 @@
+312	supported	direct	-	S1.4 S1.19 S3.5 S4.5 S5.5 S8.4 I6 I7 T35	The reported side effects motivate separating observation from hardware packing and the test looks for a stray synthesized swizzle.
+313	supported	direct	-	S2.6 S2.11 S1.5 I4 D14 D16 T14	The review connects the failed reduction to a planned upstream report and the tests distinguish two empty array types.
+314	supported	direct	-	S1.4 S1.6 I5 T10 T12	Sanitization precedes suffix selection and the unique final character in the fixture distinguishes which end to keep.
+315	supported	direct	-	S1.7 D3 I18 T23 T25 T26	The exceptional recursion through parentheses removes the leading level while the fixture still separates the keyword and brace.
+316	supported	direct	-	S6.3 S6.4 S6.9 S5.4 I8 T11 T12 T13	The new span logic preserves a special comment case and the reported REPL inputs get the immediate error classification.
+317	wrong	direct	-	S1.3 D13 D26 D29 T6	The exact value is checked in a test but the author explicitly discounts its significance. The claimed public guarantee overstates the stipulated presence check.

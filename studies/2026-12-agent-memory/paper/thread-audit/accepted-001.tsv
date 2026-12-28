@@ -1,0 +1,21 @@
+1	compatible	0	The patch catches rejected examples and cites replay across parameterizations. The check never looks at the decorators' attributes.
+2	required	2	A fix could hide duplicates only on children in a complete tree as in the issue. The check additionally compares the weather subtree with time listed only as inherited.
+3	na	0	The schedule for the refactor is independent of the variable printed in the example.
+4	conflicts	0	The change prints maximum scores and a minimal example. It does not supply a second maximum-error example as proposed.
+5	required	1	The ticket compares updating the parent key with ignoring assignment. Either could restore consistency but the test demands a ValueError containing the parent restriction.
+6	required	1	A real-symbol guard could address the reported domain alone. The check also insists that three times a generic symbol remains intact while an integer permits simplification.
+7	required	1	The reporter expects new index values to work. The DataArray test requires a ValueError with the missing name and specific wording. The Dataset test also checks a string.
+8	required	1	A clearer IndexError or an error deferred to aggregation could address the complaint. The test requires ValueError during the groupby call.
+9	compatible	0	The accepted change inserts a space in the Python printer. The target output never depends on looking at the other printer.
+10	compatible	0	The patch converts sets to tuples. The checks exercise filters and could also pass with another way of making the validator hashable.
+11	conflicts	0	The added guard rules out splitting an infinite sum without making an exception for force. Tests exercise the ordinary path.
+12	required	1	The ticket objects to an incorrect expansion and leaves a corrected expression plausible. The test instead demands a ValueError on a negative count.
+13	compatible	0	The patch identifies a release regression and revises generic resolution. Its tests exercise types without attributing the fault to a specific earlier issue.
+14	uncertain	0	Separate stacked preconditions for rules and invariants are exercised. Neither a combined use nor a new rejection of that combination is shown.
+15	compatible	0	The implementation reorders arguments and checks nested completions. No comparison between package releases is required.
+16	required	1	The request demonstrates incompatible representatives. Consistently using a common scaled representative could still fail the explicit primitive content check.
+17	required	1	A constant positive leading sign at the origin would fit the one direction in the issue. The check demands the opposite sign from the left.
+18	required	1	The ticket leaves the documented contractile sign available when changing the velocity. Static actuator loads must reverse direction in the check.
+19	compatible	0	The patch changes both root paths. The check sums multiplicities from the dictionary and never compares the alternative calling convention.
+20	compatible	0	The change subtracts covered intervals. The checks compare resulting branches without requiring that implementation or a separate helper.
+21	compatible	0	The class module supplies globals in the patch. Tests check type resolution, which does not directly constrain how that namespace is constructed.

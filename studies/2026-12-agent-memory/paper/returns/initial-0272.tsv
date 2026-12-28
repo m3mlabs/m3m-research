@@ -1,0 +1,16 @@
+272	X00	The release note refers to pip compatibility in pip-tools.
+273	K10	The earlier import removal sets the baseline for further timing comparisons.
+274	F11	The new expression handling missed empty ordering and broke prefetch.
+275	B00	The CI change is explicitly reversed by title.
+276	X00	The PR is a release operation in virtualenv.
+277	X00	The item belongs to automated updates in platformdirs.
+278	B10	The earlier expected failure designation is removed.
+279	X00	The link points to dependencies in the wheel builder.
+280	X00	The reference concerns exception serialization in urllib3.
+281	F11	The terminal color check failed on Wine.
+282	F11	The deferral change caused a crash with reverse relationships.
+283	X10	The number designates a YAML release.
+284	X00	The template library link concerns handling of email addresses.
+285	F01	The fieldset support caused browser-specific alignment issues.
+286	X10	The number is a mypy update in aiodns.
+287	F11	Exiting on optional import failure broke Python introspection.

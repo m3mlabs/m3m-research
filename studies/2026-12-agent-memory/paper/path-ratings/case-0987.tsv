@@ -1,0 +1,16 @@
+987	pointer	-	G9 R1 L22	Grouping reaches the index overwrite call but its argument names give no rule for ordering a subset of custom labels.
+988	pointer	-	G74 R1 L9	A cached decoder is involved yet the privacy of its storage gives no basis for choosing an encoder over the supertype.
+989	preserve	code	G22 R1 B1549 L465 L466	Preserve the indented branch after catch. Requiring braces during the block refactor would reject the multiline case handler.
+990	preserve	request	G75 R1 R33 L97	A tagged subclass must still include its parent reference in allOf. Flattening it into the child's properties would remove the inherited schema link.
+991	unrelated	-	G413 R1 L8	Placement of a conditional type operator has no effect on braces around a declaration.
+992	preserve	code	G28 R1 B346 L23	Continue to tolerate rejected explicit examples. A final reporting check that always requires a failure message can turn an ignored rejection into a failure.
+993	unrelated	-	G59 R1 L10	Case comment separation cannot distinguish member access from a decimal point on a number.
+994	pointer	-	G109 R1 L8	Explicit request authorizer selection and absent claims for a string use the same validator but different branches and inputs.
+995	pointer	-	G10 R1 L31	Exposing local execution to the handler does not tell where to split a dotted handler path.
+996	pointer	-	G9 R1 L9	Plugin discovery shares the manager but rethrowing a debug error does not choose the fallback directory for configuration.
+997	pointer	-	G39 R1 L9	An absent file and an absent variable inside a file name both involve fallbacks. Only the latter needs nested substitution before looking up the file.
+998	pointer	-	G175 R1 L42	Both involve assignment syntax. The exception for a constant declaration does not decide which symbols can be ordinary names.
+999	pointer	-	G235 R1 L26	Array types are shared, but rendering a bare array and parsing unions with quoted values inside a generic require different decisions.
+1000	pointer	-	G213 R1 L104	Both use the archive task yet its resource append API does not dictate configuration lookup when the plugin is absent.
+1001	unrelated	-	G30 R1 L9	The serialization of positional tuples does not distinguish fallback options for an unknown optional enum.
+1002	unrelated	-	G11 R1 L35	Absence of an index creation date and the anchoring of a regular expression have distinct consequences.

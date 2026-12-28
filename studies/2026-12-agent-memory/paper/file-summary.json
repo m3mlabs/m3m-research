@@ -1,0 +1,8788 @@
+{
+  "filing": {
+    "base": {
+      "limited": 19221,
+      "middle": 4,
+      "n": 5139,
+      "nonempty": 5139,
+      "p90": 18,
+      "p99": 79,
+      "peak": 1626,
+      "total": 48192
+    },
+    "five": {
+      "limited": 24473,
+      "middle": 9,
+      "n": 5139,
+      "nonempty": 5139,
+      "p90": 23,
+      "p99": 84,
+      "peak": 1627,
+      "total": 70645
+    },
+    "neighbors": {
+      "limited": 22453,
+      "middle": 5,
+      "n": 5139,
+      "nonempty": 4754,
+      "p90": 5,
+      "p99": 5,
+      "peak": 5,
+      "total": 22453
+    },
+    "one": {
+      "limited": 21624,
+      "middle": 5,
+      "n": 5139,
+      "nonempty": 5139,
+      "p90": 19,
+      "p99": 80,
+      "peak": 1627,
+      "total": 52946
+    },
+    "read": {
+      "limited": 19221,
+      "middle": 4,
+      "n": 5139,
+      "nonempty": 5139,
+      "p90": 18,
+      "p99": 79,
+      "peak": 1626,
+      "total": 48192
+    }
+  },
+  "full": {
+    "all": {
+      "active": 953,
+      "base": 786,
+      "base_filed": {
+        "five": 74,
+        "ideal_unique": 184,
+        "joined": 624,
+        "repeated": 70,
+        "spill": 8911,
+        "target": 88,
+        "total": 9232,
+        "unique": 18
+      },
+      "base_paths": 985,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 347,
+        "01": 33
+      },
+      "first_later": 32,
+      "five": 816,
+      "five_filed": {
+        "five": 62,
+        "ideal_unique": 214,
+        "joined": 624,
+        "repeated": 70,
+        "spill": 12490,
+        "target": 88,
+        "total": 12812,
+        "unique": 18
+      },
+      "git": {
+        "gain": 0,
+        "hit": 606,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 4930
+      },
+      "history": {
+        "gain": 36,
+        "hit": 262,
+        "loss": 380,
+        "middle": 5.0,
+        "volume": 4836
+      },
+      "inactive": 1,
+      "interrupted": 1,
+      "n": 986,
+      "nearby": {
+        "gain": 12,
+        "hit": 383,
+        "loss": 235,
+        "middle": 5.0,
+        "volume": 3067
+      },
+      "neighbors": 898,
+      "neither": 146,
+      "offered": 104,
+      "one": 797,
+      "one_filed": {
+        "five": 73,
+        "ideal_unique": 195,
+        "joined": 624,
+        "repeated": 70,
+        "spill": 9735,
+        "target": 88,
+        "total": 10056,
+        "unique": 18
+      },
+      "outside": 199,
+      "patch": {
+        "gain": 132,
+        "hit": 601,
+        "loss": 137,
+        "middle": 5.0,
+        "volume": 4930
+      },
+      "projects": 45,
+      "read": 834,
+      "read_filed": {
+        "five": 62,
+        "ideal_unique": 231,
+        "joined": 627,
+        "repeated": 70,
+        "spill": 14121,
+        "target": 91,
+        "total": 14448,
+        "unique": 21
+      },
+      "read_more": 24,
+      "reserve_file": {
+        "append": 606,
+        "changed": 553,
+        "gain": 0,
+        "hit": 587,
+        "loss": 19
+      },
+      "reserve_patch": {
+        "append": 639,
+        "changed": 633,
+        "gain": 33,
+        "hit": 619,
+        "loss": 20
+      },
+      "review_extra": 825,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 101,
+      "seen": 954,
+      "sources": 847,
+      "steady": 952,
+      "text": {
+        "gain": 19,
+        "hit": 164,
+        "loss": 461,
+        "middle": 5.0,
+        "volume": 4930
+      },
+      "union": {
+        "gain": 168,
+        "hit": 745,
+        "loss": 29,
+        "middle": 15.5,
+        "volume": 15520
+      },
+      "wide": {
+        "gain": 175,
+        "hit": 781,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 19720
+      },
+      "write_more": 6
+    },
+    "crossed": {
+      "active": 194,
+      "base": 117,
+      "base_filed": {
+        "five": 7,
+        "ideal_unique": 53,
+        "joined": 68,
+        "repeated": 6,
+        "spill": 1660,
+        "target": 9,
+        "total": 1724,
+        "unique": 3
+      },
+      "base_paths": 211,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 135,
+        "01": 11
+      },
+      "first_later": 16,
+      "five": 131,
+      "five_filed": {
+        "five": 6,
+        "ideal_unique": 67,
+        "joined": 68,
+        "repeated": 6,
+        "spill": 2250,
+        "target": 9,
+        "total": 2314,
+        "unique": 3
+      },
+      "git": {
+        "gain": 0,
+        "hit": 65,
+        "loss": 0,
+        "middle": 5,
+        "volume": 1055
+      },
+      "history": {
+        "gain": 9,
+        "hit": 40,
+        "loss": 34,
+        "middle": 5,
+        "volume": 1015
+      },
+      "inactive": 1,
+      "interrupted": 1,
+      "n": 211,
+      "nearby": {
+        "gain": 2,
+        "hit": 27,
+        "loss": 40,
+        "middle": 2,
+        "volume": 505
+      },
+      "neighbors": 195,
+      "neither": 69,
+      "offered": 18,
+      "one": 122,
+      "one_filed": {
+        "five": 7,
+        "ideal_unique": 58,
+        "joined": 68,
+        "repeated": 6,
+        "spill": 1821,
+        "target": 9,
+        "total": 1885,
+        "unique": 3
+      },
+      "outside": 93,
+      "patch": {
+        "gain": 45,
+        "hit": 94,
+        "loss": 16,
+        "middle": 5,
+        "volume": 1055
+      },
+      "projects": 36,
+      "read": 141,
+      "read_filed": {
+        "five": 7,
+        "ideal_unique": 77,
+        "joined": 70,
+        "repeated": 6,
+        "spill": 2701,
+        "target": 11,
+        "total": 2767,
+        "unique": 5
+      },
+      "read_more": 11,
+      "reserve_file": {
+        "append": 65,
+        "changed": 96,
+        "gain": 0,
+        "hit": 61,
+        "loss": 4
+      },
+      "reserve_patch": {
+        "append": 76,
+        "changed": 149,
+        "gain": 11,
+        "hit": 72,
+        "loss": 4
+      },
+      "review_extra": 157,
+      "saved_neighbor": 0,
+      "saved_read": 2,
+      "saved_stable": 15,
+      "seen": 195,
+      "sources": 206,
+      "steady": 193,
+      "text": {
+        "gain": 10,
+        "hit": 25,
+        "loss": 50,
+        "middle": 5,
+        "volume": 1055
+      },
+      "union": {
+        "gain": 56,
+        "hit": 118,
+        "loss": 3,
+        "middle": 15,
+        "volume": 3181
+      },
+      "wide": {
+        "gain": 57,
+        "hit": 122,
+        "loss": 0,
+        "middle": 20,
+        "volume": 4220
+      },
+      "write_more": 1
+    },
+    "older": {
+      "active": 272,
+      "base": 218,
+      "base_filed": {
+        "five": 5,
+        "ideal_unique": 86,
+        "joined": 140,
+        "repeated": 5,
+        "spill": 3669,
+        "target": 12,
+        "total": 3755,
+        "unique": 7
+      },
+      "base_paths": 295,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 147,
+        "01": 15
+      },
+      "first_later": 22,
+      "five": 226,
+      "five_filed": {
+        "five": 2,
+        "ideal_unique": 94,
+        "joined": 140,
+        "repeated": 5,
+        "spill": 4872,
+        "target": 12,
+        "total": 4958,
+        "unique": 7
+      },
+      "git": {
+        "gain": 0,
+        "hit": 133,
+        "loss": 0,
+        "middle": 5,
+        "volume": 1475
+      },
+      "history": {
+        "gain": 1,
+        "hit": 13,
+        "loss": 121,
+        "middle": 5,
+        "volume": 1464
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 295,
+      "nearby": {
+        "gain": 7,
+        "hit": 91,
+        "loss": 49,
+        "middle": 5,
+        "volume": 967
+      },
+      "neighbors": 265,
+      "neither": 59,
+      "offered": 16,
+      "one": 222,
+      "one_filed": {
+        "five": 4,
+        "ideal_unique": 90,
+        "joined": 140,
+        "repeated": 5,
+        "spill": 3948,
+        "target": 12,
+        "total": 4034,
+        "unique": 7
+      },
+      "outside": 77,
+      "patch": {
+        "gain": 53,
+        "hit": 154,
+        "loss": 32,
+        "middle": 5,
+        "volume": 1475
+      },
+      "projects": 31,
+      "read": 233,
+      "read_filed": {
+        "five": 2,
+        "ideal_unique": 100,
+        "joined": 142,
+        "repeated": 5,
+        "spill": 5182,
+        "target": 14,
+        "total": 5268,
+        "unique": 9
+      },
+      "read_more": 10,
+      "reserve_file": {
+        "append": 133,
+        "changed": 162,
+        "gain": 0,
+        "hit": 128,
+        "loss": 5
+      },
+      "reserve_patch": {
+        "append": 148,
+        "changed": 197,
+        "gain": 15,
+        "hit": 145,
+        "loss": 3
+      },
+      "review_extra": 223,
+      "saved_neighbor": 0,
+      "saved_read": 2,
+      "saved_stable": 15,
+      "seen": 273,
+      "sources": 284,
+      "steady": 272,
+      "text": {
+        "gain": 9,
+        "hit": 41,
+        "loss": 101,
+        "middle": 5,
+        "volume": 1475
+      },
+      "union": {
+        "gain": 65,
+        "hit": 192,
+        "loss": 6,
+        "middle": 16,
+        "volume": 4792
+      },
+      "wide": {
+        "gain": 76,
+        "hit": 209,
+        "loss": 0,
+        "middle": 20,
+        "volume": 5900
+      },
+      "write_more": 3
+    },
+    "other": {
+      "active": 376,
+      "base": 307,
+      "base_filed": {
+        "five": 36,
+        "ideal_unique": 85,
+        "joined": 232,
+        "repeated": 32,
+        "spill": 6234,
+        "target": 40,
+        "total": 6433,
+        "unique": 8
+      },
+      "base_paths": 392,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 155,
+        "01": 14
+      },
+      "first_later": 16,
+      "five": 318,
+      "five_filed": {
+        "five": 34,
+        "ideal_unique": 96,
+        "joined": 232,
+        "repeated": 32,
+        "spill": 8049,
+        "target": 40,
+        "total": 8249,
+        "unique": 8
+      },
+      "git": {
+        "gain": 0,
+        "hit": 224,
+        "loss": 0,
+        "middle": 5,
+        "volume": 1965
+      },
+      "history": {
+        "gain": 21,
+        "hit": 121,
+        "loss": 124,
+        "middle": 5,
+        "volume": 1906
+      },
+      "inactive": 1,
+      "interrupted": 1,
+      "n": 393,
+      "nearby": {
+        "gain": 8,
+        "hit": 148,
+        "loss": 84,
+        "middle": 5,
+        "volume": 1278
+      },
+      "neighbors": 368,
+      "neither": 61,
+      "offered": 52,
+      "one": 310,
+      "one_filed": {
+        "five": 36,
+        "ideal_unique": 88,
+        "joined": 232,
+        "repeated": 32,
+        "spill": 6682,
+        "target": 40,
+        "total": 6881,
+        "unique": 8
+      },
+      "outside": 85,
+      "patch": {
+        "gain": 55,
+        "hit": 231,
+        "loss": 48,
+        "middle": 5,
+        "volume": 1965
+      },
+      "projects": 44,
+      "read": 329,
+      "read_filed": {
+        "five": 35,
+        "ideal_unique": 107,
+        "joined": 235,
+        "repeated": 32,
+        "spill": 9134,
+        "target": 43,
+        "total": 9339,
+        "unique": 11
+      },
+      "read_more": 14,
+      "reserve_file": {
+        "append": 224,
+        "changed": 234,
+        "gain": 0,
+        "hit": 214,
+        "loss": 10
+      },
+      "reserve_patch": {
+        "append": 238,
+        "changed": 252,
+        "gain": 14,
+        "hit": 231,
+        "loss": 7
+      },
+      "review_extra": 352,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 49,
+      "seen": 377,
+      "sources": 378,
+      "steady": 375,
+      "text": {
+        "gain": 11,
+        "hit": 93,
+        "loss": 142,
+        "middle": 5,
+        "volume": 1965
+      },
+      "union": {
+        "gain": 75,
+        "hit": 293,
+        "loss": 6,
+        "middle": 15,
+        "volume": 6014
+      },
+      "wide": {
+        "gain": 83,
+        "hit": 307,
+        "loss": 0,
+        "middle": 20,
+        "volume": 7860
+      },
+      "write_more": 3
+    },
+    "outside_separate": {
+      "active": 68,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 2,
+        "repeated": 0,
+        "spill": 374,
+        "target": 0,
+        "total": 405,
+        "unique": 0
+      },
+      "base_paths": 84,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 69,
+        "01": 14
+      },
+      "first_later": 16,
+      "five": 11,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 11,
+        "joined": 2,
+        "repeated": 0,
+        "spill": 655,
+        "target": 0,
+        "total": 686,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 2,
+        "loss": 0,
+        "middle": 5,
+        "volume": 425
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 2,
+        "middle": 5,
+        "volume": 395
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 85,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 2,
+        "middle": 0,
+        "volume": 159
+      },
+      "neighbors": 79,
+      "neither": 60,
+      "offered": 12,
+      "one": 3,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 3,
+        "joined": 2,
+        "repeated": 0,
+        "spill": 417,
+        "target": 0,
+        "total": 448,
+        "unique": 0
+      },
+      "outside": 85,
+      "patch": {
+        "gain": 23,
+        "hit": 24,
+        "loss": 1,
+        "middle": 5,
+        "volume": 425
+      },
+      "projects": 26,
+      "read": 22,
+      "read_filed": {
+        "five": 1,
+        "ideal_unique": 22,
+        "joined": 5,
+        "repeated": 0,
+        "spill": 1230,
+        "target": 3,
+        "total": 1265,
+        "unique": 3
+      },
+      "read_more": 14,
+      "reserve_file": {
+        "append": 2,
+        "changed": 27,
+        "gain": 0,
+        "hit": 2,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 16,
+        "changed": 71,
+        "gain": 14,
+        "hit": 16,
+        "loss": 0
+      },
+      "review_extra": 67,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 9,
+      "seen": 69,
+      "sources": 83,
+      "steady": 68,
+      "text": {
+        "gain": 4,
+        "hit": 4,
+        "loss": 2,
+        "middle": 5,
+        "volume": 425
+      },
+      "union": {
+        "gain": 26,
+        "hit": 27,
+        "loss": 1,
+        "middle": 14,
+        "volume": 1222
+      },
+      "wide": {
+        "gain": 23,
+        "hit": 25,
+        "loss": 0,
+        "middle": 20,
+        "volume": 1700
+      },
+      "write_more": 3
+    },
+    "repair": {
+      "active": 635,
+      "base": 562,
+      "base_filed": {
+        "five": 59,
+        "ideal_unique": 101,
+        "joined": 476,
+        "repeated": 57,
+        "spill": 4625,
+        "target": 69,
+        "total": 4829,
+        "unique": 12
+      },
+      "base_paths": 640,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 161,
+        "01": 15
+      },
+      "first_later": 5,
+      "five": 575,
+      "five_filed": {
+        "five": 48,
+        "ideal_unique": 114,
+        "joined": 476,
+        "repeated": 57,
+        "spill": 6910,
+        "target": 69,
+        "total": 7115,
+        "unique": 12
+      },
+      "git": {
+        "gain": 0,
+        "hit": 464,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 3200
+      },
+      "history": {
+        "gain": 24,
+        "hit": 190,
+        "loss": 298,
+        "middle": 5.0,
+        "volume": 3158
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 640,
+      "nearby": {
+        "gain": 7,
+        "hit": 305,
+        "loss": 166,
+        "middle": 5.0,
+        "volume": 2083
+      },
+      "neighbors": 582,
+      "neither": 53,
+      "offered": 74,
+      "one": 567,
+      "one_filed": {
+        "five": 58,
+        "ideal_unique": 106,
+        "joined": 476,
+        "repeated": 57,
+        "spill": 5080,
+        "target": 69,
+        "total": 5284,
+        "unique": 12
+      },
+      "outside": 78,
+      "patch": {
+        "gain": 63,
+        "hit": 421,
+        "loss": 106,
+        "middle": 5.0,
+        "volume": 3200
+      },
+      "projects": 39,
+      "read": 584,
+      "read_filed": {
+        "five": 47,
+        "ideal_unique": 122,
+        "joined": 477,
+        "repeated": 57,
+        "spill": 8152,
+        "target": 70,
+        "total": 8360,
+        "unique": 13
+      },
+      "read_more": 12,
+      "reserve_file": {
+        "append": 464,
+        "changed": 376,
+        "gain": 0,
+        "hit": 453,
+        "loss": 11
+      },
+      "reserve_patch": {
+        "append": 479,
+        "changed": 406,
+        "gain": 15,
+        "hit": 465,
+        "loss": 14
+      },
+      "review_extra": 556,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 74,
+      "seen": 635,
+      "sources": 535,
+      "steady": 635,
+      "text": {
+        "gain": 5,
+        "hit": 99,
+        "loss": 370,
+        "middle": 5.0,
+        "volume": 3200
+      },
+      "union": {
+        "gain": 85,
+        "hit": 525,
+        "loss": 24,
+        "middle": 16.0,
+        "volume": 10233
+      },
+      "wide": {
+        "gain": 89,
+        "hit": 553,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 12800
+      },
+      "write_more": 3
+    },
+    "revision": {
+      "active": 124,
+      "base": 107,
+      "base_filed": {
+        "five": 8,
+        "ideal_unique": 30,
+        "joined": 80,
+        "repeated": 7,
+        "spill": 2626,
+        "target": 10,
+        "total": 2679,
+        "unique": 3
+      },
+      "base_paths": 134,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 51,
+        "01": 7
+      },
+      "first_later": 11,
+      "five": 110,
+      "five_filed": {
+        "five": 8,
+        "ideal_unique": 33,
+        "joined": 80,
+        "repeated": 7,
+        "spill": 3330,
+        "target": 10,
+        "total": 3383,
+        "unique": 3
+      },
+      "git": {
+        "gain": 0,
+        "hit": 77,
+        "loss": 0,
+        "middle": 5,
+        "volume": 675
+      },
+      "history": {
+        "gain": 3,
+        "hit": 32,
+        "loss": 48,
+        "middle": 5,
+        "volume": 663
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 135,
+      "nearby": {
+        "gain": 3,
+        "hit": 51,
+        "loss": 29,
+        "middle": 5,
+        "volume": 479
+      },
+      "neighbors": 121,
+      "neither": 24,
+      "offered": 12,
+      "one": 108,
+      "one_filed": {
+        "five": 8,
+        "ideal_unique": 31,
+        "joined": 80,
+        "repeated": 7,
+        "spill": 2834,
+        "target": 10,
+        "total": 2887,
+        "unique": 3
+      },
+      "outside": 28,
+      "patch": {
+        "gain": 24,
+        "hit": 86,
+        "loss": 15,
+        "middle": 5,
+        "volume": 675
+      },
+      "projects": 31,
+      "read": 109,
+      "read_filed": {
+        "five": 8,
+        "ideal_unique": 32,
+        "joined": 80,
+        "repeated": 7,
+        "spill": 3268,
+        "target": 10,
+        "total": 3321,
+        "unique": 3
+      },
+      "read_more": 1,
+      "reserve_file": {
+        "append": 77,
+        "changed": 81,
+        "gain": 0,
+        "hit": 73,
+        "loss": 4
+      },
+      "reserve_patch": {
+        "append": 84,
+        "changed": 78,
+        "gain": 7,
+        "hit": 82,
+        "loss": 2
+      },
+      "review_extra": 112,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 12,
+      "seen": 124,
+      "sources": 134,
+      "steady": 124,
+      "text": {
+        "gain": 4,
+        "hit": 40,
+        "loss": 41,
+        "middle": 5,
+        "volume": 675
+      },
+      "union": {
+        "gain": 27,
+        "hit": 102,
+        "loss": 2,
+        "middle": 15,
+        "volume": 2106
+      },
+      "wide": {
+        "gain": 29,
+        "hit": 106,
+        "loss": 0,
+        "middle": 20,
+        "volume": 2700
+      },
+      "write_more": 2
+    },
+    "separate": {
+      "active": 166,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 4,
+        "repeated": 0,
+        "spill": 628,
+        "target": 0,
+        "total": 666,
+        "unique": 0
+      },
+      "base_paths": 198,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 162,
+        "01": 33
+      },
+      "first_later": 32,
+      "five": 30,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 30,
+        "joined": 4,
+        "repeated": 0,
+        "spill": 1105,
+        "target": 0,
+        "total": 1143,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 4,
+        "loss": 0,
+        "middle": 5,
+        "volume": 995
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 4,
+        "middle": 5,
+        "volume": 943
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 199,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 4,
+        "middle": 0,
+        "volume": 353
+      },
+      "neighbors": 177,
+      "neither": 145,
+      "offered": 16,
+      "one": 11,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 11,
+        "joined": 4,
+        "repeated": 0,
+        "spill": 715,
+        "target": 0,
+        "total": 753,
+        "unique": 0
+      },
+      "outside": 199,
+      "patch": {
+        "gain": 56,
+        "hit": 59,
+        "loss": 1,
+        "middle": 5,
+        "volume": 995
+      },
+      "projects": 27,
+      "read": 48,
+      "read_filed": {
+        "five": 1,
+        "ideal_unique": 47,
+        "joined": 7,
+        "repeated": 0,
+        "spill": 1737,
+        "target": 3,
+        "total": 1779,
+        "unique": 3
+      },
+      "read_more": 24,
+      "reserve_file": {
+        "append": 4,
+        "changed": 75,
+        "gain": 0,
+        "hit": 3,
+        "loss": 1
+      },
+      "reserve_patch": {
+        "append": 37,
+        "changed": 174,
+        "gain": 33,
+        "hit": 36,
+        "loss": 1
+      },
+      "review_extra": 144,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 13,
+      "seen": 167,
+      "sources": 190,
+      "steady": 166,
+      "text": {
+        "gain": 10,
+        "hit": 11,
+        "loss": 3,
+        "middle": 5,
+        "volume": 995
+      },
+      "union": {
+        "gain": 63,
+        "hit": 66,
+        "loss": 1,
+        "middle": 15,
+        "volume": 2969
+      },
+      "wide": {
+        "gain": 39,
+        "hit": 43,
+        "loss": 0,
+        "middle": 20,
+        "volume": 3980
+      },
+      "write_more": 6
+    },
+    "shared": {
+      "active": 787,
+      "base": 786,
+      "base_filed": {
+        "five": 74,
+        "ideal_unique": 184,
+        "joined": 620,
+        "repeated": 70,
+        "spill": 8283,
+        "target": 88,
+        "total": 8566,
+        "unique": 18
+      },
+      "base_paths": 787,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 185
+      },
+      "first_later": 0,
+      "five": 786,
+      "five_filed": {
+        "five": 62,
+        "ideal_unique": 184,
+        "joined": 620,
+        "repeated": 70,
+        "spill": 11385,
+        "target": 88,
+        "total": 11669,
+        "unique": 18
+      },
+      "git": {
+        "gain": 0,
+        "hit": 602,
+        "loss": 0,
+        "middle": 5,
+        "volume": 3935
+      },
+      "history": {
+        "gain": 36,
+        "hit": 262,
+        "loss": 376,
+        "middle": 5,
+        "volume": 3893
+      },
+      "inactive": 0,
+      "interrupted": 1,
+      "n": 787,
+      "nearby": {
+        "gain": 12,
+        "hit": 383,
+        "loss": 231,
+        "middle": 5,
+        "volume": 2714
+      },
+      "neighbors": 721,
+      "neither": 1,
+      "offered": 88,
+      "one": 786,
+      "one_filed": {
+        "five": 73,
+        "ideal_unique": 184,
+        "joined": 620,
+        "repeated": 70,
+        "spill": 9020,
+        "target": 88,
+        "total": 9303,
+        "unique": 18
+      },
+      "outside": 0,
+      "patch": {
+        "gain": 76,
+        "hit": 542,
+        "loss": 136,
+        "middle": 5,
+        "volume": 3935
+      },
+      "projects": 43,
+      "read": 786,
+      "read_filed": {
+        "five": 61,
+        "ideal_unique": 184,
+        "joined": 620,
+        "repeated": 70,
+        "spill": 12384,
+        "target": 88,
+        "total": 12669,
+        "unique": 18
+      },
+      "read_more": 0,
+      "reserve_file": {
+        "append": 602,
+        "changed": 478,
+        "gain": 0,
+        "hit": 584,
+        "loss": 18
+      },
+      "reserve_patch": {
+        "append": 602,
+        "changed": 459,
+        "gain": 0,
+        "hit": 583,
+        "loss": 19
+      },
+      "review_extra": 681,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 88,
+      "seen": 787,
+      "sources": 678,
+      "steady": 786,
+      "text": {
+        "gain": 9,
+        "hit": 153,
+        "loss": 458,
+        "middle": 5,
+        "volume": 3935
+      },
+      "union": {
+        "gain": 105,
+        "hit": 679,
+        "loss": 28,
+        "middle": 16,
+        "volume": 12551
+      },
+      "wide": {
+        "gain": 136,
+        "hit": 738,
+        "loss": 0,
+        "middle": 20,
+        "volume": 15740
+      },
+      "write_more": 0
+    },
+    "used": {
+      "active": 190,
+      "base": 159,
+      "base_filed": {
+        "five": 13,
+        "ideal_unique": 31,
+        "joined": 131,
+        "repeated": 13,
+        "spill": 2682,
+        "target": 16,
+        "total": 2768,
+        "unique": 3
+      },
+      "base_paths": 197,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 59,
+        "01": 10
+      },
+      "first_later": 7,
+      "five": 163,
+      "five_filed": {
+        "five": 13,
+        "ideal_unique": 35,
+        "joined": 131,
+        "repeated": 13,
+        "spill": 3852,
+        "target": 16,
+        "total": 3938,
+        "unique": 3
+      },
+      "git": {
+        "gain": 0,
+        "hit": 128,
+        "loss": 0,
+        "middle": 5,
+        "volume": 985
+      },
+      "history": {
+        "gain": 7,
+        "hit": 57,
+        "loss": 78,
+        "middle": 5,
+        "volume": 973
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 197,
+      "nearby": {
+        "gain": 4,
+        "hit": 83,
+        "loss": 49,
+        "middle": 5,
+        "volume": 748
+      },
+      "neighbors": 179,
+      "neither": 28,
+      "offered": 19,
+      "one": 160,
+      "one_filed": {
+        "five": 13,
+        "ideal_unique": 32,
+        "joined": 131,
+        "repeated": 13,
+        "spill": 2994,
+        "target": 16,
+        "total": 3080,
+        "unique": 3
+      },
+      "outside": 38,
+      "patch": {
+        "gain": 32,
+        "hit": 138,
+        "loss": 22,
+        "middle": 5,
+        "volume": 985
+      },
+      "projects": 30,
+      "read": 168,
+      "read_filed": {
+        "five": 9,
+        "ideal_unique": 40,
+        "joined": 132,
+        "repeated": 13,
+        "spill": 4276,
+        "target": 17,
+        "total": 4365,
+        "unique": 4
+      },
+      "read_more": 6,
+      "reserve_file": {
+        "append": 128,
+        "changed": 124,
+        "gain": 0,
+        "hit": 124,
+        "loss": 4
+      },
+      "reserve_patch": {
+        "append": 138,
+        "changed": 115,
+        "gain": 10,
+        "hit": 134,
+        "loss": 4
+      },
+      "review_extra": 177,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 18,
+      "seen": 190,
+      "sources": 188,
+      "steady": 190,
+      "text": {
+        "gain": 7,
+        "hit": 53,
+        "loss": 82,
+        "middle": 5,
+        "volume": 985
+      },
+      "union": {
+        "gain": 39,
+        "hit": 164,
+        "loss": 3,
+        "middle": 16,
+        "volume": 3154
+      },
+      "wide": {
+        "gain": 36,
+        "hit": 164,
+        "loss": 0,
+        "middle": 20,
+        "volume": 3940
+      },
+      "write_more": 1
+    },
+    "used_separate": {
+      "active": 31,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 243,
+        "target": 0,
+        "total": 255,
+        "unique": 0
+      },
+      "base_paths": 38,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 28,
+        "01": 10
+      },
+      "first_later": 7,
+      "five": 4,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 4,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 473,
+        "target": 0,
+        "total": 485,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 190
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 181
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 38,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 109
+      },
+      "neighbors": 36,
+      "neither": 28,
+      "offered": 3,
+      "one": 1,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 1,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 286,
+        "target": 0,
+        "total": 298,
+        "unique": 0
+      },
+      "outside": 38,
+      "patch": {
+        "gain": 18,
+        "hit": 18,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 190
+      },
+      "projects": 14,
+      "read": 9,
+      "read_filed": {
+        "five": 0,
+        "ideal_unique": 9,
+        "joined": 1,
+        "repeated": 0,
+        "spill": 693,
+        "target": 1,
+        "total": 707,
+        "unique": 1
+      },
+      "read_more": 6,
+      "reserve_file": {
+        "append": 0,
+        "changed": 19,
+        "gain": 0,
+        "hit": 0,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 10,
+        "changed": 34,
+        "gain": 10,
+        "hit": 10,
+        "loss": 0
+      },
+      "review_extra": 29,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 2,
+      "seen": 31,
+      "sources": 37,
+      "steady": 31,
+      "text": {
+        "gain": 3,
+        "hit": 3,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 190
+      },
+      "union": {
+        "gain": 19,
+        "hit": 19,
+        "loss": 0,
+        "middle": 15.0,
+        "volume": 598
+      },
+      "wide": {
+        "gain": 12,
+        "hit": 12,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 760
+      },
+      "write_more": 1
+    },
+    "younger": {
+      "active": 681,
+      "base": 568,
+      "base_filed": {
+        "five": 69,
+        "ideal_unique": 98,
+        "joined": 484,
+        "repeated": 65,
+        "spill": 5242,
+        "target": 76,
+        "total": 5477,
+        "unique": 11
+      },
+      "base_paths": 690,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 200,
+        "01": 18
+      },
+      "first_later": 10,
+      "five": 590,
+      "five_filed": {
+        "five": 60,
+        "ideal_unique": 120,
+        "joined": 484,
+        "repeated": 65,
+        "spill": 7618,
+        "target": 76,
+        "total": 7854,
+        "unique": 11
+      },
+      "git": {
+        "gain": 0,
+        "hit": 473,
+        "loss": 0,
+        "middle": 5,
+        "volume": 3455
+      },
+      "history": {
+        "gain": 35,
+        "hit": 249,
+        "loss": 259,
+        "middle": 5,
+        "volume": 3372
+      },
+      "inactive": 0,
+      "interrupted": 1,
+      "n": 691,
+      "nearby": {
+        "gain": 5,
+        "hit": 292,
+        "loss": 186,
+        "middle": 5,
+        "volume": 2100
+      },
+      "neighbors": 633,
+      "neither": 87,
+      "offered": 88,
+      "one": 575,
+      "one_filed": {
+        "five": 69,
+        "ideal_unique": 105,
+        "joined": 484,
+        "repeated": 65,
+        "spill": 5787,
+        "target": 76,
+        "total": 6022,
+        "unique": 11
+      },
+      "outside": 122,
+      "patch": {
+        "gain": 79,
+        "hit": 447,
+        "loss": 105,
+        "middle": 5,
+        "volume": 3455
+      },
+      "projects": 42,
+      "read": 601,
+      "read_filed": {
+        "five": 60,
+        "ideal_unique": 131,
+        "joined": 485,
+        "repeated": 65,
+        "spill": 8939,
+        "target": 77,
+        "total": 9180,
+        "unique": 12
+      },
+      "read_more": 14,
+      "reserve_file": {
+        "append": 473,
+        "changed": 391,
+        "gain": 0,
+        "hit": 459,
+        "loss": 14
+      },
+      "reserve_patch": {
+        "append": 491,
+        "changed": 436,
+        "gain": 18,
+        "hit": 474,
+        "loss": 17
+      },
+      "review_extra": 602,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 86,
+      "seen": 681,
+      "sources": 578,
+      "steady": 680,
+      "text": {
+        "gain": 10,
+        "hit": 123,
+        "loss": 360,
+        "middle": 5,
+        "volume": 3455
+      },
+      "union": {
+        "gain": 103,
+        "hit": 553,
+        "loss": 23,
+        "middle": 15,
+        "volume": 10728
+      },
+      "wide": {
+        "gain": 99,
+        "hit": 572,
+        "loss": 0,
+        "middle": 20,
+        "volume": 13820
+      },
+      "write_more": 3
+    }
+  },
+  "past": {
+    "all": {
+      "active": 716,
+      "base": 584,
+      "base_filed": {
+        "five": 58,
+        "ideal_unique": 136,
+        "joined": 466,
+        "repeated": 54,
+        "spill": 4348,
+        "target": 68,
+        "total": 4567,
+        "unique": 14
+      },
+      "base_paths": 738,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 264,
+        "01": 23
+      },
+      "first_later": 23,
+      "five": 611,
+      "five_filed": {
+        "five": 49,
+        "ideal_unique": 163,
+        "joined": 466,
+        "repeated": 54,
+        "spill": 6340,
+        "target": 68,
+        "total": 6560,
+        "unique": 14
+      },
+      "git": {
+        "gain": 0,
+        "hit": 452,
+        "loss": 0,
+        "middle": 5,
+        "volume": 3695
+      },
+      "history": {
+        "gain": 25,
+        "hit": 195,
+        "loss": 282,
+        "middle": 5,
+        "volume": 3630
+      },
+      "inactive": 0,
+      "interrupted": 1,
+      "n": 739,
+      "nearby": {
+        "gain": 10,
+        "hit": 290,
+        "loss": 172,
+        "middle": 5,
+        "volume": 2225
+      },
+      "neighbors": 673,
+      "neither": 109,
+      "offered": 79,
+      "one": 593,
+      "one_filed": {
+        "five": 58,
+        "ideal_unique": 145,
+        "joined": 466,
+        "repeated": 54,
+        "spill": 4802,
+        "target": 68,
+        "total": 5021,
+        "unique": 14
+      },
+      "outside": 154,
+      "patch": {
+        "gain": 95,
+        "hit": 448,
+        "loss": 99,
+        "middle": 5,
+        "volume": 3695
+      },
+      "projects": 38,
+      "read": 624,
+      "read_filed": {
+        "five": 50,
+        "ideal_unique": 175,
+        "joined": 469,
+        "repeated": 54,
+        "spill": 7589,
+        "target": 71,
+        "total": 7812,
+        "unique": 17
+      },
+      "read_more": 19,
+      "reserve_file": {
+        "append": 452,
+        "changed": 392,
+        "gain": 0,
+        "hit": 441,
+        "loss": 11
+      },
+      "reserve_patch": {
+        "append": 475,
+        "changed": 478,
+        "gain": 23,
+        "hit": 461,
+        "loss": 14
+      },
+      "review_extra": 615,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 77,
+      "seen": 716,
+      "sources": 620,
+      "steady": 715,
+      "text": {
+        "gain": 13,
+        "hit": 102,
+        "loss": 363,
+        "middle": 5,
+        "volume": 3695
+      },
+      "union": {
+        "gain": 121,
+        "hit": 549,
+        "loss": 24,
+        "middle": 15,
+        "volume": 11637
+      },
+      "wide": {
+        "gain": 130,
+        "hit": 582,
+        "loss": 0,
+        "middle": 20,
+        "volume": 14780
+      },
+      "write_more": 6
+    },
+    "crossed": {
+      "active": 146,
+      "base": 85,
+      "base_filed": {
+        "five": 6,
+        "ideal_unique": 39,
+        "joined": 49,
+        "repeated": 5,
+        "spill": 745,
+        "target": 7,
+        "total": 786,
+        "unique": 2
+      },
+      "base_paths": 158,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 104,
+        "01": 7
+      },
+      "first_later": 12,
+      "five": 97,
+      "five_filed": {
+        "five": 6,
+        "ideal_unique": 51,
+        "joined": 49,
+        "repeated": 5,
+        "spill": 1004,
+        "target": 7,
+        "total": 1045,
+        "unique": 2
+      },
+      "git": {
+        "gain": 0,
+        "hit": 47,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 790
+      },
+      "history": {
+        "gain": 7,
+        "hit": 32,
+        "loss": 22,
+        "middle": 5.0,
+        "volume": 755
+      },
+      "inactive": 0,
+      "interrupted": 1,
+      "n": 158,
+      "nearby": {
+        "gain": 1,
+        "hit": 17,
+        "loss": 31,
+        "middle": 0.0,
+        "volume": 324
+      },
+      "neighbors": 144,
+      "neither": 52,
+      "offered": 14,
+      "one": 89,
+      "one_filed": {
+        "five": 6,
+        "ideal_unique": 43,
+        "joined": 49,
+        "repeated": 5,
+        "spill": 820,
+        "target": 7,
+        "total": 861,
+        "unique": 2
+      },
+      "outside": 72,
+      "patch": {
+        "gain": 33,
+        "hit": 67,
+        "loss": 13,
+        "middle": 5.0,
+        "volume": 790
+      },
+      "projects": 26,
+      "read": 105,
+      "read_filed": {
+        "five": 6,
+        "ideal_unique": 59,
+        "joined": 51,
+        "repeated": 5,
+        "spill": 1335,
+        "target": 9,
+        "total": 1377,
+        "unique": 4
+      },
+      "read_more": 9,
+      "reserve_file": {
+        "append": 47,
+        "changed": 62,
+        "gain": 0,
+        "hit": 46,
+        "loss": 1
+      },
+      "reserve_patch": {
+        "append": 54,
+        "changed": 111,
+        "gain": 7,
+        "hit": 52,
+        "loss": 2
+      },
+      "review_extra": 114,
+      "saved_neighbor": 0,
+      "saved_read": 2,
+      "saved_stable": 12,
+      "seen": 146,
+      "sources": 155,
+      "steady": 145,
+      "text": {
+        "gain": 7,
+        "hit": 16,
+        "loss": 38,
+        "middle": 5.0,
+        "volume": 790
+      },
+      "union": {
+        "gain": 41,
+        "hit": 85,
+        "loss": 3,
+        "middle": 15.0,
+        "volume": 2366
+      },
+      "wide": {
+        "gain": 42,
+        "hit": 89,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 3160
+      },
+      "write_more": 1
+    },
+    "older": {
+      "active": 193,
+      "base": 148,
+      "base_filed": {
+        "five": 3,
+        "ideal_unique": 60,
+        "joined": 92,
+        "repeated": 3,
+        "spill": 973,
+        "target": 6,
+        "total": 1019,
+        "unique": 3
+      },
+      "base_paths": 210,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 108,
+        "01": 13
+      },
+      "first_later": 17,
+      "five": 155,
+      "five_filed": {
+        "five": 1,
+        "ideal_unique": 67,
+        "joined": 92,
+        "repeated": 3,
+        "spill": 1450,
+        "target": 6,
+        "total": 1496,
+        "unique": 3
+      },
+      "git": {
+        "gain": 0,
+        "hit": 89,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 1050
+      },
+      "history": {
+        "gain": 1,
+        "hit": 9,
+        "loss": 81,
+        "middle": 5.0,
+        "volume": 1044
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 210,
+      "nearby": {
+        "gain": 5,
+        "hit": 59,
+        "loss": 35,
+        "middle": 5.0,
+        "volume": 652
+      },
+      "neighbors": 188,
+      "neither": 46,
+      "offered": 9,
+      "one": 151,
+      "one_filed": {
+        "five": 3,
+        "ideal_unique": 63,
+        "joined": 92,
+        "repeated": 3,
+        "spill": 1073,
+        "target": 6,
+        "total": 1119,
+        "unique": 3
+      },
+      "outside": 62,
+      "patch": {
+        "gain": 41,
+        "hit": 111,
+        "loss": 19,
+        "middle": 5.0,
+        "volume": 1050
+      },
+      "projects": 21,
+      "read": 161,
+      "read_filed": {
+        "five": 2,
+        "ideal_unique": 72,
+        "joined": 94,
+        "repeated": 3,
+        "spill": 1701,
+        "target": 8,
+        "total": 1747,
+        "unique": 5
+      },
+      "read_more": 9,
+      "reserve_file": {
+        "append": 89,
+        "changed": 104,
+        "gain": 0,
+        "hit": 85,
+        "loss": 4
+      },
+      "reserve_patch": {
+        "append": 102,
+        "changed": 150,
+        "gain": 13,
+        "hit": 99,
+        "loss": 3
+      },
+      "review_extra": 152,
+      "saved_neighbor": 0,
+      "saved_read": 2,
+      "saved_stable": 8,
+      "seen": 193,
+      "sources": 202,
+      "steady": 193,
+      "text": {
+        "gain": 7,
+        "hit": 20,
+        "loss": 76,
+        "middle": 5.0,
+        "volume": 1050
+      },
+      "union": {
+        "gain": 50,
+        "hit": 134,
+        "loss": 5,
+        "middle": 16.0,
+        "volume": 3395
+      },
+      "wide": {
+        "gain": 55,
+        "hit": 144,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 4200
+      },
+      "write_more": 3
+    },
+    "other": {
+      "active": 234,
+      "base": 189,
+      "base_filed": {
+        "five": 28,
+        "ideal_unique": 55,
+        "joined": 142,
+        "repeated": 23,
+        "spill": 2243,
+        "target": 29,
+        "total": 2363,
+        "unique": 6
+      },
+      "base_paths": 243,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 101,
+        "01": 7
+      },
+      "first_later": 10,
+      "five": 197,
+      "five_filed": {
+        "five": 28,
+        "ideal_unique": 63,
+        "joined": 142,
+        "repeated": 23,
+        "spill": 2818,
+        "target": 29,
+        "total": 2939,
+        "unique": 6
+      },
+      "git": {
+        "gain": 0,
+        "hit": 136,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 1220
+      },
+      "history": {
+        "gain": 14,
+        "hit": 80,
+        "loss": 70,
+        "middle": 5.0,
+        "volume": 1175
+      },
+      "inactive": 0,
+      "interrupted": 1,
+      "n": 244,
+      "nearby": {
+        "gain": 7,
+        "hit": 95,
+        "loss": 48,
+        "middle": 5.0,
+        "volume": 745
+      },
+      "neighbors": 230,
+      "neither": 37,
+      "offered": 37,
+      "one": 190,
+      "one_filed": {
+        "five": 28,
+        "ideal_unique": 56,
+        "joined": 142,
+        "repeated": 23,
+        "spill": 2381,
+        "target": 29,
+        "total": 2501,
+        "unique": 6
+      },
+      "outside": 54,
+      "patch": {
+        "gain": 30,
+        "hit": 137,
+        "loss": 29,
+        "middle": 5.0,
+        "volume": 1220
+      },
+      "projects": 37,
+      "read": 204,
+      "read_filed": {
+        "five": 28,
+        "ideal_unique": 70,
+        "joined": 145,
+        "repeated": 23,
+        "spill": 3585,
+        "target": 32,
+        "total": 3709,
+        "unique": 9
+      },
+      "read_more": 10,
+      "reserve_file": {
+        "append": 136,
+        "changed": 126,
+        "gain": 0,
+        "hit": 132,
+        "loss": 4
+      },
+      "reserve_patch": {
+        "append": 143,
+        "changed": 157,
+        "gain": 7,
+        "hit": 139,
+        "loss": 4
+      },
+      "review_extra": 218,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 35,
+      "seen": 234,
+      "sources": 233,
+      "steady": 233,
+      "text": {
+        "gain": 6,
+        "hit": 53,
+        "loss": 89,
+        "middle": 5.0,
+        "volume": 1220
+      },
+      "union": {
+        "gain": 45,
+        "hit": 176,
+        "loss": 5,
+        "middle": 15.0,
+        "volume": 3681
+      },
+      "wide": {
+        "gain": 53,
+        "hit": 189,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 4880
+      },
+      "write_more": 3
+    },
+    "outside_separate": {
+      "active": 44,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 2,
+        "repeated": 0,
+        "spill": 128,
+        "target": 0,
+        "total": 144,
+        "unique": 0
+      },
+      "base_paths": 53,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 45,
+        "01": 7
+      },
+      "first_later": 10,
+      "five": 8,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 8,
+        "joined": 2,
+        "repeated": 0,
+        "spill": 176,
+        "target": 0,
+        "total": 192,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 2,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 270
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 2,
+        "middle": 5.0,
+        "volume": 245
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 54,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 2,
+        "middle": 0.0,
+        "volume": 74
+      },
+      "neighbors": 49,
+      "neither": 36,
+      "offered": 8,
+      "one": 1,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 1,
+        "joined": 2,
+        "repeated": 0,
+        "spill": 138,
+        "target": 0,
+        "total": 154,
+        "unique": 0
+      },
+      "outside": 54,
+      "patch": {
+        "gain": 11,
+        "hit": 12,
+        "loss": 1,
+        "middle": 5.0,
+        "volume": 270
+      },
+      "projects": 18,
+      "read": 15,
+      "read_filed": {
+        "five": 1,
+        "ideal_unique": 15,
+        "joined": 5,
+        "repeated": 0,
+        "spill": 443,
+        "target": 3,
+        "total": 461,
+        "unique": 3
+      },
+      "read_more": 10,
+      "reserve_file": {
+        "append": 2,
+        "changed": 11,
+        "gain": 0,
+        "hit": 2,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 9,
+        "changed": 45,
+        "gain": 7,
+        "hit": 9,
+        "loss": 0
+      },
+      "review_extra": 42,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 6,
+      "seen": 44,
+      "sources": 54,
+      "steady": 44,
+      "text": {
+        "gain": 3,
+        "hit": 3,
+        "loss": 2,
+        "middle": 5.0,
+        "volume": 270
+      },
+      "union": {
+        "gain": 14,
+        "hit": 15,
+        "loss": 1,
+        "middle": 14.0,
+        "volume": 748
+      },
+      "wide": {
+        "gain": 13,
+        "hit": 15,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 1080
+      },
+      "write_more": 3
+    },
+    "repair": {
+      "active": 485,
+      "base": 427,
+      "base_filed": {
+        "five": 45,
+        "ideal_unique": 72,
+        "joined": 368,
+        "repeated": 44,
+        "spill": 2733,
+        "target": 54,
+        "total": 2880,
+        "unique": 10
+      },
+      "base_paths": 487,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 119,
+        "01": 10
+      },
+      "first_later": 2,
+      "five": 439,
+      "five_filed": {
+        "five": 36,
+        "ideal_unique": 84,
+        "joined": 368,
+        "repeated": 44,
+        "spill": 4192,
+        "target": 54,
+        "total": 4340,
+        "unique": 10
+      },
+      "git": {
+        "gain": 0,
+        "hit": 358,
+        "loss": 0,
+        "middle": 5,
+        "volume": 2435
+      },
+      "history": {
+        "gain": 16,
+        "hit": 140,
+        "loss": 234,
+        "middle": 5,
+        "volume": 2407
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 487,
+      "nearby": {
+        "gain": 6,
+        "hit": 240,
+        "loss": 124,
+        "middle": 5,
+        "volume": 1571
+      },
+      "neighbors": 444,
+      "neither": 39,
+      "offered": 57,
+      "one": 431,
+      "one_filed": {
+        "five": 45,
+        "ideal_unique": 76,
+        "joined": 368,
+        "repeated": 44,
+        "spill": 3043,
+        "target": 54,
+        "total": 3190,
+        "unique": 10
+      },
+      "outside": 60,
+      "patch": {
+        "gain": 42,
+        "hit": 323,
+        "loss": 77,
+        "middle": 5,
+        "volume": 2435
+      },
+      "projects": 29,
+      "read": 445,
+      "read_filed": {
+        "five": 37,
+        "ideal_unique": 89,
+        "joined": 369,
+        "repeated": 44,
+        "spill": 5102,
+        "target": 55,
+        "total": 5252,
+        "unique": 11
+      },
+      "read_more": 9,
+      "reserve_file": {
+        "append": 358,
+        "changed": 276,
+        "gain": 0,
+        "hit": 351,
+        "loss": 7
+      },
+      "reserve_patch": {
+        "append": 368,
+        "changed": 312,
+        "gain": 10,
+        "hit": 357,
+        "loss": 11
+      },
+      "review_extra": 422,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 57,
+      "seen": 485,
+      "sources": 395,
+      "steady": 485,
+      "text": {
+        "gain": 4,
+        "hit": 65,
+        "loss": 297,
+        "middle": 5,
+        "volume": 2435
+      },
+      "union": {
+        "gain": 58,
+        "hit": 397,
+        "loss": 19,
+        "middle": 16,
+        "volume": 7793
+      },
+      "wide": {
+        "gain": 64,
+        "hit": 422,
+        "loss": 0,
+        "middle": 20,
+        "volume": 9740
+      },
+      "write_more": 3
+    },
+    "revision": {
+      "active": 85,
+      "base": 72,
+      "base_filed": {
+        "five": 7,
+        "ideal_unique": 25,
+        "joined": 49,
+        "repeated": 5,
+        "spill": 870,
+        "target": 7,
+        "total": 901,
+        "unique": 2
+      },
+      "base_paths": 93,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 41,
+        "01": 6
+      },
+      "first_later": 9,
+      "five": 75,
+      "five_filed": {
+        "five": 7,
+        "ideal_unique": 28,
+        "joined": 49,
+        "repeated": 5,
+        "spill": 1144,
+        "target": 7,
+        "total": 1175,
+        "unique": 2
+      },
+      "git": {
+        "gain": 0,
+        "hit": 47,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 470
+      },
+      "history": {
+        "gain": 2,
+        "hit": 23,
+        "loss": 26,
+        "middle": 5.0,
+        "volume": 468
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 94,
+      "nearby": {
+        "gain": 3,
+        "hit": 33,
+        "loss": 17,
+        "middle": 5.0,
+        "volume": 330
+      },
+      "neighbors": 85,
+      "neither": 18,
+      "offered": 8,
+      "one": 73,
+      "one_filed": {
+        "five": 7,
+        "ideal_unique": 26,
+        "joined": 49,
+        "repeated": 5,
+        "spill": 939,
+        "target": 7,
+        "total": 970,
+        "unique": 2
+      },
+      "outside": 22,
+      "patch": {
+        "gain": 20,
+        "hit": 58,
+        "loss": 9,
+        "middle": 5.0,
+        "volume": 470
+      },
+      "projects": 25,
+      "read": 74,
+      "read_filed": {
+        "five": 7,
+        "ideal_unique": 27,
+        "joined": 49,
+        "repeated": 5,
+        "spill": 1152,
+        "target": 7,
+        "total": 1183,
+        "unique": 2
+      },
+      "read_more": 1,
+      "reserve_file": {
+        "append": 47,
+        "changed": 54,
+        "gain": 0,
+        "hit": 44,
+        "loss": 3
+      },
+      "reserve_patch": {
+        "append": 53,
+        "changed": 55,
+        "gain": 6,
+        "hit": 52,
+        "loss": 1
+      },
+      "review_extra": 79,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 8,
+      "seen": 85,
+      "sources": 93,
+      "steady": 85,
+      "text": {
+        "gain": 2,
+        "hit": 21,
+        "loss": 28,
+        "middle": 5.0,
+        "volume": 470
+      },
+      "union": {
+        "gain": 22,
+        "hit": 67,
+        "loss": 2,
+        "middle": 15.0,
+        "volume": 1478
+      },
+      "wide": {
+        "gain": 24,
+        "hit": 71,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 1880
+      },
+      "write_more": 2
+    },
+    "separate": {
+      "active": 131,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 4,
+        "repeated": 0,
+        "spill": 334,
+        "target": 0,
+        "total": 355,
+        "unique": 0
+      },
+      "base_paths": 153,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 127,
+        "01": 23
+      },
+      "first_later": 23,
+      "five": 27,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 27,
+        "joined": 4,
+        "repeated": 0,
+        "spill": 543,
+        "target": 0,
+        "total": 564,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 4,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 770
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 4,
+        "middle": 5.0,
+        "volume": 731
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 154,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 4,
+        "middle": 0.0,
+        "volume": 243
+      },
+      "neighbors": 134,
+      "neither": 108,
+      "offered": 11,
+      "one": 9,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 9,
+        "joined": 4,
+        "repeated": 0,
+        "spill": 384,
+        "target": 0,
+        "total": 405,
+        "unique": 0
+      },
+      "outside": 154,
+      "patch": {
+        "gain": 40,
+        "hit": 43,
+        "loss": 1,
+        "middle": 5.0,
+        "volume": 770
+      },
+      "projects": 19,
+      "read": 40,
+      "read_filed": {
+        "five": 1,
+        "ideal_unique": 39,
+        "joined": 7,
+        "repeated": 0,
+        "spill": 881,
+        "target": 3,
+        "total": 904,
+        "unique": 3
+      },
+      "read_more": 19,
+      "reserve_file": {
+        "append": 4,
+        "changed": 53,
+        "gain": 0,
+        "hit": 3,
+        "loss": 1
+      },
+      "reserve_patch": {
+        "append": 27,
+        "changed": 135,
+        "gain": 23,
+        "hit": 26,
+        "loss": 1
+      },
+      "review_extra": 111,
+      "saved_neighbor": 0,
+      "saved_read": 3,
+      "saved_stable": 9,
+      "seen": 131,
+      "sources": 147,
+      "steady": 131,
+      "text": {
+        "gain": 8,
+        "hit": 9,
+        "loss": 3,
+        "middle": 5.0,
+        "volume": 770
+      },
+      "union": {
+        "gain": 46,
+        "hit": 49,
+        "loss": 1,
+        "middle": 15.0,
+        "volume": 2291
+      },
+      "wide": {
+        "gain": 26,
+        "hit": 30,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 3080
+      },
+      "write_more": 6
+    },
+    "shared": {
+      "active": 585,
+      "base": 584,
+      "base_filed": {
+        "five": 58,
+        "ideal_unique": 136,
+        "joined": 462,
+        "repeated": 54,
+        "spill": 4014,
+        "target": 68,
+        "total": 4212,
+        "unique": 14
+      },
+      "base_paths": 585,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 137
+      },
+      "first_later": 0,
+      "five": 584,
+      "five_filed": {
+        "five": 49,
+        "ideal_unique": 136,
+        "joined": 462,
+        "repeated": 54,
+        "spill": 5797,
+        "target": 68,
+        "total": 5996,
+        "unique": 14
+      },
+      "git": {
+        "gain": 0,
+        "hit": 448,
+        "loss": 0,
+        "middle": 5,
+        "volume": 2925
+      },
+      "history": {
+        "gain": 25,
+        "hit": 195,
+        "loss": 278,
+        "middle": 5,
+        "volume": 2899
+      },
+      "inactive": 0,
+      "interrupted": 1,
+      "n": 585,
+      "nearby": {
+        "gain": 10,
+        "hit": 290,
+        "loss": 168,
+        "middle": 5,
+        "volume": 1982
+      },
+      "neighbors": 539,
+      "neither": 1,
+      "offered": 68,
+      "one": 584,
+      "one_filed": {
+        "five": 58,
+        "ideal_unique": 136,
+        "joined": 462,
+        "repeated": 54,
+        "spill": 4418,
+        "target": 68,
+        "total": 4616,
+        "unique": 14
+      },
+      "outside": 0,
+      "patch": {
+        "gain": 55,
+        "hit": 405,
+        "loss": 98,
+        "middle": 5,
+        "volume": 2925
+      },
+      "projects": 36,
+      "read": 584,
+      "read_filed": {
+        "five": 49,
+        "ideal_unique": 136,
+        "joined": 462,
+        "repeated": 54,
+        "spill": 6708,
+        "target": 68,
+        "total": 6908,
+        "unique": 14
+      },
+      "read_more": 0,
+      "reserve_file": {
+        "append": 448,
+        "changed": 339,
+        "gain": 0,
+        "hit": 438,
+        "loss": 10
+      },
+      "reserve_patch": {
+        "append": 448,
+        "changed": 343,
+        "gain": 0,
+        "hit": 435,
+        "loss": 13
+      },
+      "review_extra": 504,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 68,
+      "seen": 585,
+      "sources": 492,
+      "steady": 584,
+      "text": {
+        "gain": 5,
+        "hit": 93,
+        "loss": 360,
+        "middle": 5,
+        "volume": 2925
+      },
+      "union": {
+        "gain": 75,
+        "hit": 500,
+        "loss": 23,
+        "middle": 16,
+        "volume": 9346
+      },
+      "wide": {
+        "gain": 104,
+        "hit": 552,
+        "loss": 0,
+        "middle": 20,
+        "volume": 11700
+      },
+      "write_more": 0
+    },
+    "used": {
+      "active": 106,
+      "base": 87,
+      "base_filed": {
+        "five": 9,
+        "ideal_unique": 19,
+        "joined": 70,
+        "repeated": 9,
+        "spill": 998,
+        "target": 11,
+        "total": 1041,
+        "unique": 2
+      },
+      "base_paths": 111,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 37,
+        "01": 6
+      },
+      "first_later": 5,
+      "five": 90,
+      "five_filed": {
+        "five": 9,
+        "ideal_unique": 22,
+        "joined": 70,
+        "repeated": 9,
+        "spill": 1309,
+        "target": 11,
+        "total": 1352,
+        "unique": 2
+      },
+      "git": {
+        "gain": 0,
+        "hit": 68,
+        "loss": 0,
+        "middle": 5,
+        "volume": 555
+      },
+      "history": {
+        "gain": 4,
+        "hit": 28,
+        "loss": 44,
+        "middle": 5,
+        "volume": 546
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 111,
+      "nearby": {
+        "gain": 3,
+        "hit": 50,
+        "loss": 21,
+        "middle": 5,
+        "volume": 401
+      },
+      "neighbors": 105,
+      "neither": 16,
+      "offered": 13,
+      "one": 87,
+      "one_filed": {
+        "five": 9,
+        "ideal_unique": 19,
+        "joined": 70,
+        "repeated": 9,
+        "spill": 1079,
+        "target": 11,
+        "total": 1122,
+        "unique": 2
+      },
+      "outside": 24,
+      "patch": {
+        "gain": 18,
+        "hit": 76,
+        "loss": 10,
+        "middle": 5,
+        "volume": 555
+      },
+      "projects": 19,
+      "read": 94,
+      "read_filed": {
+        "five": 7,
+        "ideal_unique": 26,
+        "joined": 71,
+        "repeated": 9,
+        "spill": 1744,
+        "target": 12,
+        "total": 1789,
+        "unique": 3
+      },
+      "read_more": 5,
+      "reserve_file": {
+        "append": 68,
+        "changed": 64,
+        "gain": 0,
+        "hit": 68,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 74,
+        "changed": 65,
+        "gain": 6,
+        "hit": 72,
+        "loss": 2
+      },
+      "review_extra": 101,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 13,
+      "seen": 106,
+      "sources": 105,
+      "steady": 106,
+      "text": {
+        "gain": 2,
+        "hit": 19,
+        "loss": 51,
+        "middle": 5,
+        "volume": 555
+      },
+      "union": {
+        "gain": 23,
+        "hit": 89,
+        "loss": 2,
+        "middle": 16,
+        "volume": 1777
+      },
+      "wide": {
+        "gain": 23,
+        "hit": 91,
+        "loss": 0,
+        "middle": 20,
+        "volume": 2220
+      },
+      "write_more": 1
+    },
+    "used_separate": {
+      "active": 19,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 98,
+        "target": 0,
+        "total": 102,
+        "unique": 0
+      },
+      "base_paths": 24,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 18,
+        "01": 6
+      },
+      "first_later": 5,
+      "five": 3,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 3,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 153,
+        "target": 0,
+        "total": 157,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 120
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 111
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 24,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 0.0,
+        "volume": 51
+      },
+      "neighbors": 23,
+      "neither": 16,
+      "offered": 2,
+      "one": 0,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 114,
+        "target": 0,
+        "total": 118,
+        "unique": 0
+      },
+      "outside": 24,
+      "patch": {
+        "gain": 10,
+        "hit": 10,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 120
+      },
+      "projects": 9,
+      "read": 7,
+      "read_filed": {
+        "five": 0,
+        "ideal_unique": 7,
+        "joined": 1,
+        "repeated": 0,
+        "spill": 278,
+        "target": 1,
+        "total": 283,
+        "unique": 1
+      },
+      "read_more": 5,
+      "reserve_file": {
+        "append": 0,
+        "changed": 10,
+        "gain": 0,
+        "hit": 0,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 6,
+        "changed": 21,
+        "gain": 6,
+        "hit": 6,
+        "loss": 0
+      },
+      "review_extra": 18,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 2,
+      "seen": 19,
+      "sources": 24,
+      "steady": 19,
+      "text": {
+        "gain": 2,
+        "hit": 2,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 120
+      },
+      "union": {
+        "gain": 11,
+        "hit": 11,
+        "loss": 0,
+        "middle": 15.0,
+        "volume": 361
+      },
+      "wide": {
+        "gain": 7,
+        "hit": 7,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 480
+      },
+      "write_more": 1
+    },
+    "younger": {
+      "active": 523,
+      "base": 436,
+      "base_filed": {
+        "five": 55,
+        "ideal_unique": 76,
+        "joined": 374,
+        "repeated": 51,
+        "spill": 3375,
+        "target": 62,
+        "total": 3548,
+        "unique": 11
+      },
+      "base_paths": 528,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 156,
+        "01": 10
+      },
+      "first_later": 6,
+      "five": 456,
+      "five_filed": {
+        "five": 48,
+        "ideal_unique": 96,
+        "joined": 374,
+        "repeated": 51,
+        "spill": 4890,
+        "target": 62,
+        "total": 5064,
+        "unique": 11
+      },
+      "git": {
+        "gain": 0,
+        "hit": 363,
+        "loss": 0,
+        "middle": 5,
+        "volume": 2645
+      },
+      "history": {
+        "gain": 24,
+        "hit": 186,
+        "loss": 201,
+        "middle": 5,
+        "volume": 2586
+      },
+      "inactive": 0,
+      "interrupted": 1,
+      "n": 529,
+      "nearby": {
+        "gain": 5,
+        "hit": 231,
+        "loss": 137,
+        "middle": 4,
+        "volume": 1573
+      },
+      "neighbors": 485,
+      "neither": 63,
+      "offered": 70,
+      "one": 442,
+      "one_filed": {
+        "five": 55,
+        "ideal_unique": 82,
+        "joined": 374,
+        "repeated": 51,
+        "spill": 3729,
+        "target": 62,
+        "total": 3902,
+        "unique": 11
+      },
+      "outside": 92,
+      "patch": {
+        "gain": 54,
+        "hit": 337,
+        "loss": 80,
+        "middle": 5,
+        "volume": 2645
+      },
+      "projects": 34,
+      "read": 463,
+      "read_filed": {
+        "five": 48,
+        "ideal_unique": 103,
+        "joined": 375,
+        "repeated": 51,
+        "spill": 5888,
+        "target": 63,
+        "total": 6065,
+        "unique": 12
+      },
+      "read_more": 10,
+      "reserve_file": {
+        "append": 363,
+        "changed": 288,
+        "gain": 0,
+        "hit": 356,
+        "loss": 7
+      },
+      "reserve_patch": {
+        "append": 373,
+        "changed": 328,
+        "gain": 10,
+        "hit": 362,
+        "loss": 11
+      },
+      "review_extra": 463,
+      "saved_neighbor": 0,
+      "saved_read": 1,
+      "saved_stable": 69,
+      "seen": 523,
+      "sources": 429,
+      "steady": 522,
+      "text": {
+        "gain": 6,
+        "hit": 82,
+        "loss": 287,
+        "middle": 5,
+        "volume": 2645
+      },
+      "union": {
+        "gain": 71,
+        "hit": 415,
+        "loss": 19,
+        "middle": 15,
+        "volume": 8242
+      },
+      "wide": {
+        "gain": 75,
+        "hit": 438,
+        "loss": 0,
+        "middle": 20,
+        "volume": 10580
+      },
+      "write_more": 3
+    }
+  },
+  "recent": {
+    "all": {
+      "active": 237,
+      "base": 202,
+      "base_filed": {
+        "five": 16,
+        "ideal_unique": 48,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 4563,
+        "target": 20,
+        "total": 4665,
+        "unique": 4
+      },
+      "base_paths": 247,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 83,
+        "01": 10
+      },
+      "first_later": 9,
+      "five": 205,
+      "five_filed": {
+        "five": 13,
+        "ideal_unique": 51,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 6150,
+        "target": 20,
+        "total": 6252,
+        "unique": 4
+      },
+      "git": {
+        "gain": 0,
+        "hit": 154,
+        "loss": 0,
+        "middle": 5,
+        "volume": 1235
+      },
+      "history": {
+        "gain": 11,
+        "hit": 67,
+        "loss": 98,
+        "middle": 5,
+        "volume": 1206
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 247,
+      "nearby": {
+        "gain": 2,
+        "hit": 93,
+        "loss": 63,
+        "middle": 5,
+        "volume": 842
+      },
+      "neighbors": 225,
+      "neither": 37,
+      "offered": 25,
+      "one": 204,
+      "one_filed": {
+        "five": 15,
+        "ideal_unique": 50,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 4933,
+        "target": 20,
+        "total": 5035,
+        "unique": 4
+      },
+      "outside": 45,
+      "patch": {
+        "gain": 37,
+        "hit": 153,
+        "loss": 38,
+        "middle": 5,
+        "volume": 1235
+      },
+      "projects": 28,
+      "read": 210,
+      "read_filed": {
+        "five": 12,
+        "ideal_unique": 56,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 6532,
+        "target": 20,
+        "total": 6636,
+        "unique": 4
+      },
+      "read_more": 5,
+      "reserve_file": {
+        "append": 154,
+        "changed": 161,
+        "gain": 0,
+        "hit": 146,
+        "loss": 8
+      },
+      "reserve_patch": {
+        "append": 164,
+        "changed": 155,
+        "gain": 10,
+        "hit": 158,
+        "loss": 6
+      },
+      "review_extra": 210,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 24,
+      "seen": 238,
+      "sources": 233,
+      "steady": 237,
+      "text": {
+        "gain": 6,
+        "hit": 62,
+        "loss": 98,
+        "middle": 5,
+        "volume": 1235
+      },
+      "union": {
+        "gain": 47,
+        "hit": 196,
+        "loss": 5,
+        "middle": 16,
+        "volume": 3883
+      },
+      "wide": {
+        "gain": 45,
+        "hit": 199,
+        "loss": 0,
+        "middle": 20,
+        "volume": 4940
+      },
+      "write_more": 0
+    },
+    "crossed": {
+      "active": 48,
+      "base": 32,
+      "base_filed": {
+        "five": 1,
+        "ideal_unique": 14,
+        "joined": 19,
+        "repeated": 1,
+        "spill": 915,
+        "target": 2,
+        "total": 938,
+        "unique": 1
+      },
+      "base_paths": 53,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 31,
+        "01": 4
+      },
+      "first_later": 4,
+      "five": 34,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 16,
+        "joined": 19,
+        "repeated": 1,
+        "spill": 1246,
+        "target": 2,
+        "total": 1269,
+        "unique": 1
+      },
+      "git": {
+        "gain": 0,
+        "hit": 18,
+        "loss": 0,
+        "middle": 5,
+        "volume": 265
+      },
+      "history": {
+        "gain": 2,
+        "hit": 8,
+        "loss": 12,
+        "middle": 5,
+        "volume": 260
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 53,
+      "nearby": {
+        "gain": 1,
+        "hit": 10,
+        "loss": 9,
+        "middle": 5,
+        "volume": 181
+      },
+      "neighbors": 51,
+      "neither": 17,
+      "offered": 4,
+      "one": 33,
+      "one_filed": {
+        "five": 1,
+        "ideal_unique": 15,
+        "joined": 19,
+        "repeated": 1,
+        "spill": 1001,
+        "target": 2,
+        "total": 1024,
+        "unique": 1
+      },
+      "outside": 21,
+      "patch": {
+        "gain": 12,
+        "hit": 27,
+        "loss": 3,
+        "middle": 5,
+        "volume": 265
+      },
+      "projects": 24,
+      "read": 36,
+      "read_filed": {
+        "five": 1,
+        "ideal_unique": 18,
+        "joined": 19,
+        "repeated": 1,
+        "spill": 1366,
+        "target": 2,
+        "total": 1390,
+        "unique": 1
+      },
+      "read_more": 2,
+      "reserve_file": {
+        "append": 18,
+        "changed": 34,
+        "gain": 0,
+        "hit": 15,
+        "loss": 3
+      },
+      "reserve_patch": {
+        "append": 22,
+        "changed": 38,
+        "gain": 4,
+        "hit": 20,
+        "loss": 2
+      },
+      "review_extra": 43,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 3,
+      "seen": 49,
+      "sources": 51,
+      "steady": 48,
+      "text": {
+        "gain": 3,
+        "hit": 9,
+        "loss": 12,
+        "middle": 5,
+        "volume": 265
+      },
+      "union": {
+        "gain": 15,
+        "hit": 33,
+        "loss": 0,
+        "middle": 15,
+        "volume": 815
+      },
+      "wide": {
+        "gain": 15,
+        "hit": 33,
+        "loss": 0,
+        "middle": 20,
+        "volume": 1060
+      },
+      "write_more": 0
+    },
+    "older": {
+      "active": 79,
+      "base": 70,
+      "base_filed": {
+        "five": 2,
+        "ideal_unique": 26,
+        "joined": 48,
+        "repeated": 2,
+        "spill": 2696,
+        "target": 6,
+        "total": 2736,
+        "unique": 4
+      },
+      "base_paths": 85,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 39,
+        "01": 2
+      },
+      "first_later": 5,
+      "five": 71,
+      "five_filed": {
+        "five": 1,
+        "ideal_unique": 27,
+        "joined": 48,
+        "repeated": 2,
+        "spill": 3422,
+        "target": 6,
+        "total": 3462,
+        "unique": 4
+      },
+      "git": {
+        "gain": 0,
+        "hit": 44,
+        "loss": 0,
+        "middle": 5,
+        "volume": 425
+      },
+      "history": {
+        "gain": 0,
+        "hit": 4,
+        "loss": 40,
+        "middle": 5,
+        "volume": 420
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 85,
+      "nearby": {
+        "gain": 2,
+        "hit": 32,
+        "loss": 14,
+        "middle": 5,
+        "volume": 315
+      },
+      "neighbors": 77,
+      "neither": 13,
+      "offered": 7,
+      "one": 71,
+      "one_filed": {
+        "five": 1,
+        "ideal_unique": 27,
+        "joined": 48,
+        "repeated": 2,
+        "spill": 2875,
+        "target": 6,
+        "total": 2915,
+        "unique": 4
+      },
+      "outside": 15,
+      "patch": {
+        "gain": 12,
+        "hit": 43,
+        "loss": 13,
+        "middle": 5,
+        "volume": 425
+      },
+      "projects": 19,
+      "read": 72,
+      "read_filed": {
+        "five": 0,
+        "ideal_unique": 28,
+        "joined": 48,
+        "repeated": 2,
+        "spill": 3481,
+        "target": 6,
+        "total": 3521,
+        "unique": 4
+      },
+      "read_more": 1,
+      "reserve_file": {
+        "append": 44,
+        "changed": 58,
+        "gain": 0,
+        "hit": 43,
+        "loss": 1
+      },
+      "reserve_patch": {
+        "append": 46,
+        "changed": 47,
+        "gain": 2,
+        "hit": 46,
+        "loss": 0
+      },
+      "review_extra": 71,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 7,
+      "seen": 80,
+      "sources": 83,
+      "steady": 79,
+      "text": {
+        "gain": 2,
+        "hit": 21,
+        "loss": 25,
+        "middle": 5,
+        "volume": 425
+      },
+      "union": {
+        "gain": 15,
+        "hit": 58,
+        "loss": 1,
+        "middle": 17,
+        "volume": 1397
+      },
+      "wide": {
+        "gain": 21,
+        "hit": 65,
+        "loss": 0,
+        "middle": 20,
+        "volume": 1700
+      },
+      "write_more": 0
+    },
+    "other": {
+      "active": 142,
+      "base": 118,
+      "base_filed": {
+        "five": 8,
+        "ideal_unique": 30,
+        "joined": 90,
+        "repeated": 9,
+        "spill": 3991,
+        "target": 11,
+        "total": 4070,
+        "unique": 2
+      },
+      "base_paths": 149,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 54,
+        "01": 7
+      },
+      "first_later": 6,
+      "five": 121,
+      "five_filed": {
+        "five": 6,
+        "ideal_unique": 33,
+        "joined": 90,
+        "repeated": 9,
+        "spill": 5231,
+        "target": 11,
+        "total": 5310,
+        "unique": 2
+      },
+      "git": {
+        "gain": 0,
+        "hit": 88,
+        "loss": 0,
+        "middle": 5,
+        "volume": 745
+      },
+      "history": {
+        "gain": 7,
+        "hit": 41,
+        "loss": 54,
+        "middle": 5,
+        "volume": 731
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 149,
+      "nearby": {
+        "gain": 1,
+        "hit": 53,
+        "loss": 36,
+        "middle": 5,
+        "volume": 533
+      },
+      "neighbors": 138,
+      "neither": 24,
+      "offered": 15,
+      "one": 120,
+      "one_filed": {
+        "five": 8,
+        "ideal_unique": 32,
+        "joined": 90,
+        "repeated": 9,
+        "spill": 4301,
+        "target": 11,
+        "total": 4380,
+        "unique": 2
+      },
+      "outside": 31,
+      "patch": {
+        "gain": 25,
+        "hit": 94,
+        "loss": 19,
+        "middle": 5,
+        "volume": 745
+      },
+      "projects": 27,
+      "read": 125,
+      "read_filed": {
+        "five": 7,
+        "ideal_unique": 37,
+        "joined": 90,
+        "repeated": 9,
+        "spill": 5549,
+        "target": 11,
+        "total": 5630,
+        "unique": 2
+      },
+      "read_more": 4,
+      "reserve_file": {
+        "append": 88,
+        "changed": 108,
+        "gain": 0,
+        "hit": 82,
+        "loss": 6
+      },
+      "reserve_patch": {
+        "append": 95,
+        "changed": 95,
+        "gain": 7,
+        "hit": 92,
+        "loss": 3
+      },
+      "review_extra": 134,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 14,
+      "seen": 143,
+      "sources": 145,
+      "steady": 142,
+      "text": {
+        "gain": 5,
+        "hit": 40,
+        "loss": 53,
+        "middle": 5,
+        "volume": 745
+      },
+      "union": {
+        "gain": 30,
+        "hit": 117,
+        "loss": 1,
+        "middle": 16,
+        "volume": 2333
+      },
+      "wide": {
+        "gain": 30,
+        "hit": 118,
+        "loss": 0,
+        "middle": 20,
+        "volume": 2980
+      },
+      "write_more": 0
+    },
+    "outside_separate": {
+      "active": 24,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 246,
+        "target": 0,
+        "total": 261,
+        "unique": 0
+      },
+      "base_paths": 31,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 24,
+        "01": 7
+      },
+      "first_later": 6,
+      "five": 3,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 3,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 479,
+        "target": 0,
+        "total": 494,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5,
+        "volume": 155
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5,
+        "volume": 150
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 31,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 3,
+        "volume": 85
+      },
+      "neighbors": 30,
+      "neither": 24,
+      "offered": 4,
+      "one": 2,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 2,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 279,
+        "target": 0,
+        "total": 294,
+        "unique": 0
+      },
+      "outside": 31,
+      "patch": {
+        "gain": 12,
+        "hit": 12,
+        "loss": 0,
+        "middle": 5,
+        "volume": 155
+      },
+      "projects": 17,
+      "read": 7,
+      "read_filed": {
+        "five": 0,
+        "ideal_unique": 7,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 787,
+        "target": 0,
+        "total": 804,
+        "unique": 0
+      },
+      "read_more": 4,
+      "reserve_file": {
+        "append": 0,
+        "changed": 16,
+        "gain": 0,
+        "hit": 0,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 7,
+        "changed": 26,
+        "gain": 7,
+        "hit": 7,
+        "loss": 0
+      },
+      "review_extra": 25,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 3,
+      "seen": 25,
+      "sources": 29,
+      "steady": 24,
+      "text": {
+        "gain": 1,
+        "hit": 1,
+        "loss": 0,
+        "middle": 5,
+        "volume": 155
+      },
+      "union": {
+        "gain": 12,
+        "hit": 12,
+        "loss": 0,
+        "middle": 15,
+        "volume": 474
+      },
+      "wide": {
+        "gain": 10,
+        "hit": 10,
+        "loss": 0,
+        "middle": 20,
+        "volume": 620
+      },
+      "write_more": 0
+    },
+    "repair": {
+      "active": 150,
+      "base": 135,
+      "base_filed": {
+        "five": 14,
+        "ideal_unique": 29,
+        "joined": 108,
+        "repeated": 13,
+        "spill": 1892,
+        "target": 15,
+        "total": 1949,
+        "unique": 2
+      },
+      "base_paths": 153,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 42,
+        "01": 5
+      },
+      "first_later": 3,
+      "five": 136,
+      "five_filed": {
+        "five": 12,
+        "ideal_unique": 30,
+        "joined": 108,
+        "repeated": 13,
+        "spill": 2718,
+        "target": 15,
+        "total": 2775,
+        "unique": 2
+      },
+      "git": {
+        "gain": 0,
+        "hit": 106,
+        "loss": 0,
+        "middle": 5,
+        "volume": 765
+      },
+      "history": {
+        "gain": 8,
+        "hit": 50,
+        "loss": 64,
+        "middle": 5,
+        "volume": 751
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 153,
+      "nearby": {
+        "gain": 1,
+        "hit": 65,
+        "loss": 42,
+        "middle": 5,
+        "volume": 512
+      },
+      "neighbors": 138,
+      "neither": 14,
+      "offered": 17,
+      "one": 136,
+      "one_filed": {
+        "five": 13,
+        "ideal_unique": 30,
+        "joined": 108,
+        "repeated": 13,
+        "spill": 2037,
+        "target": 15,
+        "total": 2094,
+        "unique": 2
+      },
+      "outside": 18,
+      "patch": {
+        "gain": 21,
+        "hit": 98,
+        "loss": 29,
+        "middle": 5,
+        "volume": 765
+      },
+      "projects": 24,
+      "read": 139,
+      "read_filed": {
+        "five": 10,
+        "ideal_unique": 33,
+        "joined": 108,
+        "repeated": 13,
+        "spill": 3050,
+        "target": 15,
+        "total": 3108,
+        "unique": 2
+      },
+      "read_more": 3,
+      "reserve_file": {
+        "append": 106,
+        "changed": 100,
+        "gain": 0,
+        "hit": 102,
+        "loss": 4
+      },
+      "reserve_patch": {
+        "append": 111,
+        "changed": 94,
+        "gain": 5,
+        "hit": 108,
+        "loss": 3
+      },
+      "review_extra": 134,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 17,
+      "seen": 150,
+      "sources": 145,
+      "steady": 150,
+      "text": {
+        "gain": 1,
+        "hit": 34,
+        "loss": 73,
+        "middle": 5,
+        "volume": 765
+      },
+      "union": {
+        "gain": 27,
+        "hit": 128,
+        "loss": 5,
+        "middle": 16,
+        "volume": 2440
+      },
+      "wide": {
+        "gain": 25,
+        "hit": 131,
+        "loss": 0,
+        "middle": 20,
+        "volume": 3060
+      },
+      "write_more": 0
+    },
+    "revision": {
+      "active": 39,
+      "base": 35,
+      "base_filed": {
+        "five": 1,
+        "ideal_unique": 5,
+        "joined": 31,
+        "repeated": 2,
+        "spill": 1756,
+        "target": 3,
+        "total": 1778,
+        "unique": 1
+      },
+      "base_paths": 41,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 10,
+        "01": 1
+      },
+      "first_later": 2,
+      "five": 35,
+      "five_filed": {
+        "five": 1,
+        "ideal_unique": 5,
+        "joined": 31,
+        "repeated": 2,
+        "spill": 2186,
+        "target": 3,
+        "total": 2208,
+        "unique": 1
+      },
+      "git": {
+        "gain": 0,
+        "hit": 30,
+        "loss": 0,
+        "middle": 5,
+        "volume": 205
+      },
+      "history": {
+        "gain": 1,
+        "hit": 9,
+        "loss": 22,
+        "middle": 5,
+        "volume": 195
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 41,
+      "nearby": {
+        "gain": 0,
+        "hit": 18,
+        "loss": 12,
+        "middle": 5,
+        "volume": 149
+      },
+      "neighbors": 36,
+      "neither": 6,
+      "offered": 4,
+      "one": 35,
+      "one_filed": {
+        "five": 1,
+        "ideal_unique": 5,
+        "joined": 31,
+        "repeated": 2,
+        "spill": 1895,
+        "target": 3,
+        "total": 1917,
+        "unique": 1
+      },
+      "outside": 6,
+      "patch": {
+        "gain": 4,
+        "hit": 28,
+        "loss": 6,
+        "middle": 5,
+        "volume": 205
+      },
+      "projects": 12,
+      "read": 35,
+      "read_filed": {
+        "five": 1,
+        "ideal_unique": 5,
+        "joined": 31,
+        "repeated": 2,
+        "spill": 2116,
+        "target": 3,
+        "total": 2138,
+        "unique": 1
+      },
+      "read_more": 0,
+      "reserve_file": {
+        "append": 30,
+        "changed": 27,
+        "gain": 0,
+        "hit": 29,
+        "loss": 1
+      },
+      "reserve_patch": {
+        "append": 31,
+        "changed": 23,
+        "gain": 1,
+        "hit": 30,
+        "loss": 1
+      },
+      "review_extra": 33,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 4,
+      "seen": 39,
+      "sources": 41,
+      "steady": 39,
+      "text": {
+        "gain": 2,
+        "hit": 19,
+        "loss": 13,
+        "middle": 5,
+        "volume": 205
+      },
+      "union": {
+        "gain": 5,
+        "hit": 35,
+        "loss": 0,
+        "middle": 16,
+        "volume": 628
+      },
+      "wide": {
+        "gain": 5,
+        "hit": 35,
+        "loss": 0,
+        "middle": 20,
+        "volume": 820
+      },
+      "write_more": 0
+    },
+    "separate": {
+      "active": 35,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 294,
+        "target": 0,
+        "total": 311,
+        "unique": 0
+      },
+      "base_paths": 45,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 35,
+        "01": 10
+      },
+      "first_later": 9,
+      "five": 3,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 3,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 562,
+        "target": 0,
+        "total": 579,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5,
+        "volume": 225
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5,
+        "volume": 212
+      },
+      "inactive": 1,
+      "interrupted": 0,
+      "n": 45,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 3,
+        "volume": 110
+      },
+      "neighbors": 43,
+      "neither": 37,
+      "offered": 5,
+      "one": 2,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 2,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 331,
+        "target": 0,
+        "total": 348,
+        "unique": 0
+      },
+      "outside": 45,
+      "patch": {
+        "gain": 16,
+        "hit": 16,
+        "loss": 0,
+        "middle": 5,
+        "volume": 225
+      },
+      "projects": 18,
+      "read": 8,
+      "read_filed": {
+        "five": 0,
+        "ideal_unique": 8,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 856,
+        "target": 0,
+        "total": 875,
+        "unique": 0
+      },
+      "read_more": 5,
+      "reserve_file": {
+        "append": 0,
+        "changed": 22,
+        "gain": 0,
+        "hit": 0,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 10,
+        "changed": 39,
+        "gain": 10,
+        "hit": 10,
+        "loss": 0
+      },
+      "review_extra": 33,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 4,
+      "seen": 36,
+      "sources": 43,
+      "steady": 35,
+      "text": {
+        "gain": 2,
+        "hit": 2,
+        "loss": 0,
+        "middle": 5,
+        "volume": 225
+      },
+      "union": {
+        "gain": 17,
+        "hit": 17,
+        "loss": 0,
+        "middle": 15,
+        "volume": 678
+      },
+      "wide": {
+        "gain": 13,
+        "hit": 13,
+        "loss": 0,
+        "middle": 20,
+        "volume": 900
+      },
+      "write_more": 0
+    },
+    "shared": {
+      "active": 202,
+      "base": 202,
+      "base_filed": {
+        "five": 16,
+        "ideal_unique": 48,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 4269,
+        "target": 20,
+        "total": 4354,
+        "unique": 4
+      },
+      "base_paths": 202,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 48
+      },
+      "first_later": 0,
+      "five": 202,
+      "five_filed": {
+        "five": 13,
+        "ideal_unique": 48,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 5588,
+        "target": 20,
+        "total": 5673,
+        "unique": 4
+      },
+      "git": {
+        "gain": 0,
+        "hit": 154,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 1010
+      },
+      "history": {
+        "gain": 11,
+        "hit": 67,
+        "loss": 98,
+        "middle": 5.0,
+        "volume": 994
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 202,
+      "nearby": {
+        "gain": 2,
+        "hit": 93,
+        "loss": 63,
+        "middle": 5.0,
+        "volume": 732
+      },
+      "neighbors": 182,
+      "neither": 0,
+      "offered": 20,
+      "one": 202,
+      "one_filed": {
+        "five": 15,
+        "ideal_unique": 48,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 4602,
+        "target": 20,
+        "total": 4687,
+        "unique": 4
+      },
+      "outside": 0,
+      "patch": {
+        "gain": 21,
+        "hit": 137,
+        "loss": 38,
+        "middle": 5.0,
+        "volume": 1010
+      },
+      "projects": 25,
+      "read": 202,
+      "read_filed": {
+        "five": 12,
+        "ideal_unique": 48,
+        "joined": 158,
+        "repeated": 16,
+        "spill": 5676,
+        "target": 20,
+        "total": 5761,
+        "unique": 4
+      },
+      "read_more": 0,
+      "reserve_file": {
+        "append": 154,
+        "changed": 139,
+        "gain": 0,
+        "hit": 146,
+        "loss": 8
+      },
+      "reserve_patch": {
+        "append": 154,
+        "changed": 116,
+        "gain": 0,
+        "hit": 148,
+        "loss": 6
+      },
+      "review_extra": 177,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 20,
+      "seen": 202,
+      "sources": 191,
+      "steady": 202,
+      "text": {
+        "gain": 4,
+        "hit": 60,
+        "loss": 98,
+        "middle": 5.0,
+        "volume": 1010
+      },
+      "union": {
+        "gain": 30,
+        "hit": 179,
+        "loss": 5,
+        "middle": 16.0,
+        "volume": 3205
+      },
+      "wide": {
+        "gain": 32,
+        "hit": 186,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 4040
+      },
+      "write_more": 0
+    },
+    "used": {
+      "active": 84,
+      "base": 72,
+      "base_filed": {
+        "five": 4,
+        "ideal_unique": 12,
+        "joined": 61,
+        "repeated": 4,
+        "spill": 1684,
+        "target": 5,
+        "total": 1727,
+        "unique": 1
+      },
+      "base_paths": 86,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 22,
+        "01": 4
+      },
+      "first_later": 2,
+      "five": 73,
+      "five_filed": {
+        "five": 4,
+        "ideal_unique": 13,
+        "joined": 61,
+        "repeated": 4,
+        "spill": 2543,
+        "target": 5,
+        "total": 2586,
+        "unique": 1
+      },
+      "git": {
+        "gain": 0,
+        "hit": 60,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 430
+      },
+      "history": {
+        "gain": 3,
+        "hit": 29,
+        "loss": 34,
+        "middle": 5.0,
+        "volume": 427
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 86,
+      "nearby": {
+        "gain": 1,
+        "hit": 33,
+        "loss": 28,
+        "middle": 5.0,
+        "volume": 347
+      },
+      "neighbors": 74,
+      "neither": 12,
+      "offered": 6,
+      "one": 73,
+      "one_filed": {
+        "five": 4,
+        "ideal_unique": 13,
+        "joined": 61,
+        "repeated": 4,
+        "spill": 1915,
+        "target": 5,
+        "total": 1958,
+        "unique": 1
+      },
+      "outside": 14,
+      "patch": {
+        "gain": 14,
+        "hit": 62,
+        "loss": 12,
+        "middle": 5.0,
+        "volume": 430
+      },
+      "projects": 23,
+      "read": 74,
+      "read_filed": {
+        "five": 2,
+        "ideal_unique": 14,
+        "joined": 61,
+        "repeated": 4,
+        "spill": 2532,
+        "target": 5,
+        "total": 2576,
+        "unique": 1
+      },
+      "read_more": 1,
+      "reserve_file": {
+        "append": 60,
+        "changed": 60,
+        "gain": 0,
+        "hit": 56,
+        "loss": 4
+      },
+      "reserve_patch": {
+        "append": 64,
+        "changed": 50,
+        "gain": 4,
+        "hit": 62,
+        "loss": 2
+      },
+      "review_extra": 76,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 5,
+      "seen": 84,
+      "sources": 83,
+      "steady": 84,
+      "text": {
+        "gain": 5,
+        "hit": 34,
+        "loss": 31,
+        "middle": 5.0,
+        "volume": 430
+      },
+      "union": {
+        "gain": 16,
+        "hit": 75,
+        "loss": 1,
+        "middle": 16.0,
+        "volume": 1377
+      },
+      "wide": {
+        "gain": 13,
+        "hit": 73,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 1720
+      },
+      "write_more": 0
+    },
+    "used_separate": {
+      "active": 12,
+      "base": 0,
+      "base_filed": {
+        "five": 0,
+        "ideal_unique": 0,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 145,
+        "target": 0,
+        "total": 153,
+        "unique": 0
+      },
+      "base_paths": 14,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 10,
+        "01": 4
+      },
+      "first_later": 2,
+      "five": 1,
+      "five_filed": {
+        "five": 0,
+        "ideal_unique": 1,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 320,
+        "target": 0,
+        "total": 328,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 70
+      },
+      "history": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 70
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 14,
+      "nearby": {
+        "gain": 0,
+        "hit": 0,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 58
+      },
+      "neighbors": 13,
+      "neither": 12,
+      "offered": 1,
+      "one": 1,
+      "one_filed": {
+        "five": 0,
+        "ideal_unique": 1,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 172,
+        "target": 0,
+        "total": 180,
+        "unique": 0
+      },
+      "outside": 14,
+      "patch": {
+        "gain": 8,
+        "hit": 8,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 70
+      },
+      "projects": 7,
+      "read": 2,
+      "read_filed": {
+        "five": 0,
+        "ideal_unique": 2,
+        "joined": 0,
+        "repeated": 0,
+        "spill": 415,
+        "target": 0,
+        "total": 424,
+        "unique": 0
+      },
+      "read_more": 1,
+      "reserve_file": {
+        "append": 0,
+        "changed": 9,
+        "gain": 0,
+        "hit": 0,
+        "loss": 0
+      },
+      "reserve_patch": {
+        "append": 4,
+        "changed": 13,
+        "gain": 4,
+        "hit": 4,
+        "loss": 0
+      },
+      "review_extra": 11,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 0,
+      "seen": 12,
+      "sources": 13,
+      "steady": 12,
+      "text": {
+        "gain": 1,
+        "hit": 1,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 70
+      },
+      "union": {
+        "gain": 8,
+        "hit": 8,
+        "loss": 0,
+        "middle": 17.5,
+        "volume": 237
+      },
+      "wide": {
+        "gain": 5,
+        "hit": 5,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 280
+      },
+      "write_more": 0
+    },
+    "younger": {
+      "active": 158,
+      "base": 132,
+      "base_filed": {
+        "five": 14,
+        "ideal_unique": 22,
+        "joined": 110,
+        "repeated": 14,
+        "spill": 1867,
+        "target": 14,
+        "total": 1929,
+        "unique": 0
+      },
+      "base_paths": 162,
+      "empty": 0,
+      "file_then_patch": {
+        "00": 44,
+        "01": 8
+      },
+      "first_later": 4,
+      "five": 134,
+      "five_filed": {
+        "five": 12,
+        "ideal_unique": 24,
+        "joined": 110,
+        "repeated": 14,
+        "spill": 2728,
+        "target": 14,
+        "total": 2790,
+        "unique": 0
+      },
+      "git": {
+        "gain": 0,
+        "hit": 110,
+        "loss": 0,
+        "middle": 5.0,
+        "volume": 810
+      },
+      "history": {
+        "gain": 11,
+        "hit": 63,
+        "loss": 58,
+        "middle": 5.0,
+        "volume": 786
+      },
+      "inactive": 0,
+      "interrupted": 0,
+      "n": 162,
+      "nearby": {
+        "gain": 0,
+        "hit": 61,
+        "loss": 49,
+        "middle": 5.0,
+        "volume": 527
+      },
+      "neighbors": 148,
+      "neither": 24,
+      "offered": 18,
+      "one": 133,
+      "one_filed": {
+        "five": 14,
+        "ideal_unique": 23,
+        "joined": 110,
+        "repeated": 14,
+        "spill": 2058,
+        "target": 14,
+        "total": 2120,
+        "unique": 0
+      },
+      "outside": 30,
+      "patch": {
+        "gain": 25,
+        "hit": 110,
+        "loss": 25,
+        "middle": 5.0,
+        "volume": 810
+      },
+      "projects": 25,
+      "read": 138,
+      "read_filed": {
+        "five": 12,
+        "ideal_unique": 28,
+        "joined": 110,
+        "repeated": 14,
+        "spill": 3051,
+        "target": 14,
+        "total": 3115,
+        "unique": 0
+      },
+      "read_more": 4,
+      "reserve_file": {
+        "append": 110,
+        "changed": 103,
+        "gain": 0,
+        "hit": 103,
+        "loss": 7
+      },
+      "reserve_patch": {
+        "append": 118,
+        "changed": 108,
+        "gain": 8,
+        "hit": 112,
+        "loss": 6
+      },
+      "review_extra": 139,
+      "saved_neighbor": 0,
+      "saved_read": 0,
+      "saved_stable": 17,
+      "seen": 158,
+      "sources": 151,
+      "steady": 158,
+      "text": {
+        "gain": 4,
+        "hit": 41,
+        "loss": 73,
+        "middle": 5.0,
+        "volume": 810
+      },
+      "union": {
+        "gain": 32,
+        "hit": 138,
+        "loss": 4,
+        "middle": 15.0,
+        "volume": 2486
+      },
+      "wide": {
+        "gain": 24,
+        "hit": 134,
+        "loss": 0,
+        "middle": 20.0,
+        "volume": 3240
+      },
+      "write_more": 0
+    }
+  },
+  "traffic_by_project": {
+    "absinthe-graphql/absinthe": {
+      "base": {
+        "limited": 195,
+        "middle": 3,
+        "n": 77,
+        "nonempty": 55,
+        "p90": 7,
+        "p99": 10,
+        "peak": 10,
+        "total": 236
+      },
+      "five": {
+        "additional": 46,
+        "limited": 234,
+        "middle": 5,
+        "n": 77,
+        "nonempty": 57,
+        "p90": 10,
+        "p99": 13,
+        "peak": 13,
+        "total": 358
+      },
+      "neighbors": {
+        "limited": 275,
+        "middle": 5,
+        "n": 77,
+        "nonempty": 63,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 275
+      },
+      "one": {
+        "additional": 24,
+        "limited": 203,
+        "middle": 3,
+        "n": 77,
+        "nonempty": 56,
+        "p90": 8,
+        "p99": 11,
+        "peak": 11,
+        "total": 265
+      },
+      "read": {
+        "additional": 56,
+        "limited": 253,
+        "middle": 6,
+        "n": 77,
+        "nonempty": 63,
+        "p90": 11,
+        "p99": 13,
+        "peak": 13,
+        "total": 421
+      }
+    },
+    "adobe/elixir-styler": {
+      "base": {
+        "limited": 117,
+        "middle": 4.5,
+        "n": 30,
+        "nonempty": 28,
+        "p90": 10,
+        "p99": 15,
+        "peak": 15,
+        "total": 183
+      },
+      "five": {
+        "additional": 28,
+        "limited": 140,
+        "middle": 10.0,
+        "n": 30,
+        "nonempty": 28,
+        "p90": 17,
+        "p99": 18,
+        "peak": 18,
+        "total": 315
+      },
+      "neighbors": {
+        "limited": 142,
+        "middle": 5.0,
+        "n": 30,
+        "nonempty": 29,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 142
+      },
+      "one": {
+        "additional": 15,
+        "limited": 124,
+        "middle": 6.0,
+        "n": 30,
+        "nonempty": 28,
+        "p90": 11,
+        "p99": 17,
+        "peak": 17,
+        "total": 207
+      },
+      "read": {
+        "additional": 28,
+        "limited": 143,
+        "middle": 14.0,
+        "n": 30,
+        "nonempty": 29,
+        "p90": 16,
+        "p99": 16,
+        "peak": 16,
+        "total": 391
+      }
+    },
+    "aio-libs/aiohttp": {
+      "base": {
+        "limited": 3714,
+        "middle": 5,
+        "n": 1037,
+        "nonempty": 895,
+        "p90": 13,
+        "p99": 28,
+        "peak": 54,
+        "total": 5701
+      },
+      "five": {
+        "additional": 298,
+        "limited": 3878,
+        "middle": 5,
+        "n": 1037,
+        "nonempty": 909,
+        "p90": 21,
+        "p99": 40,
+        "peak": 60,
+        "total": 7563
+      },
+      "neighbors": {
+        "limited": 4586,
+        "middle": 5,
+        "n": 1037,
+        "nonempty": 953,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 4586
+      },
+      "one": {
+        "additional": 150,
+        "limited": 3762,
+        "middle": 5,
+        "n": 1037,
+        "nonempty": 898,
+        "p90": 13,
+        "p99": 30,
+        "peak": 54,
+        "total": 5958
+      },
+      "read": {
+        "additional": 478,
+        "limited": 4456,
+        "middle": 6,
+        "n": 1037,
+        "nonempty": 957,
+        "p90": 20,
+        "p99": 33,
+        "peak": 54,
+        "total": 8553
+      }
+    },
+    "alteryx/woodwork": {
+      "base": {
+        "limited": 2,
+        "middle": 2,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 2
+      },
+      "five": {
+        "additional": 0,
+        "limited": 2,
+        "middle": 2,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 2
+      },
+      "neighbors": {
+        "limited": 5,
+        "middle": 5,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 5
+      },
+      "one": {
+        "additional": 0,
+        "limited": 2,
+        "middle": 2,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 2
+      },
+      "read": {
+        "additional": 1,
+        "limited": 5,
+        "middle": 8,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 8,
+        "p99": 8,
+        "peak": 8,
+        "total": 8
+      }
+    },
+    "apiflask/apiflask": {
+      "base": {
+        "limited": 133,
+        "middle": 16.0,
+        "n": 32,
+        "nonempty": 29,
+        "p90": 22,
+        "p99": 26,
+        "peak": 26,
+        "total": 448
+      },
+      "five": {
+        "additional": 25,
+        "limited": 135,
+        "middle": 19.0,
+        "n": 32,
+        "nonempty": 29,
+        "p90": 25,
+        "p99": 28,
+        "peak": 28,
+        "total": 521
+      },
+      "neighbors": {
+        "limited": 145,
+        "middle": 5.0,
+        "n": 32,
+        "nonempty": 29,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 145
+      },
+      "one": {
+        "additional": 4,
+        "limited": 133,
+        "middle": 16.0,
+        "n": 32,
+        "nonempty": 29,
+        "p90": 22,
+        "p99": 27,
+        "peak": 27,
+        "total": 452
+      },
+      "read": {
+        "additional": 15,
+        "limited": 141,
+        "middle": 16.5,
+        "n": 32,
+        "nonempty": 29,
+        "p90": 23,
+        "p99": 26,
+        "peak": 26,
+        "total": 488
+      }
+    },
+    "apollographql/apollo-rs": {
+      "base": {
+        "limited": 305,
+        "middle": 6,
+        "n": 75,
+        "nonempty": 73,
+        "p90": 19,
+        "p99": 23,
+        "peak": 23,
+        "total": 647
+      },
+      "five": {
+        "additional": 36,
+        "limited": 309,
+        "middle": 7,
+        "n": 75,
+        "nonempty": 73,
+        "p90": 24,
+        "p99": 33,
+        "peak": 33,
+        "total": 855
+      },
+      "neighbors": {
+        "limited": 349,
+        "middle": 5,
+        "n": 75,
+        "nonempty": 74,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 349
+      },
+      "one": {
+        "additional": 17,
+        "limited": 307,
+        "middle": 6,
+        "n": 75,
+        "nonempty": 73,
+        "p90": 20,
+        "p99": 26,
+        "peak": 26,
+        "total": 688
+      },
+      "read": {
+        "additional": 59,
+        "limited": 356,
+        "middle": 16,
+        "n": 75,
+        "nonempty": 74,
+        "p90": 27,
+        "p99": 32,
+        "peak": 32,
+        "total": 1177
+      }
+    },
+    "apple/swift-argument-parser": {
+      "base": {
+        "limited": 150,
+        "middle": 0,
+        "n": 85,
+        "nonempty": 38,
+        "p90": 8,
+        "p99": 15,
+        "peak": 15,
+        "total": 217
+      },
+      "five": {
+        "additional": 31,
+        "limited": 166,
+        "middle": 0,
+        "n": 85,
+        "nonempty": 40,
+        "p90": 10,
+        "p99": 20,
+        "peak": 20,
+        "total": 297
+      },
+      "neighbors": {
+        "limited": 258,
+        "middle": 3,
+        "n": 85,
+        "nonempty": 71,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 258
+      },
+      "one": {
+        "additional": 13,
+        "limited": 157,
+        "middle": 0,
+        "n": 85,
+        "nonempty": 39,
+        "p90": 9,
+        "p99": 16,
+        "peak": 16,
+        "total": 233
+      },
+      "read": {
+        "additional": 61,
+        "limited": 289,
+        "middle": 7,
+        "n": 85,
+        "nonempty": 66,
+        "p90": 11,
+        "p99": 16,
+        "peak": 16,
+        "total": 489
+      }
+    },
+    "apple/swift-syntax": {
+      "base": {
+        "limited": 474,
+        "middle": 2,
+        "n": 185,
+        "nonempty": 134,
+        "p90": 28,
+        "p99": 51,
+        "peak": 82,
+        "total": 1653
+      },
+      "five": {
+        "additional": 89,
+        "limited": 516,
+        "middle": 3,
+        "n": 185,
+        "nonempty": 145,
+        "p90": 33,
+        "p99": 65,
+        "peak": 89,
+        "total": 1991
+      },
+      "neighbors": {
+        "limited": 707,
+        "middle": 5,
+        "n": 185,
+        "nonempty": 165,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 707
+      },
+      "one": {
+        "additional": 37,
+        "limited": 482,
+        "middle": 2,
+        "n": 185,
+        "nonempty": 134,
+        "p90": 29,
+        "p99": 53,
+        "peak": 83,
+        "total": 1710
+      },
+      "read": {
+        "additional": 115,
+        "limited": 632,
+        "middle": 10,
+        "n": 185,
+        "nonempty": 156,
+        "p90": 33,
+        "p99": 53,
+        "peak": 83,
+        "total": 2391
+      }
+    },
+    "argoproj/argo": {
+      "base": {
+        "limited": 4370,
+        "middle": 5,
+        "n": 1435,
+        "nonempty": 1049,
+        "p90": 19,
+        "p99": 96,
+        "peak": 150,
+        "total": 13975
+      },
+      "five": {
+        "additional": 933,
+        "limited": 4703,
+        "middle": 7,
+        "n": 1435,
+        "nonempty": 1141,
+        "p90": 36,
+        "p99": 119,
+        "peak": 155,
+        "total": 19707
+      },
+      "neighbors": {
+        "limited": 5083,
+        "middle": 5,
+        "n": 1435,
+        "nonempty": 1171,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 5083
+      },
+      "one": {
+        "additional": 217,
+        "limited": 4401,
+        "middle": 5,
+        "n": 1435,
+        "nonempty": 1054,
+        "p90": 22,
+        "p99": 99,
+        "peak": 152,
+        "total": 14756
+      },
+      "read": {
+        "additional": 538,
+        "limited": 4985,
+        "middle": 9,
+        "n": 1435,
+        "nonempty": 1169,
+        "p90": 36,
+        "p99": 99,
+        "peak": 150,
+        "total": 19356
+      }
+    },
+    "clap-rs/clap": {
+      "base": {
+        "limited": 548,
+        "middle": 3,
+        "n": 187,
+        "nonempty": 151,
+        "p90": 18,
+        "p99": 26,
+        "peak": 33,
+        "total": 1016
+      },
+      "five": {
+        "additional": 118,
+        "limited": 617,
+        "middle": 4,
+        "n": 187,
+        "nonempty": 157,
+        "p90": 20,
+        "p99": 33,
+        "peak": 41,
+        "total": 1359
+      },
+      "neighbors": {
+        "limited": 865,
+        "middle": 5,
+        "n": 187,
+        "nonempty": 177,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 865
+      },
+      "one": {
+        "additional": 70,
+        "limited": 584,
+        "middle": 4,
+        "n": 187,
+        "nonempty": 153,
+        "p90": 18,
+        "p99": 27,
+        "peak": 33,
+        "total": 1115
+      },
+      "read": {
+        "additional": 125,
+        "limited": 716,
+        "middle": 8,
+        "n": 187,
+        "nonempty": 176,
+        "p90": 19,
+        "p99": 26,
+        "peak": 33,
+        "total": 1743
+      }
+    },
+    "cli/cli": {
+      "base": {
+        "limited": 1571,
+        "middle": 1,
+        "n": 667,
+        "nonempty": 407,
+        "p90": 8,
+        "p99": 43,
+        "peak": 97,
+        "total": 2658
+      },
+      "five": {
+        "additional": 357,
+        "limited": 1747,
+        "middle": 2,
+        "n": 667,
+        "nonempty": 479,
+        "p90": 11,
+        "p99": 54,
+        "peak": 114,
+        "total": 3616
+      },
+      "neighbors": {
+        "limited": 2341,
+        "middle": 5,
+        "n": 667,
+        "nonempty": 540,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2341
+      },
+      "one": {
+        "additional": 200,
+        "limited": 1589,
+        "middle": 1,
+        "n": 667,
+        "nonempty": 413,
+        "p90": 8,
+        "p99": 44,
+        "peak": 101,
+        "total": 2942
+      },
+      "read": {
+        "additional": 406,
+        "limited": 1865,
+        "middle": 3,
+        "n": 667,
+        "nonempty": 498,
+        "p90": 11,
+        "p99": 47,
+        "peak": 97,
+        "total": 4212
+      }
+    },
+    "dart-lang/pub-dev": {
+      "base": {
+        "limited": 2216,
+        "middle": 24.0,
+        "n": 540,
+        "nonempty": 482,
+        "p90": 61,
+        "p99": 100,
+        "peak": 158,
+        "total": 14725
+      },
+      "five": {
+        "additional": 437,
+        "limited": 2280,
+        "middle": 35.0,
+        "n": 540,
+        "nonempty": 493,
+        "p90": 77,
+        "p99": 122,
+        "peak": 187,
+        "total": 17664
+      },
+      "neighbors": {
+        "limited": 2380,
+        "middle": 5.0,
+        "n": 540,
+        "nonempty": 499,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2380
+      },
+      "one": {
+        "additional": 332,
+        "limited": 2235,
+        "middle": 26.5,
+        "n": 540,
+        "nonempty": 484,
+        "p90": 65,
+        "p99": 107,
+        "peak": 166,
+        "total": 15587
+      },
+      "read": {
+        "additional": 473,
+        "limited": 2455,
+        "middle": 39.0,
+        "n": 540,
+        "nonempty": 509,
+        "p90": 63,
+        "p99": 105,
+        "peak": 159,
+        "total": 18770
+      }
+    },
+    "devexpress/devextreme-react": {
+      "base": {
+        "limited": 0,
+        "middle": 0.0,
+        "n": 2,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "five": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0.0,
+        "n": 2,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "neighbors": {
+        "limited": 4,
+        "middle": 2.0,
+        "n": 2,
+        "nonempty": 2,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 4
+      },
+      "one": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0.0,
+        "n": 2,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "read": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0.0,
+        "n": 2,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      }
+    },
+    "django/django": {
+      "base": {
+        "limited": 2151,
+        "middle": 1,
+        "n": 1029,
+        "nonempty": 631,
+        "p90": 13,
+        "p99": 41,
+        "peak": 124,
+        "total": 4838
+      },
+      "five": {
+        "additional": 560,
+        "limited": 2764,
+        "middle": 3,
+        "n": 1029,
+        "nonempty": 725,
+        "p90": 21,
+        "p99": 62,
+        "peak": 150,
+        "total": 8447
+      },
+      "neighbors": {
+        "limited": 3108,
+        "middle": 4,
+        "n": 1029,
+        "nonempty": 767,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 3108
+      },
+      "one": {
+        "additional": 317,
+        "limited": 2325,
+        "middle": 2,
+        "n": 1029,
+        "nonempty": 660,
+        "p90": 15,
+        "p99": 46,
+        "peak": 133,
+        "total": 5536
+      },
+      "read": {
+        "additional": 589,
+        "limited": 2993,
+        "middle": 3,
+        "n": 1029,
+        "nonempty": 734,
+        "p90": 23,
+        "p99": 50,
+        "peak": 125,
+        "total": 8939
+      }
+    },
+    "doctrine/migrations": {
+      "base": {
+        "limited": 13,
+        "middle": 0,
+        "n": 19,
+        "nonempty": 7,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 13
+      },
+      "five": {
+        "additional": 1,
+        "limited": 14,
+        "middle": 0,
+        "n": 19,
+        "nonempty": 7,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 14
+      },
+      "neighbors": {
+        "limited": 63,
+        "middle": 5,
+        "n": 19,
+        "nonempty": 15,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 63
+      },
+      "one": {
+        "additional": 1,
+        "limited": 14,
+        "middle": 0,
+        "n": 19,
+        "nonempty": 7,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 14
+      },
+      "read": {
+        "additional": 5,
+        "limited": 21,
+        "middle": 2,
+        "n": 19,
+        "nonempty": 11,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 21
+      }
+    },
+    "dprint/dprint-plugin-typescript": {
+      "base": {
+        "limited": 881,
+        "middle": 9.0,
+        "n": 212,
+        "nonempty": 199,
+        "p90": 15,
+        "p99": 21,
+        "peak": 22,
+        "total": 1808
+      },
+      "five": {
+        "additional": 178,
+        "limited": 919,
+        "middle": 12.0,
+        "n": 212,
+        "nonempty": 202,
+        "p90": 24,
+        "p99": 29,
+        "peak": 30,
+        "total": 2973
+      },
+      "neighbors": {
+        "limited": 1003,
+        "middle": 5.0,
+        "n": 212,
+        "nonempty": 204,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1003
+      },
+      "one": {
+        "additional": 71,
+        "limited": 885,
+        "middle": 11.0,
+        "n": 212,
+        "nonempty": 199,
+        "p90": 16,
+        "p99": 22,
+        "peak": 27,
+        "total": 2187
+      },
+      "read": {
+        "additional": 161,
+        "limited": 922,
+        "middle": 15.0,
+        "n": 212,
+        "nonempty": 200,
+        "p90": 19,
+        "p99": 22,
+        "peak": 22,
+        "total": 2646
+      }
+    },
+    "dtolnay/cxx": {
+      "base": {
+        "limited": 296,
+        "middle": 1.0,
+        "n": 126,
+        "nonempty": 79,
+        "p90": 25,
+        "p99": 56,
+        "peak": 67,
+        "total": 1043
+      },
+      "five": {
+        "additional": 57,
+        "limited": 356,
+        "middle": 7.0,
+        "n": 126,
+        "nonempty": 81,
+        "p90": 37,
+        "p99": 84,
+        "peak": 92,
+        "total": 1596
+      },
+      "neighbors": {
+        "limited": 548,
+        "middle": 5.0,
+        "n": 126,
+        "nonempty": 114,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 548
+      },
+      "one": {
+        "additional": 44,
+        "limited": 309,
+        "middle": 2.0,
+        "n": 126,
+        "nonempty": 79,
+        "p90": 27,
+        "p99": 61,
+        "peak": 76,
+        "total": 1149
+      },
+      "read": {
+        "additional": 105,
+        "limited": 417,
+        "middle": 8.0,
+        "n": 126,
+        "nonempty": 117,
+        "p90": 37,
+        "p99": 65,
+        "peak": 67,
+        "total": 1933
+      }
+    },
+    "elastic/curator": {
+      "base": {
+        "limited": 0,
+        "middle": 0,
+        "n": 5,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "five": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0,
+        "n": 5,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "neighbors": {
+        "limited": 3,
+        "middle": 0,
+        "n": 5,
+        "nonempty": 1,
+        "p90": 3,
+        "p99": 3,
+        "peak": 3,
+        "total": 3
+      },
+      "one": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0,
+        "n": 5,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "read": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0,
+        "n": 5,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      }
+    },
+    "ember-cli/eslint-plugin-ember": {
+      "base": {
+        "limited": 1300,
+        "middle": 3.0,
+        "n": 470,
+        "nonempty": 346,
+        "p90": 11,
+        "p99": 12,
+        "peak": 34,
+        "total": 2119
+      },
+      "five": {
+        "additional": 290,
+        "limited": 1518,
+        "middle": 8.0,
+        "n": 470,
+        "nonempty": 352,
+        "p90": 14,
+        "p99": 18,
+        "peak": 36,
+        "total": 3195
+      },
+      "neighbors": {
+        "limited": 1715,
+        "middle": 5.0,
+        "n": 470,
+        "nonempty": 361,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1715
+      },
+      "one": {
+        "additional": 15,
+        "limited": 1308,
+        "middle": 3.0,
+        "n": 470,
+        "nonempty": 346,
+        "p90": 11,
+        "p99": 13,
+        "peak": 34,
+        "total": 2147
+      },
+      "read": {
+        "additional": 335,
+        "limited": 1626,
+        "middle": 8.0,
+        "n": 470,
+        "nonempty": 376,
+        "p90": 13,
+        "p99": 15,
+        "peak": 34,
+        "total": 3559
+      }
+    },
+    "eslint/eslint": {
+      "base": {
+        "limited": 1185,
+        "middle": 1,
+        "n": 663,
+        "nonempty": 352,
+        "p90": 19,
+        "p99": 32,
+        "peak": 49,
+        "total": 3197
+      },
+      "five": {
+        "additional": 241,
+        "limited": 1307,
+        "middle": 1,
+        "n": 663,
+        "nonempty": 371,
+        "p90": 20,
+        "p99": 36,
+        "peak": 52,
+        "total": 3709
+      },
+      "neighbors": {
+        "limited": 1757,
+        "middle": 2,
+        "n": 663,
+        "nonempty": 441,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1757
+      },
+      "one": {
+        "additional": 50,
+        "limited": 1208,
+        "middle": 1,
+        "n": 663,
+        "nonempty": 354,
+        "p90": 19,
+        "p99": 32,
+        "peak": 49,
+        "total": 3256
+      },
+      "read": {
+        "additional": 335,
+        "limited": 1775,
+        "middle": 3,
+        "n": 663,
+        "nonempty": 454,
+        "p90": 25,
+        "p99": 36,
+        "peak": 50,
+        "total": 6188
+      }
+    },
+    "fhir/sushi": {
+      "base": {
+        "limited": 197,
+        "middle": 5,
+        "n": 45,
+        "nonempty": 44,
+        "p90": 26,
+        "p99": 31,
+        "peak": 31,
+        "total": 457
+      },
+      "five": {
+        "additional": 38,
+        "limited": 204,
+        "middle": 7,
+        "n": 45,
+        "nonempty": 44,
+        "p90": 31,
+        "p99": 34,
+        "peak": 34,
+        "total": 601
+      },
+      "neighbors": {
+        "limited": 213,
+        "middle": 5,
+        "n": 45,
+        "nonempty": 44,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 213
+      },
+      "one": {
+        "additional": 16,
+        "limited": 197,
+        "middle": 5,
+        "n": 45,
+        "nonempty": 44,
+        "p90": 28,
+        "p99": 32,
+        "peak": 32,
+        "total": 486
+      },
+      "read": {
+        "additional": 40,
+        "limited": 217,
+        "middle": 10,
+        "n": 45,
+        "nonempty": 44,
+        "p90": 32,
+        "p99": 36,
+        "peak": 36,
+        "total": 674
+      }
+    },
+    "getmoto/moto": {
+      "base": {
+        "limited": 2411,
+        "middle": 3,
+        "n": 927,
+        "nonempty": 630,
+        "p90": 13,
+        "p99": 29,
+        "peak": 220,
+        "total": 4629
+      },
+      "five": {
+        "additional": 438,
+        "limited": 2658,
+        "middle": 4,
+        "n": 927,
+        "nonempty": 658,
+        "p90": 21,
+        "p99": 46,
+        "peak": 237,
+        "total": 7040
+      },
+      "neighbors": {
+        "limited": 2175,
+        "middle": 2,
+        "n": 927,
+        "nonempty": 603,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2175
+      },
+      "one": {
+        "additional": 202,
+        "limited": 2481,
+        "middle": 3,
+        "n": 927,
+        "nonempty": 642,
+        "p90": 14,
+        "p99": 30,
+        "peak": 227,
+        "total": 5095
+      },
+      "read": {
+        "additional": 396,
+        "limited": 2868,
+        "middle": 4,
+        "n": 927,
+        "nonempty": 683,
+        "p90": 19,
+        "p99": 31,
+        "peak": 221,
+        "total": 7124
+      }
+    },
+    "google/yamlfmt": {
+      "base": {
+        "limited": 2,
+        "middle": 0.0,
+        "n": 6,
+        "nonempty": 1,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 2
+      },
+      "five": {
+        "additional": 1,
+        "limited": 3,
+        "middle": 0.0,
+        "n": 6,
+        "nonempty": 1,
+        "p90": 3,
+        "p99": 3,
+        "peak": 3,
+        "total": 3
+      },
+      "neighbors": {
+        "limited": 15,
+        "middle": 2.5,
+        "n": 6,
+        "nonempty": 3,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 15
+      },
+      "one": {
+        "additional": 0,
+        "limited": 2,
+        "middle": 0.0,
+        "n": 6,
+        "nonempty": 1,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 2
+      },
+      "read": {
+        "additional": 1,
+        "limited": 3,
+        "middle": 0.0,
+        "n": 6,
+        "nonempty": 1,
+        "p90": 3,
+        "p99": 3,
+        "peak": 3,
+        "total": 3
+      }
+    },
+    "gradleup/shadow": {
+      "base": {
+        "limited": 1584,
+        "middle": 3.0,
+        "n": 490,
+        "nonempty": 399,
+        "p90": 18,
+        "p99": 26,
+        "peak": 36,
+        "total": 3354
+      },
+      "five": {
+        "additional": 181,
+        "limited": 1718,
+        "middle": 5.0,
+        "n": 490,
+        "nonempty": 421,
+        "p90": 20,
+        "p99": 29,
+        "peak": 36,
+        "total": 4003
+      },
+      "neighbors": {
+        "limited": 2300,
+        "middle": 5.0,
+        "n": 490,
+        "nonempty": 467,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2300
+      },
+      "one": {
+        "additional": 89,
+        "limited": 1618,
+        "middle": 4.0,
+        "n": 490,
+        "nonempty": 409,
+        "p90": 18,
+        "p99": 26,
+        "peak": 36,
+        "total": 3467
+      },
+      "read": {
+        "additional": 413,
+        "limited": 2124,
+        "middle": 15.0,
+        "n": 490,
+        "nonempty": 454,
+        "p90": 23,
+        "p99": 29,
+        "peak": 36,
+        "total": 6522
+      }
+    },
+    "hdmf-dev/hdmf": {
+      "base": {
+        "limited": 566,
+        "middle": 18.0,
+        "n": 148,
+        "nonempty": 144,
+        "p90": 22,
+        "p99": 24,
+        "peak": 24,
+        "total": 1994
+      },
+      "five": {
+        "additional": 80,
+        "limited": 573,
+        "middle": 19.0,
+        "n": 148,
+        "nonempty": 145,
+        "p90": 23,
+        "p99": 25,
+        "peak": 25,
+        "total": 2125
+      },
+      "neighbors": {
+        "limited": 626,
+        "middle": 5.0,
+        "n": 148,
+        "nonempty": 126,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 626
+      },
+      "one": {
+        "additional": 12,
+        "limited": 567,
+        "middle": 18.0,
+        "n": 148,
+        "nonempty": 144,
+        "p90": 22,
+        "p99": 24,
+        "peak": 24,
+        "total": 2006
+      },
+      "read": {
+        "additional": 65,
+        "limited": 603,
+        "middle": 19.0,
+        "n": 148,
+        "nonempty": 148,
+        "p90": 23,
+        "p99": 25,
+        "peak": 26,
+        "total": 2165
+      }
+    },
+    "helm/helm": {
+      "base": {
+        "limited": 915,
+        "middle": 2,
+        "n": 441,
+        "nonempty": 302,
+        "p90": 5,
+        "p99": 23,
+        "peak": 33,
+        "total": 1225
+      },
+      "five": {
+        "additional": 108,
+        "limited": 1022,
+        "middle": 3,
+        "n": 441,
+        "nonempty": 312,
+        "p90": 9,
+        "p99": 32,
+        "peak": 44,
+        "total": 1713
+      },
+      "neighbors": {
+        "limited": 1660,
+        "middle": 5,
+        "n": 441,
+        "nonempty": 368,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1660
+      },
+      "one": {
+        "additional": 61,
+        "limited": 952,
+        "middle": 3,
+        "n": 441,
+        "nonempty": 307,
+        "p90": 6,
+        "p99": 24,
+        "peak": 37,
+        "total": 1338
+      },
+      "read": {
+        "additional": 271,
+        "limited": 1413,
+        "middle": 6,
+        "n": 441,
+        "nonempty": 333,
+        "p90": 9,
+        "p99": 23,
+        "peak": 34,
+        "total": 2148
+      }
+    },
+    "horike37/serverless-step-functions": {
+      "base": {
+        "limited": 99,
+        "middle": 1.0,
+        "n": 100,
+        "nonempty": 51,
+        "p90": 3,
+        "p99": 8,
+        "peak": 9,
+        "total": 108
+      },
+      "five": {
+        "additional": 24,
+        "limited": 172,
+        "middle": 1.0,
+        "n": 100,
+        "nonempty": 58,
+        "p90": 6,
+        "p99": 9,
+        "peak": 10,
+        "total": 206
+      },
+      "neighbors": {
+        "limited": 449,
+        "middle": 5.0,
+        "n": 100,
+        "nonempty": 92,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 449
+      },
+      "one": {
+        "additional": 9,
+        "limited": 126,
+        "middle": 1.0,
+        "n": 100,
+        "nonempty": 55,
+        "p90": 4,
+        "p99": 8,
+        "peak": 9,
+        "total": 141
+      },
+      "read": {
+        "additional": 82,
+        "limited": 265,
+        "middle": 2.0,
+        "n": 100,
+        "nonempty": 92,
+        "p90": 7,
+        "p99": 9,
+        "peak": 9,
+        "total": 308
+      }
+    },
+    "hylo-lang/hylo": {
+      "base": {
+        "limited": 120,
+        "middle": 3.0,
+        "n": 54,
+        "nonempty": 43,
+        "p90": 4,
+        "p99": 18,
+        "peak": 18,
+        "total": 168
+      },
+      "five": {
+        "additional": 29,
+        "limited": 159,
+        "middle": 5.0,
+        "n": 54,
+        "nonempty": 43,
+        "p90": 10,
+        "p99": 27,
+        "peak": 27,
+        "total": 258
+      },
+      "neighbors": {
+        "limited": 216,
+        "middle": 5.0,
+        "n": 54,
+        "nonempty": 47,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 216
+      },
+      "one": {
+        "additional": 5,
+        "limited": 122,
+        "middle": 3.0,
+        "n": 54,
+        "nonempty": 43,
+        "p90": 7,
+        "p99": 19,
+        "peak": 19,
+        "total": 175
+      },
+      "read": {
+        "additional": 44,
+        "limited": 216,
+        "middle": 13.5,
+        "n": 54,
+        "nonempty": 48,
+        "p90": 17,
+        "p99": 31,
+        "peak": 31,
+        "total": 562
+      }
+    },
+    "hypothesisworks/hypothesis": {
+      "base": {
+        "limited": 763,
+        "middle": 0,
+        "n": 433,
+        "nonempty": 204,
+        "p90": 24,
+        "p99": 57,
+        "peak": 107,
+        "total": 2925
+      },
+      "five": {
+        "additional": 207,
+        "limited": 983,
+        "middle": 1,
+        "n": 433,
+        "nonempty": 248,
+        "p90": 28,
+        "p99": 85,
+        "peak": 107,
+        "total": 4098
+      },
+      "neighbors": {
+        "limited": 1821,
+        "middle": 5,
+        "n": 433,
+        "nonempty": 382,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1821
+      },
+      "one": {
+        "additional": 96,
+        "limited": 930,
+        "middle": 1,
+        "n": 433,
+        "nonempty": 241,
+        "p90": 24,
+        "p99": 65,
+        "peak": 107,
+        "total": 3224
+      },
+      "read": {
+        "additional": 303,
+        "limited": 1412,
+        "middle": 5,
+        "n": 433,
+        "nonempty": 358,
+        "p90": 57,
+        "p99": 66,
+        "peak": 107,
+        "total": 7016
+      }
+    },
+    "intel/rohd": {
+      "base": {
+        "limited": 275,
+        "middle": 2,
+        "n": 113,
+        "nonempty": 79,
+        "p90": 11,
+        "p99": 16,
+        "peak": 18,
+        "total": 425
+      },
+      "five": {
+        "additional": 44,
+        "limited": 300,
+        "middle": 2,
+        "n": 113,
+        "nonempty": 83,
+        "p90": 14,
+        "p99": 18,
+        "peak": 19,
+        "total": 545
+      },
+      "neighbors": {
+        "limited": 418,
+        "middle": 5,
+        "n": 113,
+        "nonempty": 89,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 418
+      },
+      "one": {
+        "additional": 31,
+        "limited": 288,
+        "middle": 2,
+        "n": 113,
+        "nonempty": 80,
+        "p90": 11,
+        "p99": 17,
+        "peak": 19,
+        "total": 470
+      },
+      "read": {
+        "additional": 38,
+        "limited": 326,
+        "middle": 3,
+        "n": 113,
+        "nonempty": 87,
+        "p90": 12,
+        "p99": 16,
+        "peak": 18,
+        "total": 508
+      }
+    },
+    "ipython/traitlets": {
+      "base": {
+        "limited": 173,
+        "middle": 1.5,
+        "n": 72,
+        "nonempty": 56,
+        "p90": 12,
+        "p99": 19,
+        "peak": 19,
+        "total": 299
+      },
+      "five": {
+        "additional": 30,
+        "limited": 192,
+        "middle": 2.0,
+        "n": 72,
+        "nonempty": 60,
+        "p90": 16,
+        "p99": 19,
+        "peak": 19,
+        "total": 409
+      },
+      "neighbors": {
+        "limited": 306,
+        "middle": 5.0,
+        "n": 72,
+        "nonempty": 66,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 306
+      },
+      "one": {
+        "additional": 12,
+        "limited": 174,
+        "middle": 1.5,
+        "n": 72,
+        "nonempty": 56,
+        "p90": 12,
+        "p99": 19,
+        "peak": 19,
+        "total": 316
+      },
+      "read": {
+        "additional": 57,
+        "limited": 271,
+        "middle": 5.5,
+        "n": 72,
+        "nonempty": 65,
+        "p90": 17,
+        "p99": 19,
+        "peak": 19,
+        "total": 522
+      }
+    },
+    "jetbrains/exposed": {
+      "base": {
+        "limited": 259,
+        "middle": 1,
+        "n": 243,
+        "nonempty": 145,
+        "p90": 4,
+        "p99": 13,
+        "peak": 14,
+        "total": 393
+      },
+      "five": {
+        "additional": 39,
+        "limited": 288,
+        "middle": 1,
+        "n": 243,
+        "nonempty": 149,
+        "p90": 5,
+        "p99": 15,
+        "peak": 16,
+        "total": 455
+      },
+      "neighbors": {
+        "limited": 967,
+        "middle": 5,
+        "n": 243,
+        "nonempty": 200,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 967
+      },
+      "one": {
+        "additional": 11,
+        "limited": 268,
+        "middle": 1,
+        "n": 243,
+        "nonempty": 148,
+        "p90": 4,
+        "p99": 13,
+        "peak": 14,
+        "total": 405
+      },
+      "read": {
+        "additional": 112,
+        "limited": 537,
+        "middle": 2,
+        "n": 243,
+        "nonempty": 162,
+        "p90": 6,
+        "p99": 13,
+        "peak": 14,
+        "total": 697
+      }
+    },
+    "jhillyerd/enmime": {
+      "base": {
+        "limited": 142,
+        "middle": 3,
+        "n": 51,
+        "nonempty": 47,
+        "p90": 6,
+        "p99": 7,
+        "peak": 7,
+        "total": 150
+      },
+      "five": {
+        "additional": 28,
+        "limited": 173,
+        "middle": 4,
+        "n": 51,
+        "nonempty": 48,
+        "p90": 7,
+        "p99": 9,
+        "peak": 9,
+        "total": 195
+      },
+      "neighbors": {
+        "limited": 230,
+        "middle": 5,
+        "n": 51,
+        "nonempty": 49,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 230
+      },
+      "one": {
+        "additional": 15,
+        "limited": 155,
+        "middle": 3,
+        "n": 51,
+        "nonempty": 47,
+        "p90": 6,
+        "p99": 8,
+        "peak": 8,
+        "total": 168
+      },
+      "read": {
+        "additional": 40,
+        "limited": 209,
+        "middle": 5,
+        "n": 51,
+        "nonempty": 49,
+        "p90": 7,
+        "p99": 8,
+        "peak": 8,
+        "total": 244
+      }
+    },
+    "jhump/protoreflect": {
+      "base": {
+        "limited": 38,
+        "middle": 2,
+        "n": 21,
+        "nonempty": 15,
+        "p90": 3,
+        "p99": 4,
+        "peak": 4,
+        "total": 38
+      },
+      "five": {
+        "additional": 0,
+        "limited": 38,
+        "middle": 2,
+        "n": 21,
+        "nonempty": 15,
+        "p90": 3,
+        "p99": 4,
+        "peak": 4,
+        "total": 38
+      },
+      "neighbors": {
+        "limited": 62,
+        "middle": 4,
+        "n": 21,
+        "nonempty": 14,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 62
+      },
+      "one": {
+        "additional": 0,
+        "limited": 38,
+        "middle": 2,
+        "n": 21,
+        "nonempty": 15,
+        "p90": 3,
+        "p99": 4,
+        "peak": 4,
+        "total": 38
+      },
+      "read": {
+        "additional": 4,
+        "limited": 45,
+        "middle": 2,
+        "n": 21,
+        "nonempty": 16,
+        "p90": 4,
+        "p99": 6,
+        "peak": 6,
+        "total": 46
+      }
+    },
+    "jimhester/lintr": {
+      "base": {
+        "limited": 572,
+        "middle": 37.0,
+        "n": 144,
+        "nonempty": 127,
+        "p90": 39,
+        "p99": 50,
+        "peak": 50,
+        "total": 3730
+      },
+      "five": {
+        "additional": 103,
+        "limited": 573,
+        "middle": 39.0,
+        "n": 144,
+        "nonempty": 127,
+        "p90": 43,
+        "p99": 51,
+        "peak": 56,
+        "total": 4087
+      },
+      "neighbors": {
+        "limited": 650,
+        "middle": 5.0,
+        "n": 144,
+        "nonempty": 135,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 650
+      },
+      "one": {
+        "additional": 15,
+        "limited": 572,
+        "middle": 37.0,
+        "n": 144,
+        "nonempty": 127,
+        "p90": 40,
+        "p99": 50,
+        "peak": 51,
+        "total": 3794
+      },
+      "read": {
+        "additional": 120,
+        "limited": 637,
+        "middle": 39.5,
+        "n": 144,
+        "nonempty": 135,
+        "p90": 46,
+        "p99": 50,
+        "peak": 50,
+        "total": 4600
+      }
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "base": {
+        "limited": 1857,
+        "middle": 16.0,
+        "n": 460,
+        "nonempty": 430,
+        "p90": 20,
+        "p99": 24,
+        "peak": 33,
+        "total": 5505
+      },
+      "five": {
+        "additional": 356,
+        "limited": 1929,
+        "middle": 20.0,
+        "n": 460,
+        "nonempty": 434,
+        "p90": 26,
+        "p99": 30,
+        "peak": 36,
+        "total": 6954
+      },
+      "neighbors": {
+        "limited": 2043,
+        "middle": 5.0,
+        "n": 460,
+        "nonempty": 426,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2043
+      },
+      "one": {
+        "additional": 30,
+        "limited": 1872,
+        "middle": 16.0,
+        "n": 460,
+        "nonempty": 430,
+        "p90": 20,
+        "p99": 25,
+        "peak": 34,
+        "total": 5551
+      },
+      "read": {
+        "additional": 386,
+        "limited": 2082,
+        "middle": 20.0,
+        "n": 460,
+        "nonempty": 441,
+        "p90": 25,
+        "p99": 25,
+        "peak": 33,
+        "total": 7191
+      }
+    },
+    "julialang/juliasyntax.jl": {
+      "base": {
+        "limited": 5,
+        "middle": 5,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 5
+      },
+      "five": {
+        "additional": 1,
+        "limited": 5,
+        "middle": 17,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 17,
+        "p99": 17,
+        "peak": 17,
+        "total": 17
+      },
+      "neighbors": {
+        "limited": 5,
+        "middle": 5,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 5
+      },
+      "one": {
+        "additional": 1,
+        "limited": 5,
+        "middle": 6,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 6,
+        "p99": 6,
+        "peak": 6,
+        "total": 6
+      },
+      "read": {
+        "additional": 1,
+        "limited": 5,
+        "middle": 26,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 26,
+        "p99": 26,
+        "peak": 26,
+        "total": 26
+      }
+    },
+    "laravel/framework": {
+      "base": {
+        "limited": 5721,
+        "middle": 3.0,
+        "n": 1918,
+        "nonempty": 1590,
+        "p90": 16,
+        "p99": 62,
+        "peak": 199,
+        "total": 13714
+      },
+      "five": {
+        "additional": 885,
+        "limited": 5969,
+        "middle": 4.0,
+        "n": 1918,
+        "nonempty": 1612,
+        "p90": 20,
+        "p99": 82,
+        "peak": 203,
+        "total": 17031
+      },
+      "neighbors": {
+        "limited": 4208,
+        "middle": 1.0,
+        "n": 1918,
+        "nonempty": 1161,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 4208
+      },
+      "one": {
+        "additional": 403,
+        "limited": 5779,
+        "middle": 4.0,
+        "n": 1918,
+        "nonempty": 1592,
+        "p90": 16,
+        "p99": 70,
+        "peak": 203,
+        "total": 14537
+      },
+      "read": {
+        "additional": 882,
+        "limited": 6463,
+        "middle": 5.0,
+        "n": 1918,
+        "nonempty": 1644,
+        "p90": 24,
+        "p99": 63,
+        "peak": 199,
+        "total": 18555
+      }
+    },
+    "microsoft/kiota": {
+      "base": {
+        "limited": 1737,
+        "middle": 0.0,
+        "n": 1136,
+        "nonempty": 565,
+        "p90": 62,
+        "p99": 71,
+        "peak": 76,
+        "total": 10362
+      },
+      "five": {
+        "additional": 358,
+        "limited": 1985,
+        "middle": 1.0,
+        "n": 1136,
+        "nonempty": 588,
+        "p90": 73,
+        "p99": 82,
+        "peak": 88,
+        "total": 13363
+      },
+      "neighbors": {
+        "limited": 2472,
+        "middle": 2.0,
+        "n": 1136,
+        "nonempty": 698,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2472
+      },
+      "one": {
+        "additional": 238,
+        "limited": 1814,
+        "middle": 0.5,
+        "n": 1136,
+        "nonempty": 568,
+        "p90": 66,
+        "p99": 75,
+        "peak": 81,
+        "total": 11073
+      },
+      "read": {
+        "additional": 438,
+        "limited": 2413,
+        "middle": 1.0,
+        "n": 1136,
+        "nonempty": 656,
+        "p90": 68,
+        "p99": 77,
+        "peak": 79,
+        "total": 20019
+      }
+    },
+    "mozilla/nunjucks": {
+      "base": {
+        "limited": 0,
+        "middle": 0,
+        "n": 1,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "five": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0,
+        "n": 1,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "neighbors": {
+        "limited": 5,
+        "middle": 5,
+        "n": 1,
+        "nonempty": 1,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 5
+      },
+      "one": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0,
+        "n": 1,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      },
+      "read": {
+        "additional": 0,
+        "limited": 0,
+        "middle": 0,
+        "n": 1,
+        "nonempty": 0,
+        "p90": 0,
+        "p99": 0,
+        "peak": 0,
+        "total": 0
+      }
+    },
+    "mpmath/mpmath": {
+      "base": {
+        "limited": 518,
+        "middle": 3.0,
+        "n": 178,
+        "nonempty": 162,
+        "p90": 8,
+        "p99": 16,
+        "peak": 24,
+        "total": 677
+      },
+      "five": {
+        "additional": 130,
+        "limited": 635,
+        "middle": 4.0,
+        "n": 178,
+        "nonempty": 165,
+        "p90": 13,
+        "p99": 25,
+        "peak": 25,
+        "total": 1019
+      },
+      "neighbors": {
+        "limited": 867,
+        "middle": 5.0,
+        "n": 178,
+        "nonempty": 175,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 867
+      },
+      "one": {
+        "additional": 29,
+        "limited": 531,
+        "middle": 3.0,
+        "n": 178,
+        "nonempty": 162,
+        "p90": 9,
+        "p99": 17,
+        "peak": 24,
+        "total": 719
+      },
+      "read": {
+        "additional": 150,
+        "limited": 757,
+        "middle": 5.0,
+        "n": 178,
+        "nonempty": 175,
+        "p90": 12,
+        "p99": 17,
+        "peak": 24,
+        "total": 1096
+      }
+    },
+    "neurodatawithoutborders/pynwb": {
+      "base": {
+        "limited": 300,
+        "middle": 7,
+        "n": 77,
+        "nonempty": 63,
+        "p90": 8,
+        "p99": 9,
+        "peak": 9,
+        "total": 433
+      },
+      "five": {
+        "additional": 4,
+        "limited": 305,
+        "middle": 7,
+        "n": 77,
+        "nonempty": 64,
+        "p90": 8,
+        "p99": 9,
+        "peak": 9,
+        "total": 438
+      },
+      "neighbors": {
+        "limited": 377,
+        "middle": 5,
+        "n": 77,
+        "nonempty": 77,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 377
+      },
+      "one": {
+        "additional": 1,
+        "limited": 301,
+        "middle": 7,
+        "n": 77,
+        "nonempty": 63,
+        "p90": 8,
+        "p99": 9,
+        "peak": 9,
+        "total": 434
+      },
+      "read": {
+        "additional": 26,
+        "limited": 344,
+        "middle": 7,
+        "n": 77,
+        "nonempty": 77,
+        "p90": 9,
+        "p99": 9,
+        "peak": 9,
+        "total": 494
+      }
+    },
+    "pallets/click": {
+      "base": {
+        "limited": 491,
+        "middle": 11,
+        "n": 125,
+        "nonempty": 108,
+        "p90": 14,
+        "p99": 17,
+        "peak": 18,
+        "total": 1053
+      },
+      "five": {
+        "additional": 94,
+        "limited": 510,
+        "middle": 12,
+        "n": 125,
+        "nonempty": 112,
+        "p90": 17,
+        "p99": 20,
+        "peak": 20,
+        "total": 1298
+      },
+      "neighbors": {
+        "limited": 577,
+        "middle": 5,
+        "n": 125,
+        "nonempty": 118,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 577
+      },
+      "one": {
+        "additional": 68,
+        "limited": 497,
+        "middle": 12,
+        "n": 125,
+        "nonempty": 108,
+        "p90": 15,
+        "p99": 19,
+        "peak": 19,
+        "total": 1156
+      },
+      "read": {
+        "additional": 98,
+        "limited": 566,
+        "middle": 12,
+        "n": 125,
+        "nonempty": 117,
+        "p90": 16,
+        "p99": 18,
+        "peak": 19,
+        "total": 1386
+      }
+    },
+    "pallets/flask": {
+      "base": {
+        "limited": 135,
+        "middle": 3.0,
+        "n": 46,
+        "nonempty": 36,
+        "p90": 10,
+        "p99": 10,
+        "peak": 10,
+        "total": 189
+      },
+      "five": {
+        "additional": 21,
+        "limited": 143,
+        "middle": 3.5,
+        "n": 46,
+        "nonempty": 39,
+        "p90": 10,
+        "p99": 10,
+        "peak": 10,
+        "total": 234
+      },
+      "neighbors": {
+        "limited": 223,
+        "middle": 5.0,
+        "n": 46,
+        "nonempty": 45,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 223
+      },
+      "one": {
+        "additional": 10,
+        "limited": 138,
+        "middle": 3.0,
+        "n": 46,
+        "nonempty": 36,
+        "p90": 10,
+        "p99": 10,
+        "peak": 10,
+        "total": 199
+      },
+      "read": {
+        "additional": 35,
+        "limited": 193,
+        "middle": 9.0,
+        "n": 46,
+        "nonempty": 44,
+        "p90": 10,
+        "p99": 10,
+        "peak": 10,
+        "total": 331
+      }
+    },
+    "paustint/soql-parser-js": {
+      "base": {
+        "limited": 63,
+        "middle": 1,
+        "n": 57,
+        "nonempty": 36,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 63
+      },
+      "five": {
+        "additional": 0,
+        "limited": 63,
+        "middle": 1,
+        "n": 57,
+        "nonempty": 36,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 63
+      },
+      "neighbors": {
+        "limited": 265,
+        "middle": 5,
+        "n": 57,
+        "nonempty": 54,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 265
+      },
+      "one": {
+        "additional": 0,
+        "limited": 63,
+        "middle": 1,
+        "n": 57,
+        "nonempty": 36,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 63
+      },
+      "read": {
+        "additional": 25,
+        "limited": 104,
+        "middle": 2,
+        "n": 57,
+        "nonempty": 52,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 104
+      }
+    },
+    "phoenixframework/phoenix": {
+      "base": {
+        "limited": 615,
+        "middle": 2.0,
+        "n": 300,
+        "nonempty": 203,
+        "p90": 9,
+        "p99": 22,
+        "peak": 46,
+        "total": 925
+      },
+      "five": {
+        "additional": 219,
+        "limited": 995,
+        "middle": 5.0,
+        "n": 300,
+        "nonempty": 236,
+        "p90": 14,
+        "p99": 34,
+        "peak": 59,
+        "total": 1897
+      },
+      "neighbors": {
+        "limited": 1153,
+        "middle": 5.0,
+        "n": 300,
+        "nonempty": 255,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1153
+      },
+      "one": {
+        "additional": 108,
+        "limited": 754,
+        "middle": 2.0,
+        "n": 300,
+        "nonempty": 224,
+        "p90": 10,
+        "p99": 25,
+        "peak": 53,
+        "total": 1164
+      },
+      "read": {
+        "additional": 231,
+        "limited": 1097,
+        "middle": 6.0,
+        "n": 300,
+        "nonempty": 259,
+        "p90": 15,
+        "p99": 25,
+        "peak": 48,
+        "total": 2083
+      }
+    },
+    "phpactor/phpactor": {
+      "base": {
+        "limited": 250,
+        "middle": 3,
+        "n": 85,
+        "nonempty": 68,
+        "p90": 12,
+        "p99": 18,
+        "peak": 18,
+        "total": 409
+      },
+      "five": {
+        "additional": 38,
+        "limited": 255,
+        "middle": 3,
+        "n": 85,
+        "nonempty": 69,
+        "p90": 16,
+        "p99": 23,
+        "peak": 23,
+        "total": 583
+      },
+      "neighbors": {
+        "limited": 294,
+        "middle": 5,
+        "n": 85,
+        "nonempty": 69,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 294
+      },
+      "one": {
+        "additional": 30,
+        "limited": 251,
+        "middle": 3,
+        "n": 85,
+        "nonempty": 68,
+        "p90": 13,
+        "p99": 20,
+        "peak": 20,
+        "total": 441
+      },
+      "read": {
+        "additional": 61,
+        "limited": 330,
+        "middle": 10,
+        "n": 85,
+        "nonempty": 75,
+        "p90": 21,
+        "p99": 24,
+        "peak": 24,
+        "total": 866
+      }
+    },
+    "platers/obsidian-linter": {
+      "base": {
+        "limited": 331,
+        "middle": 3.5,
+        "n": 114,
+        "nonempty": 85,
+        "p90": 11,
+        "p99": 28,
+        "peak": 29,
+        "total": 587
+      },
+      "five": {
+        "additional": 77,
+        "limited": 379,
+        "middle": 7.0,
+        "n": 114,
+        "nonempty": 91,
+        "p90": 29,
+        "p99": 35,
+        "peak": 36,
+        "total": 1292
+      },
+      "neighbors": {
+        "limited": 487,
+        "middle": 5.0,
+        "n": 114,
+        "nonempty": 104,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 487
+      },
+      "one": {
+        "additional": 24,
+        "limited": 337,
+        "middle": 4.0,
+        "n": 114,
+        "nonempty": 86,
+        "p90": 12,
+        "p99": 33,
+        "peak": 33,
+        "total": 636
+      },
+      "read": {
+        "additional": 72,
+        "limited": 458,
+        "middle": 8.0,
+        "n": 114,
+        "nonempty": 100,
+        "p90": 19,
+        "p99": 28,
+        "peak": 29,
+        "total": 1020
+      }
+    },
+    "projectevergreen/wcc": {
+      "base": {
+        "limited": 168,
+        "middle": 3,
+        "n": 81,
+        "nonempty": 53,
+        "p90": 4,
+        "p99": 8,
+        "peak": 8,
+        "total": 177
+      },
+      "five": {
+        "additional": 28,
+        "limited": 208,
+        "middle": 3,
+        "n": 81,
+        "nonempty": 53,
+        "p90": 7,
+        "p99": 8,
+        "peak": 8,
+        "total": 246
+      },
+      "neighbors": {
+        "limited": 280,
+        "middle": 5,
+        "n": 81,
+        "nonempty": 61,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 280
+      },
+      "one": {
+        "additional": 23,
+        "limited": 190,
+        "middle": 3,
+        "n": 81,
+        "nonempty": 53,
+        "p90": 5,
+        "p99": 8,
+        "peak": 8,
+        "total": 202
+      },
+      "read": {
+        "additional": 53,
+        "limited": 273,
+        "middle": 5,
+        "n": 81,
+        "nonempty": 60,
+        "p90": 7,
+        "p99": 8,
+        "peak": 8,
+        "total": 334
+      }
+    },
+    "psf/black": {
+      "base": {
+        "limited": 1808,
+        "middle": 35,
+        "n": 489,
+        "nonempty": 399,
+        "p90": 47,
+        "p99": 51,
+        "peak": 53,
+        "total": 12813
+      },
+      "five": {
+        "additional": 400,
+        "limited": 1912,
+        "middle": 39,
+        "n": 489,
+        "nonempty": 424,
+        "p90": 51,
+        "p99": 53,
+        "peak": 55,
+        "total": 14394
+      },
+      "neighbors": {
+        "limited": 2337,
+        "middle": 5,
+        "n": 489,
+        "nonempty": 472,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2337
+      },
+      "one": {
+        "additional": 318,
+        "limited": 1816,
+        "middle": 36,
+        "n": 489,
+        "nonempty": 401,
+        "p90": 48,
+        "p99": 52,
+        "peak": 54,
+        "total": 13213
+      },
+      "read": {
+        "additional": 387,
+        "limited": 1992,
+        "middle": 39,
+        "n": 489,
+        "nonempty": 425,
+        "p90": 51,
+        "p99": 54,
+        "peak": 56,
+        "total": 15237
+      }
+    },
+    "pyccel/pyccel": {
+      "base": {
+        "limited": 264,
+        "middle": 49,
+        "n": 67,
+        "nonempty": 56,
+        "p90": 59,
+        "p99": 63,
+        "peak": 63,
+        "total": 2458
+      },
+      "five": {
+        "additional": 54,
+        "limited": 275,
+        "middle": 52,
+        "n": 67,
+        "nonempty": 61,
+        "p90": 61,
+        "p99": 63,
+        "peak": 63,
+        "total": 2622
+      },
+      "neighbors": {
+        "limited": 315,
+        "middle": 5,
+        "n": 67,
+        "nonempty": 65,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 315
+      },
+      "one": {
+        "additional": 11,
+        "limited": 268,
+        "middle": 49,
+        "n": 67,
+        "nonempty": 56,
+        "p90": 59,
+        "p99": 63,
+        "peak": 63,
+        "total": 2469
+      },
+      "read": {
+        "additional": 47,
+        "limited": 283,
+        "middle": 58,
+        "n": 67,
+        "nonempty": 58,
+        "p90": 60,
+        "p99": 63,
+        "peak": 63,
+        "total": 2893
+      }
+    },
+    "pydata/xarray": {
+      "base": {
+        "limited": 2225,
+        "middle": 81,
+        "n": 549,
+        "nonempty": 490,
+        "p90": 103,
+        "p99": 117,
+        "peak": 129,
+        "total": 32271
+      },
+      "five": {
+        "additional": 419,
+        "limited": 2264,
+        "middle": 91,
+        "n": 549,
+        "nonempty": 497,
+        "p90": 110,
+        "p99": 124,
+        "peak": 129,
+        "total": 36192
+      },
+      "neighbors": {
+        "limited": 2522,
+        "middle": 5,
+        "n": 549,
+        "nonempty": 517,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2522
+      },
+      "one": {
+        "additional": 140,
+        "limited": 2229,
+        "middle": 83,
+        "n": 549,
+        "nonempty": 491,
+        "p90": 104,
+        "p99": 119,
+        "peak": 129,
+        "total": 32980
+      },
+      "read": {
+        "additional": 475,
+        "limited": 2472,
+        "middle": 98,
+        "n": 549,
+        "nonempty": 516,
+        "p90": 114,
+        "p99": 122,
+        "peak": 129,
+        "total": 40560
+      }
+    },
+    "pypa/setuptools": {
+      "base": {
+        "limited": 73,
+        "middle": 0.0,
+        "n": 84,
+        "nonempty": 29,
+        "p90": 3,
+        "p99": 27,
+        "peak": 27,
+        "total": 114
+      },
+      "five": {
+        "additional": 43,
+        "limited": 143,
+        "middle": 1.0,
+        "n": 84,
+        "nonempty": 53,
+        "p90": 6,
+        "p99": 30,
+        "peak": 30,
+        "total": 215
+      },
+      "neighbors": {
+        "limited": 345,
+        "middle": 5.0,
+        "n": 84,
+        "nonempty": 74,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 345
+      },
+      "one": {
+        "additional": 24,
+        "limited": 104,
+        "middle": 1.0,
+        "n": 84,
+        "nonempty": 44,
+        "p90": 4,
+        "p99": 28,
+        "peak": 28,
+        "total": 153
+      },
+      "read": {
+        "additional": 56,
+        "limited": 192,
+        "middle": 2.0,
+        "n": 84,
+        "nonempty": 62,
+        "p90": 9,
+        "p99": 27,
+        "peak": 27,
+        "total": 267
+      }
+    },
+    "pyqtgraph/pyqtgraph": {
+      "base": {
+        "limited": 335,
+        "middle": 3.0,
+        "n": 126,
+        "nonempty": 96,
+        "p90": 11,
+        "p99": 30,
+        "peak": 33,
+        "total": 490
+      },
+      "five": {
+        "additional": 69,
+        "limited": 380,
+        "middle": 4.0,
+        "n": 126,
+        "nonempty": 96,
+        "p90": 12,
+        "p99": 33,
+        "peak": 35,
+        "total": 631
+      },
+      "neighbors": {
+        "limited": 472,
+        "middle": 5.0,
+        "n": 126,
+        "nonempty": 111,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 472
+      },
+      "one": {
+        "additional": 22,
+        "limited": 345,
+        "middle": 3.0,
+        "n": 126,
+        "nonempty": 96,
+        "p90": 11,
+        "p99": 32,
+        "peak": 33,
+        "total": 517
+      },
+      "read": {
+        "additional": 101,
+        "limited": 520,
+        "middle": 6.0,
+        "n": 126,
+        "nonempty": 118,
+        "p90": 15,
+        "p99": 30,
+        "peak": 33,
+        "total": 834
+      }
+    },
+    "pytest-dev/pytest": {
+      "base": {
+        "limited": 1399,
+        "middle": 3.0,
+        "n": 478,
+        "nonempty": 375,
+        "p90": 22,
+        "p99": 36,
+        "peak": 42,
+        "total": 3586
+      },
+      "five": {
+        "additional": 363,
+        "limited": 1625,
+        "middle": 7.0,
+        "n": 478,
+        "nonempty": 397,
+        "p90": 30,
+        "p99": 52,
+        "peak": 68,
+        "total": 5543
+      },
+      "neighbors": {
+        "limited": 1816,
+        "middle": 5.0,
+        "n": 478,
+        "nonempty": 411,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1816
+      },
+      "one": {
+        "additional": 135,
+        "limited": 1420,
+        "middle": 4.0,
+        "n": 478,
+        "nonempty": 376,
+        "p90": 23,
+        "p99": 39,
+        "peak": 48,
+        "total": 3877
+      },
+      "read": {
+        "additional": 384,
+        "limited": 1819,
+        "middle": 14.0,
+        "n": 478,
+        "nonempty": 452,
+        "p90": 33,
+        "p99": 42,
+        "peak": 43,
+        "total": 7232
+      }
+    },
+    "pytest-dev/pytest-xdist": {
+      "base": {
+        "limited": 112,
+        "middle": 1,
+        "n": 65,
+        "nonempty": 56,
+        "p90": 6,
+        "p99": 8,
+        "peak": 8,
+        "total": 123
+      },
+      "five": {
+        "additional": 19,
+        "limited": 131,
+        "middle": 1,
+        "n": 65,
+        "nonempty": 59,
+        "p90": 8,
+        "p99": 9,
+        "peak": 9,
+        "total": 175
+      },
+      "neighbors": {
+        "limited": 302,
+        "middle": 5,
+        "n": 65,
+        "nonempty": 62,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 302
+      },
+      "one": {
+        "additional": 10,
+        "limited": 117,
+        "middle": 1,
+        "n": 65,
+        "nonempty": 59,
+        "p90": 6,
+        "p99": 8,
+        "peak": 8,
+        "total": 138
+      },
+      "read": {
+        "additional": 61,
+        "limited": 293,
+        "middle": 5,
+        "n": 65,
+        "nonempty": 62,
+        "p90": 8,
+        "p99": 8,
+        "peak": 8,
+        "total": 339
+      }
+    },
+    "python-attrs/attrs": {
+      "base": {
+        "limited": 234,
+        "middle": 1.0,
+        "n": 144,
+        "nonempty": 101,
+        "p90": 5,
+        "p99": 13,
+        "peak": 13,
+        "total": 321
+      },
+      "five": {
+        "additional": 64,
+        "limited": 305,
+        "middle": 2.0,
+        "n": 144,
+        "nonempty": 111,
+        "p90": 12,
+        "p99": 14,
+        "peak": 14,
+        "total": 434
+      },
+      "neighbors": {
+        "limited": 610,
+        "middle": 5.0,
+        "n": 144,
+        "nonempty": 130,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 610
+      },
+      "one": {
+        "additional": 27,
+        "limited": 259,
+        "middle": 1.0,
+        "n": 144,
+        "nonempty": 106,
+        "p90": 6,
+        "p99": 13,
+        "peak": 13,
+        "total": 350
+      },
+      "read": {
+        "additional": 98,
+        "limited": 415,
+        "middle": 3.0,
+        "n": 144,
+        "nonempty": 120,
+        "p90": 12,
+        "p99": 14,
+        "peak": 14,
+        "total": 608
+      }
+    },
+    "raphlinus/pulldown-cmark": {
+      "base": {
+        "limited": 226,
+        "middle": 5.0,
+        "n": 60,
+        "nonempty": 56,
+        "p90": 9,
+        "p99": 12,
+        "peak": 12,
+        "total": 296
+      },
+      "five": {
+        "additional": 49,
+        "limited": 257,
+        "middle": 9.0,
+        "n": 60,
+        "nonempty": 57,
+        "p90": 12,
+        "p99": 12,
+        "peak": 12,
+        "total": 462
+      },
+      "neighbors": {
+        "limited": 278,
+        "middle": 5.0,
+        "n": 60,
+        "nonempty": 57,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 278
+      },
+      "one": {
+        "additional": 27,
+        "limited": 241,
+        "middle": 7.0,
+        "n": 60,
+        "nonempty": 56,
+        "p90": 9,
+        "p99": 12,
+        "peak": 12,
+        "total": 354
+      },
+      "read": {
+        "additional": 48,
+        "limited": 270,
+        "middle": 9.0,
+        "n": 60,
+        "nonempty": 58,
+        "p90": 12,
+        "p99": 12,
+        "peak": 12,
+        "total": 478
+      }
+    },
+    "scalameta/scalameta": {
+      "base": {
+        "limited": 4260,
+        "middle": 4.0,
+        "n": 1358,
+        "nonempty": 1114,
+        "p90": 46,
+        "p99": 66,
+        "peak": 124,
+        "total": 15394
+      },
+      "five": {
+        "additional": 928,
+        "limited": 4756,
+        "middle": 7.0,
+        "n": 1358,
+        "nonempty": 1144,
+        "p90": 52,
+        "p99": 79,
+        "peak": 132,
+        "total": 19619
+      },
+      "neighbors": {
+        "limited": 5328,
+        "middle": 5.0,
+        "n": 1358,
+        "nonempty": 1164,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 5328
+      },
+      "one": {
+        "additional": 466,
+        "limited": 4377,
+        "middle": 5.0,
+        "n": 1358,
+        "nonempty": 1117,
+        "p90": 46,
+        "p99": 66,
+        "peak": 125,
+        "total": 16270
+      },
+      "read": {
+        "additional": 1019,
+        "limited": 5452,
+        "middle": 13.0,
+        "n": 1358,
+        "nonempty": 1198,
+        "p90": 58,
+        "p99": 72,
+        "peak": 124,
+        "total": 25755
+      }
+    },
+    "scikit-build/scikit-build-core": {
+      "base": {
+        "limited": 1311,
+        "middle": 6,
+        "n": 351,
+        "nonempty": 307,
+        "p90": 21,
+        "p99": 44,
+        "peak": 49,
+        "total": 3153
+      },
+      "five": {
+        "additional": 269,
+        "limited": 1432,
+        "middle": 10,
+        "n": 351,
+        "nonempty": 309,
+        "p90": 28,
+        "p99": 47,
+        "peak": 50,
+        "total": 4254
+      },
+      "neighbors": {
+        "limited": 1643,
+        "middle": 5,
+        "n": 351,
+        "nonempty": 340,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1643
+      },
+      "one": {
+        "additional": 103,
+        "limited": 1321,
+        "middle": 7,
+        "n": 351,
+        "nonempty": 307,
+        "p90": 22,
+        "p99": 44,
+        "peak": 50,
+        "total": 3314
+      },
+      "read": {
+        "additional": 292,
+        "limited": 1591,
+        "middle": 14,
+        "n": 351,
+        "nonempty": 336,
+        "p90": 25,
+        "p99": 44,
+        "peak": 50,
+        "total": 5167
+      }
+    },
+    "sdv-dev/rdt": {
+      "base": {
+        "limited": 66,
+        "middle": 4.0,
+        "n": 18,
+        "nonempty": 18,
+        "p90": 4,
+        "p99": 4,
+        "peak": 4,
+        "total": 66
+      },
+      "five": {
+        "additional": 0,
+        "limited": 66,
+        "middle": 4.0,
+        "n": 18,
+        "nonempty": 18,
+        "p90": 4,
+        "p99": 4,
+        "peak": 4,
+        "total": 66
+      },
+      "neighbors": {
+        "limited": 90,
+        "middle": 5.0,
+        "n": 18,
+        "nonempty": 18,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 90
+      },
+      "one": {
+        "additional": 0,
+        "limited": 66,
+        "middle": 4.0,
+        "n": 18,
+        "nonempty": 18,
+        "p90": 4,
+        "p99": 4,
+        "peak": 4,
+        "total": 66
+      },
+      "read": {
+        "additional": 1,
+        "limited": 67,
+        "middle": 4.0,
+        "n": 18,
+        "nonempty": 18,
+        "p90": 4,
+        "p99": 4,
+        "peak": 4,
+        "total": 67
+      }
+    },
+    "semantic-release/semantic-release": {
+      "base": {
+        "limited": 222,
+        "middle": 1.0,
+        "n": 274,
+        "nonempty": 185,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 222
+      },
+      "five": {
+        "additional": 18,
+        "limited": 240,
+        "middle": 1.0,
+        "n": 274,
+        "nonempty": 201,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 240
+      },
+      "neighbors": {
+        "limited": 1151,
+        "middle": 5.0,
+        "n": 274,
+        "nonempty": 259,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1151
+      },
+      "one": {
+        "additional": 11,
+        "limited": 233,
+        "middle": 1.0,
+        "n": 274,
+        "nonempty": 194,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 233
+      },
+      "read": {
+        "additional": 16,
+        "limited": 240,
+        "middle": 1.0,
+        "n": 274,
+        "nonempty": 199,
+        "p90": 2,
+        "p99": 2,
+        "peak": 2,
+        "total": 240
+      }
+    },
+    "serverless/serverless": {
+      "base": {
+        "limited": 2123,
+        "middle": 3.0,
+        "n": 750,
+        "nonempty": 634,
+        "p90": 8,
+        "p99": 24,
+        "peak": 34,
+        "total": 3633
+      },
+      "five": {
+        "additional": 177,
+        "limited": 2161,
+        "middle": 3.0,
+        "n": 750,
+        "nonempty": 635,
+        "p90": 9,
+        "p99": 28,
+        "peak": 37,
+        "total": 4001
+      },
+      "neighbors": {
+        "limited": 2578,
+        "middle": 5.0,
+        "n": 750,
+        "nonempty": 576,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2578
+      },
+      "one": {
+        "additional": 77,
+        "limited": 2140,
+        "middle": 3.0,
+        "n": 750,
+        "nonempty": 635,
+        "p90": 8,
+        "p99": 25,
+        "peak": 35,
+        "total": 3729
+      },
+      "read": {
+        "additional": 268,
+        "limited": 2394,
+        "middle": 4.0,
+        "n": 750,
+        "nonempty": 678,
+        "p90": 22,
+        "p99": 25,
+        "peak": 34,
+        "total": 5035
+      }
+    },
+    "sphinx-doc/sphinx": {
+      "base": {
+        "limited": 215,
+        "middle": 6.0,
+        "n": 70,
+        "nonempty": 54,
+        "p90": 37,
+        "p99": 80,
+        "peak": 80,
+        "total": 1024
+      },
+      "five": {
+        "additional": 27,
+        "limited": 226,
+        "middle": 6.0,
+        "n": 70,
+        "nonempty": 56,
+        "p90": 38,
+        "p99": 103,
+        "peak": 103,
+        "total": 1202
+      },
+      "neighbors": {
+        "limited": 244,
+        "middle": 5.0,
+        "n": 70,
+        "nonempty": 51,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 244
+      },
+      "one": {
+        "additional": 14,
+        "limited": 218,
+        "middle": 6.0,
+        "n": 70,
+        "nonempty": 55,
+        "p90": 37,
+        "p99": 88,
+        "peak": 88,
+        "total": 1071
+      },
+      "read": {
+        "additional": 47,
+        "limited": 258,
+        "middle": 22.5,
+        "n": 70,
+        "nonempty": 56,
+        "p90": 51,
+        "p99": 80,
+        "peak": 80,
+        "total": 1814
+      }
+    },
+    "stac-utils/pystac": {
+      "base": {
+        "limited": 90,
+        "middle": 0,
+        "n": 157,
+        "nonempty": 36,
+        "p90": 2,
+        "p99": 22,
+        "peak": 29,
+        "total": 224
+      },
+      "five": {
+        "additional": 10,
+        "limited": 109,
+        "middle": 0,
+        "n": 157,
+        "nonempty": 37,
+        "p90": 4,
+        "p99": 22,
+        "peak": 29,
+        "total": 264
+      },
+      "neighbors": {
+        "limited": 681,
+        "middle": 5,
+        "n": 157,
+        "nonempty": 145,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 681
+      },
+      "one": {
+        "additional": 8,
+        "limited": 98,
+        "middle": 0,
+        "n": 157,
+        "nonempty": 37,
+        "p90": 3,
+        "p99": 22,
+        "peak": 29,
+        "total": 235
+      },
+      "read": {
+        "additional": 94,
+        "limited": 348,
+        "middle": 1,
+        "n": 157,
+        "nonempty": 105,
+        "p90": 21,
+        "p99": 26,
+        "peak": 29,
+        "total": 894
+      }
+    },
+    "sympy/sympy": {
+      "base": {
+        "limited": 2962,
+        "middle": 7,
+        "n": 799,
+        "nonempty": 725,
+        "p90": 33,
+        "p99": 47,
+        "peak": 187,
+        "total": 10107
+      },
+      "five": {
+        "additional": 599,
+        "limited": 3297,
+        "middle": 9,
+        "n": 799,
+        "nonempty": 744,
+        "p90": 48,
+        "p99": 70,
+        "peak": 196,
+        "total": 14848
+      },
+      "neighbors": {
+        "limited": 2619,
+        "middle": 5,
+        "n": 799,
+        "nonempty": 637,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 2619
+      },
+      "one": {
+        "additional": 395,
+        "limited": 3045,
+        "middle": 7,
+        "n": 799,
+        "nonempty": 732,
+        "p90": 36,
+        "p99": 50,
+        "peak": 194,
+        "total": 10925
+      },
+      "read": {
+        "additional": 577,
+        "limited": 3373,
+        "middle": 19,
+        "n": 799,
+        "nonempty": 755,
+        "p90": 46,
+        "p99": 57,
+        "peak": 188,
+        "total": 17890
+      }
+    },
+    "systemd/mkosi": {
+      "base": {
+        "limited": 977,
+        "middle": 6.0,
+        "n": 304,
+        "nonempty": 220,
+        "p90": 90,
+        "p99": 112,
+        "peak": 115,
+        "total": 8741
+      },
+      "five": {
+        "additional": 216,
+        "limited": 1042,
+        "middle": 20.0,
+        "n": 304,
+        "nonempty": 225,
+        "p90": 109,
+        "p99": 120,
+        "peak": 125,
+        "total": 12629
+      },
+      "neighbors": {
+        "limited": 1193,
+        "middle": 5.0,
+        "n": 304,
+        "nonempty": 253,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1193
+      },
+      "one": {
+        "additional": 166,
+        "limited": 1005,
+        "middle": 7.0,
+        "n": 304,
+        "nonempty": 224,
+        "p90": 96,
+        "p99": 113,
+        "peak": 118,
+        "total": 9936
+      },
+      "read": {
+        "additional": 244,
+        "limited": 1213,
+        "middle": 87.0,
+        "n": 304,
+        "nonempty": 252,
+        "p90": 115,
+        "p99": 119,
+        "peak": 124,
+        "total": 18564
+      }
+    },
+    "theacodes/nox": {
+      "base": {
+        "limited": 603,
+        "middle": 4.0,
+        "n": 182,
+        "nonempty": 171,
+        "p90": 13,
+        "p99": 19,
+        "peak": 20,
+        "total": 970
+      },
+      "five": {
+        "additional": 123,
+        "limited": 669,
+        "middle": 7.0,
+        "n": 182,
+        "nonempty": 172,
+        "p90": 20,
+        "p99": 23,
+        "peak": 24,
+        "total": 1536
+      },
+      "neighbors": {
+        "limited": 879,
+        "middle": 5.0,
+        "n": 182,
+        "nonempty": 177,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 879
+      },
+      "one": {
+        "additional": 67,
+        "limited": 615,
+        "middle": 4.0,
+        "n": 182,
+        "nonempty": 171,
+        "p90": 14,
+        "p99": 20,
+        "peak": 21,
+        "total": 1081
+      },
+      "read": {
+        "additional": 167,
+        "limited": 864,
+        "middle": 11.0,
+        "n": 182,
+        "nonempty": 178,
+        "p90": 19,
+        "p99": 21,
+        "peak": 22,
+        "total": 1961
+      }
+    },
+    "tobymao/sqlglot": {
+      "base": {
+        "limited": 10092,
+        "middle": 22.0,
+        "n": 2590,
+        "nonempty": 2101,
+        "p90": 158,
+        "p99": 241,
+        "peak": 346,
+        "total": 134163
+      },
+      "five": {
+        "additional": 2040,
+        "limited": 10339,
+        "middle": 48.0,
+        "n": 2590,
+        "nonempty": 2165,
+        "p90": 273,
+        "p99": 345,
+        "peak": 429,
+        "total": 235302
+      },
+      "neighbors": {
+        "limited": 10012,
+        "middle": 5.0,
+        "n": 2590,
+        "nonempty": 2095,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 10012
+      },
+      "one": {
+        "additional": 1767,
+        "limited": 10147,
+        "middle": 27.0,
+        "n": 2590,
+        "nonempty": 2106,
+        "p90": 191,
+        "p99": 278,
+        "peak": 386,
+        "total": 160072
+      },
+      "read": {
+        "additional": 2054,
+        "limited": 10601,
+        "middle": 80.0,
+        "n": 2590,
+        "nonempty": 2141,
+        "p90": 214,
+        "p99": 262,
+        "peak": 347,
+        "total": 262074
+      }
+    },
+    "vyperlang/vyper": {
+      "base": {
+        "limited": 943,
+        "middle": 3.0,
+        "n": 320,
+        "nonempty": 265,
+        "p90": 17,
+        "p99": 44,
+        "peak": 56,
+        "total": 2150
+      },
+      "five": {
+        "additional": 193,
+        "limited": 1050,
+        "middle": 4.5,
+        "n": 320,
+        "nonempty": 273,
+        "p90": 20,
+        "p99": 54,
+        "peak": 62,
+        "total": 2720
+      },
+      "neighbors": {
+        "limited": 1321,
+        "middle": 5.0,
+        "n": 320,
+        "nonempty": 290,
+        "p90": 5,
+        "p99": 5,
+        "peak": 5,
+        "total": 1321
+      },
+      "one": {
+        "additional": 98,
+        "limited": 974,
+        "middle": 3.5,
+        "n": 320,
+        "nonempty": 266,
+        "p90": 18,
+        "p99": 47,
+        "peak": 59,
+        "total": 2317
+      },
+      "read": {
+        "additional": 241,
+        "limited": 1273,
+        "middle": 7.0,
+        "n": 320,
+        "nonempty": 294,
+        "p90": 23,
+        "p99": 45,
+        "peak": 57,
+        "total": 3400
+      }
+    }
+  },
+  "volumes": {
+    "base": {
+      "limited": 70468,
+      "middle": 4,
+      "n": 23979,
+      "nonempty": 18131,
+      "p90": 38,
+      "p99": 164,
+      "peak": 346,
+      "total": 340794
+    },
+    "five": {
+      "additional": 13366,
+      "limited": 76721,
+      "middle": 5,
+      "n": 23979,
+      "nonempty": 18936,
+      "p90": 51,
+      "p99": 275,
+      "peak": 429,
+      "total": 501742
+    },
+    "neighbors": {
+      "limited": 87437,
+      "middle": 5,
+      "n": 23979,
+      "nonempty": 19511,
+      "p90": 5,
+      "p99": 5,
+      "peak": 5,
+      "total": 87437
+    },
+    "one": {
+      "additional": 7002,
+      "limited": 72088,
+      "middle": 4,
+      "n": 23979,
+      "nonempty": 18340,
+      "p90": 40,
+      "p99": 196,
+      "peak": 386,
+      "total": 378810
+    },
+    "read": {
+      "additional": 15006,
+      "limited": 86211,
+      "middle": 8,
+      "n": 23979,
+      "nonempty": 20076,
+      "p90": 64,
+      "p99": 217,
+      "peak": 347,
+      "total": 579238
+    }
+  }
+}

@@ -1,0 +1,24 @@
+229	.C....	Specifies CS- with minimum six-digit zero padding.
+230	.....C	Counts whole half hours rounded down.
+231	.....C	Gives all three channel letters.
+232	...C..	Uses eight per table and rejects ten.
+233	...C.C	Gives inclusive length 120 and six per carton.
+234	C.....	Specifies PK plus the padded decimal ID at least eight digits long.
+235	..C...	Uses floor division by 50 mm.
+236	C.....	Selects S- and at least five zero-padded digits.
+237	....C.	Counts whole 24-hour blocks by floor.
+238	.....C	Maps each severity to a digit string.
+239	....C.	Replaces floor with ceiling per 24 hours.
+240	.....C	Sets four units per kit.
+241	..C...	Gives the 101 offset from zero-based index.
+242	C....C	The ordered raw queue and severity lists align with two ordered code lists.
+243	......	Names accepted levels and a ticket but gives no choice of code.
+244	....C.	Uses 420 per shift and retires 480.
+245	.?....	Mentions VH- but no width or padding.
+246	......	Gives the intake criteria and ownership boundary only.
+247	....C.	Includes 90 days and supersedes 60.
+248	C.....	Gives PK and at least eight zero-padded digits.
+249	...C..	Requires floor division by 900 seconds.
+250	.C....	Gives VH- and at least five zero-padded decimal digits.
+251	......	Only describes type checking and immutability.
+252	....C.	Sets the inclusive threshold to three missing items.

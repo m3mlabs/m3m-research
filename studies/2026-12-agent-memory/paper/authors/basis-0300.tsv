@@ -1,0 +1,6 @@
+300	supported	direct	-	S8.5 S8.6 I3 D5 D13 T11	The default, exclusion of alphabet characters and break for existing output are explicit. The reader and round trip checks fit the change.
+301	supported	direct	-	S1.3 S1.4 I4 D11 T7	Deprecating the transpose shorthand addresses a real dimension name collision and the test still uses the property under a warning.
+302	supported	direct	-	S1.3 S1.4 I7 I19 T7 T18	The permissive object test accepted null and the replacement accompanies a compilation test for the reported null path.
+303	supported	direct	-	S1.4 T14 D8 I9	The switch and stated hope for more consistent merged reports match the documented drawback of counting types as uncovered.
+304	supported	direct	-	S8.5 S3.3 S3.4 D5 D6 T22	The version split reads literal values directly and both feature exclusions are spelled out in the change description.
+305	wrong	direct	-	S1.3 S1.4 S1.5 I15 I17 I19 T11	The guard and empty list are correct but the attributed throw is in the tree constructor after the clause parser returned, as the trace shows.

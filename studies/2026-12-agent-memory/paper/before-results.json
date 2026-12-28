@@ -1,0 +1,5996 @@
+{
+  "distinct_earlier_events": 457,
+  "matched": {
+    "by_case": {
+      "D_D": 4,
+      "J_J": 2,
+      "P_P": 10
+    },
+    "by_window": {
+      "C_C": 4,
+      "D_D": 7,
+      "N_N": 201,
+      "N_P": 42,
+      "P_N": 11,
+      "P_P": 104
+    },
+    "exact_direct": 369,
+    "exact_labels": 316,
+    "highest_equal": 16,
+    "questions": 16,
+    "windows": 369
+  },
+  "n": 198,
+  "panels": {
+    "all": {
+      "all_no_prior": 44,
+      "assignments": 73,
+      "earlier": {
+        "contrary": 2,
+        "highest": {
+          "D": 4,
+          "J": 2,
+          "N": 24,
+          "P": 46
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 22,
+          "N": 6,
+          "P": 48
+        },
+        "chars": 1389962,
+        "checkout": {
+          "D": 16,
+          "J": 2,
+          "N": 7,
+          "P": 51
+        },
+        "contrary": 4,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 3,
+          "N": 34,
+          "P": 39
+        },
+        "exclusive": {
+          "additions": 5,
+          "checkout": 3,
+          "discussions": 1,
+          "messages": 2
+        },
+        "git": {
+          "D": 26,
+          "J": 3,
+          "N": 1,
+          "P": 46
+        },
+        "highest": {
+          "D": 27,
+          "J": 3,
+          "N": 1,
+          "P": 45
+        },
+        "messages": {
+          "D": 5,
+          "N": 16,
+          "P": 55
+        },
+        "thread_adds": 2,
+        "windows": 1744
+      },
+      "informed": {
+        "additions": {
+          "D": 20,
+          "N": 9,
+          "P": 47
+        },
+        "chars": 631104,
+        "checkout": {
+          "D": 14,
+          "J": 2,
+          "N": 8,
+          "P": 52
+        },
+        "contrary": 4,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 3,
+          "N": 36,
+          "P": 37
+        },
+        "exclusive": {
+          "additions": 5,
+          "checkout": 3,
+          "discussions": 1,
+          "messages": 2
+        },
+        "git": {
+          "D": 24,
+          "J": 2,
+          "N": 3,
+          "P": 47
+        },
+        "highest": {
+          "D": 25,
+          "J": 2,
+          "N": 3,
+          "P": 46
+        },
+        "messages": {
+          "D": 4,
+          "N": 18,
+          "P": 54
+        },
+        "thread_adds": 2,
+        "windows": 898
+      },
+      "pair": {
+        "D_D": 5,
+        "D_P": 2,
+        "J_P": 1,
+        "N_D": 10,
+        "N_J": 2,
+        "N_N": 1,
+        "N_P": 16,
+        "P_D": 10,
+        "P_N": 2,
+        "P_P": 27
+      },
+      "projects": 24,
+      "questions": 76,
+      "request": {
+        "additions": {
+          "D": 5,
+          "N": 45,
+          "P": 26
+        },
+        "chars": 801052,
+        "checkout": {
+          "D": 6,
+          "N": 45,
+          "P": 25
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 59,
+          "P": 17
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 7,
+          "J": 1,
+          "N": 34,
+          "P": 34
+        },
+        "highest": {
+          "D": 7,
+          "J": 1,
+          "N": 29,
+          "P": 39
+        },
+        "messages": {
+          "D": 1,
+          "N": 58,
+          "P": 17
+        },
+        "thread_adds": 5,
+        "windows": 888
+      },
+      "with_earlier": {
+        "D_D": 3,
+        "D_J": 1,
+        "D_N": 9,
+        "D_P": 14,
+        "J_P": 3,
+        "N_N": 1,
+        "P_D": 1,
+        "P_J": 1,
+        "P_N": 14,
+        "P_P": 29
+      }
+    },
+    "clear": {
+      "all_no_prior": 33,
+      "assignments": 47,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "D": 1,
+          "J": 1,
+          "N": 16,
+          "P": 29
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 13,
+          "N": 5,
+          "P": 29
+        },
+        "chars": 866385,
+        "checkout": {
+          "D": 9,
+          "N": 4,
+          "P": 34
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 18,
+          "P": 28
+        },
+        "exclusive": {
+          "additions": 3,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 13,
+          "P": 34
+        },
+        "highest": {
+          "D": 13,
+          "P": 34
+        },
+        "messages": {
+          "D": 1,
+          "N": 11,
+          "P": 35
+        },
+        "thread_adds": 1,
+        "windows": 1085
+      },
+      "informed": {
+        "additions": {
+          "D": 11,
+          "N": 7,
+          "P": 29
+        },
+        "chars": 388558,
+        "checkout": {
+          "D": 8,
+          "N": 4,
+          "P": 35
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 19,
+          "P": 27
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 11,
+          "N": 1,
+          "P": 35
+        },
+        "highest": {
+          "D": 11,
+          "N": 1,
+          "P": 35
+        },
+        "messages": {
+          "D": 1,
+          "N": 12,
+          "P": 34
+        },
+        "thread_adds": 1,
+        "windows": 553
+      },
+      "pair": {
+        "D_D": 2,
+        "D_P": 2,
+        "N_D": 6,
+        "N_P": 13,
+        "P_D": 3,
+        "P_N": 1,
+        "P_P": 20
+      },
+      "projects": 17,
+      "questions": 47,
+      "request": {
+        "additions": {
+          "D": 2,
+          "N": 29,
+          "P": 16
+        },
+        "chars": 499427,
+        "checkout": {
+          "D": 3,
+          "N": 31,
+          "P": 13
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 35,
+          "P": 12
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 4,
+          "N": 23,
+          "P": 20
+        },
+        "highest": {
+          "D": 4,
+          "N": 19,
+          "P": 24
+        },
+        "messages": {
+          "N": 39,
+          "P": 8
+        },
+        "thread_adds": 2,
+        "windows": 553
+      },
+      "with_earlier": {
+        "D_D": 1,
+        "D_N": 5,
+        "D_P": 7,
+        "P_J": 1,
+        "P_N": 11,
+        "P_P": 22
+      }
+    },
+    "complete_clear": {
+      "all_no_prior": 33,
+      "assignments": 47,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "D": 1,
+          "J": 1,
+          "N": 16,
+          "P": 29
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 13,
+          "N": 5,
+          "P": 29
+        },
+        "chars": 866385,
+        "checkout": {
+          "D": 9,
+          "N": 4,
+          "P": 34
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 18,
+          "P": 28
+        },
+        "exclusive": {
+          "additions": 3,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 13,
+          "P": 34
+        },
+        "highest": {
+          "D": 13,
+          "P": 34
+        },
+        "messages": {
+          "D": 1,
+          "N": 11,
+          "P": 35
+        },
+        "thread_adds": 1,
+        "windows": 1085
+      },
+      "informed": {
+        "additions": {
+          "D": 11,
+          "N": 7,
+          "P": 29
+        },
+        "chars": 388558,
+        "checkout": {
+          "D": 8,
+          "N": 4,
+          "P": 35
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 19,
+          "P": 27
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 11,
+          "N": 1,
+          "P": 35
+        },
+        "highest": {
+          "D": 11,
+          "N": 1,
+          "P": 35
+        },
+        "messages": {
+          "D": 1,
+          "N": 12,
+          "P": 34
+        },
+        "thread_adds": 1,
+        "windows": 553
+      },
+      "pair": {
+        "D_D": 2,
+        "D_P": 2,
+        "N_D": 6,
+        "N_P": 13,
+        "P_D": 3,
+        "P_N": 1,
+        "P_P": 20
+      },
+      "projects": 17,
+      "questions": 47,
+      "request": {
+        "additions": {
+          "D": 2,
+          "N": 29,
+          "P": 16
+        },
+        "chars": 499427,
+        "checkout": {
+          "D": 3,
+          "N": 31,
+          "P": 13
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 35,
+          "P": 12
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 4,
+          "N": 23,
+          "P": 20
+        },
+        "highest": {
+          "D": 4,
+          "N": 19,
+          "P": 24
+        },
+        "messages": {
+          "N": 39,
+          "P": 8
+        },
+        "thread_adds": 2,
+        "windows": 553
+      },
+      "with_earlier": {
+        "D_D": 1,
+        "D_N": 5,
+        "D_P": 7,
+        "P_J": 1,
+        "P_N": 11,
+        "P_P": 22
+      }
+    },
+    "constraint": {
+      "all_no_prior": 13,
+      "assignments": 24,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "D": 2,
+          "J": 2,
+          "N": 5,
+          "P": 16
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 7,
+          "N": 1,
+          "P": 17
+        },
+        "chars": 469552,
+        "checkout": {
+          "D": 3,
+          "J": 2,
+          "N": 1,
+          "P": 19
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 8,
+          "P": 17
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 8,
+          "J": 3,
+          "P": 14
+        },
+        "highest": {
+          "D": 8,
+          "J": 3,
+          "P": 14
+        },
+        "messages": {
+          "D": 2,
+          "N": 3,
+          "P": 20
+        },
+        "thread_adds": 1,
+        "windows": 575
+      },
+      "informed": {
+        "additions": {
+          "D": 6,
+          "N": 2,
+          "P": 17
+        },
+        "chars": 208114,
+        "checkout": {
+          "D": 3,
+          "J": 2,
+          "N": 1,
+          "P": 19
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 9,
+          "P": 16
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 7,
+          "J": 2,
+          "N": 1,
+          "P": 15
+        },
+        "highest": {
+          "D": 7,
+          "J": 2,
+          "N": 1,
+          "P": 15
+        },
+        "messages": {
+          "D": 2,
+          "N": 5,
+          "P": 18
+        },
+        "thread_adds": 1,
+        "windows": 292
+      },
+      "pair": {
+        "D_D": 1,
+        "D_P": 1,
+        "J_P": 1,
+        "N_D": 3,
+        "N_J": 2,
+        "N_P": 5,
+        "P_D": 3,
+        "P_N": 1,
+        "P_P": 8
+      },
+      "projects": 10,
+      "questions": 25,
+      "request": {
+        "additions": {
+          "D": 1,
+          "N": 15,
+          "P": 9
+        },
+        "chars": 269611,
+        "checkout": {
+          "D": 1,
+          "N": 16,
+          "P": 8
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 21,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "J": 1,
+          "N": 12,
+          "P": 10
+        },
+        "highest": {
+          "D": 2,
+          "J": 1,
+          "N": 10,
+          "P": 12
+        },
+        "messages": {
+          "N": 19,
+          "P": 6
+        },
+        "thread_adds": 4,
+        "windows": 291
+      },
+      "with_earlier": {
+        "D_D": 2,
+        "D_J": 1,
+        "D_N": 1,
+        "D_P": 4,
+        "J_P": 3,
+        "P_J": 1,
+        "P_N": 4,
+        "P_P": 9
+      }
+    },
+    "constraint_clear": {
+      "all_no_prior": 13,
+      "assignments": 20,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "D": 1,
+          "J": 1,
+          "N": 5,
+          "P": 13
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 6,
+          "N": 1,
+          "P": 13
+        },
+        "chars": 376873,
+        "checkout": {
+          "D": 3,
+          "N": 1,
+          "P": 16
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 6,
+          "P": 14
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 6,
+          "P": 14
+        },
+        "highest": {
+          "D": 6,
+          "P": 14
+        },
+        "messages": {
+          "D": 1,
+          "N": 3,
+          "P": 16
+        },
+        "thread_adds": 1,
+        "windows": 463
+      },
+      "informed": {
+        "additions": {
+          "D": 5,
+          "N": 2,
+          "P": 13
+        },
+        "chars": 166711,
+        "checkout": {
+          "D": 3,
+          "N": 1,
+          "P": 16
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 7,
+          "P": 13
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 5,
+          "N": 1,
+          "P": 14
+        },
+        "highest": {
+          "D": 5,
+          "N": 1,
+          "P": 14
+        },
+        "messages": {
+          "D": 1,
+          "N": 4,
+          "P": 15
+        },
+        "thread_adds": 1,
+        "windows": 235
+      },
+      "pair": {
+        "D_D": 1,
+        "D_P": 1,
+        "N_D": 2,
+        "N_P": 5,
+        "P_D": 2,
+        "P_N": 1,
+        "P_P": 8
+      },
+      "projects": 8,
+      "questions": 20,
+      "request": {
+        "additions": {
+          "D": 1,
+          "N": 12,
+          "P": 7
+        },
+        "chars": 218335,
+        "checkout": {
+          "D": 1,
+          "N": 13,
+          "P": 6
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 16,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "N": 9,
+          "P": 9
+        },
+        "highest": {
+          "D": 2,
+          "N": 7,
+          "P": 11
+        },
+        "messages": {
+          "N": 16,
+          "P": 4
+        },
+        "thread_adds": 2,
+        "windows": 236
+      },
+      "with_earlier": {
+        "D_D": 1,
+        "D_N": 1,
+        "D_P": 4,
+        "P_J": 1,
+        "P_N": 4,
+        "P_P": 9
+      }
+    },
+    "contract": {
+      "all_no_prior": 15,
+      "assignments": 27,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "D": 1,
+          "N": 12,
+          "P": 14
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 8,
+          "N": 4,
+          "P": 15
+        },
+        "chars": 485329,
+        "checkout": {
+          "D": 9,
+          "N": 4,
+          "P": 14
+        },
+        "contrary": 4,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 2,
+          "N": 17,
+          "P": 8
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 1,
+          "messages": 1
+        },
+        "git": {
+          "D": 11,
+          "N": 1,
+          "P": 15
+        },
+        "highest": {
+          "D": 12,
+          "N": 1,
+          "P": 14
+        },
+        "messages": {
+          "D": 3,
+          "N": 5,
+          "P": 19
+        },
+        "thread_adds": 0,
+        "windows": 611
+      },
+      "informed": {
+        "additions": {
+          "D": 7,
+          "N": 5,
+          "P": 15
+        },
+        "chars": 227520,
+        "checkout": {
+          "D": 7,
+          "N": 5,
+          "P": 15
+        },
+        "contrary": 4,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 2,
+          "N": 17,
+          "P": 8
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 2,
+          "discussions": 1,
+          "messages": 1
+        },
+        "git": {
+          "D": 10,
+          "N": 2,
+          "P": 15
+        },
+        "highest": {
+          "D": 11,
+          "N": 2,
+          "P": 14
+        },
+        "messages": {
+          "D": 2,
+          "N": 5,
+          "P": 20
+        },
+        "thread_adds": 0,
+        "windows": 319
+      },
+      "pair": {
+        "D_D": 3,
+        "D_P": 1,
+        "N_D": 4,
+        "N_N": 1,
+        "N_P": 5,
+        "P_D": 4,
+        "P_N": 1,
+        "P_P": 8
+      },
+      "projects": 17,
+      "questions": 27,
+      "request": {
+        "additions": {
+          "D": 3,
+          "N": 16,
+          "P": 8
+        },
+        "chars": 277976,
+        "checkout": {
+          "D": 4,
+          "N": 15,
+          "P": 8
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 20,
+          "P": 7
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 4,
+          "N": 11,
+          "P": 12
+        },
+        "highest": {
+          "D": 4,
+          "N": 10,
+          "P": 13
+        },
+        "messages": {
+          "D": 1,
+          "N": 21,
+          "P": 5
+        },
+        "thread_adds": 0,
+        "windows": 313
+      },
+      "with_earlier": {
+        "D_D": 1,
+        "D_N": 6,
+        "D_P": 5,
+        "N_N": 1,
+        "P_N": 5,
+        "P_P": 9
+      }
+    },
+    "contract_clear": {
+      "all_no_prior": 7,
+      "assignments": 10,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 4,
+          "P": 6
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 3,
+          "N": 3,
+          "P": 4
+        },
+        "chars": 178822,
+        "checkout": {
+          "D": 3,
+          "N": 1,
+          "P": 6
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 6,
+          "P": 3
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 3,
+          "P": 7
+        },
+        "highest": {
+          "D": 3,
+          "P": 7
+        },
+        "messages": {
+          "N": 2,
+          "P": 8
+        },
+        "thread_adds": 0,
+        "windows": 226
+      },
+      "informed": {
+        "additions": {
+          "D": 2,
+          "N": 3,
+          "P": 5
+        },
+        "chars": 81242,
+        "checkout": {
+          "D": 2,
+          "N": 1,
+          "P": 7
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 6,
+          "P": 3
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "P": 8
+        },
+        "highest": {
+          "D": 2,
+          "P": 8
+        },
+        "messages": {
+          "N": 2,
+          "P": 8
+        },
+        "thread_adds": 0,
+        "windows": 115
+      },
+      "pair": {
+        "D_D": 1,
+        "D_P": 1,
+        "N_D": 1,
+        "N_P": 3,
+        "P_P": 4
+      },
+      "projects": 9,
+      "questions": 10,
+      "request": {
+        "additions": {
+          "D": 1,
+          "N": 7,
+          "P": 2
+        },
+        "chars": 102265,
+        "checkout": {
+          "D": 2,
+          "N": 7,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 6,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "N": 5,
+          "P": 3
+        },
+        "highest": {
+          "D": 2,
+          "N": 4,
+          "P": 4
+        },
+        "messages": {
+          "N": 9,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 116
+      },
+      "with_earlier": {
+        "D_N": 2,
+        "D_P": 1,
+        "P_N": 2,
+        "P_P": 5
+      }
+    },
+    "leading": {
+      "all_no_prior": 11,
+      "assignments": 29,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "D": 3,
+          "J": 1,
+          "N": 8,
+          "P": 17
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 9,
+          "N": 1,
+          "P": 19
+        },
+        "chars": 523577,
+        "checkout": {
+          "D": 7,
+          "J": 2,
+          "N": 3,
+          "P": 17
+        },
+        "contrary": 3,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 2,
+          "N": 16,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 3,
+          "discussions": 1,
+          "messages": 2
+        },
+        "git": {
+          "D": 13,
+          "J": 3,
+          "N": 1,
+          "P": 12
+        },
+        "highest": {
+          "D": 14,
+          "J": 3,
+          "N": 1,
+          "P": 11
+        },
+        "messages": {
+          "D": 4,
+          "N": 5,
+          "P": 20
+        },
+        "thread_adds": 1,
+        "windows": 659
+      },
+      "informed": {
+        "additions": {
+          "D": 9,
+          "N": 2,
+          "P": 18
+        },
+        "chars": 242546,
+        "checkout": {
+          "D": 6,
+          "J": 2,
+          "N": 4,
+          "P": 17
+        },
+        "contrary": 3,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 2,
+          "N": 17,
+          "P": 10
+        },
+        "exclusive": {
+          "additions": 3,
+          "checkout": 3,
+          "discussions": 1,
+          "messages": 2
+        },
+        "git": {
+          "D": 13,
+          "J": 2,
+          "N": 2,
+          "P": 12
+        },
+        "highest": {
+          "D": 14,
+          "J": 2,
+          "N": 2,
+          "P": 11
+        },
+        "messages": {
+          "D": 3,
+          "N": 6,
+          "P": 20
+        },
+        "thread_adds": 1,
+        "windows": 345
+      },
+      "pair": {
+        "D_D": 3,
+        "J_P": 1,
+        "N_D": 4,
+        "N_J": 2,
+        "N_N": 1,
+        "N_P": 3,
+        "P_D": 7,
+        "P_N": 1,
+        "P_P": 7
+      },
+      "projects": 15,
+      "questions": 29,
+      "request": {
+        "additions": {
+          "D": 3,
+          "N": 16,
+          "P": 10
+        },
+        "chars": 301625,
+        "checkout": {
+          "D": 3,
+          "N": 14,
+          "P": 12
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 24,
+          "P": 5
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 3,
+          "J": 1,
+          "N": 11,
+          "P": 14
+        },
+        "highest": {
+          "D": 3,
+          "J": 1,
+          "N": 10,
+          "P": 15
+        },
+        "messages": {
+          "D": 1,
+          "N": 19,
+          "P": 9
+        },
+        "thread_adds": 3,
+        "windows": 335
+      },
+      "with_earlier": {
+        "D_D": 2,
+        "D_J": 1,
+        "D_N": 4,
+        "D_P": 7,
+        "J_P": 3,
+        "N_N": 1,
+        "P_D": 1,
+        "P_N": 3,
+        "P_P": 7
+      }
+    },
+    "other_projects": {
+      "all_no_prior": 29,
+      "assignments": 48,
+      "earlier": {
+        "contrary": 2,
+        "highest": {
+          "N": 19,
+          "P": 29
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 13,
+          "N": 6,
+          "P": 29
+        },
+        "chars": 863495,
+        "checkout": {
+          "D": 13,
+          "J": 1,
+          "N": 7,
+          "P": 27
+        },
+        "contrary": 3,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 25,
+          "P": 22
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 3,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 16,
+          "J": 3,
+          "N": 1,
+          "P": 28
+        },
+        "highest": {
+          "D": 16,
+          "J": 3,
+          "N": 1,
+          "P": 28
+        },
+        "messages": {
+          "D": 2,
+          "N": 15,
+          "P": 31
+        },
+        "thread_adds": 0,
+        "windows": 1097
+      },
+      "informed": {
+        "additions": {
+          "D": 11,
+          "N": 9,
+          "P": 28
+        },
+        "chars": 393134,
+        "checkout": {
+          "D": 12,
+          "J": 1,
+          "N": 8,
+          "P": 27
+        },
+        "contrary": 3,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 26,
+          "P": 21
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 3,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 14,
+          "J": 2,
+          "N": 3,
+          "P": 29
+        },
+        "highest": {
+          "D": 14,
+          "J": 2,
+          "N": 3,
+          "P": 29
+        },
+        "messages": {
+          "D": 2,
+          "N": 16,
+          "P": 30
+        },
+        "thread_adds": 0,
+        "windows": 564
+      },
+      "pair": {
+        "D_D": 4,
+        "D_P": 2,
+        "J_P": 1,
+        "N_D": 6,
+        "N_J": 2,
+        "N_N": 1,
+        "N_P": 14,
+        "P_D": 4,
+        "P_N": 2,
+        "P_P": 12
+      },
+      "projects": 23,
+      "questions": 48,
+      "request": {
+        "additions": {
+          "D": 4,
+          "N": 33,
+          "P": 11
+        },
+        "chars": 495373,
+        "checkout": {
+          "D": 5,
+          "N": 33,
+          "P": 10
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 38,
+          "P": 10
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 6,
+          "J": 1,
+          "N": 26,
+          "P": 15
+        },
+        "highest": {
+          "D": 6,
+          "J": 1,
+          "N": 23,
+          "P": 18
+        },
+        "messages": {
+          "N": 42,
+          "P": 6
+        },
+        "thread_adds": 0,
+        "windows": 558
+      },
+      "with_earlier": {
+        "D_N": 8,
+        "D_P": 8,
+        "J_P": 3,
+        "N_N": 1,
+        "P_N": 10,
+        "P_P": 18
+      }
+    },
+    "outside_clear": {
+      "all_no_prior": 21,
+      "assignments": 29,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "N": 12,
+          "P": 17
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 8,
+          "N": 5,
+          "P": 16
+        },
+        "chars": 524733,
+        "checkout": {
+          "D": 7,
+          "N": 4,
+          "P": 18
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 13,
+          "P": 15
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 8,
+          "P": 21
+        },
+        "highest": {
+          "D": 8,
+          "P": 21
+        },
+        "messages": {
+          "N": 10,
+          "P": 19
+        },
+        "thread_adds": 0,
+        "windows": 667
+      },
+      "informed": {
+        "additions": {
+          "D": 6,
+          "N": 7,
+          "P": 16
+        },
+        "chars": 233922,
+        "checkout": {
+          "D": 6,
+          "N": 4,
+          "P": 19
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 14,
+          "P": 14
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 6,
+          "N": 1,
+          "P": 22
+        },
+        "highest": {
+          "D": 6,
+          "N": 1,
+          "P": 22
+        },
+        "messages": {
+          "N": 10,
+          "P": 19
+        },
+        "thread_adds": 0,
+        "windows": 339
+      },
+      "pair": {
+        "D_D": 2,
+        "D_P": 2,
+        "N_D": 3,
+        "N_P": 11,
+        "P_D": 1,
+        "P_N": 1,
+        "P_P": 9
+      },
+      "projects": 16,
+      "questions": 29,
+      "request": {
+        "additions": {
+          "D": 2,
+          "N": 21,
+          "P": 6
+        },
+        "chars": 301557,
+        "checkout": {
+          "D": 3,
+          "N": 23,
+          "P": 3
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 21,
+          "P": 8
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 4,
+          "N": 17,
+          "P": 8
+        },
+        "highest": {
+          "D": 4,
+          "N": 14,
+          "P": 11
+        },
+        "messages": {
+          "N": 27,
+          "P": 2
+        },
+        "thread_adds": 0,
+        "windows": 339
+      },
+      "with_earlier": {
+        "D_N": 4,
+        "D_P": 4,
+        "P_N": 8,
+        "P_P": 13
+      }
+    },
+    "reason": {
+      "all_no_prior": 16,
+      "assignments": 24,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "D": 1,
+          "N": 7,
+          "P": 16
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 7,
+          "N": 1,
+          "P": 16
+        },
+        "chars": 435081,
+        "checkout": {
+          "D": 4,
+          "N": 2,
+          "P": 18
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 9,
+          "P": 14
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 7,
+          "P": 17
+        },
+        "highest": {
+          "D": 7,
+          "P": 17
+        },
+        "messages": {
+          "N": 8,
+          "P": 16
+        },
+        "thread_adds": 1,
+        "windows": 558
+      },
+      "informed": {
+        "additions": {
+          "D": 7,
+          "N": 2,
+          "P": 15
+        },
+        "chars": 195470,
+        "checkout": {
+          "D": 4,
+          "N": 2,
+          "P": 18
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 10,
+          "P": 13
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 7,
+          "P": 17
+        },
+        "highest": {
+          "D": 7,
+          "P": 17
+        },
+        "messages": {
+          "N": 8,
+          "P": 16
+        },
+        "thread_adds": 1,
+        "windows": 287
+      },
+      "pair": {
+        "D_D": 1,
+        "N_D": 3,
+        "N_P": 6,
+        "P_D": 3,
+        "P_P": 11
+      },
+      "projects": 11,
+      "questions": 24,
+      "request": {
+        "additions": {
+          "D": 1,
+          "N": 14,
+          "P": 9
+        },
+        "chars": 253465,
+        "checkout": {
+          "D": 1,
+          "N": 14,
+          "P": 9
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 18,
+          "P": 6
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "N": 11,
+          "P": 12
+        },
+        "highest": {
+          "D": 1,
+          "N": 9,
+          "P": 14
+        },
+        "messages": {
+          "N": 18,
+          "P": 6
+        },
+        "thread_adds": 1,
+        "windows": 284
+      },
+      "with_earlier": {
+        "D_N": 2,
+        "D_P": 5,
+        "P_D": 1,
+        "P_N": 5,
+        "P_P": 11
+      }
+    },
+    "reason_clear": {
+      "all_no_prior": 13,
+      "assignments": 17,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 7,
+          "P": 10
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 4,
+          "N": 1,
+          "P": 12
+        },
+        "chars": 310690,
+        "checkout": {
+          "D": 3,
+          "N": 2,
+          "P": 12
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 6,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 4,
+          "P": 13
+        },
+        "highest": {
+          "D": 4,
+          "P": 13
+        },
+        "messages": {
+          "N": 6,
+          "P": 11
+        },
+        "thread_adds": 0,
+        "windows": 396
+      },
+      "informed": {
+        "additions": {
+          "D": 4,
+          "N": 2,
+          "P": 11
+        },
+        "chars": 140605,
+        "checkout": {
+          "D": 3,
+          "N": 2,
+          "P": 12
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 6,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 4,
+          "P": 13
+        },
+        "highest": {
+          "D": 4,
+          "P": 13
+        },
+        "messages": {
+          "N": 6,
+          "P": 11
+        },
+        "thread_adds": 0,
+        "windows": 203
+      },
+      "pair": {
+        "N_D": 3,
+        "N_P": 5,
+        "P_D": 1,
+        "P_P": 8
+      },
+      "projects": 8,
+      "questions": 17,
+      "request": {
+        "additions": {
+          "N": 10,
+          "P": 7
+        },
+        "chars": 178827,
+        "checkout": {
+          "N": 11,
+          "P": 6
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 13,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 9,
+          "P": 8
+        },
+        "highest": {
+          "N": 8,
+          "P": 9
+        },
+        "messages": {
+          "N": 14,
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 201
+      },
+      "with_earlier": {
+        "D_N": 2,
+        "D_P": 2,
+        "P_N": 5,
+        "P_P": 8
+      }
+    },
+    "reported_C": {
+      "all_no_prior": 8,
+      "assignments": 17,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "D": 2,
+          "J": 2,
+          "N": 5,
+          "P": 9
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 5,
+          "P": 13
+        },
+        "chars": 346013,
+        "checkout": {
+          "D": 3,
+          "J": 2,
+          "N": 1,
+          "P": 12
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 7,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 7,
+          "J": 2,
+          "P": 9
+        },
+        "highest": {
+          "D": 7,
+          "J": 2,
+          "P": 9
+        },
+        "messages": {
+          "D": 2,
+          "N": 1,
+          "P": 15
+        },
+        "thread_adds": 1,
+        "windows": 412
+      },
+      "informed": {
+        "additions": {
+          "D": 5,
+          "N": 1,
+          "P": 12
+        },
+        "chars": 155404,
+        "checkout": {
+          "D": 3,
+          "J": 2,
+          "N": 1,
+          "P": 12
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 7,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 7,
+          "J": 1,
+          "N": 1,
+          "P": 9
+        },
+        "highest": {
+          "D": 7,
+          "J": 1,
+          "N": 1,
+          "P": 9
+        },
+        "messages": {
+          "D": 2,
+          "N": 3,
+          "P": 13
+        },
+        "thread_adds": 1,
+        "windows": 211
+      },
+      "pair": {
+        "D_D": 1,
+        "J_P": 1,
+        "N_D": 4,
+        "N_J": 1,
+        "N_P": 3,
+        "P_D": 2,
+        "P_N": 1,
+        "P_P": 5
+      },
+      "projects": 6,
+      "questions": 18,
+      "request": {
+        "additions": {
+          "N": 10,
+          "P": 8
+        },
+        "chars": 198253,
+        "checkout": {
+          "D": 1,
+          "N": 10,
+          "P": 7
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 16,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "J": 1,
+          "N": 8,
+          "P": 8
+        },
+        "highest": {
+          "D": 1,
+          "J": 1,
+          "N": 8,
+          "P": 8
+        },
+        "messages": {
+          "N": 15,
+          "P": 3
+        },
+        "thread_adds": 4,
+        "windows": 208
+      },
+      "with_earlier": {
+        "D_D": 2,
+        "D_J": 1,
+        "D_N": 2,
+        "D_P": 2,
+        "J_P": 2,
+        "P_J": 1,
+        "P_N": 3,
+        "P_P": 5
+      }
+    },
+    "reported_L": {
+      "all_no_prior": 14,
+      "assignments": 25,
+      "earlier": {
+        "contrary": 2,
+        "highest": {
+          "N": 6,
+          "P": 20
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 11,
+          "N": 3,
+          "P": 12
+        },
+        "chars": 459142,
+        "checkout": {
+          "D": 7,
+          "N": 2,
+          "P": 17
+        },
+        "contrary": 2,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 1,
+          "N": 14,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 4,
+          "checkout": 0,
+          "discussions": 1,
+          "messages": 0
+        },
+        "git": {
+          "D": 11,
+          "P": 15
+        },
+        "highest": {
+          "D": 12,
+          "P": 14
+        },
+        "messages": {
+          "D": 1,
+          "N": 3,
+          "P": 22
+        },
+        "thread_adds": 0,
+        "windows": 591
+      },
+      "informed": {
+        "additions": {
+          "D": 10,
+          "N": 3,
+          "P": 13
+        },
+        "chars": 212462,
+        "checkout": {
+          "D": 7,
+          "N": 2,
+          "P": 17
+        },
+        "contrary": 2,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 1,
+          "N": 14,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 3,
+          "checkout": 0,
+          "discussions": 1,
+          "messages": 0
+        },
+        "git": {
+          "D": 10,
+          "P": 16
+        },
+        "highest": {
+          "D": 11,
+          "P": 15
+        },
+        "messages": {
+          "D": 1,
+          "N": 3,
+          "P": 22
+        },
+        "thread_adds": 0,
+        "windows": 308
+      },
+      "pair": {
+        "D_D": 2,
+        "D_P": 1,
+        "N_D": 4,
+        "N_P": 6,
+        "P_D": 5,
+        "P_P": 8
+      },
+      "projects": 13,
+      "questions": 26,
+      "request": {
+        "additions": {
+          "D": 3,
+          "N": 16,
+          "P": 7
+        },
+        "chars": 264400,
+        "checkout": {
+          "D": 2,
+          "N": 16,
+          "P": 8
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 23,
+          "P": 3
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 3,
+          "N": 11,
+          "P": 12
+        },
+        "highest": {
+          "D": 3,
+          "N": 10,
+          "P": 13
+        },
+        "messages": {
+          "N": 18,
+          "P": 8
+        },
+        "thread_adds": 0,
+        "windows": 302
+      },
+      "with_earlier": {
+        "D_N": 2,
+        "D_P": 10,
+        "P_N": 4,
+        "P_P": 10
+      }
+    },
+    "reported_O": {
+      "all_no_prior": 17,
+      "assignments": 24,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "D": 1,
+          "N": 10,
+          "P": 13
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 4,
+          "N": 2,
+          "P": 18
+        },
+        "chars": 435810,
+        "checkout": {
+          "D": 5,
+          "N": 3,
+          "P": 16
+        },
+        "contrary": 2,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 10,
+          "P": 13
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 6,
+          "J": 1,
+          "N": 1,
+          "P": 16
+        },
+        "highest": {
+          "D": 6,
+          "J": 1,
+          "N": 1,
+          "P": 16
+        },
+        "messages": {
+          "D": 2,
+          "N": 9,
+          "P": 13
+        },
+        "thread_adds": 0,
+        "windows": 555
+      },
+      "informed": {
+        "additions": {
+          "D": 3,
+          "N": 3,
+          "P": 18
+        },
+        "chars": 198393,
+        "checkout": {
+          "D": 3,
+          "N": 3,
+          "P": 18
+        },
+        "contrary": 2,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 11,
+          "P": 12
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 5,
+          "J": 1,
+          "N": 1,
+          "P": 17
+        },
+        "highest": {
+          "D": 5,
+          "J": 1,
+          "N": 1,
+          "P": 17
+        },
+        "messages": {
+          "D": 1,
+          "N": 9,
+          "P": 14
+        },
+        "thread_adds": 0,
+        "windows": 285
+      },
+      "pair": {
+        "D_D": 2,
+        "D_P": 1,
+        "N_D": 1,
+        "N_J": 1,
+        "N_N": 1,
+        "N_P": 5,
+        "P_D": 2,
+        "P_P": 11
+      },
+      "projects": 13,
+      "questions": 24,
+      "request": {
+        "additions": {
+          "D": 2,
+          "N": 15,
+          "P": 7
+        },
+        "chars": 253047,
+        "checkout": {
+          "D": 3,
+          "N": 14,
+          "P": 7
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 16,
+          "P": 8
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 3,
+          "N": 11,
+          "P": 10
+        },
+        "highest": {
+          "D": 3,
+          "N": 8,
+          "P": 13
+        },
+        "messages": {
+          "D": 1,
+          "N": 19,
+          "P": 4
+        },
+        "thread_adds": 0,
+        "windows": 285
+      },
+      "with_earlier": {
+        "D_D": 1,
+        "D_N": 4,
+        "D_P": 1,
+        "J_P": 1,
+        "N_N": 1,
+        "P_N": 5,
+        "P_P": 11
+      }
+    },
+    "reported_P": {
+      "all_no_prior": 5,
+      "assignments": 8,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "D": 1,
+          "N": 3,
+          "P": 4
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 2,
+          "N": 1,
+          "P": 5
+        },
+        "chars": 148997,
+        "checkout": {
+          "D": 1,
+          "N": 1,
+          "P": 6
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 3,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "P": 6
+        },
+        "highest": {
+          "D": 2,
+          "P": 6
+        },
+        "messages": {
+          "N": 3,
+          "P": 5
+        },
+        "thread_adds": 1,
+        "windows": 186
+      },
+      "informed": {
+        "additions": {
+          "D": 2,
+          "N": 2,
+          "P": 4
+        },
+        "chars": 64845,
+        "checkout": {
+          "D": 1,
+          "N": 2,
+          "P": 5
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 4,
+          "P": 3
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "N": 1,
+          "P": 5
+        },
+        "highest": {
+          "D": 2,
+          "N": 1,
+          "P": 5
+        },
+        "messages": {
+          "N": 3,
+          "P": 5
+        },
+        "thread_adds": 1,
+        "windows": 94
+      },
+      "pair": {
+        "N_D": 1,
+        "N_P": 2,
+        "P_D": 1,
+        "P_N": 1,
+        "P_P": 3
+      },
+      "projects": 5,
+      "questions": 8,
+      "request": {
+        "additions": {
+          "N": 4,
+          "P": 4
+        },
+        "chars": 85352,
+        "checkout": {
+          "N": 5,
+          "P": 3
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 4,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 4,
+          "P": 4
+        },
+        "highest": {
+          "N": 3,
+          "P": 5
+        },
+        "messages": {
+          "N": 6,
+          "P": 2
+        },
+        "thread_adds": 1,
+        "windows": 93
+      },
+      "with_earlier": {
+        "D_N": 1,
+        "D_P": 1,
+        "P_D": 1,
+        "P_N": 2,
+        "P_P": 3
+      }
+    },
+    "reverse": {
+      "all_no_prior": 2,
+      "assignments": 2,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 2
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 2
+        },
+        "chars": 34496,
+        "checkout": {
+          "N": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 2
+        },
+        "highest": {
+          "P": 2
+        },
+        "messages": {
+          "N": 1,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 47
+      },
+      "informed": {
+        "additions": {
+          "P": 2
+        },
+        "chars": 16016,
+        "checkout": {
+          "N": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 2
+        },
+        "highest": {
+          "P": 2
+        },
+        "messages": {
+          "N": 1,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "pair": {
+        "N_P": 1,
+        "P_P": 1
+      },
+      "projects": 2,
+      "questions": 2,
+      "request": {
+        "additions": {
+          "N": 1,
+          "P": 1
+        },
+        "chars": 19023,
+        "checkout": {
+          "N": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1,
+          "P": 1
+        },
+        "highest": {
+          "N": 1,
+          "P": 1
+        },
+        "messages": {
+          "N": 2
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "with_earlier": {
+        "P_P": 2
+      }
+    },
+    "same_event": {
+      "all_no_prior": 2,
+      "assignments": 10,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "D": 2,
+          "J": 1,
+          "P": 7
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 5,
+          "P": 5
+        },
+        "chars": 187260,
+        "checkout": {
+          "D": 2,
+          "J": 2,
+          "P": 6
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 5,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 6,
+          "J": 1,
+          "P": 3
+        },
+        "highest": {
+          "D": 6,
+          "J": 1,
+          "P": 3
+        },
+        "messages": {
+          "D": 1,
+          "N": 1,
+          "P": 8
+        },
+        "thread_adds": 1,
+        "windows": 237
+      },
+      "informed": {
+        "additions": {
+          "D": 5,
+          "P": 5
+        },
+        "chars": 81965,
+        "checkout": {
+          "D": 2,
+          "J": 2,
+          "P": 6
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 6,
+          "P": 3
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 6,
+          "J": 1,
+          "P": 3
+        },
+        "highest": {
+          "D": 6,
+          "J": 1,
+          "P": 3
+        },
+        "messages": {
+          "D": 1,
+          "N": 1,
+          "P": 8
+        },
+        "thread_adds": 1,
+        "windows": 120
+      },
+      "pair": {
+        "D_D": 1,
+        "N_D": 2,
+        "N_J": 1,
+        "N_P": 1,
+        "P_D": 3,
+        "P_P": 2
+      },
+      "projects": 5,
+      "questions": 10,
+      "request": {
+        "additions": {
+          "D": 1,
+          "N": 6,
+          "P": 3
+        },
+        "chars": 107695,
+        "checkout": {
+          "D": 1,
+          "N": 5,
+          "P": 4
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 8,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "N": 5,
+          "P": 4
+        },
+        "highest": {
+          "D": 1,
+          "N": 4,
+          "P": 5
+        },
+        "messages": {
+          "N": 7,
+          "P": 3
+        },
+        "thread_adds": 3,
+        "windows": 119
+      },
+      "with_earlier": {
+        "D_D": 1,
+        "D_J": 1,
+        "D_P": 4,
+        "J_P": 1,
+        "P_D": 1,
+        "P_P": 2
+      }
+    },
+    "stable_dates_clear": {
+      "all_no_prior": 15,
+      "assignments": 22,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "N": 9,
+          "P": 13
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 7,
+          "N": 3,
+          "P": 12
+        },
+        "chars": 402023,
+        "checkout": {
+          "D": 6,
+          "N": 3,
+          "P": 13
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 10,
+          "P": 11
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 7,
+          "P": 15
+        },
+        "highest": {
+          "D": 7,
+          "P": 15
+        },
+        "messages": {
+          "N": 6,
+          "P": 16
+        },
+        "thread_adds": 0,
+        "windows": 505
+      },
+      "informed": {
+        "additions": {
+          "D": 5,
+          "N": 4,
+          "P": 13
+        },
+        "chars": 178237,
+        "checkout": {
+          "D": 5,
+          "N": 3,
+          "P": 14
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 11,
+          "P": 10
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 5,
+          "N": 1,
+          "P": 16
+        },
+        "highest": {
+          "D": 5,
+          "N": 1,
+          "P": 16
+        },
+        "messages": {
+          "N": 6,
+          "P": 16
+        },
+        "thread_adds": 0,
+        "windows": 256
+      },
+      "pair": {
+        "D_D": 2,
+        "D_P": 2,
+        "N_D": 3,
+        "N_P": 8,
+        "P_N": 1,
+        "P_P": 6
+      },
+      "projects": 12,
+      "questions": 22,
+      "request": {
+        "additions": {
+          "D": 2,
+          "N": 16,
+          "P": 4
+        },
+        "chars": 231708,
+        "checkout": {
+          "D": 3,
+          "N": 18,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 15,
+          "P": 7
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 4,
+          "N": 14,
+          "P": 4
+        },
+        "highest": {
+          "D": 4,
+          "N": 11,
+          "P": 7
+        },
+        "messages": {
+          "N": 21,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 257
+      },
+      "with_earlier": {
+        "D_N": 4,
+        "D_P": 3,
+        "P_N": 5,
+        "P_P": 10
+      }
+    },
+    "sympy_clear": {
+      "all_no_prior": 12,
+      "assignments": 18,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "D": 1,
+          "J": 1,
+          "N": 4,
+          "P": 12
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 5,
+          "P": 13
+        },
+        "chars": 341652,
+        "checkout": {
+          "D": 2,
+          "P": 16
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 5,
+          "P": 13
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 5,
+          "P": 13
+        },
+        "highest": {
+          "D": 5,
+          "P": 13
+        },
+        "messages": {
+          "D": 1,
+          "N": 1,
+          "P": 16
+        },
+        "thread_adds": 1,
+        "windows": 418
+      },
+      "informed": {
+        "additions": {
+          "D": 5,
+          "P": 13
+        },
+        "chars": 154636,
+        "checkout": {
+          "D": 2,
+          "P": 16
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 5,
+          "P": 13
+        },
+        "exclusive": {
+          "additions": 2,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 5,
+          "P": 13
+        },
+        "highest": {
+          "D": 5,
+          "P": 13
+        },
+        "messages": {
+          "D": 1,
+          "N": 2,
+          "P": 15
+        },
+        "thread_adds": 1,
+        "windows": 214
+      },
+      "pair": {
+        "N_D": 3,
+        "N_P": 2,
+        "P_D": 2,
+        "P_P": 11
+      },
+      "projects": 1,
+      "questions": 18,
+      "request": {
+        "additions": {
+          "N": 8,
+          "P": 10
+        },
+        "chars": 197870,
+        "checkout": {
+          "N": 8,
+          "P": 10
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 14,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 6,
+          "P": 12
+        },
+        "highest": {
+          "N": 5,
+          "P": 13
+        },
+        "messages": {
+          "N": 12,
+          "P": 6
+        },
+        "thread_adds": 2,
+        "windows": 214
+      },
+      "with_earlier": {
+        "D_D": 1,
+        "D_N": 1,
+        "D_P": 3,
+        "P_J": 1,
+        "P_N": 3,
+        "P_P": 9
+      }
+    }
+  },
+  "projects": {
+    "aio-libs/aiohttp": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 20725,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 23
+      },
+      "informed": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 9744,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1
+        },
+        "highest": {
+          "N": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "P_N": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 12181,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "P_P": 1
+      }
+    },
+    "apiflask/apiflask": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 15174,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 22
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 7403,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "N_P": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 9511,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1
+        },
+        "highest": {
+          "N": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "P_P": 1
+      }
+    },
+    "elastic/curator": {
+      "all_no_prior": 0,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 1
+        },
+        "chars": 19075,
+        "checkout": {
+          "D": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1
+        },
+        "highest": {
+          "D": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "informed": {
+        "additions": {
+          "D": 1
+        },
+        "chars": 7943,
+        "checkout": {
+          "D": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1
+        },
+        "highest": {
+          "D": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "N_D": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 11132,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1
+        },
+        "highest": {
+          "N": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "D_N": 1
+      }
+    },
+    "eslint/eslint": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 16573,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 21
+      },
+      "informed": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 8037,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 10160,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 11
+      },
+      "with_earlier": {
+        "P_P": 1
+      }
+    },
+    "fhir/sushi": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 19635,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 23
+      },
+      "informed": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 8067,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1
+        },
+        "highest": {
+          "N": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "P_N": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 11568,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 11
+      },
+      "with_earlier": {
+        "P_N": 1
+      }
+    },
+    "getmoto/moto": {
+      "all_no_prior": 3,
+      "assignments": 3,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1,
+          "P": 2
+        }
+      },
+      "either": {
+        "additions": {
+          "N": 2,
+          "P": 1
+        },
+        "chars": 58475,
+        "checkout": {
+          "N": 1,
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 3
+        },
+        "highest": {
+          "P": 3
+        },
+        "messages": {
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 68
+      },
+      "informed": {
+        "additions": {
+          "N": 2,
+          "P": 1
+        },
+        "chars": 26785,
+        "checkout": {
+          "N": 1,
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 3
+        },
+        "highest": {
+          "P": 3
+        },
+        "messages": {
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 35
+      },
+      "pair": {
+        "N_P": 2,
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 3,
+      "request": {
+        "additions": {
+          "N": 3
+        },
+        "chars": 32862,
+        "checkout": {
+          "N": 3
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2,
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 3
+        },
+        "highest": {
+          "N": 2,
+          "P": 1
+        },
+        "messages": {
+          "N": 3
+        },
+        "thread_adds": 0,
+        "windows": 34
+      },
+      "with_earlier": {
+        "P_N": 1,
+        "P_P": 2
+      }
+    },
+    "gradleup/shadow": {
+      "all_no_prior": 0,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 19246,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 1
+        },
+        "highest": {
+          "D": 1
+        },
+        "messages": {
+          "D": 1
+        },
+        "thread_adds": 0,
+        "windows": 23
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 9819,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 1
+        },
+        "git": {
+          "D": 1
+        },
+        "highest": {
+          "D": 1
+        },
+        "messages": {
+          "D": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "P_D": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 10614,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "D_N": 1
+      }
+    },
+    "hypothesisworks/hypothesis": {
+      "all_no_prior": 1,
+      "assignments": 3,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 3
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 2,
+          "N": 1
+        },
+        "chars": 51944,
+        "checkout": {
+          "D": 2,
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "N": 1
+        },
+        "highest": {
+          "D": 2,
+          "N": 1
+        },
+        "messages": {
+          "N": 3
+        },
+        "thread_adds": 0,
+        "windows": 69
+      },
+      "informed": {
+        "additions": {
+          "D": 2,
+          "N": 1
+        },
+        "chars": 24430,
+        "checkout": {
+          "D": 2,
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "D": 1,
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "N": 1
+        },
+        "highest": {
+          "D": 2,
+          "N": 1
+        },
+        "messages": {
+          "N": 3
+        },
+        "thread_adds": 0,
+        "windows": 36
+      },
+      "pair": {
+        "D_D": 1,
+        "N_D": 1,
+        "N_N": 1
+      },
+      "projects": 1,
+      "questions": 3,
+      "request": {
+        "additions": {
+          "N": 2,
+          "P": 1
+        },
+        "chars": 29704,
+        "checkout": {
+          "D": 1,
+          "N": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2,
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "N": 2
+        },
+        "highest": {
+          "D": 1,
+          "N": 2
+        },
+        "messages": {
+          "N": 3
+        },
+        "thread_adds": 0,
+        "windows": 35
+      },
+      "with_earlier": {
+        "D_N": 2,
+        "N_N": 1
+      }
+    },
+    "ipython/traitlets": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 16257,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 22
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 7772,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 11
+      },
+      "pair": {
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 9356,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "P_N": 1
+      }
+    },
+    "microsoft/kiota": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 19729,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 8223,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "N_P": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 11506,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1
+        },
+        "highest": {
+          "N": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "P_N": 1
+      }
+    },
+    "mozilla/nunjucks": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 13327,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 20
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 5382,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 10
+      },
+      "pair": {
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 8474,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 11
+      },
+      "with_earlier": {
+        "P_P": 1
+      }
+    },
+    "neurodatawithoutborders/pynwb": {
+      "all_no_prior": 0,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 18498,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "J": 1
+        },
+        "highest": {
+          "J": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 23
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 8245,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "J": 1
+        },
+        "highest": {
+          "J": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "N_J": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 10253,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1
+        },
+        "highest": {
+          "N": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 11
+      },
+      "with_earlier": {
+        "J_P": 1
+      }
+    },
+    "pallets/click": {
+      "all_no_prior": 1,
+      "assignments": 3,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 3
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 2,
+          "P": 1
+        },
+        "chars": 52479,
+        "checkout": {
+          "D": 1,
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "P": 1
+        },
+        "highest": {
+          "D": 2,
+          "P": 1
+        },
+        "messages": {
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 69
+      },
+      "informed": {
+        "additions": {
+          "D": 1,
+          "P": 2
+        },
+        "chars": 23213,
+        "checkout": {
+          "D": 1,
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 2
+        },
+        "highest": {
+          "D": 1,
+          "P": 2
+        },
+        "messages": {
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 36
+      },
+      "pair": {
+        "D_D": 1,
+        "D_P": 1,
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 3,
+      "request": {
+        "additions": {
+          "D": 2,
+          "N": 1
+        },
+        "chars": 31666,
+        "checkout": {
+          "D": 1,
+          "N": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 3
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "P": 1
+        },
+        "highest": {
+          "D": 2,
+          "P": 1
+        },
+        "messages": {
+          "N": 2,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 35
+      },
+      "with_earlier": {
+        "D_P": 2,
+        "P_P": 1
+      }
+    },
+    "platers/obsidian-linter": {
+      "all_no_prior": 0,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 16816,
+        "checkout": {
+          "D": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1
+        },
+        "highest": {
+          "D": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 22
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 9054,
+        "checkout": {
+          "D": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1
+        },
+        "highest": {
+          "D": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "N_D": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 7762,
+        "checkout": {
+          "N": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1
+        },
+        "highest": {
+          "N": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 10
+      },
+      "with_earlier": {
+        "D_N": 1
+      }
+    },
+    "pydata/xarray": {
+      "all_no_prior": 6,
+      "assignments": 9,
+      "earlier": {
+        "contrary": 1,
+        "highest": {
+          "N": 2,
+          "P": 7
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 1,
+          "P": 8
+        },
+        "chars": 183288,
+        "checkout": {
+          "D": 2,
+          "J": 1,
+          "P": 6
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 4,
+          "P": 5
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "J": 1,
+          "P": 6
+        },
+        "highest": {
+          "D": 2,
+          "J": 1,
+          "P": 6
+        },
+        "messages": {
+          "D": 1,
+          "N": 2,
+          "P": 6
+        },
+        "thread_adds": 0,
+        "windows": 214
+      },
+      "informed": {
+        "additions": {
+          "D": 1,
+          "P": 8
+        },
+        "chars": 83876,
+        "checkout": {
+          "D": 2,
+          "J": 1,
+          "P": 6
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 5,
+          "P": 4
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 2,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "J": 1,
+          "P": 6
+        },
+        "highest": {
+          "D": 2,
+          "J": 1,
+          "P": 6
+        },
+        "messages": {
+          "D": 1,
+          "N": 2,
+          "P": 6
+        },
+        "thread_adds": 0,
+        "windows": 108
+      },
+      "pair": {
+        "N_D": 1,
+        "N_J": 1,
+        "N_P": 4,
+        "P_D": 1,
+        "P_P": 2
+      },
+      "projects": 1,
+      "questions": 9,
+      "request": {
+        "additions": {
+          "N": 8,
+          "P": 1
+        },
+        "chars": 100612,
+        "checkout": {
+          "N": 8,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 6,
+          "P": 3
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 8,
+          "P": 1
+        },
+        "highest": {
+          "N": 6,
+          "P": 3
+        },
+        "messages": {
+          "N": 9
+        },
+        "thread_adds": 0,
+        "windows": 107
+      },
+      "with_earlier": {
+        "D_N": 1,
+        "D_P": 1,
+        "J_P": 1,
+        "P_N": 1,
+        "P_P": 5
+      }
+    },
+    "pypa/setuptools": {
+      "all_no_prior": 1,
+      "assignments": 2,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 2
+        }
+      },
+      "either": {
+        "additions": {
+          "N": 1,
+          "P": 1
+        },
+        "chars": 34054,
+        "checkout": {
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "J": 1,
+          "P": 1
+        },
+        "highest": {
+          "J": 1,
+          "P": 1
+        },
+        "messages": {
+          "P": 2
+        },
+        "thread_adds": 0,
+        "windows": 41
+      },
+      "informed": {
+        "additions": {
+          "N": 1,
+          "P": 1
+        },
+        "chars": 15230,
+        "checkout": {
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 2
+        },
+        "highest": {
+          "P": 2
+        },
+        "messages": {
+          "N": 1,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 21
+      },
+      "pair": {
+        "J_P": 1,
+        "N_P": 1
+      },
+      "projects": 1,
+      "questions": 2,
+      "request": {
+        "additions": {
+          "N": 1,
+          "P": 1
+        },
+        "chars": 18824,
+        "checkout": {
+          "N": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "J": 1,
+          "N": 1
+        },
+        "highest": {
+          "J": 1,
+          "N": 1
+        },
+        "messages": {
+          "N": 1,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 20
+      },
+      "with_earlier": {
+        "J_P": 1,
+        "P_P": 1
+      }
+    },
+    "pytest-dev/pytest": {
+      "all_no_prior": 1,
+      "assignments": 2,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1,
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 1,
+          "P": 1
+        },
+        "chars": 34240,
+        "checkout": {
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 1
+        },
+        "highest": {
+          "D": 1,
+          "P": 1
+        },
+        "messages": {
+          "P": 2
+        },
+        "thread_adds": 0,
+        "windows": 45
+      },
+      "informed": {
+        "additions": {
+          "D": 1,
+          "P": 1
+        },
+        "chars": 15070,
+        "checkout": {
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 1,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 1
+        },
+        "highest": {
+          "D": 1,
+          "P": 1
+        },
+        "messages": {
+          "P": 2
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "pair": {
+        "P_D": 1,
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 2,
+      "request": {
+        "additions": {
+          "N": 1,
+          "P": 1
+        },
+        "chars": 21339,
+        "checkout": {
+          "P": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 2
+        },
+        "highest": {
+          "P": 2
+        },
+        "messages": {
+          "N": 2
+        },
+        "thread_adds": 0,
+        "windows": 23
+      },
+      "with_earlier": {
+        "D_P": 1,
+        "P_N": 1
+      }
+    },
+    "python-attrs/attrs": {
+      "all_no_prior": 1,
+      "assignments": 2,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 2
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 1,
+          "N": 1
+        },
+        "chars": 32237,
+        "checkout": {
+          "D": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 1
+        },
+        "highest": {
+          "D": 1,
+          "P": 1
+        },
+        "messages": {
+          "P": 2
+        },
+        "thread_adds": 0,
+        "windows": 45
+      },
+      "informed": {
+        "additions": {
+          "D": 1,
+          "N": 1
+        },
+        "chars": 12893,
+        "checkout": {
+          "D": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 1
+        },
+        "highest": {
+          "D": 1,
+          "P": 1
+        },
+        "messages": {
+          "P": 2
+        },
+        "thread_adds": 0,
+        "windows": 23
+      },
+      "pair": {
+        "N_D": 1,
+        "N_P": 1
+      },
+      "projects": 1,
+      "questions": 2,
+      "request": {
+        "additions": {
+          "N": 2
+        },
+        "chars": 19344,
+        "checkout": {
+          "N": 2
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 2
+        },
+        "highest": {
+          "N": 2
+        },
+        "messages": {
+          "N": 2
+        },
+        "thread_adds": 0,
+        "windows": 22
+      },
+      "with_earlier": {
+        "D_N": 1,
+        "P_N": 1
+      }
+    },
+    "sanctuary-js/sanctuary": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 18071,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 23
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 8822,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 9792,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "P_P": 1
+      }
+    },
+    "serverless/serverless": {
+      "all_no_prior": 5,
+      "assignments": 6,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 3,
+          "P": 3
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 1,
+          "P": 5
+        },
+        "chars": 102746,
+        "checkout": {
+          "D": 1,
+          "N": 1,
+          "P": 4
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 5
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 5
+        },
+        "highest": {
+          "D": 1,
+          "P": 5
+        },
+        "messages": {
+          "N": 3,
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 142
+      },
+      "informed": {
+        "additions": {
+          "D": 1,
+          "N": 1,
+          "P": 4
+        },
+        "chars": 48776,
+        "checkout": {
+          "D": 1,
+          "N": 1,
+          "P": 4
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 5
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 5
+        },
+        "highest": {
+          "D": 1,
+          "P": 5
+        },
+        "messages": {
+          "N": 3,
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 71
+      },
+      "pair": {
+        "N_D": 1,
+        "N_P": 3,
+        "P_P": 2
+      },
+      "projects": 1,
+      "questions": 6,
+      "request": {
+        "additions": {
+          "N": 5,
+          "P": 1
+        },
+        "chars": 55170,
+        "checkout": {
+          "N": 5,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 5,
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 4,
+          "P": 2
+        },
+        "highest": {
+          "N": 4,
+          "P": 2
+        },
+        "messages": {
+          "N": 6
+        },
+        "thread_adds": 0,
+        "windows": 72
+      },
+      "with_earlier": {
+        "D_P": 1,
+        "P_N": 3,
+        "P_P": 2
+      }
+    },
+    "sphinx-doc/sphinx": {
+      "all_no_prior": 1,
+      "assignments": 2,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 2
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 1,
+          "P": 1
+        },
+        "chars": 37323,
+        "checkout": {
+          "D": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 1
+        },
+        "highest": {
+          "D": 1,
+          "P": 1
+        },
+        "messages": {
+          "N": 2
+        },
+        "thread_adds": 0,
+        "windows": 48
+      },
+      "informed": {
+        "additions": {
+          "D": 1,
+          "P": 1
+        },
+        "chars": 15326,
+        "checkout": {
+          "D": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "P": 1
+        },
+        "highest": {
+          "D": 1,
+          "P": 1
+        },
+        "messages": {
+          "N": 2
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "pair": {
+        "N_P": 1,
+        "P_D": 1
+      },
+      "projects": 1,
+      "questions": 2,
+      "request": {
+        "additions": {
+          "N": 1,
+          "P": 1
+        },
+        "chars": 21997,
+        "checkout": {
+          "N": 1,
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "N": 1,
+          "P": 1
+        },
+        "highest": {
+          "N": 1,
+          "P": 1
+        },
+        "messages": {
+          "N": 2
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "with_earlier": {
+        "D_P": 1,
+        "P_P": 1
+      }
+    },
+    "stac-utils/pystac": {
+      "all_no_prior": 0,
+      "assignments": 3,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "N": 1,
+          "P": 2
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 3
+        },
+        "chars": 49314,
+        "checkout": {
+          "D": 3
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 3
+        },
+        "highest": {
+          "D": 3
+        },
+        "messages": {
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 62
+      },
+      "informed": {
+        "additions": {
+          "D": 2,
+          "P": 1
+        },
+        "chars": 22649,
+        "checkout": {
+          "D": 2,
+          "P": 1
+        },
+        "contrary": 1,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 2,
+          "P": 1
+        },
+        "highest": {
+          "D": 2,
+          "P": 1
+        },
+        "messages": {
+          "P": 3
+        },
+        "thread_adds": 0,
+        "windows": 33
+      },
+      "pair": {
+        "D_D": 2,
+        "D_P": 1
+      },
+      "projects": 1,
+      "questions": 3,
+      "request": {
+        "additions": {
+          "D": 2,
+          "P": 1
+        },
+        "chars": 33652,
+        "checkout": {
+          "D": 3
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 1,
+          "P": 2
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 1,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 3
+        },
+        "highest": {
+          "D": 3
+        },
+        "messages": {
+          "N": 2,
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 36
+      },
+      "with_earlier": {
+        "D_N": 1,
+        "D_P": 2
+      }
+    },
+    "sympy/sympy": {
+      "all_no_prior": 15,
+      "assignments": 25,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "D": 4,
+          "J": 2,
+          "N": 5,
+          "P": 17
+        }
+      },
+      "either": {
+        "additions": {
+          "D": 9,
+          "P": 19
+        },
+        "chars": 526467,
+        "checkout": {
+          "D": 3,
+          "J": 1,
+          "P": 24
+        },
+        "contrary": 1,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 2,
+          "N": 9,
+          "P": 17
+        },
+        "exclusive": {
+          "additions": 3,
+          "checkout": 0,
+          "discussions": 1,
+          "messages": 1
+        },
+        "git": {
+          "D": 10,
+          "P": 18
+        },
+        "highest": {
+          "D": 11,
+          "P": 17
+        },
+        "messages": {
+          "D": 3,
+          "N": 1,
+          "P": 24
+        },
+        "thread_adds": 2,
+        "windows": 647
+      },
+      "informed": {
+        "additions": {
+          "D": 9,
+          "P": 19
+        },
+        "chars": 237970,
+        "checkout": {
+          "D": 2,
+          "J": 1,
+          "P": 25
+        },
+        "contrary": 1,
+        "discussion_adds": 1,
+        "discussions": {
+          "D": 2,
+          "N": 10,
+          "P": 16
+        },
+        "exclusive": {
+          "additions": 4,
+          "checkout": 0,
+          "discussions": 1,
+          "messages": 1
+        },
+        "git": {
+          "D": 10,
+          "P": 18
+        },
+        "highest": {
+          "D": 11,
+          "P": 17
+        },
+        "messages": {
+          "D": 2,
+          "N": 2,
+          "P": 24
+        },
+        "thread_adds": 2,
+        "windows": 334
+      },
+      "pair": {
+        "D_D": 1,
+        "N_D": 4,
+        "N_P": 2,
+        "P_D": 6,
+        "P_P": 15
+      },
+      "projects": 1,
+      "questions": 28,
+      "request": {
+        "additions": {
+          "D": 1,
+          "N": 12,
+          "P": 15
+        },
+        "chars": 305679,
+        "checkout": {
+          "D": 1,
+          "N": 12,
+          "P": 15
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "N": 21,
+          "P": 7
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "D": 1,
+          "N": 8,
+          "P": 19
+        },
+        "highest": {
+          "D": 1,
+          "N": 6,
+          "P": 21
+        },
+        "messages": {
+          "D": 1,
+          "N": 16,
+          "P": 11
+        },
+        "thread_adds": 5,
+        "windows": 330
+      },
+      "with_earlier": {
+        "D_D": 3,
+        "D_J": 1,
+        "D_N": 1,
+        "D_P": 6,
+        "P_D": 1,
+        "P_J": 1,
+        "P_N": 4,
+        "P_P": 11
+      }
+    },
+    "vyperlang/vyper": {
+      "all_no_prior": 1,
+      "assignments": 1,
+      "earlier": {
+        "contrary": 0,
+        "highest": {
+          "P": 1
+        }
+      },
+      "either": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 14269,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 24
+      },
+      "informed": {
+        "additions": {
+          "P": 1
+        },
+        "chars": 6375,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "P": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "pair": {
+        "P_P": 1
+      },
+      "projects": 1,
+      "questions": 1,
+      "request": {
+        "additions": {
+          "N": 1
+        },
+        "chars": 7894,
+        "checkout": {
+          "P": 1
+        },
+        "contrary": 0,
+        "discussion_adds": 0,
+        "discussions": {
+          "P": 1
+        },
+        "exclusive": {
+          "additions": 0,
+          "checkout": 0,
+          "discussions": 0,
+          "messages": 0
+        },
+        "git": {
+          "P": 1
+        },
+        "highest": {
+          "P": 1
+        },
+        "messages": {
+          "N": 1
+        },
+        "thread_adds": 0,
+        "windows": 12
+      },
+      "with_earlier": {
+        "P_P": 1
+      }
+    }
+  }
+}

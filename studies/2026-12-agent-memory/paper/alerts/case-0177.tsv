@@ -1,0 +1,12 @@
+177	preserve	code	G44 R1 B7037 L261 L297	The token remapping tests need the opt-in parenthesis tree. Dropping the wrapper in that mode would change the expected tree for a prefixed expression.
+178	revise	request	G69 G70 R8 R11 L20 L45	A list of positional schemas fails OpenAPI for equal element types. Emit one schema and keep the length limits.
+179	unrelated	-	G134 R1 L199	A formatter difference count gives no rule for handling absolute exclusion patterns.
+180	revise	request	G31 G37 R6 L8 L9	The old snapshot mixes singular and plural descriptions of the help argument. Keeping the singular argument line would retain that inconsistency.
+181	pointer	-	G45 G53 R1 L9 L19	Both validate proxy integrations. Removing a request mapping does not determine which Cognito claim lists count as filters.
+182	pointer	-	G73 R1 L6 L145	Integration request validation and authorizer identity sources share a method configuration. One does not determine the other.
+183	unrelated	-	G10 R1 L161	Ignoring grouping marks in a binary input does not define a zero-width value.
+184	preserve	code	G11 G75 R1 B7767 L10 L23	Preserve malformed character nodes and their errors in expression conversion. Treating every character as a valid scalar would lose the diagnostic.
+185	unrelated	-	G37 R1 L675	Restrictions on the number of hosts do not set date interval validation rules.
+186	preserve	code	G38 G86 R1 B1221 L102	Keep registering the preflight method when adding cache headers. Skipping the ID could leave deployment independent of OPTIONS creation.
+187	revise	request	G32 G37 R1 R4 L49 L51	Restrict comparison using table keys to the proper scope. For an index query, treating table order as decisive can put the page boundary on the wrong side of an item.
+188	pointer	-	G10 R1 L9	Both print Scala syntax. Classifying a literal as a type does not decide whether block arguments need parentheses.

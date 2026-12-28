@@ -1,0 +1,12 @@
+110	691	R	Splitting numerator and denominator on exp of a negated noncommutative symbol must leave the whole expression in the numerator.
+111	495	R	Reducing the inequality absolute x greater than pi and substituting three for pi must give the same result as reducing with three directly.
+112	101	R	The builds strategy must infer an example for an attrs field _x when passed x with an ellipsis.
+113	243	R	Dataset groupby quantile at one half must give the median for each x group with a scalar quantile coordinate.
+114	184	R	Vector xreplace must replace x by cos of x throughout all three component coefficients.
+115	891	R	Float constructed from positive NumPy float32 infinity must equal SymPy positive infinity.
+116	244	R	Positive infinity must compare almost equal to itself.
+117	432	R	Collapsing the inverse of the block identity with one extra identity at bottom left must give a block matrix with that extra identity negated.
+118	581	R	For the generated general g and G specifications, formatting an mpf made from a float must match formatting that float subject to the stated exclusions.
+119	234	R	The fields list must retain x when the field transformer yields its input attributes as a generator.
+120	1016	R	The limit at positive infinity of negative one to x times two to negative x must evaluate to zero.
+121	175	R	Conversion to a JSON compatible value must honor the dataclass instance's custom to_json result.

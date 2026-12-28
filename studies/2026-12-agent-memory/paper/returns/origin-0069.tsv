@@ -1,0 +1,23 @@
+69	E	1	The change cleans up temporary files.
+70	E	1	A library version is updated.
+71	G	3	The help text should identify unregistered markers as the scope of strict mode.
+72	G	7	Coverage must be preserved for pandas versions before three.
+73	R	1	Removing the cache backend follows the announced deprecation schedule.
+74	E	1	The database changes its mechanism for generated identifiers.
+75	E	1	Conditional expression wrapping moves to a lookup.
+76	E	1	Database shell invocation is unified.
+77	E	1	The patch adds documentation for a key transform.
+78	E	1	The change fixes an aggregate filter regression involving an outer reference.
+79	G	9	Explicit annotations must not take precedence over converters.
+80	R	3	The validation import has measurable cost and appears unused after a prior merge.
+81	R	1	The old field has served no purpose since a previous forms implementation.
+82	R	3	Only Oracle equates nulls with empty strings among the built-in backends.
+83	E	1	The edit changes hexadecimal letter case.
+84	E	1	File saving had a race condition.
+85	E	1	The change adds support for PostgreSQL connection pools.
+86	G	3	New applications should default to a larger auto-generated primary key type.
+87	R	3	Explicit aliases allow grouping by selected names when values precede an aggregate.
+88	E	1	The change addresses a Windows URL validation concern.
+89	E	1	Two request helpers get a headers parameter.
+90	G	1	Aggregation should accept more than one argument.
+91	E	1	Authentication backends and utilities gain asynchronous versions.

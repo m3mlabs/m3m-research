@@ -1,0 +1,6 @@
+234	wrong	direct	-	S1.7 S1.9 D15 T21	The exception is a workaround but the test matches only the import suggestion within the longer message, leaving the remaining text free.
+235	supported	direct	-	S1.4 S1.10 D12 T9 T14 T18	The alignment exception preserves replacement and the suggested relocation and all three regression paths are visible.
+236	exceeds	direct	-	S3.4 I5 D16 D17 T30	The combined preconditions and compatibility rationale are supported but an intended release classification does not establish what shipped.
+237	supported	direct	-	S4.4 S5.4 S7.4 D34 T31 T38	Both IAM paths use context-bound translation and the tests expect expanded logical names for both forms.
+238	supported	direct	-	S1.4 S1.5 I6 I21 D12 D17 T7	The shared escape handling reports the agreed message and the tests distinguish errors from an exception during tokenization.
+239	exceeds	direct	-	S1.4 S1.5 D3 D13 T27	The input workaround is visible but the reporter is unsure of responsibility and the TODO target is hidden.

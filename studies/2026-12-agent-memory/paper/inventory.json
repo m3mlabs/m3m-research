@@ -1,0 +1,351 @@
+{
+  "alerts_again": {
+    "action": {
+      "match": 63,
+      "n": 70,
+      "table": {
+        "no": {
+          "no": 54,
+          "yes": 3
+        },
+        "yes": {
+          "no": 4,
+          "yes": 9
+        }
+      }
+    },
+    "all": {
+      "match": 53,
+      "n": 70,
+      "table": {
+        "pointer": {
+          "pointer": 15,
+          "preserve": 2,
+          "unrelated": 4
+        },
+        "preserve": {
+          "pointer": 3,
+          "preserve": 8,
+          "unrelated": 1
+        },
+        "revise": {
+          "revise": 1
+        },
+        "unrelated": {
+          "pointer": 6,
+          "preserve": 1,
+          "unrelated": 29
+        }
+      }
+    },
+    "revision": {
+      "match": 70,
+      "n": 70,
+      "table": {
+        "no": {
+          "no": 69
+        },
+        "yes": {
+          "yes": 1
+        }
+      }
+    }
+  },
+  "binary_stable": {
+    "days": 177.9550462962963,
+    "decisions": 492,
+    "frequency": {
+      "1": 183,
+      "2": 56,
+      "3": 23,
+      "4": 9,
+      "5": 5,
+      "6": 2,
+      "7": 4,
+      "9": 3
+    },
+    "jobs": 707,
+    "labels": {
+      "pointer": 1018,
+      "preserve": 421,
+      "revise": 71,
+      "uncertain": 2,
+      "unrelated": 2382
+    },
+    "n": 3894,
+    "projects": 39,
+    "releases": 285,
+    "repeated": 102,
+    "support": {
+      "code": 379,
+      "discussion": 19,
+      "request": 94
+    },
+    "with_any": 285,
+    "year": 147
+  },
+  "calendar": {
+    "days": 188.51792824074073,
+    "decisions": 520,
+    "frequency": {
+      "1": 175,
+      "11": 1,
+      "2": 61,
+      "3": 25,
+      "4": 10,
+      "5": 7,
+      "6": 1,
+      "7": 2,
+      "8": 3,
+      "9": 2
+    },
+    "jobs": 703,
+    "labels": {
+      "pointer": 1041,
+      "preserve": 447,
+      "revise": 73,
+      "uncertain": 2,
+      "unrelated": 2369
+    },
+    "n": 3932,
+    "projects": 39,
+    "releases": 287,
+    "repeated": 112,
+    "support": {
+      "code": 409,
+      "discussion": 18,
+      "request": 93
+    },
+    "with_any": 295,
+    "year": 163
+  },
+  "comparisons": {
+    "action": {
+      "match": 504,
+      "n": 578,
+      "table": {
+        "no": {
+          "no": 275,
+          "yes": 34
+        },
+        "yes": {
+          "no": 40,
+          "yes": 229
+        }
+      }
+    },
+    "all": {
+      "match": 442,
+      "n": 578,
+      "table": {
+        "pointer": {
+          "pointer": 94,
+          "preserve": 30,
+          "revise": 1,
+          "unrelated": 26
+        },
+        "preserve": {
+          "pointer": 32,
+          "preserve": 145,
+          "revise": 3,
+          "unrelated": 2
+        },
+        "revise": {
+          "pointer": 4,
+          "preserve": 7,
+          "revise": 74,
+          "unrelated": 2
+        },
+        "unrelated": {
+          "pointer": 26,
+          "preserve": 3,
+          "unrelated": 129
+        }
+      }
+    },
+    "revision": {
+      "match": 561,
+      "n": 578,
+      "table": {
+        "no": {
+          "no": 487,
+          "yes": 4
+        },
+        "yes": {
+          "no": 13,
+          "yes": 74
+        }
+      }
+    }
+  },
+  "cross_file": {
+    "days": 587.5850462962962,
+    "decisions": 36,
+    "frequency": {
+      "1": 28,
+      "2": 4
+    },
+    "jobs": 27,
+    "labels": {
+      "pointer": 63,
+      "preserve": 31,
+      "revise": 5,
+      "unrelated": 89
+    },
+    "n": 188,
+    "projects": 8,
+    "releases": 32,
+    "repeated": 4,
+    "support": {
+      "code": 27,
+      "discussion": 3,
+      "request": 6
+    },
+    "with_any": 16,
+    "year": 24
+  },
+  "first": {
+    "days": 186.20178819444445,
+    "decisions": 532,
+    "frequency": {
+      "1": 186,
+      "11": 1,
+      "2": 61,
+      "3": 25,
+      "4": 9,
+      "5": 8,
+      "6": 1,
+      "7": 2,
+      "8": 3,
+      "9": 2
+    },
+    "jobs": 712,
+    "labels": {
+      "pointer": 1047,
+      "preserve": 455,
+      "revise": 77,
+      "uncertain": 2,
+      "unrelated": 2385
+    },
+    "n": 3966,
+    "projects": 39,
+    "releases": 298,
+    "repeated": 112,
+    "support": {
+      "code": 414,
+      "discussion": 19,
+      "request": 99
+    },
+    "with_any": 302,
+    "year": 166
+  },
+  "last": {
+    "days": 181.4219212962963,
+    "decisions": 527,
+    "frequency": {
+      "1": 189,
+      "10": 1,
+      "2": 59,
+      "3": 25,
+      "4": 10,
+      "5": 5,
+      "6": 1,
+      "7": 2,
+      "8": 4,
+      "9": 2
+    },
+    "jobs": 712,
+    "labels": {
+      "pointer": 1053,
+      "preserve": 456,
+      "revise": 71,
+      "uncertain": 2,
+      "unrelated": 2384
+    },
+    "n": 3966,
+    "projects": 39,
+    "releases": 298,
+    "repeated": 109,
+    "support": {
+      "code": 395,
+      "discussion": 17,
+      "request": 115
+    },
+    "with_any": 297,
+    "year": 162
+  },
+  "names": {
+    "argoproj/argo": "argoproj/argo-workflows",
+    "horike37/serverless-step-functions": "serverless-operations/serverless-step-functions",
+    "jimhester/lintr": "r-lib/lintr",
+    "joshuakgoldberg/template-typescript-node-package": "joshuakgoldberg/create-typescript-app",
+    "paustint/soql-parser-js": "jetstreamapp/soql-parser-js",
+    "raphlinus/pulldown-cmark": "pulldown-cmark/pulldown-cmark",
+    "theacodes/nox": "wntrblm/nox"
+  },
+  "readings": 4544,
+  "reread": {
+    "days": 158.78759837962963,
+    "decisions": 218,
+    "frequency": {
+      "1": 109,
+      "2": 29,
+      "3": 7,
+      "4": 3,
+      "5": 1,
+      "6": 1,
+      "7": 1
+    },
+    "jobs": 271,
+    "labels": {
+      "pointer": 143,
+      "preserve": 152,
+      "revise": 66,
+      "unrelated": 152
+    },
+    "n": 513,
+    "projects": 31,
+    "releases": 151,
+    "repeated": 42,
+    "support": {
+      "code": 158,
+      "discussion": 9,
+      "request": 51
+    },
+    "with_any": 153,
+    "year": 65
+  },
+  "stable": {
+    "days": 177.9550462962963,
+    "decisions": 484,
+    "frequency": {
+      "1": 178,
+      "2": 59,
+      "3": 20,
+      "4": 9,
+      "5": 5,
+      "6": 2,
+      "7": 4,
+      "9": 3
+    },
+    "jobs": 705,
+    "labels": {
+      "pointer": 994,
+      "preserve": 419,
+      "revise": 65,
+      "uncertain": 2,
+      "unrelated": 2356
+    },
+    "n": 3836,
+    "projects": 39,
+    "releases": 280,
+    "repeated": 102,
+    "support": {
+      "code": 375,
+      "discussion": 19,
+      "request": 90
+    },
+    "with_any": 281,
+    "year": 145
+  }
+}

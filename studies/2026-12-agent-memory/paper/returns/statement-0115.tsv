@@ -1,0 +1,22 @@
+115	R	3	The Cancun specification motivates use of mcopy for memory copies.
+116	R	5	Supporting enums brings logging into line with other managers that already accept them.
+117	R	50	Passing times through Timestamp aims to detect overflow.
+118	R	4	Copying the certificate permits userspace verification without secure boot.
+119	E	3	Legacy import comments are removed.
+120	G	1	Other setuptools plugins should remain unaffected.
+121	E	1	The documentation header changes.
+122	R	1	Exceptions that fail to unpickle can crash the parallel test runner.
+123	G	1	Support the coveredby lookup on the stated database versions.
+124	E	1	The change removes unused code.
+125	R	4	The compiler is to take over these correctness checks.
+126	E	3	A submodule reference is updated.
+127	G	1	Class suggestions should include a snippet.
+128	G	3	Format generated files with Black if it is on the path.
+129	G	1	The admin sidebar should load without flickering.
+130	E	3	Interface covariance calculation can loop indefinitely.
+131	E	1	The breadcrumbs gain a current-page attribute.
+132	R	6	Registry constructors hardcoded the error stream and ignored the caller’s output writer.
+133	E	1	Secret key rotation becomes available.
+134	R	3	GIS support can treat buffer and memoryview as equivalent despite differences.
+135	E	1	The fix concerns primary keys other than autofields.
+136	R	3	Reversed return checks let implementations exceed the size an interface promises.

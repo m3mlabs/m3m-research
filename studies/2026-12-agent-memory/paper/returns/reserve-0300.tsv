@@ -1,0 +1,19 @@
+300	K11	Regex removal left a list unused.
+301	B11	Partly restores localization while retaining tests.
+302	F11	A diagnostics switch expression broke Swift compatibility.
+303	F11	Quoted searches failed with unbalanced input.
+304	X00	The issue list is from pycparser.
+305	F11	Expression changes broke field prefixing.
+306	K11	Adds a case already fixed by hook removal.
+307	B11	Removing the bot cancels its workaround.
+308	X10	The leak reference concerns multidict.
+309	F11	Field retirement broke historical migrations.
+310	F01	The generated route no longer matched the guide.
+311	C01	Restores the older default with a new definition.
+312	X00	The publishing change belongs to aiohappyeyeballs.
+313	X10	The action update belongs to virtualenv.
+314	F11	Stronger isolation broke binary fields on PostgreSQL.
+315	F01	A leftover compatibility check could fail unnecessarily.
+316	B01	Reverses module support due to incomplete syntax coverage.
+317	K11	Optional array support allows activating tests.
+318	X10	This configuration change belongs to pre-commit.

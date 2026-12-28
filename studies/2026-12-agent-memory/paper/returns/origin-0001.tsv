@@ -1,0 +1,20 @@
+1	R	12	Reading or writing module state requires declaring use of that module.
+2	E	1	The admin change makes filter choices collapsible.
+3	R	3	The summary property has been unnecessary since its introduction.
+4	E	1	The checks move to methods on the two constraint classes.
+5	E	1	Two block positions change in the admin base template.
+6	R	3	Moving URL recognition to a class makes customization easier.
+7	E	1	The author prefers grouping several settings under Build.
+8	E	1	A test failed on Python 2.7.
+9	E	3	Configuration overrides are applied earlier.
+10	E	1	The edit adds slicing syntax to field expressions.
+11	G	11	Loading packages should succeed regardless of name capitalization.
+12	G	1	SQLite iteration should support streaming query results.
+13	R	7	Simultaneous registration and fixture creation remove the need to retain separate argument state.
+14	R	3	Checking membership is the sole use of the excluded names.
+15	G	3	The batch assertion must accept an entity whose identifier points to another table.
+16	R	27	Handling both kinds of import failure motivates reporting a runtime error.
+17	R	1	Unclosed body files cause resource warnings in the ASGI handler on Python 3.11 and later.
+18	R	12	A lint task on Windows fails when it cannot locate the installation directory.
+19	G	1	Composite primary key membership checks must accept a subquery.
+20	R	26	Catching errors per command allows a more specific error message.

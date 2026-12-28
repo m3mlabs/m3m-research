@@ -1,0 +1,12 @@
+117	unrelated	-	G62 R1 L24	Validator exclusivity gives no criterion for propagating version information in debug checks.
+118	unrelated	-	G26 R1 L8	Profile precedence does not specify whether to reuse a drive between runs.
+119	preserve	code	G9 G10 R1 B742 L29 L100	Carry the blank-line marker through outdent processing without popping a still-indented region. Popping it prematurely would close the inside block.
+120	preserve	code	G20 G31 R1 B1579 L20 L40	Reshape weights for all remaining dimensions while multiplying into a new array. In-place multiplication could change the original data.
+121	unrelated	-	G185 R1 L146	Positioning a question mark and colon independently gives no rule for closing a JSX tag.
+122	preserve	code	G8 G18 R1 B298 L26	Make boolean conversion explicit as with list splitting. Automatically coercing SSM values could change existing string-valued settings.
+123	unrelated	-	G16 R1 L9	The owner of comments in an arrow function does not determine the position of a JSX closing bracket.
+124	pointer	-	G132 R1 L17 L37	Both must handle macro names. Error placement in a declaration does not determine how qualified names in calls should be lowered.
+125	unrelated	-	G89 R1 L65 L289	Finding the type of a loop local gives no criterion for navigating to an interface declaration.
+126	unrelated	-	G10 R1 L408	Optional artifact handling does not determine whether to accept stale workflow state after cleanup.
+127	unrelated	-	G143 R1 L49	Handling a GitHub service directory does not establish how to populate AWS credential variables.
+128	pointer	-	G28 G72 R1 L114 L116	The same conversion assembles syntax nodes. Retaining parenthesis wrappers does not settle how to handle a malformed childless node.

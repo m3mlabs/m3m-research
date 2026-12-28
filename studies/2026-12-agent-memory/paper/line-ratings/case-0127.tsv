@@ -1,0 +1,10 @@
+127	preserve	request	G9 R39 R42 R45 L19 L9	Use the prior positional index variable call on the reverse mapping too. A result-specific keyword fails when the returned object changes class.
+128	revise	request	G189 R6 R7 R14 L46 L77 L78	A single position inferred from the question mark cannot preserve a split before just the colon. Determine each operator position independently.
+129	revise	code	G8 G15 B174 B184 L33 L39 R1	Capturing the stream position before trivia still mishandles trailing comments. Use the last relevant byte of the parsed input for incomplete detection.
+130	unrelated	-	G8 L101 L199 L61 R1	Relocating the name of a bidirectional formatting error in an enum does not govern command macro lowering.
+131	revise	request	G40 R4 R5 L26 L27 L34	Checking raw options before loading configuration misses the CI override. Use the resolved flag in both local and pull request paths.
+132	preserve	code	G12 G15 B481 L133 L137 R1	Preserve the None branch while switching to property-aware field descriptors. Attempting nested or enum conversion on None would revive the earlier error.
+133	preserve	code	G17 B905 L41 L147 R1	Moving the schema type enum must retain the OpenAPI alias. Omitting it would break callers that select the dialect by that member.
+134	preserve	code	G24 G25 B447 L219 L218 L223 R1	Start the combined formatter factory from defaults before decoding partial input. Zero initialization would clear options that were omitted.
+135	preserve	code	G28 G31 B416 L53 L51 L54 R1	Keep the early exit for a value attached to the option. Reporting the new missing value error before that check would reject valid assignments.
+136	revise	request	G90 G91 R6 L8 L49 L50	An error reaching the end can still be a complete syntax error. Require an actual incomplete tag or the REPL will wait after invalid input.

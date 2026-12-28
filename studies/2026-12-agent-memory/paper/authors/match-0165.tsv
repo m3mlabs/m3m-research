@@ -1,0 +1,14 @@
+165	other	-	na		Recognizing the distance unit as an identifier gives no shape requirement for the ordering object.
+166	hints	yes	na	D6 S1.4	The note warns that a position may be absent and dereferencing it can panic, without giving the placeholder approach to retaining a diagnostic.
+167	states	yes	na	S2.12 D25	The compatibility comparison and recreation on a mismatch explicitly condition actual reuse on that comparison.
+168	states	yes	na	T23	The unconstrained schema for Any is explicitly distinguished from the erroneous object default.
+169	hints	yes	na	I3 T7 T8	The character example identifies a diagnostic at unfinished input but omits the possibility of several errors for that literal.
+170	other	-	na		Casting Boolean weights for a numerical reduction says nothing about whether a dimension may be omitted.
+171	states	yes	na	S1.4 T41	The exact Ref match and example of an ordinary state accidentally causing substitution are explicit.
+172	states	yes	na	S2.5 S2.6 T8	The note directs misreported classes into a public-name mapping used by both formatting functions.
+173	hints	yes	check	S5.15 T32	The container and handler are named for rechecking but the note describes where to reattach the node without explicitly locating the listener.
+174	states	yes	carry	S2.6 T6	The note insists on the string-only check for ordinary values and instructs maintaining it across deploy methods.
+175	hints	yes	na	S2.17 T31	The sampling alternative is mentioned but the advice to include it as a specific remedy in an error message is missing.
+176	hints	yes	na	S6.14 S6.17	The note mentions default 64-bit integer output without requiring conversion of narrower input types before arithmetic.
+177	hints	yes	na	S5.9	The note says inherited schemas reference a base but gives no requirement for separate definitions per subclass.
+178	states	yes	na	S1.4 S1.13	The note explicitly identifies filtered messages as requiring a separate subscription capable of holding the policy.

@@ -1,0 +1,9 @@
+118	preserve	code	G11 B795 L17 L18 R1	Keep stripping underscores before the new unsigned parse. Passing the original separated string to the integer conversion would reject supported inputs.
+119	unrelated	-	G10 L92 L190 L61 R1	Moving numeric error names in the list of syntax kinds does not decide when to lower the command macro.
+120	revise	request	G168 R2 L8 L9	A named snapshot at stop was being classified as automatic. Route it through manual creation so filtered listings return it.
+121	unrelated	-	G566 L296 L32 R1	A commented selector advances to a different fixture. Location expressions do not settle null composition or the new grouped field guard.
+122	unrelated	-	G145 G32 L216 L206 L244 R1	Moving an import for selected fields does not connect the earlier grouping guard to date function parsing in ORDER BY.
+123	preserve	code	G262 B5733 L105 L223 R1	Keep the next token boundary when sharing conditional comment generation. Including later comments could attach the following branch's comments to the operator.
+124	preserve	request	G129 R59 R65 L812 L813 L586	A 404 may indicate missing administrator rights. Keep that possibility visible on lookup and deletion or users may wrongly assume the link was absent.
+125	preserve	code	G35 B1418 L104 L107 L109 R1	The lazy implementation still has to honor minimum counts across multiple dimensions. A single-axis shortcut would leave the earlier three-axis case unsupported.
+126	preserve	code	G12 G13 B758 L93 L94 L92 R1	Making assignment tracking optional must still drive unknown values to receivers. Putting the write under the tracking guard would change behavior when tracking is disabled.

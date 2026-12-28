@@ -1,0 +1,14 @@
+267	D	0	0	1,5,6	Explicit precedence over the file and alias is stated.
+268	P	0	0	3	Describes migration for compatibility without stating that old APIs are absent.
+269	D	0	0	5,6,7,8	The existing enumeration defines the description order.
+270	D	0	0	5,6,7	Caching is expressly for reducing the cost on nested expressions.
+271	D	0	0	1	The validator and strictness are explicit.
+272	D	0	0	1,3	The absent node is possible despite a valid terminal check.
+273	N	0	0	-	No storage assumption for external calls is given.
+274	P	0	0	1	Describes wrapping without either benefit.
+275	D	0	0	7,8	Gives both times for adding annotations.
+276	D	0	0	10	Concrete overwrite before read is explicit.
+277	D	0	0	3,4,5	Links waiting for resolution with allowing shared aliases.
+278	D	0	0	5	Names the prohibited element pair.
+279	P	0	0	3	Gives the availability workaround but omits the early return.
+280	D	0	0	1	Names the required Unicode escape support.

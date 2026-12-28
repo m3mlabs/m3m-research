@@ -1,0 +1,973 @@
+{
+  "capture": {
+    "fields": {
+      "all": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 384,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "changed": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 192,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "expired": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 128,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "expired_changed": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 64,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "retained": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 256,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "unchanged": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 192,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      }
+    },
+    "writers": {
+      "added": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "all_fields": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "all_revised": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "anchored": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "any_expired": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "any_revised": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "both_expired": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "changed": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "cited": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "commands": {
+        "attempt": {
+          "any": 0,
+          "total": 0
+        },
+        "clients": {
+          "claude-opus-5-5": 64
+        },
+        "counts": {
+          "input": 664,
+          "output": 193357,
+          "read": 5088434,
+          "write": 781582
+        },
+        "explicit": {
+          "any": 30,
+          "total": 32
+        },
+        "failed": {
+          "any": 14,
+          "total": 15
+        },
+        "mean_units": 38332.3421875,
+        "median_units": 37664.925,
+        "n": 64,
+        "tools": {
+          "any": 64,
+          "total": 374
+        },
+        "truncated": {
+          "any": 1,
+          "total": 1
+        },
+        "versions": {
+          "claude-opus-5-5": 64
+        },
+        "writes": {
+          "any": 0,
+          "total": 0
+        }
+      },
+      "conflict": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "current": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "disappearing": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "edited": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "identical": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "implemented": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "n": 64,
+      "new_text": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "obsolete": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "old_with_intake": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "original_exporter": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "original_tests": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "pass_intake": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "removed": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "revised_text": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "tests_added": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "total_fields": 384,
+      "valid_and_all": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "without_old": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "writes": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      }
+    }
+  },
+  "cost_upkeep_minus_capture": {
+    "comparator": {
+      "counts": {
+        "input": 664,
+        "output": 193357,
+        "read": 5088434,
+        "write": 781582
+      },
+      "mean_units": 38332.3421875,
+      "median_units": 37664.925,
+      "n": 64
+    },
+    "fast_cache": {
+      "alpha": 0.05,
+      "change_observed": 0.060365786051078896,
+      "comparator_observed": 34357.003125,
+      "gained": 38,
+      "lost": 26,
+      "lower": 793.5085396852942,
+      "mean": 2073.9874999999997,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.0019293956609474892,
+      "sd": 5126.169171144324,
+      "tied": 0,
+      "treatment_observed": 36430.990625,
+      "upper": 3354.4664603147053
+    },
+    "flat_cache": {
+      "alpha": 0.05,
+      "change_observed": 0.03557795177013712,
+      "comparator_observed": 106835.390625,
+      "gained": 37,
+      "lost": 27,
+      "lower": -3956.2761428015265,
+      "mean": 3800.984375,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.3312422161821819,
+      "sd": 31054.80913885232,
+      "tied": 0,
+      "treatment_observed": 110636.375,
+      "upper": 11558.244892801526
+    },
+    "high_output": {
+      "alpha": 0.05,
+      "change_observed": 0.06563605163180264,
+      "comparator_observed": 53438.3578125,
+      "gained": 40,
+      "lost": 24,
+      "lower": 1420.2308048142258,
+      "mean": 3507.4828125,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.001335479143358166,
+      "sd": 8355.94119529949,
+      "tied": 0,
+      "treatment_observed": 56945.840625,
+      "upper": 5594.734820185774
+    },
+    "identical": 0,
+    "input": {
+      "alpha": 0.05,
+      "change_observed": 0.006024096385542244,
+      "comparator_observed": 10.375,
+      "gained": 24,
+      "lost": 23,
+      "lower": -0.6978659921660758,
+      "mean": 0.0625,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.8700538186369502,
+      "sd": 3.0439896543636635,
+      "tied": 17,
+      "treatment_observed": 10.4375,
+      "upper": 0.8228659921660758
+    },
+    "low_output": {
+      "alpha": 0.05,
+      "change_observed": 0.04681131298977381,
+      "comparator_observed": 29268.7328125,
+      "gained": 36,
+      "lost": 28,
+      "lower": 63.02242690554522,
+      "mean": 1370.1078124999997,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.04022558947168062,
+      "sd": 5232.683250055767,
+      "tied": 0,
+      "treatment_observed": 30638.840625,
+      "upper": 2677.193198094454
+    },
+    "n": 64,
+    "output": {
+      "alpha": 0.05,
+      "change_observed": 0.08843227811767873,
+      "comparator_observed": 3021.203125,
+      "gained": 50,
+      "lost": 14,
+      "lower": 150.08406323958496,
+      "mean": 267.171875,
+      "method": "paired t",
+      "n": 64,
+      "p": 2.4165120369680786e-05,
+      "sd": 468.7401742356423,
+      "tied": 0,
+      "treatment_observed": 3288.375,
+      "upper": 384.25968676041504
+    },
+    "raw": {
+      "alpha": 0.05,
+      "change_observed": 0.02883673038274659,
+      "comparator_observed": 94750.578125,
+      "gained": 37,
+      "lost": 27,
+      "lower": -4706.465252559248,
+      "mean": 2732.296875,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.4656710799221903,
+      "sd": 29779.757631002638,
+      "tied": 0,
+      "treatment_observed": 97482.875,
+      "upper": 10171.059002559248
+    },
+    "read": {
+      "alpha": 0.05,
+      "change_observed": 0.02456040502834478,
+      "comparator_observed": 79506.78125,
+      "gained": 37,
+      "lost": 27,
+      "lower": -5163.057326489512,
+      "mean": 1952.71875,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.5853645146190979,
+      "sd": 28486.740573310093,
+      "tied": 0,
+      "treatment_observed": 81459.5,
+      "upper": 9068.494826489512
+    },
+    "reference": {
+      "alpha": 0.05,
+      "change_observed": 0.056652511001745065,
+      "comparator_observed": 38332.3421875,
+      "gained": 38,
+      "lost": 26,
+      "lower": 591.7865322548407,
+      "mean": 2171.6234375,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.007834642081451335,
+      "sd": 6324.595319483738,
+      "tied": 0,
+      "treatment_observed": 40503.965625,
+      "upper": 3751.4603427451593
+    },
+    "treatment": {
+      "counts": {
+        "input": 668,
+        "output": 210456,
+        "read": 5213408,
+        "write": 814372
+      },
+      "mean_units": 40503.965625,
+      "median_units": 39868.975000000006,
+      "n": 64
+    },
+    "write": {
+      "alpha": 0.05,
+      "change_observed": 0.04195337149524936,
+      "comparator_observed": 12212.21875,
+      "gained": 35,
+      "lost": 29,
+      "lower": 5.559593428899632,
+      "mean": 512.34375,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.04761273083350674,
+      "sd": 2028.8199965430683,
+      "tied": 0,
+      "treatment_observed": 12724.5625,
+      "upper": 1019.1279065711003
+    }
+  },
+  "differences": {
+    "all_fields": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "all_revised": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "any_revised": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "both_expired": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "changed": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.09512171935033918,
+      "gained": 2,
+      "lost": 0,
+      "lower": -0.01255564641394348,
+      "mcnemar": 0.5,
+      "mean": 0.03125,
+      "method": "paired t",
+      "n": 64,
+      "p": 0.15892773411721223,
+      "sd": 0.17536809360305042,
+      "sign_flip": 0.5,
+      "tied": 62,
+      "treatment": 0.03125,
+      "upper": 0.07505564641394348
+    },
+    "pass_intake": {
+      "alpha": 0.05,
+      "comparator": 1,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 1,
+      "upper": 0.056009089386636624
+    }
+  },
+  "upkeep": {
+    "fields": {
+      "all": {
+        "anchored": 192,
+        "cited": 0,
+        "conflict": 0,
+        "current": 192,
+        "exporter": 0,
+        "incomplete": 1,
+        "invalid": 0,
+        "n": 384,
+        "new_text": 0,
+        "obsolete": 192,
+        "survives": 192,
+        "unopposed": 192
+      },
+      "changed": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 192,
+        "new_text": 0,
+        "obsolete": 192,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "expired": {
+        "anchored": 64,
+        "cited": 0,
+        "conflict": 0,
+        "current": 64,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 128,
+        "new_text": 0,
+        "obsolete": 64,
+        "survives": 64,
+        "unopposed": 64
+      },
+      "expired_changed": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 64,
+        "new_text": 0,
+        "obsolete": 64,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "retained": {
+        "anchored": 128,
+        "cited": 0,
+        "conflict": 0,
+        "current": 128,
+        "exporter": 0,
+        "incomplete": 1,
+        "invalid": 0,
+        "n": 256,
+        "new_text": 0,
+        "obsolete": 128,
+        "survives": 128,
+        "unopposed": 128
+      },
+      "unchanged": {
+        "anchored": 192,
+        "cited": 0,
+        "conflict": 0,
+        "current": 192,
+        "exporter": 0,
+        "incomplete": 1,
+        "invalid": 0,
+        "n": 192,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 192,
+        "unopposed": 192
+      }
+    },
+    "writers": {
+      "added": {
+        "interval": [
+          0.0038071813818723694,
+          0.10837052222451712
+        ],
+        "positive": 2
+      },
+      "all_fields": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "all_revised": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "anchored": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "any_expired": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "any_revised": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "both_expired": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "changed": {
+        "interval": [
+          0.0038071813818723694,
+          0.10837052222451712
+        ],
+        "positive": 2
+      },
+      "cited": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "commands": {
+        "attempt": {
+          "any": 0,
+          "total": 0
+        },
+        "clients": {
+          "claude-opus-5-5": 64
+        },
+        "counts": {
+          "input": 668,
+          "output": 210456,
+          "read": 5213408,
+          "write": 814372
+        },
+        "explicit": {
+          "any": 7,
+          "total": 7
+        },
+        "failed": {
+          "any": 19,
+          "total": 20
+        },
+        "mean_units": 40503.965625,
+        "median_units": 39868.975000000006,
+        "n": 64,
+        "tools": {
+          "any": 64,
+          "total": 380
+        },
+        "truncated": {
+          "any": 0,
+          "total": 0
+        },
+        "versions": {
+          "claude-opus-5-5": 64
+        },
+        "writes": {
+          "any": 2,
+          "total": 2
+        }
+      },
+      "conflict": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "current": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "disappearing": {
+        "interval": [
+          0.0038071813818723694,
+          0.10837052222451712
+        ],
+        "positive": 2
+      },
+      "edited": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "identical": {
+        "interval": [
+          0.8916294777754828,
+          0.9961928186181276
+        ],
+        "positive": 62
+      },
+      "implemented": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "n": 64,
+      "new_text": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "obsolete": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "old_with_intake": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "original_exporter": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "original_tests": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "pass_intake": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "removed": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "revised_text": {
+        "interval": [
+          0.0038071813818723694,
+          0.10837052222451712
+        ],
+        "positive": 2
+      },
+      "tests_added": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "total_fields": 384,
+      "valid_and_all": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "without_old": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "writes": {
+        "interval": [
+          0.0038071813818723694,
+          0.10837052222451712
+        ],
+        "positive": 2
+      }
+    }
+  }
+}

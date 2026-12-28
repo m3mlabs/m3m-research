@@ -1,0 +1,16 @@
+827	unrelated	-	G8 R1 L20	The whitespace of block comments has no bearing on retaining the definite assignment mark on an accessor.
+828	unrelated	-	G94 R1 L100	Printing a self type and parsing consecutive outdented match clauses address independent grammar constructs.
+829	preserve	code	G15 R1 B820 L9	Conversion from JSON delegates to dictionary decoding, so a fix local to one JSON entry point would still bypass the encoder on direct conversions.
+830	unrelated	-	G22 R1 L184	Checking exception variables in catch does not resolve the ambiguous dot between numeric tokens.
+831	unrelated	-	G62 R1 L24	Exclusive validator choices and debug assertions on a propagated version have different conditions for failure.
+832	unrelated	-	G18 R1 L8	The placement of braces around conditionals does not constrain whitespace within an existing block comment.
+833	preserve	code	G22 R1 B667 L16	Recurse on the tuple item type so that unwrapping an optional union still retains every non-null alternative when its schema is shared.
+834	unrelated	-	G308 R1 L163	Layout around a type constraint and quoting keys of an object have no common choice of output.
+835	preserve	code	G17 R1 B4754 L47	Formatting a diagnostic on a partial stream still needs the terminal line-start correction or an end offset can point past the last real row.
+836	unrelated	-	G19 R1 L10	An empty sequence can accept a slice while an enum without members provides no candidates for sampling.
+837	preserve	code	G36 R1 B4752 L24 L91	Permit the new operator without admitting a bare equals sign as an identifier, which must continue to produce a syntax error.
+838	unrelated	-	G43 R1 L8	Bucket acceleration via CloudFormation has no effect on characters acceptable in gateway stage names.
+839	unrelated	-	G59 R1 L39	Line breaks above a switch case impose no spacing rule inside a self-closing JSX tag.
+840	unrelated	-	G14 R1 L185	Indenting block comments in switch cases and retaining ternary operator positions concern distinct whitespace decisions.
+841	pointer	-	G9 R1 L126 L139	Both involve grouping but empty groups are rejected before the quantile algorithm or coordinate handling becomes relevant.
+842	unrelated	-	G22 R1 L9	Selecting a heading for help text and unsetting propagated version flags do not address the same constraint.

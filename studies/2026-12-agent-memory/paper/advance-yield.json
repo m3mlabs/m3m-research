@@ -1,0 +1,3404 @@
+{
+  "claim": {
+    "before": 8,
+    "candidates": 36,
+    "choices": {
+      "rule16": {
+        "hits": 9,
+        "offers": 5139,
+        "sources": {
+          "mean": 2.40125,
+          "sd": 1.4941
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 2.40125,
+          "sd": 1.4941
+        }
+      },
+      "rule32": {
+        "hits": 4,
+        "offers": 2572,
+        "sources": {
+          "mean": 1.22183,
+          "sd": 1.08469
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 1.22183,
+          "sd": 1.08469
+        }
+      },
+      "rule8": {
+        "hits": 12,
+        "offers": 10188,
+        "sources": {
+          "mean": 4.67513,
+          "sd": 2.01315
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 4.67513,
+          "sd": 2.01315
+        }
+      },
+      "text16": {
+        "hits": 5,
+        "offers": 5228,
+        "sources": {
+          "mean": 2.45815,
+          "sd": 1.51047
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 2.45815,
+          "sd": 1.51047
+        }
+      },
+      "text32": {
+        "hits": 3,
+        "offers": 2577,
+        "sources": {
+          "mean": 1.21045,
+          "sd": 1.07977
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.21045,
+          "sd": 1.07977
+        }
+      },
+      "text8": {
+        "hits": 10,
+        "offers": 10261,
+        "sources": {
+          "mean": 4.88915,
+          "sd": 2.05178
+        },
+        "unique": 10,
+        "uses": {
+          "mean": 4.88915,
+          "sd": 2.05178
+        }
+      },
+      "tie16": {
+        "hits": 2,
+        "offers": 4811,
+        "sources": {
+          "mean": 2.24718,
+          "sd": 1.44921
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 2.24718,
+          "sd": 1.44921
+        }
+      },
+      "tie32": {
+        "hits": 0,
+        "offers": 2326,
+        "sources": {
+          "mean": 1.08333,
+          "sd": 1.02335
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 1.08333,
+          "sd": 1.02335
+        }
+      },
+      "tie8": {
+        "hits": 4,
+        "offers": 9768,
+        "sources": {
+          "mean": 4.5047,
+          "sd": 1.98209
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 4.5047,
+          "sd": 1.98209
+        }
+      }
+    },
+    "eligible": 36,
+    "n": 50,
+    "sources": 50
+  },
+  "early": {
+    "before": 56,
+    "candidates": 235,
+    "choices": {
+      "rule16": {
+        "hits": 39,
+        "offers": 5139,
+        "sources": {
+          "mean": 14.9471,
+          "sd": 3.69526
+        },
+        "unique": 31,
+        "uses": {
+          "mean": 17.54084,
+          "sd": 4.90976
+        }
+      },
+      "rule32": {
+        "hits": 24,
+        "offers": 2572,
+        "sources": {
+          "mean": 7.71535,
+          "sd": 2.6982
+        },
+        "unique": 20,
+        "uses": {
+          "mean": 9.08311,
+          "sd": 3.60051
+        }
+      },
+      "rule8": {
+        "hits": 62,
+        "offers": 10188,
+        "sources": {
+          "mean": 29.70483,
+          "sd": 5.02996
+        },
+        "unique": 52,
+        "uses": {
+          "mean": 34.9599,
+          "sd": 6.71239
+        }
+      },
+      "text16": {
+        "hits": 31,
+        "offers": 5228,
+        "sources": {
+          "mean": 15.42315,
+          "sd": 3.74868
+        },
+        "unique": 26,
+        "uses": {
+          "mean": 18.16789,
+          "sd": 5.00737
+        }
+      },
+      "text32": {
+        "hits": 20,
+        "offers": 2577,
+        "sources": {
+          "mean": 7.56846,
+          "sd": 2.67382
+        },
+        "unique": 17,
+        "uses": {
+          "mean": 8.87258,
+          "sd": 3.54592
+        }
+      },
+      "text8": {
+        "hits": 52,
+        "offers": 10261,
+        "sources": {
+          "mean": 30.97159,
+          "sd": 5.12036
+        },
+        "unique": 42,
+        "uses": {
+          "mean": 36.51701,
+          "sd": 6.8481
+        }
+      },
+      "tie16": {
+        "hits": 14,
+        "offers": 4811,
+        "sources": {
+          "mean": 14.61357,
+          "sd": 3.65532
+        },
+        "unique": 10,
+        "uses": {
+          "mean": 17.30486,
+          "sd": 4.91869
+        }
+      },
+      "tie32": {
+        "hits": 6,
+        "offers": 2326,
+        "sources": {
+          "mean": 6.91443,
+          "sd": 2.55784
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 8.1903,
+          "sd": 3.44394
+        }
+      },
+      "tie8": {
+        "hits": 34,
+        "offers": 9768,
+        "sources": {
+          "mean": 29.36947,
+          "sd": 5.00715
+        },
+        "unique": 30,
+        "uses": {
+          "mean": 34.6285,
+          "sd": 6.69681
+        }
+      }
+    },
+    "eligible": 277,
+    "n": 384,
+    "sources": 338
+  },
+  "early_both": {
+    "before": 28,
+    "candidates": 108,
+    "choices": {
+      "rule16": {
+        "hits": 31,
+        "offers": 5139,
+        "sources": {
+          "mean": 7.00636,
+          "sd": 2.5452
+        },
+        "unique": 25,
+        "uses": {
+          "mean": 7.87758,
+          "sd": 3.09763
+        }
+      },
+      "rule32": {
+        "hits": 19,
+        "offers": 2572,
+        "sources": {
+          "mean": 3.60125,
+          "sd": 1.85556
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 4.06011,
+          "sd": 2.26652
+        }
+      },
+      "rule8": {
+        "hits": 49,
+        "offers": 10188,
+        "sources": {
+          "mean": 13.78154,
+          "sd": 3.44735
+        },
+        "unique": 41,
+        "uses": {
+          "mean": 15.54028,
+          "sd": 4.21415
+        }
+      },
+      "text16": {
+        "hits": 25,
+        "offers": 5228,
+        "sources": {
+          "mean": 7.21386,
+          "sd": 2.57969
+        },
+        "unique": 20,
+        "uses": {
+          "mean": 8.13348,
+          "sd": 3.15212
+        }
+      },
+      "text32": {
+        "hits": 15,
+        "offers": 2577,
+        "sources": {
+          "mean": 3.54717,
+          "sd": 1.84208
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 3.98637,
+          "sd": 2.2394
+        }
+      },
+      "text8": {
+        "hits": 43,
+        "offers": 10261,
+        "sources": {
+          "mean": 14.42493,
+          "sd": 3.51486
+        },
+        "unique": 35,
+        "uses": {
+          "mean": 16.28343,
+          "sd": 4.30222
+        }
+      },
+      "tie16": {
+        "hits": 8,
+        "offers": 4811,
+        "sources": {
+          "mean": 6.72665,
+          "sd": 2.49747
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 7.62212,
+          "sd": 3.0733
+        }
+      },
+      "tie32": {
+        "hits": 2,
+        "offers": 2326,
+        "sources": {
+          "mean": 3.22451,
+          "sd": 1.75888
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 3.65012,
+          "sd": 2.16141
+        }
+      },
+      "tie8": {
+        "hits": 17,
+        "offers": 9768,
+        "sources": {
+          "mean": 13.52882,
+          "sd": 3.42141
+        },
+        "unique": 14,
+        "uses": {
+          "mean": 15.28419,
+          "sd": 4.19238
+        }
+      }
+    },
+    "eligible": 122,
+    "n": 167,
+    "sources": 153
+  },
+  "early_effect": {
+    "before": 51,
+    "candidates": 203,
+    "choices": {
+      "rule16": {
+        "hits": 33,
+        "offers": 5139,
+        "sources": {
+          "mean": 12.89943,
+          "sd": 3.43492
+        },
+        "unique": 26,
+        "uses": {
+          "mean": 15.37013,
+          "sd": 4.62067
+        }
+      },
+      "rule32": {
+        "hits": 19,
+        "offers": 2572,
+        "sources": {
+          "mean": 6.68306,
+          "sd": 2.51253
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 7.9859,
+          "sd": 3.39224
+        }
+      },
+      "rule8": {
+        "hits": 55,
+        "offers": 10188,
+        "sources": {
+          "mean": 25.63604,
+          "sd": 4.67587
+        },
+        "unique": 46,
+        "uses": {
+          "mean": 30.64138,
+          "sd": 6.31808
+        }
+      },
+      "text16": {
+        "hits": 26,
+        "offers": 5228,
+        "sources": {
+          "mean": 13.33269,
+          "sd": 3.48717
+        },
+        "unique": 21,
+        "uses": {
+          "mean": 15.94707,
+          "sd": 4.71517
+        }
+      },
+      "text32": {
+        "hits": 15,
+        "offers": 2577,
+        "sources": {
+          "mean": 6.52491,
+          "sd": 2.48403
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 7.76725,
+          "sd": 3.33595
+        }
+      },
+      "text8": {
+        "hits": 46,
+        "offers": 10261,
+        "sources": {
+          "mean": 26.78607,
+          "sd": 4.76402
+        },
+        "unique": 37,
+        "uses": {
+          "mean": 32.06813,
+          "sd": 6.44935
+        }
+      },
+      "tie16": {
+        "hits": 14,
+        "offers": 4811,
+        "sources": {
+          "mean": 12.66848,
+          "sd": 3.4049
+        },
+        "unique": 10,
+        "uses": {
+          "mean": 15.23149,
+          "sd": 4.63584
+        }
+      },
+      "tie32": {
+        "hits": 6,
+        "offers": 2326,
+        "sources": {
+          "mean": 6.02097,
+          "sd": 2.38814
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 7.23612,
+          "sd": 3.25008
+        }
+      },
+      "tie8": {
+        "hits": 31,
+        "offers": 9768,
+        "sources": {
+          "mean": 25.4274,
+          "sd": 4.66093
+        },
+        "unique": 27,
+        "uses": {
+          "mean": 30.43617,
+          "sd": 6.30838
+        }
+      }
+    },
+    "eligible": 243,
+    "n": 333,
+    "sources": 290
+  },
+  "early_fix": {
+    "before": 20,
+    "candidates": 172,
+    "choices": {
+      "rule16": {
+        "hits": 31,
+        "offers": 5139,
+        "sources": {
+          "mean": 10.88885,
+          "sd": 3.1579
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 13.17499,
+          "sd": 4.32277
+        }
+      },
+      "rule32": {
+        "hits": 19,
+        "offers": 2572,
+        "sources": {
+          "mean": 5.66742,
+          "sd": 2.31498
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 6.87287,
+          "sd": 3.1777
+        }
+      },
+      "rule8": {
+        "hits": 50,
+        "offers": 10188,
+        "sources": {
+          "mean": 21.72861,
+          "sd": 4.30683
+        },
+        "unique": 41,
+        "uses": {
+          "mean": 26.35934,
+          "sd": 5.91752
+        }
+      },
+      "text16": {
+        "hits": 24,
+        "offers": 5228,
+        "sources": {
+          "mean": 11.28728,
+          "sd": 3.21038
+        },
+        "unique": 19,
+        "uses": {
+          "mean": 13.70611,
+          "sd": 4.41527
+        }
+      },
+      "text32": {
+        "hits": 15,
+        "offers": 2577,
+        "sources": {
+          "mean": 5.51843,
+          "sd": 2.28563
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 6.6681,
+          "sd": 3.12214
+        }
+      },
+      "text8": {
+        "hits": 42,
+        "offers": 10261,
+        "sources": {
+          "mean": 22.73634,
+          "sd": 4.39083
+        },
+        "unique": 33,
+        "uses": {
+          "mean": 27.62338,
+          "sd": 6.04303
+        }
+      },
+      "tie16": {
+        "hits": 13,
+        "offers": 4811,
+        "sources": {
+          "mean": 10.74899,
+          "sd": 3.13788
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 13.11959,
+          "sd": 4.34427
+        }
+      },
+      "tie32": {
+        "hits": 5,
+        "offers": 2326,
+        "sources": {
+          "mean": 5.10621,
+          "sd": 2.20043
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 6.23026,
+          "sd": 3.04537
+        }
+      },
+      "tie8": {
+        "hits": 26,
+        "offers": 9768,
+        "sources": {
+          "mean": 21.56797,
+          "sd": 4.29461
+        },
+        "unique": 22,
+        "uses": {
+          "mean": 26.20135,
+          "sd": 5.90983
+        }
+      }
+    },
+    "eligible": 209,
+    "n": 258,
+    "sources": 219
+  },
+  "early_long": {
+    "before": 56,
+    "candidates": 160,
+    "choices": {
+      "rule16": {
+        "hits": 26,
+        "offers": 5139,
+        "sources": {
+          "mean": 9.96156,
+          "sd": 3.01779
+        },
+        "unique": 19,
+        "uses": {
+          "mean": 12.29926,
+          "sd": 4.23707
+        }
+      },
+      "rule32": {
+        "hits": 13,
+        "offers": 2572,
+        "sources": {
+          "mean": 5.19432,
+          "sd": 2.2133
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 6.42783,
+          "sd": 3.1162
+        }
+      },
+      "rule8": {
+        "hits": 41,
+        "offers": 10188,
+        "sources": {
+          "mean": 19.99433,
+          "sd": 4.12881
+        },
+        "unique": 32,
+        "uses": {
+          "mean": 24.73935,
+          "sd": 5.81291
+        }
+      },
+      "text16": {
+        "hits": 19,
+        "offers": 5228,
+        "sources": {
+          "mean": 10.36901,
+          "sd": 3.07388
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 12.84598,
+          "sd": 4.33414
+        }
+      },
+      "text32": {
+        "hits": 12,
+        "offers": 2577,
+        "sources": {
+          "mean": 5.0318,
+          "sd": 2.17992
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 6.20562,
+          "sd": 3.05593
+        }
+      },
+      "text8": {
+        "hits": 36,
+        "offers": 10261,
+        "sources": {
+          "mean": 20.96354,
+          "sd": 4.21306
+        },
+        "unique": 27,
+        "uses": {
+          "mean": 25.9672,
+          "sd": 5.93869
+        }
+      },
+      "tie16": {
+        "hits": 9,
+        "offers": 4811,
+        "sources": {
+          "mean": 10.06372,
+          "sd": 3.0311
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 12.5009,
+          "sd": 4.28765
+        }
+      },
+      "tie32": {
+        "hits": 3,
+        "offers": 2326,
+        "sources": {
+          "mean": 4.76501,
+          "sd": 2.12238
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 5.91894,
+          "sd": 3.00264
+        }
+      },
+      "tie8": {
+        "hits": 22,
+        "offers": 9768,
+        "sources": {
+          "mean": 20.03523,
+          "sd": 4.13352
+        },
+        "unique": 18,
+        "uses": {
+          "mean": 24.79021,
+          "sd": 5.81884
+        }
+      }
+    },
+    "eligible": 198,
+    "n": 290,
+    "sources": 248
+  },
+  "early_older": {
+    "before": 56,
+    "candidates": 40,
+    "choices": {
+      "rule16": {
+        "hits": 3,
+        "offers": 5139,
+        "sources": {
+          "mean": 2.56929,
+          "sd": 1.54665
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 2.63081,
+          "sd": 1.60142
+        }
+      },
+      "rule32": {
+        "hits": 1,
+        "offers": 2572,
+        "sources": {
+          "mean": 1.33566,
+          "sd": 1.13347
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 1.36812,
+          "sd": 1.17413
+        }
+      },
+      "rule8": {
+        "hits": 9,
+        "offers": 10188,
+        "sources": {
+          "mean": 5.08763,
+          "sd": 2.10192
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 5.2125,
+          "sd": 2.17818
+        }
+      },
+      "text16": {
+        "hits": 3,
+        "offers": 5228,
+        "sources": {
+          "mean": 2.66974,
+          "sd": 1.57444
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 2.73492,
+          "sd": 1.63122
+        }
+      },
+      "text32": {
+        "hits": 1,
+        "offers": 2577,
+        "sources": {
+          "mean": 1.31178,
+          "sd": 1.12364
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 1.34267,
+          "sd": 1.16275
+        }
+      },
+      "text8": {
+        "hits": 7,
+        "offers": 10261,
+        "sources": {
+          "mean": 5.28049,
+          "sd": 2.13557
+        },
+        "unique": 7,
+        "uses": {
+          "mean": 5.41216,
+          "sd": 2.21409
+        }
+      },
+      "tie16": {
+        "hits": 0,
+        "offers": 4811,
+        "sources": {
+          "mean": 2.4913,
+          "sd": 1.52463
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 2.55543,
+          "sd": 1.58233
+        }
+      },
+      "tie32": {
+        "hits": 0,
+        "offers": 2326,
+        "sources": {
+          "mean": 1.15299,
+          "sd": 1.05543
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 1.18336,
+          "sd": 1.0963
+        }
+      },
+      "tie8": {
+        "hits": 2,
+        "offers": 9768,
+        "sources": {
+          "mean": 5.00544,
+          "sd": 2.08766
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 5.13057,
+          "sd": 2.16456
+        }
+      }
+    },
+    "eligible": 41,
+    "n": 104,
+    "sources": 102
+  },
+  "early_outside": {
+    "before": 7,
+    "candidates": 95,
+    "choices": {
+      "rule16": {
+        "hits": 18,
+        "offers": 5139,
+        "sources": {
+          "mean": 6.33454,
+          "sd": 2.42206
+        },
+        "unique": 18,
+        "uses": {
+          "mean": 6.40602,
+          "sd": 2.46243
+        }
+      },
+      "rule32": {
+        "hits": 13,
+        "offers": 2572,
+        "sources": {
+          "mean": 3.17084,
+          "sd": 1.74451
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 3.20771,
+          "sd": 1.77449
+        }
+      },
+      "rule8": {
+        "hits": 34,
+        "offers": 10188,
+        "sources": {
+          "mean": 12.22315,
+          "sd": 3.2494
+        },
+        "unique": 34,
+        "uses": {
+          "mean": 12.35859,
+          "sd": 3.3025
+        }
+      },
+      "text16": {
+        "hits": 16,
+        "offers": 5228,
+        "sources": {
+          "mean": 6.29749,
+          "sd": 2.41502
+        },
+        "unique": 16,
+        "uses": {
+          "mean": 6.36973,
+          "sd": 2.4559
+        }
+      },
+      "text32": {
+        "hits": 11,
+        "offers": 2577,
+        "sources": {
+          "mean": 3.24386,
+          "sd": 1.76375
+        },
+        "unique": 11,
+        "uses": {
+          "mean": 3.28148,
+          "sd": 1.79399
+        }
+      },
+      "text8": {
+        "hits": 24,
+        "offers": 10261,
+        "sources": {
+          "mean": 12.53704,
+          "sd": 3.28535
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 12.68376,
+          "sd": 3.34149
+        }
+      },
+      "tie16": {
+        "hits": 3,
+        "offers": 4811,
+        "sources": {
+          "mean": 5.63452,
+          "sd": 2.29435
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 5.69622,
+          "sd": 2.33154
+        }
+      },
+      "tie32": {
+        "hits": 3,
+        "offers": 2326,
+        "sources": {
+          "mean": 2.66312,
+          "sd": 1.60323
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 2.69397,
+          "sd": 1.6307
+        }
+      },
+      "tie8": {
+        "hits": 13,
+        "offers": 9768,
+        "sources": {
+          "mean": 11.85115,
+          "sd": 3.20985
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 11.97981,
+          "sd": 3.26133
+        }
+      }
+    },
+    "eligible": 96,
+    "n": 118,
+    "sources": 117
+  },
+  "early_precedent": {
+    "before": 21,
+    "candidates": 45,
+    "choices": {
+      "rule16": {
+        "hits": 5,
+        "offers": 5139,
+        "sources": {
+          "mean": 2.90195,
+          "sd": 1.64511
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 2.90195,
+          "sd": 1.64511
+        }
+      },
+      "rule32": {
+        "hits": 3,
+        "offers": 2572,
+        "sources": {
+          "mean": 1.47341,
+          "sd": 1.19212
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.47341,
+          "sd": 1.19212
+        }
+      },
+      "rule8": {
+        "hits": 8,
+        "offers": 10188,
+        "sources": {
+          "mean": 5.72339,
+          "sd": 2.23152
+        },
+        "unique": 8,
+        "uses": {
+          "mean": 5.72339,
+          "sd": 2.23152
+        }
+      },
+      "text16": {
+        "hits": 4,
+        "offers": 5228,
+        "sources": {
+          "mean": 2.95866,
+          "sd": 1.65989
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 2.95866,
+          "sd": 1.65989
+        }
+      },
+      "text32": {
+        "hits": 3,
+        "offers": 2577,
+        "sources": {
+          "mean": 1.47002,
+          "sd": 1.19082
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.47002,
+          "sd": 1.19082
+        }
+      },
+      "text8": {
+        "hits": 6,
+        "offers": 10261,
+        "sources": {
+          "mean": 5.88956,
+          "sd": 2.25912
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 5.88956,
+          "sd": 2.25912
+        }
+      },
+      "tie16": {
+        "hits": 0,
+        "offers": 4811,
+        "sources": {
+          "mean": 2.80162,
+          "sd": 1.61862
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 2.80162,
+          "sd": 1.61862
+        }
+      },
+      "tie32": {
+        "hits": 0,
+        "offers": 2326,
+        "sources": {
+          "mean": 1.31657,
+          "sd": 1.12887
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 1.31657,
+          "sd": 1.12887
+        }
+      },
+      "tie8": {
+        "hits": 5,
+        "offers": 9768,
+        "sources": {
+          "mean": 5.61553,
+          "sd": 2.21396
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 5.61553,
+          "sd": 2.21396
+        }
+      }
+    },
+    "eligible": 45,
+    "n": 80,
+    "sources": 79
+  },
+  "early_reason": {
+    "before": 30,
+    "candidates": 125,
+    "choices": {
+      "rule16": {
+        "hits": 35,
+        "offers": 5139,
+        "sources": {
+          "mean": 8.12581,
+          "sd": 2.7401
+        },
+        "unique": 29,
+        "uses": {
+          "mean": 8.99703,
+          "sd": 3.25928
+        }
+      },
+      "rule32": {
+        "hits": 23,
+        "offers": 2572,
+        "sources": {
+          "mean": 4.16016,
+          "sd": 1.99386
+        },
+        "unique": 19,
+        "uses": {
+          "mean": 4.61902,
+          "sd": 2.38079
+        }
+      },
+      "rule8": {
+        "hits": 53,
+        "offers": 10188,
+        "sources": {
+          "mean": 15.97856,
+          "sd": 3.71052
+        },
+        "unique": 45,
+        "uses": {
+          "mean": 17.7373,
+          "sd": 4.4315
+        }
+      },
+      "text16": {
+        "hits": 29,
+        "offers": 5228,
+        "sources": {
+          "mean": 8.33148,
+          "sd": 2.7718
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 9.25109,
+          "sd": 3.31079
+        }
+      },
+      "text32": {
+        "hits": 19,
+        "offers": 2577,
+        "sources": {
+          "mean": 4.11885,
+          "sd": 1.98436
+        },
+        "unique": 16,
+        "uses": {
+          "mean": 4.55804,
+          "sd": 2.35756
+        }
+      },
+      "text8": {
+        "hits": 47,
+        "offers": 10261,
+        "sources": {
+          "mean": 16.69358,
+          "sd": 3.78019
+        },
+        "unique": 39,
+        "uses": {
+          "mean": 18.55209,
+          "sd": 4.52105
+        }
+      },
+      "tie16": {
+        "hits": 8,
+        "offers": 4811,
+        "sources": {
+          "mean": 7.76114,
+          "sd": 2.68212
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 8.65661,
+          "sd": 3.22475
+        }
+      },
+      "tie32": {
+        "hits": 2,
+        "offers": 2326,
+        "sources": {
+          "mean": 3.71467,
+          "sd": 1.88739
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 4.14029,
+          "sd": 2.26695
+        }
+      },
+      "tie8": {
+        "hits": 18,
+        "offers": 9768,
+        "sources": {
+          "mean": 15.65501,
+          "sd": 3.67948
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 17.41038,
+          "sd": 4.40499
+        }
+      }
+    },
+    "eligible": 139,
+    "n": 190,
+    "sources": 176
+  },
+  "early_revision": {
+    "before": 15,
+    "candidates": 23,
+    "choices": {
+      "rule16": {
+        "hits": 3,
+        "offers": 5139,
+        "sources": {
+          "mean": 1.4639,
+          "sd": 1.16849
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.4639,
+          "sd": 1.16849
+        }
+      },
+      "rule32": {
+        "hits": 2,
+        "offers": 2572,
+        "sources": {
+          "mean": 0.73682,
+          "sd": 0.84346
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 0.73682,
+          "sd": 0.84346
+        }
+      },
+      "rule8": {
+        "hits": 4,
+        "offers": 10188,
+        "sources": {
+          "mean": 2.87717,
+          "sd": 1.58334
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 2.87717,
+          "sd": 1.58334
+        }
+      },
+      "text16": {
+        "hits": 3,
+        "offers": 5228,
+        "sources": {
+          "mean": 1.50312,
+          "sd": 1.18352
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.50312,
+          "sd": 1.18352
+        }
+      },
+      "text32": {
+        "hits": 2,
+        "offers": 2577,
+        "sources": {
+          "mean": 0.73446,
+          "sd": 0.84215
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 0.73446,
+          "sd": 0.84215
+        }
+      },
+      "text8": {
+        "hits": 4,
+        "offers": 10261,
+        "sources": {
+          "mean": 3.00407,
+          "sd": 1.61354
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 3.00407,
+          "sd": 1.61354
+        }
+      },
+      "tie16": {
+        "hits": 1,
+        "offers": 4811,
+        "sources": {
+          "mean": 1.38364,
+          "sd": 1.13901
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 1.38364,
+          "sd": 1.13901
+        }
+      },
+      "tie32": {
+        "hits": 1,
+        "offers": 2326,
+        "sources": {
+          "mean": 0.64348,
+          "sd": 0.78965
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 0.64348,
+          "sd": 0.78965
+        }
+      },
+      "tie8": {
+        "hits": 3,
+        "offers": 9768,
+        "sources": {
+          "mean": 2.81163,
+          "sd": 1.56883
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 2.81163,
+          "sd": 1.56883
+        }
+      }
+    },
+    "eligible": 23,
+    "n": 46,
+    "sources": 45
+  },
+  "early_sample": {
+    "before": 279,
+    "candidates": 338,
+    "choices": {
+      "rule16": {
+        "hits": 51,
+        "offers": 5139,
+        "sources": {
+          "mean": 21.74137,
+          "sd": 4.45396
+        },
+        "unique": 42,
+        "uses": {
+          "mean": 24.52366,
+          "sd": 5.5481
+        }
+      },
+      "rule32": {
+        "hits": 29,
+        "offers": 2572,
+        "sources": {
+          "mean": 11.15876,
+          "sd": 3.24388
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 12.62806,
+          "sd": 4.05958
+        }
+      },
+      "rule8": {
+        "hits": 82,
+        "offers": 10188,
+        "sources": {
+          "mean": 43.04127,
+          "sd": 6.04995
+        },
+        "unique": 71,
+        "uses": {
+          "mean": 48.6678,
+          "sd": 7.56724
+        }
+      },
+      "text16": {
+        "hits": 41,
+        "offers": 5228,
+        "sources": {
+          "mean": 22.30368,
+          "sd": 4.5061
+        },
+        "unique": 35,
+        "uses": {
+          "mean": 25.24914,
+          "sd": 5.64345
+        }
+      },
+      "text32": {
+        "hits": 25,
+        "offers": 2577,
+        "sources": {
+          "mean": 11.03478,
+          "sd": 3.22722
+        },
+        "unique": 21,
+        "uses": {
+          "mean": 12.43433,
+          "sd": 4.01211
+        }
+      },
+      "text8": {
+        "hits": 68,
+        "offers": 10261,
+        "sources": {
+          "mean": 44.52294,
+          "sd": 6.13783
+        },
+        "unique": 57,
+        "uses": {
+          "mean": 50.45885,
+          "sd": 7.70043
+        }
+      },
+      "tie16": {
+        "hits": 17,
+        "offers": 4811,
+        "sources": {
+          "mean": 20.96104,
+          "sd": 4.37716
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 23.83975,
+          "sd": 5.52087
+        }
+      },
+      "tie32": {
+        "hits": 7,
+        "offers": 2326,
+        "sources": {
+          "mean": 9.95507,
+          "sd": 3.06852
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 11.3205,
+          "sd": 3.86984
+        }
+      },
+      "tie8": {
+        "hits": 46,
+        "offers": 9768,
+        "sources": {
+          "mean": 42.17941,
+          "sd": 5.99966
+        },
+        "unique": 42,
+        "uses": {
+          "mean": 47.81759,
+          "sd": 7.52957
+        }
+      }
+    },
+    "eligible": 383,
+    "n": 768,
+    "sources": 687
+  },
+  "early_undo": {
+    "before": 3,
+    "candidates": 61,
+    "choices": {
+      "rule16": {
+        "hits": 5,
+        "offers": 5139,
+        "sources": {
+          "mean": 3.90685,
+          "sd": 1.90933
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 3.90685,
+          "sd": 1.90933
+        }
+      },
+      "rule32": {
+        "hits": 2,
+        "offers": 2572,
+        "sources": {
+          "mean": 2.02673,
+          "sd": 1.39762
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 2.02673,
+          "sd": 1.39762
+        }
+      },
+      "rule8": {
+        "hits": 9,
+        "offers": 10188,
+        "sources": {
+          "mean": 7.75371,
+          "sd": 2.59743
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 7.75371,
+          "sd": 2.59743
+        }
+      },
+      "text16": {
+        "hits": 4,
+        "offers": 5228,
+        "sources": {
+          "mean": 4.01052,
+          "sd": 1.93261
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 4.01052,
+          "sd": 1.93261
+        }
+      },
+      "text32": {
+        "hits": 2,
+        "offers": 2577,
+        "sources": {
+          "mean": 2.00055,
+          "sd": 1.3889
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 2.00055,
+          "sd": 1.3889
+        }
+      },
+      "text8": {
+        "hits": 8,
+        "offers": 10261,
+        "sources": {
+          "mean": 7.98277,
+          "sd": 2.62991
+        },
+        "unique": 8,
+        "uses": {
+          "mean": 7.98277,
+          "sd": 2.62991
+        }
+      },
+      "tie16": {
+        "hits": 1,
+        "offers": 4811,
+        "sources": {
+          "mean": 3.75451,
+          "sd": 1.87438
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 3.75451,
+          "sd": 1.87438
+        }
+      },
+      "tie32": {
+        "hits": 1,
+        "offers": 2326,
+        "sources": {
+          "mean": 1.84074,
+          "sd": 1.33407
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 1.84074,
+          "sd": 1.33407
+        }
+      },
+      "tie8": {
+        "hits": 7,
+        "offers": 9768,
+        "sources": {
+          "mean": 7.58104,
+          "sd": 2.57291
+        },
+        "unique": 7,
+        "uses": {
+          "mean": 7.58104,
+          "sd": 2.57291
+        }
+      }
+    },
+    "eligible": 61,
+    "n": 87,
+    "sources": 85
+  },
+  "gap": {
+    "before": 6,
+    "candidates": 12,
+    "choices": {
+      "rule16": {
+        "hits": 2,
+        "offers": 5139,
+        "sources": {
+          "mean": 0.80606,
+          "sd": 0.8662
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 0.80606,
+          "sd": 0.8662
+        }
+      },
+      "rule32": {
+        "hits": 0,
+        "offers": 2572,
+        "sources": {
+          "mean": 0.40835,
+          "sd": 0.62772
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 0.40835,
+          "sd": 0.62772
+        }
+      },
+      "rule8": {
+        "hits": 4,
+        "offers": 10188,
+        "sources": {
+          "mean": 1.58153,
+          "sd": 1.1707
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 1.58153,
+          "sd": 1.1707
+        }
+      },
+      "text16": {
+        "hits": 1,
+        "offers": 5228,
+        "sources": {
+          "mean": 0.82584,
+          "sd": 0.87604
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 0.82584,
+          "sd": 0.87604
+        }
+      },
+      "text32": {
+        "hits": 1,
+        "offers": 2577,
+        "sources": {
+          "mean": 0.4047,
+          "sd": 0.62497
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 0.4047,
+          "sd": 0.62497
+        }
+      },
+      "text8": {
+        "hits": 3,
+        "offers": 10261,
+        "sources": {
+          "mean": 1.64248,
+          "sd": 1.18982
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.64248,
+          "sd": 1.18982
+        }
+      },
+      "tie16": {
+        "hits": 0,
+        "offers": 4811,
+        "sources": {
+          "mean": 0.75844,
+          "sd": 0.84256
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 0.75844,
+          "sd": 0.84256
+        }
+      },
+      "tie32": {
+        "hits": 0,
+        "offers": 2326,
+        "sources": {
+          "mean": 0.36511,
+          "sd": 0.59468
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 0.36511,
+          "sd": 0.59468
+        }
+      },
+      "tie8": {
+        "hits": 1,
+        "offers": 9768,
+        "sources": {
+          "mean": 1.49454,
+          "sd": 1.14331
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 1.49454,
+          "sd": 1.14331
+        }
+      }
+    },
+    "eligible": 12,
+    "n": 22,
+    "sources": 22
+  },
+  "late": {
+    "before": 19,
+    "candidates": 188,
+    "choices": {
+      "rule16": {
+        "hits": 25,
+        "offers": 5139,
+        "sources": {
+          "mean": 12.30549,
+          "sd": 3.37545
+        },
+        "unique": 22,
+        "uses": {
+          "mean": 13.06156,
+          "sd": 3.69013
+        }
+      },
+      "rule32": {
+        "hits": 14,
+        "offers": 2572,
+        "sources": {
+          "mean": 6.22043,
+          "sd": 2.44129
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 6.61149,
+          "sd": 2.67365
+        }
+      },
+      "rule8": {
+        "hits": 43,
+        "offers": 10188,
+        "sources": {
+          "mean": 24.46601,
+          "sd": 4.5918
+        },
+        "unique": 39,
+        "uses": {
+          "mean": 25.98869,
+          "sd": 5.02585
+        }
+      },
+      "text16": {
+        "hits": 22,
+        "offers": 5228,
+        "sources": {
+          "mean": 12.66451,
+          "sd": 3.42075
+        },
+        "unique": 20,
+        "uses": {
+          "mean": 13.44301,
+          "sd": 3.74024
+        }
+      },
+      "text32": {
+        "hits": 13,
+        "offers": 2577,
+        "sources": {
+          "mean": 6.29956,
+          "sd": 2.45571
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 6.66988,
+          "sd": 2.67549
+        }
+      },
+      "text8": {
+        "hits": 43,
+        "offers": 10261,
+        "sources": {
+          "mean": 24.97877,
+          "sd": 4.63224
+        },
+        "unique": 41,
+        "uses": {
+          "mean": 26.54943,
+          "sd": 5.07424
+        }
+      },
+      "tie16": {
+        "hits": 11,
+        "offers": 4811,
+        "sources": {
+          "mean": 11.61996,
+          "sd": 3.28678
+        },
+        "unique": 10,
+        "uses": {
+          "mean": 12.3682,
+          "sd": 3.60693
+        }
+      },
+      "tie32": {
+        "hits": 3,
+        "offers": 2326,
+        "sources": {
+          "mean": 5.46565,
+          "sd": 2.29308
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 5.81467,
+          "sd": 2.51486
+        }
+      },
+      "tie8": {
+        "hits": 24,
+        "offers": 9768,
+        "sources": {
+          "mean": 23.49829,
+          "sd": 4.51418
+        },
+        "unique": 23,
+        "uses": {
+          "mean": 24.98161,
+          "sd": 4.94605
+        }
+      }
+    },
+    "eligible": 200,
+    "n": 247,
+    "sources": 233
+  },
+  "late_both": {
+    "before": 12,
+    "candidates": 109,
+    "choices": {
+      "rule16": {
+        "hits": 24,
+        "offers": 5139,
+        "sources": {
+          "mean": 7.16287,
+          "sd": 2.5794
+        },
+        "unique": 21,
+        "uses": {
+          "mean": 7.61135,
+          "sd": 2.8121
+        }
+      },
+      "rule32": {
+        "hits": 14,
+        "offers": 2572,
+        "sources": {
+          "mean": 3.61275,
+          "sd": 1.86369
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 3.8415,
+          "sd": 2.03342
+        }
+      },
+      "rule8": {
+        "hits": 40,
+        "offers": 10188,
+        "sources": {
+          "mean": 14.19566,
+          "sd": 3.50362
+        },
+        "unique": 36,
+        "uses": {
+          "mean": 15.094,
+          "sd": 3.8231
+        }
+      },
+      "text16": {
+        "hits": 21,
+        "offers": 5228,
+        "sources": {
+          "mean": 7.34294,
+          "sd": 2.60926
+        },
+        "unique": 19,
+        "uses": {
+          "mean": 7.79552,
+          "sd": 2.8414
+        }
+      },
+      "text32": {
+        "hits": 13,
+        "offers": 2577,
+        "sources": {
+          "mean": 3.65371,
+          "sd": 1.87341
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 3.86959,
+          "sd": 2.03348
+        }
+      },
+      "text8": {
+        "hits": 41,
+        "offers": 10261,
+        "sources": {
+          "mean": 14.54645,
+          "sd": 3.53986
+        },
+        "unique": 39,
+        "uses": {
+          "mean": 15.45873,
+          "sd": 3.86033
+        }
+      },
+      "tie16": {
+        "hits": 6,
+        "offers": 4811,
+        "sources": {
+          "mean": 6.6938,
+          "sd": 2.49956
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 7.12135,
+          "sd": 2.72902
+        }
+      },
+      "tie32": {
+        "hits": 2,
+        "offers": 2326,
+        "sources": {
+          "mean": 3.12423,
+          "sd": 1.73696
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 3.32143,
+          "sd": 1.89452
+        }
+      },
+      "tie8": {
+        "hits": 10,
+        "offers": 9768,
+        "sources": {
+          "mean": 13.59886,
+          "sd": 3.44049
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 14.45652,
+          "sd": 3.75306
+        }
+      }
+    },
+    "eligible": 116,
+    "n": 145,
+    "sources": 137
+  },
+  "late_effect": {
+    "before": 18,
+    "candidates": 182,
+    "choices": {
+      "rule16": {
+        "hits": 24,
+        "offers": 5139,
+        "sources": {
+          "mean": 11.9102,
+          "sd": 3.321
+        },
+        "unique": 21,
+        "uses": {
+          "mean": 12.60475,
+          "sd": 3.61685
+        }
+      },
+      "rule32": {
+        "hits": 14,
+        "offers": 2572,
+        "sources": {
+          "mean": 6.02042,
+          "sd": 2.40188
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 6.37902,
+          "sd": 2.62003
+        }
+      },
+      "rule8": {
+        "hits": 42,
+        "offers": 10188,
+        "sources": {
+          "mean": 23.68916,
+          "sd": 4.51855
+        },
+        "unique": 38,
+        "uses": {
+          "mean": 25.08698,
+          "sd": 4.92629
+        }
+      },
+      "text16": {
+        "hits": 21,
+        "offers": 5228,
+        "sources": {
+          "mean": 12.25527,
+          "sd": 3.36527
+        },
+        "unique": 19,
+        "uses": {
+          "mean": 12.96858,
+          "sd": 3.66504
+        }
+      },
+      "text32": {
+        "hits": 13,
+        "offers": 2577,
+        "sources": {
+          "mean": 6.10535,
+          "sd": 2.41767
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 6.44479,
+          "sd": 2.62378
+        }
+      },
+      "text8": {
+        "hits": 42,
+        "offers": 10261,
+        "sources": {
+          "mean": 24.17073,
+          "sd": 4.55714
+        },
+        "unique": 40,
+        "uses": {
+          "mean": 25.60971,
+          "sd": 4.97185
+        }
+      },
+      "tie16": {
+        "hits": 11,
+        "offers": 4811,
+        "sources": {
+          "mean": 11.24617,
+          "sd": 3.23374
+        },
+        "unique": 10,
+        "uses": {
+          "mean": 11.93027,
+          "sd": 3.53361
+        }
+      },
+      "tie32": {
+        "hits": 3,
+        "offers": 2326,
+        "sources": {
+          "mean": 5.28797,
+          "sd": 2.25567
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 5.60663,
+          "sd": 2.46316
+        }
+      },
+      "tie8": {
+        "hits": 22,
+        "offers": 9768,
+        "sources": {
+          "mean": 22.74629,
+          "sd": 4.44169
+        },
+        "unique": 21,
+        "uses": {
+          "mean": 24.10448,
+          "sd": 4.84666
+        }
+      }
+    },
+    "eligible": 193,
+    "n": 238,
+    "sources": 225
+  },
+  "late_fix": {
+    "before": 7,
+    "candidates": 118,
+    "choices": {
+      "rule16": {
+        "hits": 17,
+        "offers": 5139,
+        "sources": {
+          "mean": 7.57516,
+          "sd": 2.65187
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 8.00579,
+          "sd": 2.88934
+        }
+      },
+      "rule32": {
+        "hits": 10,
+        "offers": 2572,
+        "sources": {
+          "mean": 3.8681,
+          "sd": 1.92657
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 4.09532,
+          "sd": 2.10416
+        }
+      },
+      "rule8": {
+        "hits": 30,
+        "offers": 10188,
+        "sources": {
+          "mean": 15.1627,
+          "sd": 3.62059
+        },
+        "unique": 28,
+        "uses": {
+          "mean": 16.03678,
+          "sd": 3.94959
+        }
+      },
+      "text16": {
+        "hits": 17,
+        "offers": 5228,
+        "sources": {
+          "mean": 7.82438,
+          "sd": 2.69204
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 8.28066,
+          "sd": 2.93869
+        }
+      },
+      "text32": {
+        "hits": 10,
+        "offers": 2577,
+        "sources": {
+          "mean": 3.85356,
+          "sd": 1.92294
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 4.06979,
+          "sd": 2.09284
+        }
+      },
+      "text8": {
+        "hits": 30,
+        "offers": 10261,
+        "sources": {
+          "mean": 15.62454,
+          "sd": 3.66689
+        },
+        "unique": 28,
+        "uses": {
+          "mean": 16.54627,
+          "sd": 4.00649
+        }
+      },
+      "tie16": {
+        "hits": 7,
+        "offers": 4811,
+        "sources": {
+          "mean": 7.3534,
+          "sd": 2.6154
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 7.80235,
+          "sd": 2.86502
+        }
+      },
+      "tie32": {
+        "hits": 1,
+        "offers": 2326,
+        "sources": {
+          "mean": 3.46604,
+          "sd": 1.82673
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 3.67861,
+          "sd": 2.00201
+        }
+      },
+      "tie8": {
+        "hits": 14,
+        "offers": 9768,
+        "sources": {
+          "mean": 14.7677,
+          "sd": 3.58036
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 15.64361,
+          "sd": 3.91332
+        }
+      }
+    },
+    "eligible": 125,
+    "n": 153,
+    "sources": 145
+  },
+  "late_long": {
+    "before": 19,
+    "candidates": 139,
+    "choices": {
+      "rule16": {
+        "hits": 18,
+        "offers": 5139,
+        "sources": {
+          "mean": 8.97577,
+          "sd": 2.88606
+        },
+        "unique": 17,
+        "uses": {
+          "mean": 9.41394,
+          "sd": 3.10909
+        }
+      },
+      "rule32": {
+        "hits": 11,
+        "offers": 2572,
+        "sources": {
+          "mean": 4.57336,
+          "sd": 2.09475
+        },
+        "unique": 10,
+        "uses": {
+          "mean": 4.80105,
+          "sd": 2.25964
+        }
+      },
+      "rule8": {
+        "hits": 30,
+        "offers": 10188,
+        "sources": {
+          "mean": 17.94149,
+          "sd": 3.9371
+        },
+        "unique": 28,
+        "uses": {
+          "mean": 18.82445,
+          "sd": 4.24431
+        }
+      },
+      "text16": {
+        "hits": 16,
+        "offers": 5228,
+        "sources": {
+          "mean": 9.24959,
+          "sd": 2.92658
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 9.70916,
+          "sd": 3.15657
+        }
+      },
+      "text32": {
+        "hits": 12,
+        "offers": 2577,
+        "sources": {
+          "mean": 4.5893,
+          "sd": 2.09815
+        },
+        "unique": 11,
+        "uses": {
+          "mean": 4.80727,
+          "sd": 2.25616
+        }
+      },
+      "text8": {
+        "hits": 30,
+        "offers": 10261,
+        "sources": {
+          "mean": 18.27717,
+          "sd": 3.96824
+        },
+        "unique": 29,
+        "uses": {
+          "mean": 19.1928,
+          "sd": 4.28282
+        }
+      },
+      "tie16": {
+        "hits": 9,
+        "offers": 4811,
+        "sources": {
+          "mean": 8.62138,
+          "sd": 2.83235
+        },
+        "unique": 8,
+        "uses": {
+          "mean": 9.06564,
+          "sd": 3.06261
+        }
+      },
+      "tie32": {
+        "hits": 1,
+        "offers": 2326,
+        "sources": {
+          "mean": 4.15678,
+          "sd": 2.00019
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 4.36958,
+          "sd": 2.16179
+        }
+      },
+      "tie8": {
+        "hits": 19,
+        "offers": 9768,
+        "sources": {
+          "mean": 17.38942,
+          "sd": 3.88539
+        },
+        "unique": 18,
+        "uses": {
+          "mean": 18.2652,
+          "sd": 4.19454
+        }
+      }
+    },
+    "eligible": 146,
+    "n": 185,
+    "sources": 176
+  },
+  "late_older": {
+    "before": 19,
+    "candidates": 59,
+    "choices": {
+      "rule16": {
+        "hits": 7,
+        "offers": 5139,
+        "sources": {
+          "mean": 3.88852,
+          "sd": 1.90214
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 3.95003,
+          "sd": 1.94703
+        }
+      },
+      "rule32": {
+        "hits": 6,
+        "offers": 2572,
+        "sources": {
+          "mean": 1.97524,
+          "sd": 1.37922
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 2.0077,
+          "sd": 1.41289
+        }
+      },
+      "rule8": {
+        "hits": 9,
+        "offers": 10188,
+        "sources": {
+          "mean": 7.72241,
+          "sd": 2.58577
+        },
+        "unique": 8,
+        "uses": {
+          "mean": 7.84728,
+          "sd": 2.64826
+        }
+      },
+      "text16": {
+        "hits": 6,
+        "offers": 5228,
+        "sources": {
+          "mean": 4.00772,
+          "sd": 1.92905
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 4.07291,
+          "sd": 1.97576
+        }
+      },
+      "text32": {
+        "hits": 5,
+        "offers": 2577,
+        "sources": {
+          "mean": 2.04203,
+          "sd": 1.40129
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 2.07292,
+          "sd": 1.43291
+        }
+      },
+      "text8": {
+        "hits": 11,
+        "offers": 10261,
+        "sources": {
+          "mean": 7.79159,
+          "sd": 2.59575
+        },
+        "unique": 10,
+        "uses": {
+          "mean": 7.92327,
+          "sd": 2.66086
+        }
+      },
+      "tie16": {
+        "hits": 3,
+        "offers": 4811,
+        "sources": {
+          "mean": 3.63989,
+          "sd": 1.84501
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 3.70403,
+          "sd": 1.89307
+        }
+      },
+      "tie32": {
+        "hits": 0,
+        "offers": 2326,
+        "sources": {
+          "mean": 1.73556,
+          "sd": 1.29573
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 1.76593,
+          "sd": 1.3293
+        }
+      },
+      "tie8": {
+        "hits": 7,
+        "offers": 9768,
+        "sources": {
+          "mean": 7.36333,
+          "sd": 2.53455
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 7.48846,
+          "sd": 2.59839
+        }
+      }
+    },
+    "eligible": 60,
+    "n": 85,
+    "sources": 83
+  },
+  "late_outside": {
+    "before": 9,
+    "candidates": 125,
+    "choices": {
+      "rule16": {
+        "hits": 15,
+        "offers": 5139,
+        "sources": {
+          "mean": 8.42984,
+          "sd": 2.79561
+        },
+        "unique": 14,
+        "uses": {
+          "mean": 8.69376,
+          "sd": 2.92466
+        }
+      },
+      "rule32": {
+        "hits": 8,
+        "offers": 2572,
+        "sources": {
+          "mean": 4.1754,
+          "sd": 2.00334
+        },
+        "unique": 8,
+        "uses": {
+          "mean": 4.30678,
+          "sd": 2.09617
+        }
+      },
+      "rule8": {
+        "hits": 26,
+        "offers": 10188,
+        "sources": {
+          "mean": 16.59925,
+          "sd": 3.78311
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 17.12299,
+          "sd": 3.95919
+        }
+      },
+      "text16": {
+        "hits": 11,
+        "offers": 5228,
+        "sources": {
+          "mean": 8.55797,
+          "sd": 2.81513
+        },
+        "unique": 11,
+        "uses": {
+          "mean": 8.815,
+          "sd": 2.94028
+        }
+      },
+      "text32": {
+        "hits": 6,
+        "offers": 2577,
+        "sources": {
+          "mean": 4.35348,
+          "sd": 2.04332
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 4.47669,
+          "sd": 2.12903
+        }
+      },
+      "text8": {
+        "hits": 23,
+        "offers": 10261,
+        "sources": {
+          "mean": 16.68322,
+          "sd": 3.79096
+        },
+        "unique": 23,
+        "uses": {
+          "mean": 17.20048,
+          "sd": 3.96487
+        }
+      },
+      "tie16": {
+        "hits": 5,
+        "offers": 4811,
+        "sources": {
+          "mean": 7.57939,
+          "sd": 2.66137
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 7.81453,
+          "sd": 2.78312
+        }
+      },
+      "tie32": {
+        "hits": 1,
+        "offers": 2326,
+        "sources": {
+          "mean": 3.55256,
+          "sd": 1.85293
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 3.65865,
+          "sd": 1.93447
+        }
+      },
+      "tie8": {
+        "hits": 16,
+        "offers": 9768,
+        "sources": {
+          "mean": 15.61504,
+          "sd": 3.68687
+        },
+        "unique": 16,
+        "uses": {
+          "mean": 16.09731,
+          "sd": 3.85516
+        }
+      }
+    },
+    "eligible": 129,
+    "n": 149,
+    "sources": 145
+  },
+  "late_precedent": {
+    "before": 4,
+    "candidates": 43,
+    "choices": {
+      "rule16": {
+        "hits": 4,
+        "offers": 5139,
+        "sources": {
+          "mean": 2.89306,
+          "sd": 1.64105
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 3.02798,
+          "sd": 1.75224
+        }
+      },
+      "rule32": {
+        "hits": 1,
+        "offers": 2572,
+        "sources": {
+          "mean": 1.41279,
+          "sd": 1.16791
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 1.47649,
+          "sd": 1.24457
+        }
+      },
+      "rule8": {
+        "hits": 7,
+        "offers": 10188,
+        "sources": {
+          "mean": 5.71676,
+          "sd": 2.22398
+        },
+        "unique": 7,
+        "uses": {
+          "mean": 5.9773,
+          "sd": 2.37183
+        }
+      },
+      "text16": {
+        "hits": 1,
+        "offers": 5228,
+        "sources": {
+          "mean": 2.94114,
+          "sd": 1.65366
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 3.06888,
+          "sd": 1.75874
+        }
+      },
+      "text32": {
+        "hits": 1,
+        "offers": 2577,
+        "sources": {
+          "mean": 1.48349,
+          "sd": 1.1953
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 1.54148,
+          "sd": 1.26396
+        }
+      },
+      "text8": {
+        "hits": 6,
+        "offers": 10261,
+        "sources": {
+          "mean": 5.76455,
+          "sd": 2.23178
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 6.02808,
+          "sd": 2.38053
+        }
+      },
+      "tie16": {
+        "hits": 1,
+        "offers": 4811,
+        "sources": {
+          "mean": 2.6188,
+          "sd": 1.56697
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 2.73542,
+          "sd": 1.66875
+        }
+      },
+      "tie32": {
+        "hits": 0,
+        "offers": 2326,
+        "sources": {
+          "mean": 1.20202,
+          "sd": 1.07983
+        },
+        "unique": 0,
+        "uses": {
+          "mean": 1.24841,
+          "sd": 1.14083
+        }
+      },
+      "tie8": {
+        "hits": 5,
+        "offers": 9768,
+        "sources": {
+          "mean": 5.37675,
+          "sd": 2.16719
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 5.60891,
+          "sd": 2.30462
+        }
+      }
+    },
+    "eligible": 45,
+    "n": 53,
+    "sources": 51
+  },
+  "late_reason": {
+    "before": 12,
+    "candidates": 111,
+    "choices": {
+      "rule16": {
+        "hits": 25,
+        "offers": 5139,
+        "sources": {
+          "mean": 7.28846,
+          "sd": 2.60187
+        },
+        "unique": 22,
+        "uses": {
+          "mean": 7.79846,
+          "sd": 2.86291
+        }
+      },
+      "rule32": {
+        "hits": 14,
+        "offers": 2572,
+        "sources": {
+          "mean": 3.67779,
+          "sd": 1.88031
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 3.93901,
+          "sd": 2.07137
+        }
+      },
+      "rule8": {
+        "hits": 41,
+        "offers": 10188,
+        "sources": {
+          "mean": 14.44688,
+          "sd": 3.53449
+        },
+        "unique": 37,
+        "uses": {
+          "mean": 15.47009,
+          "sd": 3.89341
+        }
+      },
+      "text16": {
+        "hits": 22,
+        "offers": 5228,
+        "sources": {
+          "mean": 7.47413,
+          "sd": 2.63239
+        },
+        "unique": 20,
+        "uses": {
+          "mean": 7.99189,
+          "sd": 2.89417
+        }
+      },
+      "text32": {
+        "hits": 13,
+        "offers": 2577,
+        "sources": {
+          "mean": 3.71774,
+          "sd": 1.8897
+        },
+        "unique": 12,
+        "uses": {
+          "mean": 3.96451,
+          "sd": 2.07014
+        }
+      },
+      "text8": {
+        "hits": 42,
+        "offers": 10261,
+        "sources": {
+          "mean": 14.80654,
+          "sd": 3.57133
+        },
+        "unique": 40,
+        "uses": {
+          "mean": 15.8505,
+          "sd": 3.93272
+        }
+      },
+      "tie16": {
+        "hits": 6,
+        "offers": 4811,
+        "sources": {
+          "mean": 6.82007,
+          "sd": 2.52285
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 7.31176,
+          "sd": 2.78267
+        }
+      },
+      "tie32": {
+        "hits": 2,
+        "offers": 2326,
+        "sources": {
+          "mean": 3.18733,
+          "sd": 1.75428
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 3.41488,
+          "sd": 1.93322
+        }
+      },
+      "tie8": {
+        "hits": 10,
+        "offers": 9768,
+        "sources": {
+          "mean": 13.84951,
+          "sd": 3.47186
+        },
+        "unique": 9,
+        "uses": {
+          "mean": 14.8323,
+          "sd": 3.82469
+        }
+      }
+    },
+    "eligible": 119,
+    "n": 148,
+    "sources": 139
+  },
+  "late_revision": {
+    "before": 8,
+    "candidates": 30,
+    "choices": {
+      "rule16": {
+        "hits": 4,
+        "offers": 5139,
+        "sources": {
+          "mean": 2.02779,
+          "sd": 1.3729
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 2.02779,
+          "sd": 1.3729
+        }
+      },
+      "rule32": {
+        "hits": 3,
+        "offers": 2572,
+        "sources": {
+          "mean": 1.03968,
+          "sd": 1.00047
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.03968,
+          "sd": 1.00047
+        }
+      },
+      "rule8": {
+        "hits": 6,
+        "offers": 10188,
+        "sources": {
+          "mean": 3.97461,
+          "sd": 1.85442
+        },
+        "unique": 6,
+        "uses": {
+          "mean": 3.97461,
+          "sd": 1.85442
+        }
+      },
+      "text16": {
+        "hits": 4,
+        "offers": 5228,
+        "sources": {
+          "mean": 2.09347,
+          "sd": 1.39338
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 2.09347,
+          "sd": 1.39338
+        }
+      },
+      "text32": {
+        "hits": 2,
+        "offers": 2577,
+        "sources": {
+          "mean": 1.05861,
+          "sd": 1.00904
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 1.05861,
+          "sd": 1.00904
+        }
+      },
+      "text8": {
+        "hits": 7,
+        "offers": 10261,
+        "sources": {
+          "mean": 3.97508,
+          "sd": 1.85454
+        },
+        "unique": 7,
+        "uses": {
+          "mean": 3.97508,
+          "sd": 1.85454
+        }
+      },
+      "tie16": {
+        "hits": 3,
+        "offers": 4811,
+        "sources": {
+          "mean": 1.83042,
+          "sd": 1.30954
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.83042,
+          "sd": 1.30954
+        }
+      },
+      "tie32": {
+        "hits": 2,
+        "offers": 2326,
+        "sources": {
+          "mean": 0.88766,
+          "sd": 0.92712
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 0.88766,
+          "sd": 0.92712
+        }
+      },
+      "tie8": {
+        "hits": 5,
+        "offers": 9768,
+        "sources": {
+          "mean": 3.72908,
+          "sd": 1.80522
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 3.72908,
+          "sd": 1.80522
+        }
+      }
+    },
+    "eligible": 30,
+    "n": 41,
+    "sources": 41
+  },
+  "late_sample": {
+    "before": 332,
+    "candidates": 244,
+    "choices": {
+      "rule16": {
+        "hits": 29,
+        "offers": 5139,
+        "sources": {
+          "mean": 16.20608,
+          "sd": 3.869
+        },
+        "unique": 26,
+        "uses": {
+          "mean": 17.23343,
+          "sd": 4.23612
+        }
+      },
+      "rule32": {
+        "hits": 16,
+        "offers": 2572,
+        "sources": {
+          "mean": 8.09879,
+          "sd": 2.78378
+        },
+        "unique": 15,
+        "uses": {
+          "mean": 8.6189,
+          "sd": 3.05111
+        }
+      },
+      "rule8": {
+        "hits": 50,
+        "offers": 10188,
+        "sources": {
+          "mean": 32.04796,
+          "sd": 5.24816
+        },
+        "unique": 46,
+        "uses": {
+          "mean": 34.11431,
+          "sd": 5.75454
+        }
+      },
+      "text16": {
+        "hits": 26,
+        "offers": 5228,
+        "sources": {
+          "mean": 16.54294,
+          "sd": 3.90611
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 17.60264,
+          "sd": 4.28054
+        }
+      },
+      "text32": {
+        "hits": 15,
+        "offers": 2577,
+        "sources": {
+          "mean": 8.23281,
+          "sd": 2.80523
+        },
+        "unique": 14,
+        "uses": {
+          "mean": 8.75084,
+          "sd": 3.06915
+        }
+      },
+      "text8": {
+        "hits": 50,
+        "offers": 10261,
+        "sources": {
+          "mean": 32.4965,
+          "sd": 5.27925
+        },
+        "unique": 48,
+        "uses": {
+          "mean": 34.61918,
+          "sd": 5.7944
+        }
+      },
+      "tie16": {
+        "hits": 14,
+        "offers": 4811,
+        "sources": {
+          "mean": 15.01187,
+          "sd": 3.73427
+        },
+        "unique": 13,
+        "uses": {
+          "mean": 15.9905,
+          "sd": 4.09845
+        }
+      },
+      "tie32": {
+        "hits": 5,
+        "offers": 2326,
+        "sources": {
+          "mean": 7.05561,
+          "sd": 2.60432
+        },
+        "unique": 5,
+        "uses": {
+          "mean": 7.50915,
+          "sd": 2.85506
+        }
+      },
+      "tie8": {
+        "hits": 31,
+        "offers": 9768,
+        "sources": {
+          "mean": 30.46938,
+          "sd": 5.13784
+        },
+        "unique": 29,
+        "uses": {
+          "mean": 32.44832,
+          "sd": 5.63685
+        }
+      }
+    },
+    "eligible": 260,
+    "n": 653,
+    "sources": 558
+  },
+  "late_undo": {
+    "before": 0,
+    "candidates": 22,
+    "choices": {
+      "rule16": {
+        "hits": 2,
+        "offers": 5139,
+        "sources": {
+          "mean": 1.48239,
+          "sd": 1.17482
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 1.48239,
+          "sd": 1.17482
+        }
+      },
+      "rule32": {
+        "hits": 1,
+        "offers": 2572,
+        "sources": {
+          "mean": 0.75103,
+          "sd": 0.85123
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 0.75103,
+          "sd": 0.85123
+        }
+      },
+      "rule8": {
+        "hits": 4,
+        "offers": 10188,
+        "sources": {
+          "mean": 2.93807,
+          "sd": 1.59438
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 2.93807,
+          "sd": 1.59438
+        }
+      },
+      "text16": {
+        "hits": 3,
+        "offers": 5228,
+        "sources": {
+          "mean": 1.50832,
+          "sd": 1.18426
+        },
+        "unique": 3,
+        "uses": {
+          "mean": 1.50832,
+          "sd": 1.18426
+        }
+      },
+      "text32": {
+        "hits": 1,
+        "offers": 2577,
+        "sources": {
+          "mean": 0.74747,
+          "sd": 0.84915
+        },
+        "unique": 1,
+        "uses": {
+          "mean": 0.74747,
+          "sd": 0.84915
+        }
+      },
+      "text8": {
+        "hits": 4,
+        "offers": 10261,
+        "sources": {
+          "mean": 2.93906,
+          "sd": 1.59468
+        },
+        "unique": 4,
+        "uses": {
+          "mean": 2.93906,
+          "sd": 1.59468
+        }
+      },
+      "tie16": {
+        "hits": 2,
+        "offers": 4811,
+        "sources": {
+          "mean": 1.3459,
+          "sd": 1.12354
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 1.3459,
+          "sd": 1.12354
+        }
+      },
+      "tie32": {
+        "hits": 2,
+        "offers": 2326,
+        "sources": {
+          "mean": 0.65204,
+          "sd": 0.79483
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 0.65204,
+          "sd": 0.79483
+        }
+      },
+      "tie8": {
+        "hits": 2,
+        "offers": 9768,
+        "sources": {
+          "mean": 2.76264,
+          "sd": 1.55349
+        },
+        "unique": 2,
+        "uses": {
+          "mean": 2.76264,
+          "sd": 1.55349
+        }
+      }
+    },
+    "eligible": 22,
+    "n": 31,
+    "sources": 31
+  },
+  "pairs": {
+    "before": 875,
+    "candidates": 377,
+    "choices": {
+      "rule16": {
+        "hits": 46,
+        "offers": 5139,
+        "sources": {
+          "mean": 25.76529,
+          "sd": 4.85022
+        },
+        "unique": 42,
+        "uses": {
+          "mean": 27.34945,
+          "sd": 5.31741
+        }
+      },
+      "rule32": {
+        "hits": 25,
+        "offers": 2572,
+        "sources": {
+          "mean": 12.7184,
+          "sd": 3.47188
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 13.49983,
+          "sd": 3.80509
+        }
+      },
+      "rule8": {
+        "hits": 80,
+        "offers": 10188,
+        "sources": {
+          "mean": 50.45013,
+          "sd": 6.54489
+        },
+        "unique": 73,
+        "uses": {
+          "mean": 53.59645,
+          "sd": 7.18403
+        }
+      },
+      "text16": {
+        "hits": 40,
+        "offers": 5228,
+        "sources": {
+          "mean": 25.98747,
+          "sd": 4.87048
+        },
+        "unique": 37,
+        "uses": {
+          "mean": 27.59493,
+          "sd": 5.34177
+        }
+      },
+      "text32": {
+        "hits": 21,
+        "offers": 2577,
+        "sources": {
+          "mean": 12.98907,
+          "sd": 3.50579
+        },
+        "unique": 20,
+        "uses": {
+          "mean": 13.76372,
+          "sd": 3.83168
+        }
+      },
+      "text8": {
+        "hits": 74,
+        "offers": 10261,
+        "sources": {
+          "mean": 50.15672,
+          "sd": 6.52985
+        },
+        "unique": 71,
+        "uses": {
+          "mean": 53.32056,
+          "sd": 7.17378
+        }
+      },
+      "tie16": {
+        "hits": 26,
+        "offers": 4811,
+        "sources": {
+          "mean": 23.09228,
+          "sd": 4.61227
+        },
+        "unique": 24,
+        "uses": {
+          "mean": 24.55476,
+          "sd": 5.06868
+        }
+      },
+      "tie32": {
+        "hits": 12,
+        "offers": 2326,
+        "sources": {
+          "mean": 10.89567,
+          "sd": 3.22354
+        },
+        "unique": 11,
+        "uses": {
+          "mean": 11.59068,
+          "sd": 3.54591
+        }
+      },
+      "tie8": {
+        "hits": 52,
+        "offers": 9768,
+        "sources": {
+          "mean": 47.09501,
+          "sd": 6.3604
+        },
+        "unique": 49,
+        "uses": {
+          "mean": 50.08509,
+          "sd": 6.99167
+        }
+      }
+    },
+    "eligible": 401,
+    "n": 1403,
+    "sources": 1110
+  }
+}

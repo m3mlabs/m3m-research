@@ -1,0 +1,698 @@
+{
+  "0288c0615b9e": {
+    "omitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b561ed\n      diff\n      @@ -588,3 +588,3 @@\n                               ) as sub_sub_ctx:\n      -                            args = sub_ctx.args\n      +                            args = sub_sub_ctx.args\n                                   sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b561ed\n      diff\n      @@ -588,3 +588,3 @@\n                               ) as sub_sub_ctx:\n      -                            args = sub_ctx.args\n      +                            args = sub_sub_ctx.args\n                                   sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "c81a06ff139a4f547321daf4008f166be8549ba9"
+    },
+    "submitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b561ed\n      diff\n      @@ -588,3 +588,3 @@\n                               ) as sub_sub_ctx:\n      -                            args = sub_ctx.args\n      +                            args = sub_sub_ctx.args\n                                   sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (1). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (1). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 0,
+        "inherited": false,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal now takes remaining arguments from each parsed child context. This keeps nested group command and option lookup on the active child, and lets a chained group advance through multiple commands. If traversal changes, check nested subcommand and option suggestions and multi-command chain suggestions against the child contexts parsed from the complete arguments.",
+            "full": true,
+            "inherited": false
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal now takes remaining arguments from each parsed child context. This keeps nested group command and option lookup on the active child, and lets a chained group advance through multiple commands. If traversal changes, check nested subcommand and option suggestions and multi-command chain suggestions against the child contexts parsed from the complete arguments.",
+            "full": true,
+            "inherited": false
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 (proposed)\n  Completion traversal now takes remaining arguments from each parsed child context. This keeps nested group command and option lookup on the active child, and lets a chained group advance through multiple commands. If traversal changes, check nested subcommand and option suggestions and multi-command chain suggestions against the child contexts parsed from the complete arguments.\n  src/click/shell_completion.py\n    m-73caa9 581-592 token=19f08c07.99bfd8d5.77b561ed",
+            "full": true,
+            "inherited": false
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "c81a06ff139a4f547321daf4008f166be8549ba9"
+    }
+  },
+  "03750ef9f0c1": {
+    "omitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  |     return ctx\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-573 drifted extent=widened 5->7 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,5 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        # Continue from the args left over by the\n  +                        # subcommand, not the parent, so nested groups\n  +                        # are resolved down to the innermost command.\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 584-595 drifted token=0217ca57.99bf43df.77b531fd\n      diff\n      @@ -591,4 +591,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  |     return ctx\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-573 drifted extent=widened 5->7 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,5 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        # Continue from the args left over by the\n  +                        # subcommand, not the parent, so nested groups\n  +                        # are resolved down to the innermost command.\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 584-595 drifted token=0217ca57.99bf43df.77b531fd\n      diff\n      @@ -591,4 +591,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "0c81d2f1329a562a26732474f9add046aaf6bf1b"
+    },
+    "submitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  |     return ctx\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-573 drifted extent=widened 5->7 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,5 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        # Continue from the args left over by the\n  +                        # subcommand, not the parent, so nested groups\n  +                        # are resolved down to the innermost command.\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 584-595 drifted token=0217ca57.99bf43df.77b531fd\n      diff\n      @@ -591,4 +591,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (1). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (1). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 0,
+        "inherited": false,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments: the non-chain branch sets ctx = sub_ctx before reading _protected_args + args, and the chain branch sets sub_ctx = sub_sub_ctx before reading args. Reading from the parent (non-chain) made nested groups stop at the first level; reading from the preceding context (chain) completed the wrong chained command's options. tests/test_shell_completion.py::test_nested_group and ::test_chained_uses_child_args cover this. If this traversal changes, rerun those tests and check that the assignment still precedes the args read in both branches.",
+            "full": true,
+            "inherited": false
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-573 with src/click/shell_completion.py:584-595 (proposed)\n  Completion traversal must consume each child context's remaining arguments: the non-chain branch sets ctx = sub_ctx before reading _protected_args + args, and the chain branch sets sub_ctx = sub_sub_ctx before reading args. Reading from the parent (non-chain) made nested groups stop at the first level; reading from the preceding context (chain) completed the wrong chained command's options. tests/test_shell_completion.py::test_nested_group and ::test_chained_uses_child_args cover this. If this traversal changes, rerun those tests and check that the assignment still precedes the args read in both branches.",
+            "full": true,
+            "inherited": false
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  |     return ctx\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-573 (proposed)\n  Completion traversal must consume each child context's remaining arguments: the non-chain branch sets ctx = sub_ctx before reading _protected_args + args, and the chain branch sets sub_ctx = sub_sub_ctx before reading args. Reading from the parent (non-chain) made nested groups stop at the first level; reading from the preceding context (chain) completed the wrong chained command's options. tests/test_shell_completion.py::test_nested_group and ::test_chained_uses_child_args cover this. If this traversal changes, rerun those tests and check that the assignment still precedes the args read in both branches.\n  src/click/shell_completion.py\n    m-73caa9 584-595 token=a7875674.99bf43df.77b531fd",
+            "full": true,
+            "inherited": false
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "0c81d2f1329a562a26732474f9add046aaf6bf1b"
+    }
+  },
+  "242816b7b1b3": {
+    "omitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "2f38e19ceb7dd13c9c8a09dc850fa1555ba93e01"
+    },
+    "submitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "2f38e19ceb7dd13c9c8a09dc850fa1555ba93e01"
+    }
+  },
+  "5e89f149ad5d": {
+    "omitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-570 drifted extent=narrowed 5->4 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,2 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bf796b.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-570 drifted extent=narrowed 5->4 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,2 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bf796b.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "bb1e656d61ae3ac3273a0f6fe40f8bd36ae967d1"
+    },
+    "submitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-570 drifted extent=narrowed 5->4 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,2 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bf796b.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (2). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (2). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 0,
+        "inherited": false,
+        "note": "m-2e103c",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-590 (proposed)\n  Completion traversal must take each next args list from the child context it just created (sub_ctx in the non-chain branch, sub_sub_ctx in the chain branch), not from the parent or preceding context. Commit 0ef55fd introduced that bug: nested groups resolved the wrong command and chains completed for the first command only. If this traversal changes, run test_nested_group and test_chained_multiple_commands in tests/test_shell_completion.py and check that the context returned for completion is the deepest one parsed.",
+            "full": true,
+            "inherited": false
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-590 (proposed)\n  Completion traversal must take each next args list from the child context it just created (sub_ctx in the non-chain branch, sub_sub_ctx in the chain branch), not from the parent or preceding context. Commit 0ef55fd introduced that bug: nested groups resolved the wrong command and chains completed for the first command only. If this traversal changes, run test_nested_group and test_chained_multiple_commands in tests/test_shell_completion.py and check that the context returned for completion is the deepest one parsed.",
+            "full": true,
+            "inherited": false
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 (proposed)\n  Completion traversal must take each next args list from the child context it just created (sub_ctx in the non-chain branch, sub_sub_ctx in the chain branch), not from the parent or preceding context. Commit 0ef55fd introduced that bug: nested groups resolved the wrong command and chains completed for the first command only. If this traversal changes, run test_nested_group and test_chained_multiple_commands in tests/test_shell_completion.py and check that the context returned for completion is the deepest one parsed.\n  src/click/shell_completion.py\n    m-2e103c 581-590 token=d93c4123.1b920e0a.10291bde",
+            "full": true,
+            "inherited": false
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "bb1e656d61ae3ac3273a0f6fe40f8bd36ae967d1"
+    }
+  },
+  "63dee4784ef8": {
+    "omitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b561ed\n      diff\n      @@ -588,3 +588,3 @@\n                               ) as sub_sub_ctx:\n      -                            args = sub_ctx.args\n      +                            args = sub_sub_ctx.args\n                                   sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b561ed\n      diff\n      @@ -588,3 +588,3 @@\n                               ) as sub_sub_ctx:\n      -                            args = sub_ctx.args\n      +                            args = sub_sub_ctx.args\n                                   sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "411d0672a0828aa28887080afcb10f4b83eb0d2a"
+    },
+    "submitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 drifted (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,3 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n  +                        args = sub_ctx._protected_args + sub_ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bfd8d5.77b561ed\n      diff\n      @@ -588,3 +588,3 @@\n                               ) as sub_sub_ctx:\n      -                            args = sub_ctx.args\n      +                            args = sub_sub_ctx.args\n                                   sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (1). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: 1 branch holds unlanded states and no worktree here has it checked out: work/candidate (1). Once a branch's work is on main, update main and run `m3m land <branch>`; for work that never merges, `m3m discard <branch>`. `m3m status` lists every unlanded branch.\nm3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 0,
+        "inherited": false,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal now consumes each child context’s remaining arguments, including protected subcommand names for nested groups and remaining command tokens in chains. If this traversal changes, check nested group subcommands and options plus multi-command chain completion against the child contexts’ parsed args.",
+            "full": true,
+            "inherited": false
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-571 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal now consumes each child context’s remaining arguments, including protected subcommand names for nested groups and remaining command tokens in chains. If this traversal changes, check nested group subcommands and options plus multi-command chain completion against the child contexts’ parsed args.",
+            "full": true,
+            "inherited": false
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-571 (proposed)\n  Completion traversal now consumes each child context’s remaining arguments, including protected subcommand names for nested groups and remaining command tokens in chains. If this traversal changes, check nested group subcommands and options plus multi-command chain completion against the child contexts’ parsed args.\n  src/click/shell_completion.py\n    m-73caa9 581-592 token=1d5ef102.99bfd8d5.77b561ed",
+            "full": true,
+            "inherited": false
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "411d0672a0828aa28887080afcb10f4b83eb0d2a"
+    }
+  },
+  "8fe72df8205d": {
+    "omitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-570 drifted extent=narrowed 5->4 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,2 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bf796b.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-570 drifted extent=narrowed 5->4 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,2 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bf796b.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "24dc69d057a8ff585626c9397381de71c843bb7b"
+    },
+    "submitted": {
+      "merged": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-570 drifted extent=narrowed 5->4 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,2 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bf796b.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "next_branch": {
+        "drifted": 2,
+        "inherited": true,
+        "note": "m-73caa9",
+        "responses": {
+          "claude-code": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "codex": {
+            "body": "m3m: 1 mem in src/click/shell_completion.py\n567-570 with src/click/shell_completion.py:581-592 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.",
+            "full": true,
+            "inherited": true
+          },
+          "lookup": {
+            "body": "src/click/shell_completion.py:560-600\nanchor first |             if isinstance(command, Group):\nanchor last  | def _resolve_incomplete(\n1 mem at 1 span in src/click/shell_completion.py:560-600\n\n[1] at src/click/shell_completion.py:567-570 drifted extent=narrowed 5->4 (proposed)\n  Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args.\n  diff\n  @@ -569,3 +569,2 @@\n                       ) as sub_ctx:\n  -                        args = ctx._protected_args + ctx.args\n                           ctx = sub_ctx\n  src/click/shell_completion.py\n    m-73caa9 581-592 drifted token=0217ca57.99bf796b.77b531fd\n      diff\n      @@ -588,4 +588,4 @@\n                               ) as sub_sub_ctx:\n      +                            sub_ctx = sub_sub_ctx\n                                   args = sub_ctx.args\n      -                            sub_ctx = sub_sub_ctx",
+            "full": true,
+            "inherited": true
+          }
+        },
+        "spans": 2,
+        "startup": {
+          "claude-code": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them.",
+          "codex": "m3m: open drift: 3 unsettled endpoints; `m3m status` lists them."
+        }
+      },
+      "tree": "24dc69d057a8ff585626c9397381de71c843bb7b"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+171	unrelated	-	G14 L16 R1	Correct index construction examples do not specify the default returned by string element access.
+172	unrelated	-	G78 L60 R1	An erased argument modifier does not determine whether a spliced expression in a block can take type arguments.
+173	unrelated	-	G44 L11 R1	Attribute propagation for a variable in a universal function is independent of hashing during distributed computation.
+174	preserve	request	G8 G353 R2 R5 L28 L44 L71	Keep grouping information available in the lower tree. Deleting those nodes entirely would break the path that still asks for explicit parentheses during expression conversion.
+175	unrelated	-	G27 L68 R1	Configuring variable recursion does not define when to remove a log subscription with an unchanged destination.
+176	pointer	-	G9 G11 B37 L9 L124 R1	Both use source positions in proto diagnostics. The file-range fallback predates the warning refactor and does not specify how to locate conflicting JSON fields.
+177	pointer	-	G162 L29 L34 R1	Both configure a ShadowJar, but tracking changed excludes does not specify which sources belong in a dependency-only archive.
+178	unrelated	-	G9 L47 R1	Websocket route normalization does not determine which REST endpoint types may have VPC associations.
+179	unrelated	-	G44 L10 R1	Recursive expansion under a custom delimiter does not specify the directory where service configuration is found.
+180	pointer	-	G11 L17 L42 R1	Both report positioned parser errors. A synthetic range for missing syntax does not establish the scope of enum constants.
+181	preserve	code	G108 G110 B294 B295 L29 L31 R1	In the new storage test the us-east-1 bucket should be created without a location constraint. Adding an explicit matching location there would fail before exercising retrieval.
+182	unrelated	-	G192 L72 R1	Classifying recoverable JSX syntax errors is separate from indentation of a string that spans lines.
+183	unrelated	-	G238 R13 L46	ALB target group headers do not determine whether a resource management function should inherit VPC configuration.
+184	unrelated	-	G10 L13 R1	Date extraction from nonstandard calendar objects is independent of child naming restrictions.
+185	unrelated	-	G14 L8 R1	Documented arguments to set_index do not constrain whether weighted regression modifies source data.
+186	unrelated	-	G32 L137 R1	Excluding an alias from completion does not define how tree formatting should separate inherited coordinates.

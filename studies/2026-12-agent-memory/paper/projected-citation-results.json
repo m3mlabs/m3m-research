@@ -1,0 +1,834 @@
+{
+  "claim": {
+    "changed5": [],
+    "checked": 50,
+    "cost": {
+      "fresh": 14,
+      "fresh_extra": 1,
+      "pending": 9844,
+      "raised": 280,
+      "raised_extra": 253,
+      "repeat": 266
+    },
+    "earlier_fresh": 11,
+    "fresh": 13,
+    "fresh_appended": 31,
+    "git_5": 250,
+    "linked": 25,
+    "n": 50,
+    "pending": 20,
+    "previously": 46,
+    "projects": 15,
+    "proposed": 42,
+    "raised": 24,
+    "raised_appended": 33,
+    "rank_limit": 27,
+    "ranks": {
+      "1": {
+        "four": 21,
+        "fresh_up": 23,
+        "fresh_up_diff": {
+          "both": 21,
+          "neither": 27,
+          "only_left": 0,
+          "only_right": 2
+        },
+        "raised_up": 25,
+        "raised_up_diff": {
+          "both": 18,
+          "neither": 22,
+          "only_left": 3,
+          "only_right": 7
+        }
+      },
+      "20": {
+        "four": 42,
+        "fresh_up": 42,
+        "fresh_up_diff": {
+          "both": 42,
+          "neither": 8,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 39,
+        "raised_up_diff": {
+          "both": 39,
+          "neither": 8,
+          "only_left": 3,
+          "only_right": 0
+        }
+      },
+      "5": {
+        "four": 30,
+        "fresh_up": 31,
+        "fresh_up_diff": {
+          "both": 30,
+          "neither": 19,
+          "only_left": 0,
+          "only_right": 1
+        },
+        "raised_up": 30,
+        "raised_up_diff": {
+          "both": 27,
+          "neither": 17,
+          "only_left": 3,
+          "only_right": 3
+        }
+      }
+    },
+    "ready": 42,
+    "repeat": 11,
+    "reviews": 50,
+    "saved": 42,
+    "unknown": 0
+  },
+  "early": {
+    "changed5": [],
+    "checked": 384,
+    "cost": {
+      "fresh": 75,
+      "fresh_extra": 5,
+      "pending": 110456,
+      "raised": 1721,
+      "raised_extra": 1537,
+      "repeat": 1646
+    },
+    "earlier_fresh": 69,
+    "fresh": 71,
+    "fresh_appended": 239,
+    "git_5": 1920,
+    "linked": 175,
+    "n": 384,
+    "pending": 143,
+    "previously": 373,
+    "projects": 29,
+    "proposed": 321,
+    "raised": 149,
+    "raised_appended": 253,
+    "rank_limit": 277,
+    "ranks": {
+      "1": {
+        "four": 130,
+        "fresh_up": 146,
+        "fresh_up_diff": {
+          "both": 129,
+          "neither": 237,
+          "only_left": 1,
+          "only_right": 17
+        },
+        "raised_up": 166,
+        "raised_up_diff": {
+          "both": 116,
+          "neither": 204,
+          "only_left": 14,
+          "only_right": 50
+        }
+      },
+      "20": {
+        "four": 297,
+        "fresh_up": 298,
+        "fresh_up_diff": {
+          "both": 297,
+          "neither": 86,
+          "only_left": 0,
+          "only_right": 1
+        },
+        "raised_up": 295,
+        "raised_up_diff": {
+          "both": 287,
+          "neither": 79,
+          "only_left": 10,
+          "only_right": 8
+        }
+      },
+      "5": {
+        "four": 236,
+        "fresh_up": 239,
+        "fresh_up_diff": {
+          "both": 236,
+          "neither": 145,
+          "only_left": 0,
+          "only_right": 3
+        },
+        "raised_up": 225,
+        "raised_up_diff": {
+          "both": 208,
+          "neither": 131,
+          "only_left": 28,
+          "only_right": 17
+        }
+      }
+    },
+    "ready": 321,
+    "repeat": 78,
+    "reviews": 384,
+    "saved": 321,
+    "unknown": 2
+  },
+  "early_outside": {
+    "changed5": [],
+    "checked": 118,
+    "cost": {
+      "fresh": 22,
+      "fresh_extra": 1,
+      "pending": 5090,
+      "raised": 254,
+      "raised_extra": 207,
+      "repeat": 232
+    },
+    "earlier_fresh": 18,
+    "fresh": 20,
+    "fresh_appended": 62,
+    "git_5": 590,
+    "linked": 46,
+    "n": 118,
+    "pending": 37,
+    "previously": 107,
+    "projects": 28,
+    "proposed": 98,
+    "raised": 40,
+    "raised_appended": 68,
+    "rank_limit": 11,
+    "ranks": {
+      "1": {
+        "four": 37,
+        "fresh_up": 40,
+        "fresh_up_diff": {
+          "both": 36,
+          "neither": 77,
+          "only_left": 1,
+          "only_right": 4
+        },
+        "raised_up": 47,
+        "raised_up_diff": {
+          "both": 34,
+          "neither": 68,
+          "only_left": 3,
+          "only_right": 13
+        }
+      },
+      "20": {
+        "four": 87,
+        "fresh_up": 87,
+        "fresh_up_diff": {
+          "both": 87,
+          "neither": 31,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 89,
+        "raised_up_diff": {
+          "both": 87,
+          "neither": 29,
+          "only_left": 0,
+          "only_right": 2
+        }
+      },
+      "5": {
+        "four": 62,
+        "fresh_up": 62,
+        "fresh_up_diff": {
+          "both": 62,
+          "neither": 56,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 65,
+        "raised_up_diff": {
+          "both": 59,
+          "neither": 50,
+          "only_left": 3,
+          "only_right": 6
+        }
+      }
+    },
+    "ready": 98,
+    "repeat": 20,
+    "reviews": 118,
+    "saved": 98,
+    "unknown": 0
+  },
+  "early_recovered": {
+    "changed5": [],
+    "checked": 11,
+    "cost": {
+      "fresh": 2,
+      "fresh_extra": 0,
+      "pending": 1405,
+      "raised": 46,
+      "raised_extra": 37,
+      "repeat": 44
+    },
+    "earlier_fresh": 0,
+    "fresh": 2,
+    "fresh_appended": 7,
+    "git_5": 55,
+    "linked": 7,
+    "n": 11,
+    "pending": 5,
+    "previously": 0,
+    "projects": 5,
+    "proposed": 9,
+    "raised": 6,
+    "raised_appended": 7,
+    "rank_limit": 1,
+    "ranks": {
+      "1": {
+        "four": 5,
+        "fresh_up": 5,
+        "fresh_up_diff": {
+          "both": 5,
+          "neither": 6,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 7,
+        "raised_up_diff": {
+          "both": 5,
+          "neither": 4,
+          "only_left": 0,
+          "only_right": 2
+        }
+      },
+      "20": {
+        "four": 9,
+        "fresh_up": 9,
+        "fresh_up_diff": {
+          "both": 9,
+          "neither": 2,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 9,
+        "raised_up_diff": {
+          "both": 9,
+          "neither": 2,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "5": {
+        "four": 7,
+        "fresh_up": 7,
+        "fresh_up_diff": {
+          "both": 7,
+          "neither": 4,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 7,
+        "raised_up_diff": {
+          "both": 7,
+          "neither": 4,
+          "only_left": 0,
+          "only_right": 0
+        }
+      }
+    },
+    "ready": 9,
+    "repeat": 4,
+    "reviews": 11,
+    "saved": 9,
+    "unknown": 0
+  },
+  "gap": {
+    "changed5": [],
+    "checked": 22,
+    "cost": {
+      "fresh": 0,
+      "fresh_extra": 0,
+      "pending": 3593,
+      "raised": 80,
+      "raised_extra": 76,
+      "repeat": 80
+    },
+    "earlier_fresh": 0,
+    "fresh": 0,
+    "fresh_appended": 3,
+    "git_5": 110,
+    "linked": 3,
+    "n": 22,
+    "pending": 11,
+    "previously": 21,
+    "projects": 10,
+    "proposed": 16,
+    "raised": 3,
+    "raised_appended": 5,
+    "rank_limit": 11,
+    "ranks": {
+      "1": {
+        "four": 1,
+        "fresh_up": 1,
+        "fresh_up_diff": {
+          "both": 1,
+          "neither": 21,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 3,
+        "raised_up_diff": {
+          "both": 1,
+          "neither": 19,
+          "only_left": 0,
+          "only_right": 2
+        }
+      },
+      "20": {
+        "four": 14,
+        "fresh_up": 14,
+        "fresh_up_diff": {
+          "both": 14,
+          "neither": 8,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 13,
+        "raised_up_diff": {
+          "both": 13,
+          "neither": 8,
+          "only_left": 1,
+          "only_right": 0
+        }
+      },
+      "5": {
+        "four": 3,
+        "fresh_up": 3,
+        "fresh_up_diff": {
+          "both": 3,
+          "neither": 19,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 5,
+        "raised_up_diff": {
+          "both": 3,
+          "neither": 17,
+          "only_left": 0,
+          "only_right": 2
+        }
+      }
+    },
+    "ready": 16,
+    "repeat": 3,
+    "reviews": 22,
+    "saved": 16,
+    "unknown": 0
+  },
+  "pairs": {
+    "changed5": [
+      0
+    ],
+    "checked": 2420,
+    "cost": {
+      "fresh": 219,
+      "fresh_extra": 10,
+      "pending": 389648,
+      "raised": 4192,
+      "raised_extra": 3725,
+      "repeat": 3973
+    },
+    "earlier_fresh": 199,
+    "fresh": 206,
+    "fresh_appended": 673,
+    "git_5": 7150,
+    "linked": 478,
+    "n": 2420,
+    "pending": 1068,
+    "previously": 1244,
+    "projects": 50,
+    "proposed": 1608,
+    "raised": 406,
+    "raised_appended": 724,
+    "rank_limit": 645,
+    "ranks": {
+      "1": {
+        "four": 377,
+        "fresh_up": 412,
+        "fresh_up_diff": {
+          "both": 374,
+          "neither": 2005,
+          "only_left": 3,
+          "only_right": 38
+        },
+        "raised_up": 452,
+        "raised_up_diff": {
+          "both": 338,
+          "neither": 1929,
+          "only_left": 39,
+          "only_right": 114
+        }
+      },
+      "20": {
+        "four": 854,
+        "fresh_up": 856,
+        "fresh_up_diff": {
+          "both": 854,
+          "neither": 1564,
+          "only_left": 0,
+          "only_right": 2
+        },
+        "raised_up": 853,
+        "raised_up_diff": {
+          "both": 831,
+          "neither": 1544,
+          "only_left": 23,
+          "only_right": 22
+        }
+      },
+      "5": {
+        "four": 667,
+        "fresh_up": 673,
+        "fresh_up_diff": {
+          "both": 667,
+          "neither": 1747,
+          "only_left": 0,
+          "only_right": 6
+        },
+        "raised_up": 660,
+        "raised_up_diff": {
+          "both": 608,
+          "neither": 1701,
+          "only_left": 59,
+          "only_right": 52
+        }
+      }
+    },
+    "ready": 1607,
+    "repeat": 200,
+    "reviews": 1430,
+    "saved": 1607,
+    "unknown": 4
+  },
+  "sample": {
+    "changed5": [],
+    "checked": 768,
+    "cost": {
+      "fresh": 120,
+      "fresh_extra": 6,
+      "pending": 212187,
+      "raised": 2143,
+      "raised_extra": 1889,
+      "repeat": 2023
+    },
+    "earlier_fresh": 108,
+    "fresh": 111,
+    "fresh_appended": 335,
+    "git_5": 3840,
+    "linked": 236,
+    "n": 768,
+    "pending": 320,
+    "previously": 523,
+    "projects": 44,
+    "proposed": 563,
+    "raised": 208,
+    "raised_appended": 354,
+    "rank_limit": 322,
+    "ranks": {
+      "1": {
+        "four": 199,
+        "fresh_up": 220,
+        "fresh_up_diff": {
+          "both": 198,
+          "neither": 547,
+          "only_left": 1,
+          "only_right": 22
+        },
+        "raised_up": 243,
+        "raised_up_diff": {
+          "both": 183,
+          "neither": 509,
+          "only_left": 16,
+          "only_right": 60
+        }
+      },
+      "20": {
+        "four": 407,
+        "fresh_up": 408,
+        "fresh_up_diff": {
+          "both": 407,
+          "neither": 360,
+          "only_left": 0,
+          "only_right": 1
+        },
+        "raised_up": 408,
+        "raised_up_diff": {
+          "both": 396,
+          "neither": 349,
+          "only_left": 11,
+          "only_right": 12
+        }
+      },
+      "5": {
+        "four": 331,
+        "fresh_up": 335,
+        "fresh_up_diff": {
+          "both": 331,
+          "neither": 433,
+          "only_left": 0,
+          "only_right": 4
+        },
+        "raised_up": 324,
+        "raised_up_diff": {
+          "both": 302,
+          "neither": 415,
+          "only_left": 29,
+          "only_right": 22
+        }
+      }
+    },
+    "ready": 563,
+    "repeat": 97,
+    "reviews": 768,
+    "saved": 563,
+    "unknown": 3
+  },
+  "undo": {
+    "changed5": [],
+    "checked": 87,
+    "cost": {
+      "fresh": 42,
+      "fresh_extra": 1,
+      "pending": 11865,
+      "raised": 282,
+      "raised_extra": 220,
+      "repeat": 240
+    },
+    "earlier_fresh": 39,
+    "fresh": 40,
+    "fresh_appended": 79,
+    "git_5": 435,
+    "linked": 52,
+    "n": 87,
+    "pending": 16,
+    "previously": 84,
+    "projects": 28,
+    "proposed": 58,
+    "raised": 52,
+    "raised_appended": 80,
+    "rank_limit": 30,
+    "ranks": {
+      "1": {
+        "four": 60,
+        "fresh_up": 65,
+        "fresh_up_diff": {
+          "both": 60,
+          "neither": 22,
+          "only_left": 0,
+          "only_right": 5
+        },
+        "raised_up": 66,
+        "raised_up_diff": {
+          "both": 60,
+          "neither": 21,
+          "only_left": 0,
+          "only_right": 6
+        }
+      },
+      "20": {
+        "four": 84,
+        "fresh_up": 84,
+        "fresh_up_diff": {
+          "both": 84,
+          "neither": 3,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 85,
+        "raised_up_diff": {
+          "both": 84,
+          "neither": 2,
+          "only_left": 0,
+          "only_right": 1
+        }
+      },
+      "5": {
+        "four": 78,
+        "fresh_up": 79,
+        "fresh_up_diff": {
+          "both": 78,
+          "neither": 8,
+          "only_left": 0,
+          "only_right": 1
+        },
+        "raised_up": 79,
+        "raised_up_diff": {
+          "both": 78,
+          "neither": 8,
+          "only_left": 0,
+          "only_right": 1
+        }
+      }
+    },
+    "ready": 58,
+    "repeat": 12,
+    "reviews": 87,
+    "saved": 58,
+    "unknown": 0
+  },
+  "undo_claim": {
+    "changed5": [],
+    "checked": 10,
+    "cost": {
+      "fresh": 3,
+      "fresh_extra": 0,
+      "pending": 2627,
+      "raised": 62,
+      "raised_extra": 50,
+      "repeat": 59
+    },
+    "earlier_fresh": 3,
+    "fresh": 3,
+    "fresh_appended": 8,
+    "git_5": 50,
+    "linked": 7,
+    "n": 10,
+    "pending": 4,
+    "previously": 9,
+    "projects": 5,
+    "proposed": 7,
+    "raised": 7,
+    "raised_appended": 9,
+    "rank_limit": 5,
+    "ranks": {
+      "1": {
+        "four": 7,
+        "fresh_up": 7,
+        "fresh_up_diff": {
+          "both": 7,
+          "neither": 3,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 7,
+        "raised_up_diff": {
+          "both": 7,
+          "neither": 3,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "20": {
+        "four": 9,
+        "fresh_up": 9,
+        "fresh_up_diff": {
+          "both": 9,
+          "neither": 1,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 10,
+        "raised_up_diff": {
+          "both": 9,
+          "neither": 0,
+          "only_left": 0,
+          "only_right": 1
+        }
+      },
+      "5": {
+        "four": 8,
+        "fresh_up": 8,
+        "fresh_up_diff": {
+          "both": 8,
+          "neither": 2,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 8,
+        "raised_up_diff": {
+          "both": 8,
+          "neither": 2,
+          "only_left": 0,
+          "only_right": 0
+        }
+      }
+    },
+    "ready": 7,
+    "repeat": 4,
+    "reviews": 10,
+    "saved": 7,
+    "unknown": 0
+  },
+  "undo_gap": {
+    "changed5": [],
+    "checked": 3,
+    "cost": {
+      "fresh": 0,
+      "fresh_extra": 0,
+      "pending": 811,
+      "raised": 14,
+      "raised_extra": 12,
+      "repeat": 14
+    },
+    "earlier_fresh": 0,
+    "fresh": 0,
+    "fresh_appended": 1,
+    "git_5": 15,
+    "linked": 1,
+    "n": 3,
+    "pending": 1,
+    "previously": 3,
+    "projects": 2,
+    "proposed": 1,
+    "raised": 1,
+    "raised_appended": 2,
+    "rank_limit": 2,
+    "ranks": {
+      "1": {
+        "four": 0,
+        "fresh_up": 0,
+        "fresh_up_diff": {
+          "both": 0,
+          "neither": 3,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 0,
+        "raised_up_diff": {
+          "both": 0,
+          "neither": 3,
+          "only_left": 0,
+          "only_right": 0
+        }
+      },
+      "20": {
+        "four": 2,
+        "fresh_up": 2,
+        "fresh_up_diff": {
+          "both": 2,
+          "neither": 1,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 3,
+        "raised_up_diff": {
+          "both": 2,
+          "neither": 0,
+          "only_left": 0,
+          "only_right": 1
+        }
+      },
+      "5": {
+        "four": 1,
+        "fresh_up": 1,
+        "fresh_up_diff": {
+          "both": 1,
+          "neither": 2,
+          "only_left": 0,
+          "only_right": 0
+        },
+        "raised_up": 1,
+        "raised_up_diff": {
+          "both": 1,
+          "neither": 2,
+          "only_left": 0,
+          "only_right": 0
+        }
+      }
+    },
+    "ready": 1,
+    "repeat": 1,
+    "reviews": 3,
+    "saved": 1,
+    "unknown": 0
+  }
+}

@@ -1,0 +1,6 @@
+18	supported	direct	-	S6.7 S6.9 S6.13 S3.17 T39 T43 S7.3	The loader checks the export before shared service validation and the fixture verifies the function failure.
+19	supported	direct	-	S1.4 I15 D9 T6 T28 T32	The check and proxy tests address the empty array regression and absent claims.
+20	exceeds	direct	-	S2.9 S2.11 D8 I12 T21	Tests require overflow rejection, but only subtraction is shown slipping through before the change.
+21	supported	direct	-	S1.4 D6 I5 T11	The first token guard addresses the documented nil range from the fuzz case.
+22	supported	direct	-	S7.16 S7.17 D14 S8.7 I13	The new collection takes each heading from the arguments and the reviewer exchange explains ordered uniqueness.
+23	supported	direct	-	S1.5 D9 I14 T8	The empty list pattern prevents the duplicate explicitly ruled out in the discussion and removed from the test.

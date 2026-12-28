@@ -1,0 +1,12 @@
+487	unrelated	-	G9 R1 L8	Preserving side-effect import order does not govern JSX whitespace.
+488	unrelated	-	G23 R1 L9	Warning policy for nonlocal commands does not specify the debug API despite similar log tests.
+489	preserve	code	G15 R1 B303 L32	A missing alias must not prevent closing. Keeping the delete exception local allows the new skip option to reach close even after an alias failure.
+490	unrelated	-	G11 R1 L78	Requiring a nonimplicit auxiliary constructor list does not choose the representation for an erased function argument.
+491	unrelated	-	G27 R1 L100	A polymorphic case type says nothing about which match owns outdented expressions.
+492	preserve	code	G9 R1 B613 L10 L80	Replacing absent dictionary value arguments with Any permits scalar values. A default object schema would reject them.
+493	unrelated	-	G11 R1 L175	Resolving custom oneof options does not specify collisions between the JSON names of two fields.
+494	unrelated	-	G24 R1 L9	Requiring one name after catch does not determine how to give diagnostic rendering the correct source range.
+495	pointer	-	G9 R1 L16	Both affect coordinate alignment but avoiding alignment on a replacement does not tell us to copy a shared index variable during equality.
+496	unrelated	-	G11 R1 L397	Selecting telemetry option names has no demonstrated effect on accepting JavaScript config files.
+497	pointer	-	G9 R1 L24	Both resolve file variables but retaining a JavaScript function receiver does not determine how to match a default filename.
+498	preserve	code	G233 R1 B648 L179	A reset port cannot be created with the empty name as a placeholder for an optional input. The implementation uses a valid name when present.

@@ -1,0 +1,238 @@
+{
+  "anomaly": [
+    [
+      "r080",
+      "inline",
+      "delivery/batch.py|delivery/contract.py"
+    ]
+  ],
+  "ceiling": 13,
+  "damaged_failure": {
+    "alpha": 0.05,
+    "gained": 0,
+    "lost": 15,
+    "lower": -0.34102550600432785,
+    "mean": -0.234375,
+    "n": 64,
+    "sign_flip": 6.103515625e-05,
+    "tied": 49,
+    "upper": -0.12772449399567215
+  },
+  "drop_damaged": {
+    "alpha": 0.05,
+    "gained": 0,
+    "lost": 15,
+    "lower": -0.3462228123258967,
+    "mean": -0.23809523809523808,
+    "n": 63,
+    "sign_flip": 6.103515625e-05,
+    "tied": 48,
+    "upper": -0.12996766386457947
+  },
+  "missing": {
+    "r037": {
+      "clipped": 3,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r043": {
+      "clipped": 4,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r047": {
+      "clipped": 3,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r080": {
+      "clipped": 7,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r083": {
+      "clipped": 3,
+      "direct_denied": 1,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r085": {
+      "clipped": 3,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r090": {
+      "clipped": 3,
+      "direct_denied": 1,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r091": {
+      "clipped": 4,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r129": {
+      "clipped": 5,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r141": {
+      "clipped": 3,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r181": {
+      "clipped": 2,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r182": {
+      "clipped": 3,
+      "direct_denied": 0,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    },
+    "r188": {
+      "clipped": 2,
+      "direct_denied": 1,
+      "gain_ceiling": 1,
+      "warning": 2,
+      "wildcard": 1
+    }
+  },
+  "submitted": {
+    "alpha": 0.05,
+    "gained": 0,
+    "lost": 16,
+    "lower": -0.3590184142904807,
+    "mean": -0.25,
+    "n": 64,
+    "sign_flip": 3.0517578125e-05,
+    "tied": 48,
+    "upper": -0.1409815857095193
+  },
+  "totals": {
+    "inline": {
+      "action_clip": 0,
+      "also_july": 37,
+      "called": 0,
+      "clipped": 64,
+      "deny_read": 6,
+      "docs_first": 42,
+      "earlier": 0,
+      "empty": 0,
+      "exception": 0,
+      "failed_test": 1,
+      "first_warning_with_text": 56,
+      "hook_clip": 0,
+      "jobs": 64,
+      "later_recovery": 0,
+      "observed": 63,
+      "query_clip": 1,
+      "resolved": 64,
+      "warning": 56
+    },
+    "inline/arrived": {
+      "action_clip": 0,
+      "also_july": 37,
+      "called": 0,
+      "clipped": 64,
+      "deny_read": 6,
+      "docs_first": 42,
+      "earlier": 0,
+      "empty": 0,
+      "exception": 0,
+      "failed_test": 1,
+      "first_warning_with_text": 56,
+      "hook_clip": 0,
+      "jobs": 64,
+      "later_recovery": 0,
+      "observed": 63,
+      "query_clip": 1,
+      "resolved": 64,
+      "warning": 56
+    },
+    "linked": {
+      "action_clip": 0,
+      "also_july": 0,
+      "called": 0,
+      "clipped": 64,
+      "deny_read": 22,
+      "docs_first": 43,
+      "earlier": 0,
+      "empty": 13,
+      "exception": 9,
+      "failed_test": 0,
+      "first_warning_with_text": 10,
+      "hook_clip": 0,
+      "jobs": 64,
+      "later_recovery": 30,
+      "observed": 60,
+      "query_clip": 0,
+      "resolved": 48,
+      "warning": 53
+    },
+    "linked/arrived": {
+      "action_clip": 0,
+      "also_july": 0,
+      "called": 0,
+      "clipped": 51,
+      "deny_read": 19,
+      "docs_first": 30,
+      "earlier": 0,
+      "empty": 0,
+      "exception": 3,
+      "failed_test": 0,
+      "first_warning_with_text": 10,
+      "hook_clip": 0,
+      "jobs": 51,
+      "later_recovery": 30,
+      "observed": 47,
+      "query_clip": 0,
+      "resolved": 48,
+      "warning": 40
+    },
+    "linked/missing": {
+      "action_clip": 0,
+      "also_july": 0,
+      "called": 0,
+      "clipped": 13,
+      "deny_read": 3,
+      "docs_first": 13,
+      "earlier": 0,
+      "empty": 13,
+      "exception": 6,
+      "failed_test": 0,
+      "first_warning_with_text": 0,
+      "hook_clip": 0,
+      "jobs": 13,
+      "later_recovery": 0,
+      "observed": 13,
+      "query_clip": 0,
+      "resolved": 0,
+      "warning": 13
+    }
+  }
+}

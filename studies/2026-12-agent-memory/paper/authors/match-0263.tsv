@@ -1,0 +1,14 @@
+263	states	yes	na	S1.2 S1.3 S8.3	The note explicitly requires adding a diagnostic description in addition to registering each new error token.
+264	states	yes	na	S6.7	The note distinguishes the JavaScript module loader from YAML parsing, identifying a configuration source missed by scanning YAML.
+265	states	yes	na	S3.5 S3.9	The note explicitly requires comparison and hashing by sentinel value across reconstruction.
+266	states	yes	na	S2.5 D3	The mutable cap and marker are specifically required to remain local to each thread.
+267	other	-	na		The allowed unit tokens give no rule about which functions may appear on a comparison's left side.
+268	states	yes	na	S2.4 S1.14	The note calls for merging in Lambda defaults before overrides and identifies the existing source for the region.
+269	hints	yes	neutral	S2.10 S2.11	The note mentions reading and parsing the birth date but does not identify an unconditional data dereference or advise on missing values.
+270	states	yes	na	S3.7 S3.9 S2.6	The note treats erased as a modifier and identifies the existing representations for parameter modifiers.
+271	states	yes	na	T23	The explicit empty object expectation for Any excludes inserting an extra module property there.
+272	hints	yes	na	S2.3 S2.15	The policy for running an external tool is explicit but the note omits the order of the executable search paths.
+273	hints	yes	na	S1.17 T17	The typed definition and arity are discussed without saying how many arguments the exported function length must report.
+274	states	yes	na	S1.3 S1.22	The note requires converting the checked state before sanitizing because the input element will be removed.
+275	other	-	neutral		Interrupting a reference definition at a heading gives no rule for appending the final text of a buffered title.
+276	states	yes	na	S1.8 S1.9 S1.10	The comment range used to measure spacing is specified together with the extra-blank-line risk.

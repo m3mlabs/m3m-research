@@ -1,0 +1,310 @@
+{
+  "consistent": {
+    "action": {
+      "match": 124,
+      "n": 132,
+      "table": {
+        "no": {
+          "no": 18,
+          "yes": 2
+        },
+        "yes": {
+          "no": 6,
+          "yes": 106
+        }
+      }
+    },
+    "all": {
+      "match": 105,
+      "n": 132,
+      "table": {
+        "pointer": {
+          "pointer": 5,
+          "preserve": 2,
+          "unrelated": 1
+        },
+        "preserve": {
+          "pointer": 6,
+          "preserve": 51,
+          "revise": 13
+        },
+        "revise": {
+          "preserve": 2,
+          "revise": 40
+        },
+        "unrelated": {
+          "pointer": 3,
+          "unrelated": 9
+        }
+      }
+    },
+    "revision": {
+      "match": 117,
+      "n": 132,
+      "table": {
+        "no": {
+          "no": 77,
+          "yes": 13
+        },
+        "yes": {
+          "no": 2,
+          "yes": 40
+        }
+      }
+    }
+  },
+  "consistent_repeat": {
+    "action": {
+      "match": 66,
+      "n": 67,
+      "table": {
+        "no": {
+          "no": 2
+        },
+        "yes": {
+          "no": 1,
+          "yes": 64
+        }
+      }
+    },
+    "all": {
+      "match": 61,
+      "n": 67,
+      "table": {
+        "pointer": {
+          "pointer": 1
+        },
+        "preserve": {
+          "pointer": 1,
+          "preserve": 23,
+          "revise": 3
+        },
+        "revise": {
+          "preserve": 2,
+          "revise": 36
+        },
+        "unrelated": {
+          "unrelated": 1
+        }
+      }
+    },
+    "revision": {
+      "match": 62,
+      "n": 67,
+      "table": {
+        "no": {
+          "no": 26,
+          "yes": 3
+        },
+        "yes": {
+          "no": 2,
+          "yes": 36
+        }
+      }
+    }
+  },
+  "coverage": {
+    "binary": 0,
+    "lines": 12264,
+    "paths": 2902,
+    "rechecked": 664,
+    "zero": 1256
+  },
+  "first": {
+    "action": {
+      "match": 134,
+      "n": 145,
+      "table": {
+        "no": {
+          "no": 20,
+          "yes": 5
+        },
+        "yes": {
+          "no": 6,
+          "yes": 114
+        }
+      }
+    },
+    "all": {
+      "match": 113,
+      "n": 145,
+      "table": {
+        "pointer": {
+          "pointer": 6,
+          "preserve": 3,
+          "revise": 2,
+          "unrelated": 1
+        },
+        "preserve": {
+          "pointer": 6,
+          "preserve": 53,
+          "revise": 13
+        },
+        "revise": {
+          "preserve": 3,
+          "revise": 45
+        },
+        "unrelated": {
+          "pointer": 4,
+          "unrelated": 9
+        }
+      }
+    },
+    "revision": {
+      "match": 127,
+      "n": 145,
+      "table": {
+        "no": {
+          "no": 82,
+          "yes": 15
+        },
+        "yes": {
+          "no": 3,
+          "yes": 45
+        }
+      }
+    }
+  },
+  "full": {
+    "decisions": 531,
+    "jobs": 712,
+    "labels": {
+      "pointer": 1051,
+      "preserve": 442,
+      "revise": 89,
+      "uncertain": 2,
+      "unrelated": 2382
+    },
+    "n": 3966,
+    "support": {
+      "code": 398,
+      "discussion": 22,
+      "request": 111
+    },
+    "with_any": 301
+  },
+  "last": {
+    "action": {
+      "match": 135,
+      "n": 145,
+      "table": {
+        "no": {
+          "no": 19,
+          "yes": 3
+        },
+        "yes": {
+          "no": 7,
+          "yes": 116
+        }
+      }
+    },
+    "all": {
+      "match": 112,
+      "n": 145,
+      "table": {
+        "pointer": {
+          "pointer": 6,
+          "preserve": 2,
+          "unrelated": 1
+        },
+        "preserve": {
+          "pointer": 7,
+          "preserve": 53,
+          "revise": 15
+        },
+        "revise": {
+          "preserve": 4,
+          "revise": 44
+        },
+        "unrelated": {
+          "pointer": 3,
+          "revise": 1,
+          "unrelated": 9
+        }
+      }
+    },
+    "revision": {
+      "match": 125,
+      "n": 145,
+      "table": {
+        "no": {
+          "no": 81,
+          "yes": 16
+        },
+        "yes": {
+          "no": 4,
+          "yes": 44
+        }
+      }
+    }
+  },
+  "present": {
+    "decisions": 119,
+    "jobs": 114,
+    "labels": {
+      "pointer": 16,
+      "preserve": 59,
+      "revise": 60,
+      "unrelated": 10
+    },
+    "n": 145,
+    "support": {
+      "code": 66,
+      "discussion": 9,
+      "request": 44
+    },
+    "with_any": 98
+  },
+  "single": {
+    "action": {
+      "match": 58,
+      "n": 65,
+      "table": {
+        "no": {
+          "no": 16,
+          "yes": 2
+        },
+        "yes": {
+          "no": 5,
+          "yes": 42
+        }
+      }
+    },
+    "all": {
+      "match": 44,
+      "n": 65,
+      "table": {
+        "pointer": {
+          "pointer": 4,
+          "preserve": 2,
+          "unrelated": 1
+        },
+        "preserve": {
+          "pointer": 5,
+          "preserve": 28,
+          "revise": 10
+        },
+        "revise": {
+          "revise": 4
+        },
+        "unrelated": {
+          "pointer": 3,
+          "unrelated": 8
+        }
+      }
+    },
+    "revision": {
+      "match": 55,
+      "n": 65,
+      "table": {
+        "no": {
+          "no": 51,
+          "yes": 10
+        },
+        "yes": {
+          "yes": 4
+        }
+      }
+    }
+  }
+}

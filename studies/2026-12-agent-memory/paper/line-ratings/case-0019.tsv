@@ -1,0 +1,9 @@
+19	revise	code	G46 G47 B182 B287 L43 L29 R1	A cache populated on a parent can satisfy the old check in a child. Initialize fresh mapped fields per subclass or siblings can inherit the wrong field set.
+20	revise	request	G10 G13 R4 L8 L13 L16	Each substitution replaced only the first occurrence. Apply it globally or repeated punctuation still makes invalid deployment names.
+21	revise	code	G478 B3996 L8 L51 L52 R1	Passing the quoted literal as one raw string puts the opening quote inside indentation suppression. Emit delimiters separately to keep the first line positioned.
+22	preserve	code	G60 G61 B584 L112 L113 R1	Pass the new options through unwrapping the optional type. Recursing into just the first type argument would drop other union alternatives when relaxing enum validation.
+23	pointer	-	G8 G27 L159 L21 R1	Field conversion is shared but encoder precedence for a NewType does not decide which key and value types to use for unparameterized dictionaries.
+24	pointer	-	G61 G76 L50 L19 R1	Type branching in the schema and codecs is nearby. Optional union handling offers no set representation or uniqueness rule.
+25	revise	request	G64 G65 R3 L112 L114 L115	Testing the rendered diff for emptiness can fail a clean file. Base lint status on the number of changes.
+26	revise	request	G54 G55 R2 L8 L12 L14	Conversion based solely on the unwrapped nested type tries to construct a child even for a missing value. Pass through None before dispatch.
+27	revise	discussion	G12 G15 R31 R32 L11 L24 L47	FunctionName may now be an intrinsic object. Restrict splitting and string prefix tests to strings or a GetAtt reference will fail before permission generation.

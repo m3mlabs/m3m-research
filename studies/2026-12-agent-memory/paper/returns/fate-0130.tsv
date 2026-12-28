@@ -1,0 +1,17 @@
+130	S	5	The added rules explicitly follow the order in the linter documentation.
+131	L	1	The bare rollback does not say whether compatibility improved.
+132	L	1	Removing a line leaves the null handling explanation unstated.
+133	L	1	Grouping transforms and references does not discuss selection order in combined queries.
+134	L	3	An unused test variable does not establish why storage support was withdrawn.
+135	L	1	The stylesheet correction makes no claim about screen readers.
+136	L	1	Different entities on one table are distinct from an identifier referencing another table.
+137	L	3	Isolating test failures says nothing about how often to interpolate.
+138	L	6	Sharing tests is separate from choosing the starting period.
+139	L	3	Cleanup of unused helpers does not address the timetable for removal.
+140	L	18	A set update builds on prior work but use of a common list printer is unstated.
+141	S	3	The tutorial now explains the ability to delete extra inline records.
+142	L	1	A sliced union failure does not state when to resolve the existence check.
+143	S	3	Removal of a branch relies on empty aggregates supplying a non-null count.
+144	S	1	The fix specifically protects ordered updates involving joined fields on both engines.
+145	U	1	The brief note never specifies what is optional.
+146	L	4	This subquery arises from related filtering and the message does not discuss selection order.

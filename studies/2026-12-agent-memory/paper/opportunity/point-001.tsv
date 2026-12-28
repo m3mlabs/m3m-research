@@ -1,0 +1,5 @@
+1	visible	H16 H18 C20 C37 P34 T10	A subset is specified with a superset as well as selected elements. Comparing elements alone loses a dimension already documented in the window.
+2	visible	H13 H22 C13 C20 P9 P18	Ground type helpers need a branch when gmpy is absent. Exposing only a gmpy square test would drop the fallback that the packet already describes.
+3	visible	H21 H24 C73 C75 P16 P21	The second subclass option must coexist with inherited discriminator state. Replacing the initializer wholesale would lose the inherited marker the patch retains.
+4	none	H15 P11 P68	The nested product loop says how to evaluate limits but gives no elementwise adjoint rule or reason to remove the specialized adjoint.
+5	visible	H18 C143 T11	The exponential rewrite should yield a multiple of cosh at a half argument. The current expression already shows this target which returning a float would miss.

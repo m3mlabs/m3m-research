@@ -1,0 +1,14 @@
+333	hints	yes	na	S2.4 S2.6 T24	The note explains how the service field is replaced but omits the corresponding package field.
+334	states	yes	na	T16 S8.5	Supporting literal annotations and their primitive alternatives explicitly identifies a valid case beyond class annotations.
+335	states	yes	na	S1.4 T41	The note explicitly rejects prefix matching and gives the exact example of a state that must be left alone.
+336	states	yes	na	S6.4	The note specifies suppression at the string node and the invalid completion that would otherwise follow it.
+337	hints	yes	na	S5.4	The note identifies the rate check on count and unit but gives the whitespace requirement only for cron.
+338	states	yes	na	S2.25 S2.27	The compatible base requirement and rejection of a first-base-only check are explicit.
+339	states	yes	na	S3.5 S3.6	The note identifies from_dict as the path where the discriminator selects the subclass.
+340	states	yes	na	S1.4 T20	The note explicitly reserves the double-underscore prefix for internal fields and keeps single underscores available to users.
+341	other	-	na		The allowed types of exports and how to invoke them give no rule about which directory to search.
+342	states	yes	na	S3.4 D15	The custom physical name and the error from deriving it again are explicitly distinguished.
+343	states	yes	na	S1.4 T6	The note explicitly allows parent paths and explains the loss of outside files if they are ignored.
+344	states	yes	na	S7.3 S7.4 S7.7	The visitor's scalar and array alternatives are given along with the field count determining which applies.
+345	states	yes	na	S4.4 I6	The required invisible error node is directly tied to avoiding a failed lookbehind during function parsing.
+346	states	yes	na	S2.5 S2.6	The note requires rejection of the master-only configuration with multiple hosts.

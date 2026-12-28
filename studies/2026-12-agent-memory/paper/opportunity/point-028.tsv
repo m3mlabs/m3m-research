@@ -1,0 +1,7 @@
+28	visible	H12 C129 T16	A positive exponent still allows a finite answer at zero. Rejecting every case where the base might be zero would lose the bounded case already documented.
+29	none	H15 P37	The import migration for Python compatibility does not establish which coefficient to extract in a noncommutative sum.
+30	visible	H18 C104 P13	Substitution still needs the first derivative map alongside differentiated entries. The window shows the update that replacing the map would erase.
+31	visible	H13 C56 T10	The split method accepts the axis before the angle. Compatibility handling should still support that public order shown in the window.
+32	visible	H14 C128 C132 P17 P23	Report only invariants that pass the preconditions. The visible guards already separate those calls from checks that never run.
+33	visible	H26 C161 P14	Name consistency must retain the slash restriction when extracting validation. The current setter already rejects those names.
+34	changed	H19 P9 P10	The fallback now returns the original function instead of reconstructing it with leading arguments. The prior hunk supplies no Fibonacci rewrite.

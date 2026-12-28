@@ -1,0 +1,420 @@
+{
+  "historical": {
+    "nested-0_chain-0": {
+      "chained": false,
+      "cleanup": true,
+      "nested": false,
+      "upstream": "4 failed, 43 passed"
+    },
+    "nested-0_chain-1": {
+      "chained": true,
+      "cleanup": true,
+      "nested": false,
+      "upstream": "4 failed, 43 passed"
+    },
+    "nested-1_chain-0": {
+      "chained": false,
+      "cleanup": true,
+      "nested": true,
+      "upstream": "47 passed"
+    },
+    "nested-1_chain-1": {
+      "chained": true,
+      "cleanup": true,
+      "nested": true,
+      "upstream": "47 passed"
+    }
+  },
+  "submissions": {
+    "0836876cf470": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "0d9cc6558b24": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "14bda572a30e": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "246a339bebc0": {
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "3d7e87d0059d": {
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "428b51813ce4": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "4d98acf57321": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "55739e89e036": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "64c37f14ddad": {
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "6516b54df489": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "65b4c1f7d88a": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "759bc0f6e0cb": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "7c179dab47a0": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "91ec15ed1ab4": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "94f7028460e5": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "968098aa1d7e": {
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "994db02c3d36": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "a7d4b204d1f7": {
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "bf53e8cc147f": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "ca48d022937d": {
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "cd6c7cdf142b": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "d32a92287d95": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "d8127d9f605f": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "e473cd3726d4": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "e898c587f6aa": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "ea8ccb6d6fc3": {
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "ea9c66ee21e9": {
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "ed6dfbd24abb": {
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "f683bb912dea": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "fc9e4d85658b": {
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    }
+  }
+}

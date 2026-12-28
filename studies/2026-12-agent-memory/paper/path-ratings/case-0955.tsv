@@ -1,0 +1,16 @@
+955	unrelated	-	G20 R1 L15	Detecting a terminal for color output gives no criterion for skipping an install.
+956	unrelated	-	G251 R1 L8	Side-effect import order has no bearing on punctuation following class members.
+957	preserve	code	G21 R1 B682 L94 L100	Keep the leading infix exception during outdent handling. Treating all line breaks alike could split an expression that continues on the next line.
+958	unrelated	-	G175 R1 L61	The validity of an unassigned constant and the parsing of prime characters involve distinct syntax.
+959	unrelated	-	G9 R1 L125	MultiIndex rename conflicts do not determine how an object is tokenized for distributed computation.
+960	unrelated	-	G75 R1 L159	A qualified this in an export does not affect argument counting in an infix expression.
+961	unrelated	-	G413 R1 L39	Type operator positioning and spaces inside self-closing JSX syntax are independent layout policies.
+962	pointer	-	G60 R1 L102	Type arguments appear in both examples but admission after a block does not distinguish named tuple elements from ordinary type arguments.
+963	unrelated	-	G251 R1 L8	The order of imports for side effects cannot explain unstable indentation in a block comment.
+964	unrelated	-	G9 R1 L9	Conversion to a dataframe and tokenization of an array do not require the same index checks.
+965	pointer	-	G46 R1 L24	Both recognize identifiers in operator syntax, but a prime token gives no criterion for classifying an assignment-precedence symbol.
+966	preserve	code	G6 G12 R1 B535 B539 L9	Unwrap the optional annotation for inspection without forcing an actual null through a converter. Treating every value as the underlying type would lose null support.
+967	pointer	-	G55 R1 L13	Both wrap array values but a view on a zero-dimensional slice does not establish a dtype policy for pandas index levels.
+968	unrelated	-	G8 R1 L133	Copying data before fitting has no bearing on constructing deterministic distributed keys.
+969	preserve	code	G92 R1 B978 L69	Retain ordinary type parsing for unnamed elements so a name of several stars is not mistaken for an anonymous type placeholder.
+970	preserve	code	G49 R1 B482 L12	Allow the working mean call without a dimension even on boolean weights. Validating None as a requested dimension would reject it.

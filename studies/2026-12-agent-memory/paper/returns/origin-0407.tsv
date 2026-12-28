@@ -1,0 +1,15 @@
+407	G	1	The multiple selection widget should be associated with its label and help text.
+408	G	1	The specified null distinctness options should be supported on PostgreSQL 15 and later.
+409	R	3	Serialized joins can preserve field values while losing object identity.
+410	R	4	The removed button role had been added to suppress underlines on button-styled links.
+411	E	1	Miscellaneous lint changes are made.
+412	E	1	Two constraint validators adopt an exclusion hook.
+413	E	1	Selector arrow direction changes in right-to-left layouts.
+414	E	1	The catalog method now uses the root input and output instance.
+415	E	3	A documentation test passes the import mode to a path helper.
+416	R	3	Deprecation of the older element lookup methods motivates using explicit selectors.
+417	R	1	A left join can produce an apparent discrepancy without a real schema mismatch.
+418	R	3	The command is being removed because it moves to another project.
+419	E	1	The change fixes retrieval of transformed JSON booleans on SQLite.
+420	G	3	Rule ordering should match the linter documentation.
+421	R	5	Widespread use of single line feeds by producers motivates accepting them on input.

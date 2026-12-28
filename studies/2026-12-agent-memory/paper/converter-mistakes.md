@@ -1,0 +1,17 @@
+# When a well-typed program is wrong
+
+This is a descriptive analysis of errors in the short Python tasks. We know the outcomes for [record status](ratification.md) and [supersession](supersession.md), including the net payoff under two assumed error costs. We have inspected some proposed and confirmed failures. We have not started the [nine-display study](receipts.md). Freeze this additional analysis before that study. Keep every earlier measure as defined.
+
+## Questions
+
+How much of the error remaining when the evidence agrees looks like using an older decision? Is there a particular conversion where the program does something else? If so, a failed task need not be a failure of retrieval, record trust or chronology. Even a complete switch to an earlier rule on the observation grid does not prove what caused it.
+
+## Test
+
+Decode the two possible rules per field from the public clauses in the fixture key. Check every evaluation input and its expected answer in both timelines against this implementation, independent of the previous scoring code. Require the 72 inputs to distinguish the options and require agreement on the eight original probes. Include both unchanged and amended fields, including the private amendment used as a sensitivity in the status comparison.
+
+For each stable submission that returns exactly the requested keys and types without mutating its input, compare each field across all inputs. Score it as current, the alternate option, untransformed input, a constant, or another pattern, in that priority order and respecting types. Also flag any field errors that would survive the original eight tests. Group by the six rule families in the generator, distinguishing rounding, letter codes, threshold, offset, multiplication and identifier formatting. Keep the number of opportunities in each family visible. In the date experiment the correct comparison switches when November governs. In the other experiments the October choice is always current. The unamended field has another possible mapping but was reapproved unchanged. Calling that alternative “obsolete” would be misleading. Even for the amended field, mention whether an older rule was actually visible.
+
+Count programs that implement the complete earlier contract, programs with that obsolete choice plus a separate error, programs that miss only the stable field, programs that miss only the changed field some other way, and programs that miss both in other ways. Keep all denominators and counts of programs that never entered the typed set. For each display compare the failure mix, preserving the paired cases that change from a pass or hold to a typed error and back. Count correct, incorrect and other outcomes among histories requiring each kind of conversion. This task mix is fixed before any display. A history can contribute to two families. Never count fields, inputs or repeated appearances as independent jobs. Differences conditional on returning usable data are descriptive.
+
+For exploratory failure localization on the earlier studies, report the change in correct tasks and typed errors when repairing a confirmed October statement instead of removing it. Show whether the pattern concentrates in a rule family. Apply the identical grouping to the new comparisons of a summary with its approved wording and with complete search. Keep intersecting subgroups and counts visible. Do not reinterpret a discovered subgroup as a new primary test or change an assignment in response. No new generations.

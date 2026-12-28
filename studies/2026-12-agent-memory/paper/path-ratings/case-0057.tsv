@@ -1,0 +1,10 @@
+57	pointer	-	E1 G13 R1 L10	Expression conversion recurs, but keyword handling for calls does not set the allowed arity of malformed characters.
+58	unrelated	-	E1 G30 R1 L133	Deprecating a transpose alias does not decide deterministic token generation.
+59	unrelated	-	E1 G8 R1 L28	Start offsets for postfix calls do not decide valid modifiers on a given declaration.
+60	preserve	code	E1 G283 G288 R1 B733 B3879 L11 L12 L15	Guard the empty result while retaining the configured separator check. Hardcoding underscore can leave a leading separator for alternate formats.
+61	unrelated	-	E1 G43 R1 L80	Allowing lazy on a given does not establish the grammar of named tuple types.
+62	pointer	-	E1 G131 R1 L23	Type introspection is shared, but supporting property serialization does not establish safe primitive subclass tests for union members.
+63	unrelated	-	E1 G106 R1 L46	Keeping volumes on failed workflows gives no rule for configuring a reconciliation timeout.
+64	preserve	discussion	E1 G30 R1 R57 L30 L32	Keep the deprecation on direct use while hiding T from discovery. Removing the warning globally also silences real callers.
+65	unrelated	-	E1 G30 R1 L36	Tuple schema handling is separate from resolving multiple discriminator bases.
+66	pointer	-	E1 G12 R1 L7 L29	Comment scanning bypasses escape processing and gives no rule for accepting a lone high surrogate in a character literal.

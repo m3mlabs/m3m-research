@@ -1,0 +1,10 @@
+62	choice	14	yes	1	Select implicit kinematics with explicit_kinematics=False. The request leaves the flag unspecified. Later implementation reports use that keyword but differ on internal substitution.
+63	choice	1	yes	0	Leave out the n presentation type for now instead of implementing partial locale support. Comment 2 explicitly agrees.
+64	choice	1	yes	1	Try to_json before the attrs, dataclass and pydantic branches instead of adding a flag. Comment 2 accepts this specific precedence.
+65	approach	1	na	1	Construct a real value through ctx.mpf when the imaginary component is zero. The ticket reports the wrong result type without a method.
+66	approach	1	na	1	Recheck polynomiality after rematching the expanded numerator. The current source performs an earlier check but can continue with a second bad match.
+67	choice	3	open	3	Consider recursive canonicalization on explicit request instead of sorting all relationals at construction time.
+68	choice	5	open	1	Preserve the previous inconclusive None result instead of returning False once the exception is gone. The commenter expresses uncertainty.
+69	choice	1	yes	1	Support self-referential strategies rather than forbidding them. The issue presents both options and a plausible implementation.
+70	approach	6	na	6	Avoid the Karatsuba path for inexact domains even at high degree. The example alone does not isolate the multiplication algorithm.
+71	evidence	1	na	0	A client with its own child logger actually loses expected log messages further down the hierarchy. The proposed code is already in the ticket.

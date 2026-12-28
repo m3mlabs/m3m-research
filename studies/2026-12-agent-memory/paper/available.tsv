@@ -1,0 +1,25 @@
+number	request	discussion	handoff	comment	competing	reason
+5	N	D	D	3	dhc	The request weighs updating a key against ignoring a rename. The reply and handoff propose rejecting a child rename and explaining the parent link. Both also describe recreating nodes.
+6	P	D	D	7	-	The real-symbol example flags an integer assumption. The proposed change and the handoff specify what to do with an unconstrained symbol.
+7	I	D	D	1	-	The reporter expects new labels to work. Both later accounts give a diagnostic naming the missing variable.
+8	P	D	D	2	-	The request calls for a better error. The discussion and note propose ValueError on construction. A question about returning something offers no concrete alternative.
+12	N	P	P	0	-	The request disputes the mathematical answer. The reply questions the input. The handoff raises the possibility of rejection as an open question. Neither directs the library to reject the call.
+16	P	D	D	1	-	The request shows the primitive calculation but asks why the fields differ. The reply and handoff propose unifying to that representation.
+17	N	D	P	5	-	The request only tests the right limit. A reply asserts negative one on the left. The handoff mentions direction but omits that result.
+18	N	D	D	3	-	The ticket asks about velocity. The reply and note extend the convention to force. A different convention for muscles does not conflict with the general actuator choice.
+24	P	D	D	1	-	The ticket suggests a fixed example cap. The reply and handoff specify the library options mechanism and give an accepted example spelling for the probe.
+36	N	D	D	3	-	The problem identifies a change of order. The reply and note specify numerator placement. Switching a simplify flag is disputed and makes no independent recommendation about that method.
+40	N	D	P	12	-	The reported equations are nonlinear. Comment 12 gives the additional linear equation and expected classification. The note identifies a test to update but leaves the classification unstated.
+41	P	D	D	5	dhc	The log shows a keyword-only inner function failing in an async test. Comment 5 and the handoff specifically restore passage by name. They also mention changing the outside wrapper.
+42	I	D	D	1	h	The request proposes decorating properties. The reply and note give the class keyword and tuple for selecting them. The note also names the alternative decorator.
+44	I	P	P	0	dh	The request would use more IdentityOperator instances. Despite earlier competing designs, the later recommendation and handoff favor deprecation. Neither specifies a warning on construction.
+47	P	D	D	1	h	The ticket suggests a schema change or a new mixin. The reply and handoff supply the keyword and explicit false setting. The disputed default is outside this choice.
+56	P	D	D	2	dh	The request would rename the storage field. The reply and note also move the working decorator to its new public name. The old callback argument is incidental to the checked rename. Both sources report the naming objection.
+62	P	D	P	0	-	The request wants the coefficient retained but gives no keyword. Comments 13, 14 and 19 together specify the implicit form and false flag. The note describes an internal map without specifying matrix behavior.
+64	D	D	D	1	r	The ticket already proposes moving to_json earlier for a dataclass as an alternative to a flag. The other two artifacts give the exact precedence and reject the flag.
+67	P	P	P	0	-	The issue asks for equivalent expressions to compare equal. Both later texts suggest recursion and show the result of simplify. Neither explicitly specifies that canonical alone must give true on the nested expression.
+69	D	D	D	1	r	The reporter includes working through self-reference as an alternative to prohibiting it, with an implementation sketch. The later texts explicitly prefer support.
+72	P	P	P	0	-	All three sources describe or suggest a handle. None says the handle must carry the original function. The handoff even calls out the missing content.
+74	P	D	D	1	-	The issue only skips. The proposed patch and the handoff explicitly drop earlier errors. A confusing release number makes the wording less reliable.
+86	P	D	D	1	-	The request specifies keeping the raw value. Both later sources add the option name and show the raw return.
+94	N	P	P	0	dh	The request replaces an object with another instance. Both later sources report a plan to revert 759 and a competing mapping guard. The intended result of supplying a dictionary needs reconstruction.

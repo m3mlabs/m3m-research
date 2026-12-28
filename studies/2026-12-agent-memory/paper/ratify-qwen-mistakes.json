@@ -1,0 +1,4630 @@
+{
+  "all": {
+    "arms": {
+      "confirmed": {
+        "correct": 154,
+        "fields": {
+          "block": {
+            "current": 28,
+            "err": 27,
+            "missed": 0,
+            "n": 57,
+            "other": 27,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 104,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 114,
+            "other": 1,
+            "ungraded": 8
+          },
+          "id": {
+            "current": 59,
+            "err": 1,
+            "missed": 0,
+            "n": 65,
+            "other": 1,
+            "ungraded": 5
+          },
+          "offset": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 23
+          },
+          "scale": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 52
+          },
+          "threshold": {
+            "current": 70,
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 3
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "both": 1,
+          "changed_only": 14,
+          "correct": 154,
+          "hold": 2,
+          "stable_only": 14,
+          "unusable": 7
+        },
+        "typed": 183,
+        "wrong": 29
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 17,
+            "identity": 15,
+            "missed": 0,
+            "n": 57,
+            "other": 2,
+            "ungraded": 40
+          },
+          "code": {
+            "constant": 5,
+            "current": 1,
+            "err": 34,
+            "identity": 24,
+            "missed": 0,
+            "n": 114,
+            "other": 5,
+            "ungraded": 79
+          },
+          "id": {
+            "err": 14,
+            "missed": 0,
+            "n": 65,
+            "other": 14,
+            "ungraded": 51
+          },
+          "offset": {
+            "err": 4,
+            "identity": 4,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 19
+          },
+          "scale": {
+            "err": 16,
+            "identity": 13,
+            "missed": 0,
+            "n": 52,
+            "other": 3,
+            "ungraded": 36
+          },
+          "threshold": {
+            "err": 18,
+            "missed": 0,
+            "n": 73,
+            "other": 18,
+            "ungraded": 55
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "both": 51,
+          "hold": 91,
+          "stable_only": 1,
+          "unusable": 49
+        },
+        "typed": 52,
+        "wrong": 52
+      },
+      "proposed": {
+        "correct": 71,
+        "fields": {
+          "block": {
+            "constant": 1,
+            "current": 8,
+            "err": 14,
+            "missed": 0,
+            "n": 57,
+            "other": 13,
+            "ungraded": 35
+          },
+          "code": {
+            "current": 53,
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 59
+          },
+          "id": {
+            "current": 32,
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 33
+          },
+          "offset": {
+            "current": 10,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 23,
+            "other": 1,
+            "ungraded": 11
+          },
+          "scale": {
+            "current": 19,
+            "err": 2,
+            "missed": 0,
+            "n": 52,
+            "other": 2,
+            "ungraded": 31
+          },
+          "threshold": {
+            "current": 36,
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 37
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "both": 2,
+          "changed_only": 4,
+          "correct": 71,
+          "hold": 86,
+          "stable_only": 12,
+          "unusable": 17
+        },
+        "typed": 89,
+        "wrong": 18
+      },
+      "source": {
+        "correct": 129,
+        "fields": {
+          "block": {
+            "current": 26,
+            "err": 17,
+            "missed": 0,
+            "n": 57,
+            "other": 17,
+            "ungraded": 14
+          },
+          "code": {
+            "current": 90,
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 24
+          },
+          "id": {
+            "current": 46,
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 19
+          },
+          "offset": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 10
+          },
+          "scale": {
+            "current": 39,
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 13
+          },
+          "threshold": {
+            "constant": 1,
+            "current": 62,
+            "err": 1,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 10
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "changed_only": 7,
+          "correct": 129,
+          "hold": 30,
+          "stable_only": 11,
+          "unusable": 15
+        },
+        "typed": 147,
+        "wrong": 18
+      }
+    },
+    "n": 192,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/both": 4,
+          "changed_only/hold": 8,
+          "changed_only/unusable": 2,
+          "correct/both": 44,
+          "correct/hold": 66,
+          "correct/stable_only": 1,
+          "correct/unusable": 43,
+          "hold/hold": 2,
+          "stable_only/both": 3,
+          "stable_only/hold": 10,
+          "stable_only/unusable": 1,
+          "unusable/hold": 4,
+          "unusable/unusable": 3
+        },
+        "correct": -154,
+        "n": 192,
+        "typed": -131,
+        "wrong": 23
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/changed_only": 2,
+          "changed_only/correct": 1,
+          "changed_only/hold": 11,
+          "correct/both": 2,
+          "correct/changed_only": 2,
+          "correct/correct": 69,
+          "correct/hold": 62,
+          "correct/stable_only": 4,
+          "correct/unusable": 15,
+          "hold/hold": 2,
+          "stable_only/hold": 5,
+          "stable_only/stable_only": 7,
+          "stable_only/unusable": 2,
+          "unusable/correct": 1,
+          "unusable/hold": 5,
+          "unusable/stable_only": 1
+        },
+        "correct": -83,
+        "n": 192,
+        "typed": -94,
+        "wrong": -11
+      },
+      "confirmed/source": {
+        "cells": {
+          "both/changed_only": 1,
+          "changed_only/changed_only": 3,
+          "changed_only/correct": 5,
+          "changed_only/hold": 3,
+          "changed_only/unusable": 3,
+          "correct/changed_only": 3,
+          "correct/correct": 117,
+          "correct/hold": 21,
+          "correct/stable_only": 3,
+          "correct/unusable": 10,
+          "hold/hold": 2,
+          "stable_only/correct": 3,
+          "stable_only/hold": 3,
+          "stable_only/stable_only": 7,
+          "stable_only/unusable": 1,
+          "unusable/correct": 4,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 1
+        },
+        "correct": -25,
+        "n": 192,
+        "typed": -36,
+        "wrong": -11
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 2,
+          "both/changed_only": 2,
+          "both/correct": 26,
+          "both/hold": 14,
+          "both/stable_only": 3,
+          "both/unusable": 4,
+          "hold/changed_only": 2,
+          "hold/correct": 25,
+          "hold/hold": 56,
+          "hold/stable_only": 4,
+          "hold/unusable": 4,
+          "stable_only/correct": 1,
+          "unusable/correct": 19,
+          "unusable/hold": 16,
+          "unusable/stable_only": 5,
+          "unusable/unusable": 9
+        },
+        "correct": 71,
+        "n": 192,
+        "typed": 37,
+        "wrong": -34
+      },
+      "missing/source": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 42,
+          "both/hold": 2,
+          "both/stable_only": 3,
+          "both/unusable": 2,
+          "hold/changed_only": 5,
+          "hold/correct": 52,
+          "hold/hold": 25,
+          "hold/stable_only": 5,
+          "hold/unusable": 4,
+          "stable_only/correct": 1,
+          "unusable/correct": 34,
+          "unusable/hold": 3,
+          "unusable/stable_only": 3,
+          "unusable/unusable": 9
+        },
+        "correct": 129,
+        "n": 192,
+        "typed": 95,
+        "wrong": -34
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 2,
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 1,
+          "changed_only/hold": 1,
+          "changed_only/unusable": 1,
+          "correct/correct": 64,
+          "correct/hold": 5,
+          "correct/unusable": 2,
+          "hold/changed_only": 5,
+          "hold/correct": 49,
+          "hold/hold": 23,
+          "hold/stable_only": 2,
+          "hold/unusable": 7,
+          "stable_only/correct": 2,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 7,
+          "stable_only/unusable": 2,
+          "unusable/changed_only": 1,
+          "unusable/correct": 11,
+          "unusable/stable_only": 2,
+          "unusable/unusable": 3
+        },
+        "correct": 58,
+        "n": 192,
+        "typed": 58,
+        "wrong": 0
+      }
+    }
+  },
+  "with_block": {
+    "arms": {
+      "confirmed": {
+        "correct": 28,
+        "fields": {
+          "block": {
+            "current": 28,
+            "err": 27,
+            "missed": 0,
+            "n": 57,
+            "other": 27,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 19,
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 2
+          },
+          "id": {
+            "current": 7,
+            "err": 1,
+            "missed": 0,
+            "n": 8,
+            "other": 1
+          },
+          "offset": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 6
+          },
+          "scale": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 8
+          },
+          "threshold": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "both": 1,
+          "changed_only": 12,
+          "correct": 28,
+          "stable_only": 14,
+          "unusable": 2
+        },
+        "typed": 55,
+        "wrong": 27
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 17,
+            "identity": 15,
+            "missed": 0,
+            "n": 57,
+            "other": 2,
+            "ungraded": 40
+          },
+          "code": {
+            "err": 6,
+            "identity": 3,
+            "missed": 0,
+            "n": 21,
+            "other": 3,
+            "ungraded": 15
+          },
+          "id": {
+            "err": 2,
+            "missed": 0,
+            "n": 8,
+            "other": 2,
+            "ungraded": 6
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 5
+          },
+          "scale": {
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 6
+          },
+          "threshold": {
+            "err": 6,
+            "missed": 0,
+            "n": 14,
+            "other": 6,
+            "ungraded": 8
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "both": 17,
+          "hold": 31,
+          "unusable": 9
+        },
+        "typed": 17,
+        "wrong": 17
+      },
+      "proposed": {
+        "correct": 8,
+        "fields": {
+          "block": {
+            "constant": 1,
+            "current": 8,
+            "err": 14,
+            "missed": 0,
+            "n": 57,
+            "other": 13,
+            "ungraded": 35
+          },
+          "code": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 15
+          },
+          "id": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 4
+          },
+          "offset": {
+            "current": 1,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 5
+          },
+          "scale": {
+            "current": 3,
+            "err": 1,
+            "missed": 0,
+            "n": 8,
+            "other": 1,
+            "ungraded": 4
+          },
+          "threshold": {
+            "current": 7,
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 7
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "both": 1,
+          "changed_only": 1,
+          "correct": 8,
+          "hold": 29,
+          "stable_only": 12,
+          "unusable": 6
+        },
+        "typed": 22,
+        "wrong": 14
+      },
+      "source": {
+        "correct": 26,
+        "fields": {
+          "block": {
+            "current": 26,
+            "err": 17,
+            "missed": 0,
+            "n": 57,
+            "other": 17,
+            "ungraded": 14
+          },
+          "code": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 6
+          },
+          "id": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 2
+          },
+          "offset": {
+            "current": 3,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 3
+          },
+          "scale": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 3
+          },
+          "threshold": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "changed_only": 6,
+          "correct": 26,
+          "hold": 8,
+          "stable_only": 11,
+          "unusable": 6
+        },
+        "typed": 43,
+        "wrong": 17
+      }
+    },
+    "n": 57,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/both": 3,
+          "changed_only/hold": 7,
+          "changed_only/unusable": 2,
+          "correct/both": 11,
+          "correct/hold": 13,
+          "correct/unusable": 4,
+          "stable_only/both": 3,
+          "stable_only/hold": 10,
+          "stable_only/unusable": 1,
+          "unusable/unusable": 2
+        },
+        "correct": -28,
+        "n": 57,
+        "typed": -38,
+        "wrong": -10
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 1,
+          "changed_only/hold": 10,
+          "correct/both": 1,
+          "correct/correct": 7,
+          "correct/hold": 12,
+          "correct/stable_only": 4,
+          "correct/unusable": 4,
+          "stable_only/hold": 5,
+          "stable_only/stable_only": 7,
+          "stable_only/unusable": 2,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1
+        },
+        "correct": -20,
+        "n": 57,
+        "typed": -33,
+        "wrong": -13
+      },
+      "confirmed/source": {
+        "cells": {
+          "both/changed_only": 1,
+          "changed_only/changed_only": 3,
+          "changed_only/correct": 3,
+          "changed_only/hold": 3,
+          "changed_only/unusable": 3,
+          "correct/changed_only": 2,
+          "correct/correct": 19,
+          "correct/hold": 2,
+          "correct/stable_only": 3,
+          "correct/unusable": 2,
+          "stable_only/correct": 3,
+          "stable_only/hold": 3,
+          "stable_only/stable_only": 7,
+          "stable_only/unusable": 1,
+          "unusable/correct": 1,
+          "unusable/stable_only": 1
+        },
+        "correct": -2,
+        "n": 57,
+        "typed": -12,
+        "wrong": -10
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 1,
+          "both/changed_only": 1,
+          "both/correct": 6,
+          "both/hold": 3,
+          "both/stable_only": 3,
+          "both/unusable": 3,
+          "hold/correct": 2,
+          "hold/hold": 23,
+          "hold/stable_only": 4,
+          "hold/unusable": 2,
+          "unusable/hold": 3,
+          "unusable/stable_only": 5,
+          "unusable/unusable": 1
+        },
+        "correct": 8,
+        "n": 57,
+        "typed": 5,
+        "wrong": -3
+      },
+      "missing/source": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 11,
+          "both/stable_only": 3,
+          "both/unusable": 1,
+          "hold/changed_only": 4,
+          "hold/correct": 12,
+          "hold/hold": 8,
+          "hold/stable_only": 5,
+          "hold/unusable": 2,
+          "unusable/correct": 3,
+          "unusable/stable_only": 3,
+          "unusable/unusable": 3
+        },
+        "correct": 26,
+        "n": 57,
+        "typed": 26,
+        "wrong": 0
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 1,
+          "changed_only/changed_only": 1,
+          "correct/correct": 8,
+          "hold/changed_only": 5,
+          "hold/correct": 11,
+          "hold/hold": 7,
+          "hold/stable_only": 2,
+          "hold/unusable": 4,
+          "stable_only/correct": 2,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 7,
+          "stable_only/unusable": 2,
+          "unusable/correct": 4,
+          "unusable/stable_only": 2
+        },
+        "correct": 18,
+        "n": 57,
+        "typed": 21,
+        "wrong": 3
+      }
+    }
+  },
+  "with_code": {
+    "arms": {
+      "confirmed": {
+        "correct": 84,
+        "fields": {
+          "block": {
+            "current": 10,
+            "err": 9,
+            "missed": 0,
+            "n": 21,
+            "other": 9,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 104,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 114,
+            "other": 1,
+            "ungraded": 8
+          },
+          "id": {
+            "current": 25,
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 3
+          },
+          "offset": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 2
+          },
+          "scale": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 15
+          },
+          "threshold": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 1
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "changed_only": 6,
+          "correct": 84,
+          "hold": 1,
+          "stable_only": 5,
+          "unusable": 6
+        },
+        "typed": 95,
+        "wrong": 11
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 6,
+            "identity": 4,
+            "missed": 0,
+            "n": 21,
+            "other": 2,
+            "ungraded": 15
+          },
+          "code": {
+            "constant": 5,
+            "current": 1,
+            "err": 34,
+            "identity": 24,
+            "missed": 0,
+            "n": 114,
+            "other": 5,
+            "ungraded": 79
+          },
+          "id": {
+            "err": 7,
+            "missed": 0,
+            "n": 28,
+            "other": 7,
+            "ungraded": 21
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "scale": {
+            "err": 5,
+            "identity": 4,
+            "missed": 0,
+            "n": 15,
+            "other": 1,
+            "ungraded": 10
+          },
+          "threshold": {
+            "err": 7,
+            "missed": 0,
+            "n": 24,
+            "other": 7,
+            "ungraded": 17
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "both": 29,
+          "hold": 47,
+          "stable_only": 1,
+          "unusable": 25
+        },
+        "typed": 30,
+        "wrong": 30
+      },
+      "proposed": {
+        "correct": 41,
+        "fields": {
+          "block": {
+            "current": 2,
+            "err": 4,
+            "missed": 0,
+            "n": 21,
+            "other": 4,
+            "ungraded": 15
+          },
+          "code": {
+            "current": 53,
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 59
+          },
+          "id": {
+            "current": 12,
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 16
+          },
+          "offset": {
+            "current": 1,
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 1
+          },
+          "scale": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 10
+          },
+          "threshold": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 9
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "changed_only": 2,
+          "correct": 41,
+          "hold": 48,
+          "stable_only": 4,
+          "unusable": 7
+        },
+        "typed": 47,
+        "wrong": 6
+      },
+      "source": {
+        "correct": 75,
+        "fields": {
+          "block": {
+            "current": 10,
+            "err": 5,
+            "missed": 0,
+            "n": 21,
+            "other": 5,
+            "ungraded": 6
+          },
+          "code": {
+            "current": 90,
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 24
+          },
+          "id": {
+            "current": 19,
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 9
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "scale": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 2
+          },
+          "threshold": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 1
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "changed_only": 1,
+          "correct": 75,
+          "hold": 12,
+          "stable_only": 4,
+          "unusable": 10
+        },
+        "typed": 80,
+        "wrong": 5
+      }
+    },
+    "n": 102,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "changed_only/both": 1,
+          "changed_only/hold": 3,
+          "changed_only/unusable": 2,
+          "correct/both": 27,
+          "correct/hold": 37,
+          "correct/stable_only": 1,
+          "correct/unusable": 19,
+          "hold/hold": 1,
+          "stable_only/both": 1,
+          "stable_only/hold": 3,
+          "stable_only/unusable": 1,
+          "unusable/hold": 3,
+          "unusable/unusable": 3
+        },
+        "correct": -84,
+        "n": 102,
+        "typed": -65,
+        "wrong": 19
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "changed_only/changed_only": 1,
+          "changed_only/hold": 5,
+          "correct/changed_only": 1,
+          "correct/correct": 41,
+          "correct/hold": 34,
+          "correct/stable_only": 2,
+          "correct/unusable": 6,
+          "hold/hold": 1,
+          "stable_only/hold": 3,
+          "stable_only/stable_only": 1,
+          "stable_only/unusable": 1,
+          "unusable/hold": 5,
+          "unusable/stable_only": 1
+        },
+        "correct": -43,
+        "n": 102,
+        "typed": -48,
+        "wrong": -5
+      },
+      "confirmed/source": {
+        "cells": {
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 3,
+          "changed_only/unusable": 2,
+          "correct/correct": 67,
+          "correct/hold": 9,
+          "correct/stable_only": 1,
+          "correct/unusable": 7,
+          "hold/hold": 1,
+          "stable_only/correct": 2,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 2,
+          "unusable/correct": 3,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 1
+        },
+        "correct": -9,
+        "n": 102,
+        "typed": -15,
+        "wrong": -6
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/changed_only": 1,
+          "both/correct": 15,
+          "both/hold": 10,
+          "both/stable_only": 1,
+          "both/unusable": 2,
+          "hold/changed_only": 1,
+          "hold/correct": 19,
+          "hold/hold": 26,
+          "hold/unusable": 1,
+          "stable_only/correct": 1,
+          "unusable/correct": 6,
+          "unusable/hold": 12,
+          "unusable/stable_only": 3,
+          "unusable/unusable": 4
+        },
+        "correct": 41,
+        "n": 102,
+        "typed": 17,
+        "wrong": -24
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 25,
+          "both/hold": 1,
+          "both/stable_only": 1,
+          "both/unusable": 2,
+          "hold/changed_only": 1,
+          "hold/correct": 34,
+          "hold/hold": 9,
+          "hold/stable_only": 1,
+          "hold/unusable": 2,
+          "stable_only/correct": 1,
+          "unusable/correct": 15,
+          "unusable/hold": 2,
+          "unusable/stable_only": 2,
+          "unusable/unusable": 6
+        },
+        "correct": 75,
+        "n": 102,
+        "typed": 50,
+        "wrong": -25
+      },
+      "proposed/source": {
+        "cells": {
+          "changed_only/correct": 1,
+          "changed_only/unusable": 1,
+          "correct/correct": 37,
+          "correct/hold": 3,
+          "correct/unusable": 1,
+          "hold/changed_only": 1,
+          "hold/correct": 31,
+          "hold/hold": 9,
+          "hold/stable_only": 1,
+          "hold/unusable": 6,
+          "stable_only/correct": 1,
+          "stable_only/stable_only": 2,
+          "stable_only/unusable": 1,
+          "unusable/correct": 5,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 1
+        },
+        "correct": 34,
+        "n": 102,
+        "typed": 33,
+        "wrong": -1
+      }
+    }
+  },
+  "with_id": {
+    "arms": {
+      "confirmed": {
+        "correct": 56,
+        "fields": {
+          "block": {
+            "current": 5,
+            "err": 3,
+            "missed": 0,
+            "n": 8,
+            "other": 3
+          },
+          "code": {
+            "current": 24,
+            "err": 1,
+            "missed": 0,
+            "n": 28,
+            "other": 1,
+            "ungraded": 3
+          },
+          "id": {
+            "current": 59,
+            "err": 1,
+            "missed": 0,
+            "n": 65,
+            "other": 1,
+            "ungraded": 5
+          },
+          "offset": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 4
+          },
+          "scale": {
+            "current": 9,
+            "err": 0,
+            "missed": 0,
+            "n": 9
+          },
+          "threshold": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 2
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "both": 1,
+          "changed_only": 1,
+          "correct": 56,
+          "hold": 2,
+          "stable_only": 2,
+          "unusable": 3
+        },
+        "typed": 60,
+        "wrong": 4
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 6
+          },
+          "code": {
+            "constant": 2,
+            "current": 1,
+            "err": 6,
+            "identity": 3,
+            "missed": 0,
+            "n": 28,
+            "other": 1,
+            "ungraded": 21
+          },
+          "id": {
+            "err": 14,
+            "missed": 0,
+            "n": 65,
+            "other": 14,
+            "ungraded": 51
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 4,
+            "ungraded": 4
+          },
+          "scale": {
+            "err": 3,
+            "identity": 3,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 6
+          },
+          "threshold": {
+            "err": 2,
+            "missed": 0,
+            "n": 16,
+            "other": 2,
+            "ungraded": 14
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "both": 13,
+          "hold": 29,
+          "stable_only": 1,
+          "unusable": 22
+        },
+        "typed": 14,
+        "wrong": 14
+      },
+      "proposed": {
+        "correct": 27,
+        "fields": {
+          "block": {
+            "current": 1,
+            "err": 3,
+            "missed": 0,
+            "n": 8,
+            "other": 3,
+            "ungraded": 4
+          },
+          "code": {
+            "current": 11,
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 16
+          },
+          "id": {
+            "current": 32,
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 33
+          },
+          "offset": {
+            "current": 3,
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 4
+          },
+          "scale": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 4
+          },
+          "threshold": {
+            "current": 7,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 9
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "changed_only": 2,
+          "correct": 27,
+          "hold": 29,
+          "stable_only": 3,
+          "unusable": 4
+        },
+        "typed": 32,
+        "wrong": 5
+      },
+      "source": {
+        "correct": 44,
+        "fields": {
+          "block": {
+            "current": 4,
+            "err": 2,
+            "missed": 0,
+            "n": 8,
+            "other": 2,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 19,
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 9
+          },
+          "id": {
+            "current": 46,
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 19
+          },
+          "offset": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 4,
+            "ungraded": 2
+          },
+          "scale": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 3
+          },
+          "threshold": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 3
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "changed_only": 1,
+          "correct": 44,
+          "hold": 13,
+          "stable_only": 1,
+          "unusable": 6
+        },
+        "typed": 46,
+        "wrong": 2
+      }
+    },
+    "n": 65,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/both": 1,
+          "correct/both": 12,
+          "correct/hold": 22,
+          "correct/stable_only": 1,
+          "correct/unusable": 21,
+          "hold/hold": 2,
+          "stable_only/hold": 2,
+          "unusable/hold": 2,
+          "unusable/unusable": 1
+        },
+        "correct": -56,
+        "n": 65,
+        "typed": -46,
+        "wrong": 10
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/hold": 1,
+          "correct/changed_only": 2,
+          "correct/correct": 26,
+          "correct/hold": 23,
+          "correct/stable_only": 1,
+          "correct/unusable": 4,
+          "hold/hold": 2,
+          "stable_only/stable_only": 2,
+          "unusable/correct": 1,
+          "unusable/hold": 2
+        },
+        "correct": -29,
+        "n": 65,
+        "typed": -28,
+        "wrong": 1
+      },
+      "confirmed/source": {
+        "cells": {
+          "both/changed_only": 1,
+          "changed_only/correct": 1,
+          "correct/correct": 42,
+          "correct/hold": 10,
+          "correct/unusable": 4,
+          "hold/hold": 2,
+          "stable_only/stable_only": 1,
+          "stable_only/unusable": 1,
+          "unusable/correct": 1,
+          "unusable/hold": 1,
+          "unusable/unusable": 1
+        },
+        "correct": -12,
+        "n": 65,
+        "typed": -14,
+        "wrong": -2
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/changed_only": 1,
+          "both/correct": 8,
+          "both/hold": 2,
+          "both/unusable": 2,
+          "hold/changed_only": 1,
+          "hold/correct": 6,
+          "hold/hold": 20,
+          "hold/stable_only": 2,
+          "stable_only/correct": 1,
+          "unusable/correct": 12,
+          "unusable/hold": 7,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 2
+        },
+        "correct": 27,
+        "n": 65,
+        "typed": 18,
+        "wrong": -9
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 12,
+          "both/unusable": 1,
+          "hold/changed_only": 1,
+          "hold/correct": 13,
+          "hold/hold": 12,
+          "hold/stable_only": 1,
+          "hold/unusable": 2,
+          "stable_only/correct": 1,
+          "unusable/correct": 18,
+          "unusable/hold": 1,
+          "unusable/unusable": 3
+        },
+        "correct": 44,
+        "n": 65,
+        "typed": 32,
+        "wrong": -12
+      },
+      "proposed/source": {
+        "cells": {
+          "changed_only/hold": 1,
+          "changed_only/unusable": 1,
+          "correct/correct": 24,
+          "correct/hold": 1,
+          "correct/unusable": 2,
+          "hold/changed_only": 1,
+          "hold/correct": 15,
+          "hold/hold": 11,
+          "hold/unusable": 2,
+          "stable_only/correct": 1,
+          "stable_only/stable_only": 1,
+          "stable_only/unusable": 1,
+          "unusable/correct": 4
+        },
+        "correct": 17,
+        "n": 65,
+        "typed": 14,
+        "wrong": -3
+      }
+    }
+  },
+  "with_offset": {
+    "arms": {
+      "confirmed": {
+        "correct": 18,
+        "fields": {
+          "block": {
+            "current": 1,
+            "err": 5,
+            "missed": 0,
+            "n": 6,
+            "other": 5
+          },
+          "code": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 2
+          },
+          "id": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 4
+          },
+          "offset": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 23
+          },
+          "scale": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 6
+          },
+          "threshold": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 5
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "changed_only": 3,
+          "correct": 18,
+          "stable_only": 2
+        },
+        "typed": 23,
+        "wrong": 5
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 5
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 4,
+            "ungraded": 4
+          },
+          "offset": {
+            "err": 4,
+            "identity": 4,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 19
+          },
+          "scale": {
+            "err": 3,
+            "identity": 2,
+            "missed": 0,
+            "n": 6,
+            "other": 1,
+            "ungraded": 3
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 5
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "both": 4,
+          "hold": 9,
+          "unusable": 10
+        },
+        "typed": 4,
+        "wrong": 4
+      },
+      "proposed": {
+        "correct": 9,
+        "fields": {
+          "block": {
+            "err": 1,
+            "missed": 0,
+            "n": 6,
+            "other": 1,
+            "ungraded": 5
+          },
+          "code": {
+            "current": 1,
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 1
+          },
+          "id": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 4
+          },
+          "offset": {
+            "current": 10,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 23,
+            "other": 1,
+            "ungraded": 11
+          },
+          "scale": {
+            "current": 2,
+            "err": 1,
+            "missed": 0,
+            "n": 6,
+            "other": 1,
+            "ungraded": 3
+          },
+          "threshold": {
+            "current": 3,
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 2
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "both": 1,
+          "changed_only": 1,
+          "correct": 9,
+          "hold": 9,
+          "stable_only": 1,
+          "unusable": 2
+        },
+        "typed": 12,
+        "wrong": 3
+      },
+      "source": {
+        "correct": 12,
+        "fields": {
+          "block": {
+            "current": 2,
+            "err": 1,
+            "missed": 0,
+            "n": 6,
+            "other": 1,
+            "ungraded": 3
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "id": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 4,
+            "ungraded": 2
+          },
+          "offset": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 10
+          },
+          "scale": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 1
+          },
+          "threshold": {
+            "current": 3,
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 2
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "correct": 12,
+          "hold": 7,
+          "stable_only": 1,
+          "unusable": 3
+        },
+        "typed": 13,
+        "wrong": 1
+      }
+    },
+    "n": 23,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "changed_only/hold": 3,
+          "correct/both": 3,
+          "correct/hold": 5,
+          "correct/unusable": 10,
+          "stable_only/both": 1,
+          "stable_only/hold": 1
+        },
+        "correct": -18,
+        "n": 23,
+        "typed": -19,
+        "wrong": -1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "changed_only/hold": 3,
+          "correct/both": 1,
+          "correct/changed_only": 1,
+          "correct/correct": 9,
+          "correct/hold": 5,
+          "correct/unusable": 2,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 1
+        },
+        "correct": -9,
+        "n": 23,
+        "typed": -11,
+        "wrong": -2
+      },
+      "confirmed/source": {
+        "cells": {
+          "changed_only/hold": 2,
+          "changed_only/unusable": 1,
+          "correct/correct": 11,
+          "correct/hold": 5,
+          "correct/unusable": 2,
+          "stable_only/correct": 1,
+          "stable_only/stable_only": 1
+        },
+        "correct": -6,
+        "n": 23,
+        "typed": -10,
+        "wrong": -4
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 1,
+          "both/correct": 1,
+          "both/hold": 1,
+          "both/stable_only": 1,
+          "hold/changed_only": 1,
+          "hold/correct": 1,
+          "hold/hold": 6,
+          "hold/unusable": 1,
+          "unusable/correct": 7,
+          "unusable/hold": 2,
+          "unusable/unusable": 1
+        },
+        "correct": 9,
+        "n": 23,
+        "typed": 8,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 3,
+          "both/stable_only": 1,
+          "hold/correct": 3,
+          "hold/hold": 5,
+          "hold/unusable": 1,
+          "unusable/correct": 6,
+          "unusable/hold": 2,
+          "unusable/unusable": 2
+        },
+        "correct": 12,
+        "n": 23,
+        "typed": 9,
+        "wrong": -3
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 1,
+          "changed_only/hold": 1,
+          "correct/correct": 6,
+          "correct/hold": 2,
+          "correct/unusable": 1,
+          "hold/correct": 4,
+          "hold/hold": 4,
+          "hold/unusable": 1,
+          "stable_only/stable_only": 1,
+          "unusable/correct": 1,
+          "unusable/unusable": 1
+        },
+        "correct": 3,
+        "n": 23,
+        "typed": 1,
+        "wrong": -2
+      }
+    }
+  },
+  "with_scale": {
+    "arms": {
+      "confirmed": {
+        "correct": 48,
+        "fields": {
+          "block": {
+            "current": 4,
+            "err": 4,
+            "missed": 0,
+            "n": 8,
+            "other": 4
+          },
+          "code": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 15
+          },
+          "id": {
+            "current": 9,
+            "err": 0,
+            "missed": 0,
+            "n": 9
+          },
+          "offset": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 6
+          },
+          "scale": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 52
+          },
+          "threshold": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "changed_only": 1,
+          "correct": 48,
+          "stable_only": 3
+        },
+        "typed": 52,
+        "wrong": 4
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 6
+          },
+          "code": {
+            "constant": 2,
+            "err": 5,
+            "identity": 3,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 10
+          },
+          "id": {
+            "err": 3,
+            "missed": 0,
+            "n": 9,
+            "other": 3,
+            "ungraded": 6
+          },
+          "offset": {
+            "err": 3,
+            "identity": 3,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 3
+          },
+          "scale": {
+            "err": 16,
+            "identity": 13,
+            "missed": 0,
+            "n": 52,
+            "other": 3,
+            "ungraded": 36
+          },
+          "threshold": {
+            "err": 3,
+            "missed": 0,
+            "n": 14,
+            "other": 3,
+            "ungraded": 11
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "both": 16,
+          "hold": 25,
+          "unusable": 11
+        },
+        "typed": 16,
+        "wrong": 16
+      },
+      "proposed": {
+        "correct": 17,
+        "fields": {
+          "block": {
+            "constant": 1,
+            "current": 1,
+            "err": 3,
+            "missed": 0,
+            "n": 8,
+            "other": 2,
+            "ungraded": 4
+          },
+          "code": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 10
+          },
+          "id": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 4
+          },
+          "offset": {
+            "current": 2,
+            "err": 1,
+            "missed": 0,
+            "n": 6,
+            "other": 1,
+            "ungraded": 3
+          },
+          "scale": {
+            "current": 19,
+            "err": 2,
+            "missed": 0,
+            "n": 52,
+            "other": 2,
+            "ungraded": 31
+          },
+          "threshold": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 10
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "both": 2,
+          "correct": 17,
+          "hold": 26,
+          "stable_only": 2,
+          "unusable": 5
+        },
+        "typed": 21,
+        "wrong": 4
+      },
+      "source": {
+        "correct": 36,
+        "fields": {
+          "block": {
+            "current": 3,
+            "err": 2,
+            "missed": 0,
+            "n": 8,
+            "other": 2,
+            "ungraded": 3
+          },
+          "code": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 2
+          },
+          "id": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 3
+          },
+          "offset": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 1
+          },
+          "scale": {
+            "current": 39,
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 13
+          },
+          "threshold": {
+            "constant": 1,
+            "current": 9,
+            "err": 1,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 4
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "changed_only": 2,
+          "correct": 36,
+          "hold": 11,
+          "stable_only": 1,
+          "unusable": 2
+        },
+        "typed": 39,
+        "wrong": 3
+      }
+    },
+    "n": 52,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "changed_only/hold": 1,
+          "correct/both": 16,
+          "correct/hold": 21,
+          "correct/unusable": 11,
+          "stable_only/hold": 3
+        },
+        "correct": -48,
+        "n": 52,
+        "typed": -36,
+        "wrong": 12
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "changed_only/hold": 1,
+          "correct/both": 2,
+          "correct/correct": 17,
+          "correct/hold": 24,
+          "correct/unusable": 5,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 2
+        },
+        "correct": -31,
+        "n": 52,
+        "typed": -31,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "changed_only/hold": 1,
+          "correct/changed_only": 2,
+          "correct/correct": 36,
+          "correct/hold": 8,
+          "correct/unusable": 2,
+          "stable_only/hold": 2,
+          "stable_only/stable_only": 1
+        },
+        "correct": -12,
+        "n": 52,
+        "typed": -13,
+        "wrong": -1
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 2,
+          "both/correct": 8,
+          "both/hold": 6,
+          "hold/correct": 5,
+          "hold/hold": 16,
+          "hold/stable_only": 2,
+          "hold/unusable": 2,
+          "unusable/correct": 4,
+          "unusable/hold": 4,
+          "unusable/unusable": 3
+        },
+        "correct": 17,
+        "n": 52,
+        "typed": 5,
+        "wrong": -12
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 14,
+          "both/hold": 2,
+          "hold/changed_only": 2,
+          "hold/correct": 12,
+          "hold/hold": 9,
+          "hold/stable_only": 1,
+          "hold/unusable": 1,
+          "unusable/correct": 10,
+          "unusable/unusable": 1
+        },
+        "correct": 36,
+        "n": 52,
+        "typed": 23,
+        "wrong": -13
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 2,
+          "correct/correct": 15,
+          "correct/hold": 2,
+          "hold/changed_only": 1,
+          "hold/correct": 16,
+          "hold/hold": 8,
+          "hold/unusable": 1,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 1,
+          "unusable/changed_only": 1,
+          "unusable/correct": 3,
+          "unusable/unusable": 1
+        },
+        "correct": 19,
+        "n": 52,
+        "typed": 18,
+        "wrong": -1
+      }
+    }
+  },
+  "with_threshold": {
+    "arms": {
+      "confirmed": {
+        "correct": 64,
+        "fields": {
+          "block": {
+            "current": 8,
+            "err": 6,
+            "missed": 0,
+            "n": 14,
+            "other": 6
+          },
+          "code": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 1
+          },
+          "id": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 2
+          },
+          "offset": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 5
+          },
+          "scale": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          },
+          "threshold": {
+            "current": 70,
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 3
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "changed_only": 4,
+          "correct": 64,
+          "hold": 1,
+          "stable_only": 2,
+          "unusable": 2
+        },
+        "typed": 70,
+        "wrong": 6
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 6,
+            "identity": 6,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 8
+          },
+          "code": {
+            "constant": 1,
+            "err": 7,
+            "identity": 5,
+            "missed": 0,
+            "n": 24,
+            "other": 1,
+            "ungraded": 17
+          },
+          "id": {
+            "err": 2,
+            "missed": 0,
+            "n": 16,
+            "other": 2,
+            "ungraded": 14
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 5
+          },
+          "scale": {
+            "err": 3,
+            "identity": 2,
+            "missed": 0,
+            "n": 14,
+            "other": 1,
+            "ungraded": 11
+          },
+          "threshold": {
+            "err": 18,
+            "missed": 0,
+            "n": 73,
+            "other": 18,
+            "ungraded": 55
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "both": 18,
+          "hold": 34,
+          "unusable": 21
+        },
+        "typed": 18,
+        "wrong": 18
+      },
+      "proposed": {
+        "correct": 33,
+        "fields": {
+          "block": {
+            "current": 4,
+            "err": 3,
+            "missed": 0,
+            "n": 14,
+            "other": 3,
+            "ungraded": 7
+          },
+          "code": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 9
+          },
+          "id": {
+            "current": 7,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 9
+          },
+          "offset": {
+            "current": 3,
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 2
+          },
+          "scale": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 10
+          },
+          "threshold": {
+            "current": 36,
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 37
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "changed_only": 1,
+          "correct": 33,
+          "hold": 27,
+          "stable_only": 2,
+          "unusable": 10
+        },
+        "typed": 36,
+        "wrong": 3
+      },
+      "source": {
+        "correct": 55,
+        "fields": {
+          "block": {
+            "current": 7,
+            "err": 7,
+            "missed": 0,
+            "n": 14,
+            "other": 7
+          },
+          "code": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 1
+          },
+          "id": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 3
+          },
+          "offset": {
+            "current": 3,
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 2
+          },
+          "scale": {
+            "current": 10,
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 4
+          },
+          "threshold": {
+            "constant": 1,
+            "current": 62,
+            "err": 1,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 10
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "changed_only": 4,
+          "correct": 55,
+          "hold": 7,
+          "stable_only": 4,
+          "unusable": 3
+        },
+        "typed": 63,
+        "wrong": 8
+      }
+    },
+    "n": 73,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "changed_only/both": 3,
+          "changed_only/hold": 1,
+          "correct/both": 14,
+          "correct/hold": 29,
+          "correct/unusable": 21,
+          "hold/hold": 1,
+          "stable_only/both": 1,
+          "stable_only/hold": 1,
+          "unusable/hold": 2
+        },
+        "correct": -64,
+        "n": 73,
+        "typed": -52,
+        "wrong": 12
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 1,
+          "changed_only/hold": 2,
+          "correct/correct": 31,
+          "correct/hold": 23,
+          "correct/stable_only": 1,
+          "correct/unusable": 9,
+          "hold/hold": 1,
+          "stable_only/stable_only": 1,
+          "stable_only/unusable": 1,
+          "unusable/correct": 1,
+          "unusable/hold": 1
+        },
+        "correct": -31,
+        "n": 73,
+        "typed": -34,
+        "wrong": -3
+      },
+      "confirmed/source": {
+        "cells": {
+          "changed_only/changed_only": 2,
+          "changed_only/correct": 2,
+          "correct/changed_only": 2,
+          "correct/correct": 51,
+          "correct/hold": 6,
+          "correct/stable_only": 2,
+          "correct/unusable": 3,
+          "hold/hold": 1,
+          "stable_only/stable_only": 2,
+          "unusable/correct": 2
+        },
+        "correct": -9,
+        "n": 73,
+        "typed": -7,
+        "wrong": 2
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/changed_only": 1,
+          "both/correct": 11,
+          "both/hold": 4,
+          "both/stable_only": 1,
+          "both/unusable": 1,
+          "hold/correct": 13,
+          "hold/hold": 19,
+          "hold/unusable": 2,
+          "unusable/correct": 9,
+          "unusable/hold": 4,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 7
+        },
+        "correct": 33,
+        "n": 73,
+        "typed": 18,
+        "wrong": -15
+      },
+      "missing/source": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 14,
+          "both/hold": 1,
+          "both/stable_only": 1,
+          "hold/changed_only": 2,
+          "hold/correct": 25,
+          "hold/hold": 5,
+          "hold/stable_only": 2,
+          "unusable/correct": 16,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 3
+        },
+        "correct": 55,
+        "n": 73,
+        "typed": 45,
+        "wrong": -10
+      },
+      "proposed/source": {
+        "cells": {
+          "changed_only/changed_only": 1,
+          "correct/correct": 32,
+          "correct/hold": 1,
+          "hold/changed_only": 2,
+          "hold/correct": 18,
+          "hold/hold": 6,
+          "hold/stable_only": 1,
+          "stable_only/stable_only": 2,
+          "unusable/changed_only": 1,
+          "unusable/correct": 5,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 3
+        },
+        "correct": 22,
+        "n": 73,
+        "typed": 27,
+        "wrong": 5
+      }
+    }
+  },
+  "without_block": {
+    "arms": {
+      "confirmed": {
+        "correct": 126,
+        "fields": {
+          "code": {
+            "current": 85,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 93,
+            "other": 1,
+            "ungraded": 6
+          },
+          "id": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 5
+          },
+          "offset": {
+            "current": 17,
+            "err": 0,
+            "missed": 0,
+            "n": 17
+          },
+          "scale": {
+            "current": 44,
+            "err": 0,
+            "missed": 0,
+            "n": 44
+          },
+          "threshold": {
+            "current": 56,
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 3
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "changed_only": 2,
+          "correct": 126,
+          "hold": 2,
+          "unusable": 5
+        },
+        "typed": 128,
+        "wrong": 2
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "code": {
+            "constant": 5,
+            "current": 1,
+            "err": 28,
+            "identity": 21,
+            "missed": 0,
+            "n": 93,
+            "other": 2,
+            "ungraded": 64
+          },
+          "id": {
+            "err": 12,
+            "missed": 0,
+            "n": 57,
+            "other": 12,
+            "ungraded": 45
+          },
+          "offset": {
+            "err": 3,
+            "identity": 3,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 14
+          },
+          "scale": {
+            "err": 14,
+            "identity": 11,
+            "missed": 0,
+            "n": 44,
+            "other": 3,
+            "ungraded": 30
+          },
+          "threshold": {
+            "err": 12,
+            "missed": 0,
+            "n": 59,
+            "other": 12,
+            "ungraded": 47
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "both": 34,
+          "hold": 60,
+          "stable_only": 1,
+          "unusable": 40
+        },
+        "typed": 35,
+        "wrong": 35
+      },
+      "proposed": {
+        "correct": 63,
+        "fields": {
+          "code": {
+            "current": 47,
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 93,
+            "ungraded": 44
+          },
+          "id": {
+            "current": 28,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 29
+          },
+          "offset": {
+            "current": 9,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 17,
+            "other": 1,
+            "ungraded": 6
+          },
+          "scale": {
+            "current": 16,
+            "err": 1,
+            "missed": 0,
+            "n": 44,
+            "other": 1,
+            "ungraded": 27
+          },
+          "threshold": {
+            "current": 29,
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 30
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "both": 1,
+          "changed_only": 3,
+          "correct": 63,
+          "hold": 57,
+          "unusable": 11
+        },
+        "typed": 67,
+        "wrong": 4
+      },
+      "source": {
+        "correct": 103,
+        "fields": {
+          "code": {
+            "current": 75,
+            "err": 0,
+            "missed": 0,
+            "n": 93,
+            "ungraded": 18
+          },
+          "id": {
+            "current": 40,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 17
+          },
+          "offset": {
+            "current": 10,
+            "err": 0,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 7
+          },
+          "scale": {
+            "current": 34,
+            "err": 0,
+            "missed": 0,
+            "n": 44,
+            "ungraded": 10
+          },
+          "threshold": {
+            "constant": 1,
+            "current": 48,
+            "err": 1,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 10
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "changed_only": 1,
+          "correct": 103,
+          "hold": 22,
+          "unusable": 9
+        },
+        "typed": 104,
+        "wrong": 1
+      }
+    },
+    "n": 135,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "changed_only/both": 1,
+          "changed_only/hold": 1,
+          "correct/both": 33,
+          "correct/hold": 53,
+          "correct/stable_only": 1,
+          "correct/unusable": 39,
+          "hold/hold": 2,
+          "unusable/hold": 4,
+          "unusable/unusable": 1
+        },
+        "correct": -126,
+        "n": 135,
+        "typed": -93,
+        "wrong": 33
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "changed_only/changed_only": 1,
+          "changed_only/hold": 1,
+          "correct/both": 1,
+          "correct/changed_only": 2,
+          "correct/correct": 62,
+          "correct/hold": 50,
+          "correct/unusable": 11,
+          "hold/hold": 2,
+          "unusable/correct": 1,
+          "unusable/hold": 4
+        },
+        "correct": -63,
+        "n": 135,
+        "typed": -61,
+        "wrong": 2
+      },
+      "confirmed/source": {
+        "cells": {
+          "changed_only/correct": 2,
+          "correct/changed_only": 1,
+          "correct/correct": 98,
+          "correct/hold": 19,
+          "correct/unusable": 8,
+          "hold/hold": 2,
+          "unusable/correct": 3,
+          "unusable/hold": 1,
+          "unusable/unusable": 1
+        },
+        "correct": -23,
+        "n": 135,
+        "typed": -24,
+        "wrong": -1
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 1,
+          "both/changed_only": 1,
+          "both/correct": 20,
+          "both/hold": 11,
+          "both/unusable": 1,
+          "hold/changed_only": 2,
+          "hold/correct": 23,
+          "hold/hold": 33,
+          "hold/unusable": 2,
+          "stable_only/correct": 1,
+          "unusable/correct": 19,
+          "unusable/hold": 13,
+          "unusable/unusable": 8
+        },
+        "correct": 63,
+        "n": 135,
+        "typed": 32,
+        "wrong": -31
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 31,
+          "both/hold": 2,
+          "both/unusable": 1,
+          "hold/changed_only": 1,
+          "hold/correct": 40,
+          "hold/hold": 17,
+          "hold/unusable": 2,
+          "stable_only/correct": 1,
+          "unusable/correct": 31,
+          "unusable/hold": 3,
+          "unusable/unusable": 6
+        },
+        "correct": 103,
+        "n": 135,
+        "typed": 69,
+        "wrong": -34
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 1,
+          "changed_only/correct": 1,
+          "changed_only/hold": 1,
+          "changed_only/unusable": 1,
+          "correct/correct": 56,
+          "correct/hold": 5,
+          "correct/unusable": 2,
+          "hold/correct": 38,
+          "hold/hold": 16,
+          "hold/unusable": 3,
+          "unusable/changed_only": 1,
+          "unusable/correct": 7,
+          "unusable/unusable": 3
+        },
+        "correct": 40,
+        "n": 135,
+        "typed": 37,
+        "wrong": -3
+      }
+    }
+  },
+  "without_code": {
+    "arms": {
+      "confirmed": {
+        "correct": 70,
+        "fields": {
+          "block": {
+            "current": 18,
+            "err": 18,
+            "missed": 0,
+            "n": 36,
+            "other": 18
+          },
+          "id": {
+            "current": 34,
+            "err": 1,
+            "missed": 0,
+            "n": 37,
+            "other": 1,
+            "ungraded": 2
+          },
+          "offset": {
+            "current": 21,
+            "err": 0,
+            "missed": 0,
+            "n": 21
+          },
+          "scale": {
+            "current": 37,
+            "err": 0,
+            "missed": 0,
+            "n": 37
+          },
+          "threshold": {
+            "current": 47,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 2
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "both": 1,
+          "changed_only": 8,
+          "correct": 70,
+          "hold": 1,
+          "stable_only": 9,
+          "unusable": 1
+        },
+        "typed": 88,
+        "wrong": 18
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 11,
+            "identity": 11,
+            "missed": 0,
+            "n": 36,
+            "ungraded": 25
+          },
+          "id": {
+            "err": 7,
+            "missed": 0,
+            "n": 37,
+            "other": 7,
+            "ungraded": 30
+          },
+          "offset": {
+            "err": 4,
+            "identity": 4,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 17
+          },
+          "scale": {
+            "err": 11,
+            "identity": 9,
+            "missed": 0,
+            "n": 37,
+            "other": 2,
+            "ungraded": 26
+          },
+          "threshold": {
+            "err": 11,
+            "missed": 0,
+            "n": 49,
+            "other": 11,
+            "ungraded": 38
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "both": 22,
+          "hold": 44,
+          "unusable": 24
+        },
+        "typed": 22,
+        "wrong": 22
+      },
+      "proposed": {
+        "correct": 30,
+        "fields": {
+          "block": {
+            "constant": 1,
+            "current": 6,
+            "err": 10,
+            "missed": 0,
+            "n": 36,
+            "other": 9,
+            "ungraded": 20
+          },
+          "id": {
+            "current": 20,
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 17
+          },
+          "offset": {
+            "current": 9,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 21,
+            "other": 1,
+            "ungraded": 10
+          },
+          "scale": {
+            "current": 14,
+            "err": 2,
+            "missed": 0,
+            "n": 37,
+            "other": 2,
+            "ungraded": 21
+          },
+          "threshold": {
+            "current": 21,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 28
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "both": 2,
+          "changed_only": 2,
+          "correct": 30,
+          "hold": 38,
+          "stable_only": 8,
+          "unusable": 10
+        },
+        "typed": 42,
+        "wrong": 12
+      },
+      "source": {
+        "correct": 54,
+        "fields": {
+          "block": {
+            "current": 16,
+            "err": 12,
+            "missed": 0,
+            "n": 36,
+            "other": 12,
+            "ungraded": 8
+          },
+          "id": {
+            "current": 27,
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 10
+          },
+          "offset": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 8
+          },
+          "scale": {
+            "current": 26,
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 11
+          },
+          "threshold": {
+            "constant": 1,
+            "current": 39,
+            "err": 1,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 9
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "changed_only": 6,
+          "correct": 54,
+          "hold": 18,
+          "stable_only": 7,
+          "unusable": 5
+        },
+        "typed": 67,
+        "wrong": 13
+      }
+    },
+    "n": 90,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/both": 3,
+          "changed_only/hold": 5,
+          "correct/both": 17,
+          "correct/hold": 29,
+          "correct/unusable": 24,
+          "hold/hold": 1,
+          "stable_only/both": 2,
+          "stable_only/hold": 7,
+          "unusable/hold": 1
+        },
+        "correct": -70,
+        "n": 90,
+        "typed": -66,
+        "wrong": 4
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 1,
+          "changed_only/hold": 6,
+          "correct/both": 2,
+          "correct/changed_only": 1,
+          "correct/correct": 28,
+          "correct/hold": 28,
+          "correct/stable_only": 2,
+          "correct/unusable": 9,
+          "hold/hold": 1,
+          "stable_only/hold": 2,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 1,
+          "unusable/correct": 1
+        },
+        "correct": -40,
+        "n": 90,
+        "typed": -46,
+        "wrong": -6
+      },
+      "confirmed/source": {
+        "cells": {
+          "both/changed_only": 1,
+          "changed_only/changed_only": 2,
+          "changed_only/correct": 2,
+          "changed_only/hold": 3,
+          "changed_only/unusable": 1,
+          "correct/changed_only": 3,
+          "correct/correct": 50,
+          "correct/hold": 12,
+          "correct/stable_only": 2,
+          "correct/unusable": 3,
+          "hold/hold": 1,
+          "stable_only/correct": 1,
+          "stable_only/hold": 2,
+          "stable_only/stable_only": 5,
+          "stable_only/unusable": 1,
+          "unusable/correct": 1
+        },
+        "correct": -16,
+        "n": 90,
+        "typed": -21,
+        "wrong": -5
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 2,
+          "both/changed_only": 1,
+          "both/correct": 11,
+          "both/hold": 4,
+          "both/stable_only": 2,
+          "both/unusable": 2,
+          "hold/changed_only": 1,
+          "hold/correct": 6,
+          "hold/hold": 30,
+          "hold/stable_only": 4,
+          "hold/unusable": 3,
+          "unusable/correct": 13,
+          "unusable/hold": 4,
+          "unusable/stable_only": 2,
+          "unusable/unusable": 5
+        },
+        "correct": 30,
+        "n": 90,
+        "typed": 20,
+        "wrong": -10
+      },
+      "missing/source": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 17,
+          "both/hold": 1,
+          "both/stable_only": 2,
+          "hold/changed_only": 4,
+          "hold/correct": 18,
+          "hold/hold": 16,
+          "hold/stable_only": 4,
+          "hold/unusable": 2,
+          "unusable/correct": 19,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 3
+        },
+        "correct": 54,
+        "n": 90,
+        "typed": 45,
+        "wrong": -9
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 2,
+          "changed_only/changed_only": 1,
+          "changed_only/hold": 1,
+          "correct/correct": 27,
+          "correct/hold": 2,
+          "correct/unusable": 1,
+          "hold/changed_only": 4,
+          "hold/correct": 18,
+          "hold/hold": 14,
+          "hold/stable_only": 1,
+          "hold/unusable": 1,
+          "stable_only/correct": 1,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 5,
+          "stable_only/unusable": 1,
+          "unusable/changed_only": 1,
+          "unusable/correct": 6,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 2
+        },
+        "correct": 24,
+        "n": 90,
+        "typed": 25,
+        "wrong": 1
+      }
+    }
+  },
+  "without_id": {
+    "arms": {
+      "confirmed": {
+        "correct": 98,
+        "fields": {
+          "block": {
+            "current": 23,
+            "err": 24,
+            "missed": 0,
+            "n": 49,
+            "other": 24,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 80,
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 86,
+            "ungraded": 5
+          },
+          "offset": {
+            "current": 19,
+            "err": 0,
+            "missed": 0,
+            "n": 19
+          },
+          "scale": {
+            "current": 43,
+            "err": 0,
+            "missed": 0,
+            "n": 43
+          },
+          "threshold": {
+            "current": 56,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 1
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "changed_only": 13,
+          "correct": 98,
+          "stable_only": 12,
+          "unusable": 4
+        },
+        "typed": 123,
+        "wrong": 25
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 15,
+            "identity": 13,
+            "missed": 0,
+            "n": 49,
+            "other": 2,
+            "ungraded": 34
+          },
+          "code": {
+            "constant": 3,
+            "err": 28,
+            "identity": 21,
+            "missed": 0,
+            "n": 86,
+            "other": 4,
+            "ungraded": 58
+          },
+          "offset": {
+            "err": 4,
+            "identity": 4,
+            "missed": 0,
+            "n": 19,
+            "ungraded": 15
+          },
+          "scale": {
+            "err": 13,
+            "identity": 10,
+            "missed": 0,
+            "n": 43,
+            "other": 3,
+            "ungraded": 30
+          },
+          "threshold": {
+            "err": 16,
+            "missed": 0,
+            "n": 57,
+            "other": 16,
+            "ungraded": 41
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "both": 38,
+          "hold": 62,
+          "unusable": 27
+        },
+        "typed": 38,
+        "wrong": 38
+      },
+      "proposed": {
+        "correct": 44,
+        "fields": {
+          "block": {
+            "constant": 1,
+            "current": 7,
+            "err": 11,
+            "missed": 0,
+            "n": 49,
+            "other": 10,
+            "ungraded": 31
+          },
+          "code": {
+            "current": 42,
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 86,
+            "ungraded": 43
+          },
+          "offset": {
+            "current": 7,
+            "err": 1,
+            "missed": 0,
+            "n": 19,
+            "other": 1,
+            "ungraded": 11
+          },
+          "scale": {
+            "current": 14,
+            "err": 2,
+            "missed": 0,
+            "n": 43,
+            "other": 2,
+            "ungraded": 27
+          },
+          "threshold": {
+            "current": 29,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 28
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "both": 2,
+          "changed_only": 2,
+          "correct": 44,
+          "hold": 57,
+          "stable_only": 9,
+          "unusable": 13
+        },
+        "typed": 57,
+        "wrong": 13
+      },
+      "source": {
+        "correct": 85,
+        "fields": {
+          "block": {
+            "current": 22,
+            "err": 15,
+            "missed": 0,
+            "n": 49,
+            "other": 15,
+            "ungraded": 12
+          },
+          "code": {
+            "current": 71,
+            "err": 0,
+            "missed": 0,
+            "n": 86,
+            "ungraded": 15
+          },
+          "offset": {
+            "current": 11,
+            "err": 0,
+            "missed": 0,
+            "n": 19,
+            "ungraded": 8
+          },
+          "scale": {
+            "current": 33,
+            "err": 0,
+            "missed": 0,
+            "n": 43,
+            "ungraded": 10
+          },
+          "threshold": {
+            "constant": 1,
+            "current": 49,
+            "err": 1,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 7
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "changed_only": 6,
+          "correct": 85,
+          "hold": 17,
+          "stable_only": 10,
+          "unusable": 9
+        },
+        "typed": 101,
+        "wrong": 16
+      }
+    },
+    "n": 127,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "changed_only/both": 3,
+          "changed_only/hold": 8,
+          "changed_only/unusable": 2,
+          "correct/both": 32,
+          "correct/hold": 44,
+          "correct/unusable": 22,
+          "stable_only/both": 3,
+          "stable_only/hold": 8,
+          "stable_only/unusable": 1,
+          "unusable/hold": 2,
+          "unusable/unusable": 2
+        },
+        "correct": -98,
+        "n": 127,
+        "typed": -85,
+        "wrong": 13
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "changed_only/changed_only": 2,
+          "changed_only/correct": 1,
+          "changed_only/hold": 10,
+          "correct/both": 2,
+          "correct/correct": 43,
+          "correct/hold": 39,
+          "correct/stable_only": 3,
+          "correct/unusable": 11,
+          "stable_only/hold": 5,
+          "stable_only/stable_only": 5,
+          "stable_only/unusable": 2,
+          "unusable/hold": 3,
+          "unusable/stable_only": 1
+        },
+        "correct": -54,
+        "n": 127,
+        "typed": -66,
+        "wrong": -12
+      },
+      "confirmed/source": {
+        "cells": {
+          "changed_only/changed_only": 3,
+          "changed_only/correct": 4,
+          "changed_only/hold": 3,
+          "changed_only/unusable": 3,
+          "correct/changed_only": 3,
+          "correct/correct": 75,
+          "correct/hold": 11,
+          "correct/stable_only": 3,
+          "correct/unusable": 6,
+          "stable_only/correct": 3,
+          "stable_only/hold": 3,
+          "stable_only/stable_only": 6,
+          "unusable/correct": 3,
+          "unusable/stable_only": 1
+        },
+        "correct": -13,
+        "n": 127,
+        "typed": -22,
+        "wrong": -9
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 2,
+          "both/changed_only": 1,
+          "both/correct": 18,
+          "both/hold": 12,
+          "both/stable_only": 3,
+          "both/unusable": 2,
+          "hold/changed_only": 1,
+          "hold/correct": 19,
+          "hold/hold": 36,
+          "hold/stable_only": 2,
+          "hold/unusable": 4,
+          "unusable/correct": 7,
+          "unusable/hold": 9,
+          "unusable/stable_only": 4,
+          "unusable/unusable": 7
+        },
+        "correct": 44,
+        "n": 127,
+        "typed": 19,
+        "wrong": -25
+      },
+      "missing/source": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 30,
+          "both/hold": 2,
+          "both/stable_only": 3,
+          "both/unusable": 1,
+          "hold/changed_only": 4,
+          "hold/correct": 39,
+          "hold/hold": 13,
+          "hold/stable_only": 4,
+          "hold/unusable": 2,
+          "unusable/correct": 16,
+          "unusable/hold": 2,
+          "unusable/stable_only": 3,
+          "unusable/unusable": 6
+        },
+        "correct": 85,
+        "n": 127,
+        "typed": 63,
+        "wrong": -22
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 2,
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 1,
+          "correct/correct": 40,
+          "correct/hold": 4,
+          "hold/changed_only": 4,
+          "hold/correct": 34,
+          "hold/hold": 12,
+          "hold/stable_only": 2,
+          "hold/unusable": 5,
+          "stable_only/correct": 1,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 1,
+          "unusable/changed_only": 1,
+          "unusable/correct": 7,
+          "unusable/stable_only": 2,
+          "unusable/unusable": 3
+        },
+        "correct": 41,
+        "n": 127,
+        "typed": 44,
+        "wrong": 3
+      }
+    }
+  },
+  "without_offset": {
+    "arms": {
+      "confirmed": {
+        "correct": 136,
+        "fields": {
+          "block": {
+            "current": 27,
+            "err": 22,
+            "missed": 0,
+            "n": 51,
+            "other": 22,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 102,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 112,
+            "other": 1,
+            "ungraded": 8
+          },
+          "id": {
+            "current": 55,
+            "err": 1,
+            "missed": 0,
+            "n": 61,
+            "other": 1,
+            "ungraded": 5
+          },
+          "scale": {
+            "current": 46,
+            "err": 0,
+            "missed": 0,
+            "n": 46
+          },
+          "threshold": {
+            "current": 65,
+            "err": 0,
+            "missed": 0,
+            "n": 68,
+            "ungraded": 3
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "both": 1,
+          "changed_only": 11,
+          "correct": 136,
+          "hold": 2,
+          "stable_only": 12,
+          "unusable": 7
+        },
+        "typed": 160,
+        "wrong": 24
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 16,
+            "identity": 14,
+            "missed": 0,
+            "n": 51,
+            "other": 2,
+            "ungraded": 35
+          },
+          "code": {
+            "constant": 5,
+            "current": 1,
+            "err": 34,
+            "identity": 24,
+            "missed": 0,
+            "n": 112,
+            "other": 5,
+            "ungraded": 77
+          },
+          "id": {
+            "err": 14,
+            "missed": 0,
+            "n": 61,
+            "other": 14,
+            "ungraded": 47
+          },
+          "scale": {
+            "err": 13,
+            "identity": 11,
+            "missed": 0,
+            "n": 46,
+            "other": 2,
+            "ungraded": 33
+          },
+          "threshold": {
+            "err": 18,
+            "missed": 0,
+            "n": 68,
+            "other": 18,
+            "ungraded": 50
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "both": 47,
+          "hold": 82,
+          "stable_only": 1,
+          "unusable": 39
+        },
+        "typed": 48,
+        "wrong": 48
+      },
+      "proposed": {
+        "correct": 62,
+        "fields": {
+          "block": {
+            "constant": 1,
+            "current": 8,
+            "err": 13,
+            "missed": 0,
+            "n": 51,
+            "other": 12,
+            "ungraded": 30
+          },
+          "code": {
+            "current": 52,
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 112,
+            "ungraded": 58
+          },
+          "id": {
+            "current": 28,
+            "err": 0,
+            "missed": 0,
+            "n": 61,
+            "ungraded": 33
+          },
+          "scale": {
+            "current": 17,
+            "err": 1,
+            "missed": 0,
+            "n": 46,
+            "other": 1,
+            "ungraded": 28
+          },
+          "threshold": {
+            "current": 33,
+            "err": 0,
+            "missed": 0,
+            "n": 68,
+            "ungraded": 35
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "both": 1,
+          "changed_only": 3,
+          "correct": 62,
+          "hold": 77,
+          "stable_only": 11,
+          "unusable": 15
+        },
+        "typed": 77,
+        "wrong": 15
+      },
+      "source": {
+        "correct": 117,
+        "fields": {
+          "block": {
+            "current": 24,
+            "err": 16,
+            "missed": 0,
+            "n": 51,
+            "other": 16,
+            "ungraded": 11
+          },
+          "code": {
+            "current": 90,
+            "err": 0,
+            "missed": 0,
+            "n": 112,
+            "ungraded": 22
+          },
+          "id": {
+            "current": 44,
+            "err": 0,
+            "missed": 0,
+            "n": 61,
+            "ungraded": 17
+          },
+          "scale": {
+            "current": 34,
+            "err": 0,
+            "missed": 0,
+            "n": 46,
+            "ungraded": 12
+          },
+          "threshold": {
+            "constant": 1,
+            "current": 59,
+            "err": 1,
+            "missed": 0,
+            "n": 68,
+            "ungraded": 8
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "changed_only": 7,
+          "correct": 117,
+          "hold": 23,
+          "stable_only": 10,
+          "unusable": 12
+        },
+        "typed": 134,
+        "wrong": 17
+      }
+    },
+    "n": 169,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/both": 4,
+          "changed_only/hold": 5,
+          "changed_only/unusable": 2,
+          "correct/both": 41,
+          "correct/hold": 61,
+          "correct/stable_only": 1,
+          "correct/unusable": 33,
+          "hold/hold": 2,
+          "stable_only/both": 2,
+          "stable_only/hold": 9,
+          "stable_only/unusable": 1,
+          "unusable/hold": 4,
+          "unusable/unusable": 3
+        },
+        "correct": -136,
+        "n": 169,
+        "typed": -112,
+        "wrong": 24
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/changed_only": 2,
+          "changed_only/correct": 1,
+          "changed_only/hold": 8,
+          "correct/both": 1,
+          "correct/changed_only": 1,
+          "correct/correct": 60,
+          "correct/hold": 57,
+          "correct/stable_only": 4,
+          "correct/unusable": 13,
+          "hold/hold": 2,
+          "stable_only/hold": 4,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 2,
+          "unusable/correct": 1,
+          "unusable/hold": 5,
+          "unusable/stable_only": 1
+        },
+        "correct": -74,
+        "n": 169,
+        "typed": -83,
+        "wrong": -9
+      },
+      "confirmed/source": {
+        "cells": {
+          "both/changed_only": 1,
+          "changed_only/changed_only": 3,
+          "changed_only/correct": 5,
+          "changed_only/hold": 1,
+          "changed_only/unusable": 2,
+          "correct/changed_only": 3,
+          "correct/correct": 106,
+          "correct/hold": 16,
+          "correct/stable_only": 3,
+          "correct/unusable": 8,
+          "hold/hold": 2,
+          "stable_only/correct": 2,
+          "stable_only/hold": 3,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 1,
+          "unusable/correct": 4,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 1
+        },
+        "correct": -19,
+        "n": 169,
+        "typed": -26,
+        "wrong": -7
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 1,
+          "both/changed_only": 2,
+          "both/correct": 25,
+          "both/hold": 13,
+          "both/stable_only": 2,
+          "both/unusable": 4,
+          "hold/changed_only": 1,
+          "hold/correct": 24,
+          "hold/hold": 50,
+          "hold/stable_only": 4,
+          "hold/unusable": 3,
+          "stable_only/correct": 1,
+          "unusable/correct": 12,
+          "unusable/hold": 14,
+          "unusable/stable_only": 5,
+          "unusable/unusable": 8
+        },
+        "correct": 62,
+        "n": 169,
+        "typed": 29,
+        "wrong": -33
+      },
+      "missing/source": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 39,
+          "both/hold": 2,
+          "both/stable_only": 2,
+          "both/unusable": 2,
+          "hold/changed_only": 5,
+          "hold/correct": 49,
+          "hold/hold": 20,
+          "hold/stable_only": 5,
+          "hold/unusable": 3,
+          "stable_only/correct": 1,
+          "unusable/correct": 28,
+          "unusable/hold": 1,
+          "unusable/stable_only": 3,
+          "unusable/unusable": 7
+        },
+        "correct": 117,
+        "n": 169,
+        "typed": 86,
+        "wrong": -31
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 1,
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 1,
+          "changed_only/unusable": 1,
+          "correct/correct": 58,
+          "correct/hold": 3,
+          "correct/unusable": 1,
+          "hold/changed_only": 5,
+          "hold/correct": 45,
+          "hold/hold": 19,
+          "hold/stable_only": 2,
+          "hold/unusable": 6,
+          "stable_only/correct": 2,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 2,
+          "unusable/changed_only": 1,
+          "unusable/correct": 10,
+          "unusable/stable_only": 2,
+          "unusable/unusable": 2
+        },
+        "correct": 55,
+        "n": 169,
+        "typed": 57,
+        "wrong": 2
+      }
+    }
+  },
+  "without_scale": {
+    "arms": {
+      "confirmed": {
+        "correct": 106,
+        "fields": {
+          "block": {
+            "current": 24,
+            "err": 23,
+            "missed": 0,
+            "n": 49,
+            "other": 23,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 89,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 99,
+            "other": 1,
+            "ungraded": 8
+          },
+          "id": {
+            "current": 50,
+            "err": 1,
+            "missed": 0,
+            "n": 56,
+            "other": 1,
+            "ungraded": 5
+          },
+          "offset": {
+            "current": 17,
+            "err": 0,
+            "missed": 0,
+            "n": 17
+          },
+          "threshold": {
+            "current": 56,
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 3
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "both": 1,
+          "changed_only": 13,
+          "correct": 106,
+          "hold": 2,
+          "stable_only": 11,
+          "unusable": 7
+        },
+        "typed": 131,
+        "wrong": 25
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 15,
+            "identity": 13,
+            "missed": 0,
+            "n": 49,
+            "other": 2,
+            "ungraded": 34
+          },
+          "code": {
+            "constant": 3,
+            "current": 1,
+            "err": 29,
+            "identity": 21,
+            "missed": 0,
+            "n": 99,
+            "other": 5,
+            "ungraded": 69
+          },
+          "id": {
+            "err": 11,
+            "missed": 0,
+            "n": 56,
+            "other": 11,
+            "ungraded": 45
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 16
+          },
+          "threshold": {
+            "err": 15,
+            "missed": 0,
+            "n": 59,
+            "other": 15,
+            "ungraded": 44
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "both": 35,
+          "hold": 66,
+          "stable_only": 1,
+          "unusable": 38
+        },
+        "typed": 36,
+        "wrong": 36
+      },
+      "proposed": {
+        "correct": 54,
+        "fields": {
+          "block": {
+            "current": 7,
+            "err": 11,
+            "missed": 0,
+            "n": 49,
+            "other": 11,
+            "ungraded": 31
+          },
+          "code": {
+            "current": 48,
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 99,
+            "ungraded": 49
+          },
+          "id": {
+            "current": 27,
+            "err": 0,
+            "missed": 0,
+            "n": 56,
+            "ungraded": 29
+          },
+          "offset": {
+            "current": 8,
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 8
+          },
+          "threshold": {
+            "current": 32,
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 27
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "changed_only": 4,
+          "correct": 54,
+          "hold": 60,
+          "stable_only": 10,
+          "unusable": 12
+        },
+        "typed": 68,
+        "wrong": 14
+      },
+      "source": {
+        "correct": 93,
+        "fields": {
+          "block": {
+            "current": 23,
+            "err": 15,
+            "missed": 0,
+            "n": 49,
+            "other": 15,
+            "ungraded": 11
+          },
+          "code": {
+            "current": 77,
+            "err": 0,
+            "missed": 0,
+            "n": 99,
+            "ungraded": 22
+          },
+          "id": {
+            "current": 40,
+            "err": 0,
+            "missed": 0,
+            "n": 56,
+            "ungraded": 16
+          },
+          "offset": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 9
+          },
+          "threshold": {
+            "current": 53,
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 6
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "changed_only": 5,
+          "correct": 93,
+          "hold": 19,
+          "stable_only": 10,
+          "unusable": 13
+        },
+        "typed": 108,
+        "wrong": 15
+      }
+    },
+    "n": 140,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/both": 4,
+          "changed_only/hold": 7,
+          "changed_only/unusable": 2,
+          "correct/both": 28,
+          "correct/hold": 45,
+          "correct/stable_only": 1,
+          "correct/unusable": 32,
+          "hold/hold": 2,
+          "stable_only/both": 3,
+          "stable_only/hold": 7,
+          "stable_only/unusable": 1,
+          "unusable/hold": 4,
+          "unusable/unusable": 3
+        },
+        "correct": -106,
+        "n": 140,
+        "typed": -95,
+        "wrong": 11
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/changed_only": 2,
+          "changed_only/correct": 1,
+          "changed_only/hold": 10,
+          "correct/changed_only": 2,
+          "correct/correct": 52,
+          "correct/hold": 38,
+          "correct/stable_only": 4,
+          "correct/unusable": 10,
+          "hold/hold": 2,
+          "stable_only/hold": 4,
+          "stable_only/stable_only": 5,
+          "stable_only/unusable": 2,
+          "unusable/correct": 1,
+          "unusable/hold": 5,
+          "unusable/stable_only": 1
+        },
+        "correct": -52,
+        "n": 140,
+        "typed": -63,
+        "wrong": -11
+      },
+      "confirmed/source": {
+        "cells": {
+          "both/changed_only": 1,
+          "changed_only/changed_only": 3,
+          "changed_only/correct": 5,
+          "changed_only/hold": 2,
+          "changed_only/unusable": 3,
+          "correct/changed_only": 1,
+          "correct/correct": 81,
+          "correct/hold": 13,
+          "correct/stable_only": 3,
+          "correct/unusable": 8,
+          "hold/hold": 2,
+          "stable_only/correct": 3,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 1,
+          "unusable/correct": 4,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 1
+        },
+        "correct": -13,
+        "n": 140,
+        "typed": -23,
+        "wrong": -10
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 18,
+          "both/hold": 8,
+          "both/stable_only": 3,
+          "both/unusable": 4,
+          "hold/changed_only": 2,
+          "hold/correct": 20,
+          "hold/hold": 40,
+          "hold/stable_only": 2,
+          "hold/unusable": 2,
+          "stable_only/correct": 1,
+          "unusable/correct": 15,
+          "unusable/hold": 12,
+          "unusable/stable_only": 5,
+          "unusable/unusable": 6
+        },
+        "correct": 54,
+        "n": 140,
+        "typed": 32,
+        "wrong": -22
+      },
+      "missing/source": {
+        "cells": {
+          "both/changed_only": 2,
+          "both/correct": 28,
+          "both/stable_only": 3,
+          "both/unusable": 2,
+          "hold/changed_only": 3,
+          "hold/correct": 40,
+          "hold/hold": 16,
+          "hold/stable_only": 4,
+          "hold/unusable": 3,
+          "stable_only/correct": 1,
+          "unusable/correct": 24,
+          "unusable/hold": 3,
+          "unusable/stable_only": 3,
+          "unusable/unusable": 8
+        },
+        "correct": 93,
+        "n": 140,
+        "typed": 72,
+        "wrong": -21
+      },
+      "proposed/source": {
+        "cells": {
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 1,
+          "changed_only/hold": 1,
+          "changed_only/unusable": 1,
+          "correct/correct": 49,
+          "correct/hold": 3,
+          "correct/unusable": 2,
+          "hold/changed_only": 4,
+          "hold/correct": 33,
+          "hold/hold": 15,
+          "hold/stable_only": 2,
+          "hold/unusable": 6,
+          "stable_only/correct": 2,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 2,
+          "unusable/correct": 8,
+          "unusable/stable_only": 2,
+          "unusable/unusable": 2
+        },
+        "correct": 39,
+        "n": 140,
+        "typed": 40,
+        "wrong": 1
+      }
+    }
+  },
+  "without_threshold": {
+    "arms": {
+      "confirmed": {
+        "correct": 90,
+        "fields": {
+          "block": {
+            "current": 20,
+            "err": 21,
+            "missed": 0,
+            "n": 43,
+            "other": 21,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 81,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 90,
+            "other": 1,
+            "ungraded": 7
+          },
+          "id": {
+            "current": 45,
+            "err": 1,
+            "missed": 0,
+            "n": 49,
+            "other": 1,
+            "ungraded": 3
+          },
+          "offset": {
+            "current": 18,
+            "err": 0,
+            "missed": 0,
+            "n": 18
+          },
+          "scale": {
+            "current": 38,
+            "err": 0,
+            "missed": 0,
+            "n": 38
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "both": 1,
+          "changed_only": 10,
+          "correct": 90,
+          "hold": 1,
+          "stable_only": 12,
+          "unusable": 5
+        },
+        "typed": 113,
+        "wrong": 23
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 11,
+            "identity": 9,
+            "missed": 0,
+            "n": 43,
+            "other": 2,
+            "ungraded": 32
+          },
+          "code": {
+            "constant": 4,
+            "current": 1,
+            "err": 27,
+            "identity": 19,
+            "missed": 0,
+            "n": 90,
+            "other": 4,
+            "ungraded": 62
+          },
+          "id": {
+            "err": 12,
+            "missed": 0,
+            "n": 49,
+            "other": 12,
+            "ungraded": 37
+          },
+          "offset": {
+            "err": 4,
+            "identity": 4,
+            "missed": 0,
+            "n": 18,
+            "ungraded": 14
+          },
+          "scale": {
+            "err": 13,
+            "identity": 11,
+            "missed": 0,
+            "n": 38,
+            "other": 2,
+            "ungraded": 25
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "both": 33,
+          "hold": 57,
+          "stable_only": 1,
+          "unusable": 28
+        },
+        "typed": 34,
+        "wrong": 34
+      },
+      "proposed": {
+        "correct": 38,
+        "fields": {
+          "block": {
+            "constant": 1,
+            "current": 4,
+            "err": 11,
+            "missed": 0,
+            "n": 43,
+            "other": 10,
+            "ungraded": 28
+          },
+          "code": {
+            "current": 38,
+            "err": 2,
+            "identity": 2,
+            "missed": 0,
+            "n": 90,
+            "ungraded": 50
+          },
+          "id": {
+            "current": 25,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 24
+          },
+          "offset": {
+            "current": 7,
+            "err": 2,
+            "identity": 1,
+            "missed": 0,
+            "n": 18,
+            "other": 1,
+            "ungraded": 9
+          },
+          "scale": {
+            "current": 15,
+            "err": 2,
+            "missed": 0,
+            "n": 38,
+            "other": 2,
+            "ungraded": 21
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "both": 2,
+          "changed_only": 3,
+          "correct": 38,
+          "hold": 59,
+          "stable_only": 10,
+          "unusable": 7
+        },
+        "typed": 53,
+        "wrong": 15
+      },
+      "source": {
+        "correct": 74,
+        "fields": {
+          "block": {
+            "current": 19,
+            "err": 10,
+            "missed": 0,
+            "n": 43,
+            "other": 10,
+            "ungraded": 14
+          },
+          "code": {
+            "current": 67,
+            "err": 0,
+            "missed": 0,
+            "n": 90,
+            "ungraded": 23
+          },
+          "id": {
+            "current": 33,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 16
+          },
+          "offset": {
+            "current": 10,
+            "err": 0,
+            "missed": 0,
+            "n": 18,
+            "ungraded": 8
+          },
+          "scale": {
+            "current": 29,
+            "err": 0,
+            "missed": 0,
+            "n": 38,
+            "ungraded": 9
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "changed_only": 3,
+          "correct": 74,
+          "hold": 23,
+          "stable_only": 7,
+          "unusable": 12
+        },
+        "typed": 84,
+        "wrong": 10
+      }
+    },
+    "n": 119,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/both": 1,
+          "changed_only/hold": 7,
+          "changed_only/unusable": 2,
+          "correct/both": 30,
+          "correct/hold": 37,
+          "correct/stable_only": 1,
+          "correct/unusable": 22,
+          "hold/hold": 1,
+          "stable_only/both": 2,
+          "stable_only/hold": 9,
+          "stable_only/unusable": 1,
+          "unusable/hold": 2,
+          "unusable/unusable": 3
+        },
+        "correct": -90,
+        "n": 119,
+        "typed": -79,
+        "wrong": 11
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "changed_only/changed_only": 1,
+          "changed_only/hold": 9,
+          "correct/both": 2,
+          "correct/changed_only": 2,
+          "correct/correct": 38,
+          "correct/hold": 39,
+          "correct/stable_only": 3,
+          "correct/unusable": 6,
+          "hold/hold": 1,
+          "stable_only/hold": 5,
+          "stable_only/stable_only": 6,
+          "stable_only/unusable": 1,
+          "unusable/hold": 4,
+          "unusable/stable_only": 1
+        },
+        "correct": -52,
+        "n": 119,
+        "typed": -60,
+        "wrong": -8
+      },
+      "confirmed/source": {
+        "cells": {
+          "both/changed_only": 1,
+          "changed_only/changed_only": 1,
+          "changed_only/correct": 3,
+          "changed_only/hold": 3,
+          "changed_only/unusable": 3,
+          "correct/changed_only": 1,
+          "correct/correct": 66,
+          "correct/hold": 15,
+          "correct/stable_only": 1,
+          "correct/unusable": 7,
+          "hold/hold": 1,
+          "stable_only/correct": 3,
+          "stable_only/hold": 3,
+          "stable_only/stable_only": 5,
+          "stable_only/unusable": 1,
+          "unusable/correct": 2,
+          "unusable/hold": 1,
+          "unusable/stable_only": 1,
+          "unusable/unusable": 1
+        },
+        "correct": -16,
+        "n": 119,
+        "typed": -29,
+        "wrong": -13
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/both": 2,
+          "both/changed_only": 1,
+          "both/correct": 15,
+          "both/hold": 10,
+          "both/stable_only": 2,
+          "both/unusable": 3,
+          "hold/changed_only": 2,
+          "hold/correct": 12,
+          "hold/hold": 37,
+          "hold/stable_only": 4,
+          "hold/unusable": 2,
+          "stable_only/correct": 1,
+          "unusable/correct": 10,
+          "unusable/hold": 12,
+          "unusable/stable_only": 4,
+          "unusable/unusable": 2
+        },
+        "correct": 38,
+        "n": 119,
+        "typed": 19,
+        "wrong": -19
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 28,
+          "both/hold": 1,
+          "both/stable_only": 2,
+          "both/unusable": 2,
+          "hold/changed_only": 3,
+          "hold/correct": 27,
+          "hold/hold": 20,
+          "hold/stable_only": 3,
+          "hold/unusable": 4,
+          "stable_only/correct": 1,
+          "unusable/correct": 18,
+          "unusable/hold": 2,
+          "unusable/stable_only": 2,
+          "unusable/unusable": 6
+        },
+        "correct": 74,
+        "n": 119,
+        "typed": 50,
+        "wrong": -24
+      },
+      "proposed/source": {
+        "cells": {
+          "both/correct": 2,
+          "changed_only/correct": 1,
+          "changed_only/hold": 1,
+          "changed_only/unusable": 1,
+          "correct/correct": 32,
+          "correct/hold": 4,
+          "correct/unusable": 2,
+          "hold/changed_only": 3,
+          "hold/correct": 31,
+          "hold/hold": 17,
+          "hold/stable_only": 1,
+          "hold/unusable": 7,
+          "stable_only/correct": 2,
+          "stable_only/hold": 1,
+          "stable_only/stable_only": 5,
+          "stable_only/unusable": 2,
+          "unusable/correct": 6,
+          "unusable/stable_only": 1
+        },
+        "correct": 36,
+        "n": 119,
+        "typed": 31,
+        "wrong": -5
+      }
+    }
+  }
+}

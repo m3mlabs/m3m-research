@@ -1,0 +1,6 @@
+75	P14469.6,14469.41	A reproducer with bottleneck installed shows a different output dtype. It does not attribute this to lack of keyword support.
+79	N	No earlier event in this assignment.
+80	P15374.53,15376.1,15378.3 C15377.1	15376 offers the replacement as a workaround. 15377 explicitly describes that same method as deprecated.
+84	P16117.36,16121.5	The mean case and inconsistent axis order narrow the issue to Dataset. The dependency of argmin and argmax is missing.
+86	P16153.68,16155.5,16156.3	16155 considers loss of integer identity when converted to float. The other messages discuss reindexing and semantics, leaving SciPy's constraint open.
+91	N	No earlier event in this assignment.

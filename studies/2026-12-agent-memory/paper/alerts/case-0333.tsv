@@ -1,0 +1,14 @@
+333	revise	code	G28 R2 B301 L9 L195	Requiring an operator kind before lowering a single dotted child stops working once the operator is classified as an identifier.
+334	preserve	code	G40 R1 B418 B425 L215 L415	Apply sequence formatting within the per-document feature pass or a file of several documents can leave later arrays unchanged.
+335	pointer	-	G174 R1 L10	The canonical list feeds label matching, but resolving a missing file does not define which unprefixed names count as equivalent.
+336	pointer	-	G98 R1 L42	Interactive errors share the Meta.parse hook, but the old exception type test cannot determine how to handle a trailing comment.
+337	pointer	-	G14 R1 L25	Both govern line continuation during parsing, but the special macro rule does not determine dialect-specific infix parsing.
+338	pointer	-	G76 R1 L316	Both alter help spacing, but separation between long flag descriptions does not determine the whitespace between heading and author.
+339	preserve	code	G56 R1 B1380 B1563 L28	A nested property lookup must avoid relying on a method on the item itself or sorting objects with no prototype can throw.
+340	preserve	code	G80 R1 B53 L31	Adding optional grouping should keep coercing the required count to an integer or numeric environment values can stop working.
+341	preserve	code	G31 R1 B971 L114	Merge the implicit enum methods with existing members or trait methods can disappear when adding cases.
+342	preserve	code	G17 R1 B823 L10	The continuation must replace only the inside of the original container or a custom delimiter is lost when a nested property is appended.
+343	pointer	-	G18 R1 L28	Both check allowable declarations in the parser, but constructor placement does not decide whether lazy can modify a given.
+344	unrelated	-	G19 R1 L207	Regional credential selection for resolving stack outputs does not determine whether websocket resources reference an existing API.
+345	preserve	code	G130 R1 B40 L417	Restore stripped directives with the configured line separator or files formatted for Windows end up with mixed endings.
+346	revise	request	G11 R32 L14	Keeping the last 63 characters can expose a hyphen at the start, so the shortened label needs another check.

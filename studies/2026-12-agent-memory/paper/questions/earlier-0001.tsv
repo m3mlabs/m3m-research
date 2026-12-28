@@ -1,0 +1,5 @@
+1	P354.3,355.4	355.4 names the handler that would have to change. It leaves open what happens if it stays as it is.
+6	P822.1,822.56,823.1	The reporter gives an example at 3.0.3 and the patch targets the v3 rule for headers. Neither addresses support for 2.
+17	N	No earlier event in this assignment.
+20	P3468.3	A refactor in 4.4.0 is mentioned without an account of the intended handling of tabs.
+26	N	There is a different convention for imports. No mention of braces on multiline conditionals.

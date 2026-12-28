@@ -1,0 +1,23 @@
+337	E	1	The fix concerns exact lookups on values converted to null.
+338	E	1	A newer Oracle version gets multi-row insert statements.
+339	E	1	The edit concerns model visibility in admin URLs.
+340	R	3	Raising the Python minimum permits replacing a separate dependency with standard data classes.
+341	R	1	Starting telemetry first prevents missing initialization events.
+342	E	1	The clone examples switch to secure links.
+343	R	3	Some regular expression characters lose their special meaning in character sets.
+344	G	19	The cumulative aggregation should default to a minimum of one period.
+345	R	4	Early tests missed broken lambda behavior because they never called the function.
+346	G	3	Submitting an already submitted change form should require confirmation.
+347	R	3	Inheriting from the expression class gave queries an unsuitable argument-based identity.
+348	G	1	The formatting filter should handle large integers in scientific notation.
+349	E	1	The edit concerns serializing named query results.
+350	G	1	Refreshing a model from the database should clear its cached relations.
+351	E	1	CSS source maps gain support in static file storage.
+352	E	1	The change concerns archive extraction.
+353	R	5	Using a repository-wide Python version keeps hooks on the same interpreter.
+354	E	1	Models cache related managers.
+355	E	1	Smoke tests move to a different command line tool.
+356	R	4	Instability in the early version five releases motivates a higher minimum.
+357	E	1	The project renames the main branch.
+358	E	1	The change concerns a word wrapping filter.
+359	R	5	An existing expression list implementation supplies the SQLite override needed to avoid a cast.

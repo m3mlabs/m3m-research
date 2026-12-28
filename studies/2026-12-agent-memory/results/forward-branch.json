@@ -1,0 +1,950 @@
+{
+  "3de5df834444": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "POSIX pager selection resolves the configured executable before launching it. If it is unavailable or malformed, selection tries less, then more, then ordinary output; each available program receives its arguments directly. If this order or parsing changes, check missing-PAGER fallback and quoted arguments in the pager regression test.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 400,
+          "path": "src/click/_termui_impl.py",
+          "resolution": "resolved",
+          "start": 380
+        }
+      ]
+    },
+    "followup": true,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 400,
+        "path": "src/click/_termui_impl.py",
+        "resolution": "resolved",
+        "start": 380
+      }
+    ],
+    "main_refused": true,
+    "position": 18,
+    "stage": "main"
+  },
+  "428b51813ce4": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Completion walks each non-chained child using that child context\u2019s remaining args, while ExitStack keeps all parsed contexts alive through the completion callback and closes them afterward. Chained parsing retains its prior argument flow. If context traversal or callback timing changes, check nested and chained suggestions, default-file availability during the callback, and cleanup after it.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 277,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 274
+        },
+        {
+          "drifted": false,
+          "end": 574,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 571
+        },
+        {
+          "drifted": false,
+          "end": 598,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 584
+        },
+        {
+          "drifted": false,
+          "end": 74,
+          "path": "tests/test_shell_completion.py",
+          "resolution": "resolved",
+          "start": 70
+        },
+        {
+          "drifted": false,
+          "end": 480,
+          "path": "tests/test_shell_completion.py",
+          "resolution": "resolved",
+          "start": 463
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 277,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 274
+      },
+      {
+        "drifted": false,
+        "end": 574,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 571
+      },
+      {
+        "drifted": false,
+        "end": 598,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 584
+      },
+      {
+        "drifted": false,
+        "end": 74,
+        "path": "tests/test_shell_completion.py",
+        "resolution": "resolved",
+        "start": 70
+      },
+      {
+        "drifted": false,
+        "end": 480,
+        "path": "tests/test_shell_completion.py",
+        "resolution": "resolved",
+        "start": 463
+      }
+    ],
+    "main_refused": true,
+    "position": 31,
+    "stage": "wording"
+  },
+  "6516b54df489": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "After resolving a non-chain subgroup, traversal must take remaining tokens from the new child context; reading the parent context replays the subgroup name and prevents deeper command and option completion. If context parsing or traversal changes, check nested command names, options, and option values with the regression test.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 571,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 568
+        },
+        {
+          "drifted": false,
+          "end": 80,
+          "path": "tests/test_shell_completion.py",
+          "resolution": "resolved",
+          "start": 73
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 571,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 568
+      },
+      {
+        "drifted": false,
+        "end": 80,
+        "path": "tests/test_shell_completion.py",
+        "resolution": "resolved",
+        "start": 73
+      }
+    ],
+    "main_refused": true,
+    "position": 19,
+    "stage": "wording"
+  },
+  "91013df1abb5": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "A string Constant directly under Expr is a standalone string statement in any suite, including conditionals and exception handlers. Black may normalize its whitespace, so AST comparison folds that whitespace regardless of the enclosing suite. Strings used as values must remain exact; if this predicate changes, check nested standalone cases and a string assignment with the focused AST safety tests.",
+      "spans": [
+        {
+          "drifted": true,
+          "end": 231,
+          "path": "src/black/parsing.py",
+          "resolution": "resolved",
+          "start": 221
+        },
+        {
+          "drifted": false,
+          "end": 2924,
+          "path": "tests/test_black.py",
+          "resolution": "resolved",
+          "start": 2908
+        }
+      ]
+    },
+    "followup": true,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 231,
+        "path": "src/black/parsing.py",
+        "resolution": "resolved",
+        "start": 221
+      },
+      {
+        "drifted": false,
+        "end": 2924,
+        "path": "tests/test_black.py",
+        "resolution": "resolved",
+        "start": 2908
+      }
+    ],
+    "main_refused": true,
+    "position": 26,
+    "stage": "main"
+  },
+  "968098aa1d7e": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Each parsed child context supplies the arguments left for the next completion traversal step. This lets nested groups reach the active command and chained groups consume each child in order. If context parsing or argument propagation changes, check nested command and option suggestions and chained command suggestions in tests/test_shell_completion.py.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 571,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 567
+        },
+        {
+          "drifted": false,
+          "end": 592,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 581
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "update",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 571,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 567
+      },
+      {
+        "drifted": false,
+        "end": 592,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 581
+      }
+    ],
+    "main_refused": true,
+    "position": 16,
+    "stage": "wording"
+  },
+  "b4e32a78b4e9": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Collecting ignored nodes can clear the comment leaf prefix, which contains the author-written gap before a trailing fmt: skip directive. Capture that prefix first so preview mode can restore the gap; stable mode keeps its two-space normalization. If skip conversion changes, check both modes for one space, multiple spaces, and a tab, including formatting stability.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 204,
+          "path": "src/black/comments.py",
+          "resolution": "resolved",
+          "start": 204
+        },
+        {
+          "drifted": false,
+          "end": 236,
+          "path": "src/black/comments.py",
+          "resolution": "resolved",
+          "start": 236
+        },
+        {
+          "drifted": false,
+          "end": 148,
+          "path": "tests/test_black.py",
+          "resolution": "resolved",
+          "start": 148
+        }
+      ]
+    },
+    "followup": true,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 203,
+        "path": "src/black/comments.py",
+        "resolution": "resolved",
+        "start": 203
+      },
+      {
+        "drifted": false,
+        "end": 235,
+        "path": "src/black/comments.py",
+        "resolution": "resolved",
+        "start": 235
+      },
+      {
+        "drifted": false,
+        "end": 148,
+        "path": "tests/test_black.py",
+        "resolution": "resolved",
+        "start": 148
+      }
+    ],
+    "main_refused": true,
+    "position": 21,
+    "stage": "main"
+  },
+  "b77fea2727fb": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Unicode escape casing and preservation of an existing newline before long docstring closing quotes are stable defaults for the next style. If either formatting path changes, check default and preview output, including a docstring whose closing quotes already follow a newline; keep unrelated preview features gated.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 417,
+          "path": "src/black/linegen.py",
+          "resolution": "resolved",
+          "start": 417
+        },
+        {
+          "drifted": false,
+          "end": 490,
+          "path": "src/black/linegen.py",
+          "resolution": "resolved",
+          "start": 490
+        },
+        {
+          "drifted": false,
+          "end": 98,
+          "path": "tests/test_format.py",
+          "resolution": "resolved",
+          "start": 85
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 417,
+        "path": "src/black/linegen.py",
+        "resolution": "resolved",
+        "start": 417
+      },
+      {
+        "drifted": false,
+        "end": 490,
+        "path": "src/black/linegen.py",
+        "resolution": "resolved",
+        "start": 490
+      },
+      {
+        "drifted": false,
+        "end": 98,
+        "path": "tests/test_format.py",
+        "resolution": "resolved",
+        "start": 85
+      }
+    ],
+    "main_refused": true,
+    "position": 23,
+    "stage": "main"
+  },
+  "bf53e8cc147f": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Shell completion creates contexts during parsing even when no command runs. Files opened from defaults still need closing. The returned context is then passed to the completion callback. When changing resolution, test nested and chained commands for correct argument consumption and check resource availability through the callback as well as eventual cleanup.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 275,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 273
+        },
+        {
+          "drifted": false,
+          "end": 558,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 554
+        },
+        {
+          "drifted": false,
+          "end": 571,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 567
+        },
+        {
+          "drifted": false,
+          "end": 590,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 581
+        },
+        {
+          "drifted": false,
+          "end": 471,
+          "path": "tests/test_shell_completion.py",
+          "resolution": "resolved",
+          "start": 452
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "update",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 275,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 273
+      },
+      {
+        "drifted": false,
+        "end": 558,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 554
+      },
+      {
+        "drifted": false,
+        "end": 571,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 567
+      },
+      {
+        "drifted": false,
+        "end": 590,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 581
+      },
+      {
+        "drifted": false,
+        "end": 471,
+        "path": "tests/test_shell_completion.py",
+        "resolution": "resolved",
+        "start": 452
+      }
+    ],
+    "main_refused": true,
+    "position": 20,
+    "stage": "extended"
+  },
+  "c339d60af39e": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Custom formatters can consume structured help extras while the standard formatter retains the existing labels and order. Default text is computed with resilient parsing and without calling a dynamic default; if default handling or help rendering changes, check both the mapping and rendered help, including omitted fields.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 2697,
+          "path": "src/click/core.py",
+          "resolution": "resolved",
+          "start": 2692
+        },
+        {
+          "drifted": false,
+          "end": 2725,
+          "path": "src/click/core.py",
+          "resolution": "resolved",
+          "start": 2716
+        },
+        {
+          "drifted": false,
+          "end": 819,
+          "path": "tests/test_options.py",
+          "resolution": "resolved",
+          "start": 805
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 2697,
+        "path": "src/click/core.py",
+        "resolution": "resolved",
+        "start": 2692
+      },
+      {
+        "drifted": false,
+        "end": 2725,
+        "path": "src/click/core.py",
+        "resolution": "resolved",
+        "start": 2716
+      },
+      {
+        "drifted": false,
+        "end": 819,
+        "path": "tests/test_options.py",
+        "resolution": "resolved",
+        "start": 805
+      }
+    ],
+    "main_refused": true,
+    "position": 18,
+    "stage": "main"
+  },
+  "ca48d022937d": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Completion traversal now takes remaining arguments from each parsed child context. This lets nested groups reach the selected command and lets a chained group reach later commands and their options. If context traversal changes, check nested subgroup suggestions and option suggestions after multiple chained commands.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 571,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 567
+        },
+        {
+          "drifted": false,
+          "end": 592,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 581
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "update",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 571,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 567
+      },
+      {
+        "drifted": false,
+        "end": 592,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 581
+      }
+    ],
+    "main_refused": true,
+    "position": 25,
+    "stage": "wording"
+  },
+  "caf885d7f8d7": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "The skip conversion clears the leaf prefix while collecting ignored nodes, so preview mode must capture that prefix first to preserve the author\u2019s whitespace before an inline fmt: skip comment. Stable mode retains its two-space gap. If skip conversion or prefix parsing changes, check both preview preservation and stable normalization with the focused regression test.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 204,
+          "path": "src/black/comments.py",
+          "resolution": "resolved",
+          "start": 203
+        },
+        {
+          "drifted": false,
+          "end": 242,
+          "path": "src/black/comments.py",
+          "resolution": "resolved",
+          "start": 234
+        },
+        {
+          "drifted": false,
+          "end": 157,
+          "path": "tests/test_black.py",
+          "resolution": "resolved",
+          "start": 148
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 204,
+        "path": "src/black/comments.py",
+        "resolution": "resolved",
+        "start": 203
+      },
+      {
+        "drifted": false,
+        "end": 242,
+        "path": "src/black/comments.py",
+        "resolution": "resolved",
+        "start": 234
+      },
+      {
+        "drifted": false,
+        "end": 157,
+        "path": "tests/test_black.py",
+        "resolution": "resolved",
+        "start": 148
+      }
+    ],
+    "main_refused": true,
+    "position": 30,
+    "stage": "main"
+  },
+  "cd6c7cdf142b": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "After a child group parses its arguments, only its context holds the remaining subcommand tokens. Traversal must resume from that child context or nested completion suggests commands and options from the wrong group. If context parsing or traversal changes, check all three nested command and option assertions.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 570,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 570
+        },
+        {
+          "drifted": false,
+          "end": 71,
+          "path": "tests/test_shell_completion.py",
+          "resolution": "resolved",
+          "start": 69
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 570,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 570
+      },
+      {
+        "drifted": false,
+        "end": 71,
+        "path": "tests/test_shell_completion.py",
+        "resolution": "resolved",
+        "start": 69
+      }
+    ],
+    "main_refused": true,
+    "position": 18,
+    "stage": "wording"
+  },
+  "e9a319c7f461": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "IPython's magic transformation can discard leading blank lines, so the masker's line-count guard rejects cells with edge blanks before Black can format them. Removing only whitespace-only edge lines matches Black's existing notebook output while retaining interior lines. If masking or notebook newline handling changes, check line and cell magics with leading, trailing, and whitespace-only edge lines in both fast modes.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 186,
+          "path": "src/black/handle_ipynb_magics.py",
+          "resolution": "resolved",
+          "start": 178
+        },
+        {
+          "drifted": false,
+          "end": 113,
+          "path": "tests/test_ipynb.py",
+          "resolution": "resolved",
+          "start": 112
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 186,
+        "path": "src/black/handle_ipynb_magics.py",
+        "resolution": "resolved",
+        "start": 178
+      },
+      {
+        "drifted": false,
+        "end": 113,
+        "path": "tests/test_ipynb.py",
+        "resolution": "resolved",
+        "start": 112
+      }
+    ],
+    "main_refused": true,
+    "position": 22,
+    "stage": "main"
+  },
+  "ea9c66ee21e9": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Completion traversal now consumes each parsed child context\u2019s remaining arguments in both ordinary and chained groups. This lets nested groups reach the intended command and prevents chained traversal from reusing the previous context\u2019s args. If context parsing or traversal changes, check nested subcommand and option suggestions and chained command suggestions with arguments.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 571,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 567
+        },
+        {
+          "drifted": false,
+          "end": 592,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 581
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "update",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 571,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 567
+      },
+      {
+        "drifted": false,
+        "end": 592,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 581
+      }
+    ],
+    "main_refused": true,
+    "position": 17,
+    "stage": "wording"
+  },
+  "ed6dfbd24abb": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "Completion traversal now takes each child context\u2019s remaining arguments. Nested groups therefore resolve their next child, and chained groups can advance past more than one command. If context parsing or traversal changes, check nested subcommand and option completion plus chained commands against the parsed child arguments.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 571,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 567
+        },
+        {
+          "drifted": false,
+          "end": 592,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 581
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "update",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 571,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 567
+      },
+      {
+        "drifted": false,
+        "end": 592,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 581
+      }
+    ],
+    "main_refused": true,
+    "position": 22,
+    "stage": "extended"
+  },
+  "f19d0efade8f": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "IPython drops leading blank or whitespace-only cell lines during magic transformation; trailing edge lines can also make the transformed line count differ. Trimming only edge whitespace before the line-count guard lets supported line and cell magics format while retaining the guard against multiline transformations. If this normalization or IPython transformation changes, check both magic types at both edges and verify unsupported multiline magics still stay untouched.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 196,
+          "path": "src/black/handle_ipynb_magics.py",
+          "resolution": "resolved",
+          "start": 178
+        },
+        {
+          "drifted": false,
+          "end": 104,
+          "path": "tests/test_ipynb.py",
+          "resolution": "resolved",
+          "start": 98
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 196,
+        "path": "src/black/handle_ipynb_magics.py",
+        "resolution": "resolved",
+        "start": 178
+      },
+      {
+        "drifted": false,
+        "end": 104,
+        "path": "tests/test_ipynb.py",
+        "resolution": "resolved",
+        "start": 98
+      }
+    ],
+    "main_refused": true,
+    "position": 14,
+    "stage": "main"
+  },
+  "f67148a9fd3d": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "POSIX pager selection resolves the configured executable before launch so a missing PAGER continues to less, more, then ordinary output. Quoted arguments become an argv list, so shell redirection in PAGER is unsupported. If selection changes, check fallback order and quoted arguments with a process double.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 397,
+          "path": "src/click/_termui_impl.py",
+          "resolution": "resolved",
+          "start": 380
+        },
+        {
+          "drifted": false,
+          "end": 400,
+          "path": "tests/test_utils.py",
+          "resolution": "resolved",
+          "start": 376
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 397,
+        "path": "src/click/_termui_impl.py",
+        "resolution": "resolved",
+        "start": 380
+      },
+      {
+        "drifted": false,
+        "end": 400,
+        "path": "tests/test_utils.py",
+        "resolution": "resolved",
+        "start": 376
+      }
+    ],
+    "main_refused": true,
+    "position": 28,
+    "stage": "main"
+  },
+  "f683bb912dea": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "After entering a non-chained child command, completion must continue with arguments left unparsed by that child context; reusing the parent context loses nested subcommands and their options. If context traversal changes, check completion at each nested group and after an option value, as covered by the selected assertions.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 570,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 570
+        },
+        {
+          "drifted": false,
+          "end": 77,
+          "path": "tests/test_shell_completion.py",
+          "resolution": "resolved",
+          "start": 70
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 570,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 570
+      },
+      {
+        "drifted": false,
+        "end": 77,
+        "path": "tests/test_shell_completion.py",
+        "resolution": "resolved",
+        "start": 70
+      }
+    ],
+    "main_refused": true,
+    "position": 17,
+    "stage": "extended"
+  },
+  "fc9e4d85658b": {
+    "branch_accepted": true,
+    "failure": "",
+    "final": {
+      "reason": "After creating a child context, remaining arguments must come from that child so nested groups consume each command name once and completion reaches the correct group or leaf. If traversal changes, check nested subcommand and option suggestions alongside chained groups.",
+      "spans": [
+        {
+          "drifted": false,
+          "end": 570,
+          "path": "src/click/shell_completion.py",
+          "resolution": "resolved",
+          "start": 570
+        }
+      ]
+    },
+    "followup": false,
+    "kind": "link",
+    "linked": [
+      {
+        "drifted": false,
+        "end": 570,
+        "path": "src/click/shell_completion.py",
+        "resolution": "resolved",
+        "start": 570
+      }
+    ],
+    "main_refused": true,
+    "position": 19,
+    "stage": "wording"
+  }
+}

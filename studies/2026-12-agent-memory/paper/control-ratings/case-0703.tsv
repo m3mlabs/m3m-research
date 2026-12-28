@@ -1,0 +1,18 @@
+703	unrelated	-	G8 L24 R1	DAG template validation does not decide whether a creator identifier is a valid label.
+704	unrelated	-	G8 L58 R1	Catch clause recovery does not choose whether grouping nodes should be retained.
+705	unrelated	-	G91 L28 R1	Comment tokenization has no bearing on recognizing erased definitions.
+706	unrelated	-	G48 L91 R1	Spacing help entries does not determine when supplied options conflict.
+707	unrelated	-	G234 L46 R1	Importing a JavaScript object and reconciling log events are unrelated.
+708	preserve	request	G242 G244 R12 R28 L10	A configured service directory can differ from the current directory. Searching only the latter would miss configuration next to an otherwise resolvable file.
+709	unrelated	-	G9 L35 R1	Multi-index name collisions give no guidance on exposing Zarr encoding.
+710	unrelated	-	G27 L194 R1	Variable continuation is independent of constructing API access log resources.
+711	unrelated	-	G20 L9 R1	A fallback literal's whitespace does not define a CloudFormation log ARN.
+712	unrelated	-	G11 L39 R1	Supporting weak references is independent of selecting MultiIndex coordinates.
+713	unrelated	-	G34 L19 R1	Checking existence of a local reference gives no provider region isolation rule.
+714	unrelated	-	G19 L25 R1	Generating completion candidates does not govern URL wrapping.
+715	unrelated	-	G234 L50 R1	Module exports and resolving a client's nested constructor are different operations.
+716	unrelated	-	G11 L37 R1	Weak references do not constrain how negative durations are decomposed.
+717	pointer	-	G35 G37 L410 R1	Both handle workflow cleanup but warning on a failed volume deletion does not specify conflict handling for a stale workflow update.
+718	unrelated	-	G22 L13 R1	Recursive property expansion is separate from repeated punctuation in resource names.
+719	pointer	-	G20 L35 R1	The HTTP validator is common but removing request configuration for a proxy does not settle acceptance of a CORS string.
+720	unrelated	-	G26 L42 R1	Kinesis consumers and VPC endpoint associations have separate configuration contracts.

@@ -1,0 +1,184 @@
+{
+  "coverage": {
+    "additions/informed": {
+      "found": 0,
+      "returns": 48,
+      "support": {
+        "I": 4,
+        "N": 5,
+        "P": 15
+      },
+      "trials": 0
+    },
+    "additions/request": {
+      "found": 0,
+      "returns": 48,
+      "support": {
+        "I": 1,
+        "N": 12,
+        "P": 11
+      },
+      "trials": 0
+    },
+    "checkout/informed": {
+      "found": 0,
+      "returns": 48,
+      "support": {
+        "I": 4,
+        "N": 2,
+        "P": 18
+      },
+      "trials": 0
+    },
+    "checkout/request": {
+      "found": 0,
+      "returns": 48,
+      "support": {
+        "I": 2,
+        "N": 8,
+        "P": 14
+      },
+      "trials": 0
+    },
+    "discussions/informed": {
+      "found": 15,
+      "returns": 48,
+      "support": {
+        "D": 1,
+        "N": 12,
+        "P": 11
+      },
+      "trials": 18
+    },
+    "discussions/request": {
+      "found": 10,
+      "returns": 48,
+      "support": {
+        "D": 1,
+        "N": 15,
+        "P": 8
+      },
+      "trials": 18
+    },
+    "messages/informed": {
+      "found": 0,
+      "returns": 48,
+      "support": {
+        "N": 10,
+        "P": 14
+      },
+      "trials": 0
+    },
+    "messages/request": {
+      "found": 0,
+      "returns": 48,
+      "support": {
+        "N": 14,
+        "P": 10
+      },
+      "trials": 0
+    }
+  },
+  "direct": {
+    "informed": {
+      "0000": 5,
+      "0010": 3,
+      "0011": 14,
+      "1011": 1,
+      "1111": 1,
+      "additional_note": 14,
+      "additional_thread": 17,
+      "already_in_request": 1,
+      "either": 2,
+      "n": 24,
+      "neither": 5,
+      "note_only_beyond_prior": 15,
+      "prior": 1,
+      "request": 2,
+      "thread_or_note": 17
+    },
+    "request": {
+      "0000": 5,
+      "0010": 3,
+      "0011": 14,
+      "1011": 1,
+      "1111": 1,
+      "additional_note": 14,
+      "additional_thread": 17,
+      "already_in_request": 1,
+      "either": 2,
+      "n": 24,
+      "neither": 5,
+      "note_only_beyond_prior": 15,
+      "prior": 1,
+      "request": 2,
+      "thread_or_note": 17
+    },
+    "union": {
+      "0000": 5,
+      "0010": 3,
+      "0011": 14,
+      "1011": 1,
+      "1111": 1,
+      "additional_note": 14,
+      "additional_thread": 17,
+      "already_in_request": 1,
+      "either": 2,
+      "n": 24,
+      "neither": 5,
+      "note_only_beyond_prior": 15,
+      "prior": 1,
+      "request": 2,
+      "thread_or_note": 17
+    }
+  },
+  "inclusive": {
+    "informed": {
+      "0011": 1,
+      "0111": 9,
+      "1011": 2,
+      "1111": 12,
+      "additional_note": 1,
+      "additional_thread": 1,
+      "already_in_request": 2,
+      "either": 23,
+      "n": 24,
+      "neither": 0,
+      "note_only_beyond_prior": 3,
+      "prior": 21,
+      "request": 14,
+      "thread_or_note": 1
+    },
+    "request": {
+      "0111": 10,
+      "1011": 4,
+      "1111": 10,
+      "additional_note": 0,
+      "additional_thread": 0,
+      "already_in_request": 4,
+      "either": 24,
+      "n": 24,
+      "neither": 0,
+      "note_only_beyond_prior": 4,
+      "prior": 20,
+      "request": 14,
+      "thread_or_note": 0
+    },
+    "union": {
+      "0111": 10,
+      "1011": 1,
+      "1111": 13,
+      "additional_note": 0,
+      "additional_thread": 0,
+      "already_in_request": 1,
+      "either": 24,
+      "n": 24,
+      "neither": 0,
+      "note_only_beyond_prior": 1,
+      "prior": 23,
+      "request": 14,
+      "thread_or_note": 0
+    }
+  },
+  "unique": 368
+}

@@ -1,0 +1,9 @@
+82	revise	code	G15 G17 B142 B144 L30 L10 L12 R1	Relying on credentials already cached as top-level fields can leave local container variables unset. Load the provider credentials and use the returned nested values.
+83	preserve	code	G20 G31 B26060 L19 L20 L41 R1	Keep weighted multiplication out of place while extending the broadcast shape. In-place multiplication can mutate the caller's array.
+84	unrelated	-	G33 L8 L11 R1	Repairing the reference markup on a coordinate combination note does not connect monotonicity checks to distributed computation.
+85	preserve	code	G55 G56 B1497 L143 L144 R1	Keep callback and ordinary Lambda invocations routed through permission generation. Translating names only on the ordinary branch would leave callbacks behind.
+86	revise	request	G85 G102 R4 L8 L10 L17	The hook's error paths construct trees and parse errors without the caller's first line. Both need the offset or diagnostics refer to the wrong line.
+87	preserve	code	G15 B198 B1527 L36 L40 R1	Keep the existing class keyword and default for additional properties when adding serialized properties. Otherwise explicit strict subclasses can fail at declaration.
+88	preserve	code	G19 G23 B147 L109 L118 L120 R1	Normalize line endings before the streaming decoder. Switching to a single decode while changing the reader could discard subsequent YAML documents.
+89	revise	request	G364 R5 R10 L34 L23 L27	Leaving the custom JSON method until after generic handlers defeats custom control for structured objects. Try that method earlier.
+90	preserve	code	G307 G308 B7472 L182 L183 L184 R1	Remapping operator tokens must leave the postfix call marker intact. Dropping the flag would lose the earlier distinction from an ordinary call.

@@ -1,0 +1,7 @@
+140	preserve	code	E1 G17 G20 G60 B143 B144 R1 L11 L12 L15	Changing the source of local configuration still requires adding only present values. A blanket assignment can create undefined environment entries.
+141	preserve	code	E1 G19 G20 G36 R1 B17625 B26060 L20 L40	Reshaping weights must retain out-of-place multiplication or the new multi-axis fix can overwrite the caller's data.
+142	unrelated	-	E1 G12 G36 R1 L32 L223	A grammar repair for nested geospatial functions gives no concrete rule for traversing an Apex variable with methods or array access.
+143	revise	code	E1 G123 G127 B11 B16 R1 R9 L9 L10 L45	Stripping a prefix solely from the desired label misses the opposite direction. The expanded match and explicit rename avoid losing the existing label.
+144	unrelated	-	E1 G16 G150 R1 L8 L97	Preserving line separators and choosing sequence indentation are different controls despite adjacent configuration examples.
+145	preserve	code	E1 G39 G40 G56 R1 B115 B194 L24 L27	Emoji conversion must process all emitted documents. Filtering only the first decoded node would miss later content.
+146	pointer	-	E1 G18 G97 R1 L39 L41 L45	Both changes handle stream resources but aggregating permissions does not specify a parallelization property on the mapping.

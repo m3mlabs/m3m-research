@@ -1,0 +1,6 @@
+5	800	R	The left limit of the sign of sine at zero must be negative one.
+6	247	R	Reversed frame and variable arguments to Vector.diff must raise VectorTypeError.
+7	2002	R	Modulo two must leave a factor of three intact on a symbol without an integer assumption.
+8	645	R	Passing a dictionary to evolve must replace an existing nested attrs instance with that mapping.
+9	693	R	get_signature must raise ValueError explaining a SyntaxError caused by the keyword from as a keyword-only parameter name.
+10	64	R	When an attribute specifies both an annotation and a type argument, raise ValueError with the prescribed wording naming the conflicting field.

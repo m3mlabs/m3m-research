@@ -1,0 +1,231 @@
+{
+  "by_record": {
+    "1190": {
+      "new": 1,
+      "old": 1,
+      "shown": 1,
+      "status": "retire",
+      "writes": 1
+    },
+    "1212": {
+      "new": 1,
+      "old": 10,
+      "shown": 1,
+      "status": "",
+      "writes": 1
+    },
+    "1242": {
+      "new": 2,
+      "old": 9,
+      "shown": 5,
+      "status": "open",
+      "writes": 2
+    },
+    "140": {
+      "new": 1,
+      "old": 1,
+      "shown": 1,
+      "status": "retire",
+      "writes": 1
+    },
+    "1404": {
+      "new": 1,
+      "old": 1,
+      "shown": 1,
+      "status": "replace",
+      "writes": 2
+    },
+    "1446": {
+      "new": 2,
+      "old": 17,
+      "shown": 10,
+      "status": "",
+      "writes": 4
+    },
+    "1539": {
+      "new": 1,
+      "old": 1,
+      "shown": 1,
+      "status": "retire",
+      "writes": 1
+    },
+    "1580": {
+      "new": 1,
+      "old": 111,
+      "shown": 1,
+      "status": "",
+      "writes": 1
+    },
+    "1655": {
+      "new": 6,
+      "old": 72,
+      "shown": 17,
+      "status": "open",
+      "writes": 10
+    },
+    "183": {
+      "new": 2,
+      "old": 38,
+      "shown": 8,
+      "status": "open",
+      "writes": 2
+    },
+    "1856": {
+      "new": 1,
+      "old": 1,
+      "shown": 1,
+      "status": "open",
+      "writes": 0
+    },
+    "1881": {
+      "new": 1,
+      "old": 1,
+      "shown": 1,
+      "status": "retire",
+      "writes": 1
+    },
+    "465": {
+      "new": 2,
+      "old": 2,
+      "shown": 2,
+      "status": "retire",
+      "writes": 3
+    },
+    "773": {
+      "new": 1,
+      "old": 15,
+      "shown": 15,
+      "status": "retire",
+      "writes": 1
+    },
+    "994": {
+      "new": 1,
+      "old": 4,
+      "shown": 1,
+      "status": "",
+      "writes": 2
+    }
+  },
+  "counts": {
+    "confirm": 2,
+    "open": 46,
+    "replace": 12,
+    "retire": 6
+  },
+  "events": 1659,
+  "methods": {
+    "again": {
+      "amends": [
+        465
+      ],
+      "displays": 9,
+      "others": 3,
+      "records": 5,
+      "returns": 5,
+      "violates": [
+        [
+          1655,
+          1696
+        ]
+      ]
+    },
+    "old": {
+      "amends": [
+        140,
+        465,
+        773,
+        1190,
+        1539,
+        1881
+      ],
+      "displays": 284,
+      "others": 19,
+      "records": 15,
+      "returns": 27,
+      "violates": [
+        [
+          1655,
+          1246
+        ],
+        [
+          1655,
+          1696
+        ]
+      ]
+    },
+    "old_new": {
+      "amends": [
+        140,
+        1190,
+        1539,
+        1881
+      ],
+      "displays": 15,
+      "others": 4,
+      "records": 15,
+      "returns": 9,
+      "violates": [
+        [
+          1655,
+          1246
+        ]
+      ]
+    },
+    "shown": {
+      "amends": [
+        140,
+        465,
+        773,
+        1190,
+        1539,
+        1881
+      ],
+      "displays": 66,
+      "others": 14,
+      "records": 15,
+      "returns": 22,
+      "violates": [
+        [
+          1655,
+          1246
+        ],
+        [
+          1655,
+          1696
+        ]
+      ]
+    },
+    "trigger": {
+      "amends": [
+        140,
+        465,
+        1190,
+        1539,
+        1881
+      ],
+      "displays": 24,
+      "others": 7,
+      "records": 15,
+      "returns": 14,
+      "violates": [
+        [
+          1655,
+          1246
+        ],
+        [
+          1655,
+          1696
+        ]
+      ]
+    }
+  },
+  "planned": 66,
+  "remaining": [
+    183,
+    1242,
+    1655,
+    1856
+  ],
+  "repeats": 42,
+  "writes": 32
+}

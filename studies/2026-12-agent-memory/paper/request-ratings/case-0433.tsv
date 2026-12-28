@@ -1,0 +1,16 @@
+433	pointer	-	G75 L22 R1	Both involve malformed syntax. The incomplete tag does not determine how to represent an invalid literal while ignoring errors.
+434	unrelated	-	G19 L29 R1	Cache isolation across threads does not define an error for an enum with annotations but no members.
+435	pointer	-	G364 L9 R1	Both diagnose unexpected tokens. The generic fallback in the earlier tree reader does not specify how to identify the second comma.
+436	preserve	request	G49 G98 R21 R25 L21 L22 L37	An unfinished character literal must yield recoverable error information. Retaining an end error alongside the invalid escape lets the caller inspect the unfinished input instead of losing it to an EOF exception.
+437	unrelated	-	G17 L48 R1	The type check on comparison operands does not determine how a compiler should handle an early return in a loop.
+438	pointer	-	G271 L24 R1	Both address grouped queries. Allowing several fields in GROUP BY does not tell the flattening routine whether an alias replaces a field name.
+439	unrelated	-	G11 L29 R1	A distributed compute crash does not determine how to handle a missing time period in a resampling bin.
+440	preserve	request	G32 G39 R4 L29 L31	The first GetAtt argument can be the resource's logical ID and the second selects Arn. Documenting only the short local name as valid would exclude the explicit form already used for permissions.
+441	unrelated	-	G32 L11 R1	Sizing synthesized constants gives no rule for documenting array selection by an index or condition.
+442	pointer	-	G56 G57 L408 L411 R1	Missing pods occur in both cases. An idempotent delete is a different operation from reapplying an update to a completed workflow and cannot settle whether that update is valid.
+443	pointer	-	G49 R73 L10 L129	Both deal with embedded errors. The incomplete character tag does not specify how to lower extra children of a malformed variable.
+444	unrelated	-	G36 L20 R1	Treating import warnings in a test gives no rule for coordinating variables during dataset update.
+445	unrelated	-	G20 L37 R1	Preserving an asyncio error does not constrain the order of keys in a printed example.
+446	pointer	-	G41 L22 L53 R1	Both involve Scala templates. Rejecting secondary constructors in a trait does not decide if a bracket after a newline belongs to the parent type.
+447	unrelated	-	G16 L9 R1	Making target group names service-specific does not prescribe network settings for custom resource helpers.
+448	pointer	-	G17 L22 R1	Both handle errors inside parsed source. Initial line propagation does not specify the representation of malformed leaves.

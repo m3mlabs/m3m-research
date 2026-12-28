@@ -1,0 +1,14 @@
+361	states	yes	na	S2.8 S7.4	The note requires type resolution at each offset and describes the fallback to a generic result without it.
+362	hints	yes	na	S1.17 S1.18	The note shows negating a predicate on the argument without giving the input and return constraints of its declared type.
+363	hints	yes	na	D10 S4.8	The note identifies placement errors on notation macros but does not specify the exception type.
+364	states	yes	na	S1.4 T23	The explicit flag to prohibit extra payload properties identifies how a class schema remains closed.
+365	states	yes	na	T11 T13	The example keeps the qualifying expression and quotes just the final name, avoiding duplicate quoting.
+366	states	yes	na	T10	The exact printed example requires the populated epoch tags to remain visible in file output.
+367	states	yes	na	S1.15 S2.4 S3.8	The note explicitly requires checking the following token and explains what prevents a separate statement being absorbed.
+368	other	-	na		The text range required for displaying diagnostics gives no requirement on the number of children in a recovered node.
+369	other	-	na		Distinguishing incomplete input for the interactive loop does not describe the tree representation of a broken command.
+370	states	yes	na	S1.4 T37	The note explicitly keeps imports with no specifiers out of groups subject to sorting.
+371	hints	yes	check	S8.13 S6.4	The resolver allowlist and pruning check are given but the treatment of a named anchor without any URL is missing.
+372	states	yes	carry	T16 T17	The note gives an unqualified instruction to omit read-only output in draft schemas without a computed property exception.
+373	states	yes	na	I14 S7.3 S7.4	The note explicitly calls for the parser rejection that prevents a later opaque invariant failure.
+374	states	yes	na	T13	The example gives a diagnostic immediately after the last valid token and before the following comment.

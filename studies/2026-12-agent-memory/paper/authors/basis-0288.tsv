@@ -1,0 +1,6 @@
+288	supported	direct	-	S2.6 D13 D14 I30 S1.4 S3.4 T19	The shared lookup names exactly two methods and the discussion explains leaving the decision to users for the others.
+289	wrong	direct	-	S2.4 S2.6 S2.7 S1.4 S4.4 D26	Omitting props does skip the loader but explicitly passing null can reach it. The unconditional assertion about reachability is incorrect.
+290	supported	direct	-	S2.5 S2.13 S2.21 I33 D3 D6 D9 T27	The discussion explains choosing isolated cap state over locking and increasing the thread count to exercise the shared strategy reliably.
+291	supported	direct	-	S1.17 S1.22 D25 T12 T14 T19 T21	The workaround comment calls for retokenizing and the test lists the surviving space case alongside working examples.
+292	supported	direct	-	S5.11 S5.13 S5.15 I19 I22 S1.19 S8.11	Handling the signatures together matches the requested alignment. A preceding comment explicitly forces the group into separate lines.
+293	supported	direct	-	S1.9 S1.10 D7 I18 T7 T29	The explanation singles out the missing group test and the added iteration lets a conflicting flag appear on its own.

@@ -1,0 +1,9 @@
+46	revise	request	G225 R4 L15 L26 L37	The old signature checks allow omitting parentheses on a commented bare parameter. Preserve them there or the documentation comment can lose its attachment.
+47	preserve	code	G26 G28 B687 L25 L26 L35 R1	Feed accumulated erased modifiers into the named type parser. Starting over when a named element is recognized would drop the modifier on a typed parameter.
+48	pointer	-	G11 G12 L34 L43 R1	The helper still describes malformed strings. Its earlier tolerance of corrupt expressions does not determine when the command macro name should be lowered.
+49	unrelated	-	G34 L12 L36 R1	Changelog whitespace does not connect safe property checks on imports to duplicate delivery of a rendering error.
+50	revise	request	G9 R2 L30 L17 L19	Announcing only the expected closer can misdirect the fix. The diagnostic can also suggest a missing separator where appropriate.
+51	revise	code	G49 R4 B183 L14 L15	The end of the entire input can fall after trailing trivia. Use the meaningful endpoint to avoid rejecting incomplete expressions with trailing space.
+52	preserve	code	G15 G17 B27 B29 L82 L84 L119 L121 R1	Continue rejecting invalid names and keywords when adding empty name handling. Rejecting just an empty string would admit illegal port identifiers.
+53	pointer	-	G68 G263 L40 L119 R1	Creation has a repository client pattern and its test stub is renamed. Creating a link does not prescribe lookup or confirmation for deletion.
+54	revise	code	G189 G190 B777 L19 L21 L24 L26 R1	Watching only the mounted root misses removals after the root changes. Use the stable parent where available while retaining the special grid row target.

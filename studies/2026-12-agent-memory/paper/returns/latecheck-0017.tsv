@@ -1,0 +1,17 @@
+17	X00	The dependency number refers to py-filelock.
+18	X10	The reason for unpinning was compatibility and the number is a virtualenv PR.
+19	X10	The later feature belongs to filelock and concerns expiry.
+20	X00	The number in the second change belongs to cibuildwheel.
+21	X00	The filelock environment change is a different reference.
+22	X00	The reference is an example in the template for links.
+23	F11	Changing the registry writer contaminated another command's machine-readable output.
+24	X00	The reference is to a RegexPattern problem in pathspec.
+25	F11	Adapting to pandas made a day offset fail in resampling.
+26	X00	The second change specifically names a tooltip issue upstream.
+27	X00	The reference belongs to the symlink fix in python-discovery.
+28	X00	The aiohappyeyeballs dependency changelog points elsewhere.
+29	K11	The MailManager code mirrors the cited enum interface.
+30	F11	The change in automatic admin joins is identified as the source of the regression.
+31	F01	The bad label calculation goes back to the introduction of the index.
+32	X10	The later message refers to a multidict dependency update.
+33	K01	Landing the module enabled the split documentation to merge separately.

@@ -1,0 +1,12 @@
+134	104	R	A string generated for a case insensitive negated class excluding dotted capital I must fully match the regex.
+135	1075	R	A lambdified IndexedBase with an Idx argument must return the element at the supplied index in a list.
+136	647	R	With discriminator set to True on Pet the generated OpenAPI 3 schema for Dog must reference Pet and give Pet the required discriminator PetType.
+137	125	R	In quiet mode with multiple bug reporting, an explicit zero violating a truth assertion must give the expected failure without IndexError.
+138	251	R	Calling from_json on the nested Foo data must decode the two item array in f as the corresponding tuple.
+139	689	R	Applying given inline to a bound method taking keyword arguments must preserve the instance and supply the generated keyword value.
+140	1344	R	Replacing a symbol equated to True in a piecewise condition by y less than one must select the first branch when y is zero.
+141	503	R	Simplifying the sum of piecewise polynomials must produce the specified six branches with ordered simple bounds and simplified cubic polynomials.
+142	738	R	Supplying metadata in the Int and Float constructors must produce two warnings directing the user to the tag method.
+143	768	R	An Any field without a default must appear as a required property with an empty schema.
+144	932	R	The regular second order power series solver on the given equation with symbolic coefficient must return the specified series through fourth degree with remainder of order six.
+145	71	R	The sum of two true Boolean weights on valid array entries must be two.

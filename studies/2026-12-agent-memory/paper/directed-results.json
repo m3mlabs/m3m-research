@@ -1,0 +1,1340 @@
+{
+  "by_source": {
+    "event": 15,
+    "file": 241,
+    "message": 38,
+    "web": 25
+  },
+  "distinct_urls": 317,
+  "panels": {
+    "all": {
+      "added": 21,
+      "added_ids": [
+        1,
+        29,
+        50,
+        56,
+        75,
+        94,
+        95,
+        98,
+        102,
+        108,
+        116,
+        117,
+        123,
+        124,
+        146,
+        149,
+        151,
+        152,
+        173,
+        178,
+        198
+      ],
+      "earlier": 6,
+      "either": 30,
+      "informed": 27,
+      "levels": {
+        "A": 2,
+        "G": 43,
+        "I": 24,
+        "U": 0,
+        "W": 7
+      },
+      "lost": 1,
+      "lost_ids": [
+        134
+      ],
+      "n": 76,
+      "prior": 32,
+      "projects": 24,
+      "request": 8,
+      "sources": 319,
+      "verified": 52,
+      "warnings": {
+        "-": 21,
+        "changed": 10,
+        "contrary": 11,
+        "narrow": 34
+      }
+    },
+    "clear": {
+      "added": 18,
+      "added_ids": [
+        1,
+        29,
+        50,
+        56,
+        75,
+        94,
+        95,
+        98,
+        102,
+        108,
+        117,
+        123,
+        146,
+        151,
+        152,
+        173,
+        178,
+        198
+      ],
+      "earlier": 2,
+      "either": 13,
+      "informed": 11,
+      "levels": {
+        "A": 1,
+        "G": 23,
+        "I": 16,
+        "U": 0,
+        "W": 7
+      },
+      "lost": 1,
+      "lost_ids": [
+        134
+      ],
+      "n": 47,
+      "prior": 14,
+      "projects": 17,
+      "request": 4,
+      "sources": 217,
+      "verified": 31,
+      "warnings": {
+        "-": 13,
+        "changed": 7,
+        "contrary": 5,
+        "narrow": 22
+      }
+    },
+    "constraint": {
+      "added": 9,
+      "added_ids": [
+        1,
+        56,
+        75,
+        95,
+        108,
+        117,
+        151,
+        152,
+        178
+      ],
+      "earlier": 4,
+      "either": 11,
+      "informed": 9,
+      "levels": {
+        "A": 0,
+        "G": 17,
+        "I": 5,
+        "U": 0,
+        "W": 3
+      },
+      "lost": 1,
+      "lost_ids": [
+        134
+      ],
+      "n": 25,
+      "prior": 12,
+      "projects": 10,
+      "request": 3,
+      "sources": 111,
+      "verified": 20,
+      "warnings": {
+        "-": 7,
+        "changed": 2,
+        "contrary": 2,
+        "narrow": 14
+      }
+    },
+    "constraint_clear": {
+      "added": 9,
+      "added_ids": [
+        1,
+        56,
+        75,
+        95,
+        108,
+        117,
+        151,
+        152,
+        178
+      ],
+      "earlier": 2,
+      "either": 6,
+      "informed": 5,
+      "levels": {
+        "A": 0,
+        "G": 12,
+        "I": 5,
+        "U": 0,
+        "W": 3
+      },
+      "lost": 1,
+      "lost_ids": [
+        134
+      ],
+      "n": 20,
+      "prior": 7,
+      "projects": 8,
+      "request": 2,
+      "sources": 90,
+      "verified": 15,
+      "warnings": {
+        "-": 6,
+        "changed": 2,
+        "contrary": 2,
+        "narrow": 10
+      }
+    },
+    "constraint_outside": {
+      "added": 6,
+      "added_ids": [
+        1,
+        56,
+        75,
+        95,
+        108,
+        117
+      ],
+      "earlier": 0,
+      "either": 5,
+      "informed": 3,
+      "levels": {
+        "A": 0,
+        "G": 8,
+        "I": 1,
+        "U": 0,
+        "W": 3
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 12,
+      "prior": 5,
+      "projects": 9,
+      "request": 3,
+      "sources": 52,
+      "verified": 11,
+      "warnings": {
+        "-": 2,
+        "changed": 2,
+        "contrary": 2,
+        "narrow": 6
+      }
+    },
+    "contract": {
+      "added": 4,
+      "added_ids": [
+        94,
+        102,
+        116,
+        198
+      ],
+      "earlier": 1,
+      "either": 12,
+      "informed": 11,
+      "levels": {
+        "A": 0,
+        "G": 16,
+        "I": 11,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 27,
+      "prior": 12,
+      "projects": 17,
+      "request": 4,
+      "sources": 111,
+      "verified": 16,
+      "warnings": {
+        "-": 7,
+        "changed": 4,
+        "contrary": 9,
+        "narrow": 7
+      }
+    },
+    "contract_clear": {
+      "added": 3,
+      "added_ids": [
+        94,
+        102,
+        198
+      ],
+      "earlier": 0,
+      "either": 3,
+      "informed": 2,
+      "levels": {
+        "A": 0,
+        "G": 6,
+        "I": 4,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 10,
+      "prior": 3,
+      "projects": 9,
+      "request": 2,
+      "sources": 53,
+      "verified": 6,
+      "warnings": {
+        "-": 2,
+        "changed": 2,
+        "contrary": 3,
+        "narrow": 3
+      }
+    },
+    "contract_outside": {
+      "added": 4,
+      "added_ids": [
+        94,
+        102,
+        116,
+        198
+      ],
+      "earlier": 0,
+      "either": 9,
+      "informed": 8,
+      "levels": {
+        "A": 0,
+        "G": 13,
+        "I": 9,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 22,
+      "prior": 9,
+      "projects": 16,
+      "request": 3,
+      "sources": 93,
+      "verified": 13,
+      "warnings": {
+        "-": 6,
+        "changed": 4,
+        "contrary": 7,
+        "narrow": 5
+      }
+    },
+    "leading": {
+      "added": 3,
+      "added_ids": [
+        116,
+        124,
+        149
+      ],
+      "earlier": 4,
+      "either": 17,
+      "informed": 16,
+      "levels": {
+        "A": 1,
+        "G": 20,
+        "I": 8,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 29,
+      "prior": 18,
+      "projects": 15,
+      "request": 4,
+      "sources": 102,
+      "verified": 21,
+      "warnings": {
+        "-": 8,
+        "changed": 3,
+        "contrary": 6,
+        "narrow": 12
+      }
+    },
+    "ordered": {
+      "added": 10,
+      "added_ids": [
+        1,
+        29,
+        50,
+        56,
+        75,
+        94,
+        95,
+        98,
+        108,
+        198
+      ],
+      "earlier": 0,
+      "either": 15,
+      "informed": 13,
+      "levels": {
+        "A": 1,
+        "G": 20,
+        "I": 10,
+        "U": 0,
+        "W": 4
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 35,
+      "prior": 15,
+      "projects": 18,
+      "request": 6,
+      "sources": 145,
+      "verified": 25,
+      "warnings": {
+        "-": 7,
+        "changed": 6,
+        "contrary": 7,
+        "narrow": 15
+      }
+    },
+    "other_clear": {
+      "added": 13,
+      "added_ids": [
+        1,
+        29,
+        50,
+        56,
+        75,
+        94,
+        95,
+        98,
+        102,
+        108,
+        117,
+        123,
+        198
+      ],
+      "earlier": 0,
+      "either": 8,
+      "informed": 6,
+      "levels": {
+        "A": 1,
+        "G": 14,
+        "I": 8,
+        "U": 0,
+        "W": 6
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 29,
+      "prior": 8,
+      "projects": 16,
+      "request": 4,
+      "sources": 134,
+      "verified": 21,
+      "warnings": {
+        "-": 6,
+        "changed": 5,
+        "contrary": 5,
+        "narrow": 13
+      }
+    },
+    "other_projects": {
+      "added": 15,
+      "added_ids": [
+        1,
+        29,
+        50,
+        56,
+        75,
+        94,
+        95,
+        98,
+        102,
+        108,
+        116,
+        117,
+        123,
+        124,
+        198
+      ],
+      "earlier": 0,
+      "either": 19,
+      "informed": 16,
+      "levels": {
+        "A": 1,
+        "G": 27,
+        "I": 14,
+        "U": 0,
+        "W": 6
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 48,
+      "prior": 19,
+      "projects": 23,
+      "request": 7,
+      "sources": 199,
+      "verified": 34,
+      "warnings": {
+        "-": 13,
+        "changed": 8,
+        "contrary": 9,
+        "narrow": 18
+      }
+    },
+    "reason": {
+      "added": 8,
+      "added_ids": [
+        29,
+        50,
+        98,
+        123,
+        124,
+        146,
+        149,
+        173
+      ],
+      "earlier": 1,
+      "either": 7,
+      "informed": 7,
+      "levels": {
+        "A": 2,
+        "G": 10,
+        "I": 8,
+        "U": 0,
+        "W": 4
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 24,
+      "prior": 8,
+      "projects": 11,
+      "request": 1,
+      "sources": 97,
+      "verified": 16,
+      "warnings": {
+        "-": 7,
+        "changed": 4,
+        "narrow": 13
+      }
+    },
+    "reason_clear": {
+      "added": 6,
+      "added_ids": [
+        29,
+        50,
+        98,
+        123,
+        146,
+        173
+      ],
+      "earlier": 0,
+      "either": 4,
+      "informed": 4,
+      "levels": {
+        "A": 1,
+        "G": 5,
+        "I": 7,
+        "U": 0,
+        "W": 4
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 17,
+      "prior": 4,
+      "projects": 8,
+      "request": 0,
+      "sources": 74,
+      "verified": 10,
+      "warnings": {
+        "-": 5,
+        "changed": 3,
+        "narrow": 9
+      }
+    },
+    "reason_outside": {
+      "added": 5,
+      "added_ids": [
+        29,
+        50,
+        98,
+        123,
+        124
+      ],
+      "earlier": 0,
+      "either": 5,
+      "informed": 5,
+      "levels": {
+        "A": 1,
+        "G": 6,
+        "I": 4,
+        "U": 0,
+        "W": 3
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 14,
+      "prior": 5,
+      "projects": 10,
+      "request": 1,
+      "sources": 54,
+      "verified": 10,
+      "warnings": {
+        "-": 5,
+        "changed": 2,
+        "narrow": 7
+      }
+    },
+    "reverse": {
+      "added": 1,
+      "added_ids": [
+        116
+      ],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 2,
+      "prior": 0,
+      "projects": 2,
+      "request": 0,
+      "sources": 5,
+      "verified": 1,
+      "warnings": {
+        "-": 2
+      }
+    },
+    "same_event": {
+      "added": 1,
+      "added_ids": [
+        124
+      ],
+      "earlier": 3,
+      "either": 7,
+      "informed": 7,
+      "levels": {
+        "A": 1,
+        "G": 8,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 10,
+      "prior": 8,
+      "projects": 5,
+      "request": 1,
+      "sources": 36,
+      "verified": 9,
+      "warnings": {
+        "-": 1,
+        "changed": 1,
+        "contrary": 1,
+        "narrow": 7
+      }
+    },
+    "strict_time": {
+      "added": 19,
+      "added_ids": [
+        1,
+        29,
+        50,
+        56,
+        75,
+        94,
+        95,
+        98,
+        102,
+        108,
+        117,
+        123,
+        146,
+        149,
+        151,
+        152,
+        173,
+        178,
+        198
+      ],
+      "earlier": 3,
+      "either": 23,
+      "informed": 20,
+      "levels": {
+        "A": 1,
+        "G": 34,
+        "I": 22,
+        "U": 0,
+        "W": 7
+      },
+      "lost": 1,
+      "lost_ids": [
+        134
+      ],
+      "n": 64,
+      "prior": 24,
+      "projects": 23,
+      "request": 7,
+      "sources": 278,
+      "verified": 42,
+      "warnings": {
+        "-": 18,
+        "changed": 9,
+        "contrary": 10,
+        "narrow": 27
+      }
+    }
+  },
+  "projects": {
+    "aio-libs/aiohttp": {
+      "added": 1,
+      "added_ids": [
+        1
+      ],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 5,
+      "verified": 1,
+      "warnings": {
+        "-": 1
+      }
+    },
+    "apiflask/apiflask": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 0,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 3,
+      "verified": 0,
+      "warnings": {
+        "-": 1
+      }
+    },
+    "elastic/curator": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 2,
+      "verified": 1,
+      "warnings": {
+        "narrow": 1
+      }
+    },
+    "eslint/eslint": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 0,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 5,
+      "verified": 0,
+      "warnings": {
+        "contrary": 1
+      }
+    },
+    "fhir/sushi": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 0,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 3,
+      "verified": 0,
+      "warnings": {
+        "-": 1
+      }
+    },
+    "getmoto/moto": {
+      "added": 1,
+      "added_ids": [
+        29
+      ],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 0,
+        "I": 2,
+        "U": 0,
+        "W": 1
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 3,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 11,
+      "verified": 1,
+      "warnings": {
+        "narrow": 3
+      }
+    },
+    "gradleup/shadow": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 2,
+      "verified": 1,
+      "warnings": {
+        "contrary": 1
+      }
+    },
+    "hypothesisworks/hypothesis": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 2,
+      "informed": 2,
+      "levels": {
+        "A": 0,
+        "G": 2,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 3,
+      "prior": 2,
+      "projects": 1,
+      "request": 1,
+      "sources": 9,
+      "verified": 2,
+      "warnings": {
+        "-": 2,
+        "narrow": 1
+      }
+    },
+    "ipython/traitlets": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 0,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 3,
+      "verified": 0,
+      "warnings": {
+        "changed": 1
+      }
+    },
+    "microsoft/kiota": {
+      "added": 1,
+      "added_ids": [
+        50
+      ],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 1,
+        "G": 0,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 6,
+      "verified": 1,
+      "warnings": {
+        "narrow": 1
+      }
+    },
+    "mozilla/nunjucks": {
+      "added": 1,
+      "added_ids": [
+        56
+      ],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 8,
+      "verified": 1,
+      "warnings": {
+        "contrary": 1
+      }
+    },
+    "neurodatawithoutborders/pynwb": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 3,
+      "verified": 1,
+      "warnings": {
+        "narrow": 1
+      }
+    },
+    "pallets/click": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 2,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 2,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 3,
+      "prior": 2,
+      "projects": 1,
+      "request": 2,
+      "sources": 10,
+      "verified": 2,
+      "warnings": {
+        "-": 1,
+        "changed": 2
+      }
+    },
+    "platers/obsidian-linter": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 1,
+      "verified": 1,
+      "warnings": {
+        "narrow": 1
+      }
+    },
+    "pydata/xarray": {
+      "added": 4,
+      "added_ids": [
+        75,
+        94,
+        95,
+        98
+      ],
+      "earlier": 0,
+      "either": 3,
+      "informed": 3,
+      "levels": {
+        "A": 0,
+        "G": 4,
+        "I": 2,
+        "U": 0,
+        "W": 3
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 9,
+      "prior": 3,
+      "projects": 1,
+      "request": 0,
+      "sources": 54,
+      "verified": 7,
+      "warnings": {
+        "changed": 3,
+        "contrary": 1,
+        "narrow": 5
+      }
+    },
+    "pypa/setuptools": {
+      "added": 1,
+      "added_ids": [
+        102
+      ],
+      "earlier": 0,
+      "either": 1,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 2,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 2,
+      "prior": 1,
+      "projects": 1,
+      "request": 1,
+      "sources": 12,
+      "verified": 2,
+      "warnings": {
+        "-": 2
+      }
+    },
+    "pytest-dev/pytest": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 2,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 7,
+      "verified": 1,
+      "warnings": {
+        "-": 1,
+        "changed": 1
+      }
+    },
+    "python-attrs/attrs": {
+      "added": 1,
+      "added_ids": [
+        108
+      ],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 2,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 2,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 6,
+      "verified": 2,
+      "warnings": {
+        "contrary": 2
+      }
+    },
+    "sanctuary-js/sanctuary": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 0,
+        "I": 1,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 3,
+      "verified": 0,
+      "warnings": {
+        "-": 1
+      }
+    },
+    "serverless/serverless": {
+      "added": 3,
+      "added_ids": [
+        116,
+        117,
+        123
+      ],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 2,
+        "I": 2,
+        "U": 0,
+        "W": 2
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 6,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 22,
+      "verified": 4,
+      "warnings": {
+        "-": 3,
+        "changed": 1,
+        "contrary": 1,
+        "narrow": 1
+      }
+    },
+    "sphinx-doc/sphinx": {
+      "added": 1,
+      "added_ids": [
+        124
+      ],
+      "earlier": 0,
+      "either": 1,
+      "informed": 1,
+      "levels": {
+        "A": 0,
+        "G": 2,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 2,
+      "prior": 1,
+      "projects": 1,
+      "request": 0,
+      "sources": 8,
+      "verified": 2,
+      "warnings": {
+        "narrow": 2
+      }
+    },
+    "stac-utils/pystac": {
+      "added": 0,
+      "added_ids": [],
+      "earlier": 0,
+      "either": 3,
+      "informed": 2,
+      "levels": {
+        "A": 0,
+        "G": 3,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 3,
+      "prior": 3,
+      "projects": 1,
+      "request": 3,
+      "sources": 9,
+      "verified": 3,
+      "warnings": {
+        "contrary": 2,
+        "narrow": 1
+      }
+    },
+    "sympy/sympy": {
+      "added": 6,
+      "added_ids": [
+        146,
+        149,
+        151,
+        152,
+        173,
+        178
+      ],
+      "earlier": 6,
+      "either": 11,
+      "informed": 11,
+      "levels": {
+        "A": 1,
+        "G": 16,
+        "I": 10,
+        "U": 0,
+        "W": 1
+      },
+      "lost": 1,
+      "lost_ids": [
+        134
+      ],
+      "n": 28,
+      "prior": 13,
+      "projects": 1,
+      "request": 1,
+      "sources": 120,
+      "verified": 18,
+      "warnings": {
+        "-": 8,
+        "changed": 2,
+        "contrary": 2,
+        "narrow": 16
+      }
+    },
+    "vyperlang/vyper": {
+      "added": 1,
+      "added_ids": [
+        198
+      ],
+      "earlier": 0,
+      "either": 0,
+      "informed": 0,
+      "levels": {
+        "A": 0,
+        "G": 1,
+        "I": 0,
+        "U": 0,
+        "W": 0
+      },
+      "lost": 0,
+      "lost_ids": [],
+      "n": 1,
+      "prior": 0,
+      "projects": 1,
+      "request": 0,
+      "sources": 7,
+      "verified": 1,
+      "warnings": {
+        "narrow": 1
+      }
+    }
+  }
+}

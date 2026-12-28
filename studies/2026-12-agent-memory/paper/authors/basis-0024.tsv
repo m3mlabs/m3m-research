@@ -1,0 +1,6 @@
+24	supported	direct	-	S1.3 S1.4 I4 T19 T30	The changed condition lets a multiline description receive the separator in the expected output.
+25	supported	direct	-	S2.8 S2.11 S2.38 S2.39 T8 I9	Both removed line filters and the new handling of an interior star are visible and the fixture checks single line output.
+26	supported	direct	-	S2.7 S3.4 T7 T10 D17	The new error omits position and names pluck as requested when generalizing to functors.
+27	supported	direct	-	S1.4 I5 I6 T10	The positional call addresses the reported keyword failure and the test expects a DataArray.
+28	supported	direct	-	S7.4 S5.4 S2.5 D3 T17 T19	Both schema fields become optional across modes and the alternative filter is explicitly discussed.
+29	supported	direct	-	S1.4 S1.5 I7 T26	The code prioritizes a string name and the report explains why multiple configurations need it.

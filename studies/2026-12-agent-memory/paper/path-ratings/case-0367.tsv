@@ -1,0 +1,12 @@
+367	unrelated	-	E1 G90 R1 L28	Restricting literal values to primitives gives no default for admitting extra object keys.
+368	pointer	-	E1 G34 R1 L16	Both deal with field schema composition, but a scalar description gives no rule for a tuple of homogeneous items.
+369	unrelated	-	E1 G11 R1 L13	Rejecting an invalid secondary constructor does not resolve handling of indentation for an anonymous template.
+370	unrelated	-	E1 G19 R1 L19	Defining when a template block opens supplies no rule for a postfix tuple source range.
+371	unrelated	-	E1 G251 R1 L38	Ordering side-effect imports does not decide where comments go when a comma disappears.
+372	unrelated	-	E1 G175 R1 L8	The assignment exception in structs is independent of line attribution after semicolons.
+373	unrelated	-	E1 G8 R1 L262	Converting polymorphic types in patterns does not decide whether unit signifies an empty argument clause.
+374	pointer	-	E1 G53 R1 L47	Both expose a signature in toString, but the predicate signature cannot decide which functors pluck supports.
+375	unrelated	-	E1 G9 R1 L47	The default schema for Any gives no priority between a registered encoder and the base type of a NewType.
+376	preserve	code	E1 G62 R1 B591 L119 L534	The flop must read the registered reset input. Capturing an unrelated external net directly could violate module input tracing.
+377	unrelated	-	E1 G8 R1 L24	Matching a polymorphic function pattern is distinct from access modifiers on case class parameters.
+378	unrelated	-	E1 G28 R1 L12	Allowing lazy on given declarations does not constrain how a star in a type identifier is tokenized.

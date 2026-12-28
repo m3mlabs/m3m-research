@@ -1,0 +1,12 @@
+163	pointer	-	E1 G24 R1 L30	Shared syntax printing does not make literal type parameters informative about the dangling else case.
+164	pointer	-	E1 G91 R1 L9	Detecting optional unions does not set the unconstrained schema fallback for Any.
+165	pointer	-	E1 G234 R1 L22	Whole JavaScript file exports may enter substitution, but no priority rule for deferred deep references follows.
+166	unrelated	-	E1 G24 R1 L42	Catch-variable validation does not settle operator handling across newlines.
+167	pointer	-	E1 G99 R1 L16	Literal and tuple items both need schemas, but a literal enum does not define when tuple schemas can be collapsed.
+168	unrelated	-	E1 G24 R1 L53	Access modifiers on case fields do not determine legal qualified paths in export clauses.
+169	revise	request	E1 G49 R4 R14 B183 L8 L15	Taking the end of the entire input misclassifies an unfinished call with trailing spaces. The repair records the boundary before trivia.
+170	unrelated	-	E1 G32 R1 L43	Anonymous class boundaries do not determine valid modifiers on a given declaration.
+171	preserve	code	E1 G22 R1 B3398 L9 L29	Keep ordinary lookbehind able to see through parentheses for identifier checks. Disabling skipping globally would expose the wrapper at catch checks as well.
+172	unrelated	-	E1 G11 R1 L8	Weak reference slots do not determine conversion errors for scalar data.
+173	unrelated	-	E1 G27 R1 L9	Spacing before JSX slashes is independent of requiring braces around declarations.
+174	pointer	-	E1 G37 R1 L9	Integration type matters to both, but request template defaults do not say when a claims filter is present.

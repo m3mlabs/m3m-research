@@ -1,0 +1,10 @@
+71	preserve	code	G8 G17 G167 R1 B17145 B17150 L799 L823	The controller must use the resolved workflow or template strategy and allow it to be absent. Treating an absent lifetime as a zero timeout could delete a workflow unexpectedly.
+72	unrelated	-	E1 G132 R1 L211	Excluding input paths gives no rule for handling directive lines in a YAML document.
+73	preserve	code	E1 G17 G18 G20 R1 B182 B184 L13 L15	When displaying Boolean defaults keep the abstract optional. Joining an empty placeholder with the default would restore an extra leading space.
+74	unrelated	-	E1 G26 R1 L42	Scanning a macro across a newline does not settle whether a given definition can be lazy.
+75	pointer	-	G28 G41 R1 L48 L51	The Lambda compiler also handles environment settings. Their provider defaults do not establish inheritance for tags.
+76	unrelated	-	E1 G170 R1 L30	Formatting release emails gives no precedence rule for package search results.
+77	pointer	-	E1 G77 R1 L93	Both add completion suggestions. The handling of enum methods leaves open which constructor parameters an attribute invocation should offer.
+78	unrelated	-	E1 G122 R1 L138	Ordering bits during concatenation gives no rule for handling truncation in exponentiation.
+79	unrelated	-	E1 G103 R1 L101	Traversing a selection set does not establish how the compiler registers scalar definitions.
+80	unrelated	-	E1 G204 R1 L104	Locating a method definition and extracting a string literal as a constant rely on different kinds of syntax.

@@ -1,0 +1,12 @@
+249	revise	request	G20 R7 L38	Reusing the node string verbatim as the key leaves escaped keys unmatched, so decode it and fall back for empty children.
+250	unrelated	-	G9 R1 L71	Skipping trivia around subtype operators does not constrain how a qualified macro name is wrapped.
+251	pointer	-	G244 R1 L11	Both enter file variable resolution, but unnamed JavaScript exports do not decide how to treat a missing YAML file.
+252	pointer	-	G89 R1 L73	Iteration safety shares the loop checker, but indirect storage mutation does not decide rollback scope for type inference.
+253	preserve	code	G111 R1 B1495 L287 L289	Threading the new schema options through generation must keep the OpenAPI discriminator on its declaring class or tagged schemas lose their selector.
+254	pointer	-	G241 R1 L115	The zero-width value and power operator share width-aware logic values, with no zero-width exponent behavior demonstrated.
+255	preserve	code	G35 R1 B52 L34 L42	Validate the rate inside a schedule object or a string-only check will reject valid schedules with a custom rule description.
+256	pointer	-	G9 G31 R1 L47	Version propagation and help hints share automatic help generation, but the earlier setting does not choose the hint or its conditions.
+257	preserve	code	G25 R1 B90 L16 L54	Moving the common invocation flag into provider-independent code must leave Lambda defaults specific to AWS or other providers acquire a spurious AWS environment.
+258	preserve	code	G30 R1 B1281 L19 L31	An ignored syntax error must survive as an error expression during conversion or lowering malformed operators can crash or discard the error.
+259	unrelated	-	G30 R1 L113	Resolving IDs of conflicting groups does not decide recursive construction of nested subcommands.
+260	pointer	-	G259 R1 L305	Updating the package dependency list touches setup, but keeping user dependencies does not pick a coverage provider.

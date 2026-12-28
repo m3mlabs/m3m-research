@@ -1,0 +1,17 @@
+752	X00	The number belongs to a distlib test.
+753	X00	The runtime version update belongs to a metadata action.
+754	F01	Pool support broke setters for other database wrappers.
+755	F00	The same check is fixed again without details of the remaining issue.
+756	F01	The earlier cleanup missed directories when names contained a separator.
+757	K11	The sorting change left an ordering constant unused.
+758	C11	The newer dependency floor addresses failures that formerly needed skipping.
+759	B11	Selecting a different default interfered with cache invalidation on subsequent runs.
+760	F11	The standards change broke decoding older messages.
+761	F11	Restyling introduced a typo affecting underlines.
+762	F01	The added selection control missed plural handling.
+763	B11	The new redirect helper conflicts with one in a related library.
+764	F01	A test still expected a warning that had been removed.
+765	K11	Removing the obsolete node left other code unused.
+766	K11	A test from the earlier feature is reused for the other interface.
+767	F01	The race fix led to incorrect truncation on overwrite.
+768	F11	The new prefix feature had never been added to the configuration guide.

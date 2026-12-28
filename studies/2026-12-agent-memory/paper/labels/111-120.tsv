@@ -1,0 +1,10 @@
+111	pointer	-	E1 G22 G24 R1 L69 L73	Typed dictionaries consume the helper's hints. Their required key wrappers do not choose between an unresolved signature and an already resolved forward reference.
+112	unrelated	-	E1 G55 R1 R59 L16 L19	The apparent issue link is a numbered closure in a stack trace. Signed dotted literals give no rule for representing a missing brace.
+113	pointer	-	G27 G28 R1 L453 L455	Array value types are used in both places. Unwrapping a variadic parameter does not establish how to represent members of a documentation union.
+114	pointer	-	E2 G282 R10 L77 L108	The earlier hierarchy shows how list types relate to arrays. It leaves open when an empty array can be removed from an inferred union.
+115	pointer	-	E1 G10 G22 R1 L29 L53	Both track indentation through token references. The identity of an unchanged region object does not settle what to do with multiple end-of-line tokens.
+116	pointer	-	G72 G73 R1 L20 L24	A None default permits an optional value. This differs from deciding whether a dictionary key may be omitted, despite the shared hint helper.
+117	preserve	code	G23 G70 R2 R31 B174 B184 L39 L42	Diagnostics for a missing delimiter can end before a comment. Keep that position meaningful when testing completion or the interactive parser will reject unfinished input.
+118	pointer	-	G10 G67 R1 L85 L95 L99	The earlier work distinguishes cyclic objects in the writer. Renaming a service without losing comments has a separate text preservation requirement.
+119	preserve	request	E6 G53 G64 R16 R20 R27 B148 B161 L31 L44 L69	An element with an empty class can render empty content successfully. Test for the missing instance, since treating all empty output as failure would also reject that valid element.
+120	pointer	-	G45 G46 G47 R1 L36 L42	Translations are an example caller of the copy helper. Checking a name before the call does not settle how to report a source that disappears mid-build.

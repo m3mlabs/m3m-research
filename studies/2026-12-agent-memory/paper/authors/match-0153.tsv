@@ -1,0 +1,12 @@
+153	states	yes	na	S1.3 S1.4	The note specifies out-of-place weighting and the data corruption caused by the in-place operation.
+154	hints	yes	na	S1.17 T17	Typed definitions with matching variables are discussed but the note does not state the required public length.
+155	states	yes	na	S7.5	The merge as the only route for trait methods into the enum member set is explicit.
+156	states	yes	check	S4.9 S5.4	The note identifies the end of the code as the boundary and calls for a check on span changes without distinguishing trailing trivia.
+157	states	yes	na	S3.4 S4.4	The note gives the disabled wrapper-following flag and the async regression from ignoring it.
+158	states	yes	boundary	S2.3 T6	The note identifies the leading-only trim and expressly asks about invalid characters at the other end.
+159	states	yes	na	T33 S1.10	The prohibition on empty string sets is stated directly regardless of the exact spacing of the error text.
+160	states	yes	na	S7.8 T10	The constructor leaves its input detached and creates a distinct attached node, separating the two cases a rename check must distinguish.
+161	states	yes	na	S2.15 D12	The note explicitly contrasts warnings that allow execution with the option to fail on an external program.
+162	states	yes	na	S4.4 D34 T16	The instruction covers new task branches and specifically includes function names passed through GetAtt.
+163	other	-	na		The external API identifier and conditional dependency do not specify the partition used in an ARN.
+164	hints	yes	neutral	S2.17 T31	The enum sampling alternative is mentioned as a rejected automatic switch without describing the existing advice or its reliance on members.

@@ -1,0 +1,18 @@
+257	pointer	-	G106 L30 L40 R1	Both explicitly control newline skipping. Handling breaks before a function ends gives no rule for unary subtype operators on a new line.
+258	unrelated	-	G63 L40 R1	Mutual exclusion of validator callbacks does not determine the display order of possible values.
+259	revise	request	G120 R7 R9 L11 L15	The earlier decimal conversion raised an exception for invalid bits. Continuing to reject these inputs prevents display of an unknown or floating value.
+260	unrelated	-	G182 L70 R1	Multiple clock triggers are independent of separators in a printed radix value.
+261	pointer	-	G24 L30 L38 R1	Both concern entries with defaults. Suppression of translated default values gives no rule for unescaping an extracted key.
+262	unrelated	-	G231 L20 R1	Function deployment package settings do not specify support for creating an Azure template.
+263	pointer	-	G9 L9 R1	Both affect type-based generation. Aliasing builtin and typing registrations does not establish how to rewrite comparison bounds on dates.
+264	pointer	-	G179 L15 R1	Both use named module inputs. Adding a reset port supplies no ordering rule for emitted signals.
+265	unrelated	-	G10 L46 R1	Resolving a service file path is independent of retaining a subscription when deploying a function.
+266	unrelated	-	G8 L8 R1	Testing claims on an HTTP authorizer does not constrain permission creation for multiple log subscriptions.
+267	unrelated	-	G38 L40 R1	Checking which interpreter created a virtual environment does not determine whether a session can mutate positional arguments.
+268	pointer	-	G59 L38 L40 R1	Both work with errors from malformed input. The incomplete tag at the REPL boundary does not decide how to lower an unterminated command when errors are ignored.
+269	pointer	-	G15 L31 L47 R1	Both affect synthesized modules and ports. Sorting connections does not determine when separately named definitions must remain distinct.
+270	revise	request	G132 R3 R5 L11 L15	Checking the first character to remove a separator assumes something remains after trimming zeros. The repair must handle the empty case before indexing and produce a zero digit.
+271	preserve	code	G10 G12 B1934 B1936 L152 L153 L155 R1	An imported role leaves a dependency array instead of a local role identifier. Always wrapping the existing value in a new list with the consumer would nest the empty array.
+272	unrelated	-	G14 L37 R1	A completion warning does not define the treatment of missing pieces in a coordinate grid.
+273	unrelated	-	G106 L62 R1	Spec processor argument types do not constrain whether to generate an absolute OAuth redirect.
+274	pointer	-	G215 L76 R1	Both touch configuration defaults. Selecting a fallback language does not define the coercion of a Boolean command-line override.

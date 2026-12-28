@@ -1,0 +1,16 @@
+289	pointer	-	G550 R1 L14	Stored secrets are common but list filters do not decide which class the dashboard indexes.
+290	pointer	-	G39 R1 L79	Operator classification is shared but a dotted numeric error does not determine if a particular assignment operator can be a name.
+291	preserve	code	G241 R1 B41 L30 L37	Zero bits are a valid width so compare over the actual width or indexing an assumed first bit can fail on two empty values.
+292	preserve	code	G20 R1 B161 L24 L27	Keep the Trans child text available when handling spread attributes or a defaults prop can replace the derived key.
+293	unrelated	-	G10 R1 L87	Capturing sampled values does not govern which explicit pytest skip to raise.
+294	unrelated	-	G10 R1 L10	Numeric member access spacing does not determine whether to emit an accessor assertion.
+295	preserve	code	G24 G87 R1 B193 L15	Dispatch from_json through the concrete class or a shared validator can use another derived class's field set.
+296	unrelated	-	G11 R1 L10	Handling empty reports in quiet mode does not govern stateful input consumption.
+297	unrelated	-	G9 R1 L10	Generating tiny floats does not affect how wrapped functions receive arguments.
+298	unrelated	-	G211 R1 L8	Preserving emoji codepoints does not choose a sequence layout.
+299	unrelated	-	G81 R1 L24	Infix parsing of repeated placeholders does not require val after a private modifier.
+300	unrelated	-	G9 R1 L10	Array dtype generation does not diagnose annotated empty enums.
+301	pointer	-	G66 R1 L9 L186	Strategy caching is shared but concurrent cache writes do not specify the labels used by explain.
+302	preserve	code	G58 G61 R1 B3836 L16 L29	Zero still needs a width and radix prefix for round trips or a bare zero loses the original width.
+303	unrelated	-	G18 R1 L8	Deprecating a transpose alias does not determine name collisions with index levels.
+304	pointer	-	G18 R1 L89	Docblock array tokens are relevant but quoted values in a union do not prescribe optional key punctuation.

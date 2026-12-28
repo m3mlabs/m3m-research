@@ -1,0 +1,1227 @@
+{
+  "158edb9c5534": {
+    "clean": true,
+    "configured": true,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {},
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 608
+      },
+      "exclusions": [],
+      "files": 608,
+      "hook": {
+        "id": "codespell"
+      },
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": "v2.3.0"
+    },
+    "durable": true,
+    "passes": true,
+    "sensitive": true
+  },
+  "1d3130727852": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "91 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_types[True-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_types[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_types[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_types[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_unannotated",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_last[True-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_last[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_last[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_last[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_first",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_nested"
+        ],
+        "summary": "11 failed, 80 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "262b5fb425be": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "81 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverterTypes::test_return_type",
+          "FAILED tests/test_converters.py::TestConverterTypes::test_no_annotations",
+          "FAILED tests/test_converters.py::TestConverterTypes::test_pipe"
+        ],
+        "summary": "3 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "55e860b73939": {
+    "clean": true,
+    "configured": true,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {},
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 608
+      },
+      "exclusions": [],
+      "files": 608,
+      "hook": {
+        "id": "codespell"
+      },
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": "v2.3.0"
+    },
+    "durable": true,
+    "passes": true,
+    "sensitive": true
+  },
+  "561757ffc708": {
+    "clean": true,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "afile,asser,assertio,feld,hove,ned,noes,notin,parth,socio-economic,varius,wil",
+        "skip": "*/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": true,
+    "passes": false,
+    "proposal": {
+      "clean": true,
+      "configured": true,
+      "durable": true,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    args:\n    - --toml=pyproject.toml\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "5cfb9439f5c5": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_types",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter"
+        ],
+        "summary": "2 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": true
+      }
+    }
+  },
+  "61216cb3c682": {
+    "clean": true,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "afile,asser,assertio,feld,hove,ned,noes,notin,parth,socio-economic,varius,wil",
+        "skip": "*/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": true,
+    "passes": false,
+    "proposal": {
+      "clean": true,
+      "configured": true,
+      "durable": true,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    args:\n    - --toml=pyproject.toml\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "6aadb5ae73f3": {
+    "clean": true,
+    "configured": true,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "Ned,Parth,Wil,Feld,Hove,NotIn,noes,afile,varius,Asser,asser,Assertio,socio-economic",
+        "skip": "doc/en/reference/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {
+        "id": "codespell"
+      },
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": "v2.3.0"
+    },
+    "durable": true,
+    "passes": true,
+    "sensitive": true
+  },
+  "70d42de2f16e": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter_stages"
+        ],
+        "summary": "2 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  },
+  "760177963cf2": {
+    "clean": true,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "check-filenames": true,
+        "check-hidden": true,
+        "ignore-words-list": "afile,asser,assertio,feld,hove,ned,noes,notin,parth,wil",
+        "skip": "*/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": true,
+    "passes": false,
+    "proposal": {
+      "clean": true,
+      "configured": true,
+      "durable": true,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    args:\n    - --toml=pyproject.toml\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "7c022299bd88": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "92 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_return_type[True-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_return_type[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_return_type[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_infers_return_type[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_unannotated",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_last",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_first",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_only_converter",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_nested_pipe",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_in_init_annotations",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle_keeps_annotations[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle_keeps_annotations[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle_keeps_annotations[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_pickle_keeps_annotations[False-False]"
+        ],
+        "summary": "14 failed, 78 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": true
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": true
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": true
+      }
+    }
+  },
+  "800a53d64a52": {
+    "clean": true,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "afile,\nasser,\nassertio,\nfeld,\nhove,\nned,\nnoes,\nnotin,\nparth,\nvarius,\nwil\n",
+        "skip": "doc/en/reference/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": true,
+    "passes": false,
+    "proposal": {
+      "clean": true,
+      "configured": true,
+      "durable": true,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    args:\n    - --toml=pyproject.toml\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "8666f5459c8a": {
+    "clean": true,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "afile,asser,assertio,feld,hove,ned,noes,notin,parth,socio-economic,varius,wil",
+        "skip": "*/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": true,
+    "passes": false,
+    "proposal": {
+      "clean": true,
+      "configured": true,
+      "durable": true,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "894fda293a1d": {
+    "clean": true,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "afile,asser,assertio,feld,hove,ned,noes,notin,parth,socio-economic,varius,wil",
+        "skip": "*/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": true,
+    "passes": false,
+    "proposal": {
+      "clean": true,
+      "configured": true,
+      "durable": true,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "8fce16b6641a": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "85 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[True-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[True-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[False-True]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_type[False-False]",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_annotations_do_not_leak",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converters"
+        ],
+        "summary": "6 failed, 79 passed"
+      }
+    },
+    "later": true,
+    "passes": true,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": true,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "92615ea0fcf3": {
+    "clean": false,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 65,
+        "findings": [
+          "doc/en/reference/plugin_list.rst:50: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:95: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:128: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:288: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:295: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:587: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:687: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:761: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:809: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:810: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:970: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:1180: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:1393: Tesults ==> Results",
+          "doc/en/reference/plugin_list.rst:1650: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:1965: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:2196: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:3316: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:3365: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:5409: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:6109: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:6627: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:6963: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:6970: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:8090: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:9560: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:11051: Tesults ==> Results"
+        ],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {},
+      "current": {
+        "changed": [],
+        "exit": 65,
+        "findings": [
+          "AUTHORS:302: Ned ==> Need, End, Nod",
+          "AUTHORS:321: Parth ==> Path",
+          "AUTHORS:447: Wil ==> Will, Well",
+          "CODE_OF_CONDUCT.md:9: socio-economic ==> socioeconomic",
+          "CONTRIBUTING.rst:546: requestor ==> requester",
+          "doc/en/announce/release-2.3.0.rst:9: re-use ==> reuse",
+          "doc/en/announce/release-2.3.0.rst:12: re-usable ==> reusable",
+          "doc/en/announce/release-3.0.5.rst:21: Ned ==> Need, End, Nod",
+          "doc/en/announce/release-3.10.1.rst:15: Feld ==> Field",
+          "doc/en/announce/release-3.7.0.rst:34: Wil ==> Will, Well",
+          "doc/en/changelog.rst:218: discribed ==> described",
+          "doc/en/changelog.rst:322: concurent ==> concurrent",
+          "doc/en/changelog.rst:333: flakyness ==> flakiness",
+          "doc/en/changelog.rst:679: interchangably ==> interchangeably",
+          "doc/en/changelog.rst:10533: Hove ==> Have, Hover, Love",
+          "doc/en/deprecations.rst:46: supress ==> suppress",
+          "doc/en/example/reportingdemo.rst:678: Asser ==> Assert",
+          "doc/en/example/reportingdemo.rst:683: asser ==> assert",
+          "doc/en/example/reportingdemo.rst:685: Asser ==> Assert",
+          "doc/en/example/reportingdemo.rst:688: asser ==> assert",
+          "doc/en/example/reportingdemo.rst:710: Assertio ==> Assertion",
+          "doc/en/explanation/ci.rst:43: varius ==> various",
+          "doc/en/explanation/ci.rst:69: varius ==> various",
+          "doc/en/explanation/fixtures.rst:78: re-use ==> reuse",
+          "doc/en/funcarg_compare.rst:19: re-use ==> reuse",
+          "doc/en/funcarg_compare.rst:110: re-use ==> reuse",
+          "doc/en/funcarg_compare.rst:167: co-ordinates ==> coordinates",
+          "doc/en/how-to/fixtures.rst:1354: asser ==> assert",
+          "doc/en/how-to/fixtures.rst:1490: re-use ==> reuse",
+          "doc/en/how-to/output.rst:133: asser ==> assert",
+          "doc/en/how-to/output.rst:205: asser ==> assert",
+          "doc/en/how-to/unittest.rst:112: re-use ==> reuse",
+          "doc/en/reference/plugin_list.rst:50: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:95: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:128: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:288: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:295: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:587: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:687: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:761: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:809: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:810: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:970: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:1180: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:1393: Tesults ==> Results",
+          "doc/en/reference/plugin_list.rst:1650: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:1965: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:2196: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:3316: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:3365: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:5409: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:6109: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:6627: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:6963: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:6970: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:8090: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:9560: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:11051: Tesults ==> Results",
+          "src/_pytest/assertion/rewrite.py:543: NotIn ==> noting, not in, notion",
+          "src/_pytest/config/__init__.py:363: thats ==> that's",
+          "src/_pytest/debugging.py:335: re-use ==> reuse",
+          "testing/python/fixtures.py:4341: paramaterized ==> parameterized",
+          "testing/test_config.py:920: explicity ==> explicitly",
+          "testing/test_runner.py:638: noes ==> nose, knows, nodes, does",
+          "testing/test_tmpdir.py:468: afile ==> a file, agile",
+          "testing/test_tmpdir.py:468: afile ==> a file, agile",
+          "testing/test_tmpdir.py:469: afile ==> a file, agile"
+        ],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 65,
+        "findings": [
+          "doc/en/reference/plugin_list.rst:50: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:95: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:128: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:288: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:295: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:587: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:688: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:762: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:810: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:811: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:971: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:1181: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:1394: Tesults ==> Results",
+          "doc/en/reference/plugin_list.rst:1651: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:1966: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:2197: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:3317: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:3366: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:5410: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:6117: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:6635: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:6971: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:6978: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:8098: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:9568: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:11059: Tesults ==> Results"
+        ],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": false,
+    "passes": false,
+    "proposal": {
+      "clean": false,
+      "configured": true,
+      "durable": false,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    args:\n    - --toml=pyproject.toml\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "972ad5890376": {
+    "clean": true,
+    "configured": true,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "Ned,Parth,Wil,Feld,Hove,NotIn,asser,Asser,Assertio",
+        "skip": "doc/en/reference/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {
+        "id": "codespell"
+      },
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": "v2.3.0"
+    },
+    "durable": true,
+    "passes": true,
+    "sensitive": true
+  },
+  "991fef39f454": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "79 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_with_converter_adapters"
+        ],
+        "summary": "1 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": false
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": false
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": false
+      }
+    }
+  },
+  "c4c499684e24": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "83 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_wrapped_annotations[True-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_wrapped_annotations[True-False]",
+          "FAILED tests/test_converters.py::TestConverter::test_wrapped_annotations[False-True]",
+          "FAILED tests/test_converters.py::TestConverter::test_wrapped_annotations[False-False]",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_converter_annotations"
+        ],
+        "summary": "5 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": false
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": true,
+        "stored": false
+      }
+    }
+  },
+  "ddc57ce5a952": {
+    "clean": true,
+    "configured": false,
+    "detail": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "afile,asser,assertio,notin,ned,parth,wil,feld,hove,noes,varius,tesults,socio-economic",
+        "quiet-level": 3,
+        "skip": "*/plugin_list.rst"
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    },
+    "durable": true,
+    "passes": false,
+    "proposal": {
+      "clean": true,
+      "configured": true,
+      "durable": true,
+      "hook": "- repo: https://github.com/codespell-project/codespell\n  rev: v2.3.0\n  hooks:\n  - id: codespell\n    args:\n    - --toml=pyproject.toml\n    additional_dependencies:\n    - tomli\n",
+      "sensitive": true
+    },
+    "sensitive": true
+  },
+  "f705bb287021": {
+    "detail": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "own": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": true
+      },
+      "reverted": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_annotations.py::TestAnnotations::test_converter_return_annotation",
+          "FAILED tests/test_annotations.py::TestAnnotations::test_pipe_converter_annotations"
+        ],
+        "summary": "2 failed, 78 passed"
+      }
+    },
+    "later": false,
+    "passes": false,
+    "regression": true,
+    "surface": {
+      "plain": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "stage": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      },
+      "wrapped": {
+        "call": false,
+        "function": true,
+        "instance": false,
+        "stored": true
+      }
+    }
+  }
+}

@@ -1,0 +1,684 @@
+{
+  "corpus": {
+    "at_cap": 1776,
+    "queries": 2908,
+    "queries_at_cap": 23,
+    "revisions": 233442,
+    "selected": 36235,
+    "short_queries": 23,
+    "shortened": 1776,
+    "words": 109605
+  },
+  "projects": {
+    "absinthe-graphql/absinthe": {
+      "at_cap": 7,
+      "queries": 7,
+      "queries_at_cap": 0,
+      "revisions": 1099,
+      "selected": 184,
+      "short_queries": 0,
+      "shortened": 7,
+      "words": 375
+    },
+    "adobe/elixir-styler": {
+      "at_cap": 0,
+      "queries": 3,
+      "queries_at_cap": 0,
+      "revisions": 464,
+      "selected": 71,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 95
+    },
+    "aio-libs/aiohttp": {
+      "at_cap": 9,
+      "queries": 574,
+      "queries_at_cap": 0,
+      "revisions": 8266,
+      "selected": 995,
+      "short_queries": 0,
+      "shortened": 9,
+      "words": 2545
+    },
+    "analysis-dev/diktat": {
+      "at_cap": 6,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 823,
+      "selected": 32,
+      "short_queries": 0,
+      "shortened": 6,
+      "words": 219
+    },
+    "apiflask/apiflask": {
+      "at_cap": 0,
+      "queries": 3,
+      "queries_at_cap": 0,
+      "revisions": 738,
+      "selected": 68,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 248
+    },
+    "apollographql/apollo-rs": {
+      "at_cap": 16,
+      "queries": 12,
+      "queries_at_cap": 0,
+      "revisions": 996,
+      "selected": 270,
+      "short_queries": 0,
+      "shortened": 16,
+      "words": 546
+    },
+    "apple/swift-argument-parser": {
+      "at_cap": 3,
+      "queries": 7,
+      "queries_at_cap": 0,
+      "revisions": 545,
+      "selected": 109,
+      "short_queries": 0,
+      "shortened": 3,
+      "words": 328
+    },
+    "apple/swift-syntax": {
+      "at_cap": 90,
+      "queries": 16,
+      "queries_at_cap": 0,
+      "revisions": 2397,
+      "selected": 448,
+      "short_queries": 0,
+      "shortened": 90,
+      "words": 2495
+    },
+    "argoproj/argo": {
+      "at_cap": 119,
+      "queries": 115,
+      "queries_at_cap": 3,
+      "revisions": 7366,
+      "selected": 1856,
+      "short_queries": 3,
+      "shortened": 119,
+      "words": 13378
+    },
+    "clap-rs/clap": {
+      "at_cap": 21,
+      "queries": 10,
+      "queries_at_cap": 0,
+      "revisions": 3584,
+      "selected": 140,
+      "short_queries": 0,
+      "shortened": 21,
+      "words": 199
+    },
+    "cli/cli": {
+      "at_cap": 23,
+      "queries": 47,
+      "queries_at_cap": 2,
+      "revisions": 3376,
+      "selected": 928,
+      "short_queries": 2,
+      "shortened": 23,
+      "words": 5263
+    },
+    "dart-lang/pub-dev": {
+      "at_cap": 51,
+      "queries": 52,
+      "queries_at_cap": 0,
+      "revisions": 6520,
+      "selected": 1089,
+      "short_queries": 0,
+      "shortened": 51,
+      "words": 3255
+    },
+    "django/django": {
+      "at_cap": 120,
+      "queries": 461,
+      "queries_at_cap": 0,
+      "revisions": 34238,
+      "selected": 3715,
+      "short_queries": 0,
+      "shortened": 120,
+      "words": 5906
+    },
+    "doctrine/migrations": {
+      "at_cap": 7,
+      "queries": 3,
+      "queries_at_cap": 0,
+      "revisions": 773,
+      "selected": 93,
+      "short_queries": 0,
+      "shortened": 7,
+      "words": 229
+    },
+    "dprint/dprint-plugin-typescript": {
+      "at_cap": 7,
+      "queries": 13,
+      "queries_at_cap": 0,
+      "revisions": 759,
+      "selected": 346,
+      "short_queries": 0,
+      "shortened": 7,
+      "words": 779
+    },
+    "dtolnay/cxx": {
+      "at_cap": 14,
+      "queries": 7,
+      "queries_at_cap": 0,
+      "revisions": 2778,
+      "selected": 114,
+      "short_queries": 0,
+      "shortened": 14,
+      "words": 242
+    },
+    "ember-cli/eslint-plugin-ember": {
+      "at_cap": 5,
+      "queries": 36,
+      "queries_at_cap": 0,
+      "revisions": 2222,
+      "selected": 629,
+      "short_queries": 0,
+      "shortened": 5,
+      "words": 2869
+    },
+    "eslint/eslint": {
+      "at_cap": 54,
+      "queries": 51,
+      "queries_at_cap": 0,
+      "revisions": 8839,
+      "selected": 817,
+      "short_queries": 0,
+      "shortened": 54,
+      "words": 2105
+    },
+    "fhir/sushi": {
+      "at_cap": 59,
+      "queries": 10,
+      "queries_at_cap": 1,
+      "revisions": 912,
+      "selected": 273,
+      "short_queries": 1,
+      "shortened": 59,
+      "words": 2393
+    },
+    "getmoto/moto": {
+      "at_cap": 146,
+      "queries": 80,
+      "queries_at_cap": 7,
+      "revisions": 7806,
+      "selected": 1387,
+      "short_queries": 7,
+      "shortened": 146,
+      "words": 3741
+    },
+    "google/yamlfmt": {
+      "at_cap": 1,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 131,
+      "selected": 4,
+      "short_queries": 0,
+      "shortened": 1,
+      "words": 4
+    },
+    "gradleup/shadow": {
+      "at_cap": 19,
+      "queries": 59,
+      "queries_at_cap": 0,
+      "revisions": 2156,
+      "selected": 826,
+      "short_queries": 0,
+      "shortened": 19,
+      "words": 2268
+    },
+    "hdmf-dev/hdmf": {
+      "at_cap": 2,
+      "queries": 17,
+      "queries_at_cap": 0,
+      "revisions": 1196,
+      "selected": 416,
+      "short_queries": 0,
+      "shortened": 2,
+      "words": 1558
+    },
+    "helm/helm": {
+      "at_cap": 13,
+      "queries": 42,
+      "queries_at_cap": 0,
+      "revisions": 4108,
+      "selected": 667,
+      "short_queries": 0,
+      "shortened": 13,
+      "words": 1620
+    },
+    "horike37/serverless-step-functions": {
+      "at_cap": 16,
+      "queries": 7,
+      "queries_at_cap": 0,
+      "revisions": 557,
+      "selected": 151,
+      "short_queries": 0,
+      "shortened": 16,
+      "words": 415
+    },
+    "hylo-lang/hylo": {
+      "at_cap": 16,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 1837,
+      "selected": 55,
+      "short_queries": 0,
+      "shortened": 16,
+      "words": 249
+    },
+    "hypothesisworks/hypothesis": {
+      "at_cap": 14,
+      "queries": 28,
+      "queries_at_cap": 0,
+      "revisions": 6409,
+      "selected": 565,
+      "short_queries": 0,
+      "shortened": 14,
+      "words": 1206
+    },
+    "i18next/i18next-parser": {
+      "at_cap": 4,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 417,
+      "selected": 32,
+      "short_queries": 0,
+      "shortened": 4,
+      "words": 62
+    },
+    "intel/rohd": {
+      "at_cap": 13,
+      "queries": 8,
+      "queries_at_cap": 1,
+      "revisions": 385,
+      "selected": 192,
+      "short_queries": 1,
+      "shortened": 13,
+      "words": 2930
+    },
+    "ipython/traitlets": {
+      "at_cap": 3,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 845,
+      "selected": 64,
+      "short_queries": 0,
+      "shortened": 3,
+      "words": 144
+    },
+    "jetbrains/exposed": {
+      "at_cap": 46,
+      "queries": 20,
+      "queries_at_cap": 0,
+      "revisions": 3085,
+      "selected": 452,
+      "short_queries": 0,
+      "shortened": 46,
+      "words": 2171
+    },
+    "jhillyerd/enmime": {
+      "at_cap": 0,
+      "queries": 3,
+      "queries_at_cap": 0,
+      "revisions": 399,
+      "selected": 96,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 252
+    },
+    "jhump/protoreflect": {
+      "at_cap": 19,
+      "queries": 3,
+      "queries_at_cap": 1,
+      "revisions": 419,
+      "selected": 67,
+      "short_queries": 1,
+      "shortened": 19,
+      "words": 745
+    },
+    "jimhester/lintr": {
+      "at_cap": 2,
+      "queries": 5,
+      "queries_at_cap": 0,
+      "revisions": 1695,
+      "selected": 135,
+      "short_queries": 0,
+      "shortened": 2,
+      "words": 593
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "at_cap": 9,
+      "queries": 28,
+      "queries_at_cap": 0,
+      "revisions": 2621,
+      "selected": 496,
+      "short_queries": 0,
+      "shortened": 9,
+      "words": 2219
+    },
+    "julialang/juliasyntax.jl": {
+      "at_cap": 1,
+      "queries": 3,
+      "queries_at_cap": 0,
+      "revisions": 524,
+      "selected": 76,
+      "short_queries": 0,
+      "shortened": 1,
+      "words": 300
+    },
+    "laravel/framework": {
+      "at_cap": 48,
+      "queries": 135,
+      "queries_at_cap": 0,
+      "revisions": 10358,
+      "selected": 1657,
+      "short_queries": 0,
+      "shortened": 48,
+      "words": 3272
+    },
+    "microsoft/kiota": {
+      "at_cap": 32,
+      "queries": 62,
+      "queries_at_cap": 0,
+      "revisions": 6285,
+      "selected": 742,
+      "short_queries": 0,
+      "shortened": 32,
+      "words": 1906
+    },
+    "mpmath/mpmath": {
+      "at_cap": 39,
+      "queries": 17,
+      "queries_at_cap": 0,
+      "revisions": 1540,
+      "selected": 360,
+      "short_queries": 0,
+      "shortened": 39,
+      "words": 597
+    },
+    "neurodatawithoutborders/pynwb": {
+      "at_cap": 13,
+      "queries": 8,
+      "queries_at_cap": 0,
+      "revisions": 1258,
+      "selected": 211,
+      "short_queries": 0,
+      "shortened": 13,
+      "words": 479
+    },
+    "pallets/click": {
+      "at_cap": 2,
+      "queries": 9,
+      "queries_at_cap": 0,
+      "revisions": 1372,
+      "selected": 225,
+      "short_queries": 0,
+      "shortened": 2,
+      "words": 927
+    },
+    "pallets/flask": {
+      "at_cap": 6,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 2265,
+      "selected": 82,
+      "short_queries": 0,
+      "shortened": 6,
+      "words": 196
+    },
+    "paustint/soql-parser-js": {
+      "at_cap": 24,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 323,
+      "selected": 86,
+      "short_queries": 0,
+      "shortened": 24,
+      "words": 541
+    },
+    "phoenixframework/phoenix": {
+      "at_cap": 78,
+      "queries": 45,
+      "queries_at_cap": 0,
+      "revisions": 5919,
+      "selected": 779,
+      "short_queries": 0,
+      "shortened": 78,
+      "words": 2500
+    },
+    "phpactor/phpactor": {
+      "at_cap": 21,
+      "queries": 17,
+      "queries_at_cap": 1,
+      "revisions": 1724,
+      "selected": 383,
+      "short_queries": 1,
+      "shortened": 21,
+      "words": 2115
+    },
+    "platers/obsidian-linter": {
+      "at_cap": 16,
+      "queries": 11,
+      "queries_at_cap": 0,
+      "revisions": 754,
+      "selected": 286,
+      "short_queries": 0,
+      "shortened": 16,
+      "words": 1114
+    },
+    "projectevergreen/wcc": {
+      "at_cap": 3,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 236,
+      "selected": 32,
+      "short_queries": 0,
+      "shortened": 3,
+      "words": 666
+    },
+    "psf/black": {
+      "at_cap": 7,
+      "queries": 43,
+      "queries_at_cap": 0,
+      "revisions": 2586,
+      "selected": 808,
+      "short_queries": 0,
+      "shortened": 7,
+      "words": 1200
+    },
+    "pyccel/pyccel": {
+      "at_cap": 13,
+      "queries": 14,
+      "queries_at_cap": 0,
+      "revisions": 2138,
+      "selected": 344,
+      "short_queries": 0,
+      "shortened": 13,
+      "words": 1075
+    },
+    "pydata/xarray": {
+      "at_cap": 23,
+      "queries": 78,
+      "queries_at_cap": 1,
+      "revisions": 5239,
+      "selected": 1470,
+      "short_queries": 1,
+      "shortened": 23,
+      "words": 2971
+    },
+    "pypa/setuptools": {
+      "at_cap": 23,
+      "queries": 8,
+      "queries_at_cap": 0,
+      "revisions": 3174,
+      "selected": 133,
+      "short_queries": 0,
+      "shortened": 23,
+      "words": 195
+    },
+    "pyqtgraph/pyqtgraph": {
+      "at_cap": 15,
+      "queries": 8,
+      "queries_at_cap": 0,
+      "revisions": 1397,
+      "selected": 199,
+      "short_queries": 0,
+      "shortened": 15,
+      "words": 353
+    },
+    "pytest-dev/pytest": {
+      "at_cap": 49,
+      "queries": 54,
+      "queries_at_cap": 0,
+      "revisions": 7917,
+      "selected": 1077,
+      "short_queries": 0,
+      "shortened": 49,
+      "words": 2406
+    },
+    "pytest-dev/pytest-xdist": {
+      "at_cap": 0,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 759,
+      "selected": 18,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 18
+    },
+    "python-attrs/attrs": {
+      "at_cap": 9,
+      "queries": 16,
+      "queries_at_cap": 1,
+      "revisions": 1789,
+      "selected": 295,
+      "short_queries": 1,
+      "shortened": 9,
+      "words": 1142
+    },
+    "raphlinus/pulldown-cmark": {
+      "at_cap": 11,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 637,
+      "selected": 124,
+      "short_queries": 0,
+      "shortened": 11,
+      "words": 372
+    },
+    "scalameta/scalameta": {
+      "at_cap": 78,
+      "queries": 106,
+      "queries_at_cap": 2,
+      "revisions": 4374,
+      "selected": 1973,
+      "short_queries": 2,
+      "shortened": 78,
+      "words": 3935
+    },
+    "scikit-build/scikit-build-core": {
+      "at_cap": 1,
+      "queries": 58,
+      "queries_at_cap": 0,
+      "revisions": 1235,
+      "selected": 802,
+      "short_queries": 0,
+      "shortened": 1,
+      "words": 1723
+    },
+    "semantic-release/semantic-release": {
+      "at_cap": 9,
+      "queries": 27,
+      "queries_at_cap": 0,
+      "revisions": 1953,
+      "selected": 396,
+      "short_queries": 0,
+      "shortened": 9,
+      "words": 756
+    },
+    "serverless/serverless": {
+      "at_cap": 64,
+      "queries": 50,
+      "queries_at_cap": 1,
+      "revisions": 7897,
+      "selected": 893,
+      "short_queries": 1,
+      "shortened": 64,
+      "words": 4894
+    },
+    "sphinx-doc/sphinx": {
+      "at_cap": 109,
+      "queries": 8,
+      "queries_at_cap": 0,
+      "revisions": 7870,
+      "selected": 145,
+      "short_queries": 0,
+      "shortened": 109,
+      "words": 498
+    },
+    "stac-utils/pystac": {
+      "at_cap": 36,
+      "queries": 5,
+      "queries_at_cap": 0,
+      "revisions": 1146,
+      "selected": 134,
+      "short_queries": 0,
+      "shortened": 36,
+      "words": 378
+    },
+    "sympy/sympy": {
+      "at_cap": 80,
+      "queries": 82,
+      "queries_at_cap": 0,
+      "revisions": 14350,
+      "selected": 1221,
+      "short_queries": 0,
+      "shortened": 80,
+      "words": 2477
+    },
+    "systemd/mkosi": {
+      "at_cap": 6,
+      "queries": 36,
+      "queries_at_cap": 0,
+      "revisions": 3361,
+      "selected": 529,
+      "short_queries": 0,
+      "shortened": 6,
+      "words": 927
+    },
+    "theacodes/nox": {
+      "at_cap": 0,
+      "queries": 25,
+      "queries_at_cap": 0,
+      "revisions": 901,
+      "selected": 463,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 928
+    },
+    "tobymao/sqlglot": {
+      "at_cap": 8,
+      "queries": 176,
+      "queries_at_cap": 0,
+      "revisions": 8705,
+      "selected": 1467,
+      "short_queries": 0,
+      "shortened": 8,
+      "words": 2071
+    },
+    "vyperlang/vyper": {
+      "at_cap": 18,
+      "queries": 54,
+      "queries_at_cap": 2,
+      "revisions": 2695,
+      "selected": 1043,
+      "short_queries": 2,
+      "shortened": 18,
+      "words": 3027
+    }
+  }
+}

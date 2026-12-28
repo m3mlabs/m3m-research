@@ -1,0 +1,5 @@
+122	10195.1	R	-	L	10198.4	-	-	-	10198.3	Why the generator treats two cases differently. The reply corrects a timing inference by citing incompatible expectations for literals and types.
+123	10260.105	R	-	V	10261.12	10261.4	-	-	-	A follow-up traces the use of nonprimitive types and asks for context about this distinction again. The eventual fix focuses on binary data.
+123	10261.12	D	-	-	10260.105	10261.4	-	-	-	Asks a contributor the same question about nonprimitive types.
+123	10262.1	R	-	E	10264.3	-	-	-	-	A distinct uncertainty about mapping binary to strings. The review announces another type without giving the old reason.
+124	10346.1	T	-	-	-	-	-	-	-	Questions the proposed new return type.

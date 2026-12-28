@@ -1,0 +1,16 @@
+875	preserve	code	G9 G88 R1 B80 L12 L104	Default missing arguments only. Truncating a provided list to a key and value pair would lose the null member of a longer optional union.
+876	unrelated	-	G14 R1 L9	Suppressing a deprecation notice in completion has no bearing on in-place changes to numerical data.
+877	pointer	-	G11 R1 L58	Both concern archive content, but excluding development dependencies supplies no rule for duplicate Go files reached by multiple paths.
+878	unrelated	-	G70 R1 L9	Validation on index creation gives no reason to reject a list rather than expand it for transposition.
+879	unrelated	-	G11 R1 L93	Availability of weak references does not identify which attributes must contribute to a deterministic token.
+880	pointer	-	G26 R1 L37	Radix parsing is shared, but an underscore in a binary input does not specify a representation for unknown logic digits.
+881	pointer	-	G9 R1 L10	The older edit touches the same hook without constraining source offsets when reporting a parser error.
+882	pointer	-	G24 R1 L16	Checking a dataclass base and filtering union members both inspect subclasses, though the former assumes actual classes and supplies no guard for typing objects.
+883	pointer	-	G27 R1 L31	Type-directed conversion is common ground but custom decoder precedence cannot distinguish OpenAPI shapes for a homogeneous tuple.
+884	unrelated	-	G83 R1 L19	Default templates on proxy integrations do not affect interpretation of a string authorizer.
+885	unrelated	-	G10 R1 L57	Ignoring binary digit separators supplies no semantics for wildcard equality.
+886	preserve	code	G8 G10 R1 B322 L10	Reuse task extraction inside a Map so the service integration ARN still resolves to a function permission. Taking only direct Lambda ARNs would miss it.
+887	unrelated	-	G45 R1 L31	The position of a postfix expression has no effect on legality of an erased parameter.
+888	unrelated	-	G181 R1 L8	Requiring a binding on a constant does not distinguish representations for a quoted command.
+889	unrelated	-	G40 R1 L76	Protecting session positional arguments and constructing installer flags from a new keyword involve distinct collections.
+890	revise	code	G98 R1 B189 B190 L105 L130	Throwing immediately for an unfinished bracket as in the early test would prevent the interactive caller continuing an incomplete array after a comment.

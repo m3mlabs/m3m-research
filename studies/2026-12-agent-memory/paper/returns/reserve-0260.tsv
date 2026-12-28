@@ -1,0 +1,20 @@
+260	K11	The pip-era cleanup made the tutorial reference obsolete.
+261	X00	The issue list belongs to setuptools.
+262	X00	The metadata change was in a publishing action.
+263	F11	A nullable field repair broke MySQL text defaults.
+264	F11	Optimizing empty unions broke the zero-argument case.
+265	K11	Tests a combination already fixed by select ordering.
+266	B10	Reverts the new static template preference.
+267	F11	The GIS fix broke PostgreSQL string conversion.
+268	A00	Supplies a missing release fragment.
+269	K11	The attribute cleanup made exception handling redundant.
+270	X00	The action update belongs to create-pull-request.
+271	F11	The expression change mishandled right-hand querysets.
+272	K11	Documents the print mode added to accept wider signatures.
+273	X00	The hook update belongs to cibuildwheel.
+274	X00	The Python setup update belongs to certifi.
+275	K01	Uses the original rule for compatibility guidance.
+276	B00	Rolls back matplotlib import consolidation.
+277	X00	Python compatibility testing was in uvloop.
+278	K11	Uses the prior Tailwind discussion to fix variants.
+279	X00	This documentation change belongs to requests.

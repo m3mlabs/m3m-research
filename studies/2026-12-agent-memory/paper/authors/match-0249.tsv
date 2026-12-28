@@ -1,0 +1,14 @@
+249	states	yes	check	S1.15 S1.17	The note directs wrapping the signature annotation and rechecking that mechanism without identifying previously resolved hints.
+250	states	yes	na	S8.5	The use of an enum key to enumerate Literal choices is explicit and distinguishes this use from a class validator.
+251	other	-	neutral		Preserving custom enclosing delimiters does not address whitespace normalization in the target and container.
+252	hints	yes	na	S2.5 D14	The external websocket example explains how a template can lack a resource but the note does not address shared REST identifiers.
+253	states	yes	na	S4.6 S4.10	The note explicitly distinguishes the full field list for serialization from the partial schema list.
+254	states	yes	na	T23	The empty schema for Any and the consequence of a generic object type are stated explicitly.
+255	states	yes	na	T29 S2.3	The syntactic range and named identifier exceptions give the more restrictive test required here.
+256	states	yes	na	S6.4 S6.5	The note identifies CRLF as the selected default on Windows.
+257	states	yes	na	S1.4 T20	The note distinguishes double-underscore caches from legal single-underscore user fields and gives an identifier example.
+258	states	yes	na	S1.3 S1.9	The note explicitly permits a rejected explicit input to pass without producing a failure.
+259	states	yes	na	S2.4 T23	The extra uniqueness keyword for sets is named separately from generic sequence schema generation.
+260	states	yes	carry	D9	The note directs keeping the earlier capture before any remaining trivia and supplies no qualification about comments.
+261	hints	yes	neutral	D16 S1.4	The Unicode escape postprocessor is identified without the rule for recognizing a backslash or a warning about ordinary text.
+262	states	yes	na	D13 S7.4 S8.6	The note distinguishes the new default from user-selected separators and explains the actual restriction on those characters.

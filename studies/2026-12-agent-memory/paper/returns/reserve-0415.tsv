@@ -1,0 +1,19 @@
+415	K11	Prior plugin removal allows configuration cleanup.
+416	X10	The subprocess ticket belongs to coveragepy.
+417	K11	Documents the incompatibility from parameter migration.
+418	C11	Expands test dependency separation into several groups.
+419	A00	The linked comment requests contributor credit.
+420	X00	Language support belongs to pygments.
+421	F01	The state switch broke models with a special field.
+422	X00	Wildcards concern the proxy project.
+423	B00	The library removal is reversed.
+424	X10	The release merge belongs to virtualenv.
+425	X00	The interpreter resolution is in cibuildwheel.
+426	X10	Interpreter compatibility belongs to wait-for-it.
+427	B11	The documentation search bar disappeared on newer versions.
+428	C11	Introduces opt-in cancellation after the earlier removal.
+429	B00	Explicitly reverts the environment workaround.
+430	F11	Version detection broke package selection for another distribution.
+431	F01	The new command left a test failing on release tags.
+432	B10	Rolls back chunk validation improvements.
+433	F11	Reference resolution overlooked conditional annotation values.

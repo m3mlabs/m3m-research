@@ -1,0 +1,494 @@
+{
+  "by_method": {
+    "automatic": {
+      "distinct": 118,
+      "identities": 30,
+      "jobs": 140,
+      "labels": {
+        "pointer": 54,
+        "preserve": 53,
+        "revise": 33,
+        "unrelated": 18
+      },
+      "largest": 3,
+      "median": 0.0,
+      "omitted": [
+        0.4716981132075472,
+        0.55
+      ],
+      "p95": 1,
+      "records": 158,
+      "returned_again": 40,
+      "revision_jobs": 32,
+      "revision_unresolved": 21,
+      "sizes": {
+        "0": 812,
+        "1": 123,
+        "2": 16,
+        "3": 1
+      },
+      "unassessed_jobs": 0,
+      "unresolved": 87,
+      "with_auto": 158
+    },
+    "files": {
+      "distinct": 502,
+      "identities": 55,
+      "jobs": 503,
+      "labels": {
+        "pointer": 632,
+        "preserve": 346,
+        "revise": 62,
+        "unassessed": 124,
+        "uncertain": 1,
+        "unrelated": 873
+      },
+      "largest": 24,
+      "median": 1.0,
+      "omitted": [
+        0.9622641509433962,
+        0.9838709677419355
+      ],
+      "p95": 11,
+      "records": 2038,
+      "returned_again": 1536,
+      "revision_jobs": 54,
+      "revision_unresolved": 44,
+      "sizes": {
+        "0": 449,
+        "1": 172,
+        "2": 98,
+        "3": 54,
+        "4": 41,
+        "5": 34,
+        "6": 16,
+        "7": 17,
+        "8": 12,
+        "9": 2,
+        "10": 8,
+        "11": 7,
+        "12": 5,
+        "13": 4,
+        "14": 7,
+        "15": 6,
+        "16": 3,
+        "17": 3,
+        "18": 2,
+        "19": 3,
+        "20": 3,
+        "21": 2,
+        "22": 1,
+        "24": 3
+      },
+      "unassessed_jobs": 36,
+      "unresolved": 1048,
+      "with_auto": 148
+    },
+    "new": {
+      "distinct": 50,
+      "identities": 17,
+      "jobs": 46,
+      "labels": {
+        "pointer": 5,
+        "preserve": 22,
+        "revise": 17,
+        "unassessed": 3,
+        "unrelated": 3
+      },
+      "largest": 3,
+      "median": 0.0,
+      "omitted": [
+        0.22641509433962265,
+        0.288135593220339
+      ],
+      "p95": 0,
+      "records": 50,
+      "returned_again": 0,
+      "revision_jobs": 17,
+      "revision_unresolved": 11,
+      "sizes": {
+        "0": 906,
+        "1": 43,
+        "2": 2,
+        "3": 1
+      },
+      "unassessed_jobs": 3,
+      "unresolved": 30,
+      "with_auto": 29
+    },
+    "proposal": {
+      "distinct": 517,
+      "identities": 56,
+      "jobs": 522,
+      "labels": {
+        "pointer": 639,
+        "preserve": 347,
+        "revise": 64,
+        "unassessed": 194,
+        "uncertain": 1,
+        "unrelated": 873
+      },
+      "largest": 24,
+      "median": 1.0,
+      "omitted": [
+        1.0,
+        1.0
+      ],
+      "p95": 11,
+      "records": 2118,
+      "returned_again": 1601,
+      "revision_jobs": 56,
+      "revision_unresolved": 46,
+      "sizes": {
+        "0": 430,
+        "1": 170,
+        "2": 109,
+        "3": 57,
+        "4": 43,
+        "5": 36,
+        "6": 18,
+        "7": 17,
+        "8": 11,
+        "9": 3,
+        "10": 8,
+        "11": 7,
+        "12": 5,
+        "13": 4,
+        "14": 6,
+        "15": 7,
+        "16": 3,
+        "17": 3,
+        "18": 2,
+        "19": 4,
+        "20": 3,
+        "21": 2,
+        "22": 1,
+        "24": 3
+      },
+      "unassessed_jobs": 71,
+      "unresolved": 1128,
+      "with_auto": 158
+    },
+    "proposed_raise": {
+      "distinct": 367,
+      "identities": 49,
+      "jobs": 432,
+      "labels": {
+        "pointer": 439,
+        "preserve": 231,
+        "revise": 55,
+        "unassessed": 140,
+        "unrelated": 541
+      },
+      "largest": 21,
+      "median": 0.0,
+      "omitted": [
+        0.8524590163934426,
+        0.8813559322033898
+      ],
+      "p95": 7,
+      "records": 1406,
+      "returned_again": 1039,
+      "revision_jobs": 51,
+      "revision_unresolved": 46,
+      "sizes": {
+        "0": 520,
+        "1": 160,
+        "2": 90,
+        "3": 52,
+        "4": 35,
+        "5": 26,
+        "6": 18,
+        "7": 12,
+        "8": 6,
+        "9": 11,
+        "10": 2,
+        "11": 7,
+        "12": 2,
+        "13": 1,
+        "14": 3,
+        "15": 2,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1
+      },
+      "unassessed_jobs": 63,
+      "unresolved": 1128,
+      "with_auto": 109
+    },
+    "raised": {
+      "distinct": 367,
+      "identities": 49,
+      "jobs": 432,
+      "labels": {
+        "pointer": 439,
+        "preserve": 231,
+        "revise": 55,
+        "unassessed": 140,
+        "unrelated": 541
+      },
+      "largest": 21,
+      "median": 0.0,
+      "omitted": [
+        0.8524590163934426,
+        0.8813559322033898
+      ],
+      "p95": 7,
+      "records": 1406,
+      "returned_again": 1039,
+      "revision_jobs": 51,
+      "revision_unresolved": 46,
+      "sizes": {
+        "0": 520,
+        "1": 160,
+        "2": 90,
+        "3": 52,
+        "4": 35,
+        "5": 26,
+        "6": 18,
+        "7": 12,
+        "8": 6,
+        "9": 11,
+        "10": 2,
+        "11": 7,
+        "12": 2,
+        "13": 1,
+        "14": 3,
+        "15": 2,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1
+      },
+      "unassessed_jobs": 63,
+      "unresolved": 1128,
+      "with_auto": 109
+    },
+    "read_or_review": {
+      "distinct": 389,
+      "identities": 53,
+      "jobs": 445,
+      "labels": {
+        "pointer": 461,
+        "preserve": 250,
+        "revise": 60,
+        "unassessed": 140,
+        "unrelated": 544
+      },
+      "largest": 21,
+      "median": 0.0,
+      "omitted": [
+        0.9245283018867925,
+        0.9516129032258065
+      ],
+      "p95": 7,
+      "records": 1455,
+      "returned_again": 1066,
+      "revision_jobs": 55,
+      "revision_unresolved": 46,
+      "sizes": {
+        "0": 507,
+        "1": 162,
+        "2": 95,
+        "3": 54,
+        "4": 36,
+        "5": 27,
+        "6": 17,
+        "7": 14,
+        "8": 7,
+        "9": 10,
+        "10": 2,
+        "11": 6,
+        "12": 4,
+        "13": 1,
+        "14": 2,
+        "15": 2,
+        "16": 1,
+        "17": 1,
+        "18": 1,
+        "19": 1,
+        "20": 1,
+        "21": 1
+      },
+      "unassessed_jobs": 63,
+      "unresolved": 1128,
+      "with_auto": 158
+    },
+    "repeat": {
+      "distinct": 355,
+      "identities": 34,
+      "jobs": 416,
+      "labels": {
+        "pointer": 434,
+        "preserve": 209,
+        "revise": 38,
+        "unassessed": 137,
+        "unrelated": 538
+      },
+      "largest": 21,
+      "median": 0.0,
+      "omitted": [
+        0.5737704918032787,
+        0.6415094339622641
+      ],
+      "p95": 7,
+      "records": 1356,
+      "returned_again": 1001,
+      "revision_jobs": 35,
+      "revision_unresolved": 35,
+      "sizes": {
+        "0": 536,
+        "1": 150,
+        "2": 89,
+        "3": 50,
+        "4": 35,
+        "5": 26,
+        "6": 17,
+        "7": 13,
+        "8": 7,
+        "9": 8,
+        "10": 3,
+        "11": 5,
+        "12": 2,
+        "13": 1,
+        "14": 3,
+        "15": 2,
+        "16": 1,
+        "18": 1,
+        "19": 2,
+        "21": 1
+      },
+      "unassessed_jobs": 63,
+      "unresolved": 1098,
+      "with_auto": 80
+    },
+    "unmarked": {
+      "distinct": 353,
+      "identities": 49,
+      "jobs": 425,
+      "labels": {
+        "pointer": 435,
+        "preserve": 231,
+        "revise": 55,
+        "unassessed": 118,
+        "unrelated": 541
+      },
+      "largest": 21,
+      "median": 0.0,
+      "omitted": [
+        0.8524590163934426,
+        0.8813559322033898
+      ],
+      "p95": 7,
+      "records": 1380,
+      "returned_again": 1027,
+      "revision_jobs": 51,
+      "revision_unresolved": 46,
+      "sizes": {
+        "0": 527,
+        "1": 160,
+        "2": 86,
+        "3": 51,
+        "4": 33,
+        "5": 26,
+        "6": 18,
+        "7": 12,
+        "8": 6,
+        "9": 11,
+        "10": 2,
+        "11": 7,
+        "12": 3,
+        "13": 1,
+        "14": 3,
+        "15": 2,
+        "17": 1,
+        "18": 1,
+        "20": 1,
+        "21": 1
+      },
+      "unassessed_jobs": 57,
+      "unresolved": 1102,
+      "with_auto": 107
+    }
+  },
+  "jobs": 952,
+  "lost": [
+    [
+      "dart-lang__pub-dev-8796",
+      "dart-lang__pub-dev-8619"
+    ],
+    [
+      "dprint__dprint-plugin-typescript-404",
+      "dprint__dprint-plugin-typescript-396"
+    ],
+    [
+      "dprint__dprint-plugin-typescript-428",
+      "dprint__dprint-plugin-typescript-414"
+    ],
+    [
+      "getmoto__moto-7835",
+      "getmoto__moto-7795"
+    ],
+    [
+      "julialang__juliasyntax.jl-261",
+      "julialang__juliasyntax.jl-47"
+    ],
+    [
+      "julialang__juliasyntax.jl-317",
+      "julialang__juliasyntax.jl-261"
+    ],
+    [
+      "s-knibbs__dataclasses-jsonschema-183",
+      "s-knibbs__dataclasses-jsonschema-168"
+    ],
+    [
+      "serverless__serverless-4925",
+      "serverless__serverless-4768"
+    ],
+    [
+      "serverless__serverless-6192",
+      "serverless__serverless-6121"
+    ]
+  ],
+  "missing": {},
+  "opportunities": 18831,
+  "pairs": 19398,
+  "pending": 11457,
+  "record_counts": {
+    "pointer": 639,
+    "preserve": 347,
+    "revise": 64,
+    "unassessed": 17474,
+    "uncertain": 1,
+    "unrelated": 873
+  },
+  "revisions": {
+    "distinct": 56,
+    "identities": 56,
+    "jobs": 56,
+    "labels": {
+      "revise": 64
+    },
+    "largest": 3,
+    "median": 0.0,
+    "p95": 1,
+    "records": 64,
+    "returned_again": 8,
+    "revision_jobs": 56,
+    "revision_unresolved": 46,
+    "sizes": {
+      "0": 896,
+      "1": 49,
+      "2": 6,
+      "3": 1
+    },
+    "unassessed_jobs": 0,
+    "unresolved": 46,
+    "with_auto": 33
+  },
+  "unequal": 0,
+  "unmarked_but_pending": 1330
+}

@@ -1,0 +1,16 @@
+608	X00	The reference concerns a Cython container change.
+609	B11	The rollback addresses a server performance issue.
+610	B11	The change in test order is undone while preserving the refactoring.
+611	B01	A removal passed tests yet later caused a crash and was reversed.
+612	B00	The edits include a rollback of the tool update.
+613	F01	Identity columns broke adding automatic fields.
+614	B11	Low apparent demand and a cited risk motivate withdrawing support.
+615	F01	Changing field comparisons broke hash immutability.
+616	X00	The rollback title concerns disabling a test and the target is a name cleanup.
+617	F01	The JSON change left an undocumented caveat about specific strings.
+618	K11	The change made a test exercise only Python behavior.
+619	B01	The action update broke asset uploads and is undone.
+620	X00	The cited merge is an automated change for identify.
+621	X00	The reference describes moving the home of another project.
+622	X00	The issue is for a hook update in platformdirs.
+623	X00	A member renaming entry from a component collides with a local config PR.

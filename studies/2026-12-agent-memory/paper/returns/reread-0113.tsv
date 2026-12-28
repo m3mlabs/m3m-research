@@ -1,0 +1,14 @@
+113	N	0	0	-	The title supplies no annotation technique or typing reason.
+114	D	0	0	3,4,5	The broken assumption and prior change are explicit.
+115	P	0	0	1	One supported testing API appears without the migration purpose.
+116	N	0	0	-	The connection change lacks the comparison semantics and backend.
+117	D	0	0	1,3	Caching once the table exists is directly stated.
+118	P	0	0	1,5	The new testing API is supported without any statement of the transition goal.
+119	D	0	0	1,5,6	Both the existing convention and compatibility reason appear.
+120	D	0	0	3	The note states which existing override avoids the cast.
+121	N	0	0	-	A generator fix alone gives no loop or semantic distinction.
+122	P	0	0	1	The location abstraction is a lead but its defects are unstated.
+123	D	0	0	1	The subject gives the validator and comparison rule.
+124	D	0	0	3,4	The incorrect match on longer directives is explicit.
+125	D	0	0	1,3	Both the alternative and original spellings are stated.
+126	N	0	0	-	The decoding notes do not identify an overflow test or the Timestamp step.

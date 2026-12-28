@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Which part of memory should we improve? · m3m</title>
+<style>
+:root{--ink:#102f43;--soft:#455e6f;--blue:#204bc4;--mint:#006a5e;--light:#eff4fc;--line:#d7e0e6;--tint:#f5f7f8}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:16px/1.52 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,header,footer{width:min(1100px,91%);margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.12;letter-spacing:-.035em}h1{font-size:clamp(2.1rem,4.6vw,3.9rem);max-width:21ch}h2{font-size:clamp(1.6rem,3.2vw,2.35rem)}h3{font-size:1.2rem;letter-spacing:-.02em}
+a{color:var(--blue);text-underline-offset:3px}a:hover{color:var(--mint)}
+header,nav,.tabs,.spread{display:flex;align-items:center;flex-wrap:wrap;gap:10px 22px}
+header,.spread{justify-content:space-between}header{padding:20px 0;font-size:.92rem}header b{font-size:1rem;color:var(--ink)}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+section,footer{border-top:1px solid var(--line);padding:34px 0 40px}
+.lead{max-width:81ch;margin-top:13px;color:var(--soft);font-size:1.065rem}
+.topline, .label{color:var(--blue);font-size:.73rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;margin-bottom:9px}
+.small{font-size:.89rem;color:var(--soft);max-width:104ch}p+p{margin-top:10px}
+button,input,select{font:inherit;color:var(--ink)}
+button,select{cursor:pointer}button{border-radius:100px;border:1px solid #bacbd8;background:#fff;padding:8px 17px;font-size:.92rem;font-weight:600}button:hover{background:var(--light)}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+:focus-visible{outline:3px solid #de8e19;outline-offset:3px}
+.tabs{margin:22px 0 15px;gap:7px}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:20px 36px;background:var(--light);border-radius:16px;padding:24px 26px}
+.comparison h3{margin-bottom:8px}
+.comparison p,.gate p{font-size:.955rem;color:#2b495e}
+.gate{grid-column:1/-1;border-top:1px solid #cbd8eb;padding-top:16px}
+.gate p+p{margin-top:6px}
+.question{color:var(--blue);font-weight:650}
+.explain{margin-top:14px}
+.box{padding:22px 24px;border:1px solid var(--line);border-radius:14px;margin-top:22px}
+.pair{display:grid;grid-template-columns:minmax(230px,.63fr) minmax(0,1.37fr);gap:22px 40px;align-items:start}
+h3+p{margin-top:9px}
+.form label{display:block;font-size:.91rem;font-weight:580}
+.form label+label{margin-top:17px}
+label small{display:block;margin-top:5px;color:var(--soft);font-size:.81rem;font-weight:400}
+select{appearance:auto;display:block;width:100%;font-size:.99rem;font-weight:500;margin-top:5px;background:white;border:1px solid #aabdc8;border-radius:7px;padding:9px}
+.summary{display:grid;grid-template-columns:repeat(2,1fr);gap:9px 20px}
+.metric{font-size:clamp(1.55rem,3vw,2.2rem);font-weight:680;color:var(--blue);line-height:1.12;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.summary .small{font-size:.86rem;margin-top:4px}
+#curve{width:100%;display:block;margin:16px 0 5px;height:213px}
+#curve text{fill:var(--soft);font-family:inherit;font-size:12px}
+#curve .t{fill:var(--mint);font-weight:640}
+.readout{border-left:3px solid var(--mint);padding-left:14px;margin-top:18px;font-size:.94rem}
+#effect-note{font-size:.91rem}#mix{font-size:.84rem;color:var(--soft)}
+details{padding:14px 0 0;font-size:.9rem;color:var(--soft)}
+summary{font-weight:600;cursor:pointer;color:var(--ink)}details p{max-width:94ch;margin-top:10px}
+details+details{margin-top:14px;border-top:1px solid var(--line)}
+.plan{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:22px}
+.plan h3{line-height:1.23;margin-bottom:8px}
+.plan p{font-size:.925rem;color:var(--soft)}
+.plan strong{display:block;color:var(--mint);font-size:1.95rem;font-weight:660;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:12px 0 16px;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--soft);font-size:.82rem}
+td:first-child,th:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+tfoot td{font-weight:700}tbody tr:hover{background:var(--light)}
+.bar{background:#dbe7fc;display:block;height:5px;position:relative;margin-top:5px}
+.bar i{display:block;height:100%;background:#5276db}
+#pool td:nth-child(2){width:21%}
+.note{background:#eef7f3;border-radius:13px;margin:18px 0 0;padding:18px 20px;font-size:.95rem;color:#154d48}
+#usage label{display:flex;align-items:center;gap:9px;font-size:.91rem}
+#usage select{width:auto;padding:5px 10px;margin:0}
+#usage .spread{margin-bottom:12px}
+footer{display:flex;gap:12px 25px;flex-wrap:wrap;font-size:.87rem}
+@media(max-width:800px){.pair{grid-template-columns:1fr}.form{display:grid;grid-template-columns:1fr 1fr;gap:16px}.form label+label{margin-top:0}.plan{grid-template-columns:1fr;gap:18px}.plan strong{display:inline;margin-right:10px;font-size:1.5rem}th,td{padding:8px 5px}}
+@media(max-width:610px){.comparison{grid-template-columns:1fr;padding:18px 16px;gap:18px}.box{padding:16px 13px}.tabs{gap:6px}button{font-size:.84rem;padding:8px 12px}.form label{font-size:.84rem}.form{gap:16px 10px}.form small{font-size:.77rem}select{font-size:.92rem;padding:7px 3px}.summary{gap:12px}.opt{display:none}table{font-size:.81rem}th{font-size:.73rem}td,th{padding:8px 3px}#pool td:first-child{max-width:77px}.lead{font-size:1rem}section{padding:26px 0 32px}.note{padding:14px}header{gap:6px}nav{gap:14px}.spread h2{margin-bottom:0}.spread .tabs{margin:4px 0}}
+@media(max-width:370px){.form{grid-template-columns:1fr}#pool td:nth-child(2){width:18%}.summary .small{font-size:.79rem}}
+@media print{nav,button,footer{display:none}.comparison,.box,table{break-inside:avoid}section{padding-top:20px}}
+</style>
+</head>
+<body>
+<header><b>m3m &nbsp; / &nbsp; Study design</b><nav aria-label="Sections"><a href="#test">Compare</a><a href="#size">Size</a><a href="#pool">History</a><a href="#cost">Workload</a></nav></header>
+<main>
+<section id="test">
+<div class="topline">Proposed experiment · no new model runs</div>
+<h1>Which part of memory should we improve?</h1>
+<p class="lead">Replay the same handoff with one thing changed. A later reader has to solve the requested task and preserve the relevant behavior. Keep search, Git and permitted logs available every time.</p>
+<div id="stages" class="tabs" aria-label="Select a comparison"></div>
+<div class="comparison" aria-live="polite">
+<div><div class="label">First run</div><h3 id="a-name"></h3><p id="a"></p></div>
+<div><div class="label">Paired run</div><h3 id="b-name"></h3><p id="b"></p></div>
+<div class="gate"><p><strong>Count these cases</strong> &nbsp; <span id="eligible"></span></p>
+<p><strong>What a gain tells us</strong> &nbsp; <span id="finding"></span></p>
+<p><strong>Check before investing</strong> &nbsp; <span id="check"></span></p></div>
+</div>
+<p class="explain small">Select a comparison above. Each pair uses the same later task, checkout, permissions, client and model. Use independent sessions in randomized order. Score all assignments, including failures and harms. The later agent never sees the grader or future work.</p>
+</section>
+<section id="size">
+<div class="topline">Planning assumptions · adjustable</div>
+<h2>How much work would settle the question?</h2>
+<p class="lead">Choose the smallest improvement worth detecting. Two runs can both pass or both fail. Only a change in outcome separates them.</p>
+<div class="pair box">
+<div class="form">
+<label>Net gain to detect<select id="gain"></select><small>Extra successful tasks per 100 pairs, after losses.</small></label>
+<label>Pairs with different outcomes<select id="different"></select><small>Includes gains and losses. Unknown before the study.</small></label>
+<label>Independent pairs<select id="n"></select><small>Repeating the same issue does not increase this count.</small></label>
+<label>Eligible share of work<select id="share"></select><small>For a targeted comparison. This changes screening effort.</small></label>
+</div>
+<div>
+<div class="summary" aria-live="polite">
+<div><div class="metric" id="power"></div><div class="small">Power at this size</div></div>
+<div><div class="metric" id="needed"></div><div class="small">Pairs for 80% power, rounded up</div></div>
+</div>
+<svg id="curve" role="img" aria-label="Probability of detecting the assumed effect by number of independent paired decisions"></svg>
+<div id="mix"></div>
+<div class="readout" id="effect-note"></div>
+</div>
+</div>
+<p class="small explain">The size calculator is independent of the comparison selector. All rates here are hypothetical. A higher gain in a rarer situation can prevent fewer mistakes overall. Actual consequences and the cost of the intervention also matter.</p>
+<details><summary>How power is calculated</summary>
+<p>The exact two-sided paired test asks whether wins and losses are equally likely. For every possible count of differing pairs we compute the rejection probability and weight it by how often that count would occur. Four primary comparisons share a 5% family error budget, or 1.25% each. The marker is the first displayed size at which this and all larger displayed sizes have at least 80% power. The horizontal axis uses a log scale.</p>
+<p>These are planning scenarios under independent pairs with common outcome probabilities. Shared rules, organizations, unequal weights and missing results can raise the requirement. Size the actual study by simulating its sampled groups before committing the full budget. Detecting a difference from zero cannot guarantee that the effect clears a business threshold.</p>
+</details>
+</section>
+<section id="pool">
+<div class="topline">Measured locally · seven public repositories</div>
+<div class="spread"><h2>What can the histories support?</h2>
+<div class="tabs" id="which"><button data-period="recent" aria-pressed="true">Jul 2025 – Sep 2026</button><button data-period="older" aria-pressed="false">2021 – 2023</button></div></div>
+<p class="lead" id="count"></p>
+<table><thead><tr><th>Project</th><th>Changes</th><th>With tests</th><th class="opt">Prior file</th><th>Prior line</th><th>3 steps</th><th class="opt">Groups</th></tr></thead>
+<tbody id="projects"></tbody><tfoot id="total"></tfoot></table>
+<p class="small">Each change edits production Python. “With tests” means a file named like a test also changed. “Prior line” requires an edit to a nonblank line introduced 7–365 days earlier. For three steps, the earlier edit itself replaced an older line in the same hunk with that gap. A match says where to look. A human still needs to establish the earlier decision, what changed and a check that can distinguish outcomes.</p>
+<div class="note" id="warning"></div>
+<details><summary>How the counts can mislead</summary><p>As a sensitivity check, group changes transitively when the selected earlier commits overlap. File moves can break a link, unrelated reformatting can create one, and the same decision can move between files. Both undercounting and overcounting are possible. The groups column measures that overlap under one rule. These counts cannot establish independence or a need for memory.</p>
+<p>First-parent history, with no rename tracking. The prior study window and known example targets were set aside. A separate review must still remove related work and establish that a dated request is available and reproducible. See the <a href="scale-pool.csv">candidate ledger</a> and <a href="../notes/scale.md">protocol</a>.</p></details>
+</section>
+<section id="cost">
+<div class="topline">Illustrative enrollment · before attrition</div>
+<h2>One study with shared comparisons</h2>
+<div class="plan">
+<div><h3><strong>1,000</strong> ordinary pairs</h3><p>Estimate whether m3m adds value to strong retrieval. Include routine work. At 20% differing outcomes this is sensitive to a five-point net gain.</p></div>
+<div><h3><strong>300</strong> pairs per stage</h3><p>Seek enough eligible cases to detect a ten-point gain if 25% differ. Reuse the ordinary arm when it is identical. Recruit extra histories for uncommon conditions.</p></div>
+<div><h3><strong>2,900–3,800</strong> reader runs</h3><p>One reader configuration, before extra diagnostics, writers, upkeep sessions and replication. The range depends on how many tasks can share a control.</p></div>
+</div>
+<div class="box" id="usage">
+<div class="spread"><h3>What if reader sessions resemble the seven coding tasks?</h3><label>Reader<select id="client"><option value="opus">Opus</option><option value="sonnet">Sonnet</option><option value="sol">Sol</option></select></label></div>
+<div class="summary" id="budget"></div>
+<p id="cost-note" class="small explain"></p></div>
+<p class="small explain">These figures describe scale. Different providers account for cached input differently. The design has no user-visible countdown. Recalculate using the actual task mix and approved budget before launching a model batch.</p>
+</section>
+</main>
+<footer><a href="../notes/scale.md">Full protocol</a><a href="logs.html">Earlier results</a><a href="scale-pool.json">Counts</a><a href="scale-power.json">Power table</a></footer>
+<script id="data" type="application/json">__PLANNING__</script>
+<script>
+const $=id=>document.getElementById(id)
+const data=JSON.parse($('data').textContent), p=data.power
+const fmt=n=>n.toLocaleString('en-US',{maximumFractionDigits:2})
+const write=(id,value)=>$(id).textContent=value
+const stages={
+ 'Overall':[
+   'Strong search and ordinary logs','The reader can inspect the repo, tests, Git, tickets and permitted session logs. The frozen ranker also offers its best evidence.',
+   'The same workflow plus m3m','Add the store as the earlier agent left it, with normal hooks and explicit lookup. Include abstentions, imperfect notes and failed transfers.',
+   'A representative sample of work reaching fresh sessions, including tasks with no relevant earlier constraint.',
+   'The ordinary m3m workflow adds value to this reader on the work sampled. The size of the gain alone cannot identify its source.',
+   'Validate on a held-out organization and compare the full cost of writing, reading and maintaining records.'
+ ],
+ 'Capture':[
+   'Whatever the earlier writer saved','Keep the ordinary answer, logs and actual note, including an empty store if the writer abstained. Use normal transfer and retrieval.',
+   'Change only the earlier record','A reviewer working from the earlier evidence alone prepares a supported note and anchors, or abstains. Keep the ordinary answer, logs and downstream workflow unchanged.',
+   'An earlier worker had a durable, shareable fact relevant later. Establish this without seeing reader outcomes. Include genuinely useful abstentions in the broader audit.',
+   'Better selection, wording or grounding could help under current delivery. Compare identical text with repaired links to isolate placement.',
+   'Repeat both writer states with guaranteed delivery on a diagnostic subset. A gain only when both change means a joint bottleneck.'
+ ],
+ 'Retrieval':[
+   'Normal access to a valid note','The same current record is present and visible on the reader’s branch. Keep ordinary search, hooks and queries available.',
+   'Surface that exact record early','Show the same text, provenance and links before the first decision, with no extra explanation. Do not disable normal search or lookup.',
+   'The actual record was current, relevant and readable before the run. Include cases where normal tools would find it. Separate branch transfer failures.',
+   'Different delivery of existing knowledge can change a decision. This is an optimistic estimate of what a better trigger might achieve.',
+   'Test a deployable trigger on untouched cases, including irrelevant and stale returns. Have a second comparison surface the same passage from ordinary logs.'
+ ],
+ 'Upkeep':[
+   'Ordinary maintenance','Start with an accurate note. At the intermediate change let the agent correct, confirm, retire or ignore it. Keep the actual resulting state.',
+   'Apply a verified maintenance decision','Hold the intervening code and ordinary logs fixed. Use only evidence then available to update, relocate, retire, keep or flag the same inherited record.',
+   'A later task depends on a note affected by intervening work. Include changes of meaning, moved code and controls whose original rule still holds.',
+   'A better decision about what to keep current helps a future reader. Test on the later task even if the intermediate change passed all its own tests.',
+   'Compare leaving the old note, removing it and repairing it. If removal works just as well, suppression may be enough. Monitor harm to valid notes.'
+ ]
+}
+function stage(key){
+ for(const b of $('stages').children)b.setAttribute('aria-pressed',String(b.textContent===key))
+ stages[key].forEach((v,i)=>write(['a-name','a','b-name','b','eligible','finding','check'][i],v))
+}
+for(const key of Object.keys(stages)){
+ const b=document.createElement('button')
+ b.textContent=key;b.onclick=()=>stage(key);$('stages').append(b)
+}
+stage('Overall')
+const options=(id,values,defaultValue,unit='')=>{
+ const el=$(id);el.replaceChildren()
+ for(const v of values)el.add(new Option(fmt(v)+unit,v))
+ el.value=defaultValue
+}
+options('different',p.disagreement,20,'%')
+options('n',p.sizes,1000)
+options('share',[0.5,1,2,5,10,15,20,25,50,75,100],100,'%')
+const number=id=>Number($(id).value)
+function gains(){
+ const allowed=p.effects.filter(x=>x<=number('different'))
+ options('gain',allowed,Math.min(number('gain')||5,Math.max(...allowed)),' points')
+}
+gains()
+function draw(){
+ const d=number('different'),e=number('gain'),n=number('n'),q=number('share')
+ const points=p.values[d][e],chosen=p.sizes.indexOf(n)
+ const cut=points.findLastIndex(v=>v<.8)
+ const target=p.sizes[cut+1]
+ const power=points[chosen]
+ write('power',power===0?'0%':power<.001?'<0.1%':power>.999?'>99.9%':(100*power).toFixed(1)+'%')
+ write('needed',target?fmt(target):'>50,000')
+ write('mix','Assumed outcomes per 100 pairs · '+fmt((d+e)/2)+' improve, '+fmt((d-e)/2)+' worsen, '+fmt(100-d)+' tie.')
+ const projected=fmt(1000*e*q/10000)
+ write('effect-note','At '+q+'% eligibility, expect to screen about '+fmt(Math.ceil(n*100/q))+' assignments to get '+fmt(n)+' pairs. If this effect held and other tasks were unchanged, that would mean '+projected+' additional successful tasks per 1,000 assignments.')
+ const w=Math.max(225,$('curve').clientWidth),h=213,l=36,r=19,t=12,b=31
+ const x=v=>l+(w-l-r)*Math.log(v/p.sizes[0])/Math.log(p.sizes.at(-1)/p.sizes[0])
+ const y=v=>t+(h-t-b)*(1-v)
+ const line=(x1,y1,x2,y2,color,extra='')=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+color+'" '+extra+'/>'
+ const txt=(x,y,text,anchor='middle',a='')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" class="'+a+'">'+text+'</text>'
+ const curve=points.map((v,i)=>x(p.sizes[i])+','+y(v)).join(' ')
+ let html=''
+ for(const v of [0,.25,.5,.8,1]){
+   html+=line(l,y(v),w-r,y(v),v===.8?'#087768':'#dbe1e7',v===.8?'stroke-dasharray="4 3"':'')
+   html+=txt(l-6,y(v)+4,Math.round(100*v)+'%','end',v===.8?'t':'')
+ }
+ for(const v of (w<440?[10,100,1000,10000,50000]:[10,30,100,300,1000,3000,10000,50000]))html+=txt(x(v),h-9,v>=1000?v/1000+'k':v)
+ html+='<polyline points="'+curve+'" stroke="#204bc4" stroke-width="3" stroke-linejoin="round" fill="none"/>'
+ html+=line(x(n),y(0),x(n),y(power),'#204bc4','stroke-dasharray="3 2"')
+ html+='<circle fill="#204bc4" stroke="white" stroke-width="2" r="6" cx="'+x(n)+'" cy="'+y(power)+'"/>'
+ $('curve').setAttribute('viewBox','0 0 '+w+' '+h)
+ $('curve').innerHTML=html
+}
+$('different').onchange=()=>{gains();draw()}
+for(const id of ['gain','n','share'])$(id).onchange=draw
+window.addEventListener('resize',draw)
+draw()
+function pool(key){
+ for(const b of $('which').children)b.setAttribute('aria-pressed',String(b.dataset.period===key))
+ const history=data.pool[key],all=history.total
+ const parts=Object.entries(history).filter(([k])=>k!=='total').sort((a,b)=>b[1].changes-a[1].changes)
+ function row(name,v,isTotal=false){
+  const bar=isTotal?'':'<span class="bar"><i style="width:'+v.changes/parts[0][1].changes*100+'%"></i></span>'
+  return '<tr><td>'+name+'</td><td>'+fmt(v.changes)+bar+'</td><td>'+fmt(v.tests)+'</td><td class="opt">'+fmt(v.same_file)+'</td><td>'+fmt(v.same_line)+'</td><td>'+fmt(v.three_step)+'</td><td class="opt">'+fmt(v.proxy_groups)+'</td></tr>'
+ }
+ $('projects').innerHTML=parts.map(([k,v])=>row(k,v)).join('')
+ $('total').innerHTML=row('Total',all,true)
+ write('count','Of '+fmt(all.changes)+' production changes, '+fmt(all.tests)+' also touched a test file. The '+fmt(all.three_step)+' three-step histories connect into '+fmt(all.triple_groups)+' groups when we account for shared commits.')
+ write('warning',key==='recent'?'Django accounts for '+Math.round(100*history.django.changes/all.changes)+'% of these candidates. Seven Python projects leave major gaps in languages, organizations and access to private decisions.':'One earlier Django formatting commit appears in '+fmt(all.references[0][1])+' selected histories. Counting every overlap as a fresh decision would overstate the evidence.')
+}
+for(const b of $('which').children)b.onclick=()=>pool(b.dataset.period)
+pool('recent')
+function budget(){
+ const picked=data.pilot[$('client').value]
+ const total=v=>v<1e9?(v/1e6).toFixed(1)+'M':(v/1e9).toFixed(2)+'B'
+ const item=(key,label)=>'<div><div class="metric">'+total(picked[key]*2900)+'–'+total(picked[key]*3800)+'</div><div class="small">'+label+'</div></div>'
+ $('budget').innerHTML=item('output','Output tokens')+item('input','Input tokens including cached reads')
+ write('cost-note','Simple multiplication by the seven-task medians of '+fmt(picked.output)+' output and '+fmt(picked.input)+' input tokens per session. Median cached reads were '+fmt(picked.cache_read)+'. This is a workload illustration, with no assumption about provider billing. These estimates exclude writers, maintenance and further controls.')
+}
+$('client').onchange=budget
+budget()
+</script>
+</body>
+</html>

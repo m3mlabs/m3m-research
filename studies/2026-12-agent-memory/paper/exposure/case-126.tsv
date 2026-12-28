@@ -1,0 +1,7 @@
+126	preserve	code	E1 G10 G18 G26 B22 B1045 R1 L8 L14 L20	A new lexical error needs a dedicated description as well as a token. Emitting a new kind alone would leave its diagnostic unspecified.
+127	revise	discussion	E1 G11 G12 R1 R23 R31 R44 L8 L24 L25	A function resource can now be a structured reference. The old unconditional string split would fail, so only string names take that branch.
+128	revise	request	E1 G336 G347 R1 R18 R19 L9 L10	Both tag updates rely on an empty-list default. It does not protect create_epoch when the argument is supplied as None.
+129	revise	request	E1 G10 R1 R4 L13 L14 L17	The broad name match still treats a nonempty GOPRIVATE host as a secret. A specific exclusion prevents damage to public links.
+130	pointer	-	E1 G23 G32 R1 L41 L57 L59	Handling empty reports and deciding whether a skip can join an exception group both concern explicit examples but require different checks.
+131	revise	code	E1 G72 G73 G75 B116 R1 L69 L79 L82	Unconditionally taking the signature annotation overwrites already resolved recursive types. The new optional wrapper must use the resolved hint in that case.
+132	preserve	code	E1 G182 G185 B472 R1 R2 L142 L145 L146	Removing an unresolved relative link needs to retain its visible child text. Dropping the complete HTML node would erase the label.

@@ -1,0 +1,12 @@
+93	pointer	-	G50 R1 L32 L44	Both provide exceptions for invalid logic construction. A forbidden name does not determine the details of a self connection.
+94	pointer	-	G127 G128 R1 L49 L52	The same template container can be removed or rendered twice. Cleanup on removal does not by itself define duplicate rendering.
+95	preserve	code	G50 G265 R1 B1432 L9 L23	The group map must still restore indexes for a Dataset result. Skipping index restoration to accommodate a returned DataArray would lose group coordinates on quantile output.
+96	pointer	-	G11 R1 L14 L22	Missing files and deferred substitutions are both unresolved inputs. A filesystem guard does not determine when to revisit a nested value.
+97	preserve	code	G28 R1 B69 B363 L9 L10	Keep the context access pattern of returning a shared collection from the compiler database. A borrowed or owned collection changes how callers can retain definitions.
+98	pointer	-	G10 R1 L27	Both set source positions in parser output. Handling polymorphic types is insufficient to determine the start of a postfix selection.
+99	pointer	-	G8 G9 R1 L19 L312	Repeated assignment and a write following a read involve the same signals but prohibit different histories of access.
+100	pointer	-	G73 G129 R1 L12 L114	Both convert syntax nodes to expressions. Building leaf nodes for malformed input does not define how a compound macro name should lower.
+101	preserve	code	G11 G18 R1 B583 B590 L119 L690	Retain the exclusion of indices with no creation date when using that source for an absolute period. Accessing the missing key could abort the action.
+102	pointer	-	G56 G57 R7 L408 L419	Tolerating a missing pod during deletion leaves open how to reconcile a stale workflow against an already completed node.
+103	preserve	code	G26 G64 R1 B4795 L183 L184	Keep postfix call structure when remapping the prime to an identifier. Treating every apostrophe as a new character literal would lose transpose calls.
+104	unrelated	-	G9 R1 L419	Merging template parameters into a workflow is separate from guarding a terminal node against a stale update.

@@ -1,0 +1,18 @@
+253	pointer	-	G95 L20 R1	The mapper framework is shared but the base class gives no date conversion contract for Subject.
+254	unrelated	-	G356 L37 R1	A flop reset control is independent of radix conversion for unknown values.
+255	unrelated	-	G84 L9 R1	A delimiter message does not determine how to treat a comment at the end of input.
+256	pointer	-	G24 L22 R1	Both report malformed literals but a hexadecimal exponent requirement offers no EOF rule for a character escape.
+257	pointer	-	G20 L48 R1	Significant indentation is shared but a template body does not prescribe how to advance cached tokens between arguments.
+258	preserve	request	G526 G540 R51 R53 L77 L108	Supplying a member of a conflicting group must raise an argument conflict. A default for a second member must not hide the explicit one.
+259	pointer	-	G100 L48 R1	Match expressions at outdents give useful regression cases but a chained match does not prescribe scanner state for an argument followed by a comma.
+260	preserve	code	G175 G176 B3411 B3413 L13 L15 R1	A lone opening quote starts an unfinished character literal. Calling it an empty literal or an operator would lose the unterminated diagnostic at EOF.
+261	unrelated	-	G44 L9 R1	Optional parens removal does not determine which tokens a trailing comment hides.
+262	unrelated	-	G34 L250 R1	Matching a substring to filter indices does not address unassigned shards on close.
+263	unrelated	-	G10 L226 R1	Spacing a numeric method call does not govern JSX bracket placement.
+264	unrelated	-	G106 L32 R1	Function tags give no information about a log filter pattern.
+265	unrelated	-	G62 L20 R1	Reporting a nonexistent session is independent of choosing a Conda channel.
+266	unrelated	-	G49 L24 R1	A hardware assignment option does not address resetting the simulator between tests.
+267	unrelated	-	G69 L231 R1	Validation of HTTP request parameters gives no packaging rule for a function deployment.
+268	unrelated	-	G27 L42 R1	Custom variable syntax and package registry restrictions are independent.
+269	pointer	-	G38 L39 R1	Both deal with generic targets but the constructor error does not specify whether a built-in and typing alias share registration.
+270	unrelated	-	G23 L84 R1	Kotlin language compatibility does not determine how to divide archive contents.

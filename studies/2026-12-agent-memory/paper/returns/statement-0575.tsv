@@ -1,0 +1,23 @@
+575	G	1	Retain parentheses protecting merged strings in argument defaults.
+576	R	6	Replacing a mounted target on the host can make subsequent nested mounts fail.
+577	E	20	The Octokit helper switches from process exit to throwing an error.
+578	E	1	The server gains a workflow template informer.
+579	R	4	Without uv the availability check returns before the mocked installation call.
+580	G	37	Disallow combining literal timedelta encoding with another encoding.
+581	E	1	The project switches to psycopg errors.
+582	E	1	A parser flag is removed.
+583	R	6	Exporting full compiler settings passed trailing flags to tools expecting an executable.
+584	R	8	Preserving attributes by default better serves users who rely on scientific metadata.
+585	E	1	The expressions module is split up.
+586	R	5	Moving the last integer math builtin gives math functions one entry point.
+587	R	4	Deep in the lower tail the exponential behavior amplifies relative rounding error.
+588	G	1	Suppress missing page warnings for responses handled by middleware.
+589	R	3	The ordered alias mapping made the tables attribute obsolete.
+590	E	1	Subquery parenthesis handling is simplified.
+591	E	1	Support for functional uniqueness constraints is added.
+592	G	1	Show the searched content in error messages from the stated assertions.
+593	E	1	The quantile interpolation argument is renamed.
+594	R	3	Expanding an alias node should have the effect of referencing the module in scope.
+595	R	3	Correct Windows file URI handling is needed for navigation to a definition.
+596	G	1	Detect naming conflicts between managers and reverse relations.
+597	R	1	The attribute is invalid on legend tags.

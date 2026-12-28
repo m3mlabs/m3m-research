@@ -1,0 +1,31 @@
+# Following the same decisions into later repairs
+
+This retrospective analysis connects the [issue discussion](triage.md) to the [test history](registration-tests.md). We have the grades and diagnostic changes for J and the earlier public readers, including the two kinds of partial success in [the intervention check](triage-interventions.md). The observed writing cost would require about seven comparable readings to pay for itself through compression alone. Even a release with many later tasks may have few that put the same decision at risk.
+
+All 24 calibrated [choice programs](triage-decisions.md) have a later reproducible assignment. There are 440 eligible connections to 121 distinct later jobs. The historical Python changes in only 24 pairs share a production path. We know these counts, the previous broad reversals and the original analyses. We have not executed the choice programs on later snapshots. This is a fixed diagnostic on completed work. No model calls, changes to grades, training, additional readers or exclusion from other studies.
+
+## Does the behavior survive?
+
+Start with every one of the 24 programs, including unclear cases. Use the exact source previously tested on its own opening and accepted trees, under the same restricted runner. Keep the historical runtime assigned to the checkout under test. Verify execution against its digest. Run twice on the actual earlier integration commit. Apply the same program twice to every eligible later opening and to the maintainer’s Python changes on that opening. A later assignment must be in P, in the same repository, after the earlier change became available, with that change on the first-parent history by the opening revision. Verify the ancestry using Git. Count the jobs and distinct revisions as well as the pairs.
+
+Record passes, negative results, exception categories, timeouts and any disagreement between runs. A missing import, incompatible private API or intentional later change can make a once valid program stop working. Inspect every departure among the historical states. Count two passes as confirmation. Never infer that an older decision became wrong solely because a check stopped passing. Compare with the earlier test-survival analysis on the same last eligible opening. No updates to the original programs for this comparison.
+
+## Was the behavior in reach of a change?
+
+In a separate execution of each program on the unmodified later opening, collect Python line events in the checkout during the call to the choice program, after the package import. Verify that adding the observer preserves the result. Record non-module frames separately from module-level lines. Intersect those lines with edits made by the historical repair and the actual submissions, using the old side of a line diff on full Python files. Use SequenceMatcher with automatic junk detection disabled. Count replacement and deletion within their spans. For pure insertion use the nearest existing neighbor on either side. Count overlap on the exact span, within ten lines and anywhere in the same file. Record cross-file cases where the earlier and later historical Python changes have no common path.
+
+Use these measures only to characterize the tasks. A changed function can affect inputs outside the tested execution path, including through dispatch. An execution can visit a line whose modification is innocent. Report all connections and the subset with two initial passes and consistent observed execution. Keep the initially failing programs in the ledger.
+
+## What did the later agent leave behind?
+
+Run the unchanged programs twice on every distinct applicable later submission in F, P+, P, the direct Qwen sensitivity and J. Keep all allocated jobs, arms and seeds in those studies. Preserve absent edits separately. Reuse results only for the same earlier program and later checkout with identical replacement files. Earlier job numbers and later participants are never inputs to the program. No later agent received these new evaluations. The separately scheduled P+ repetitions are outside this analysis.
+
+Compare behavior before and after an edit. Start with the programs passing twice on the opening. Report stable losses, disagreements and uncertainty by later test result. Separately report those also passing on the maintainer repair and those with mechanical overlap. Identify every later job that passes its original grader but breaks a previously passing check. Check any such case individually, separating the loss of the behavior from failure of the assay. A count of losses over repeated versions of the same assignment does not give independent evidence. No hypothesis test or estimate of the effect of showing a note follows.
+
+## Would the later grader notice if the behavior disappeared?
+
+A repair can leave earlier behavior untouched simply because it was never threatened. On copies of the accepted later work, attempt the earlier Python-only reversal under the same exact context rules as the test-history sensitivity. Require the program to pass twice on the later opening and twice on the maintainer repair. Keep every patch conflict. On each successful reversal run the old choice program twice. If it no longer passes in both executions, run the later job’s ordinary hidden evaluation twice against that same altered code, including its own test patch.
+
+Require the same nonpass twice and the untouched accepted control. Separate explicit negative answers from exceptions and technical uncertainty. A disappearance through exception can still be consequential but a missing module is different from a wrong return value. Require the later grader to accept both copies before calling a change invisible to it. Report both the denominator of successful perturbations and the entire 440. Break out pairs with overlapping files and execution. An exact reversal can disturb more than one property. The current grader tests selected files. A different test suite, including the older tests, could catch this error.
+
+These are deliberately altered historical repairs. Do not add them to a model’s failure count. Protection of a behavior, later exposure to a dependency and an actual need to consult its origin are distinct. The results describe this historical panel and the occasions we could execute, excluding unobserved work after follow-up.

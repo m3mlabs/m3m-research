@@ -1,0 +1,14 @@
+449	revise	request	G90 G91 R4 R6 L14 L20 L79	Treating errors that reach the end as incomplete is too broad. A complete extra token must fail immediately or the REPL will wait for more input.
+450	unrelated	-	G47 L26 R1	Pod deletion when the target is missing does not determine how to sanitize workflow creator labels.
+451	preserve	code	G49 G59 B50 B334 L92 L94 L114 R1	The default callback takes an entry's namespace. While appending nested calls, keep an explicit string namespace on its own entry or a default from the wrong namespace can be chosen.
+452	preserve	code	G15 G16 R4 B149 B304 L18 L19 L61	Convert task checkboxes before sanitization. Moving post-processing after it during the HTML migration would remove the inputs before the visitor can replace them with visible icons.
+453	unrelated	-	G29 L9 R1	Interactive completion of dataset attributes does not control polynomial broadcasting order.
+454	unrelated	-	G36 L44 R1	The version check for constant structure fields does not specify whether a syntax tree retains grouping wrappers.
+455	pointer	-	G58 L19 R1	Both involve error expressions. Converting exceptions for the public parsing interface does not settle how to preserve a malformed operator during expression construction.
+456	unrelated	-	G75 L75 R1	Recognizing a parenthesized function signature does not determine whether extra input is an incomplete expression.
+457	pointer	-	G43 L168 R1	Both work with named coordinates. Legal index construction examples do not determine whether coarsening preserves coordinates without an index.
+458	unrelated	-	G125 L47 R1	Listing selected sessions gives no rule for restoring a working directory after a command.
+459	pointer	-	G31 L19 R1	Both involve errors inside larger expressions. Rejecting a tuple in interpolation does not define how to process a malformed function name.
+460	pointer	-	G17 L9 R1	Both access coordinates. Rebuilding a MultiIndex selection does not distinguish local coordinates of a tree node from inherited ones.
+461	unrelated	-	G89 L108 R1	Obtaining a Lambda ARN for permissions does not specify how an HTTP response template overrides the default.
+462	unrelated	-	G51 L25 R1	Building Lambda tags does not define which IAM policy statement keys satisfy validation.

@@ -1,0 +1,9 @@
+64	preserve	code	G187 B25 L22 L23 L63 R1	Treat a missing manifest as empty while still merging a real one. Always starting fresh would discard dependencies.
+65	preserve	request	G139 G239 R3 L17 L21 L22	Honor the existing construction exception for invalid digits on all failure paths. A zero fallback would silently turn malformed input into valid data.
+66	preserve	code	G100 B641 L60 L61 R1	Keep the older interpreter branch for literal values. Routing every version through the new argument helper could replace the actual choices with generic fallback types.
+67	revise	request	G81 G82 R15 L41 L59 L60	Inserting a template wrapper now blocks percentage sizing. Unwrap the container and supply a separate removal listener.
+68	revise	request	G36 R33 R34 L35 L36	A fixed commercial ARN mismatches an unchanged government destination. Use the active partition to avoid deleting a valid subscription.
+69	preserve	code	G21 G22 B17294 B17299 L280 L287 R1	Even after deferring conversion to the newest candidate, use the workflow helper. The default converter alone can fail on integer parameters.
+70	revise	request	G119 G120 R1 R7 L10 L15 L17	Decimal output must represent unknown and high impedance values instead of raising the old conversion exception.
+71	pointer	-	G111 L104 L105 L106 R1	The discriminator example gains sibling module metadata. The discriminator property name does not dictate how to identify the module.
+72	preserve	code	G167 G168 B723 L279 L280 R1	Preserve the dialect guard on required read-only properties while passing enum options. Treating them as required everywhere would change validation for other schema formats.

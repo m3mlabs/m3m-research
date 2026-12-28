@@ -1,0 +1,5 @@
+Field note HD-441, 18 March
+Replaying a scan from depot OAK moves the item between bins. It does not create another receipt.
+The handheld calls the consignment a manifest. The nightly file calls a line a position and a depot a warehouse.
+Lines are numbered inside a manifest. Each depot allocates its own manifest numbers.
+The same consignment, depot and line can come in from both paths during a network recovery.

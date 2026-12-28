@@ -1,0 +1,6710 @@
+{
+  "by": {
+    "edit": {
+      "all": {
+        "all_lines": {
+          "jobs": 38,
+          "pairs": 43,
+          "projects": 22
+        },
+        "any_line": {
+          "jobs": 57,
+          "pairs": 69,
+          "projects": 23
+        },
+        "blame": {
+          "jobs": 173,
+          "pairs": 214,
+          "projects": 33
+        },
+        "discussions": {
+          "jobs": 876,
+          "pairs": 2963,
+          "projects": 48
+        },
+        "either": {
+          "jobs": 359,
+          "pairs": 922,
+          "projects": 38
+        },
+        "either_beyond_combined": {
+          "jobs": 210,
+          "new_jobs": 1,
+          "pairs": 492,
+          "projects": 28,
+          "union_jobs": 879
+        },
+        "either_beyond_discussions": {
+          "jobs": 246,
+          "new_jobs": 2,
+          "pairs": 594,
+          "projects": 30,
+          "union_jobs": 878
+        },
+        "either_beyond_history": {
+          "jobs": 212,
+          "new_jobs": 1,
+          "pairs": 497,
+          "projects": 28,
+          "union_jobs": 879
+        },
+        "either_beyond_plus_five": {
+          "jobs": 232,
+          "new_jobs": 2,
+          "pairs": 544,
+          "projects": 28,
+          "union_jobs": 878
+        },
+        "full": {
+          "jobs": 514,
+          "pairs": 1987,
+          "projects": 41
+        },
+        "full_beyond_combined": {
+          "jobs": 288,
+          "new_jobs": 2,
+          "pairs": 1057,
+          "projects": 29,
+          "union_jobs": 880
+        },
+        "full_beyond_discussions": {
+          "jobs": 344,
+          "new_jobs": 4,
+          "pairs": 1299,
+          "projects": 33,
+          "union_jobs": 880
+        },
+        "full_beyond_history": {
+          "jobs": 289,
+          "new_jobs": 2,
+          "pairs": 1063,
+          "projects": 29,
+          "union_jobs": 880
+        },
+        "full_beyond_plus_five": {
+          "jobs": 335,
+          "new_jobs": 4,
+          "pairs": 1245,
+          "projects": 32,
+          "union_jobs": 880
+        },
+        "history": {
+          "jobs": 878,
+          "pairs": 3224,
+          "projects": 48
+        },
+        "lookup": {
+          "jobs": 359,
+          "pairs": 922,
+          "projects": 38
+        },
+        "lookup_beyond_combined": {
+          "jobs": 210,
+          "new_jobs": 1,
+          "pairs": 492,
+          "projects": 28,
+          "union_jobs": 879
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 246,
+          "new_jobs": 2,
+          "pairs": 594,
+          "projects": 30,
+          "union_jobs": 878
+        },
+        "lookup_beyond_history": {
+          "jobs": 212,
+          "new_jobs": 1,
+          "pairs": 497,
+          "projects": 28,
+          "union_jobs": 879
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 232,
+          "new_jobs": 2,
+          "pairs": 544,
+          "projects": 28,
+          "union_jobs": 878
+        },
+        "plus_five": {
+          "jobs": 876,
+          "pairs": 3018,
+          "projects": 48
+        },
+        "read": {
+          "jobs": 140,
+          "pairs": 158,
+          "projects": 29
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 878
+        },
+        "read_beyond_discussions": {
+          "jobs": 61,
+          "new_jobs": 0,
+          "pairs": 63,
+          "projects": 18,
+          "union_jobs": 876
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 878
+        },
+        "read_beyond_plus_five": {
+          "jobs": 22,
+          "new_jobs": 0,
+          "pairs": 23,
+          "projects": 11,
+          "union_jobs": 876
+        },
+        "recent": {
+          "jobs": 296,
+          "pairs": 451,
+          "projects": 37
+        },
+        "search": {
+          "jobs": 876,
+          "pairs": 2958,
+          "projects": 48
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 899,
+          "pairs": 19398,
+          "projects": 48
+        }
+      },
+      "code": {
+        "all_lines": {
+          "jobs": 38,
+          "pairs": 43,
+          "projects": 22
+        },
+        "any_line": {
+          "jobs": 57,
+          "pairs": 69,
+          "projects": 23
+        },
+        "blame": {
+          "jobs": 65,
+          "pairs": 80,
+          "projects": 22
+        },
+        "discussions": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "either": {
+          "jobs": 129,
+          "pairs": 196,
+          "projects": 29
+        },
+        "either_beyond_combined": {
+          "jobs": 38,
+          "new_jobs": 21,
+          "pairs": 54,
+          "projects": 12,
+          "union_jobs": 183
+        },
+        "either_beyond_discussions": {
+          "jobs": 66,
+          "new_jobs": 47,
+          "pairs": 95,
+          "projects": 18,
+          "union_jobs": 174
+        },
+        "either_beyond_history": {
+          "jobs": 43,
+          "new_jobs": 25,
+          "pairs": 59,
+          "projects": 13,
+          "union_jobs": 183
+        },
+        "either_beyond_plus_five": {
+          "jobs": 52,
+          "new_jobs": 34,
+          "pairs": 72,
+          "projects": 13,
+          "union_jobs": 175
+        },
+        "full": {
+          "jobs": 201,
+          "pairs": 334,
+          "projects": 33
+        },
+        "full_beyond_combined": {
+          "jobs": 62,
+          "new_jobs": 39,
+          "pairs": 94,
+          "projects": 17,
+          "union_jobs": 201
+        },
+        "full_beyond_discussions": {
+          "jobs": 102,
+          "new_jobs": 74,
+          "pairs": 167,
+          "projects": 25,
+          "union_jobs": 201
+        },
+        "full_beyond_history": {
+          "jobs": 68,
+          "new_jobs": 43,
+          "pairs": 100,
+          "projects": 18,
+          "union_jobs": 201
+        },
+        "full_beyond_plus_five": {
+          "jobs": 88,
+          "new_jobs": 60,
+          "pairs": 142,
+          "projects": 22,
+          "union_jobs": 201
+        },
+        "history": {
+          "jobs": 158,
+          "pairs": 234,
+          "projects": 33
+        },
+        "lookup": {
+          "jobs": 129,
+          "pairs": 196,
+          "projects": 29
+        },
+        "lookup_beyond_combined": {
+          "jobs": 38,
+          "new_jobs": 21,
+          "pairs": 54,
+          "projects": 12,
+          "union_jobs": 183
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 66,
+          "new_jobs": 47,
+          "pairs": 95,
+          "projects": 18,
+          "union_jobs": 174
+        },
+        "lookup_beyond_history": {
+          "jobs": 43,
+          "new_jobs": 25,
+          "pairs": 59,
+          "projects": 13,
+          "union_jobs": 183
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 52,
+          "new_jobs": 34,
+          "pairs": 72,
+          "projects": 13,
+          "union_jobs": 175
+        },
+        "plus_five": {
+          "jobs": 141,
+          "pairs": 192,
+          "projects": 33
+        },
+        "read": {
+          "jobs": 54,
+          "pairs": 59,
+          "projects": 22
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 162
+        },
+        "read_beyond_discussions": {
+          "jobs": 22,
+          "new_jobs": 15,
+          "pairs": 22,
+          "projects": 11,
+          "union_jobs": 142
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 158
+        },
+        "read_beyond_plus_five": {
+          "jobs": 6,
+          "new_jobs": 4,
+          "pairs": 6,
+          "projects": 4,
+          "union_jobs": 145
+        },
+        "recent": {
+          "jobs": 86,
+          "pairs": 116,
+          "projects": 27
+        },
+        "search": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 201,
+          "pairs": 334,
+          "projects": 33
+        }
+      },
+      "decision": {
+        "all_lines": {
+          "jobs": 38,
+          "pairs": 43,
+          "projects": 22
+        },
+        "any_line": {
+          "jobs": 57,
+          "pairs": 69,
+          "projects": 23
+        },
+        "blame": {
+          "jobs": 97,
+          "pairs": 117,
+          "projects": 26
+        },
+        "discussions": {
+          "jobs": 162,
+          "pairs": 215,
+          "projects": 36
+        },
+        "either": {
+          "jobs": 167,
+          "pairs": 247,
+          "projects": 33
+        },
+        "either_beyond_combined": {
+          "jobs": 45,
+          "new_jobs": 26,
+          "pairs": 62,
+          "projects": 17,
+          "union_jobs": 229
+        },
+        "either_beyond_discussions": {
+          "jobs": 83,
+          "new_jobs": 53,
+          "pairs": 113,
+          "projects": 24,
+          "union_jobs": 215
+        },
+        "either_beyond_history": {
+          "jobs": 50,
+          "new_jobs": 30,
+          "pairs": 67,
+          "projects": 17,
+          "union_jobs": 229
+        },
+        "either_beyond_plus_five": {
+          "jobs": 61,
+          "new_jobs": 39,
+          "pairs": 82,
+          "projects": 17,
+          "union_jobs": 216
+        },
+        "full": {
+          "jobs": 245,
+          "pairs": 411,
+          "projects": 37
+        },
+        "full_beyond_combined": {
+          "jobs": 71,
+          "new_jobs": 42,
+          "pairs": 105,
+          "projects": 20,
+          "union_jobs": 245
+        },
+        "full_beyond_discussions": {
+          "jobs": 123,
+          "new_jobs": 83,
+          "pairs": 196,
+          "projects": 27,
+          "union_jobs": 245
+        },
+        "full_beyond_history": {
+          "jobs": 77,
+          "new_jobs": 46,
+          "pairs": 111,
+          "projects": 20,
+          "union_jobs": 245
+        },
+        "full_beyond_plus_five": {
+          "jobs": 103,
+          "new_jobs": 68,
+          "pairs": 161,
+          "projects": 24,
+          "union_jobs": 245
+        },
+        "history": {
+          "jobs": 199,
+          "pairs": 300,
+          "projects": 36
+        },
+        "lookup": {
+          "jobs": 167,
+          "pairs": 247,
+          "projects": 33
+        },
+        "lookup_beyond_combined": {
+          "jobs": 45,
+          "new_jobs": 26,
+          "pairs": 62,
+          "projects": 17,
+          "union_jobs": 229
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 83,
+          "new_jobs": 53,
+          "pairs": 113,
+          "projects": 24,
+          "union_jobs": 215
+        },
+        "lookup_beyond_history": {
+          "jobs": 50,
+          "new_jobs": 30,
+          "pairs": 67,
+          "projects": 17,
+          "union_jobs": 229
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 61,
+          "new_jobs": 39,
+          "pairs": 82,
+          "projects": 17,
+          "union_jobs": 216
+        },
+        "plus_five": {
+          "jobs": 177,
+          "pairs": 250,
+          "projects": 36
+        },
+        "read": {
+          "jobs": 80,
+          "pairs": 86,
+          "projects": 25
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 203
+        },
+        "read_beyond_discussions": {
+          "jobs": 30,
+          "new_jobs": 19,
+          "pairs": 30,
+          "projects": 12,
+          "union_jobs": 181
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 199
+        },
+        "read_beyond_plus_five": {
+          "jobs": 8,
+          "new_jobs": 6,
+          "pairs": 8,
+          "projects": 4,
+          "union_jobs": 183
+        },
+        "recent": {
+          "jobs": 117,
+          "pairs": 153,
+          "projects": 33
+        },
+        "search": {
+          "jobs": 160,
+          "pairs": 213,
+          "projects": 36
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 245,
+          "pairs": 411,
+          "projects": 37
+        }
+      },
+      "marked": {
+        "all_lines": {
+          "jobs": 10,
+          "pairs": 10,
+          "projects": 8
+        },
+        "any_line": {
+          "jobs": 22,
+          "pairs": 23,
+          "projects": 13
+        },
+        "blame": {
+          "jobs": 62,
+          "pairs": 66,
+          "projects": 22
+        },
+        "discussions": {
+          "jobs": 68,
+          "pairs": 77,
+          "projects": 24
+        },
+        "either": {
+          "jobs": 61,
+          "pairs": 72,
+          "projects": 21
+        },
+        "either_beyond_combined": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 89
+        },
+        "either_beyond_discussions": {
+          "jobs": 20,
+          "new_jobs": 14,
+          "pairs": 25,
+          "projects": 9,
+          "union_jobs": 82
+        },
+        "either_beyond_history": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 89
+        },
+        "either_beyond_plus_five": {
+          "jobs": 8,
+          "new_jobs": 5,
+          "pairs": 10,
+          "projects": 4,
+          "union_jobs": 85
+        },
+        "full": {
+          "jobs": 84,
+          "pairs": 108,
+          "projects": 25
+        },
+        "full_beyond_combined": {
+          "jobs": 6,
+          "new_jobs": 4,
+          "pairs": 12,
+          "projects": 3,
+          "union_jobs": 90
+        },
+        "full_beyond_discussions": {
+          "jobs": 29,
+          "new_jobs": 21,
+          "pairs": 39,
+          "projects": 12,
+          "union_jobs": 89
+        },
+        "full_beyond_history": {
+          "jobs": 6,
+          "new_jobs": 4,
+          "pairs": 12,
+          "projects": 3,
+          "union_jobs": 90
+        },
+        "full_beyond_plus_five": {
+          "jobs": 15,
+          "new_jobs": 9,
+          "pairs": 21,
+          "projects": 8,
+          "union_jobs": 89
+        },
+        "history": {
+          "jobs": 86,
+          "pairs": 105,
+          "projects": 26
+        },
+        "lookup": {
+          "jobs": 61,
+          "pairs": 72,
+          "projects": 21
+        },
+        "lookup_beyond_combined": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 89
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 20,
+          "new_jobs": 14,
+          "pairs": 25,
+          "projects": 9,
+          "union_jobs": 82
+        },
+        "lookup_beyond_history": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 89
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 8,
+          "new_jobs": 5,
+          "pairs": 10,
+          "projects": 4,
+          "union_jobs": 85
+        },
+        "plus_five": {
+          "jobs": 80,
+          "pairs": 95,
+          "projects": 24
+        },
+        "read": {
+          "jobs": 46,
+          "pairs": 46,
+          "projects": 19
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 86
+        },
+        "read_beyond_discussions": {
+          "jobs": 12,
+          "new_jobs": 9,
+          "pairs": 12,
+          "projects": 9,
+          "union_jobs": 77
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 86
+        },
+        "read_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 2,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 82
+        },
+        "recent": {
+          "jobs": 51,
+          "pairs": 57,
+          "projects": 22
+        },
+        "search": {
+          "jobs": 65,
+          "pairs": 72,
+          "projects": 24
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 90,
+          "pairs": 119,
+          "projects": 26
+        }
+      },
+      "preserve": {
+        "all_lines": {
+          "jobs": 33,
+          "pairs": 36,
+          "projects": 19
+        },
+        "any_line": {
+          "jobs": 52,
+          "pairs": 60,
+          "projects": 21
+        },
+        "blame": {
+          "jobs": 61,
+          "pairs": 73,
+          "projects": 21
+        },
+        "discussions": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "either": {
+          "jobs": 135,
+          "pairs": 195,
+          "projects": 31
+        },
+        "either_beyond_combined": {
+          "jobs": 43,
+          "new_jobs": 26,
+          "pairs": 59,
+          "projects": 17,
+          "union_jobs": 194
+        },
+        "either_beyond_discussions": {
+          "jobs": 71,
+          "new_jobs": 51,
+          "pairs": 96,
+          "projects": 22,
+          "union_jobs": 182
+        },
+        "either_beyond_history": {
+          "jobs": 48,
+          "new_jobs": 30,
+          "pairs": 64,
+          "projects": 17,
+          "union_jobs": 194
+        },
+        "either_beyond_plus_five": {
+          "jobs": 57,
+          "new_jobs": 39,
+          "pairs": 75,
+          "projects": 17,
+          "union_jobs": 182
+        },
+        "full": {
+          "jobs": 212,
+          "pairs": 347,
+          "projects": 35
+        },
+        "full_beyond_combined": {
+          "jobs": 70,
+          "new_jobs": 44,
+          "pairs": 102,
+          "projects": 20,
+          "union_jobs": 212
+        },
+        "full_beyond_discussions": {
+          "jobs": 111,
+          "new_jobs": 81,
+          "pairs": 174,
+          "projects": 26,
+          "union_jobs": 212
+        },
+        "full_beyond_history": {
+          "jobs": 76,
+          "new_jobs": 48,
+          "pairs": 108,
+          "projects": 20,
+          "union_jobs": 212
+        },
+        "full_beyond_plus_five": {
+          "jobs": 99,
+          "new_jobs": 69,
+          "pairs": 152,
+          "projects": 23,
+          "union_jobs": 212
+        },
+        "history": {
+          "jobs": 164,
+          "pairs": 239,
+          "projects": 34
+        },
+        "lookup": {
+          "jobs": 135,
+          "pairs": 195,
+          "projects": 31
+        },
+        "lookup_beyond_combined": {
+          "jobs": 43,
+          "new_jobs": 26,
+          "pairs": 59,
+          "projects": 17,
+          "union_jobs": 194
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 71,
+          "new_jobs": 51,
+          "pairs": 96,
+          "projects": 22,
+          "union_jobs": 182
+        },
+        "lookup_beyond_history": {
+          "jobs": 48,
+          "new_jobs": 30,
+          "pairs": 64,
+          "projects": 17,
+          "union_jobs": 194
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 57,
+          "new_jobs": 39,
+          "pairs": 75,
+          "projects": 17,
+          "union_jobs": 182
+        },
+        "plus_five": {
+          "jobs": 143,
+          "pairs": 195,
+          "projects": 34
+        },
+        "read": {
+          "jobs": 49,
+          "pairs": 53,
+          "projects": 19
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 168
+        },
+        "read_beyond_discussions": {
+          "jobs": 20,
+          "new_jobs": 14,
+          "pairs": 20,
+          "projects": 10,
+          "union_jobs": 145
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 164
+        },
+        "read_beyond_plus_five": {
+          "jobs": 5,
+          "new_jobs": 4,
+          "pairs": 5,
+          "projects": 3,
+          "union_jobs": 147
+        },
+        "recent": {
+          "jobs": 91,
+          "pairs": 123,
+          "projects": 29
+        },
+        "search": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 212,
+          "pairs": 347,
+          "projects": 35
+        }
+      },
+      "reviewed": {
+        "all_lines": {
+          "jobs": 38,
+          "pairs": 43,
+          "projects": 22
+        },
+        "any_line": {
+          "jobs": 57,
+          "pairs": 69,
+          "projects": 23
+        },
+        "blame": {
+          "jobs": 159,
+          "pairs": 195,
+          "projects": 33
+        },
+        "discussions": {
+          "jobs": 372,
+          "pairs": 665,
+          "projects": 41
+        },
+        "either": {
+          "jobs": 359,
+          "pairs": 922,
+          "projects": 38
+        },
+        "either_beyond_combined": {
+          "jobs": 210,
+          "new_jobs": 48,
+          "pairs": 492,
+          "projects": 28,
+          "union_jobs": 477
+        },
+        "either_beyond_discussions": {
+          "jobs": 246,
+          "new_jobs": 81,
+          "pairs": 594,
+          "projects": 30,
+          "union_jobs": 453
+        },
+        "either_beyond_history": {
+          "jobs": 212,
+          "new_jobs": 52,
+          "pairs": 497,
+          "projects": 28,
+          "union_jobs": 477
+        },
+        "either_beyond_plus_five": {
+          "jobs": 232,
+          "new_jobs": 72,
+          "pairs": 544,
+          "projects": 28,
+          "union_jobs": 453
+        },
+        "full": {
+          "jobs": 496,
+          "pairs": 1924,
+          "projects": 41
+        },
+        "full_beyond_combined": {
+          "jobs": 271,
+          "new_jobs": 67,
+          "pairs": 1019,
+          "projects": 29,
+          "union_jobs": 496
+        },
+        "full_beyond_discussions": {
+          "jobs": 330,
+          "new_jobs": 124,
+          "pairs": 1259,
+          "projects": 32,
+          "union_jobs": 496
+        },
+        "full_beyond_history": {
+          "jobs": 272,
+          "new_jobs": 71,
+          "pairs": 1025,
+          "projects": 29,
+          "union_jobs": 496
+        },
+        "full_beyond_plus_five": {
+          "jobs": 319,
+          "new_jobs": 115,
+          "pairs": 1205,
+          "projects": 31,
+          "union_jobs": 496
+        },
+        "history": {
+          "jobs": 425,
+          "pairs": 899,
+          "projects": 41
+        },
+        "lookup": {
+          "jobs": 359,
+          "pairs": 922,
+          "projects": 38
+        },
+        "lookup_beyond_combined": {
+          "jobs": 210,
+          "new_jobs": 48,
+          "pairs": 492,
+          "projects": 28,
+          "union_jobs": 477
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 246,
+          "new_jobs": 81,
+          "pairs": 594,
+          "projects": 30,
+          "union_jobs": 453
+        },
+        "lookup_beyond_history": {
+          "jobs": 212,
+          "new_jobs": 52,
+          "pairs": 497,
+          "projects": 28,
+          "union_jobs": 477
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 232,
+          "new_jobs": 72,
+          "pairs": 544,
+          "projects": 28,
+          "union_jobs": 453
+        },
+        "plus_five": {
+          "jobs": 381,
+          "pairs": 719,
+          "projects": 41
+        },
+        "read": {
+          "jobs": 140,
+          "pairs": 158,
+          "projects": 29
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 429
+        },
+        "read_beyond_discussions": {
+          "jobs": 61,
+          "new_jobs": 17,
+          "pairs": 63,
+          "projects": 18,
+          "union_jobs": 389
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 425
+        },
+        "read_beyond_plus_five": {
+          "jobs": 22,
+          "new_jobs": 9,
+          "pairs": 23,
+          "projects": 11,
+          "union_jobs": 390
+        },
+        "recent": {
+          "jobs": 276,
+          "pairs": 414,
+          "projects": 37
+        },
+        "search": {
+          "jobs": 370,
+          "pairs": 662,
+          "projects": 41
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 496,
+          "pairs": 1924,
+          "projects": 41
+        }
+      },
+      "revise": {
+        "all_lines": {
+          "jobs": 7,
+          "pairs": 7,
+          "projects": 6
+        },
+        "any_line": {
+          "jobs": 9,
+          "pairs": 9,
+          "projects": 6
+        },
+        "blame": {
+          "jobs": 42,
+          "pairs": 44,
+          "projects": 19
+        },
+        "discussions": {
+          "jobs": 39,
+          "pairs": 42,
+          "projects": 21
+        },
+        "either": {
+          "jobs": 48,
+          "pairs": 52,
+          "projects": 22
+        },
+        "either_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 56
+        },
+        "either_beyond_discussions": {
+          "jobs": 16,
+          "new_jobs": 15,
+          "pairs": 17,
+          "projects": 8,
+          "union_jobs": 54
+        },
+        "either_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 56
+        },
+        "either_beyond_plus_five": {
+          "jobs": 7,
+          "new_jobs": 5,
+          "pairs": 7,
+          "projects": 4,
+          "union_jobs": 55
+        },
+        "full": {
+          "jobs": 56,
+          "pairs": 64,
+          "projects": 23
+        },
+        "full_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 56
+        },
+        "full_beyond_discussions": {
+          "jobs": 20,
+          "new_jobs": 17,
+          "pairs": 22,
+          "projects": 11,
+          "union_jobs": 56
+        },
+        "full_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 56
+        },
+        "full_beyond_plus_five": {
+          "jobs": 8,
+          "new_jobs": 6,
+          "pairs": 9,
+          "projects": 5,
+          "union_jobs": 56
+        },
+        "history": {
+          "jobs": 54,
+          "pairs": 61,
+          "projects": 22
+        },
+        "lookup": {
+          "jobs": 48,
+          "pairs": 52,
+          "projects": 22
+        },
+        "lookup_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 56
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 16,
+          "new_jobs": 15,
+          "pairs": 17,
+          "projects": 8,
+          "union_jobs": 54
+        },
+        "lookup_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 56
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 7,
+          "new_jobs": 5,
+          "pairs": 7,
+          "projects": 4,
+          "union_jobs": 55
+        },
+        "plus_five": {
+          "jobs": 50,
+          "pairs": 55,
+          "projects": 22
+        },
+        "read": {
+          "jobs": 32,
+          "pairs": 33,
+          "projects": 17
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 54
+        },
+        "read_beyond_discussions": {
+          "jobs": 10,
+          "new_jobs": 9,
+          "pairs": 10,
+          "projects": 6,
+          "union_jobs": 48
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 54
+        },
+        "read_beyond_plus_five": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 3,
+          "union_jobs": 52
+        },
+        "recent": {
+          "jobs": 30,
+          "pairs": 30,
+          "projects": 20
+        },
+        "search": {
+          "jobs": 37,
+          "pairs": 40,
+          "projects": 20
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 56,
+          "pairs": 64,
+          "projects": 23
+        }
+      },
+      "single": {
+        "all_lines": {
+          "jobs": 4,
+          "pairs": 4,
+          "projects": 4
+        },
+        "any_line": {
+          "jobs": 4,
+          "pairs": 4,
+          "projects": 4
+        },
+        "blame": {
+          "jobs": 9,
+          "pairs": 9,
+          "projects": 7
+        },
+        "discussions": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "either": {
+          "jobs": 7,
+          "pairs": 7,
+          "projects": 5
+        },
+        "either_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full": {
+          "jobs": 10,
+          "pairs": 10,
+          "projects": 7
+        },
+        "full_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "history": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "lookup": {
+          "jobs": 7,
+          "pairs": 7,
+          "projects": 5
+        },
+        "lookup_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "plus_five": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "read": {
+          "jobs": 6,
+          "pairs": 6,
+          "projects": 5
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "recent": {
+          "jobs": 7,
+          "pairs": 7,
+          "projects": 6
+        },
+        "search": {
+          "jobs": 16,
+          "pairs": 16,
+          "projects": 12
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 19,
+          "pairs": 19,
+          "projects": 13
+        }
+      },
+      "unreviewed": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "blame": {
+          "jobs": 18,
+          "pairs": 19,
+          "projects": 12
+        },
+        "discussions": {
+          "jobs": 806,
+          "pairs": 2298,
+          "projects": 45
+        },
+        "either": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "either_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "either_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "either_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "either_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "full": {
+          "jobs": 40,
+          "pairs": 63,
+          "projects": 13
+        },
+        "full_beyond_combined": {
+          "jobs": 27,
+          "new_jobs": 0,
+          "pairs": 38,
+          "projects": 8,
+          "union_jobs": 806
+        },
+        "full_beyond_discussions": {
+          "jobs": 28,
+          "new_jobs": 0,
+          "pairs": 40,
+          "projects": 9,
+          "union_jobs": 806
+        },
+        "full_beyond_history": {
+          "jobs": 27,
+          "new_jobs": 0,
+          "pairs": 38,
+          "projects": 8,
+          "union_jobs": 806
+        },
+        "full_beyond_plus_five": {
+          "jobs": 28,
+          "new_jobs": 0,
+          "pairs": 40,
+          "projects": 9,
+          "union_jobs": 806
+        },
+        "history": {
+          "jobs": 806,
+          "pairs": 2325,
+          "projects": 45
+        },
+        "lookup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "lookup_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "lookup_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "plus_five": {
+          "jobs": 806,
+          "pairs": 2299,
+          "projects": 45
+        },
+        "read": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "read_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "recent": {
+          "jobs": 36,
+          "pairs": 37,
+          "projects": 15
+        },
+        "search": {
+          "jobs": 806,
+          "pairs": 2296,
+          "projects": 45
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 850,
+          "pairs": 17474,
+          "projects": 45
+        }
+      },
+      "work": {
+        "blame": 5836,
+        "chars": 202148,
+        "either": 922,
+        "five": 3762,
+        "full": 1987,
+        "git": 10072,
+        "lines": 28056,
+        "lookup": 922,
+        "read": 158,
+        "reads": 1419,
+        "recent": 5674,
+        "startup": 0,
+        "warnings": 633
+      }
+    },
+    "first": {
+      "all": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 7,
+          "pairs": 8,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 77,
+          "pairs": 89,
+          "projects": 23
+        },
+        "discussions": {
+          "jobs": 876,
+          "pairs": 2963,
+          "projects": 48
+        },
+        "either": {
+          "jobs": 178,
+          "pairs": 425,
+          "projects": 29
+        },
+        "either_beyond_combined": {
+          "jobs": 110,
+          "new_jobs": 4,
+          "pairs": 266,
+          "projects": 19,
+          "union_jobs": 884
+        },
+        "either_beyond_discussions": {
+          "jobs": 128,
+          "new_jobs": 5,
+          "pairs": 298,
+          "projects": 21,
+          "union_jobs": 881
+        },
+        "either_beyond_history": {
+          "jobs": 110,
+          "new_jobs": 4,
+          "pairs": 266,
+          "projects": 19,
+          "union_jobs": 884
+        },
+        "either_beyond_plus_five": {
+          "jobs": 115,
+          "new_jobs": 5,
+          "pairs": 277,
+          "projects": 19,
+          "union_jobs": 881
+        },
+        "full": {
+          "jobs": 257,
+          "pairs": 937,
+          "projects": 36
+        },
+        "full_beyond_combined": {
+          "jobs": 155,
+          "new_jobs": 5,
+          "pairs": 557,
+          "projects": 23,
+          "union_jobs": 885
+        },
+        "full_beyond_discussions": {
+          "jobs": 182,
+          "new_jobs": 7,
+          "pairs": 653,
+          "projects": 25,
+          "union_jobs": 883
+        },
+        "full_beyond_history": {
+          "jobs": 155,
+          "new_jobs": 5,
+          "pairs": 557,
+          "projects": 23,
+          "union_jobs": 885
+        },
+        "full_beyond_plus_five": {
+          "jobs": 173,
+          "new_jobs": 7,
+          "pairs": 631,
+          "projects": 24,
+          "union_jobs": 883
+        },
+        "history": {
+          "jobs": 880,
+          "pairs": 3095,
+          "projects": 48
+        },
+        "lookup": {
+          "jobs": 178,
+          "pairs": 425,
+          "projects": 29
+        },
+        "lookup_beyond_combined": {
+          "jobs": 110,
+          "new_jobs": 4,
+          "pairs": 266,
+          "projects": 19,
+          "union_jobs": 884
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 128,
+          "new_jobs": 5,
+          "pairs": 298,
+          "projects": 21,
+          "union_jobs": 881
+        },
+        "lookup_beyond_history": {
+          "jobs": 110,
+          "new_jobs": 4,
+          "pairs": 266,
+          "projects": 19,
+          "union_jobs": 884
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 115,
+          "new_jobs": 5,
+          "pairs": 277,
+          "projects": 19,
+          "union_jobs": 881
+        },
+        "plus_five": {
+          "jobs": 876,
+          "pairs": 2994,
+          "projects": 48
+        },
+        "read": {
+          "jobs": 45,
+          "pairs": 49,
+          "projects": 17
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 880
+        },
+        "read_beyond_discussions": {
+          "jobs": 19,
+          "new_jobs": 0,
+          "pairs": 19,
+          "projects": 8,
+          "union_jobs": 876
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 880
+        },
+        "read_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 0,
+          "pairs": 2,
+          "projects": 1,
+          "union_jobs": 876
+        },
+        "recent": {
+          "jobs": 167,
+          "pairs": 228,
+          "projects": 35
+        },
+        "search": {
+          "jobs": 876,
+          "pairs": 2958,
+          "projects": 48
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 899,
+          "pairs": 19398,
+          "projects": 48
+        }
+      },
+      "code": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 7,
+          "pairs": 8,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 21,
+          "pairs": 24,
+          "projects": 12
+        },
+        "discussions": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "either": {
+          "jobs": 41,
+          "pairs": 70,
+          "projects": 16
+        },
+        "either_beyond_combined": {
+          "jobs": 20,
+          "new_jobs": 7,
+          "pairs": 31,
+          "projects": 5,
+          "union_jobs": 144
+        },
+        "either_beyond_discussions": {
+          "jobs": 25,
+          "new_jobs": 11,
+          "pairs": 40,
+          "projects": 8,
+          "union_jobs": 138
+        },
+        "either_beyond_history": {
+          "jobs": 20,
+          "new_jobs": 7,
+          "pairs": 31,
+          "projects": 5,
+          "union_jobs": 144
+        },
+        "either_beyond_plus_five": {
+          "jobs": 21,
+          "new_jobs": 8,
+          "pairs": 32,
+          "projects": 5,
+          "union_jobs": 140
+        },
+        "full": {
+          "jobs": 61,
+          "pairs": 126,
+          "projects": 18
+        },
+        "full_beyond_combined": {
+          "jobs": 26,
+          "new_jobs": 9,
+          "pairs": 47,
+          "projects": 7,
+          "union_jobs": 146
+        },
+        "full_beyond_discussions": {
+          "jobs": 34,
+          "new_jobs": 16,
+          "pairs": 70,
+          "projects": 13,
+          "union_jobs": 143
+        },
+        "full_beyond_history": {
+          "jobs": 26,
+          "new_jobs": 9,
+          "pairs": 47,
+          "projects": 7,
+          "union_jobs": 146
+        },
+        "full_beyond_plus_five": {
+          "jobs": 30,
+          "new_jobs": 13,
+          "pairs": 62,
+          "projects": 10,
+          "union_jobs": 145
+        },
+        "history": {
+          "jobs": 137,
+          "pairs": 196,
+          "projects": 33
+        },
+        "lookup": {
+          "jobs": 41,
+          "pairs": 70,
+          "projects": 16
+        },
+        "lookup_beyond_combined": {
+          "jobs": 20,
+          "new_jobs": 7,
+          "pairs": 31,
+          "projects": 5,
+          "union_jobs": 144
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 25,
+          "new_jobs": 11,
+          "pairs": 40,
+          "projects": 8,
+          "union_jobs": 138
+        },
+        "lookup_beyond_history": {
+          "jobs": 20,
+          "new_jobs": 7,
+          "pairs": 31,
+          "projects": 5,
+          "union_jobs": 144
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 21,
+          "new_jobs": 8,
+          "pairs": 32,
+          "projects": 5,
+          "union_jobs": 140
+        },
+        "plus_five": {
+          "jobs": 132,
+          "pairs": 177,
+          "projects": 33
+        },
+        "read": {
+          "jobs": 13,
+          "pairs": 14,
+          "projects": 8
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 137
+        },
+        "read_beyond_discussions": {
+          "jobs": 6,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 5,
+          "union_jobs": 129
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 137
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 132
+        },
+        "recent": {
+          "jobs": 40,
+          "pairs": 56,
+          "projects": 14
+        },
+        "search": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 201,
+          "pairs": 334,
+          "projects": 33
+        }
+      },
+      "decision": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 7,
+          "pairs": 8,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 36,
+          "pairs": 41,
+          "projects": 17
+        },
+        "discussions": {
+          "jobs": 162,
+          "pairs": 215,
+          "projects": 36
+        },
+        "either": {
+          "jobs": 54,
+          "pairs": 87,
+          "projects": 21
+        },
+        "either_beyond_combined": {
+          "jobs": 22,
+          "new_jobs": 8,
+          "pairs": 33,
+          "projects": 7,
+          "union_jobs": 181
+        },
+        "either_beyond_discussions": {
+          "jobs": 30,
+          "new_jobs": 12,
+          "pairs": 46,
+          "projects": 12,
+          "union_jobs": 174
+        },
+        "either_beyond_history": {
+          "jobs": 22,
+          "new_jobs": 8,
+          "pairs": 33,
+          "projects": 7,
+          "union_jobs": 181
+        },
+        "either_beyond_plus_five": {
+          "jobs": 24,
+          "new_jobs": 9,
+          "pairs": 35,
+          "projects": 8,
+          "union_jobs": 176
+        },
+        "full": {
+          "jobs": 79,
+          "pairs": 152,
+          "projects": 23
+        },
+        "full_beyond_combined": {
+          "jobs": 30,
+          "new_jobs": 11,
+          "pairs": 51,
+          "projects": 10,
+          "union_jobs": 184
+        },
+        "full_beyond_discussions": {
+          "jobs": 43,
+          "new_jobs": 20,
+          "pairs": 80,
+          "projects": 16,
+          "union_jobs": 182
+        },
+        "full_beyond_history": {
+          "jobs": 30,
+          "new_jobs": 11,
+          "pairs": 51,
+          "projects": 10,
+          "union_jobs": 184
+        },
+        "full_beyond_plus_five": {
+          "jobs": 37,
+          "new_jobs": 17,
+          "pairs": 69,
+          "projects": 14,
+          "union_jobs": 184
+        },
+        "history": {
+          "jobs": 173,
+          "pairs": 251,
+          "projects": 36
+        },
+        "lookup": {
+          "jobs": 54,
+          "pairs": 87,
+          "projects": 21
+        },
+        "lookup_beyond_combined": {
+          "jobs": 22,
+          "new_jobs": 8,
+          "pairs": 33,
+          "projects": 7,
+          "union_jobs": 181
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 30,
+          "new_jobs": 12,
+          "pairs": 46,
+          "projects": 12,
+          "union_jobs": 174
+        },
+        "lookup_beyond_history": {
+          "jobs": 22,
+          "new_jobs": 8,
+          "pairs": 33,
+          "projects": 7,
+          "union_jobs": 181
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 24,
+          "new_jobs": 9,
+          "pairs": 35,
+          "projects": 8,
+          "union_jobs": 176
+        },
+        "plus_five": {
+          "jobs": 167,
+          "pairs": 229,
+          "projects": 36
+        },
+        "read": {
+          "jobs": 22,
+          "pairs": 23,
+          "projects": 14
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 173
+        },
+        "read_beyond_discussions": {
+          "jobs": 8,
+          "new_jobs": 3,
+          "pairs": 8,
+          "projects": 6,
+          "union_jobs": 165
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 173
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 167
+        },
+        "recent": {
+          "jobs": 54,
+          "pairs": 74,
+          "projects": 17
+        },
+        "search": {
+          "jobs": 160,
+          "pairs": 213,
+          "projects": 36
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 245,
+          "pairs": 411,
+          "projects": 37
+        }
+      },
+      "marked": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "blame": {
+          "jobs": 16,
+          "pairs": 17,
+          "projects": 10
+        },
+        "discussions": {
+          "jobs": 68,
+          "pairs": 77,
+          "projects": 24
+        },
+        "either": {
+          "jobs": 19,
+          "pairs": 24,
+          "projects": 11
+        },
+        "either_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 2,
+          "union_jobs": 74
+        },
+        "either_beyond_discussions": {
+          "jobs": 6,
+          "new_jobs": 4,
+          "pairs": 10,
+          "projects": 4,
+          "union_jobs": 72
+        },
+        "either_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 2,
+          "union_jobs": 74
+        },
+        "either_beyond_plus_five": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 2,
+          "union_jobs": 72
+        },
+        "full": {
+          "jobs": 36,
+          "pairs": 50,
+          "projects": 16
+        },
+        "full_beyond_combined": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 10,
+          "projects": 4,
+          "union_jobs": 75
+        },
+        "full_beyond_discussions": {
+          "jobs": 10,
+          "new_jobs": 6,
+          "pairs": 18,
+          "projects": 6,
+          "union_jobs": 74
+        },
+        "full_beyond_history": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 10,
+          "projects": 4,
+          "union_jobs": 75
+        },
+        "full_beyond_plus_five": {
+          "jobs": 8,
+          "new_jobs": 4,
+          "pairs": 14,
+          "projects": 6,
+          "union_jobs": 74
+        },
+        "history": {
+          "jobs": 72,
+          "pairs": 87,
+          "projects": 24
+        },
+        "lookup": {
+          "jobs": 19,
+          "pairs": 24,
+          "projects": 11
+        },
+        "lookup_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 2,
+          "union_jobs": 74
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 6,
+          "new_jobs": 4,
+          "pairs": 10,
+          "projects": 4,
+          "union_jobs": 72
+        },
+        "lookup_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 2,
+          "union_jobs": 74
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 2,
+          "union_jobs": 72
+        },
+        "plus_five": {
+          "jobs": 70,
+          "pairs": 82,
+          "projects": 24
+        },
+        "read": {
+          "jobs": 8,
+          "pairs": 8,
+          "projects": 7
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 72
+        },
+        "read_beyond_discussions": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 1,
+          "union_jobs": 69
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 72
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 70
+        },
+        "recent": {
+          "jobs": 26,
+          "pairs": 26,
+          "projects": 13
+        },
+        "search": {
+          "jobs": 65,
+          "pairs": 72,
+          "projects": 24
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 90,
+          "pairs": 119,
+          "projects": 26
+        }
+      },
+      "preserve": {
+        "all_lines": {
+          "jobs": 5,
+          "pairs": 6,
+          "projects": 4
+        },
+        "any_line": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 4
+        },
+        "blame": {
+          "jobs": 24,
+          "pairs": 27,
+          "projects": 14
+        },
+        "discussions": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "either": {
+          "jobs": 43,
+          "pairs": 68,
+          "projects": 17
+        },
+        "either_beyond_combined": {
+          "jobs": 20,
+          "new_jobs": 10,
+          "pairs": 31,
+          "projects": 7,
+          "union_jobs": 153
+        },
+        "either_beyond_discussions": {
+          "jobs": 27,
+          "new_jobs": 15,
+          "pairs": 40,
+          "projects": 11,
+          "union_jobs": 146
+        },
+        "either_beyond_history": {
+          "jobs": 20,
+          "new_jobs": 10,
+          "pairs": 31,
+          "projects": 7,
+          "union_jobs": 153
+        },
+        "either_beyond_plus_five": {
+          "jobs": 22,
+          "new_jobs": 13,
+          "pairs": 33,
+          "projects": 8,
+          "union_jobs": 148
+        },
+        "full": {
+          "jobs": 66,
+          "pairs": 127,
+          "projects": 20
+        },
+        "full_beyond_combined": {
+          "jobs": 27,
+          "new_jobs": 12,
+          "pairs": 48,
+          "projects": 10,
+          "union_jobs": 155
+        },
+        "full_beyond_discussions": {
+          "jobs": 40,
+          "new_jobs": 22,
+          "pairs": 72,
+          "projects": 16,
+          "union_jobs": 153
+        },
+        "full_beyond_history": {
+          "jobs": 27,
+          "new_jobs": 12,
+          "pairs": 48,
+          "projects": 10,
+          "union_jobs": 155
+        },
+        "full_beyond_plus_five": {
+          "jobs": 35,
+          "new_jobs": 20,
+          "pairs": 65,
+          "projects": 14,
+          "union_jobs": 155
+        },
+        "history": {
+          "jobs": 143,
+          "pairs": 203,
+          "projects": 34
+        },
+        "lookup": {
+          "jobs": 43,
+          "pairs": 68,
+          "projects": 17
+        },
+        "lookup_beyond_combined": {
+          "jobs": 20,
+          "new_jobs": 10,
+          "pairs": 31,
+          "projects": 7,
+          "union_jobs": 153
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 27,
+          "new_jobs": 15,
+          "pairs": 40,
+          "projects": 11,
+          "union_jobs": 146
+        },
+        "lookup_beyond_history": {
+          "jobs": 20,
+          "new_jobs": 10,
+          "pairs": 31,
+          "projects": 7,
+          "union_jobs": 153
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 22,
+          "new_jobs": 13,
+          "pairs": 33,
+          "projects": 8,
+          "union_jobs": 148
+        },
+        "plus_five": {
+          "jobs": 135,
+          "pairs": 182,
+          "projects": 34
+        },
+        "read": {
+          "jobs": 12,
+          "pairs": 13,
+          "projects": 7
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 143
+        },
+        "read_beyond_discussions": {
+          "jobs": 6,
+          "new_jobs": 2,
+          "pairs": 6,
+          "projects": 5,
+          "union_jobs": 133
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 143
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 135
+        },
+        "recent": {
+          "jobs": 42,
+          "pairs": 59,
+          "projects": 15
+        },
+        "search": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 212,
+          "pairs": 347,
+          "projects": 35
+        }
+      },
+      "reviewed": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 7,
+          "pairs": 8,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 58,
+          "pairs": 69,
+          "projects": 22
+        },
+        "discussions": {
+          "jobs": 372,
+          "pairs": 665,
+          "projects": 41
+        },
+        "either": {
+          "jobs": 108,
+          "pairs": 290,
+          "projects": 26
+        },
+        "either_beyond_combined": {
+          "jobs": 62,
+          "new_jobs": 6,
+          "pairs": 167,
+          "projects": 15,
+          "union_jobs": 392
+        },
+        "either_beyond_discussions": {
+          "jobs": 75,
+          "new_jobs": 15,
+          "pairs": 193,
+          "projects": 17,
+          "union_jobs": 387
+        },
+        "either_beyond_history": {
+          "jobs": 62,
+          "new_jobs": 6,
+          "pairs": 167,
+          "projects": 15,
+          "union_jobs": 392
+        },
+        "either_beyond_plus_five": {
+          "jobs": 67,
+          "new_jobs": 11,
+          "pairs": 177,
+          "projects": 16,
+          "union_jobs": 388
+        },
+        "full": {
+          "jobs": 149,
+          "pairs": 614,
+          "projects": 30
+        },
+        "full_beyond_combined": {
+          "jobs": 79,
+          "new_jobs": 9,
+          "pairs": 325,
+          "projects": 16,
+          "union_jobs": 395
+        },
+        "full_beyond_discussions": {
+          "jobs": 94,
+          "new_jobs": 21,
+          "pairs": 399,
+          "projects": 18,
+          "union_jobs": 393
+        },
+        "full_beyond_history": {
+          "jobs": 79,
+          "new_jobs": 9,
+          "pairs": 325,
+          "projects": 16,
+          "union_jobs": 395
+        },
+        "full_beyond_plus_five": {
+          "jobs": 89,
+          "new_jobs": 17,
+          "pairs": 382,
+          "projects": 17,
+          "union_jobs": 394
+        },
+        "history": {
+          "jobs": 386,
+          "pairs": 750,
+          "projects": 41
+        },
+        "lookup": {
+          "jobs": 108,
+          "pairs": 290,
+          "projects": 26
+        },
+        "lookup_beyond_combined": {
+          "jobs": 62,
+          "new_jobs": 6,
+          "pairs": 167,
+          "projects": 15,
+          "union_jobs": 392
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 75,
+          "new_jobs": 15,
+          "pairs": 193,
+          "projects": 17,
+          "union_jobs": 387
+        },
+        "lookup_beyond_history": {
+          "jobs": 62,
+          "new_jobs": 6,
+          "pairs": 167,
+          "projects": 15,
+          "union_jobs": 392
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 67,
+          "new_jobs": 11,
+          "pairs": 177,
+          "projects": 16,
+          "union_jobs": 388
+        },
+        "plus_five": {
+          "jobs": 377,
+          "pairs": 687,
+          "projects": 41
+        },
+        "read": {
+          "jobs": 35,
+          "pairs": 39,
+          "projects": 15
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 386
+        },
+        "read_beyond_discussions": {
+          "jobs": 14,
+          "new_jobs": 4,
+          "pairs": 14,
+          "projects": 7,
+          "union_jobs": 376
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 386
+        },
+        "read_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 0,
+          "pairs": 2,
+          "projects": 1,
+          "union_jobs": 377
+        },
+        "recent": {
+          "jobs": 112,
+          "pairs": 168,
+          "projects": 33
+        },
+        "search": {
+          "jobs": 370,
+          "pairs": 662,
+          "projects": 41
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 496,
+          "pairs": 1924,
+          "projects": 41
+        }
+      },
+      "revise": {
+        "all_lines": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "any_line": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "blame": {
+          "jobs": 14,
+          "pairs": 14,
+          "projects": 10
+        },
+        "discussions": {
+          "jobs": 39,
+          "pairs": 42,
+          "projects": 21
+        },
+        "either": {
+          "jobs": 16,
+          "pairs": 19,
+          "projects": 12
+        },
+        "either_beyond_combined": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "either_beyond_discussions": {
+          "jobs": 5,
+          "new_jobs": 4,
+          "pairs": 6,
+          "projects": 5,
+          "union_jobs": 43
+        },
+        "either_beyond_history": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "either_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "full": {
+          "jobs": 21,
+          "pairs": 25,
+          "projects": 14
+        },
+        "full_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 45
+        },
+        "full_beyond_discussions": {
+          "jobs": 6,
+          "new_jobs": 5,
+          "pairs": 8,
+          "projects": 5,
+          "union_jobs": 44
+        },
+        "full_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 45
+        },
+        "full_beyond_plus_five": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 4,
+          "projects": 2,
+          "union_jobs": 45
+        },
+        "history": {
+          "jobs": 43,
+          "pairs": 48,
+          "projects": 22
+        },
+        "lookup": {
+          "jobs": 16,
+          "pairs": 19,
+          "projects": 12
+        },
+        "lookup_beyond_combined": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 5,
+          "new_jobs": 4,
+          "pairs": 6,
+          "projects": 5,
+          "union_jobs": 43
+        },
+        "lookup_beyond_history": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "plus_five": {
+          "jobs": 43,
+          "pairs": 47,
+          "projects": 22
+        },
+        "read": {
+          "jobs": 10,
+          "pairs": 10,
+          "projects": 9
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 43
+        },
+        "read_beyond_discussions": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 40
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 43
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 43
+        },
+        "recent": {
+          "jobs": 15,
+          "pairs": 15,
+          "projects": 12
+        },
+        "search": {
+          "jobs": 37,
+          "pairs": 40,
+          "projects": 20
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 56,
+          "pairs": 64,
+          "projects": 23
+        }
+      },
+      "single": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "blame": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "discussions": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "either": {
+          "jobs": 2,
+          "pairs": 2,
+          "projects": 2
+        },
+        "either_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full": {
+          "jobs": 3,
+          "pairs": 3,
+          "projects": 2
+        },
+        "full_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "history": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "lookup": {
+          "jobs": 2,
+          "pairs": 2,
+          "projects": 2
+        },
+        "lookup_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "plus_five": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "read": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "recent": {
+          "jobs": 3,
+          "pairs": 3,
+          "projects": 3
+        },
+        "search": {
+          "jobs": 16,
+          "pairs": 16,
+          "projects": 12
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 19,
+          "pairs": 19,
+          "projects": 13
+        }
+      },
+      "unreviewed": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "blame": {
+          "jobs": 20,
+          "pairs": 20,
+          "projects": 11
+        },
+        "discussions": {
+          "jobs": 806,
+          "pairs": 2298,
+          "projects": 45
+        },
+        "either": {
+          "jobs": 79,
+          "pairs": 135,
+          "projects": 18
+        },
+        "either_beyond_combined": {
+          "jobs": 52,
+          "new_jobs": 6,
+          "pairs": 99,
+          "projects": 12,
+          "union_jobs": 814
+        },
+        "either_beyond_discussions": {
+          "jobs": 57,
+          "new_jobs": 6,
+          "pairs": 105,
+          "projects": 14,
+          "union_jobs": 812
+        },
+        "either_beyond_history": {
+          "jobs": 52,
+          "new_jobs": 6,
+          "pairs": 99,
+          "projects": 12,
+          "union_jobs": 814
+        },
+        "either_beyond_plus_five": {
+          "jobs": 52,
+          "new_jobs": 6,
+          "pairs": 100,
+          "projects": 12,
+          "union_jobs": 812
+        },
+        "full": {
+          "jobs": 126,
+          "pairs": 323,
+          "projects": 23
+        },
+        "full_beyond_combined": {
+          "jobs": 84,
+          "new_jobs": 7,
+          "pairs": 232,
+          "projects": 17,
+          "union_jobs": 815
+        },
+        "full_beyond_discussions": {
+          "jobs": 97,
+          "new_jobs": 7,
+          "pairs": 254,
+          "projects": 18,
+          "union_jobs": 813
+        },
+        "full_beyond_history": {
+          "jobs": 84,
+          "new_jobs": 7,
+          "pairs": 232,
+          "projects": 17,
+          "union_jobs": 815
+        },
+        "full_beyond_plus_five": {
+          "jobs": 93,
+          "new_jobs": 7,
+          "pairs": 249,
+          "projects": 18,
+          "union_jobs": 813
+        },
+        "history": {
+          "jobs": 808,
+          "pairs": 2345,
+          "projects": 45
+        },
+        "lookup": {
+          "jobs": 79,
+          "pairs": 135,
+          "projects": 18
+        },
+        "lookup_beyond_combined": {
+          "jobs": 52,
+          "new_jobs": 6,
+          "pairs": 99,
+          "projects": 12,
+          "union_jobs": 814
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 57,
+          "new_jobs": 6,
+          "pairs": 105,
+          "projects": 14,
+          "union_jobs": 812
+        },
+        "lookup_beyond_history": {
+          "jobs": 52,
+          "new_jobs": 6,
+          "pairs": 99,
+          "projects": 12,
+          "union_jobs": 814
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 52,
+          "new_jobs": 6,
+          "pairs": 100,
+          "projects": 12,
+          "union_jobs": 812
+        },
+        "plus_five": {
+          "jobs": 806,
+          "pairs": 2307,
+          "projects": 45
+        },
+        "read": {
+          "jobs": 10,
+          "pairs": 10,
+          "projects": 7
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 808
+        },
+        "read_beyond_discussions": {
+          "jobs": 5,
+          "new_jobs": 0,
+          "pairs": 5,
+          "projects": 4,
+          "union_jobs": 806
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 808
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 806
+        },
+        "recent": {
+          "jobs": 58,
+          "pairs": 60,
+          "projects": 18
+        },
+        "search": {
+          "jobs": 806,
+          "pairs": 2296,
+          "projects": 45
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 850,
+          "pairs": 17474,
+          "projects": 45
+        }
+      },
+      "work": {
+        "blame": 3247,
+        "chars": 67014,
+        "either": 425,
+        "five": 2846,
+        "full": 937,
+        "git": 6398,
+        "lines": 19766,
+        "lookup": 425,
+        "read": 49,
+        "reads": 952,
+        "recent": 4070,
+        "startup": 0,
+        "warnings": 257
+      }
+    },
+    "issue": {
+      "all": {
+        "all_lines": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 6
+        },
+        "any_line": {
+          "jobs": 12,
+          "pairs": 13,
+          "projects": 7
+        },
+        "blame": {
+          "jobs": 170,
+          "pairs": 220,
+          "projects": 31
+        },
+        "discussions": {
+          "jobs": 876,
+          "pairs": 2963,
+          "projects": 48
+        },
+        "either": {
+          "jobs": 335,
+          "pairs": 912,
+          "projects": 36
+        },
+        "either_beyond_combined": {
+          "jobs": 224,
+          "new_jobs": 5,
+          "pairs": 560,
+          "projects": 27,
+          "union_jobs": 886
+        },
+        "either_beyond_discussions": {
+          "jobs": 251,
+          "new_jobs": 7,
+          "pairs": 657,
+          "projects": 27,
+          "union_jobs": 883
+        },
+        "either_beyond_history": {
+          "jobs": 224,
+          "new_jobs": 5,
+          "pairs": 560,
+          "projects": 27,
+          "union_jobs": 886
+        },
+        "either_beyond_plus_five": {
+          "jobs": 239,
+          "new_jobs": 7,
+          "pairs": 621,
+          "projects": 27,
+          "union_jobs": 883
+        },
+        "full": {
+          "jobs": 468,
+          "pairs": 2062,
+          "projects": 40
+        },
+        "full_beyond_combined": {
+          "jobs": 302,
+          "new_jobs": 6,
+          "pairs": 1197,
+          "projects": 29,
+          "union_jobs": 887
+        },
+        "full_beyond_discussions": {
+          "jobs": 343,
+          "new_jobs": 8,
+          "pairs": 1481,
+          "projects": 31,
+          "union_jobs": 884
+        },
+        "full_beyond_history": {
+          "jobs": 302,
+          "new_jobs": 6,
+          "pairs": 1197,
+          "projects": 29,
+          "union_jobs": 887
+        },
+        "full_beyond_plus_five": {
+          "jobs": 336,
+          "new_jobs": 8,
+          "pairs": 1440,
+          "projects": 31,
+          "union_jobs": 884
+        },
+        "history": {
+          "jobs": 881,
+          "pairs": 3331,
+          "projects": 48
+        },
+        "lookup": {
+          "jobs": 335,
+          "pairs": 912,
+          "projects": 36
+        },
+        "lookup_beyond_combined": {
+          "jobs": 224,
+          "new_jobs": 5,
+          "pairs": 560,
+          "projects": 27,
+          "union_jobs": 886
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 251,
+          "new_jobs": 7,
+          "pairs": 657,
+          "projects": 27,
+          "union_jobs": 883
+        },
+        "lookup_beyond_history": {
+          "jobs": 224,
+          "new_jobs": 5,
+          "pairs": 560,
+          "projects": 27,
+          "union_jobs": 886
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 239,
+          "new_jobs": 7,
+          "pairs": 621,
+          "projects": 27,
+          "union_jobs": 883
+        },
+        "plus_five": {
+          "jobs": 876,
+          "pairs": 3016,
+          "projects": 48
+        },
+        "read": {
+          "jobs": 103,
+          "pairs": 113,
+          "projects": 25
+        },
+        "read_beyond_combined": {
+          "jobs": 2,
+          "new_jobs": 0,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 881
+        },
+        "read_beyond_discussions": {
+          "jobs": 54,
+          "new_jobs": 0,
+          "pairs": 56,
+          "projects": 15,
+          "union_jobs": 876
+        },
+        "read_beyond_history": {
+          "jobs": 2,
+          "new_jobs": 0,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 881
+        },
+        "read_beyond_plus_five": {
+          "jobs": 27,
+          "new_jobs": 0,
+          "pairs": 28,
+          "projects": 13,
+          "union_jobs": 876
+        },
+        "recent": {
+          "jobs": 364,
+          "pairs": 594,
+          "projects": 40
+        },
+        "search": {
+          "jobs": 876,
+          "pairs": 2958,
+          "projects": 48
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 899,
+          "pairs": 19398,
+          "projects": 48
+        }
+      },
+      "code": {
+        "all_lines": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 6
+        },
+        "any_line": {
+          "jobs": 12,
+          "pairs": 13,
+          "projects": 7
+        },
+        "blame": {
+          "jobs": 40,
+          "pairs": 46,
+          "projects": 18
+        },
+        "discussions": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "either": {
+          "jobs": 72,
+          "pairs": 114,
+          "projects": 19
+        },
+        "either_beyond_combined": {
+          "jobs": 27,
+          "new_jobs": 12,
+          "pairs": 39,
+          "projects": 9,
+          "union_jobs": 152
+        },
+        "either_beyond_discussions": {
+          "jobs": 38,
+          "new_jobs": 21,
+          "pairs": 58,
+          "projects": 10,
+          "union_jobs": 148
+        },
+        "either_beyond_history": {
+          "jobs": 27,
+          "new_jobs": 12,
+          "pairs": 39,
+          "projects": 9,
+          "union_jobs": 152
+        },
+        "either_beyond_plus_five": {
+          "jobs": 34,
+          "new_jobs": 16,
+          "pairs": 49,
+          "projects": 10,
+          "union_jobs": 149
+        },
+        "full": {
+          "jobs": 107,
+          "pairs": 204,
+          "projects": 23
+        },
+        "full_beyond_combined": {
+          "jobs": 36,
+          "new_jobs": 16,
+          "pairs": 63,
+          "projects": 11,
+          "union_jobs": 156
+        },
+        "full_beyond_discussions": {
+          "jobs": 52,
+          "new_jobs": 29,
+          "pairs": 106,
+          "projects": 15,
+          "union_jobs": 156
+        },
+        "full_beyond_history": {
+          "jobs": 36,
+          "new_jobs": 16,
+          "pairs": 63,
+          "projects": 11,
+          "union_jobs": 156
+        },
+        "full_beyond_plus_five": {
+          "jobs": 48,
+          "new_jobs": 23,
+          "pairs": 95,
+          "projects": 15,
+          "union_jobs": 156
+        },
+        "history": {
+          "jobs": 140,
+          "pairs": 211,
+          "projects": 33
+        },
+        "lookup": {
+          "jobs": 72,
+          "pairs": 114,
+          "projects": 19
+        },
+        "lookup_beyond_combined": {
+          "jobs": 27,
+          "new_jobs": 12,
+          "pairs": 39,
+          "projects": 9,
+          "union_jobs": 152
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 38,
+          "new_jobs": 21,
+          "pairs": 58,
+          "projects": 10,
+          "union_jobs": 148
+        },
+        "lookup_beyond_history": {
+          "jobs": 27,
+          "new_jobs": 12,
+          "pairs": 39,
+          "projects": 9,
+          "union_jobs": 152
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 34,
+          "new_jobs": 16,
+          "pairs": 49,
+          "projects": 10,
+          "union_jobs": 149
+        },
+        "plus_five": {
+          "jobs": 133,
+          "pairs": 178,
+          "projects": 33
+        },
+        "read": {
+          "jobs": 22,
+          "pairs": 25,
+          "projects": 12
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 140
+        },
+        "read_beyond_discussions": {
+          "jobs": 9,
+          "new_jobs": 4,
+          "pairs": 10,
+          "projects": 5,
+          "union_jobs": 131
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 140
+        },
+        "read_beyond_plus_five": {
+          "jobs": 4,
+          "new_jobs": 2,
+          "pairs": 4,
+          "projects": 3,
+          "union_jobs": 135
+        },
+        "recent": {
+          "jobs": 67,
+          "pairs": 94,
+          "projects": 22
+        },
+        "search": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 201,
+          "pairs": 334,
+          "projects": 33
+        }
+      },
+      "decision": {
+        "all_lines": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 6
+        },
+        "any_line": {
+          "jobs": 12,
+          "pairs": 13,
+          "projects": 7
+        },
+        "blame": {
+          "jobs": 61,
+          "pairs": 73,
+          "projects": 21
+        },
+        "discussions": {
+          "jobs": 162,
+          "pairs": 215,
+          "projects": 36
+        },
+        "either": {
+          "jobs": 90,
+          "pairs": 141,
+          "projects": 24
+        },
+        "either_beyond_combined": {
+          "jobs": 30,
+          "new_jobs": 13,
+          "pairs": 43,
+          "projects": 11,
+          "union_jobs": 193
+        },
+        "either_beyond_discussions": {
+          "jobs": 46,
+          "new_jobs": 23,
+          "pairs": 68,
+          "projects": 13,
+          "union_jobs": 185
+        },
+        "either_beyond_history": {
+          "jobs": 30,
+          "new_jobs": 13,
+          "pairs": 43,
+          "projects": 11,
+          "union_jobs": 193
+        },
+        "either_beyond_plus_five": {
+          "jobs": 39,
+          "new_jobs": 18,
+          "pairs": 55,
+          "projects": 12,
+          "union_jobs": 187
+        },
+        "full": {
+          "jobs": 131,
+          "pairs": 245,
+          "projects": 27
+        },
+        "full_beyond_combined": {
+          "jobs": 41,
+          "new_jobs": 18,
+          "pairs": 70,
+          "projects": 14,
+          "union_jobs": 198
+        },
+        "full_beyond_discussions": {
+          "jobs": 63,
+          "new_jobs": 34,
+          "pairs": 122,
+          "projects": 17,
+          "union_jobs": 196
+        },
+        "full_beyond_history": {
+          "jobs": 41,
+          "new_jobs": 18,
+          "pairs": 70,
+          "projects": 14,
+          "union_jobs": 198
+        },
+        "full_beyond_plus_five": {
+          "jobs": 58,
+          "new_jobs": 28,
+          "pairs": 107,
+          "projects": 17,
+          "union_jobs": 197
+        },
+        "history": {
+          "jobs": 180,
+          "pairs": 271,
+          "projects": 36
+        },
+        "lookup": {
+          "jobs": 90,
+          "pairs": 141,
+          "projects": 24
+        },
+        "lookup_beyond_combined": {
+          "jobs": 30,
+          "new_jobs": 13,
+          "pairs": 43,
+          "projects": 11,
+          "union_jobs": 193
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 46,
+          "new_jobs": 23,
+          "pairs": 68,
+          "projects": 13,
+          "union_jobs": 185
+        },
+        "lookup_beyond_history": {
+          "jobs": 30,
+          "new_jobs": 13,
+          "pairs": 43,
+          "projects": 11,
+          "union_jobs": 193
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 39,
+          "new_jobs": 18,
+          "pairs": 55,
+          "projects": 12,
+          "union_jobs": 187
+        },
+        "plus_five": {
+          "jobs": 169,
+          "pairs": 231,
+          "projects": 36
+        },
+        "read": {
+          "jobs": 34,
+          "pairs": 37,
+          "projects": 19
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 180
+        },
+        "read_beyond_discussions": {
+          "jobs": 12,
+          "new_jobs": 6,
+          "pairs": 13,
+          "projects": 7,
+          "union_jobs": 168
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 180
+        },
+        "read_beyond_plus_five": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 5,
+          "projects": 4,
+          "union_jobs": 172
+        },
+        "recent": {
+          "jobs": 88,
+          "pairs": 121,
+          "projects": 26
+        },
+        "search": {
+          "jobs": 160,
+          "pairs": 213,
+          "projects": 36
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 245,
+          "pairs": 411,
+          "projects": 37
+        }
+      },
+      "marked": {
+        "all_lines": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "any_line": {
+          "jobs": 5,
+          "pairs": 5,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 32,
+          "pairs": 34,
+          "projects": 16
+        },
+        "discussions": {
+          "jobs": 68,
+          "pairs": 77,
+          "projects": 24
+        },
+        "either": {
+          "jobs": 32,
+          "pairs": 38,
+          "projects": 13
+        },
+        "either_beyond_combined": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 81
+        },
+        "either_beyond_discussions": {
+          "jobs": 13,
+          "new_jobs": 9,
+          "pairs": 17,
+          "projects": 6,
+          "union_jobs": 77
+        },
+        "either_beyond_history": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 81
+        },
+        "either_beyond_plus_five": {
+          "jobs": 7,
+          "new_jobs": 4,
+          "pairs": 9,
+          "projects": 4,
+          "union_jobs": 78
+        },
+        "full": {
+          "jobs": 53,
+          "pairs": 72,
+          "projects": 19
+        },
+        "full_beyond_combined": {
+          "jobs": 8,
+          "new_jobs": 5,
+          "pairs": 14,
+          "projects": 5,
+          "union_jobs": 83
+        },
+        "full_beyond_discussions": {
+          "jobs": 19,
+          "new_jobs": 13,
+          "pairs": 30,
+          "projects": 9,
+          "union_jobs": 81
+        },
+        "full_beyond_history": {
+          "jobs": 8,
+          "new_jobs": 5,
+          "pairs": 14,
+          "projects": 5,
+          "union_jobs": 83
+        },
+        "full_beyond_plus_five": {
+          "jobs": 13,
+          "new_jobs": 8,
+          "pairs": 22,
+          "projects": 8,
+          "union_jobs": 82
+        },
+        "history": {
+          "jobs": 78,
+          "pairs": 95,
+          "projects": 24
+        },
+        "lookup": {
+          "jobs": 32,
+          "pairs": 38,
+          "projects": 13
+        },
+        "lookup_beyond_combined": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 81
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 13,
+          "new_jobs": 9,
+          "pairs": 17,
+          "projects": 6,
+          "union_jobs": 77
+        },
+        "lookup_beyond_history": {
+          "jobs": 5,
+          "new_jobs": 3,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 81
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 7,
+          "new_jobs": 4,
+          "pairs": 9,
+          "projects": 4,
+          "union_jobs": 78
+        },
+        "plus_five": {
+          "jobs": 74,
+          "pairs": 86,
+          "projects": 24
+        },
+        "read": {
+          "jobs": 15,
+          "pairs": 16,
+          "projects": 10
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 78
+        },
+        "read_beyond_discussions": {
+          "jobs": 6,
+          "new_jobs": 4,
+          "pairs": 6,
+          "projects": 4,
+          "union_jobs": 72
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 78
+        },
+        "read_beyond_plus_five": {
+          "jobs": 1,
+          "new_jobs": 1,
+          "pairs": 1,
+          "projects": 1,
+          "union_jobs": 75
+        },
+        "recent": {
+          "jobs": 44,
+          "pairs": 46,
+          "projects": 19
+        },
+        "search": {
+          "jobs": 65,
+          "pairs": 72,
+          "projects": 24
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 90,
+          "pairs": 119,
+          "projects": 26
+        }
+      },
+      "preserve": {
+        "all_lines": {
+          "jobs": 7,
+          "pairs": 8,
+          "projects": 6
+        },
+        "any_line": {
+          "jobs": 11,
+          "pairs": 12,
+          "projects": 7
+        },
+        "blame": {
+          "jobs": 42,
+          "pairs": 51,
+          "projects": 18
+        },
+        "discussions": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "either": {
+          "jobs": 74,
+          "pairs": 113,
+          "projects": 20
+        },
+        "either_beyond_combined": {
+          "jobs": 27,
+          "new_jobs": 15,
+          "pairs": 40,
+          "projects": 11,
+          "union_jobs": 162
+        },
+        "either_beyond_discussions": {
+          "jobs": 40,
+          "new_jobs": 24,
+          "pairs": 58,
+          "projects": 12,
+          "union_jobs": 155
+        },
+        "either_beyond_history": {
+          "jobs": 27,
+          "new_jobs": 15,
+          "pairs": 40,
+          "projects": 11,
+          "union_jobs": 162
+        },
+        "either_beyond_plus_five": {
+          "jobs": 36,
+          "new_jobs": 21,
+          "pairs": 50,
+          "projects": 12,
+          "union_jobs": 156
+        },
+        "full": {
+          "jobs": 114,
+          "pairs": 210,
+          "projects": 25
+        },
+        "full_beyond_combined": {
+          "jobs": 38,
+          "new_jobs": 20,
+          "pairs": 66,
+          "projects": 14,
+          "union_jobs": 167
+        },
+        "full_beyond_discussions": {
+          "jobs": 59,
+          "new_jobs": 35,
+          "pairs": 110,
+          "projects": 17,
+          "union_jobs": 166
+        },
+        "full_beyond_history": {
+          "jobs": 38,
+          "new_jobs": 20,
+          "pairs": 66,
+          "projects": 14,
+          "union_jobs": 167
+        },
+        "full_beyond_plus_five": {
+          "jobs": 56,
+          "new_jobs": 31,
+          "pairs": 100,
+          "projects": 17,
+          "union_jobs": 166
+        },
+        "history": {
+          "jobs": 147,
+          "pairs": 219,
+          "projects": 34
+        },
+        "lookup": {
+          "jobs": 74,
+          "pairs": 113,
+          "projects": 20
+        },
+        "lookup_beyond_combined": {
+          "jobs": 27,
+          "new_jobs": 15,
+          "pairs": 40,
+          "projects": 11,
+          "union_jobs": 162
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 40,
+          "new_jobs": 24,
+          "pairs": 58,
+          "projects": 12,
+          "union_jobs": 155
+        },
+        "lookup_beyond_history": {
+          "jobs": 27,
+          "new_jobs": 15,
+          "pairs": 40,
+          "projects": 11,
+          "union_jobs": 162
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 36,
+          "new_jobs": 21,
+          "pairs": 50,
+          "projects": 12,
+          "union_jobs": 156
+        },
+        "plus_five": {
+          "jobs": 135,
+          "pairs": 183,
+          "projects": 34
+        },
+        "read": {
+          "jobs": 21,
+          "pairs": 24,
+          "projects": 12
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 147
+        },
+        "read_beyond_discussions": {
+          "jobs": 9,
+          "new_jobs": 4,
+          "pairs": 10,
+          "projects": 5,
+          "union_jobs": 135
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 147
+        },
+        "read_beyond_plus_five": {
+          "jobs": 4,
+          "new_jobs": 2,
+          "pairs": 4,
+          "projects": 3,
+          "union_jobs": 137
+        },
+        "recent": {
+          "jobs": 73,
+          "pairs": 102,
+          "projects": 24
+        },
+        "search": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 212,
+          "pairs": 347,
+          "projects": 35
+        }
+      },
+      "reviewed": {
+        "all_lines": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 6
+        },
+        "any_line": {
+          "jobs": 12,
+          "pairs": 13,
+          "projects": 7
+        },
+        "blame": {
+          "jobs": 94,
+          "pairs": 124,
+          "projects": 26
+        },
+        "discussions": {
+          "jobs": 372,
+          "pairs": 665,
+          "projects": 41
+        },
+        "either": {
+          "jobs": 179,
+          "pairs": 488,
+          "projects": 29
+        },
+        "either_beyond_combined": {
+          "jobs": 107,
+          "new_jobs": 16,
+          "pairs": 268,
+          "projects": 18,
+          "union_jobs": 411
+        },
+        "either_beyond_discussions": {
+          "jobs": 125,
+          "new_jobs": 29,
+          "pairs": 321,
+          "projects": 20,
+          "union_jobs": 401
+        },
+        "either_beyond_history": {
+          "jobs": 107,
+          "new_jobs": 16,
+          "pairs": 268,
+          "projects": 18,
+          "union_jobs": 411
+        },
+        "either_beyond_plus_five": {
+          "jobs": 117,
+          "new_jobs": 23,
+          "pairs": 298,
+          "projects": 20,
+          "union_jobs": 402
+        },
+        "full": {
+          "jobs": 249,
+          "pairs": 984,
+          "projects": 34
+        },
+        "full_beyond_combined": {
+          "jobs": 135,
+          "new_jobs": 23,
+          "pairs": 504,
+          "projects": 20,
+          "union_jobs": 418
+        },
+        "full_beyond_discussions": {
+          "jobs": 162,
+          "new_jobs": 41,
+          "pairs": 637,
+          "projects": 22,
+          "union_jobs": 413
+        },
+        "full_beyond_history": {
+          "jobs": 135,
+          "new_jobs": 23,
+          "pairs": 504,
+          "projects": 20,
+          "union_jobs": 418
+        },
+        "full_beyond_plus_five": {
+          "jobs": 156,
+          "new_jobs": 35,
+          "pairs": 611,
+          "projects": 22,
+          "union_jobs": 414
+        },
+        "history": {
+          "jobs": 395,
+          "pairs": 811,
+          "projects": 41
+        },
+        "lookup": {
+          "jobs": 179,
+          "pairs": 488,
+          "projects": 29
+        },
+        "lookup_beyond_combined": {
+          "jobs": 107,
+          "new_jobs": 16,
+          "pairs": 268,
+          "projects": 18,
+          "union_jobs": 411
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 125,
+          "new_jobs": 29,
+          "pairs": 321,
+          "projects": 20,
+          "union_jobs": 401
+        },
+        "lookup_beyond_history": {
+          "jobs": 107,
+          "new_jobs": 16,
+          "pairs": 268,
+          "projects": 18,
+          "union_jobs": 411
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 117,
+          "new_jobs": 23,
+          "pairs": 298,
+          "projects": 20,
+          "union_jobs": 402
+        },
+        "plus_five": {
+          "jobs": 379,
+          "pairs": 695,
+          "projects": 41
+        },
+        "read": {
+          "jobs": 55,
+          "pairs": 62,
+          "projects": 22
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 395
+        },
+        "read_beyond_discussions": {
+          "jobs": 25,
+          "new_jobs": 6,
+          "pairs": 26,
+          "projects": 9,
+          "union_jobs": 378
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 395
+        },
+        "read_beyond_plus_five": {
+          "jobs": 9,
+          "new_jobs": 1,
+          "pairs": 9,
+          "projects": 6,
+          "union_jobs": 380
+        },
+        "recent": {
+          "jobs": 183,
+          "pairs": 287,
+          "projects": 37
+        },
+        "search": {
+          "jobs": 370,
+          "pairs": 662,
+          "projects": 41
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 496,
+          "pairs": 1924,
+          "projects": 41
+        }
+      },
+      "revise": {
+        "all_lines": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "any_line": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "blame": {
+          "jobs": 22,
+          "pairs": 22,
+          "projects": 14
+        },
+        "discussions": {
+          "jobs": 39,
+          "pairs": 42,
+          "projects": 21
+        },
+        "either": {
+          "jobs": 25,
+          "pairs": 28,
+          "projects": 14
+        },
+        "either_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 48
+        },
+        "either_beyond_discussions": {
+          "jobs": 9,
+          "new_jobs": 8,
+          "pairs": 10,
+          "projects": 6,
+          "union_jobs": 47
+        },
+        "either_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 48
+        },
+        "either_beyond_plus_five": {
+          "jobs": 4,
+          "new_jobs": 4,
+          "pairs": 5,
+          "projects": 3,
+          "union_jobs": 48
+        },
+        "full": {
+          "jobs": 31,
+          "pairs": 35,
+          "projects": 16
+        },
+        "full_beyond_combined": {
+          "jobs": 4,
+          "new_jobs": 3,
+          "pairs": 4,
+          "projects": 2,
+          "union_jobs": 49
+        },
+        "full_beyond_discussions": {
+          "jobs": 10,
+          "new_jobs": 9,
+          "pairs": 12,
+          "projects": 6,
+          "union_jobs": 48
+        },
+        "full_beyond_history": {
+          "jobs": 4,
+          "new_jobs": 3,
+          "pairs": 4,
+          "projects": 2,
+          "union_jobs": 49
+        },
+        "full_beyond_plus_five": {
+          "jobs": 5,
+          "new_jobs": 5,
+          "pairs": 7,
+          "projects": 3,
+          "union_jobs": 49
+        },
+        "history": {
+          "jobs": 46,
+          "pairs": 52,
+          "projects": 22
+        },
+        "lookup": {
+          "jobs": 25,
+          "pairs": 28,
+          "projects": 14
+        },
+        "lookup_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 48
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 9,
+          "new_jobs": 8,
+          "pairs": 10,
+          "projects": 6,
+          "union_jobs": 47
+        },
+        "lookup_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 48
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 4,
+          "new_jobs": 4,
+          "pairs": 5,
+          "projects": 3,
+          "union_jobs": 48
+        },
+        "plus_five": {
+          "jobs": 44,
+          "pairs": 48,
+          "projects": 21
+        },
+        "read": {
+          "jobs": 13,
+          "pairs": 13,
+          "projects": 11
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 46
+        },
+        "read_beyond_discussions": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 3,
+          "union_jobs": 41
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 46
+        },
+        "read_beyond_plus_five": {
+          "jobs": 1,
+          "new_jobs": 1,
+          "pairs": 1,
+          "projects": 1,
+          "union_jobs": 45
+        },
+        "recent": {
+          "jobs": 19,
+          "pairs": 19,
+          "projects": 15
+        },
+        "search": {
+          "jobs": 37,
+          "pairs": 40,
+          "projects": 20
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 56,
+          "pairs": 64,
+          "projects": 23
+        }
+      },
+      "single": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "blame": {
+          "jobs": 5,
+          "pairs": 5,
+          "projects": 5
+        },
+        "discussions": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "either": {
+          "jobs": 3,
+          "pairs": 3,
+          "projects": 3
+        },
+        "either_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full": {
+          "jobs": 6,
+          "pairs": 6,
+          "projects": 5
+        },
+        "full_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "history": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "lookup": {
+          "jobs": 3,
+          "pairs": 3,
+          "projects": 3
+        },
+        "lookup_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "plus_five": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "read": {
+          "jobs": 2,
+          "pairs": 2,
+          "projects": 2
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "recent": {
+          "jobs": 8,
+          "pairs": 8,
+          "projects": 8
+        },
+        "search": {
+          "jobs": 16,
+          "pairs": 16,
+          "projects": 12
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 19,
+          "pairs": 19,
+          "projects": 13
+        }
+      },
+      "unreviewed": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "blame": {
+          "jobs": 85,
+          "pairs": 96,
+          "projects": 22
+        },
+        "discussions": {
+          "jobs": 806,
+          "pairs": 2298,
+          "projects": 45
+        },
+        "either": {
+          "jobs": 217,
+          "pairs": 424,
+          "projects": 28
+        },
+        "either_beyond_combined": {
+          "jobs": 144,
+          "new_jobs": 8,
+          "pairs": 292,
+          "projects": 22,
+          "union_jobs": 824
+        },
+        "either_beyond_discussions": {
+          "jobs": 164,
+          "new_jobs": 12,
+          "pairs": 336,
+          "projects": 23,
+          "union_jobs": 818
+        },
+        "either_beyond_history": {
+          "jobs": 144,
+          "new_jobs": 8,
+          "pairs": 292,
+          "projects": 22,
+          "union_jobs": 824
+        },
+        "either_beyond_plus_five": {
+          "jobs": 157,
+          "new_jobs": 12,
+          "pairs": 323,
+          "projects": 23,
+          "union_jobs": 818
+        },
+        "full": {
+          "jobs": 332,
+          "pairs": 1078,
+          "projects": 33
+        },
+        "full_beyond_combined": {
+          "jobs": 215,
+          "new_jobs": 9,
+          "pairs": 693,
+          "projects": 25,
+          "union_jobs": 825
+        },
+        "full_beyond_discussions": {
+          "jobs": 249,
+          "new_jobs": 15,
+          "pairs": 844,
+          "projects": 27,
+          "union_jobs": 821
+        },
+        "full_beyond_history": {
+          "jobs": 215,
+          "new_jobs": 9,
+          "pairs": 693,
+          "projects": 25,
+          "union_jobs": 825
+        },
+        "full_beyond_plus_five": {
+          "jobs": 246,
+          "new_jobs": 15,
+          "pairs": 829,
+          "projects": 27,
+          "union_jobs": 821
+        },
+        "history": {
+          "jobs": 816,
+          "pairs": 2520,
+          "projects": 45
+        },
+        "lookup": {
+          "jobs": 217,
+          "pairs": 424,
+          "projects": 28
+        },
+        "lookup_beyond_combined": {
+          "jobs": 144,
+          "new_jobs": 8,
+          "pairs": 292,
+          "projects": 22,
+          "union_jobs": 824
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 164,
+          "new_jobs": 12,
+          "pairs": 336,
+          "projects": 23,
+          "union_jobs": 818
+        },
+        "lookup_beyond_history": {
+          "jobs": 144,
+          "new_jobs": 8,
+          "pairs": 292,
+          "projects": 22,
+          "union_jobs": 824
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 157,
+          "new_jobs": 12,
+          "pairs": 323,
+          "projects": 23,
+          "union_jobs": 818
+        },
+        "plus_five": {
+          "jobs": 806,
+          "pairs": 2321,
+          "projects": 45
+        },
+        "read": {
+          "jobs": 49,
+          "pairs": 51,
+          "projects": 15
+        },
+        "read_beyond_combined": {
+          "jobs": 2,
+          "new_jobs": 0,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 816
+        },
+        "read_beyond_discussions": {
+          "jobs": 29,
+          "new_jobs": 2,
+          "pairs": 30,
+          "projects": 12,
+          "union_jobs": 808
+        },
+        "read_beyond_history": {
+          "jobs": 2,
+          "new_jobs": 0,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 816
+        },
+        "read_beyond_plus_five": {
+          "jobs": 18,
+          "new_jobs": 2,
+          "pairs": 19,
+          "projects": 10,
+          "union_jobs": 808
+        },
+        "recent": {
+          "jobs": 227,
+          "pairs": 307,
+          "projects": 30
+        },
+        "search": {
+          "jobs": 806,
+          "pairs": 2296,
+          "projects": 45
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 850,
+          "pairs": 17474,
+          "projects": 45
+        }
+      },
+      "work": {
+        "blame": 8801,
+        "chars": 167591,
+        "either": 912,
+        "five": 4530,
+        "full": 2062,
+        "git": 16698,
+        "lines": 59208,
+        "lookup": 912,
+        "read": 113,
+        "reads": 2856,
+        "recent": 10610,
+        "startup": 0,
+        "warnings": 673
+      }
+    },
+    "matched": {
+      "all": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 94,
+          "pairs": 114,
+          "projects": 24
+        },
+        "discussions": {
+          "jobs": 876,
+          "pairs": 2963,
+          "projects": 48
+        },
+        "either": {
+          "jobs": 201,
+          "pairs": 528,
+          "projects": 31
+        },
+        "either_beyond_combined": {
+          "jobs": 131,
+          "new_jobs": 4,
+          "pairs": 331,
+          "projects": 21,
+          "union_jobs": 884
+        },
+        "either_beyond_discussions": {
+          "jobs": 149,
+          "new_jobs": 5,
+          "pairs": 377,
+          "projects": 23,
+          "union_jobs": 881
+        },
+        "either_beyond_history": {
+          "jobs": 131,
+          "new_jobs": 4,
+          "pairs": 331,
+          "projects": 21,
+          "union_jobs": 884
+        },
+        "either_beyond_plus_five": {
+          "jobs": 136,
+          "new_jobs": 5,
+          "pairs": 356,
+          "projects": 22,
+          "union_jobs": 881
+        },
+        "full": {
+          "jobs": 297,
+          "pairs": 1193,
+          "projects": 38
+        },
+        "full_beyond_combined": {
+          "jobs": 183,
+          "new_jobs": 5,
+          "pairs": 704,
+          "projects": 25,
+          "union_jobs": 885
+        },
+        "full_beyond_discussions": {
+          "jobs": 214,
+          "new_jobs": 7,
+          "pairs": 846,
+          "projects": 27,
+          "union_jobs": 883
+        },
+        "full_beyond_history": {
+          "jobs": 183,
+          "new_jobs": 5,
+          "pairs": 704,
+          "projects": 25,
+          "union_jobs": 885
+        },
+        "full_beyond_plus_five": {
+          "jobs": 205,
+          "new_jobs": 7,
+          "pairs": 823,
+          "projects": 26,
+          "union_jobs": 883
+        },
+        "history": {
+          "jobs": 880,
+          "pairs": 3151,
+          "projects": 48
+        },
+        "lookup": {
+          "jobs": 201,
+          "pairs": 528,
+          "projects": 31
+        },
+        "lookup_beyond_combined": {
+          "jobs": 131,
+          "new_jobs": 4,
+          "pairs": 331,
+          "projects": 21,
+          "union_jobs": 884
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 149,
+          "new_jobs": 5,
+          "pairs": 377,
+          "projects": 23,
+          "union_jobs": 881
+        },
+        "lookup_beyond_history": {
+          "jobs": 131,
+          "new_jobs": 4,
+          "pairs": 331,
+          "projects": 21,
+          "union_jobs": 884
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 136,
+          "new_jobs": 5,
+          "pairs": 356,
+          "projects": 22,
+          "union_jobs": 881
+        },
+        "plus_five": {
+          "jobs": 876,
+          "pairs": 2998,
+          "projects": 48
+        },
+        "read": {
+          "jobs": 53,
+          "pairs": 59,
+          "projects": 18
+        },
+        "read_beyond_combined": {
+          "jobs": 1,
+          "new_jobs": 0,
+          "pairs": 1,
+          "projects": 1,
+          "union_jobs": 880
+        },
+        "read_beyond_discussions": {
+          "jobs": 28,
+          "new_jobs": 0,
+          "pairs": 28,
+          "projects": 10,
+          "union_jobs": 876
+        },
+        "read_beyond_history": {
+          "jobs": 1,
+          "new_jobs": 0,
+          "pairs": 1,
+          "projects": 1,
+          "union_jobs": 880
+        },
+        "read_beyond_plus_five": {
+          "jobs": 10,
+          "new_jobs": 0,
+          "pairs": 10,
+          "projects": 7,
+          "union_jobs": 876
+        },
+        "recent": {
+          "jobs": 219,
+          "pairs": 320,
+          "projects": 39
+        },
+        "search": {
+          "jobs": 876,
+          "pairs": 2958,
+          "projects": 48
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 899,
+          "pairs": 19398,
+          "projects": 48
+        }
+      },
+      "code": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 24,
+          "pairs": 27,
+          "projects": 13
+        },
+        "discussions": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "either": {
+          "jobs": 48,
+          "pairs": 78,
+          "projects": 16
+        },
+        "either_beyond_combined": {
+          "jobs": 23,
+          "new_jobs": 9,
+          "pairs": 33,
+          "projects": 8,
+          "union_jobs": 147
+        },
+        "either_beyond_discussions": {
+          "jobs": 30,
+          "new_jobs": 15,
+          "pairs": 45,
+          "projects": 10,
+          "union_jobs": 142
+        },
+        "either_beyond_history": {
+          "jobs": 23,
+          "new_jobs": 9,
+          "pairs": 33,
+          "projects": 8,
+          "union_jobs": 147
+        },
+        "either_beyond_plus_five": {
+          "jobs": 26,
+          "new_jobs": 12,
+          "pairs": 38,
+          "projects": 9,
+          "union_jobs": 144
+        },
+        "full": {
+          "jobs": 73,
+          "pairs": 141,
+          "projects": 19
+        },
+        "full_beyond_combined": {
+          "jobs": 30,
+          "new_jobs": 13,
+          "pairs": 50,
+          "projects": 9,
+          "union_jobs": 151
+        },
+        "full_beyond_discussions": {
+          "jobs": 41,
+          "new_jobs": 22,
+          "pairs": 79,
+          "projects": 13,
+          "union_jobs": 149
+        },
+        "full_beyond_history": {
+          "jobs": 30,
+          "new_jobs": 13,
+          "pairs": 50,
+          "projects": 9,
+          "union_jobs": 151
+        },
+        "full_beyond_plus_five": {
+          "jobs": 36,
+          "new_jobs": 18,
+          "pairs": 71,
+          "projects": 12,
+          "union_jobs": 150
+        },
+        "history": {
+          "jobs": 138,
+          "pairs": 201,
+          "projects": 33
+        },
+        "lookup": {
+          "jobs": 48,
+          "pairs": 78,
+          "projects": 16
+        },
+        "lookup_beyond_combined": {
+          "jobs": 23,
+          "new_jobs": 9,
+          "pairs": 33,
+          "projects": 8,
+          "union_jobs": 147
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 30,
+          "new_jobs": 15,
+          "pairs": 45,
+          "projects": 10,
+          "union_jobs": 142
+        },
+        "lookup_beyond_history": {
+          "jobs": 23,
+          "new_jobs": 9,
+          "pairs": 33,
+          "projects": 8,
+          "union_jobs": 147
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 26,
+          "new_jobs": 12,
+          "pairs": 38,
+          "projects": 9,
+          "union_jobs": 144
+        },
+        "plus_five": {
+          "jobs": 132,
+          "pairs": 176,
+          "projects": 33
+        },
+        "read": {
+          "jobs": 15,
+          "pairs": 17,
+          "projects": 8
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 138
+        },
+        "read_beyond_discussions": {
+          "jobs": 8,
+          "new_jobs": 3,
+          "pairs": 8,
+          "projects": 5,
+          "union_jobs": 130
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 138
+        },
+        "read_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 133
+        },
+        "recent": {
+          "jobs": 48,
+          "pairs": 69,
+          "projects": 17
+        },
+        "search": {
+          "jobs": 127,
+          "pairs": 167,
+          "projects": 33
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 201,
+          "pairs": 334,
+          "projects": 33
+        }
+      },
+      "decision": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 42,
+          "pairs": 47,
+          "projects": 18
+        },
+        "discussions": {
+          "jobs": 162,
+          "pairs": 215,
+          "projects": 36
+        },
+        "either": {
+          "jobs": 63,
+          "pairs": 98,
+          "projects": 22
+        },
+        "either_beyond_combined": {
+          "jobs": 25,
+          "new_jobs": 10,
+          "pairs": 36,
+          "projects": 10,
+          "union_jobs": 184
+        },
+        "either_beyond_discussions": {
+          "jobs": 35,
+          "new_jobs": 16,
+          "pairs": 52,
+          "projects": 12,
+          "union_jobs": 178
+        },
+        "either_beyond_history": {
+          "jobs": 25,
+          "new_jobs": 10,
+          "pairs": 36,
+          "projects": 10,
+          "union_jobs": 184
+        },
+        "either_beyond_plus_five": {
+          "jobs": 29,
+          "new_jobs": 13,
+          "pairs": 42,
+          "projects": 11,
+          "union_jobs": 180
+        },
+        "full": {
+          "jobs": 94,
+          "pairs": 171,
+          "projects": 24
+        },
+        "full_beyond_combined": {
+          "jobs": 34,
+          "new_jobs": 15,
+          "pairs": 55,
+          "projects": 12,
+          "union_jobs": 189
+        },
+        "full_beyond_discussions": {
+          "jobs": 50,
+          "new_jobs": 26,
+          "pairs": 90,
+          "projects": 16,
+          "union_jobs": 188
+        },
+        "full_beyond_history": {
+          "jobs": 34,
+          "new_jobs": 15,
+          "pairs": 55,
+          "projects": 12,
+          "union_jobs": 189
+        },
+        "full_beyond_plus_five": {
+          "jobs": 43,
+          "new_jobs": 22,
+          "pairs": 79,
+          "projects": 15,
+          "union_jobs": 189
+        },
+        "history": {
+          "jobs": 174,
+          "pairs": 256,
+          "projects": 36
+        },
+        "lookup": {
+          "jobs": 63,
+          "pairs": 98,
+          "projects": 22
+        },
+        "lookup_beyond_combined": {
+          "jobs": 25,
+          "new_jobs": 10,
+          "pairs": 36,
+          "projects": 10,
+          "union_jobs": 184
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 35,
+          "new_jobs": 16,
+          "pairs": 52,
+          "projects": 12,
+          "union_jobs": 178
+        },
+        "lookup_beyond_history": {
+          "jobs": 25,
+          "new_jobs": 10,
+          "pairs": 36,
+          "projects": 10,
+          "union_jobs": 184
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 29,
+          "new_jobs": 13,
+          "pairs": 42,
+          "projects": 11,
+          "union_jobs": 180
+        },
+        "plus_five": {
+          "jobs": 167,
+          "pairs": 228,
+          "projects": 36
+        },
+        "read": {
+          "jobs": 25,
+          "pairs": 27,
+          "projects": 15
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 174
+        },
+        "read_beyond_discussions": {
+          "jobs": 10,
+          "new_jobs": 4,
+          "pairs": 10,
+          "projects": 6,
+          "union_jobs": 166
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 174
+        },
+        "read_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 168
+        },
+        "recent": {
+          "jobs": 64,
+          "pairs": 89,
+          "projects": 20
+        },
+        "search": {
+          "jobs": 160,
+          "pairs": 213,
+          "projects": 36
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 245,
+          "pairs": 411,
+          "projects": 37
+        }
+      },
+      "marked": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 2,
+          "pairs": 2,
+          "projects": 2
+        },
+        "blame": {
+          "jobs": 20,
+          "pairs": 21,
+          "projects": 11
+        },
+        "discussions": {
+          "jobs": 68,
+          "pairs": 77,
+          "projects": 24
+        },
+        "either": {
+          "jobs": 22,
+          "pairs": 28,
+          "projects": 11
+        },
+        "either_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 1,
+          "pairs": 5,
+          "projects": 2,
+          "union_jobs": 75
+        },
+        "either_beyond_discussions": {
+          "jobs": 7,
+          "new_jobs": 4,
+          "pairs": 11,
+          "projects": 5,
+          "union_jobs": 72
+        },
+        "either_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 1,
+          "pairs": 5,
+          "projects": 2,
+          "union_jobs": 75
+        },
+        "either_beyond_plus_five": {
+          "jobs": 4,
+          "new_jobs": 1,
+          "pairs": 6,
+          "projects": 3,
+          "union_jobs": 72
+        },
+        "full": {
+          "jobs": 42,
+          "pairs": 59,
+          "projects": 18
+        },
+        "full_beyond_combined": {
+          "jobs": 5,
+          "new_jobs": 2,
+          "pairs": 9,
+          "projects": 4,
+          "union_jobs": 76
+        },
+        "full_beyond_discussions": {
+          "jobs": 12,
+          "new_jobs": 7,
+          "pairs": 21,
+          "projects": 7,
+          "union_jobs": 75
+        },
+        "full_beyond_history": {
+          "jobs": 5,
+          "new_jobs": 2,
+          "pairs": 9,
+          "projects": 4,
+          "union_jobs": 76
+        },
+        "full_beyond_plus_five": {
+          "jobs": 9,
+          "new_jobs": 4,
+          "pairs": 16,
+          "projects": 6,
+          "union_jobs": 75
+        },
+        "history": {
+          "jobs": 74,
+          "pairs": 91,
+          "projects": 24
+        },
+        "lookup": {
+          "jobs": 22,
+          "pairs": 28,
+          "projects": 11
+        },
+        "lookup_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 1,
+          "pairs": 5,
+          "projects": 2,
+          "union_jobs": 75
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 7,
+          "new_jobs": 4,
+          "pairs": 11,
+          "projects": 5,
+          "union_jobs": 72
+        },
+        "lookup_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 1,
+          "pairs": 5,
+          "projects": 2,
+          "union_jobs": 75
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 4,
+          "new_jobs": 1,
+          "pairs": 6,
+          "projects": 3,
+          "union_jobs": 72
+        },
+        "plus_five": {
+          "jobs": 71,
+          "pairs": 83,
+          "projects": 24
+        },
+        "read": {
+          "jobs": 10,
+          "pairs": 11,
+          "projects": 7
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 74
+        },
+        "read_beyond_discussions": {
+          "jobs": 4,
+          "new_jobs": 2,
+          "pairs": 4,
+          "projects": 2,
+          "union_jobs": 70
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 74
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 71
+        },
+        "recent": {
+          "jobs": 33,
+          "pairs": 35,
+          "projects": 16
+        },
+        "search": {
+          "jobs": 65,
+          "pairs": 72,
+          "projects": 24
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 90,
+          "pairs": 119,
+          "projects": 26
+        }
+      },
+      "preserve": {
+        "all_lines": {
+          "jobs": 5,
+          "pairs": 6,
+          "projects": 4
+        },
+        "any_line": {
+          "jobs": 7,
+          "pairs": 8,
+          "projects": 4
+        },
+        "blame": {
+          "jobs": 29,
+          "pairs": 32,
+          "projects": 16
+        },
+        "discussions": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "either": {
+          "jobs": 51,
+          "pairs": 78,
+          "projects": 18
+        },
+        "either_beyond_combined": {
+          "jobs": 23,
+          "new_jobs": 12,
+          "pairs": 34,
+          "projects": 10,
+          "union_jobs": 156
+        },
+        "either_beyond_discussions": {
+          "jobs": 32,
+          "new_jobs": 19,
+          "pairs": 46,
+          "projects": 12,
+          "union_jobs": 150
+        },
+        "either_beyond_history": {
+          "jobs": 23,
+          "new_jobs": 12,
+          "pairs": 34,
+          "projects": 10,
+          "union_jobs": 156
+        },
+        "either_beyond_plus_five": {
+          "jobs": 28,
+          "new_jobs": 17,
+          "pairs": 39,
+          "projects": 11,
+          "union_jobs": 152
+        },
+        "full": {
+          "jobs": 80,
+          "pairs": 145,
+          "projects": 22
+        },
+        "full_beyond_combined": {
+          "jobs": 31,
+          "new_jobs": 16,
+          "pairs": 52,
+          "projects": 12,
+          "union_jobs": 160
+        },
+        "full_beyond_discussions": {
+          "jobs": 47,
+          "new_jobs": 28,
+          "pairs": 82,
+          "projects": 16,
+          "union_jobs": 159
+        },
+        "full_beyond_history": {
+          "jobs": 31,
+          "new_jobs": 16,
+          "pairs": 52,
+          "projects": 12,
+          "union_jobs": 160
+        },
+        "full_beyond_plus_five": {
+          "jobs": 42,
+          "new_jobs": 25,
+          "pairs": 74,
+          "projects": 15,
+          "union_jobs": 160
+        },
+        "history": {
+          "jobs": 144,
+          "pairs": 208,
+          "projects": 34
+        },
+        "lookup": {
+          "jobs": 51,
+          "pairs": 78,
+          "projects": 18
+        },
+        "lookup_beyond_combined": {
+          "jobs": 23,
+          "new_jobs": 12,
+          "pairs": 34,
+          "projects": 10,
+          "union_jobs": 156
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 32,
+          "new_jobs": 19,
+          "pairs": 46,
+          "projects": 12,
+          "union_jobs": 150
+        },
+        "lookup_beyond_history": {
+          "jobs": 23,
+          "new_jobs": 12,
+          "pairs": 34,
+          "projects": 10,
+          "union_jobs": 156
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 28,
+          "new_jobs": 17,
+          "pairs": 39,
+          "projects": 11,
+          "union_jobs": 152
+        },
+        "plus_five": {
+          "jobs": 135,
+          "pairs": 182,
+          "projects": 34
+        },
+        "read": {
+          "jobs": 15,
+          "pairs": 17,
+          "projects": 8
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 144
+        },
+        "read_beyond_discussions": {
+          "jobs": 8,
+          "new_jobs": 3,
+          "pairs": 8,
+          "projects": 5,
+          "union_jobs": 134
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 144
+        },
+        "read_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 136
+        },
+        "recent": {
+          "jobs": 52,
+          "pairs": 74,
+          "projects": 19
+        },
+        "search": {
+          "jobs": 131,
+          "pairs": 173,
+          "projects": 34
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 212,
+          "pairs": 347,
+          "projects": 35
+        }
+      },
+      "reviewed": {
+        "all_lines": {
+          "jobs": 6,
+          "pairs": 7,
+          "projects": 5
+        },
+        "any_line": {
+          "jobs": 8,
+          "pairs": 9,
+          "projects": 5
+        },
+        "blame": {
+          "jobs": 66,
+          "pairs": 80,
+          "projects": 22
+        },
+        "discussions": {
+          "jobs": 372,
+          "pairs": 665,
+          "projects": 41
+        },
+        "either": {
+          "jobs": 126,
+          "pairs": 345,
+          "projects": 27
+        },
+        "either_beyond_combined": {
+          "jobs": 72,
+          "new_jobs": 8,
+          "pairs": 201,
+          "projects": 16,
+          "union_jobs": 396
+        },
+        "either_beyond_discussions": {
+          "jobs": 86,
+          "new_jobs": 17,
+          "pairs": 233,
+          "projects": 18,
+          "union_jobs": 389
+        },
+        "either_beyond_history": {
+          "jobs": 72,
+          "new_jobs": 8,
+          "pairs": 201,
+          "projects": 16,
+          "union_jobs": 396
+        },
+        "either_beyond_plus_five": {
+          "jobs": 78,
+          "new_jobs": 13,
+          "pairs": 217,
+          "projects": 17,
+          "union_jobs": 390
+        },
+        "full": {
+          "jobs": 175,
+          "pairs": 716,
+          "projects": 31
+        },
+        "full_beyond_combined": {
+          "jobs": 93,
+          "new_jobs": 11,
+          "pairs": 384,
+          "projects": 17,
+          "union_jobs": 399
+        },
+        "full_beyond_discussions": {
+          "jobs": 112,
+          "new_jobs": 24,
+          "pairs": 472,
+          "projects": 19,
+          "union_jobs": 396
+        },
+        "full_beyond_history": {
+          "jobs": 93,
+          "new_jobs": 11,
+          "pairs": 384,
+          "projects": 17,
+          "union_jobs": 399
+        },
+        "full_beyond_plus_five": {
+          "jobs": 106,
+          "new_jobs": 20,
+          "pairs": 454,
+          "projects": 18,
+          "union_jobs": 397
+        },
+        "history": {
+          "jobs": 388,
+          "pairs": 765,
+          "projects": 41
+        },
+        "lookup": {
+          "jobs": 126,
+          "pairs": 345,
+          "projects": 27
+        },
+        "lookup_beyond_combined": {
+          "jobs": 72,
+          "new_jobs": 8,
+          "pairs": 201,
+          "projects": 16,
+          "union_jobs": 396
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 86,
+          "new_jobs": 17,
+          "pairs": 233,
+          "projects": 18,
+          "union_jobs": 389
+        },
+        "lookup_beyond_history": {
+          "jobs": 72,
+          "new_jobs": 8,
+          "pairs": 201,
+          "projects": 16,
+          "union_jobs": 396
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 78,
+          "new_jobs": 13,
+          "pairs": 217,
+          "projects": 17,
+          "union_jobs": 390
+        },
+        "plus_five": {
+          "jobs": 377,
+          "pairs": 688,
+          "projects": 41
+        },
+        "read": {
+          "jobs": 40,
+          "pairs": 45,
+          "projects": 17
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 388
+        },
+        "read_beyond_discussions": {
+          "jobs": 18,
+          "new_jobs": 4,
+          "pairs": 18,
+          "projects": 8,
+          "union_jobs": 376
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 388
+        },
+        "read_beyond_plus_five": {
+          "jobs": 5,
+          "new_jobs": 0,
+          "pairs": 5,
+          "projects": 4,
+          "union_jobs": 377
+        },
+        "recent": {
+          "jobs": 132,
+          "pairs": 200,
+          "projects": 35
+        },
+        "search": {
+          "jobs": 370,
+          "pairs": 662,
+          "projects": 41
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 496,
+          "pairs": 1924,
+          "projects": 41
+        }
+      },
+      "revise": {
+        "all_lines": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "any_line": {
+          "jobs": 1,
+          "pairs": 1,
+          "projects": 1
+        },
+        "blame": {
+          "jobs": 15,
+          "pairs": 15,
+          "projects": 10
+        },
+        "discussions": {
+          "jobs": 39,
+          "pairs": 42,
+          "projects": 21
+        },
+        "either": {
+          "jobs": 17,
+          "pairs": 20,
+          "projects": 12
+        },
+        "either_beyond_combined": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "either_beyond_discussions": {
+          "jobs": 5,
+          "new_jobs": 4,
+          "pairs": 6,
+          "projects": 5,
+          "union_jobs": 43
+        },
+        "either_beyond_history": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "either_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "full": {
+          "jobs": 22,
+          "pairs": 26,
+          "projects": 14
+        },
+        "full_beyond_combined": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 45
+        },
+        "full_beyond_discussions": {
+          "jobs": 6,
+          "new_jobs": 5,
+          "pairs": 8,
+          "projects": 5,
+          "union_jobs": 44
+        },
+        "full_beyond_history": {
+          "jobs": 3,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 45
+        },
+        "full_beyond_plus_five": {
+          "jobs": 3,
+          "new_jobs": 3,
+          "pairs": 5,
+          "projects": 2,
+          "union_jobs": 45
+        },
+        "history": {
+          "jobs": 43,
+          "pairs": 48,
+          "projects": 22
+        },
+        "lookup": {
+          "jobs": 17,
+          "pairs": 20,
+          "projects": 12
+        },
+        "lookup_beyond_combined": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 5,
+          "new_jobs": 4,
+          "pairs": 6,
+          "projects": 5,
+          "union_jobs": 43
+        },
+        "lookup_beyond_history": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 2,
+          "new_jobs": 2,
+          "pairs": 3,
+          "projects": 2,
+          "union_jobs": 44
+        },
+        "plus_five": {
+          "jobs": 42,
+          "pairs": 46,
+          "projects": 22
+        },
+        "read": {
+          "jobs": 10,
+          "pairs": 10,
+          "projects": 9
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 43
+        },
+        "read_beyond_discussions": {
+          "jobs": 2,
+          "new_jobs": 1,
+          "pairs": 2,
+          "projects": 2,
+          "union_jobs": 40
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 43
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 42
+        },
+        "recent": {
+          "jobs": 15,
+          "pairs": 15,
+          "projects": 12
+        },
+        "search": {
+          "jobs": 37,
+          "pairs": 40,
+          "projects": 20
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 56,
+          "pairs": 64,
+          "projects": 23
+        }
+      },
+      "single": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "blame": {
+          "jobs": 2,
+          "pairs": 2,
+          "projects": 2
+        },
+        "discussions": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "either": {
+          "jobs": 3,
+          "pairs": 3,
+          "projects": 3
+        },
+        "either_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "either_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full": {
+          "jobs": 5,
+          "pairs": 5,
+          "projects": 4
+        },
+        "full_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "full_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "history": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "lookup": {
+          "jobs": 3,
+          "pairs": 3,
+          "projects": 3
+        },
+        "lookup_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "plus_five": {
+          "jobs": 18,
+          "pairs": 18,
+          "projects": 13
+        },
+        "read": {
+          "jobs": 2,
+          "pairs": 2,
+          "projects": 2
+        },
+        "read_beyond_combined": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_discussions": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_history": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "read_beyond_plus_five": {
+          "jobs": 0,
+          "new_jobs": 0,
+          "pairs": 0,
+          "projects": 0,
+          "union_jobs": 18
+        },
+        "recent": {
+          "jobs": 5,
+          "pairs": 5,
+          "projects": 5
+        },
+        "search": {
+          "jobs": 16,
+          "pairs": 16,
+          "projects": 12
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 19,
+          "pairs": 19,
+          "projects": 13
+        }
+      },
+      "unreviewed": {
+        "all_lines": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "any_line": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "blame": {
+          "jobs": 32,
+          "pairs": 34,
+          "projects": 13
+        },
+        "discussions": {
+          "jobs": 806,
+          "pairs": 2298,
+          "projects": 45
+        },
+        "either": {
+          "jobs": 100,
+          "pairs": 183,
+          "projects": 19
+        },
+        "either_beyond_combined": {
+          "jobs": 69,
+          "new_jobs": 6,
+          "pairs": 130,
+          "projects": 13,
+          "union_jobs": 815
+        },
+        "either_beyond_discussions": {
+          "jobs": 77,
+          "new_jobs": 6,
+          "pairs": 144,
+          "projects": 14,
+          "union_jobs": 812
+        },
+        "either_beyond_history": {
+          "jobs": 69,
+          "new_jobs": 6,
+          "pairs": 130,
+          "projects": 13,
+          "union_jobs": 815
+        },
+        "either_beyond_plus_five": {
+          "jobs": 72,
+          "new_jobs": 6,
+          "pairs": 139,
+          "projects": 14,
+          "union_jobs": 812
+        },
+        "full": {
+          "jobs": 165,
+          "pairs": 477,
+          "projects": 26
+        },
+        "full_beyond_combined": {
+          "jobs": 108,
+          "new_jobs": 7,
+          "pairs": 320,
+          "projects": 18,
+          "union_jobs": 816
+        },
+        "full_beyond_discussions": {
+          "jobs": 126,
+          "new_jobs": 8,
+          "pairs": 374,
+          "projects": 19,
+          "union_jobs": 814
+        },
+        "full_beyond_history": {
+          "jobs": 108,
+          "new_jobs": 7,
+          "pairs": 320,
+          "projects": 18,
+          "union_jobs": 816
+        },
+        "full_beyond_plus_five": {
+          "jobs": 122,
+          "new_jobs": 8,
+          "pairs": 369,
+          "projects": 19,
+          "union_jobs": 814
+        },
+        "history": {
+          "jobs": 809,
+          "pairs": 2386,
+          "projects": 45
+        },
+        "lookup": {
+          "jobs": 100,
+          "pairs": 183,
+          "projects": 19
+        },
+        "lookup_beyond_combined": {
+          "jobs": 69,
+          "new_jobs": 6,
+          "pairs": 130,
+          "projects": 13,
+          "union_jobs": 815
+        },
+        "lookup_beyond_discussions": {
+          "jobs": 77,
+          "new_jobs": 6,
+          "pairs": 144,
+          "projects": 14,
+          "union_jobs": 812
+        },
+        "lookup_beyond_history": {
+          "jobs": 69,
+          "new_jobs": 6,
+          "pairs": 130,
+          "projects": 13,
+          "union_jobs": 815
+        },
+        "lookup_beyond_plus_five": {
+          "jobs": 72,
+          "new_jobs": 6,
+          "pairs": 139,
+          "projects": 14,
+          "union_jobs": 812
+        },
+        "plus_five": {
+          "jobs": 806,
+          "pairs": 2310,
+          "projects": 45
+        },
+        "read": {
+          "jobs": 14,
+          "pairs": 14,
+          "projects": 7
+        },
+        "read_beyond_combined": {
+          "jobs": 1,
+          "new_jobs": 0,
+          "pairs": 1,
+          "projects": 1,
+          "union_jobs": 809
+        },
+        "read_beyond_discussions": {
+          "jobs": 10,
+          "new_jobs": 0,
+          "pairs": 10,
+          "projects": 6,
+          "union_jobs": 806
+        },
+        "read_beyond_history": {
+          "jobs": 1,
+          "new_jobs": 0,
+          "pairs": 1,
+          "projects": 1,
+          "union_jobs": 809
+        },
+        "read_beyond_plus_five": {
+          "jobs": 5,
+          "new_jobs": 0,
+          "pairs": 5,
+          "projects": 5,
+          "union_jobs": 806
+        },
+        "recent": {
+          "jobs": 102,
+          "pairs": 120,
+          "projects": 25
+        },
+        "search": {
+          "jobs": 806,
+          "pairs": 2296,
+          "projects": 45
+        },
+        "startup": {
+          "jobs": 0,
+          "pairs": 0,
+          "projects": 0
+        },
+        "total": {
+          "jobs": 850,
+          "pairs": 17474,
+          "projects": 45
+        }
+      },
+      "work": {
+        "blame": 4439,
+        "chars": 89268,
+        "either": 528,
+        "five": 3279,
+        "full": 1193,
+        "git": 8703,
+        "lines": 29466,
+        "lookup": 528,
+        "read": 59,
+        "reads": 1419,
+        "recent": 5582,
+        "startup": 0,
+        "warnings": 355
+      }
+    }
+  },
+  "indexed": {
+    "blank": 82,
+    "blocks": 4216483,
+    "eligible": 461646,
+    "encoding": 47,
+    "entries": 711431,
+    "extension": 248465,
+    "large": 54,
+    "nonregular": 1213,
+    "over": 187,
+    "path": 6,
+    "tokens": 322581813
+  },
+  "n": 952
+}

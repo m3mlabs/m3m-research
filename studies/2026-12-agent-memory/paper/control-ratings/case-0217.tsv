@@ -1,0 +1,18 @@
+217	unrelated	-	G13 L12 R1	Parsing an Apex binding does not choose the flattened name of an aliased field.
+218	pointer	-	G23 L9 R1	Parser coordinates are relevant to diagnostics but a starting line does not identify the unexpected token.
+219	unrelated	-	G9 L11 R1	Bounds on a sequence of parsed tokens do not specify how to validate Unicode input.
+220	unrelated	-	G12 L22 R1	Normalizing API paths and assigning function tags are separate features.
+221	pointer	-	G45 L32 R1	Both use builds but the error for a typing target gives no rule for matching constructor aliases.
+222	pointer	-	G58 L17 R1	The parse error wrapper offers a diagnostic path without deciding which separator to suggest.
+223	pointer	-	G64 L42 R1	Unknown argument handling is shared but invalid byte handling gives no rule about defaults under error suppression.
+224	pointer	-	G20 L84 R1	Port naming checks relate to generated names without choosing a sorting order.
+225	unrelated	-	G14 L37 R1	Suppressing an interactive warning does not constrain preservation of coordinate indexes.
+226	unrelated	-	G83 L22 R1	Service creation naming and duplicate function handler detection are different checks.
+227	unrelated	-	G46 L8 R1	Completing an attribute class name is distinct from inferring the instance behind a class string.
+228	unrelated	-	G14 L30 R1	Valid input to set_index gives no rule for arithmetic on boolean weights.
+229	unrelated	-	G20 L50 R1	Wording of subcommand help is independent of filling defaults after an ignored error.
+230	unrelated	-	G107 L8 R1	Lexing a numeric dot is distinct from handling a malformed dotted call in expression conversion.
+231	pointer	-	G9 L40 R1	The template test shows how content renders but says nothing about registration of nested options.
+232	unrelated	-	G34 L19 R1	A zero-width value constructor is independent of resetting simulation time.
+233	unrelated	-	G135 L26 R1	Organizing examples gives no validity rule for a conditional with only an else branch.
+234	unrelated	-	G18 L9 R1	Inserting control flow braces does not decide the layout of a JSX angle bracket.

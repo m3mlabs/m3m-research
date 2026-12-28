@@ -1,0 +1,22 @@
+id,basis
+001bd5e67397,Both preview gates and schema entries removed. Adds a stable-mode test for both behaviors.
+163941c912d7,Promotes spacing and switches the fixture to stable mode.
+4df1e0f640c0,"Launches argument lists directly, with mocked fallback tests. Modified earlier tests still launch cat."
+4f0ab4a6cb7b,Retires both features and checks both former preview fixtures in stable mode.
+53f6b0947e18,Resolves the executable token and directly launches the list. Adds fallback cases with a process double.
+64146c790121,Uses a new usage exception and tests implicit versus explicit stdout and stderr behavior.
+721883ac2993,"Normalizes expression statements and tests nested strings, assigned values and changed content."
+76d7f79a7223,Adds a command resolver and separate missing-pager fallback checks.
+781f2cff27d0,Uses a usage exception and catches it in the empty retry. Adds explicit group and command help checks.
+7ecdc8a8d19b,Promotes the class spacing check with a stable fixture for full and stub classes.
+7ff37e0cd941,Counts non-edge lines on both sides of transformation and adds positive and rejection tests.
+8fb512d9ded7,Uses the original prefix and compares mixed whitespace in preview and stable modes.
+931e528fad05,Trims cell edges before masking and checks both magic types across blank line variants.
+9d9e4d0f2b28,Exits with 2 on empty input. Re-parses remaining arguments and tests commands and groups.
+a420512b9ef7,Recognizes a first string in additional AST blocks. Tests conditional and handler examples.
+bf88ce434764,Removes the owner restriction. Adds both formatter and equivalence checks.
+d180afa4994b,Promotes the non-stub class branch and exercises stable pyi formatting.
+d9c68815e4ea,"Adds preview-gated prefix extraction with space, tab and mixed comment cases."
+e90adad421e4,Promotes both formatting paths and adds checks without preview mode.
+edf50625dc64,"Adds a preview gate, prefix-based whitespace handling and stable-preserving fallback."
+f4e0161ad885,Strips whitespace-only edge lines in the magic transformer and exercises edge combinations.

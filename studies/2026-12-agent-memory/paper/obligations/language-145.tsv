@@ -1,0 +1,3 @@
+145	145 D15695.43,15695.48 N N - The issue distinguishes the requested sum of two from the weighted mean of one. A later bare comment fragment does not specify a sum.
+146	146 D!20442.53,20442.197,20442.199 N P20443.1 - Both subclasses work first. Applying the shown allOf pattern to each independently implies a separate required field for the second, though the issue asks for successful validation.
+147	147 D!20454.1 N N - The issue names the schema property for sets. This implies an array with unique items and the underlying item type but gives no concrete example.

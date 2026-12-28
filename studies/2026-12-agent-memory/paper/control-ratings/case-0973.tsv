@@ -1,0 +1,18 @@
+973	unrelated	-	G52 L61 R1	The visibility of a parenthesis node does not determine how to print diagnostics when the working directory is gone.
+974	pointer	-	G12 L16 R1	Both expose nested option group arguments, but the parent title rule provides no custom completion dispatch path.
+975	unrelated	-	G38 L97 R1	Gateway path naming is unrelated to wiring triggers into a Cognito user pool.
+976	unrelated	-	G11 L8 R1	Normalizing a URL path does not choose the endpoint associations of a private API.
+977	pointer	-	G33 L16 R1	The earlier expression builder consumes a source location but supplies no rule for mapping the final byte to a line.
+978	unrelated	-	G35 L31 R1	Availability of Zarr encoding helpers does not determine how Pydap signed bytes should be interpreted.
+979	unrelated	-	G63 L24 R1	Accepting a newline after catch has no effect on case class field visibility.
+980	unrelated	-	G23 L15 R1	The choice among nested fallback variables does not govern export of cached AWS credentials.
+981	preserve	code	G38 G40 B6484 B6485 B6486 L51 R1	Deferring command lowering must still produce a Core macro call containing the error for an unfinished command. Returning only the string would lose that structure.
+982	unrelated	-	G20 L68 R1	Deep expansion with a custom delimiter does not determine whether a log filter ARN matches.
+983	pointer	-	G188 G192 L12 L14 R1	Earlier IAM tests show references inside an array, but their template differs from the state definition requiring conversion into string placeholders.
+984	pointer	-	G19 G39 L11 L42 R1	The pytest plugin needs access to the inner test. Exposing it even on invalid tests does not establish how to pass the arguments of a wrapped valid one.
+985	unrelated	-	G314 L50 R1	List subtyping does not tell the generator whether a method must be static.
+986	unrelated	-	G199 L10 R1	Constructors inside traits are independent of infix operators following a newline.
+987	unrelated	-	G88 L12 L14 R1	Positional token counters do not decide whether a suggestion can modify an ignored option's value source.
+988	pointer	-	G70 L11 L12 R1	Both translate dimension mistakes into user diagnostics, but an unknown variable does not establish how to handle a list passed to transpose.
+989	pointer	-	G40 L8 L21 R1	Node positions feed expression line numbers, without an earlier rule about consuming trivia between top level statements.
+990	unrelated	-	G59 L9 R1	Interface types in collections give no constraint on the instruction count in a compressed source map.

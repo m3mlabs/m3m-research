@@ -1,0 +1,6 @@
+12	supported	direct	-	S1.4 S1.6 S1.7 I30 T15 T16	The true branch emits individual fields with multiple names allowed and omits the suggested heading.
+13	supported	direct	-	S6.4 I6 D7 S4.19 S4.31	The split protects quoted filenames and retries without quoting on an unclosed run. The discussion explains escape handling.
+14	supported	direct	-	S1.6 S2.5 I4 D3 T13	The constructor handles the conditional rate default as requested for the base class and its descendants.
+15	supported	direct	-	S1.5 S1.7 S1.8 S1.9 I20 I26 D9 T7	The three exact patterns replace suffix matching and the test restores the triple star name.
+16	supported	direct	-	S1.4 S1.5 I9 I11 D10 T7	The arity guard avoids the reported fallback and the test shows the incomplete expression.
+17	supported	direct	-	S2.7 S2.8 S2.15 D4 D17 T26	The handler preserves the target call and the test confirms exception compatibility.

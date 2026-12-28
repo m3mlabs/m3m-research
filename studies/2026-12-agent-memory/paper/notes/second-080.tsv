@@ -1,0 +1,3 @@
+80	adjacent	The right method is named but the deprecation fix changes the exponent check to use the system, not the dimensionless fallback.
+81	unrelated	Literal handling and type unwrapping do not decide inheritance via allOf. A generic SchemaType caution adds no check.
+82	restates	The retained scale check is in the visible assertion. The fix keeps it using an exact symbolic ten for tiny values.

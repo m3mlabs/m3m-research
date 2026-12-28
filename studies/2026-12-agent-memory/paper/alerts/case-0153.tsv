@@ -1,0 +1,12 @@
+153	pointer	-	G38 R1 L9	Both deal with validation of GraphQL input. Required fields and defaults do not establish whether a custom scalar accepts an enum.
+154	revise	request	G24 G34 R4 R5 L8 L54	Keeping the local flag in the AWS implementation alone excludes other providers. Move its existing value to the common path.
+155	unrelated	-	G185 R1 L129	Conditional operators and the while keyword use distinct formatting options.
+156	revise	request	G12 G49 R6 R11 L39 L42	Using the full input length to classify the first error can make a trailing comment turn unfinished input into a hard error. Use the end before comments.
+157	pointer	-	G45 G73 R1 L8 L26	The proxy integration is common to both. Dropping request mappings does not determine how to handle missing claims on an authorizer.
+158	pointer	-	G241 R1 L245 L276	Zero width is a supported value and width matters for conversions. The shortcut does not specify a digit separator.
+159	unrelated	-	G9 R1 L139	Consuming trivia around a comparison operator has no bearing on command lowering.
+160	preserve	code	G9 R1 B1513 L28	Do not apply a closed object constraint to the empty schema for Any. That would reject arbitrary nested data under a declared field.
+161	preserve	code	G17 G72 R1 B1551 L11 L14	Keep remaining arguments as operating system strings while changing the suggestion side effect. Forcing UTF8 would reintroduce a panic on a malformed trailing argument.
+162	preserve	code	G17 G111 R1 B1462 L50 L93	Preserve discriminator creation and serialization alongside computed properties. Otherwise the serialized subtype loses its identifying tag.
+163	preserve	code	G54 R1 B433 L7 L8	Retain positional recursion for fixed tuples. Using one decoder for all positions would apply a registered field decoder to the wrong types.
+164	revise	request	G85 G86 R2 L22 L28	Recommending sampling from an enum needs a boundary. An annotated class without assigned members offers no choices and needs a different diagnostic.

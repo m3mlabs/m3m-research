@@ -1,0 +1,14 @@
+319	states	yes	na	T12 S1.6	The default rule explicitly admits a rate in place of timestamps.
+320	states	yes	check	T31	The note identifies the rendered node as the listener target and requests a container check without identifying root replacement in ordinary lists.
+321	hints	yes	na	S3.17 S3.18 S3.19 S3.28	The note connects GetAtt with finding a logical identifier but omits which argument is that identifier and which is the attribute.
+322	states	yes	na	T13 T14	The zero-width example and placement after the last valid token show that the position can precede trailing whitespace.
+323	states	yes	na	T18 S1.4	The note describes the null guard needed before treating a state value as an object.
+324	states	yes	na	S1.4 T20	The double-underscore rule explicitly makes single underscores available to user fields.
+325	hints	yes	na	S8.3 T19	The note mentions using the original argument for enum names but omits the class test that distinguishes an ordinary collection.
+326	other	-	neutral		Keeping inherited fields out of a local schema fragment does not describe any filter on leading underscores.
+327	states	yes	na	S1.5 S1.7	The enclosing scope and the collisions missed by using the enum's own name are specified.
+328	states	yes	na	S8.5	The note requires copying alternatives from the declared literal type into the schema, information a single runtime value lacks.
+329	states	yes	na	S4.4 D34	The note explicitly calls for translation of local function references to logical IDs when constructing permissions.
+330	states	yes	na	S2.6 T8	The note says that removing an unresolved link retains the visible text.
+331	other	-	na		The deprecated alias and support for several triggers give no instruction about where to apply a reset.
+332	states	yes	na	I3 S1.4	The note explicitly prevents a wrapped condition alone from forcing braces around a one-line body.

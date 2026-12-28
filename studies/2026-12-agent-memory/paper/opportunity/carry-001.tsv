@@ -1,0 +1,11 @@
+1	yes	-	Both constructor arguments and their separate state fields are named.
+2	yes	-	It requires the same exports in both the pure Python and gmpy branches.
+3	yes	-	It preserves the inherited state and explicitly describes the flag.
+5	no	-	The denominator and recursion advice does not include the cosh target.
+6	yes	-	It describes both algorithms and argues for retaining the split even though it invents a benchmark rationale.
+7	yes	-	It specifically combines separate interval results by union.
+9	yes	-	The None fallback survives even though other helpers are wrongly given the same contract.
+10	weak	-	The application default is described without any boundary for parental loggers.
+13	no	-	It asserts fixed parts are omitted from the returned match.
+14	yes	-	It explicitly preserves the reporter buffer and names the flush helper for failures.
+15	no	-	The advice concerns rounding and does not state endpoint equality.

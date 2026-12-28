@@ -1,0 +1,6 @@
+64	64 B19903.26,19903.29 P19904.1,19906.1 D19907.3,19911.3 - The issue offers both raising and ignoring unknown names. The review debate about a missing branch concerns the reverse change, adding a field.
+65	65 P19966.10,19966.12 P19969.5,19969.7 N - The requested and proposed solutions use typing.Protocol. They leave open whether attr._compat exposes Protocol, which the example in the test requires.
+66	66 P30769.10,30769.24 D30770.3,30770.6 D30772.19 - The sum motivates the issue. A comment isolates exactly the symbolic floor being lost and the later text explicitly requires retaining it.
+67	67 D20437.26,20437.27,20437.30 D!20438.1 N - The example shows exactly the parent reference and child properties. The comment endorses this feature by reference only.
+68	68 P32546.6 P32547.1 P32549.14 - The thread questions a negative count and proposes validation without choosing the required exception class.
+69	69 D15067.38,15067.46 N D!15069.3,15069.5 - The issue specifies ignoring identical dimensions in the check. The later confirmation references the same example and confines the fix to the check.

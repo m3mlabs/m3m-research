@@ -1,0 +1,10 @@
+7	G	3	Add the plugin node to an existing manifest and create the file when it is absent.
+8	R	7	Import path annotations became unnecessary in module builds and inconsistency among files upset Kythe.
+9	R	7	Detect the no-thread WASI case from the WASI and reentrancy definitions.
+10	G	3	The strict option help should say it deals with unregistered markers.
+11	G	3	Selector collision detection must include private functions.
+12	R	7	Bind arguments with partial application so the setup function can be passed to Popen.
+13	R	7	Direct code is considered easier to follow than the fixture decorator.
+14	R	8	The move follows a need for derive documentation and difficulty finding material in a related project.
+15	R	7	Some valid charts omit templates and a warning makes strict CI fail unnecessarily.
+16	R	9	Delegating publication removes maintenance of custom code that failed in a recent release.

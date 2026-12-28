@@ -1,0 +1,6 @@
+318	supported	direct	-	S7.4 S5.4 I11 I15 I18	Both index functions now suppress the metadata error and the note preserves uncertainty about how that led to lost updates.
+319	supported	direct	-	S3.7 I12 D5 D9 D24 T14 T20 T22	The maximum includes unconsumed error locations in both documented reproductions. The suggested checks also cover empty input.
+320	supported	direct	-	S6.4 S4.5 S5.4 S7.4 S8.4 I6 I7 T23 T28	Both direct calls and the estimator wrapper reach the tested converter for integer parameters after the reported regression.
+321	exceeds	direct	-	S2.5 S2.9 S2.10 S4.5 S6.4 S8.3 T34 T35	The option and head count are shown but the tail calculation is cut off and the assertion only enforces an upper bound on variable rows.
+322	supported	direct	-	S1.3 S1.4 S3.4 S4.3 D4 D19 D21	The earlier line numbers place the conditional repair before line ending conversion. Review records the upstream problem and accepted quoting.
+323	supported	direct	-	S1.4 I20 D3 T14 T16 T37 T38	The added function context distinguishes a field with a reserved name and both numbered examples exercise ordinary field use.

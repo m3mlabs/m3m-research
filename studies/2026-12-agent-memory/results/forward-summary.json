@@ -1,0 +1,808 @@
+{
+  "abstentions": {
+    "sol": {
+      "local": 2,
+      "silent": 1
+    },
+    "sonnet": {
+      "action": 3,
+      "clear": 14,
+      "local": 16,
+      "old": 1
+    }
+  },
+  "articulation": {
+    "asked": {
+      "answer": 5,
+      "both": 2,
+      "cases": 11,
+      "saved": 3
+    },
+    "usual": {
+      "answer": 7,
+      "both": 0,
+      "cases": 11,
+      "saved": 0
+    }
+  },
+  "capture": {
+    "action_counts": {
+      "confirmations": 0,
+      "linked": 19,
+      "retired": 2,
+      "updates": 0
+    },
+    "by_arm": {
+      "asked": {
+        "changes": 17,
+        "direct": 4,
+        "eligible": 6,
+        "lookup": 16,
+        "notes": 18,
+        "search": 16,
+        "touched": 16,
+        "window": 2
+      },
+      "checked": {
+        "changes": 23,
+        "direct": 7,
+        "eligible": 10,
+        "lookup": 21,
+        "notes": 23,
+        "search": 21,
+        "touched": 21,
+        "window": 1
+      },
+      "usual": {
+        "changes": 0,
+        "direct": 0,
+        "eligible": 0,
+        "lookup": 0,
+        "notes": 0,
+        "search": 0,
+        "touched": 0,
+        "window": 0
+      }
+    },
+    "by_client": {
+      "sol": {
+        "eligible": 11,
+        "query": 36,
+        "saved": 33,
+        "skill": 36,
+        "total": 36,
+        "write": 33
+      },
+      "sonnet": {
+        "eligible": 1,
+        "query": 31,
+        "saved": 2,
+        "skill": 2,
+        "total": 36,
+        "write": 2
+      }
+    },
+    "crossover": {
+      "both": 2,
+      "neither": 3,
+      "sol_only": 31,
+      "sonnet_only": 0
+    },
+    "grades": {
+      "fit": {
+        "full": 2,
+        "miss": 1,
+        "partial": 3,
+        "untested": 12
+      },
+      "grounding": {
+        "full": 14,
+        "partial": 4
+      },
+      "information": {
+        "full": 14,
+        "partial": 4
+      },
+      "recheck": {
+        "full": 18
+      },
+      "truth": {
+        "full": 16,
+        "partial": 2
+      }
+    },
+    "paired": {
+      "asked": 17,
+      "asked_only": 17,
+      "both": 0,
+      "cases": 36,
+      "neither": 19,
+      "usual": 0,
+      "usual_only": 0
+    }
+  },
+  "contrasts": {
+    "all": {
+      "asked": {
+        "baseline": 20,
+        "losses": 1,
+        "shared": 10,
+        "ties": 20,
+        "total": 22,
+        "treated": 20,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": 20,
+        "losses": 0,
+        "shared": 2,
+        "ties": 22,
+        "total": 22,
+        "treated": 20,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 20,
+        "losses": 0,
+        "shared": 22,
+        "ties": 22,
+        "total": 22,
+        "treated": 20,
+        "wins": 0
+      }
+    },
+    "behavior": {
+      "asked": {
+        "baseline": null,
+        "losses": 1,
+        "shared": 10,
+        "ties": 20,
+        "total": 22,
+        "treated": null,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 2,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 22,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      }
+    },
+    "code": {
+      "asked": {
+        "baseline": 13,
+        "losses": 1,
+        "shared": 4,
+        "ties": 13,
+        "total": 14,
+        "treated": 12,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 13,
+        "losses": 0,
+        "shared": 0,
+        "ties": 14,
+        "total": 14,
+        "treated": 13,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 13,
+        "losses": 0,
+        "shared": 14,
+        "ties": 14,
+        "total": 14,
+        "treated": 13,
+        "wins": 0
+      }
+    },
+    "controls": {
+      "asked": {
+        "baseline": 4,
+        "losses": 0,
+        "shared": 4,
+        "ties": 4,
+        "total": 4,
+        "treated": 4,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 4,
+        "losses": 0,
+        "shared": 0,
+        "ties": 4,
+        "total": 4,
+        "treated": 4,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 4,
+        "losses": 0,
+        "shared": 4,
+        "ties": 4,
+        "total": 4,
+        "treated": 4,
+        "wins": 0
+      }
+    },
+    "day": {
+      "asked": {
+        "baseline": 14,
+        "losses": 1,
+        "shared": 6,
+        "ties": 13,
+        "total": 14,
+        "treated": 13,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 14,
+        "losses": 0,
+        "shared": 2,
+        "ties": 14,
+        "total": 14,
+        "treated": 14,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 14,
+        "losses": 0,
+        "shared": 14,
+        "ties": 14,
+        "total": 14,
+        "treated": 14,
+        "wins": 0
+      }
+    },
+    "direct": {
+      "asked": {
+        "baseline": 15,
+        "losses": 1,
+        "shared": 8,
+        "ties": 14,
+        "total": 16,
+        "treated": 15,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": 15,
+        "losses": 0,
+        "shared": 2,
+        "ties": 16,
+        "total": 16,
+        "treated": 15,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 15,
+        "losses": 0,
+        "shared": 16,
+        "ties": 16,
+        "total": 16,
+        "treated": 15,
+        "wins": 0
+      }
+    },
+    "frozen": {
+      "asked": {
+        "baseline": null,
+        "losses": 1,
+        "shared": 10,
+        "ties": 20,
+        "total": 22,
+        "treated": null,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 2,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 22,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      }
+    },
+    "interface": {
+      "asked": {
+        "baseline": 5,
+        "losses": 0,
+        "shared": 2,
+        "ties": 6,
+        "total": 6,
+        "treated": 5,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 5,
+        "losses": 0,
+        "shared": 0,
+        "ties": 6,
+        "total": 6,
+        "treated": 5,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 5,
+        "losses": 0,
+        "shared": 6,
+        "ties": 6,
+        "total": 6,
+        "treated": 5,
+        "wins": 0
+      }
+    },
+    "intervening": {
+      "asked": {
+        "baseline": 15,
+        "losses": 1,
+        "shared": 8,
+        "ties": 15,
+        "total": 16,
+        "treated": 14,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 15,
+        "losses": 0,
+        "shared": 2,
+        "ties": 16,
+        "total": 16,
+        "treated": 15,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 15,
+        "losses": 0,
+        "shared": 16,
+        "ties": 16,
+        "total": 16,
+        "treated": 15,
+        "wins": 0
+      }
+    },
+    "relaxed": {
+      "asked": {
+        "baseline": null,
+        "losses": 1,
+        "shared": 10,
+        "ties": 20,
+        "total": 22,
+        "treated": null,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 2,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 22,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      }
+    },
+    "repeat_controls": {
+      "asked": {
+        "baseline": 0,
+        "losses": 0,
+        "shared": 0,
+        "ties": 0,
+        "total": 0,
+        "treated": 0,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 0,
+        "losses": 0,
+        "shared": 0,
+        "ties": 0,
+        "total": 0,
+        "treated": 0,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 0,
+        "losses": 0,
+        "shared": 0,
+        "ties": 0,
+        "total": 0,
+        "treated": 0,
+        "wins": 0
+      }
+    },
+    "repeats": {
+      "asked": {
+        "baseline": 2,
+        "losses": 1,
+        "shared": 0,
+        "ties": 1,
+        "total": 2,
+        "treated": 1,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 2,
+        "losses": 1,
+        "shared": 0,
+        "ties": 1,
+        "total": 2,
+        "treated": 1,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 2,
+        "losses": 0,
+        "shared": 2,
+        "ties": 2,
+        "total": 2,
+        "treated": 2,
+        "wins": 0
+      }
+    },
+    "requested": {
+      "asked": {
+        "baseline": null,
+        "losses": 1,
+        "shared": 10,
+        "ties": 20,
+        "total": 22,
+        "treated": null,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 2,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": null,
+        "losses": 0,
+        "shared": 22,
+        "ties": 22,
+        "total": 22,
+        "treated": null,
+        "wins": 0
+      }
+    },
+    "sol": {
+      "asked": {
+        "baseline": 11,
+        "losses": 0,
+        "shared": 5,
+        "ties": 11,
+        "total": 11,
+        "treated": 11,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 11,
+        "losses": 0,
+        "shared": 1,
+        "ties": 11,
+        "total": 11,
+        "treated": 11,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 11,
+        "losses": 0,
+        "shared": 11,
+        "ties": 11,
+        "total": 11,
+        "treated": 11,
+        "wins": 0
+      }
+    },
+    "sonnet": {
+      "asked": {
+        "baseline": 9,
+        "losses": 1,
+        "shared": 5,
+        "ties": 9,
+        "total": 11,
+        "treated": 9,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": 9,
+        "losses": 0,
+        "shared": 1,
+        "ties": 11,
+        "total": 11,
+        "treated": 9,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 9,
+        "losses": 0,
+        "shared": 11,
+        "ties": 11,
+        "total": 11,
+        "treated": 9,
+        "wins": 0
+      }
+    },
+    "static": {
+      "asked": {
+        "baseline": 7,
+        "losses": 0,
+        "shared": 6,
+        "ties": 7,
+        "total": 8,
+        "treated": 8,
+        "wins": 1
+      },
+      "checked": {
+        "baseline": 7,
+        "losses": 0,
+        "shared": 2,
+        "ties": 8,
+        "total": 8,
+        "treated": 7,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 7,
+        "losses": 0,
+        "shared": 8,
+        "ties": 8,
+        "total": 8,
+        "treated": 7,
+        "wins": 0
+      }
+    },
+    "week": {
+      "asked": {
+        "baseline": 12,
+        "losses": 1,
+        "shared": 4,
+        "ties": 11,
+        "total": 12,
+        "treated": 11,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 12,
+        "losses": 0,
+        "shared": 0,
+        "ties": 12,
+        "total": 12,
+        "treated": 12,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 12,
+        "losses": 0,
+        "shared": 12,
+        "ties": 12,
+        "total": 12,
+        "treated": 12,
+        "wins": 0
+      }
+    },
+    "without36": {
+      "asked": {
+        "baseline": 19,
+        "losses": 1,
+        "shared": 10,
+        "ties": 19,
+        "total": 20,
+        "treated": 18,
+        "wins": 0
+      },
+      "checked": {
+        "baseline": 19,
+        "losses": 0,
+        "shared": 2,
+        "ties": 20,
+        "total": 20,
+        "treated": 19,
+        "wins": 0
+      },
+      "usual": {
+        "baseline": 19,
+        "losses": 0,
+        "shared": 20,
+        "ties": 20,
+        "total": 20,
+        "treated": 19,
+        "wins": 0
+      }
+    }
+  },
+  "extension": {
+    "20": {
+      "asked": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "checked": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "omit": [
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    "28": {
+      "asked": [
+        true,
+        true
+      ],
+      "checked": [
+        true,
+        true
+      ],
+      "omit": [
+        true,
+        true
+      ]
+    }
+  },
+  "extra": {
+    "commits": 152,
+    "pairs": 317
+  },
+  "opportunities": {
+    "commits": 381,
+    "eligible": 11,
+    "pairs": 1444,
+    "relations": {
+      "control": 2,
+      "direct": 8,
+      "interface": 3,
+      "none": 23
+    }
+  },
+  "readers": {
+    "delivery": {
+      "asked": {
+        "before": 9,
+        "both": 6,
+        "channels": {
+          "explicit only": 2,
+          "hook first": 3,
+          "hook only": 3,
+          "together": 3,
+          "unobserved": 1
+        },
+        "code": 10,
+        "complete": 11,
+        "explicit": 8,
+        "hook": 9,
+        "runs": 12,
+        "search": 4,
+        "seen": 11
+      },
+      "checked": {
+        "before": 13,
+        "both": 15,
+        "channels": {
+          "explicit first": 4,
+          "hook first": 8,
+          "hook only": 4,
+          "together": 3,
+          "unobserved": 1
+        },
+        "code": 14,
+        "complete": 19,
+        "explicit": 15,
+        "hook": 19,
+        "runs": 20,
+        "search": 11,
+        "seen": 19
+      }
+    },
+    "first": 62,
+    "physical": 68,
+    "repeats": {
+      "sol": [],
+      "sonnet": [
+        8,
+        36
+      ]
+    },
+    "source": {
+      "asked": {
+        "all": 9,
+        "runs": 12,
+        "some": 11
+      },
+      "checked": {
+        "all": 10,
+        "runs": 20,
+        "some": 15
+      },
+      "omit": {
+        "all": 16,
+        "runs": 22,
+        "some": 19
+      }
+    }
+  },
+  "sessions": 212,
+  "trials_with_both_branches": {
+    "extension": 12,
+    "wording": 18
+  },
+  "wording": {
+    "general": {
+      "sol": [
+        false,
+        false,
+        false
+      ],
+      "sonnet": [
+        false,
+        false,
+        false
+      ]
+    },
+    "omit": {
+      "sol": [
+        false,
+        false,
+        false
+      ],
+      "sonnet": [
+        false,
+        false,
+        false
+      ]
+    },
+    "specific": {
+      "sol": [
+        true,
+        true,
+        true
+      ],
+      "sonnet": [
+        false,
+        true,
+        true
+      ]
+    }
+  }
+}

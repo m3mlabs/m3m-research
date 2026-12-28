@@ -1,0 +1,57 @@
+{
+  "108": {
+    "changed": "warning",
+    "copy": [
+      "assoc"
+    ],
+    "rejected": [
+      "evolve"
+    ]
+  },
+  "134": {
+    "after": {
+      "different_extraction": 0,
+      "different_result": 14,
+      "pairs": 14,
+      "successes": 28
+    },
+    "before": {
+      "different_extraction": 11,
+      "different_result": 14,
+      "pairs": 14,
+      "successes": 11
+    },
+    "changed": []
+  },
+  "160": {
+    "original": "1 - sqrt(3)",
+    "repaired": "1 + sqrt(3)*I"
+  },
+  "169": {
+    "edges": [
+      3,
+      1
+    ],
+    "same_matrix": true
+  },
+  "178": {
+    "positive_tests": [
+      6,
+      6
+    ],
+    "wrong_accepted": [
+      6,
+      0
+    ]
+  },
+  "193": {
+    "control": [
+      true,
+      true
+    ],
+    "solved": [
+      2,
+      0
+    ]
+  }
+}

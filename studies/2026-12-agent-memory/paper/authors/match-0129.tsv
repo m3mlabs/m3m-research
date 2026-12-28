@@ -1,0 +1,12 @@
+129	states	yes	na	S1.5 T6	The default for an omitted enabled property is explicitly distinguished from an explicit false.
+130	states	yes	na	S4.13 S4.15	The note explicitly permits indented case handlers as well as braced bodies.
+131	hints	yes	na	S2.8 T10	The note links discriminator behavior to subclass initialization but does not state that initialization accepts a discriminator argument.
+132	states	yes	na	S1.6 S1.9	The note requires handling a missing default policy on custom roles, the earlier reason to avoid an unconditional dependency.
+133	states	yes	na	S1.3	The note describes a pending asynchronous reset and the race with the previous simulation that the wait prevents.
+134	states	yes	na	S1.5 S1.6	Both the length cap and the side of the subject to keep are explicit.
+135	other	-	na		The outcome when an interpreter cannot be found gives no account of a version request needing resolution before use as a command.
+136	other	-	na		The leaf test for nodes without children gives no instruction about embedded error children or unwrapping a node with several children.
+137	states	yes	na	T16 T17	The precise dependence of read-only output on schema type identifies what would be lost under a different dialect.
+138	other	-	neutral		The choice between floating and integer results for exact divisions gives no promotion test for signed versus unsigned input.
+139	hints	yes	neutral	S1.14 T43	The note flags the validator as the place malformed input is rejected but does not name the required properties or advise on them.
+140	states	yes	na	S3.5 S3.24 T22	The note places the requirement to supply a matching constraint outside the default region, the distinction needed for an empty configuration.

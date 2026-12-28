@@ -1,0 +1,19 @@
+234	X00	The issue in the pip release log concerns URL constraints in pip itself.
+235	F11	Earlier handling of invalid values missed another way to trigger a failure.
+236	X00	The executable lookup is from virtualenv.
+237	C11	The new structure avoids relying on the order established in the earlier change.
+238	X10	This is a pytest-cov reporting issue.
+239	X00	The installed version entry belongs to pip-tools.
+240	X00	The automated update refers to filelock.
+241	X00	The docs publishing entry belongs to platformdirs.
+242	X10	The tool pin comes from setup-uv.
+243	X00	The frame handling entry comes from CodSpeed.
+244	C01	The earlier deprecation is carried through to removal with a specified replacement.
+245	K11	The name check remains in force and makes another special case unnecessary.
+246	X10	The cited merge is from gunicorn.
+247	X00	The nested reference is to codeql-action.
+248	F11	The earlier exception for missing settings led to suppression of unrelated errors.
+249	X00	The dependency group entry belongs to virtualenv.
+250	F11	Preserving every precision could produce values the target dialect rejects.
+251	F11	A parser change is linked to failures downstream on unsupported values.
+252	F01	The earlier retrieval limit made an existing description obsolete.

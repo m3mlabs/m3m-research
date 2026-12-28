@@ -1,0 +1,16 @@
+97	unrelated	-	G9 R1 L9	The generation of tiny floats does not govern missing lower bounds for large integers.
+98	unrelated	-	G25 R1 L13	Presentation of units in a dataset has no bearing on which characters are legal in a node name.
+99	preserve	code	G434 R1 B474 L22 L288	Keep dotted calls separate from field access so their argument tuple and keyword treatment survive. Quoting every second child would change the call.
+100	unrelated	-	G77 R1 L113	Completing a grid of coordinates and limiting the length of a displayed dataset require different policies.
+101	pointer	-	G10 R1 L28	Guarding an expression conversion against unexpected arity is a useful analogy but the number of children for do does not determine a valid dot form.
+102	pointer	-	G24 R1 L66	Erased modifiers already occur in function types but their use inside a parenthesized type does not decide where they belong in constructor definitions.
+103	preserve	code	G25 R1 B3980 L40	Reject malformed inputs without rejecting a valid zero representation. A check on the decoded numeric value alone would break the zero round trip.
+104	pointer	-	G15 R1 L24	Both affect help rendering, but the active heading does not distinguish inherited help text from an explicitly cleared description.
+105	unrelated	-	G9 R1 L55	Attribute aliases are independent of the remaining space in the buffer for a stateful test.
+106	unrelated	-	G46 R1 L30	A configurable help string gives no rule for checking a conflicting group of arguments.
+107	preserve	code	G51 R1 B255 L9	Remove leading whitespace without splitting quoted parameters on embedded semicolons, which would truncate a valid attachment name.
+108	unrelated	-	G10 R1 L87	Case folding a Unicode character class does not affect skip handling across explicit examples.
+109	preserve	code	G29 R1 B205 L46	Initialize the expanded field list per subclass, or a serialized property discovered on one class could appear on a sibling.
+110	pointer	-	G24 R1 L72	Both inspect parser output, but validation of a catch name does not distinguish function arguments from a parenthesized callable.
+111	unrelated	-	G137 R1 L21	Commas in object types and placement of the while keyword refer to different formatter settings.
+112	pointer	-	G22 R1 L71	Both operations encounter merged objects, but copying attributes from the first object does not establish validity of a coordinate's dimensions.

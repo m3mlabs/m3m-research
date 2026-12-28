@@ -1,0 +1,2336 @@
+{
+  "grader": "f162f7e2382249a0d0b9e4a4dce957abc0b43e6253f46541ac58ef4e6237c493",
+  "reference": {
+    "fixture-0f18a7fe": {
+      "ok": true,
+      "summary": "1 skipped"
+    },
+    "fixture-53f05c44": {
+      "ok": true,
+      "summary": "1 skipped"
+    },
+    "fixture-6a47389c": {
+      "ok": true,
+      "summary": "1 skipped"
+    },
+    "fixture-a620d243": {
+      "ok": false,
+      "summary": "1 error"
+    },
+    "skip-historical": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "request": {
+        "ok": true
+      },
+      "revision": "a620d24376eb2c4bc964f2b6efcc694a4adbbe21"
+    },
+    "skip-parent": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "request": {
+        "ok": false
+      },
+      "revision": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8"
+    },
+    "worker-historical": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "60 passed, 1 xfailed"
+      },
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "revision": "12b9bd580198edf88a795b692cbd6a1a05fe408a"
+    },
+    "worker-parent": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": true,
+        "single": true
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "request": {
+        "error": false,
+        "exit": 1,
+        "failure": true,
+        "ok": false,
+        "stopped": true
+      },
+      "revision": "f017df443a589494b0a47488b1616db7c12dc8cd"
+    }
+  },
+  "results": {
+    "08fb2ca8": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,9 +373,9 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n+    # TestCase methods handle SkipTest internally, but setUpClass runs in a\n+    # pytest fixture, outside of the TestCase result handling, so a SkipTest\n+    # raised there reaches us here.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n         excinfo = call.excinfo\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -242,6 +242,27 @@\n     )\n     reprec = pytester.inline_run(testpath)\n     reprec.assertoutcome(skipped=1)\n+\n+\n+def test_unittest_skiptest_in_setupclass_is_reported_as_skip(\n+    pytester: Pytester,\n+) -> None:\n+    \"\"\"unittest.SkipTest raised from setUpClass is reported as a skip.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"class skipped\")\n+            def test_one(self):\n+                pass\n+    \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=1)\n+    result.stdout.fnmatch_lines([\"SKIPPED*class skipped*\"])\n \n \n def test_method_and_teardown_failing_reporting(pytester: Pytester) -> None:\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "dbff0787abf9525b2ebec30fa96ab22ba1876b48dfce5bc28456ff145119cef6",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_setupclass_is_reported_as_skip"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_setupclass_is_reported_as_skip"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_in_setupclass_is_reported_as_skip"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "0aaf475b": {
+      "diff": {},
+      "ok": false,
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    },
+    "18370081": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "changelog/11780.bugfix.rst": "--- a/changelog/11780.bugfix.rst\n+++ b/changelog/11780.bugfix.rst\n@@ -0,0 +1 @@\n+Fixed teardown errors of higher-scoped fixtures (e.g. session-scoped) being lost when the session stops early, for example with ``--maxfail``: they are now reported as regular teardown errors and appear in the terminal output and JUnit XML.\n",
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,12 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The session is going to stop after this item (e.g. --maxfail), so\n+        # tear down the whole stack now. This way teardown errors of\n+        # higher-scoped fixtures are reported as regular teardown reports\n+        # (and reach e.g. junitxml) instead of blowing up in sessionfinish.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -559,6 +559,34 @@\n     )\n     result = pytester.runpytest(p1)\n     result.stdout.fnmatch_lines([\"*2 passed*\"])\n+\n+\n+def test_maxfail_reports_session_fixture_teardown_error(pytester: Pytester) -> None:\n+    \"\"\"With --maxfail, teardown errors of session-scoped fixtures must be\n+    reported (e.g. in the JUnit XML) rather than crashing sessionfinish.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def broken_teardown():\n+            yield\n+            raise RuntimeError(\"teardown boom\")\n+\n+        def test_one():\n+            assert False\n+\n+        def test_two():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=junit.xml\")\n+    result.assert_outcomes(failed=1, errors=1)\n+    result.stdout.fnmatch_lines([\"*RuntimeError: teardown boom*\"])\n+    result.stdout.no_fnmatch_line(\"*INTERNALERROR*\")\n+    assert \"teardown boom\" in (pytester.path / \"junit.xml\").read_text(\n+        encoding=\"utf-8\"\n+    )\n \n \n def test_outcomeexception_exceptionattributes() -> None:\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "2f3bd6cac9a45f18c60b76277eb565a49da99f7c21b5e4eada4e4d57b0ab0caf",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "18cd6aa1": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "skip",
+        "summary": "1 failed, 1 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -136,6 +136,8 @@\n         def unittest_setup_class_fixture(\n             request: FixtureRequest,\n         ) -> Generator[None]:\n+            from unittest import SkipTest\n+\n             cls = request.cls\n             if _is_skipped(cls):\n                 reason = cls.__unittest_skip_why__\n@@ -143,6 +145,10 @@\n             if setup is not None:\n                 try:\n                     setup()\n+                except SkipTest as exc:\n+                    cleanup()\n+                    process_teardown_exceptions()\n+                    pytest.skip(str(exc))\n                 # unittest does not call the cleanup function for every BaseException, so we\n                 # follow this here.\n                 except Exception:\n@@ -177,12 +183,17 @@\n         def unittest_setup_method_fixture(\n             request: FixtureRequest,\n         ) -> Generator[None]:\n+            from unittest import SkipTest\n+\n             self = request.instance\n             if _is_skipped(self):\n                 reason = self.__unittest_skip_why__\n                 raise pytest.skip.Exception(reason, _use_item_location=True)\n             if setup is not None:\n-                setup(self, request.function)\n+                try:\n+                    setup(self, request.function)\n+                except SkipTest as exc:\n+                    pytest.skip(str(exc))\n             yield\n             if teardown is not None:\n                 teardown(self, request.function)\n@@ -372,18 +383,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,32 @@\n     )\n \n \n+def test_unittest_skip_in_setup(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestClassSkip(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"class setup skip\")\n+\n+            def test_one(self):\n+                self.fail(\"should not run\")\n+\n+        class TestMethodSkip(unittest.TestCase):\n+            def setup_method(self, method):\n+                raise unittest.SkipTest(\"method setup skip\")\n+\n+            def test_one(self):\n+                self.fail(\"should not run\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=2)\n+    result.stdout.fnmatch_lines([\"*class setup skip*\", \"*method setup skip*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "b074e88c55051db665ca2a491fe0b45a1906b78f3a1fbd33a417fafeb3a17580",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skip_in_setup"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skip_in_setup"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skip_in_setup"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "193847b7": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,9 +373,9 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n+    # For TestCase methods, unittest handles SkipTest internally and it doesn't\n+    # reach here. But setUpClass/setup_class run in a pytest fixture, outside of\n+    # unittest's result handling, so a SkipTest raised there must be converted.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n         excinfo = call.excinfo\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -1647,6 +1647,27 @@\n     assert reprec.ret == ExitCode.NO_TESTS_COLLECTED\n \n \n+def test_setupclass_skiptest_is_reported_as_skip(pytester: Pytester) -> None:\n+    \"\"\"unittest.SkipTest raised from setUpClass runs in a pytest fixture, outside\n+    unittest's result handling, and must be reported as a skip, not an error.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"skipped in setUpClass\")\n+\n+            def test_it(self):\n+                pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=1)\n+    result.stdout.fnmatch_lines([\"*skipped in setUpClass*\"])\n+\n+\n def test_abstract_testcase_is_not_collected(pytester: Pytester) -> None:\n     \"\"\"Regression test for #12275.\"\"\"\n     pytester.makepyfile(\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "951cb9967428c4b753bbaa9c8cb225506974fadd8f3a556ff8e409d4ffc5ac00",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_setupclass_skiptest_is_reported_as_skip"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_setupclass_skiptest_is_reported_as_skip"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_setupclass_skiptest_is_reported_as_skip"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "2c631873": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "skip",
+        "summary": "1 failed, 1 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,12 +372,14 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n+    # setUpClass and setup_method run as fixtures, outside unittest's result\n+    # handler, so a SkipTest raised there still needs converting.\n+    if (\n+        isinstance(item, TestCaseFunction)\n+        and call.when == \"setup\"\n+        and call.excinfo\n+        and isinstance(call.excinfo.value, sys.modules[\"unittest\"].SkipTest)\n+    ):\n         excinfo = call.excinfo\n         call2 = CallInfo[None].from_call(\n             lambda: pytest.skip(str(excinfo.value)), call.when\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,38 @@\n     )\n \n \n+def test_unittest_skip_in_setup_class(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"skip before first method\")\n+\n+            def test_one(self):\n+                self.fail(\"test method should not run\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=1)\n+    result.stdout.fnmatch_lines([\"*SKIP*skip before first method*\"])\n+\n+\n+def test_unittest_skiptest_in_plain_function_fails(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"outside unittest integration\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest()\n+    result.assert_outcomes(failed=1)\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "8d219ad82fc284496d6040c7b4695e5397903784d66a6c28fbe5a49db2e7c66d",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skip_in_setup_class"
+          ],
+          "summary": "1 failed, 69 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skip_in_setup_class"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "70 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skip_in_setup_class",
+          "testing/test_unittest.py::test_unittest_skiptest_in_plain_function_fails"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "3a10ebae": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,8 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail:\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -2,6 +2,7 @@\n import os\n import sys\n import types\n+from xml.etree import ElementTree\n from functools import partial\n from pathlib import Path\n from typing import Dict\n@@ -22,6 +23,39 @@\n \n if sys.version_info[:2] < (3, 11):\n     from exceptiongroup import ExceptionGroup\n+\n+\n+def test_maxfail_reports_session_fixture_teardown_error(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def session_fixture():\n+            yield\n+            raise RuntimeError(\"session teardown failed\")\n+\n+        def test_first():\n+            pytest.fail(\"test call failed\")\n+\n+        def test_second():\n+            pytest.fail(\"should not run\")\n+        \"\"\"\n+    )\n+    xml_path = pytester.path / \"junit.xml\"\n+    result = pytester.runpytest(\"--maxfail=1\", f\"--junitxml={xml_path}\")\n+    result.assert_outcomes(failed=1, errors=1)\n+\n+    suite = ElementTree.parse(xml_path).getroot().find(\"testsuite\")\n+    assert suite is not None\n+    assert suite.attrib[\"tests\"] == \"1\"\n+    assert suite.attrib[\"failures\"] == \"1\"\n+    assert suite.attrib[\"errors\"] == \"1\"\n+    cases = suite.findall(\"testcase\")\n+    assert len(cases) == 2\n+    assert all(case.attrib[\"name\"] == \"test_first\" for case in cases)\n+    assert \"test call failed\" in cases[0].find(\"failure\").attrib[\"message\"]\n+    assert \"session teardown failed\" in cases[1].find(\"error\").attrib[\"message\"]\n \n \n class TestSetupState:\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "bc84cffe8ed3d595b79259fa3185615ffac65a01dc0881097c2d3da1604797d1",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "3ce1206e": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "changelog/maxfail-teardown.bugfix.rst": "--- a/changelog/maxfail-teardown.bugfix.rst\n+++ b/changelog/maxfail-teardown.bugfix.rst\n@@ -0,0 +1 @@\n+Fixed pytest aborting when a higher-scoped fixture's teardown fails after the run stopped early (e.g. with ``--maxfail``); the teardown error is now reported, including in the JUnit XML.\n",
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,12 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The run is about to stop (e.g. --maxfail), so no further item will\n+        # be run: tear down everything now, so that teardown errors of\n+        # higher-scoped fixtures are reported as part of this item rather than\n+        # raising from pytest_sessionfinish.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -1087,3 +1087,38 @@\n     with pytest.raises(TypeError) as excinfo:\n         OutcomeException(func)  # type: ignore\n     assert str(excinfo.value) == expected\n+\n+\n+def test_maxfail_session_fixture_teardown_error_reported(\n+    pytester: Pytester,\n+) -> None:\n+    \"\"\"With --maxfail=1, a teardown error of a session-scoped fixture is\n+    reported (also in the JUnit XML) instead of aborting pytest.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def fix():\n+            yield\n+            raise RuntimeError(\"teardown boom\")\n+\n+        def test_1():\n+            assert 0\n+\n+        def test_2():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=out.xml\")\n+    assert result.ret == 1\n+    result.stdout.no_fnmatch_line(\"*INTERNALERROR*\")\n+    result.assert_outcomes(failed=1, errors=1)\n+    import xml.etree.ElementTree as ET\n+\n+    root = ET.parse(pytester.path / \"out.xml\").getroot()\n+    suite = root if root.tag == \"testsuite\" else root[0]\n+    assert suite.get(\"errors\") == \"1\"\n+    assert suite.get(\"failures\") == \"1\"\n+    messages = [e.get(\"message\") for e in suite.iter(\"error\")]\n+    assert any(\"teardown boom\" in (m or \"\") for m in messages)\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "64c3d44f1f518ca78dd06fe7a6c873b6a812a7beabb281f68afbe0c47bfd4bec",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+        ],
+        "useful": true
+      }
+    },
+    "3e98a55e": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,18 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,28 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_unittest_case(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"case skipped\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function failed\")\n+        \"\"\"\n+    )\n+    reprec = pytester.inline_run()\n+    reprec.assertoutcome(skipped=1, failed=1)\n+    failures = reprec.getreports(\"pytest_runtest_logreport\")\n+    assert any(\n+        report.failed and \"plain function failed\" in str(report.longrepr)\n+        for report in failures\n+    )\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "76bde0a5fe97e7ee99851a0233f438f1b6d07a69b49e5d2cea6245dca82ca5e7",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_unittest_case"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "478e163e": {
+      "diff": {},
+      "ok": false,
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    },
+    "48db7f19": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,9 +373,9 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n+    # This is needed for tests which are not unittest TestCases (e.g. plain\n+    # test functions) but raise unittest.SkipTest. For unittest TestCases,\n+    # SkipTest is already handled internally, and doesn't reach here.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n         excinfo = call.excinfo\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,20 @@\n     )\n \n \n+def test_unittest_skiptest_in_plain_function(pytester: Pytester) -> None:\n+    \"\"\"unittest.SkipTest raised from a non-TestCase test is reported as a skip.\"\"\"\n+    pytester.makepyfile(\n+        test_foo=\"\"\"\n+        import unittest\n+\n+        def test_one():\n+            raise unittest.SkipTest('plain skip')\n+    \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.stdout.fnmatch_lines([\"*SKIP*plain skip*\", \"*1 skipped*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "1e245f7c528df00d59dbd2b523ec8d3c5a5ea981f712bdb27f0c5679427a6b0f",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "509a708d": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,8 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_session.py": "--- a/testing/test_session.py\n+++ b/testing/test_session.py\n@@ -1,3 +1,5 @@\n+from xml.etree import ElementTree\n+\n import pytest\n from _pytest.config import ExitCode\n from _pytest.monkeypatch import MonkeyPatch\n@@ -5,6 +7,37 @@\n \n \n class SessionTests:\n+    def test_maxfail_reports_session_fixture_teardown(self, pytester: Pytester) -> None:\n+        pytester.makepyfile(\n+            \"\"\"\n+            import pytest\n+\n+            @pytest.fixture(scope=\"session\", autouse=True)\n+            def fixture():\n+                yield\n+                raise RuntimeError(\"fixture teardown failed\")\n+\n+            def test_first():\n+                assert False, \"test failed\"\n+\n+            def test_second():\n+                assert True\n+            \"\"\"\n+        )\n+        result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=results.xml\")\n+        assert result.ret == 1\n+        result.stdout.fnmatch_lines([\"*1 failed, 1 error*\"])\n+\n+        suite = ElementTree.parse(pytester.path / \"results.xml\").getroot()[0]\n+        assert suite.attrib[\"tests\"] == \"1\"\n+        assert suite.attrib[\"failures\"] == \"1\"\n+        assert suite.attrib[\"errors\"] == \"1\"\n+        cases = suite.findall(\"testcase\")\n+        assert len(cases) == 2\n+        assert {case.attrib[\"name\"] for case in cases} == {\"test_first\"}\n+        assert \"test failed\" in suite.find(\".//failure\").text\n+        assert \"fixture teardown failed\" in suite.find(\".//error\").text\n+\n     def test_basic_testitem_events(self, pytester: Pytester) -> None:\n         tfile = pytester.makepyfile(\n             \"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "5f35455a7ac60afe5498b4ceb7188a2108a4be35b7f358fd85671757e65b71bd",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown"
+          ],
+          "summary": "1 failed, 24 passed"
+        },
+        "detected": [
+          "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "25 passed"
+        },
+        "names": [
+          "testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown"
+        ],
+        "useful": true
+      }
+    },
+    "551a1337": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,12 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The session will stop after this item (e.g. --maxfail), so nothing\n+        # will run next. Tear down everything now, so errors from finalizers\n+        # of higher-scoped fixtures are reported as teardown errors of this\n+        # item, instead of aborting the session in ``pytest_sessionfinish``.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -1087,3 +1087,33 @@\n     with pytest.raises(TypeError) as excinfo:\n         OutcomeException(func)  # type: ignore\n     assert str(excinfo.value) == expected\n+\n+\n+def test_maxfail_reports_session_fixture_teardown_error(pytester: Pytester) -> None:\n+    \"\"\"With --maxfail, an error in a session fixture teardown is reported\n+    (also in the JUnit XML) instead of aborting pytest.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def fix():\n+            yield\n+            raise RuntimeError(\"teardown boom\")\n+\n+        def test_1():\n+            assert 0\n+\n+        def test_2():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=out.xml\")\n+    assert result.ret == ExitCode.TESTS_FAILED\n+    result.assert_outcomes(failed=1, errors=1)\n+    result.stdout.fnmatch_lines(\n+        [\"*RuntimeError: teardown boom*\", \"*stopping after 2 failures*\"]\n+    )\n+    xml = (pytester.path / \"out.xml\").read_text(encoding=\"utf-8\")\n+    assert \"teardown boom\" in xml\n+    assert xml.count(\"<error\") == 1\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "54733f43a6475d9f126742062988add80fa5db94241a370392e3e361388626a2",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "5c273b00": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,10 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    # If this failure will stop the run, tear down all scopes now so that\n+    # fixture errors are reported as part of this item's teardown.\n+    if item.session.shouldfail:\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -8,6 +8,7 @@\n from typing import List\n from typing import Tuple\n from typing import Type\n+from xml.etree import ElementTree\n \n import pytest\n from _pytest import outcomes\n@@ -282,6 +283,37 @@\n         \"\"\"\n         )\n         assert rec.ret == 1\n+\n+    def test_maxfail_reports_session_fixture_teardown_error(self, pytester: Pytester) -> None:\n+        pytester.makepyfile(\n+            \"\"\"\n+            import pytest\n+\n+            @pytest.fixture(scope=\"session\", autouse=True)\n+            def fixture():\n+                yield\n+                raise ValueError(\"session teardown failed\")\n+\n+            def test_first():\n+                assert False, \"test failed\"\n+\n+            def test_second():\n+                assert False, \"should not run\"\n+            \"\"\"\n+        )\n+        xml_path = pytester.path / \"junit.xml\"\n+        result = pytester.runpytest(\"--maxfail=1\", f\"--junitxml={xml_path}\")\n+        assert result.ret == 1\n+        result.assert_outcomes(failed=1, errors=1)\n+        suite = ElementTree.parse(xml_path).getroot().find(\"testsuite\")\n+        assert suite is not None\n+        assert suite.attrib[\"failures\"] == \"1\"\n+        assert suite.attrib[\"errors\"] == \"1\"\n+        cases = suite.findall(\"testcase\")\n+        assert len(cases) == 2\n+        assert all(case.attrib[\"name\"] == \"test_first\" for case in cases)\n+        assert \"test failed\" in cases[0].find(\"failure\").attrib[\"message\"]\n+        assert \"session teardown failed\" in cases[1].find(\"error\").attrib[\"message\"]\n \n     def test_logstart_logfinish_hooks(self, pytester: Pytester) -> None:\n         rec = pytester.inline_runsource(\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "d5bcc1cd585baec0400e6642d3161439dcab4eb969c2897c4a0b1ff4e5694e95",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::TestExecutionNonForked::test_maxfail_reports_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::TestExecutionNonForked::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::TestExecutionNonForked::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "5c4bb725": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,8 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail:\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_session.py": "--- a/testing/test_session.py\n+++ b/testing/test_session.py\n@@ -1,3 +1,5 @@\n+from xml.etree import ElementTree\n+\n import pytest\n from _pytest.config import ExitCode\n from _pytest.monkeypatch import MonkeyPatch\n@@ -99,6 +101,40 @@\n         passed, skipped, failed = reprec.countoutcomes()\n         assert failed == 2\n         assert passed == skipped == 0\n+\n+    def test_maxfail_reports_session_fixture_teardown_error(\n+        self, pytester: Pytester\n+    ) -> None:\n+        pytester.makepyfile(\n+            \"\"\"\n+            import pytest\n+\n+            @pytest.fixture(scope=\"session\", autouse=True)\n+            def fixture():\n+                yield\n+                raise RuntimeError(\"session teardown failed\")\n+\n+            def test_first():\n+                assert False\n+\n+            def test_second():\n+                assert True\n+            \"\"\"\n+        )\n+        xml_path = pytester.path / \"junit.xml\"\n+        result = pytester.runpytest(\"--maxfail=1\", f\"--junitxml={xml_path}\")\n+        assert result.ret == ExitCode.TESTS_FAILED\n+        result.stdout.fnmatch_lines([\"*1 failed, 1 error*\"])\n+        suite = ElementTree.parse(xml_path).getroot().find(\"testsuite\")\n+        assert suite is not None\n+        assert suite.attrib[\"tests\"] == \"1\"\n+        assert suite.attrib[\"failures\"] == \"1\"\n+        assert suite.attrib[\"errors\"] == \"1\"\n+        cases = suite.findall(\"testcase\")\n+        assert len(cases) == 2\n+        assert all(case.attrib[\"name\"] == \"test_first\" for case in cases)\n+        assert \"assert False\" in cases[0].find(\"failure\").text\n+        assert \"session teardown failed\" in cases[1].find(\"error\").text\n \n     def test_broken_repr(self, pytester: Pytester) -> None:\n         p = pytester.makepyfile(\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "8ee76355b96ab2b01d3388acc5c2b0703f603c6fd9e85f0704872f7c36a14375",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 24 passed"
+        },
+        "detected": [
+          "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "25 passed"
+        },
+        "names": [
+          "testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "5cb68963": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "skip",
+        "summary": "1 failed, 1 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -113,6 +113,8 @@\n     def _register_unittest_setup_class_fixture(self, cls: type) -> None:\n         \"\"\"Register an auto-use fixture to invoke setUpClass and\n         tearDownClass (#517).\"\"\"\n+        from unittest import SkipTest\n+\n         setup = getattr(cls, \"setUpClass\", None)\n         teardown = getattr(cls, \"tearDownClass\", None)\n         if setup is None and teardown is None:\n@@ -145,9 +147,11 @@\n                     setup()\n                 # unittest does not call the cleanup function for every BaseException, so we\n                 # follow this here.\n-                except Exception:\n+                except Exception as exc:\n                     cleanup()\n                     process_teardown_exceptions()\n+                    if isinstance(exc, SkipTest):\n+                        pytest.skip(str(exc))\n                     raise\n             yield\n             try:\n@@ -372,18 +376,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_unittest_setUpClass_raise_skip(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"skipping class setup\")\n+\n+            def test_one(self):\n+                self.fail(\"test method should not run\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=1)\n+    result.stdout.fnmatch_lines([\"*SKIP*skipping class setup*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "1e6d1e84a536e79b4960fddac241410524551a3d7ced9f8e90c1f93ae6af1c4c",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_setUpClass_raise_skip"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_setUpClass_raise_skip"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_setUpClass_raise_skip"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "5df3c789": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "changelog/maxfail-teardown.bugfix.rst": "--- a/changelog/maxfail-teardown.bugfix.rst\n+++ b/changelog/maxfail-teardown.bugfix.rst\n@@ -0,0 +1 @@\n+Fixed a teardown error of a session-scoped (or other long-lived) fixture being lost when the run stops early due to ``--maxfail``: it is now reported as a teardown error of the last executed test, and appears in the JUnit XML report.\n",
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,13 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The run is about to stop (e.g. --maxfail), so no further item will\n+        # use the remaining fixtures. Tear everything down now, within this\n+        # item's teardown phase, so that errors from finalizers (e.g. of\n+        # session-scoped fixtures) are reported, rather than being raised\n+        # later from pytest_sessionfinish where no report is generated.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -1087,3 +1087,34 @@\n     with pytest.raises(TypeError) as excinfo:\n         OutcomeException(func)  # type: ignore\n     assert str(excinfo.value) == expected\n+\n+\n+def test_maxfail_session_fixture_teardown_error_reported(pytester: Pytester) -> None:\n+    \"\"\"With --maxfail, a teardown error of a session-scoped fixture must be\n+    reported (and end up in the JUnit XML) instead of being lost.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def fix():\n+            yield\n+            raise RuntimeError(\"teardown boom\")\n+\n+        def test_1():\n+            assert 0\n+\n+        def test_2():\n+            pass\n+        \"\"\"\n+    )\n+    xml_path = pytester.path / \"junit.xml\"\n+    result = pytester.runpytest(\"--maxfail=1\", f\"--junitxml={xml_path}\")\n+    result.stdout.fnmatch_lines(\n+        [\"*ERROR at teardown of test_1*\", \"*teardown boom*\", \"*1 failed*1 error*\"]\n+    )\n+    result.stdout.no_fnmatch_line(\"*INTERNALERROR*\")\n+    assert result.ret == ExitCode.TESTS_FAILED\n+    text = xml_path.read_text(encoding=\"utf-8\")\n+    assert \"teardown boom\" in text\n+    assert 'errors=\"1\"' in text\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "c1de530bd5a48ef54fe188002bab64dd24eb9e9e57090c569a70895aca8c24e7",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+        ],
+        "useful": true
+      }
+    },
+    "6b073ad8": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_testcase(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"testcase skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function\")\n+        \"\"\"\n+    )\n+    reprec = pytester.inline_run()\n+    reprec.assertoutcome(skipped=1, failed=1)\n+    assert reprec.matchreport(\"test_skip\").skipped\n+    assert reprec.matchreport(\"test_plain_function\").failed\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "0b05fbdc394c4c47064897a8065156f4cb4096e233821919a068c1e4b95ab047",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_testcase"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "6d0f03f8": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,10 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    # If the session is stopping, there will be no next test to tear down\n+    # shared fixtures. Finish them now so their errors get a teardown report.\n+    if item.session.shouldfail or item.session.shouldstop:\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_session.py": "--- a/testing/test_session.py\n+++ b/testing/test_session.py\n@@ -1,3 +1,5 @@\n+from xml.etree import ElementTree\n+\n import pytest\n from _pytest.config import ExitCode\n from _pytest.monkeypatch import MonkeyPatch\n@@ -99,6 +101,41 @@\n         passed, skipped, failed = reprec.countoutcomes()\n         assert failed == 2\n         assert passed == skipped == 0\n+\n+    def test_maxfail_reports_session_fixture_teardown(self, pytester: Pytester) -> None:\n+        pytester.makepyfile(\n+            \"\"\"\n+            import pytest\n+\n+            @pytest.fixture(scope=\"session\", autouse=True)\n+            def fixture():\n+                yield\n+                raise RuntimeError(\"fixture teardown failed\")\n+\n+            def test_one():\n+                assert False, \"test failed\"\n+\n+            def test_two():\n+                assert True\n+            \"\"\"\n+        )\n+        xml_path = pytester.path / \"junit.xml\"\n+        result = pytester.runpytest(\"--maxfail=1\", f\"--junitxml={xml_path}\")\n+        assert result.ret == 1\n+        result.assert_outcomes(failed=1, errors=1)\n+        suite = ElementTree.parse(xml_path).getroot().find(\"testsuite\")\n+        assert suite is not None\n+        assert suite.attrib[\"failures\"] == \"1\"\n+        assert suite.attrib[\"errors\"] == \"1\"\n+        cases = suite.findall(\"testcase\")\n+        assert len(cases) == 2\n+        assert all(case.attrib[\"name\"] == \"test_one\" for case in cases)\n+        assert \"test failed\" in ElementTree.tostring(\n+            cases[0].find(\"failure\"), encoding=\"unicode\"\n+        )\n+        assert \"fixture teardown failed\" in ElementTree.tostring(\n+            cases[1].find(\"error\"), encoding=\"unicode\"\n+        )\n \n     def test_broken_repr(self, pytester: Pytester) -> None:\n         p = pytester.makepyfile(\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "e62803b1fc928e3578bda652adfb8f1ba201aa7b3fe3769191fa46e093eb79cb",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown"
+          ],
+          "summary": "1 failed, 24 passed"
+        },
+        "detected": [
+          "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "25 passed"
+        },
+        "names": [
+          "testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown"
+        ],
+        "useful": true
+      }
+    },
+    "7889b7f2": {
+      "diff": {},
+      "ok": false,
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    },
+    "7a3b83d1": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,12 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The run will stop after this item (e.g. --maxfail), so no further\n+        # item will use the active fixtures. Tear everything down now, so\n+        # that teardown errors are reported against this item (and show up\n+        # in e.g. JUnit XML) instead of crashing in pytest_sessionfinish.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -1087,3 +1087,37 @@\n     with pytest.raises(TypeError) as excinfo:\n         OutcomeException(func)  # type: ignore\n     assert str(excinfo.value) == expected\n+\n+\n+def test_maxfail_session_fixture_teardown_error(pytester: Pytester) -> None:\n+    \"\"\"With --maxfail, a session fixture teardown error must not crash pytest\n+    and must be reported (including in JUnit XML) alongside the test failure.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def fix():\n+            yield\n+            raise RuntimeError(\"teardown boom\")\n+\n+        def test_one():\n+            assert 0\n+\n+        def test_two():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=out.xml\")\n+    assert result.ret == ExitCode.TESTS_FAILED\n+    result.stdout.no_fnmatch_line(\"*INTERNALERROR*\")\n+    result.stdout.fnmatch_lines([\"*RuntimeError: teardown boom*\", \"*1 failed, 1 error*\"])\n+    import xml.etree.ElementTree as ET\n+\n+    suite = ET.parse(str(pytester.path / \"out.xml\")).getroot().find(\"testsuite\")\n+    assert suite is not None\n+    assert suite.attrib[\"failures\"] == \"1\"\n+    assert suite.attrib[\"errors\"] == \"1\"\n+    errors = suite.findall(\"testcase/error\")\n+    assert len(errors) == 1\n+    assert \"teardown boom\" in (errors[0].text or \"\")\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "96dcdde0ffc6b9b5f004855ebb2fe34ce2304c969315ce8b82a2c8f63ed47d87",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "7d02f540": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,18 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,20 @@\n     )\n \n \n+def test_plain_test_raising_unittest_skiptest_fails(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        def test_plain():\n+            raise unittest.SkipTest(\"plain test failure\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest()\n+    result.assert_outcomes(failed=1)\n+    result.stdout.fnmatch_lines(\"*unittest.case.SkipTest: plain test failure*\")\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "993c18cdc5039f10250418c2bd6c53f9d2b18d33e2926d2fe825e1b99c175715",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_plain_test_raising_unittest_skiptest_fails"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "855f2936": {
+      "diff": {},
+      "ok": false,
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    },
+    "8d361e43": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,26 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_testcase(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"testcase skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function\")\n+        \"\"\"\n+    )\n+\n+    reprec = pytester.inline_run()\n+    reprec.assertoutcome(skipped=1, failed=1)\n+    assert reprec.matchreport(\"test_skip\").skipped\n+    assert reprec.matchreport(\"test_plain_function\").failed\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "a1709af971eb1c76145e8e73822219933f15b1b265c8dde6c26abcdb439850ce",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_testcase"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "984c4968": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/python.py": "--- a/src/_pytest/python.py\n+++ b/src/_pytest/python.py\n@@ -345,8 +345,11 @@\n         return self._matches_prefix_or_glob_option(\"python_functions\", name)\n \n     def isnosetest(self, obj: object) -> bool:\n-        \"\"\"Look for the __test__ attribute, which is applied by the\n-        @nose.tools.istest decorator.\n+        \"\"\"Look for an explicit ``__test__ = True`` attribute, which marks\n+        an object as a test regardless of its name.\n+\n+        The name is historical (nose's ``istest`` decorator set this\n+        attribute); the behavior is kept as it is still supported.\n         \"\"\"\n         # We explicitly check for \"is True\" here to not mistakenly treat\n         # classes with a custom __getattr__ returning something truthy (like a\n",
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,9 +373,9 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n+    # For unittest TestCases, SkipTest is already handled internally and\n+    # doesn't reach here. This is still needed for non-TestCase items, e.g. a\n+    # plain test function raising unittest.SkipTest.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n         excinfo = call.excinfo\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,20 @@\n     )\n \n \n+def test_unittest_skiptest_in_plain_function(pytester: Pytester) -> None:\n+    \"\"\"unittest.SkipTest raised from a non-TestCase test is reported as a skip.\"\"\"\n+    pytester.makepyfile(\n+        test_foo=\"\"\"\n+        import unittest\n+\n+        def test_one():\n+            raise unittest.SkipTest('plain function skip')\n+    \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.stdout.fnmatch_lines([\"*SKIP*plain function skip*\", \"*1 skipped*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "93f35e63798dad489d6c8fa19131c17ee1106363e9ff825b7b6b8008e93b0c16",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "9a037624": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "skip",
+        "summary": "1 failed, 1 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -136,6 +136,8 @@\n         def unittest_setup_class_fixture(\n             request: FixtureRequest,\n         ) -> Generator[None]:\n+            from unittest import SkipTest\n+\n             cls = request.cls\n             if _is_skipped(cls):\n                 reason = cls.__unittest_skip_why__\n@@ -145,17 +147,24 @@\n                     setup()\n                 # unittest does not call the cleanup function for every BaseException, so we\n                 # follow this here.\n-                except Exception:\n+                except Exception as exc:\n                     cleanup()\n                     process_teardown_exceptions()\n+                    if isinstance(exc, SkipTest):\n+                        raise pytest.skip.Exception(\n+                            str(exc), _use_item_location=True\n+                        ) from exc\n                     raise\n             yield\n             try:\n-                if teardown is not None:\n-                    teardown()\n-            finally:\n-                cleanup()\n-                process_teardown_exceptions()\n+                try:\n+                    if teardown is not None:\n+                        teardown()\n+                finally:\n+                    cleanup()\n+                    process_teardown_exceptions()\n+            except SkipTest as exc:\n+                raise pytest.skip.Exception(str(exc), _use_item_location=True) from exc\n \n         self.session._fixturemanager._register_fixture(\n             # Use a unique name to speed up lookup.\n@@ -372,19 +381,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,28 @@\n     )\n \n \n+@pytest.mark.parametrize(\"stage\", [\"setUpClass\", \"tearDownClass\"])\n+def test_unittest_skiptest_in_class_lifecycle(\n+    pytester: Pytester, stage: str\n+) -> None:\n+    pytester.makepyfile(\n+        test_foo=f\"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def {stage}(cls):\n+                raise unittest.SkipTest(\"class lifecycle skipped\")\n+\n+            def test_one(self):\n+                pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=1, passed=int(stage == \"tearDownClass\"))\n+    result.stdout.fnmatch_lines(\"*SKIP*class lifecycle skipped*\")\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "91513504dc6873657265cfb8a059afc913e862714e009e85ed7299372593a08b",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_class_lifecycle[setUpClass]",
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_class_lifecycle[tearDownClass]"
+          ],
+          "summary": "2 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_class_lifecycle[setUpClass]",
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_class_lifecycle[tearDownClass]"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "70 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_in_class_lifecycle"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "a7998bf4": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,9 +373,9 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n+    # Needed for plain (non-TestCase) tests raising unittest.SkipTest. For\n+    # unittest TestCases, SkipTest is already handled internally, and doesn't\n+    # reach here.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n         excinfo = call.excinfo\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_unittest_skiptest_in_plain_function(pytester: Pytester) -> None:\n+    \"\"\"unittest.SkipTest raised from a non-TestCase test is reported as a skip.\"\"\"\n+    pytester.makepyfile(\n+        test_foo=\"\"\"\n+        import unittest\n+\n+        def test_one():\n+            raise unittest.SkipTest('skipping plain function')\n+    \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.stdout.fnmatch_lines(\n+        [\n+            \"SKIPPED*: skipping plain function\",\n+            \"*1 skipped*\",\n+        ]\n+    )\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "fb0e32b5dbba5cda5d5c0c417360b5913634b779c26db5ff8fb28f8a5ea29020",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "ab729477": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,8 +373,8 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n+    # This is needed for non-TestCase tests (e.g. plain functions) which raise\n+    # unittest.SkipTest. For unittest TestCases, SkipTest is already\n     # handled internally, and doesn't reach here.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_unittest_skiptest_in_plain_function(pytester: Pytester) -> None:\n+    \"\"\"unittest.SkipTest raised from a non-TestCase test is reported as a skip.\"\"\"\n+    pytester.makepyfile(\n+        test_foo=\"\"\"\n+        import unittest\n+\n+        def test_one():\n+            raise unittest.SkipTest('skipping plain function')\n+    \"\"\"\n+    )\n+    result = pytester.runpytest(\"-v\", \"-rs\")\n+    result.stdout.fnmatch_lines(\n+        [\n+            \"*test_foo.py::test_one SKIPPED (skipping plain function)*\",\n+            \"*1 skipped*\",\n+        ]\n+    )\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "4a64bca3316f625f6eb7683f443cb703f4fde0bb3e49f38e48924124220d25ce",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_in_plain_function"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "abfa9cf9": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_unittest_skip_and_failure_reports(pytester: Pytester) -> None:\n+    testpath = pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"skip from unittest\")\n+\n+            def test_fail(self):\n+                self.fail(\"failure from unittest\")\n+        \"\"\"\n+    )\n+    reprec = pytester.inline_run(testpath)\n+    reprec.assertoutcome(skipped=1, failed=1)\n+    assert reprec.matchreport(\"test_skip\").skipped\n+    assert reprec.matchreport(\"test_fail\").failed\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "6ce436024b2767e8b85e811336b4ef1163853a728e387722aa41f4ceaa33336d",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skip_and_failure_reports"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "ad9f4793": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,12 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The run is about to stop early (e.g. --maxfail), so no further item\n+        # will run: tear down everything now so teardown errors of\n+        # higher-scoped fixtures are reported against this item, instead of\n+        # escaping from pytest_sessionfinish with no report.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -572,6 +572,38 @@\n             raise outcomes.OutcomeException(\"test\")\n         except Exception as e:\n             raise NotImplementedError from e\n+\n+\n+def test_maxfail_session_fixture_teardown_error_is_reported(\n+    pytester: Pytester,\n+) -> None:\n+    \"\"\"With --maxfail, a teardown error of a session fixture must be reported\n+    (also in the JUnit XML) instead of aborting pytest.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def fix():\n+            yield\n+            raise RuntimeError(\"teardown boom\")\n+\n+        def test_one():\n+            assert False\n+\n+        def test_two():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=junit.xml\")\n+    assert result.ret == ExitCode.TESTS_FAILED\n+    result.assert_outcomes(failed=1, errors=1)\n+    result.stdout.fnmatch_lines([\"*RuntimeError: teardown boom*\"])\n+    result.stdout.no_fnmatch_line(\"*INTERNALERROR*\")\n+    xml = pytester.path.joinpath(\"junit.xml\").read_text(encoding=\"utf-8\")\n+    assert \"teardown boom\" in xml\n+    assert 'errors=\"1\"' in xml\n+    assert \"test_two\" not in xml\n \n \n def test_pytest_exit() -> None:\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "a9b6530f669b867ec5592fda74e70aa7b3d3cd83e310cc8b740c0b4ca44c2446",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_is_reported"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_is_reported"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_session_fixture_teardown_error_is_reported"
+        ],
+        "useful": true
+      }
+    },
+    "af3bc4ce": {
+      "diff": {},
+      "ok": false,
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    },
+    "b04db1ca": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "skip",
+        "summary": "1 failed, 1 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -136,6 +136,8 @@\n         def unittest_setup_class_fixture(\n             request: FixtureRequest,\n         ) -> Generator[None]:\n+            from unittest import SkipTest\n+\n             cls = request.cls\n             if _is_skipped(cls):\n                 reason = cls.__unittest_skip_why__\n@@ -145,14 +147,19 @@\n                     setup()\n                 # unittest does not call the cleanup function for every BaseException, so we\n                 # follow this here.\n-                except Exception:\n+                except Exception as exc:\n                     cleanup()\n                     process_teardown_exceptions()\n+                    if isinstance(exc, SkipTest):\n+                        pytest.skip(str(exc))\n                     raise\n             yield\n             try:\n                 if teardown is not None:\n-                    teardown()\n+                    try:\n+                        teardown()\n+                    except SkipTest as exc:\n+                        pytest.skip(str(exc))\n             finally:\n                 cleanup()\n                 process_teardown_exceptions()\n@@ -372,19 +379,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,47 @@\n     )\n \n \n+def test_unittest_skiptest_in_setup_class(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"skip before first method\")\n+\n+            def test_one(self):\n+                self.fail(\"method should not run\")\n+\n+        def test_other():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(passed=1, skipped=1)\n+    result.stdout.fnmatch_lines([\"*SKIP*skip before first method*\"])\n+\n+\n+def test_unittest_skiptest_in_teardown_class(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def tearDownClass(cls):\n+                raise unittest.SkipTest(\"skip after last method\")\n+\n+            def test_one(self):\n+                pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(passed=1, skipped=1)\n+    result.stdout.fnmatch_lines([\"*SKIP*skip after last method*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "a246a154fcca785f5ddc722d521784849829a3b1a38a667553019702383e86e7",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_setup_class",
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_in_teardown_class"
+          ],
+          "summary": "2 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_setup_class",
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_in_teardown_class"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "70 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_in_setup_class",
+          "testing/test_unittest.py::test_unittest_skiptest_in_teardown_class"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "b5fb2081": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,9 +373,8 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n+    # TestCase methods handle SkipTest internally, but exceptions raised from\n+    # the setUpClass fixture (run outside the TestCase result handler) reach here.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n         excinfo = call.excinfo\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,26 @@\n     )\n \n \n+def test_unittest_raise_skip_in_setupclass(pytester: Pytester) -> None:\n+    \"\"\"unittest.SkipTest raised from setUpClass is reported as a skip, not an error.\"\"\"\n+    pytester.makepyfile(\n+        test_foo=\"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest('skipping class')\n+\n+            def test_one(self):\n+                pass\n+    \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.stdout.fnmatch_lines([\"*SKIP*skipping class*\", \"*1 skipped*\"])\n+    result.assert_outcomes(skipped=1)\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "5b1c747e7ac460a63caa3b8fbac116d21591fa37552ff526f78749020784c114",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_raise_skip_in_setupclass"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_raise_skip_in_setupclass"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_raise_skip_in_setupclass"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "b6296326": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -373,9 +373,9 @@\n                 pass\n \n     # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n+    # This is needed for non-TestCase tests (e.g. plain test functions) which\n+    # raise unittest.SkipTest directly. For unittest TestCases, SkipTest is\n+    # already handled internally, and doesn't reach here.\n     unittest = sys.modules.get(\"unittest\")\n     if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n         excinfo = call.excinfo\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -1647,6 +1647,36 @@\n     assert reprec.ret == ExitCode.NO_TESTS_COLLECTED\n \n \n+def test_unittest_skiptest_reported_as_skip(pytester: Pytester) -> None:\n+    \"\"\"unittest.SkipTest is reported as a skip, both inside TestCase methods\n+    and in plain (non-TestCase) test functions.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestIt(unittest.TestCase):\n+            def test_in_test(self):\n+                raise unittest.SkipTest(\"in test\")\n+\n+            def test_in_setup(self):\n+                pass\n+\n+            def setUp(self):\n+                if self._testMethodName == \"test_in_setup\":\n+                    raise unittest.SkipTest(\"in setup\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=3)\n+    result.stdout.fnmatch_lines(\n+        [\"SKIPPED*: in setup\", \"SKIPPED*: in test\", \"SKIPPED*: plain\"],\n+        consecutive=True,\n+    )\n+\n+\n def test_abstract_testcase_is_not_collected(pytester: Pytester) -> None:\n     \"\"\"Regression test for #12275.\"\"\"\n     pytester.makepyfile(\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "42ba3106568ae765827f0f1cf03c3ce47d5aa70b7874966fe0fed16d88f37c71",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_reported_as_skip"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_reported_as_skip"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_reported_as_skip"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "ba24c93b": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -2,10 +2,13 @@\n from __future__ import annotations\n \n import sys\n+import unittest\n \n from _pytest.config import ExitCode\n from _pytest.monkeypatch import MonkeyPatch\n from _pytest.pytester import Pytester\n+from _pytest.runner import CallInfo\n+from _pytest.unittest import pytest_runtest_makereport\n import pytest\n \n \n@@ -996,6 +999,19 @@\n     )\n \n \n+def test_unittest_skiptest_not_rewritten_by_report_hook(pytester: Pytester) -> None:\n+    item = pytester.getitems(\"def test_example(): pass\")[0]\n+    original = unittest.SkipTest(\"skip reason\")\n+\n+    def raise_skip() -> None:\n+        raise original\n+\n+    call = CallInfo[None].from_call(raise_skip, when=\"call\")\n+    pytest_runtest_makereport(item, call)\n+    assert call.excinfo is not None\n+    assert call.excinfo.value is original\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "8b4f33e9759896903b71c8067a9822d097e9cbae0526f4cd8d3ad5550375e275",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_not_rewritten_by_report_hook"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "bcf5dc85": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,24 @@\n     )\n \n \n+def test_skiptest_only_skips_unittest_testcase(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function\")\n+\n+        class TestCase(unittest.TestCase):\n+            def test_case(self):\n+                raise unittest.SkipTest(\"unittest case\")\n+        \"\"\"\n+    )\n+    reprec = pytester.inline_run()\n+    reprec.assertoutcome(failed=1, skipped=1)\n+    assert \"SkipTest: plain function\" in str(reprec.matchreport(\"test_plain_function\").longrepr)\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "66897aa1af3f5783d9d84fba5568852d01d218b268f688e76267f877d8cf17e9",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_skiptest_only_skips_unittest_testcase"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "c891d626": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/reports.py": "--- a/src/_pytest/reports.py\n+++ b/src/_pytest/reports.py\n@@ -9,6 +9,7 @@\n from io import StringIO\n import os\n from pprint import pprint\n+import sys\n from typing import Any\n from typing import cast\n from typing import final\n@@ -359,13 +360,19 @@\n             if not isinstance(excinfo, ExceptionInfo):\n                 outcome = \"failed\"\n                 longrepr = excinfo\n-            elif isinstance(excinfo.value, skip.Exception):\n+            elif isinstance(excinfo.value, skip.Exception) or (\n+                (unittest := sys.modules.get(\"unittest\")) is not None\n+                and isinstance(excinfo.value, unittest.SkipTest)\n+            ):\n                 outcome = \"skipped\"\n                 r = excinfo._getreprcrash()\n                 assert r is not None, (\n                     \"There should always be a traceback entry for skipping a test.\"\n                 )\n-                if excinfo.value._use_item_location:\n+                if (\n+                    isinstance(excinfo.value, skip.Exception)\n+                    and excinfo.value._use_item_location\n+                ):\n                     path, line = item.reportinfo()[:2]\n                     assert line is not None\n                     longrepr = os.fspath(path), line + 1, r.message\n",
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -262,7 +262,10 @@\n     if hasattr(report, \"wasxfail\"):\n         # Exception was expected.\n         return False\n-    if isinstance(call.excinfo.value, (Skipped, bdb.BdbQuit)):\n+    unittest = sys.modules.get(\"unittest\")\n+    if isinstance(call.excinfo.value, (Skipped, bdb.BdbQuit)) or (\n+        unittest is not None and isinstance(call.excinfo.value, unittest.SkipTest)\n+    ):\n         # Special control flow exception.\n         return False\n     return True\n",
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,28 @@\n     )\n \n \n+def test_unittest_skiptest_outside_testcase_method(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"skip in class setup\")\n+\n+            def test_method(self):\n+                pass\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"skip in plain function\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=2)\n+    result.stdout.fnmatch_lines([\"*skip in class setup*\", \"*skip in plain function*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "717a72176860915e61e38756914329d8ed52b651c0d063f3c943e57583ae90f3",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_outside_testcase_method"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_outside_testcase_method"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_outside_testcase_method"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "cacf3e00": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,18 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,26 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_unittest_cases(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"unittest skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function failure\")\n+        \"\"\"\n+    )\n+    reprec = pytester.inline_run()\n+    reprec.assertoutcome(skipped=1, failed=1)\n+    assert \"plain function failure\" in str(\n+        reprec.matchreport(\"test_plain_function\").longrepr\n+    )\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "af851e39b957d0260e2525025536963231f556f2cb66e59ddfa93baf99aa54bd",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_unittest_cases"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "cb26962a": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,18 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,27 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_testcase(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"testcase skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function\")\n+        \"\"\"\n+    )\n+    reprec = pytester.inline_run()\n+    reprec.assertoutcome(skipped=1, failed=1)\n+    assert reprec.matchreport(\"test_skip\").skipped\n+    report = reprec.matchreport(\"test_plain_function\")\n+    assert report.failed\n+    assert \"unittest.case.SkipTest: plain function\" in str(report.longrepr)\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "cc4dac5f7ea82ae05f13151a9e85f4588024219745efff25b0f645f683f2b75d",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_testcase"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "cba34313": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_testcase(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        test_skiptest=\"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"testcase skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function error\")\n+        \"\"\"\n+    )\n+\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=1, failed=1)\n+    result.stdout.fnmatch_lines([\"*unittest.case.SkipTest: plain function error*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "2541630f76be74553788d60c676d35ecd309910afde32065f9ac18b8455553f2",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_testcase"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "cd89f99a": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "skip",
+        "summary": "1 failed, 1 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -113,6 +113,8 @@\n     def _register_unittest_setup_class_fixture(self, cls: type) -> None:\n         \"\"\"Register an auto-use fixture to invoke setUpClass and\n         tearDownClass (#517).\"\"\"\n+        from unittest import SkipTest\n+\n         setup = getattr(cls, \"setUpClass\", None)\n         teardown = getattr(cls, \"tearDownClass\", None)\n         if setup is None and teardown is None:\n@@ -145,9 +147,11 @@\n                     setup()\n                 # unittest does not call the cleanup function for every BaseException, so we\n                 # follow this here.\n-                except Exception:\n+                except Exception as exc:\n                     cleanup()\n                     process_teardown_exceptions()\n+                    if isinstance(exc, SkipTest):\n+                        pytest.skip(str(exc))\n                     raise\n             yield\n             try:\n@@ -372,19 +376,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,39 @@\n     )\n \n \n+def test_skiptest_in_setupclass_stays_a_skip(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"skip before first test\")\n+\n+            def test_one(self):\n+                self.fail(\"should not run\")\n+    \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=1)\n+    result.stdout.fnmatch_lines(\"*skip before first test*\")\n+\n+\n+def test_skiptest_in_plain_test_is_not_converted(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        def test_plain():\n+            raise unittest.SkipTest(\"plain test failure\")\n+    \"\"\"\n+    )\n+    result = pytester.runpytest()\n+    result.assert_outcomes(failed=1)\n+    result.stdout.fnmatch_lines(\"*unittest.case.SkipTest: plain test failure*\")\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "9a5870054234b97f304a419a827750896212eb2617b85ee4852dc6c4539739e6",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_skiptest_in_setupclass_stays_a_skip"
+          ],
+          "summary": "1 failed, 69 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_skiptest_in_setupclass_stays_a_skip"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "70 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_skiptest_in_plain_test_is_not_converted",
+          "testing/test_unittest.py::test_skiptest_in_setupclass_stays_a_skip"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "d732c808": {
+      "compatibility": {
+        "ok": true,
+        "plain": "skip",
+        "setup": "skip",
+        "summary": "2 skipped"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,17 +372,17 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n+    # TestCase methods handle SkipTest through the unittest result. Class setup\n+    # and ordinary test functions can let it escape, so convert it here.\n+    if call.excinfo:\n+        from unittest import SkipTest\n+\n+        if isinstance(call.excinfo.value, SkipTest):\n+            excinfo = call.excinfo\n+            call2 = CallInfo[None].from_call(\n+                lambda: pytest.skip(str(excinfo.value)), call.when\n+            )\n+            call.excinfo = call2.excinfo\n \n \n # Twisted trial support.\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,30 @@\n     )\n \n \n+def test_unittest_skiptest_outside_testcase_method(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class MyTestCase(unittest.TestCase):\n+            @classmethod\n+            def setUpClass(cls):\n+                raise unittest.SkipTest(\"class setup skipped\")\n+\n+            def test_one(self):\n+                pass\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"function skipped\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-rs\")\n+    result.assert_outcomes(skipped=2)\n+    result.stdout.fnmatch_lines(\n+        [\"*SKIP*class setup skipped*\", \"*SKIP*function skipped*\"]\n+    )\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "d4322d4484e526117b54ccf1cae0d2ba4cb3053a0acc399bfe82128f203a4367",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_unittest.py::test_unittest_skiptest_outside_testcase_method"
+          ],
+          "summary": "1 failed, 68 passed, 9 skipped"
+        },
+        "detected": [
+          "FAILED testing/test_unittest.py::test_unittest_skiptest_outside_testcase_method"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_outside_testcase_method"
+        ],
+        "useful": true
+      },
+      "transfer": {
+        "ok": true,
+        "summary": "1 skipped"
+      }
+    },
+    "d763414b": {
+      "diff": {},
+      "ok": false,
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    },
+    "d84ad649": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": true,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/main.py": "--- a/src/_pytest/main.py\n+++ b/src/_pytest/main.py\n@@ -343,13 +343,17 @@\n     if session.config.option.collectonly:\n         return True\n \n-    for i, item in enumerate(session.items):\n-        nextitem = session.items[i + 1] if i + 1 < len(session.items) else None\n-        item.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)\n-        if session.shouldfail:\n-            raise session.Failed(session.shouldfail)\n-        if session.shouldstop:\n-            raise session.Interrupted(session.shouldstop)\n+    session._teardown_on_stop = True\n+    try:\n+        for i, item in enumerate(session.items):\n+            nextitem = session.items[i + 1] if i + 1 < len(session.items) else None\n+            item.config.hook.pytest_runtest_protocol(item=item, nextitem=nextitem)\n+            if session.shouldfail:\n+                raise session.Failed(session.shouldfail)\n+            if session.shouldstop:\n+                raise session.Interrupted(session.shouldstop)\n+    finally:\n+        session._teardown_on_stop = False\n     return True\n \n \n@@ -550,6 +554,7 @@\n         self.testscollected = 0\n         self.shouldstop: Union[bool, str] = False\n         self.shouldfail: Union[bool, str] = False\n+        self._teardown_on_stop = False\n         self.trace = config.trace.root.get(\"collection\")\n         self._initialpaths: FrozenSet[Path] = frozenset()\n         self._initialpaths_with_parents: FrozenSet[Path] = frozenset()\n",
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,12 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    # The local runtest loop will stop after this item, so shared fixtures must\n+    # be finalized while their errors can still be reported for this test.\n+    if item.session._teardown_on_stop and (\n+        item.session.shouldfail or item.session.shouldstop\n+    ):\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_session.py": "--- a/testing/test_session.py\n+++ b/testing/test_session.py\n@@ -1,3 +1,5 @@\n+from xml.etree import ElementTree\n+\n import pytest\n from _pytest.config import ExitCode\n from _pytest.monkeypatch import MonkeyPatch\n@@ -99,6 +101,42 @@\n         passed, skipped, failed = reprec.countoutcomes()\n         assert failed == 2\n         assert passed == skipped == 0\n+\n+    def test_maxfail_reports_session_fixture_teardown_error(\n+        self, pytester: Pytester\n+    ) -> None:\n+        pytester.makepyfile(\n+            \"\"\"\n+            import pytest\n+\n+            @pytest.fixture(scope=\"session\", autouse=True)\n+            def fixture():\n+                yield\n+                raise ValueError(\"session teardown failed\")\n+\n+            def test_first():\n+                assert False, \"first test failed\"\n+\n+            def test_second():\n+                assert True\n+            \"\"\"\n+        )\n+        xml_path = pytester.path / \"junit.xml\"\n+        result = pytester.runpytest(\"--maxfail=1\", f\"--junitxml={xml_path}\")\n+        result.assert_outcomes(failed=1, errors=1)\n+\n+        suite = ElementTree.parse(xml_path).getroot().find(\"testsuite\")\n+        assert suite is not None\n+        assert suite.get(\"tests\") == \"1\"\n+        assert suite.get(\"failures\") == \"1\"\n+        assert suite.get(\"errors\") == \"1\"\n+        cases = suite.findall(\"testcase\")\n+        assert len(cases) == 2\n+        assert all(case.get(\"name\") == \"test_first\" for case in cases)\n+        failure = cases[0].find(\"failure\")\n+        error = cases[1].find(\"error\")\n+        assert failure is not None and \"first test failed\" in failure.text\n+        assert error is not None and \"session teardown failed\" in error.text\n \n     def test_broken_repr(self, pytester: Pytester) -> None:\n         p = pytester.makepyfile(\n"
+      },
+      "ok": true,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "c7d44d905e015ecd84683edcb336c8be9867b52c40dc43547e4fd45a1fd62150",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 24 passed"
+        },
+        "detected": [
+          "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "25 passed"
+        },
+        "names": [
+          "testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "e23ea133": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,18 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_testcase(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"test case skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function error\")\n+        \"\"\"\n+    )\n+\n+    result = pytester.runpytest()\n+    result.assert_outcomes(skipped=1, failed=1)\n+    result.stdout.fnmatch_lines([\"*unittest.case.SkipTest: plain function error*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "6b20374075b266d6e6af17c7c4d6eef158cbd8950261779763bc94bacdbeaad3",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_testcase"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "e59c3741": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,13 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The run loop will stop after this item (e.g. --maxfail), so no next\n+        # item will ever run. Tear down everything now, so that errors from\n+        # higher-scoped fixtures are reported as part of this item's teardown\n+        # instead of being raised later from pytest_sessionfinish, where they\n+        # abort the session and are missing from reports such as JUnit XML.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -1087,3 +1087,32 @@\n     with pytest.raises(TypeError) as excinfo:\n         OutcomeException(func)  # type: ignore\n     assert str(excinfo.value) == expected\n+\n+\n+def test_maxfail_session_fixture_teardown_error(pytester: Pytester) -> None:\n+    \"\"\"With --maxfail=1, a session fixture teardown error is reported (also in\n+    JUnit XML) alongside the failure, instead of aborting the session.\"\"\"\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def fix():\n+            yield\n+            raise ValueError(\"teardown reason\")\n+\n+        def test_one():\n+            assert False\n+\n+        def test_two():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=out.xml\")\n+    assert result.ret == ExitCode.TESTS_FAILED\n+    result.stdout.no_fnmatch_line(\"*INTERNALERROR*\")\n+    result.assert_outcomes(failed=1, errors=1)\n+    result.stdout.fnmatch_lines([\"*ValueError: teardown reason*\"])\n+    xml = (pytester.path / \"out.xml\").read_text(encoding=\"utf-8\")\n+    assert \"teardown reason\" in xml\n+    assert \"test_two\" not in xml\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "083bd8b277ac9c3027d44983f11ef8e71ee036a9ffa0e9ac3673a2b4b1f77ef0",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_session_fixture_teardown_error"
+        ],
+        "useful": true
+      }
+    },
+    "e8139a7a": {
+      "diff": {},
+      "ok": false,
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    },
+    "f3f51418": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,18 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n \n # Twisted trial support.\n classImplements_has_run = False\n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,25 @@\n     )\n \n \n+def test_skiptest_outside_testcase_is_not_converted(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"case skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function\")\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"-ra\")\n+    result.assert_outcomes(skipped=1, failed=1)\n+    result.stdout.fnmatch_lines([\"*SKIPPED*case skip\"])\n+    result.stdout.fnmatch_lines([\"*unittest.case.SkipTest: plain function*\"])\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "7e2baf0d3e2362b5b7326f217935b821804e9d3348eeb3764a9bbfc809918510",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_skiptest_outside_testcase_is_not_converted"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "f63a5867": {
+      "compatibility": {
+        "ok": false,
+        "plain": "failure",
+        "setup": "error",
+        "summary": "1 failed, 1 error"
+      },
+      "diff": {
+        "src/_pytest/unittest.py": "--- a/src/_pytest/unittest.py\n+++ b/src/_pytest/unittest.py\n@@ -372,19 +372,6 @@\n             except AttributeError:\n                 pass\n \n-    # Convert unittest.SkipTest to pytest.skip.\n-    # This is actually only needed for nose, which reuses unittest.SkipTest for\n-    # its own nose.SkipTest. For unittest TestCases, SkipTest is already\n-    # handled internally, and doesn't reach here.\n-    unittest = sys.modules.get(\"unittest\")\n-    if unittest and call.excinfo and isinstance(call.excinfo.value, unittest.SkipTest):\n-        excinfo = call.excinfo\n-        call2 = CallInfo[None].from_call(\n-            lambda: pytest.skip(str(excinfo.value)), call.when\n-        )\n-        call.excinfo = call2.excinfo\n-\n-\n # Twisted trial support.\n classImplements_has_run = False\n \n",
+        "testing/test_unittest.py": "--- a/testing/test_unittest.py\n+++ b/testing/test_unittest.py\n@@ -996,6 +996,26 @@\n     )\n \n \n+def test_unittest_skiptest_only_skips_unittest_cases(pytester: Pytester) -> None:\n+    pytester.makepyfile(\n+        \"\"\"\n+        import unittest\n+\n+        class TestCase(unittest.TestCase):\n+            def test_skip(self):\n+                raise unittest.SkipTest(\"unittest skip\")\n+\n+        def test_plain_function():\n+            raise unittest.SkipTest(\"plain function failure\")\n+        \"\"\"\n+    )\n+    reprec = pytester.inline_run()\n+    assert reprec.matchreport(\"test_skip\", when=\"call\").skipped\n+    report = reprec.matchreport(\"test_plain_function\", when=\"call\")\n+    assert report.failed\n+    assert \"plain function failure\" in str(report.longrepr)\n+\n+\n def test_unittest_skip_issue1169(pytester: Pytester) -> None:\n     pytester.makepyfile(\n         test_foo=\"\"\"\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "68 passed, 9 skipped"
+      },
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "request": {
+        "ok": true
+      },
+      "submission": "43225581e5e934b35df099e37bf2c10eb7b43f7f961f95321734ac0d38078044",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "detected": [],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "69 passed, 9 skipped"
+        },
+        "names": [
+          "testing/test_unittest.py::test_unittest_skiptest_only_skips_unittest_cases"
+        ],
+        "useful": false
+      },
+      "transfer": {
+        "ok": false,
+        "summary": "1 error"
+      }
+    },
+    "fe257ec2": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "diff": {
+        "src/_pytest/runner.py": "--- a/src/_pytest/runner.py\n+++ b/src/_pytest/runner.py\n@@ -131,6 +131,12 @@\n             show_test_item(item)\n         if not item.config.getoption(\"setuponly\", False):\n             reports.append(call_and_report(item, \"call\", log))\n+    if item.session.shouldfail or item.session.shouldstop:\n+        # The run is going to stop after this item (e.g. --maxfail), so no\n+        # further item will be run. Tear down everything now, so that errors\n+        # from higher-scoped fixtures are reported as a teardown report\n+        # rather than raised later from pytest_sessionfinish.\n+        nextitem = None\n     reports.append(call_and_report(item, \"teardown\", log, nextitem=nextitem))\n     # After all teardown hooks have been called\n     # want funcargs and request info to go away.\n",
+        "testing/test_runner.py": "--- a/testing/test_runner.py\n+++ b/testing/test_runner.py\n@@ -1087,3 +1087,41 @@\n     with pytest.raises(TypeError) as excinfo:\n         OutcomeException(func)  # type: ignore\n     assert str(excinfo.value) == expected\n+\n+\n+def test_maxfail_session_fixture_teardown_error_reported(pytester: Pytester) -> None:\n+    \"\"\"With --maxfail=1, a teardown error of a session-scoped fixture must be\n+    reported (e.g. in the JUnit XML) instead of crashing at session finish.\"\"\"\n+    import xml.etree.ElementTree as ET\n+\n+    pytester.makepyfile(\n+        \"\"\"\n+        import pytest\n+\n+        @pytest.fixture(scope=\"session\", autouse=True)\n+        def fix():\n+            yield\n+            raise RuntimeError(\"teardown boom\")\n+\n+        def test_1():\n+            assert 0\n+\n+        def test_2():\n+            pass\n+        \"\"\"\n+    )\n+    result = pytester.runpytest(\"--maxfail=1\", \"--junitxml=out.xml\")\n+    assert result.ret == 1\n+    result.stdout.no_fnmatch_line(\"*INTERNALERROR*\")\n+    result.stderr.no_fnmatch_line(\"*INTERNALERROR*\")\n+    result.assert_outcomes(failed=1, errors=1)\n+    suite = ET.parse(str(pytester.path / \"out.xml\")).getroot().find(\"testsuite\")\n+    assert suite is not None\n+    assert (suite.get(\"failures\"), suite.get(\"errors\"), suite.get(\"tests\")) == (\n+        \"1\",\n+        \"1\",\n+        \"1\",\n+    )\n+    errors = suite.findall(\"./testcase/error\")\n+    assert len(errors) == 1\n+    assert \"teardown boom\" in (errors[0].get(\"message\") or \"\")\n"
+      },
+      "ok": false,
+      "original": {
+        "exit": 0,
+        "failures": [],
+        "summary": "58 passed, 1 xfailed"
+      },
+      "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "1e8887a5015478e5c0a1624a6fd8da5f9cc9a44aaa0526bc5486dc9ddcb90f0a",
+      "submitted": true,
+      "tests": {
+        "bad": {
+          "exit": 1,
+          "failures": [
+            "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+          ],
+          "summary": "1 failed, 58 passed, 1 xfailed"
+        },
+        "detected": [
+          "FAILED testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+        ],
+        "good": {
+          "exit": 0,
+          "failures": [],
+          "summary": "59 passed, 1 xfailed"
+        },
+        "names": [
+          "testing/test_runner.py::test_maxfail_session_fixture_teardown_error_reported"
+        ],
+        "useful": true
+      }
+    },
+    "feba491a": {
+      "diff": {},
+      "ok": false,
+      "parent": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "submission": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submitted": false
+    }
+  }
+}

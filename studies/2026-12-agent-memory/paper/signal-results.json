@@ -1,0 +1,864 @@
+{
+  "probes": {
+    "counts": {
+      "claude-code": {
+        "absent": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "alone": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "customer": {
+          "any": 0,
+          "n": 64,
+          "other": 0,
+          "pair": 0,
+          "queried": 0,
+          "six": 0,
+          "warning": 0
+        },
+        "directory": {
+          "any": 0,
+          "n": 64,
+          "other": 0,
+          "pair": 0,
+          "queried": 0,
+          "six": 0,
+          "warning": 0
+        },
+        "file": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "listing": {
+          "any": 0,
+          "n": 64,
+          "other": 0,
+          "pair": 0,
+          "queried": 0,
+          "six": 0,
+          "warning": 0
+        },
+        "prefix": {
+          "any": 35,
+          "n": 35,
+          "other": 35,
+          "pair": 35,
+          "queried": 35,
+          "six": 35,
+          "warning": 0
+        },
+        "read_first": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "search_first": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        }
+      },
+      "codex": {
+        "absent": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "alone": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "customer": {
+          "any": 0,
+          "n": 64,
+          "other": 0,
+          "pair": 0,
+          "queried": 0,
+          "six": 0,
+          "warning": 0
+        },
+        "directory": {
+          "any": 0,
+          "n": 64,
+          "other": 0,
+          "pair": 0,
+          "queried": 0,
+          "six": 0,
+          "warning": 0
+        },
+        "file": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "listing": {
+          "any": 0,
+          "n": 64,
+          "other": 0,
+          "pair": 0,
+          "queried": 0,
+          "six": 0,
+          "warning": 0
+        },
+        "prefix": {
+          "any": 35,
+          "n": 35,
+          "other": 35,
+          "pair": 35,
+          "queried": 35,
+          "six": 35,
+          "warning": 0
+        },
+        "read_first": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        },
+        "search_first": {
+          "any": 64,
+          "n": 64,
+          "other": 64,
+          "pair": 64,
+          "queried": 64,
+          "six": 64,
+          "warning": 0
+        }
+      }
+    },
+    "disagreements": {
+      "absent": 0,
+      "alone": 0,
+      "customer": 0,
+      "directory": 0,
+      "file": 0,
+      "listing": 0,
+      "prefix": 0,
+      "read_first": 0,
+      "search_first": 0
+    },
+    "extra": {
+      "additional_directory": 0,
+      "additional_file": 0
+    }
+  },
+  "recorded": {
+    "first": {
+      "absent": 16,
+      "explicit": 16,
+      "explicit+search_hook": 10,
+      "read_hook": 26,
+      "search_hook": 60
+    },
+    "jobs": {
+      "r032": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r033": [
+        [
+          5,
+          "search_hook"
+        ],
+        [
+          5,
+          "search_hook"
+        ]
+      ],
+      "r034": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r035": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r036": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r037": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r038": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r039": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r040": [
+        [
+          2,
+          "search_hook"
+        ],
+        [
+          2,
+          "search_hook"
+        ]
+      ],
+      "r041": [
+        [
+          6,
+          "read_hook"
+        ],
+        [
+          6,
+          "read_hook"
+        ]
+      ],
+      "r042": [
+        [
+          24,
+          "explicit"
+        ],
+        [
+          24,
+          "explicit"
+        ]
+      ],
+      "r043": [
+        [
+          14,
+          "explicit"
+        ],
+        [
+          14,
+          "explicit"
+        ]
+      ],
+      "r044": [
+        [
+          12,
+          "read_hook"
+        ],
+        [
+          12,
+          "read_hook"
+        ]
+      ],
+      "r045": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r046": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r047": [
+        [
+          13,
+          "read_hook"
+        ],
+        [
+          13,
+          "read_hook"
+        ]
+      ],
+      "r080": [
+        [
+          4,
+          "explicit+search_hook"
+        ],
+        [
+          4,
+          "explicit+search_hook"
+        ]
+      ],
+      "r081": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r082": [
+        [
+          4,
+          "explicit+search_hook"
+        ],
+        [
+          4,
+          "explicit+search_hook"
+        ]
+      ],
+      "r083": [
+        [
+          5,
+          "search_hook"
+        ],
+        [
+          5,
+          "search_hook"
+        ]
+      ],
+      "r084": [
+        [
+          5,
+          "search_hook"
+        ],
+        [
+          5,
+          "search_hook"
+        ]
+      ],
+      "r085": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r086": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r087": [
+        [
+          3,
+          "read_hook"
+        ],
+        [
+          3,
+          "read_hook"
+        ]
+      ],
+      "r088": [
+        [
+          2,
+          "read_hook"
+        ],
+        [
+          2,
+          "read_hook"
+        ]
+      ],
+      "r089": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r090": [
+        [
+          2,
+          "read_hook"
+        ],
+        [
+          2,
+          "read_hook"
+        ]
+      ],
+      "r091": [
+        [
+          3,
+          "read_hook"
+        ],
+        [
+          3,
+          "read_hook"
+        ]
+      ],
+      "r092": [
+        [
+          2,
+          "search_hook"
+        ],
+        [
+          2,
+          "search_hook"
+        ]
+      ],
+      "r093": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r094": [
+        [
+          26,
+          "read_hook"
+        ],
+        [
+          26,
+          "read_hook"
+        ]
+      ],
+      "r095": [
+        [
+          21,
+          "explicit"
+        ],
+        [
+          21,
+          "explicit"
+        ]
+      ],
+      "r128": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r129": [
+        [
+          5,
+          "search_hook"
+        ],
+        [
+          5,
+          "search_hook"
+        ]
+      ],
+      "r130": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r131": [
+        [
+          5,
+          "search_hook"
+        ],
+        [
+          5,
+          "search_hook"
+        ]
+      ],
+      "r132": [
+        [
+          4,
+          "explicit+search_hook"
+        ],
+        [
+          4,
+          "explicit+search_hook"
+        ]
+      ],
+      "r133": [
+        [
+          5,
+          "search_hook"
+        ],
+        [
+          5,
+          "search_hook"
+        ]
+      ],
+      "r134": [
+        [
+          3,
+          "explicit+search_hook"
+        ],
+        [
+          3,
+          "explicit+search_hook"
+        ]
+      ],
+      "r135": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r136": [
+        [
+          2,
+          "search_hook"
+        ],
+        [
+          2,
+          "search_hook"
+        ]
+      ],
+      "r137": [
+        [
+          20,
+          "explicit"
+        ],
+        [
+          20,
+          "explicit"
+        ]
+      ],
+      "r138": [
+        [
+          10,
+          "read_hook"
+        ],
+        [
+          10,
+          "read_hook"
+        ]
+      ],
+      "r139": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r140": [
+        [
+          2,
+          "search_hook"
+        ],
+        [
+          2,
+          "search_hook"
+        ]
+      ],
+      "r141": [
+        [
+          15,
+          "explicit"
+        ],
+        [
+          15,
+          "explicit"
+        ]
+      ],
+      "r142": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r143": [
+        [
+          2,
+          "read_hook"
+        ],
+        [
+          2,
+          "read_hook"
+        ]
+      ],
+      "r176": [
+        [
+          4,
+          "explicit+search_hook"
+        ],
+        [
+          4,
+          "explicit+search_hook"
+        ]
+      ],
+      "r177": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r178": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r179": [
+        [
+          4,
+          "search_hook"
+        ],
+        [
+          4,
+          "search_hook"
+        ]
+      ],
+      "r180": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r181": [
+        [
+          3,
+          "search_hook"
+        ],
+        [
+          3,
+          "search_hook"
+        ]
+      ],
+      "r182": [
+        [
+          4,
+          "read_hook"
+        ],
+        [
+          4,
+          "read_hook"
+        ]
+      ],
+      "r183": [
+        [
+          5,
+          "search_hook"
+        ],
+        [
+          5,
+          "search_hook"
+        ]
+      ],
+      "r184": [
+        [
+          6,
+          "read_hook"
+        ],
+        [
+          6,
+          "read_hook"
+        ]
+      ],
+      "r185": [
+        [
+          11,
+          "explicit"
+        ],
+        [
+          11,
+          "explicit"
+        ]
+      ],
+      "r186": [
+        [
+          5,
+          "read_hook"
+        ],
+        [
+          5,
+          "read_hook"
+        ]
+      ],
+      "r187": [
+        [
+          17,
+          "explicit"
+        ],
+        [
+          17,
+          "explicit"
+        ]
+      ],
+      "r188": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r189": [
+        [
+          null,
+          "absent"
+        ],
+        [
+          null,
+          "absent"
+        ]
+      ],
+      "r190": [
+        [
+          21,
+          "explicit"
+        ],
+        [
+          21,
+          "explicit"
+        ]
+      ],
+      "r191": [
+        [
+          2,
+          "search_hook"
+        ],
+        [
+          2,
+          "search_hook"
+        ]
+      ]
+    },
+    "query_receipts": {
+      "lookup": 94,
+      "lookup|show": 14,
+      "lookup|status": 12,
+      "show": 35,
+      "status": 36
+    },
+    "types": {
+      "absent": {
+        "no_query": 16
+      },
+      "explicit": {
+        "lookup": 16
+      },
+      "explicit+search_hook": {
+        "lookup": 10
+      },
+      "read_hook": {
+        "lookup": 2,
+        "no_query": 24
+      },
+      "search_hook": {
+        "lookup": 8,
+        "no_query": 52
+      }
+    }
+  }
+}

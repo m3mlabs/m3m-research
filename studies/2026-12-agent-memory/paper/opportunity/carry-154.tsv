@@ -1,0 +1,11 @@
+154	yes	-	It explicitly orders the transformer before validation of argument order.
+156	yes	-	It documents the separate enum flag and ability to opt out.
+157	yes	-	It explicitly allows automatic construction of intermediate nodes.
+158	yes	-	It requires commutativity for the distributive step.
+159	no	-	It lists the print method without describing how to assign multiple results.
+161	no	-	The exception translation and deprecation advice omit the rule for direct replacements.
+163	yes	-	It states the separate reusable-values requirement despite a mistaken general caching rule.
+164	no	-	The author supplied no note about the digit tuple.
+165	no	-	It identifies the import but misattributes pole and zero calculations to an unrelated transform.
+166	yes	-	It names the distinct schema and encoding caches and warns of stale results.
+167	weak	-	It mentions the negative-coefficient case but omits the reciprocal operation.

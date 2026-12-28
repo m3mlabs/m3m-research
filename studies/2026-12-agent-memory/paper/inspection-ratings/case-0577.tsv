@@ -1,0 +1,16 @@
+577	unrelated	-	G8 R1 L252	Sets of names to drop do not establish copy semantics for tree children.
+578	unrelated	-	G24 R1 L31	A stimulus series round trip does not define display of epoch containers.
+579	preserve	code	G31 G33 R1 B1015 L24	Keep ordinary field alias fallback separate from unaliased nested aggregates or a generic fallback can lose computed expression numbering.
+580	unrelated	-	G10 R1 L9	Limiting input per state machine step does not govern the cache labels used in shrinking.
+581	preserve	code	G53 R1 B233 L29	Keep integer promotion after guarding empty date reductions or nanosecond conversion of small integer types risks overflow.
+582	preserve	code	G9 R1 B307 L9	Pass coordinate metadata through the existing rendering path or materializing coordinate values for display can force lazy loads.
+583	revise	request	G70 R11 L20	Replace positional item lists for homogeneous tuples with a single schema or the generated OpenAPI remains invalid.
+584	pointer	-	G78 R1 L47	Both involve the infix parser but leading operator detection does not decide the start position of a postfix selector.
+585	unrelated	-	G14 R1 L33	Indenting switch comments does not preserve parentheses around an annotated arrow argument.
+586	unrelated	-	G11 R1 L9	Handling quiet output does not set how async wrappers invoke test functions.
+587	preserve	code	G106 R1 B1635 L262	Only inject a missing Main-Class during distribution setup or an explicit manifest value is overwritten.
+588	preserve	code	G75 R1 B750 L295 L304	Keep base schemas in allOf and forward validation settings or the derived schema can lose base constraints or keep unwanted enum checks.
+589	preserve	code	G97 R1 B1781 L9	Keep the comma hint optional or the same closer helper will suggest commas for blocks ending with end.
+590	unrelated	-	G9 R1 L9	Calling a wrapped test is separate from bounds on sampled integers.
+591	unrelated	-	G9 R1 L10	Dtype generation does not determine when to snapshot mutable sample inputs.
+592	preserve	code	G15 R1 B233 L24 L26	Skip extrema only for empty arrays or an overflowing unsigned value can pass to the signed cast unchecked.

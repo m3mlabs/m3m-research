@@ -1,0 +1,6068 @@
+{
+  "agreed": {
+    "any_later": 35,
+    "any_match": 31,
+    "any_return": 13,
+    "before_merge": 23,
+    "carries": 9,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "choice": 29,
+      "eligible": 35,
+      "opposed": 5,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "stated": 13,
+      "together": 6,
+      "why": 7
+    },
+    "changes": 231,
+    "contest": {
+      "-": 24,
+      "B": 9,
+      "R": 2
+    },
+    "first_90plus": 6,
+    "git": {
+      "agreed": {
+        "00": 14,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 9,
+      "eligible": 23,
+      "paired": {
+        "00": 14,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 35,
+    "history": 35,
+    "kinds": {
+      "S": 35
+    },
+    "local": {
+      "agreed": {
+        "01": 2,
+        "10": 16,
+        "11": 17
+      },
+      "choice": 33,
+      "eligible": 35,
+      "noncopy_choice": 32,
+      "noncopy_why": 18,
+      "opposed": 9,
+      "paired": {
+        "01": 2,
+        "10": 16,
+        "11": 17
+      },
+      "stated": 21,
+      "together": 12,
+      "why": 19
+    },
+    "n": 35,
+    "other_git": {
+      "agreed": {
+        "00": 34,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 35,
+      "paired": {
+        "00": 34,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 33,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 35,
+      "paired": {
+        "00": 33,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 27,
+      "N": 1,
+      "O": 2,
+      "W": 5
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "choice": 29,
+      "eligible": 35,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "why": 7
+    },
+    "patch_cut": 8,
+    "projects": {
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "django/django": 2,
+      "eslint/eslint": 1,
+      "fhir/sushi": 8,
+      "helm/helm": 5,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pydata/xarray": 5,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 2,
+      "serverless/serverless": 1,
+      "sympy/sympy": 3,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 5,
+    "returns": 19,
+    "returns_touched": 7,
+    "reverses": 2,
+    "source": {
+      "conversation": 23,
+      "git": 12
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 12
+      },
+      "choice": 18,
+      "eligible": 23,
+      "paired": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 12
+      },
+      "why": 16
+    },
+    "thread_cut": 5,
+    "tip": {
+      "agreed": {
+        "00": 21,
+        "01": 2,
+        "10": 8,
+        "11": 4
+      },
+      "choice": 12,
+      "eligible": 35,
+      "opposed": 0,
+      "paired": {
+        "00": 21,
+        "01": 2,
+        "10": 8,
+        "11": 4
+      },
+      "stated": 7,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 18,
+        "01": 2,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 15,
+      "eligible": 35,
+      "paired": {
+        "00": 18,
+        "01": 2,
+        "10": 11,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 35,
+    "wide": {
+      "agreed": {
+        "01": 2,
+        "10": 15,
+        "11": 18
+      },
+      "choice": 33,
+      "eligible": 35,
+      "noncopy_choice": 32,
+      "noncopy_why": 19,
+      "opposed": 11,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 18
+      },
+      "stated": 21,
+      "together": 12,
+      "why": 20
+    },
+    "window_365plus": 31,
+    "window_90plus": 34
+  },
+  "agreed_conversation": {
+    "any_later": 23,
+    "any_match": 23,
+    "any_return": 8,
+    "before_merge": 23,
+    "carries": 6,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "10": 13,
+        "11": 5
+      },
+      "choice": 18,
+      "eligible": 23,
+      "opposed": 4,
+      "paired": {
+        "00": 5,
+        "10": 13,
+        "11": 5
+      },
+      "stated": 11,
+      "together": 5,
+      "why": 5
+    },
+    "changes": 167,
+    "contest": {
+      "-": 13,
+      "B": 9,
+      "R": 1
+    },
+    "first_90plus": 3,
+    "git": {
+      "agreed": {
+        "00": 14,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 9,
+      "eligible": 23,
+      "paired": {
+        "00": 14,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 23,
+    "history": 23,
+    "kinds": {
+      "S": 23
+    },
+    "local": {
+      "agreed": {
+        "01": 1,
+        "10": 6,
+        "11": 16
+      },
+      "choice": 22,
+      "eligible": 23,
+      "noncopy_choice": 21,
+      "noncopy_why": 16,
+      "opposed": 8,
+      "paired": {
+        "01": 1,
+        "10": 6,
+        "11": 16
+      },
+      "stated": 19,
+      "together": 11,
+      "why": 17
+    },
+    "n": 23,
+    "other_git": {
+      "agreed": {
+        "00": 22,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 23,
+      "paired": {
+        "00": 22,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 21,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 23,
+      "paired": {
+        "00": 21,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 16,
+      "N": 1,
+      "O": 1,
+      "W": 5
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "10": 13,
+        "11": 5
+      },
+      "choice": 18,
+      "eligible": 23,
+      "paired": {
+        "00": 5,
+        "10": 13,
+        "11": 5
+      },
+      "why": 5
+    },
+    "patch_cut": 6,
+    "projects": {
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "fhir/sushi": 8,
+      "helm/helm": 5,
+      "pydata/xarray": 3,
+      "sanctuary-js/sanctuary": 1,
+      "serverless/serverless": 1,
+      "sympy/sympy": 3
+    },
+    "qualifies": 1,
+    "returns": 10,
+    "returns_touched": 3,
+    "reverses": 2,
+    "source": {
+      "conversation": 23
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 12
+      },
+      "choice": 18,
+      "eligible": 23,
+      "paired": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 12
+      },
+      "why": 16
+    },
+    "thread_cut": 5,
+    "tip": {
+      "agreed": {
+        "00": 11,
+        "01": 2,
+        "10": 6,
+        "11": 4
+      },
+      "choice": 10,
+      "eligible": 23,
+      "opposed": 0,
+      "paired": {
+        "00": 11,
+        "01": 2,
+        "10": 6,
+        "11": 4
+      },
+      "stated": 6,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 8,
+        "01": 2,
+        "10": 9,
+        "11": 4
+      },
+      "choice": 13,
+      "eligible": 23,
+      "paired": {
+        "00": 8,
+        "01": 2,
+        "10": 9,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 23,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 5,
+        "11": 17
+      },
+      "choice": 22,
+      "eligible": 23,
+      "noncopy_choice": 21,
+      "noncopy_why": 17,
+      "opposed": 9,
+      "paired": {
+        "01": 1,
+        "10": 5,
+        "11": 17
+      },
+      "stated": 19,
+      "together": 11,
+      "why": 18
+    },
+    "window_365plus": 23,
+    "window_90plus": 23
+  },
+  "agreed_git": {
+    "any_later": 12,
+    "any_match": 8,
+    "any_return": 5,
+    "before_merge": 0,
+    "carries": 3,
+    "change": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 11,
+      "eligible": 12,
+      "opposed": 1,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 2,
+      "together": 1,
+      "why": 2
+    },
+    "changes": 64,
+    "contest": {
+      "-": 11,
+      "R": 1
+    },
+    "first_90plus": 3,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "has_reason": 12,
+    "history": 12,
+    "kinds": {
+      "S": 12
+    },
+    "local": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 11,
+      "eligible": 12,
+      "noncopy_choice": 11,
+      "noncopy_why": 2,
+      "opposed": 1,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 2,
+      "together": 1,
+      "why": 2
+    },
+    "n": 12,
+    "other_git": {
+      "agreed": {
+        "00": 12
+      },
+      "choice": 0,
+      "eligible": 12,
+      "paired": {
+        "00": 12
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 12
+      },
+      "choice": 0,
+      "eligible": 12,
+      "paired": {
+        "00": 12
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 11,
+      "O": 1
+    },
+    "patch": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 11,
+      "eligible": 12,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "why": 2
+    },
+    "patch_cut": 2,
+    "projects": {
+      "django/django": 2,
+      "eslint/eslint": 1,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pydata/xarray": 2,
+      "pytest-dev/pytest": 1,
+      "scikit-build/scikit-build-core": 2,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 4,
+    "returns": 9,
+    "returns_touched": 4,
+    "reverses": 0,
+    "source": {
+      "git": 12
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 10,
+        "10": 2
+      },
+      "choice": 2,
+      "eligible": 12,
+      "opposed": 0,
+      "paired": {
+        "00": 10,
+        "10": 2
+      },
+      "stated": 1,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 10,
+        "10": 2
+      },
+      "choice": 2,
+      "eligible": 12,
+      "paired": {
+        "00": 10,
+        "10": 2
+      },
+      "why": 0
+    },
+    "twice_reason": 12,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 11,
+      "eligible": 12,
+      "noncopy_choice": 11,
+      "noncopy_why": 2,
+      "opposed": 2,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 2,
+      "together": 1,
+      "why": 2
+    },
+    "window_365plus": 8,
+    "window_90plus": 11
+  },
+  "all": {
+    "any_later": 92,
+    "any_match": 88,
+    "any_return": 26,
+    "before_merge": 64,
+    "carries": 19,
+    "change": {
+      "agreed": {
+        "00": 14,
+        "01": 1,
+        "10": 30,
+        "11": 6
+      },
+      "choice": 53,
+      "eligible": 92,
+      "opposed": 12,
+      "paired": {
+        "00": 17,
+        "01": 1,
+        "10": 33,
+        "11": 7
+      },
+      "stated": 25,
+      "together": 7,
+      "why": 8
+    },
+    "changes": 658,
+    "contest": {
+      "-": 57,
+      "B": 27,
+      "R": 8
+    },
+    "first_90plus": 16,
+    "git": {
+      "agreed": {
+        "00": 25,
+        "10": 9,
+        "11": 2
+      },
+      "choice": 15,
+      "eligible": 64,
+      "paired": {
+        "00": 29,
+        "10": 9,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 58,
+    "history": 86,
+    "kinds": {
+      "E": 17,
+      "P": 5,
+      "S": 70
+    },
+    "local": {
+      "agreed": {
+        "00": 5,
+        "01": 4,
+        "10": 20,
+        "11": 22
+      },
+      "choice": 65,
+      "eligible": 92,
+      "noncopy_choice": 63,
+      "noncopy_why": 29,
+      "opposed": 23,
+      "paired": {
+        "00": 6,
+        "01": 6,
+        "10": 22,
+        "11": 24
+      },
+      "stated": 46,
+      "together": 18,
+      "why": 30
+    },
+    "n": 92,
+    "other_git": {
+      "agreed": {
+        "00": 49,
+        "01": 1,
+        "11": 1
+      },
+      "choice": 3,
+      "eligible": 92,
+      "paired": {
+        "00": 56,
+        "01": 1,
+        "11": 1
+      },
+      "why": 2
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 47,
+        "01": 4
+      },
+      "choice": 0,
+      "eligible": 92,
+      "paired": {
+        "00": 54,
+        "01": 4
+      },
+      "why": 4
+    },
+    "outcome": {
+      "L": 52,
+      "N": 19,
+      "O": 7,
+      "U": 4,
+      "W": 10
+    },
+    "patch": {
+      "agreed": {
+        "00": 14,
+        "01": 1,
+        "10": 30,
+        "11": 6
+      },
+      "choice": 53,
+      "eligible": 92,
+      "paired": {
+        "00": 17,
+        "01": 1,
+        "10": 33,
+        "11": 7
+      },
+      "why": 8
+    },
+    "patch_cut": 22,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "aio-libs/aiohttp": 3,
+      "apollographql/apollo-rs": 2,
+      "apple/swift-syntax": 1,
+      "cli/cli": 1,
+      "devexpress/devextreme-react": 2,
+      "django/django": 6,
+      "eslint/eslint": 3,
+      "fhir/sushi": 23,
+      "gradleup/shadow": 1,
+      "helm/helm": 8,
+      "hypothesisworks/hypothesis": 1,
+      "joshuakgoldberg/template-typescript-node-package": 3,
+      "microsoft/kiota": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 2,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 11,
+      "pypa/setuptools": 1,
+      "pytest-dev/pytest": 2,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 3,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 7,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 2
+    },
+    "qualifies": 10,
+    "returns": 41,
+    "returns_touched": 12,
+    "reverses": 2,
+    "source": {
+      "conversation": 64,
+      "git": 28
+    },
+    "thread": {
+      "agreed": {
+        "00": 4,
+        "01": 6,
+        "10": 9,
+        "11": 17
+      },
+      "choice": 40,
+      "eligible": 64,
+      "paired": {
+        "00": 4,
+        "01": 8,
+        "10": 9,
+        "11": 19
+      },
+      "why": 27
+    },
+    "thread_cut": 14,
+    "tip": {
+      "agreed": {
+        "00": 32,
+        "01": 4,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 21,
+      "eligible": 92,
+      "opposed": 4,
+      "paired": {
+        "00": 37,
+        "01": 4,
+        "10": 13,
+        "11": 4
+      },
+      "stated": 13,
+      "together": 4,
+      "why": 8
+    },
+    "tree": {
+      "agreed": {
+        "00": 29,
+        "01": 4,
+        "10": 14,
+        "11": 4
+      },
+      "choice": 24,
+      "eligible": 92,
+      "paired": {
+        "00": 35,
+        "01": 4,
+        "10": 15,
+        "11": 4
+      },
+      "why": 8
+    },
+    "twice_reason": 51,
+    "wide": {
+      "agreed": {
+        "00": 3,
+        "01": 5,
+        "10": 19,
+        "11": 24
+      },
+      "choice": 67,
+      "eligible": 92,
+      "noncopy_choice": 64,
+      "noncopy_why": 31,
+      "opposed": 31,
+      "paired": {
+        "00": 4,
+        "01": 7,
+        "10": 21,
+        "11": 26
+      },
+      "stated": 48,
+      "together": 19,
+      "why": 33
+    },
+    "window_365plus": 86,
+    "window_90plus": 91
+  },
+  "all_project": {
+    "any_later": 58,
+    "any_match": 54,
+    "any_return": 18,
+    "before_merge": 41,
+    "carries": 12,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 26,
+        "11": 6
+      },
+      "choice": 42,
+      "eligible": 58,
+      "opposed": 9,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 27,
+        "11": 7
+      },
+      "stated": 18,
+      "together": 7,
+      "why": 8
+    },
+    "changes": 401,
+    "contest": {
+      "-": 33,
+      "B": 19,
+      "R": 6
+    },
+    "first_90plus": 10,
+    "git": {
+      "agreed": {
+        "00": 17,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 41,
+      "paired": {
+        "00": 19,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 40,
+    "history": 54,
+    "kinds": {
+      "S": 58
+    },
+    "local": {
+      "agreed": {
+        "01": 2,
+        "10": 16,
+        "11": 20
+      },
+      "choice": 49,
+      "eligible": 58,
+      "noncopy_choice": 48,
+      "noncopy_why": 23,
+      "opposed": 15,
+      "paired": {
+        "01": 2,
+        "10": 16,
+        "11": 22
+      },
+      "stated": 34,
+      "together": 16,
+      "why": 24
+    },
+    "n": 58,
+    "other_git": {
+      "agreed": {
+        "00": 37,
+        "01": 1
+      },
+      "choice": 2,
+      "eligible": 58,
+      "paired": {
+        "00": 39,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 36,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 58,
+      "paired": {
+        "00": 38,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 40,
+      "N": 2,
+      "O": 5,
+      "U": 2,
+      "W": 9
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 26,
+        "11": 6
+      },
+      "choice": 42,
+      "eligible": 58,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 27,
+        "11": 7
+      },
+      "why": 8
+    },
+    "patch_cut": 14,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apollographql/apollo-rs": 2,
+      "apple/swift-syntax": 1,
+      "devexpress/devextreme-react": 1,
+      "django/django": 3,
+      "eslint/eslint": 2,
+      "fhir/sushi": 16,
+      "helm/helm": 7,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 7,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 2,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 4,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 8,
+    "returns": 28,
+    "returns_touched": 10,
+    "reverses": 2,
+    "source": {
+      "conversation": 41,
+      "git": 17
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 15
+      },
+      "choice": 29,
+      "eligible": 41,
+      "paired": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 17
+      },
+      "why": 21
+    },
+    "thread_cut": 8,
+    "tip": {
+      "agreed": {
+        "00": 22,
+        "01": 4,
+        "10": 8,
+        "11": 4
+      },
+      "choice": 17,
+      "eligible": 58,
+      "opposed": 3,
+      "paired": {
+        "00": 23,
+        "01": 4,
+        "10": 9,
+        "11": 4
+      },
+      "stated": 10,
+      "together": 4,
+      "why": 8
+    },
+    "tree": {
+      "agreed": {
+        "00": 19,
+        "01": 4,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 20,
+      "eligible": 58,
+      "paired": {
+        "00": 20,
+        "01": 4,
+        "10": 12,
+        "11": 4
+      },
+      "why": 8
+    },
+    "twice_reason": 38,
+    "wide": {
+      "agreed": {
+        "01": 2,
+        "10": 15,
+        "11": 21
+      },
+      "choice": 50,
+      "eligible": 58,
+      "noncopy_choice": 49,
+      "noncopy_why": 24,
+      "opposed": 18,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 23
+      },
+      "stated": 35,
+      "together": 16,
+      "why": 25
+    },
+    "window_365plus": 53,
+    "window_90plus": 57
+  },
+  "ambiguous": {
+    "any_later": 9,
+    "any_match": 9,
+    "any_return": 3,
+    "before_merge": 7,
+    "carries": 2,
+    "change": {
+      "agreed": {
+        "10": 2
+      },
+      "choice": 8,
+      "eligible": 9,
+      "opposed": 0,
+      "paired": {
+        "10": 3
+      },
+      "stated": 5,
+      "together": 0,
+      "why": 0
+    },
+    "changes": 71,
+    "contest": {
+      "-": 7,
+      "B": 2
+    },
+    "first_90plus": 3,
+    "git": {
+      "agreed": {
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 7,
+      "paired": {
+        "10": 2
+      },
+      "why": 0
+    },
+    "has_reason": 3,
+    "history": 9,
+    "kinds": {
+      "S": 9
+    },
+    "local": {
+      "agreed": {
+        "10": 1,
+        "11": 1
+      },
+      "choice": 9,
+      "eligible": 9,
+      "noncopy_choice": 9,
+      "noncopy_why": 1,
+      "opposed": 2,
+      "paired": {
+        "10": 2,
+        "11": 1
+      },
+      "stated": 6,
+      "together": 1,
+      "why": 1
+    },
+    "n": 9,
+    "other_git": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 9,
+      "paired": {
+        "00": 3
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 9,
+      "paired": {
+        "00": 3
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 8,
+      "U": 1
+    },
+    "patch": {
+      "agreed": {
+        "10": 2
+      },
+      "choice": 8,
+      "eligible": 9,
+      "paired": {
+        "10": 3
+      },
+      "why": 0
+    },
+    "patch_cut": 1,
+    "projects": {
+      "django/django": 1,
+      "fhir/sushi": 5,
+      "microsoft/kiota": 1,
+      "pytest-dev/pytest": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 1,
+    "returns": 4,
+    "returns_touched": 1,
+    "reverses": 0,
+    "source": {
+      "conversation": 7,
+      "git": 2
+    },
+    "thread": {
+      "agreed": {
+        "10": 1,
+        "11": 1
+      },
+      "choice": 6,
+      "eligible": 7,
+      "paired": {
+        "10": 1,
+        "11": 1
+      },
+      "why": 1
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 1,
+        "10": 1
+      },
+      "choice": 2,
+      "eligible": 9,
+      "opposed": 1,
+      "paired": {
+        "00": 1,
+        "10": 2
+      },
+      "stated": 1,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "10": 2
+      },
+      "choice": 3,
+      "eligible": 9,
+      "paired": {
+        "00": 1,
+        "10": 2
+      },
+      "why": 0
+    },
+    "twice_reason": 2,
+    "wide": {
+      "agreed": {
+        "10": 1,
+        "11": 1
+      },
+      "choice": 9,
+      "eligible": 9,
+      "noncopy_choice": 9,
+      "noncopy_why": 1,
+      "opposed": 4,
+      "paired": {
+        "10": 2,
+        "11": 1
+      },
+      "stated": 6,
+      "together": 1,
+      "why": 1
+    },
+    "window_365plus": 9,
+    "window_90plus": 9
+  },
+  "confirmed": {
+    "any_later": 37,
+    "any_match": 34,
+    "any_return": 11,
+    "before_merge": 21,
+    "carries": 6,
+    "change": {
+      "agreed": {
+        "00": 1,
+        "10": 21,
+        "11": 5
+      },
+      "choice": 36,
+      "eligible": 37,
+      "opposed": 2,
+      "paired": {
+        "00": 1,
+        "10": 22,
+        "11": 6
+      },
+      "stated": 17,
+      "together": 6,
+      "why": 6
+    },
+    "changes": 248,
+    "contest": {
+      "-": 29,
+      "B": 8
+    },
+    "first_90plus": 5,
+    "git": {
+      "agreed": {
+        "00": 8,
+        "10": 7,
+        "11": 1
+      },
+      "choice": 9,
+      "eligible": 21,
+      "paired": {
+        "00": 10,
+        "10": 7,
+        "11": 1
+      },
+      "why": 1
+    },
+    "has_reason": 29,
+    "history": 36,
+    "kinds": {
+      "S": 37
+    },
+    "local": {
+      "agreed": {
+        "10": 15,
+        "11": 12
+      },
+      "choice": 37,
+      "eligible": 37,
+      "noncopy_choice": 36,
+      "noncopy_why": 14,
+      "opposed": 8,
+      "paired": {
+        "10": 15,
+        "11": 14
+      },
+      "stated": 22,
+      "together": 10,
+      "why": 14
+    },
+    "n": 37,
+    "other_git": {
+      "agreed": {
+        "00": 27
+      },
+      "choice": 1,
+      "eligible": 37,
+      "paired": {
+        "00": 29
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 25,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 37,
+      "paired": {
+        "00": 27,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 37
+    },
+    "patch": {
+      "agreed": {
+        "00": 1,
+        "10": 21,
+        "11": 5
+      },
+      "choice": 36,
+      "eligible": 37,
+      "paired": {
+        "00": 1,
+        "10": 22,
+        "11": 6
+      },
+      "why": 6
+    },
+    "patch_cut": 9,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apple/swift-syntax": 1,
+      "django/django": 3,
+      "eslint/eslint": 1,
+      "fhir/sushi": 12,
+      "helm/helm": 3,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 3,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 1,
+      "sympy/sympy": 2,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 7,
+    "returns": 21,
+    "returns_touched": 9,
+    "reverses": 2,
+    "source": {
+      "conversation": 21,
+      "git": 16
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 3,
+        "10": 5,
+        "11": 7
+      },
+      "choice": 17,
+      "eligible": 21,
+      "paired": {
+        "00": 1,
+        "01": 3,
+        "10": 5,
+        "11": 9
+      },
+      "why": 12
+    },
+    "thread_cut": 2,
+    "tip": {
+      "agreed": {
+        "00": 15,
+        "01": 2,
+        "10": 8,
+        "11": 2
+      },
+      "choice": 15,
+      "eligible": 37,
+      "opposed": 0,
+      "paired": {
+        "00": 16,
+        "01": 2,
+        "10": 9,
+        "11": 2
+      },
+      "stated": 8,
+      "together": 2,
+      "why": 4
+    },
+    "tree": {
+      "agreed": {
+        "00": 11,
+        "01": 2,
+        "10": 11,
+        "11": 3
+      },
+      "choice": 19,
+      "eligible": 37,
+      "paired": {
+        "00": 12,
+        "01": 2,
+        "10": 12,
+        "11": 3
+      },
+      "why": 5
+    },
+    "twice_reason": 27,
+    "wide": {
+      "agreed": {
+        "10": 14,
+        "11": 13
+      },
+      "choice": 37,
+      "eligible": 37,
+      "noncopy_choice": 36,
+      "noncopy_why": 15,
+      "opposed": 10,
+      "paired": {
+        "10": 14,
+        "11": 15
+      },
+      "stated": 22,
+      "together": 10,
+      "why": 15
+    },
+    "window_365plus": 32,
+    "window_90plus": 36
+  },
+  "confirmed_conversation": {
+    "any_later": 21,
+    "any_match": 21,
+    "any_return": 5,
+    "before_merge": 21,
+    "carries": 3,
+    "change": {
+      "agreed": {
+        "00": 1,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 20,
+      "eligible": 21,
+      "opposed": 2,
+      "paired": {
+        "00": 1,
+        "10": 12,
+        "11": 5
+      },
+      "stated": 13,
+      "together": 5,
+      "why": 5
+    },
+    "changes": 152,
+    "contest": {
+      "-": 14,
+      "B": 7
+    },
+    "first_90plus": 1,
+    "git": {
+      "agreed": {
+        "00": 8,
+        "10": 7,
+        "11": 1
+      },
+      "choice": 9,
+      "eligible": 21,
+      "paired": {
+        "00": 10,
+        "10": 7,
+        "11": 1
+      },
+      "why": 1
+    },
+    "has_reason": 18,
+    "history": 20,
+    "kinds": {
+      "S": 21
+    },
+    "local": {
+      "agreed": {
+        "10": 5,
+        "11": 11
+      },
+      "choice": 21,
+      "eligible": 21,
+      "noncopy_choice": 20,
+      "noncopy_why": 13,
+      "opposed": 8,
+      "paired": {
+        "10": 5,
+        "11": 13
+      },
+      "stated": 18,
+      "together": 9,
+      "why": 13
+    },
+    "n": 21,
+    "other_git": {
+      "agreed": {
+        "00": 16
+      },
+      "choice": 0,
+      "eligible": 21,
+      "paired": {
+        "00": 18
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 14,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 21,
+      "paired": {
+        "00": 16,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 21
+    },
+    "patch": {
+      "agreed": {
+        "00": 1,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 20,
+      "eligible": 21,
+      "paired": {
+        "00": 1,
+        "10": 12,
+        "11": 5
+      },
+      "why": 5
+    },
+    "patch_cut": 5,
+    "projects": {
+      "apple/swift-syntax": 1,
+      "fhir/sushi": 11,
+      "helm/helm": 3,
+      "pydata/xarray": 2,
+      "sanctuary-js/sanctuary": 1,
+      "serverless/serverless": 1,
+      "sympy/sympy": 2
+    },
+    "qualifies": 2,
+    "returns": 10,
+    "returns_touched": 4,
+    "reverses": 2,
+    "source": {
+      "conversation": 21
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 3,
+        "10": 5,
+        "11": 7
+      },
+      "choice": 17,
+      "eligible": 21,
+      "paired": {
+        "00": 1,
+        "01": 3,
+        "10": 5,
+        "11": 9
+      },
+      "why": 12
+    },
+    "thread_cut": 2,
+    "tip": {
+      "agreed": {
+        "00": 6,
+        "01": 2,
+        "10": 6,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 21,
+      "opposed": 0,
+      "paired": {
+        "00": 7,
+        "01": 2,
+        "10": 7,
+        "11": 2
+      },
+      "stated": 5,
+      "together": 2,
+      "why": 4
+    },
+    "tree": {
+      "agreed": {
+        "00": 2,
+        "01": 2,
+        "10": 9,
+        "11": 3
+      },
+      "choice": 14,
+      "eligible": 21,
+      "paired": {
+        "00": 3,
+        "01": 2,
+        "10": 10,
+        "11": 3
+      },
+      "why": 5
+    },
+    "twice_reason": 16,
+    "wide": {
+      "agreed": {
+        "10": 4,
+        "11": 12
+      },
+      "choice": 21,
+      "eligible": 21,
+      "noncopy_choice": 20,
+      "noncopy_why": 14,
+      "opposed": 8,
+      "paired": {
+        "10": 4,
+        "11": 14
+      },
+      "stated": 18,
+      "together": 9,
+      "why": 14
+    },
+    "window_365plus": 21,
+    "window_90plus": 21
+  },
+  "confirmed_git": {
+    "any_later": 16,
+    "any_match": 13,
+    "any_return": 6,
+    "before_merge": 0,
+    "carries": 3,
+    "change": {
+      "agreed": {
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 16,
+      "opposed": 0,
+      "paired": {
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 1
+    },
+    "changes": 96,
+    "contest": {
+      "-": 15,
+      "B": 1
+    },
+    "first_90plus": 4,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "has_reason": 11,
+    "history": 16,
+    "kinds": {
+      "S": 16
+    },
+    "local": {
+      "agreed": {
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 16,
+      "noncopy_choice": 16,
+      "noncopy_why": 1,
+      "opposed": 0,
+      "paired": {
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 1
+    },
+    "n": 16,
+    "other_git": {
+      "agreed": {
+        "00": 11
+      },
+      "choice": 1,
+      "eligible": 16,
+      "paired": {
+        "00": 11
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 11
+      },
+      "choice": 0,
+      "eligible": 16,
+      "paired": {
+        "00": 11
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 16
+    },
+    "patch": {
+      "agreed": {
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 16,
+      "paired": {
+        "10": 10,
+        "11": 1
+      },
+      "why": 1
+    },
+    "patch_cut": 4,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "django/django": 3,
+      "eslint/eslint": 1,
+      "fhir/sushi": 1,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 1,
+      "pytest-dev/pytest": 1,
+      "scikit-build/scikit-build-core": 3,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 5,
+    "returns": 11,
+    "returns_touched": 5,
+    "reverses": 0,
+    "source": {
+      "git": 16
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 9,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 16,
+      "opposed": 0,
+      "paired": {
+        "00": 9,
+        "10": 2
+      },
+      "stated": 3,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 9,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 16,
+      "paired": {
+        "00": 9,
+        "10": 2
+      },
+      "why": 0
+    },
+    "twice_reason": 11,
+    "wide": {
+      "agreed": {
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 16,
+      "noncopy_choice": 16,
+      "noncopy_why": 1,
+      "opposed": 2,
+      "paired": {
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 1
+    },
+    "window_365plus": 11,
+    "window_90plus": 15
+  },
+  "direct_all": {
+    "any_later": 75,
+    "any_match": 71,
+    "any_return": 21,
+    "before_merge": 55,
+    "carries": 15,
+    "change": {
+      "agreed": {
+        "00": 12,
+        "01": 1,
+        "10": 28,
+        "11": 6
+      },
+      "choice": 44,
+      "eligible": 75,
+      "opposed": 10,
+      "paired": {
+        "00": 12,
+        "01": 1,
+        "10": 29,
+        "11": 7
+      },
+      "stated": 20,
+      "together": 7,
+      "why": 8
+    },
+    "changes": 523,
+    "contest": {
+      "-": 44,
+      "B": 25,
+      "R": 6
+    },
+    "first_90plus": 12,
+    "git": {
+      "agreed": {
+        "00": 25,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 55,
+      "paired": {
+        "00": 27,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 49,
+    "history": 70,
+    "kinds": {
+      "E": 12,
+      "P": 5,
+      "S": 58
+    },
+    "local": {
+      "agreed": {
+        "00": 3,
+        "01": 4,
+        "10": 19,
+        "11": 21
+      },
+      "choice": 55,
+      "eligible": 75,
+      "noncopy_choice": 53,
+      "noncopy_why": 26,
+      "opposed": 19,
+      "paired": {
+        "00": 3,
+        "01": 4,
+        "10": 19,
+        "11": 23
+      },
+      "stated": 40,
+      "together": 17,
+      "why": 27
+    },
+    "n": 75,
+    "other_git": {
+      "agreed": {
+        "00": 46,
+        "01": 1
+      },
+      "choice": 2,
+      "eligible": 75,
+      "paired": {
+        "00": 48,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 43,
+        "01": 4
+      },
+      "choice": 0,
+      "eligible": 75,
+      "paired": {
+        "00": 45,
+        "01": 4
+      },
+      "why": 4
+    },
+    "outcome": {
+      "L": 43,
+      "N": 14,
+      "O": 5,
+      "U": 3,
+      "W": 10
+    },
+    "patch": {
+      "agreed": {
+        "00": 12,
+        "01": 1,
+        "10": 28,
+        "11": 6
+      },
+      "choice": 44,
+      "eligible": 75,
+      "paired": {
+        "00": 12,
+        "01": 1,
+        "10": 29,
+        "11": 7
+      },
+      "why": 8
+    },
+    "patch_cut": 20,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apollographql/apollo-rs": 2,
+      "apple/swift-syntax": 1,
+      "cli/cli": 1,
+      "devexpress/devextreme-react": 2,
+      "django/django": 5,
+      "eslint/eslint": 3,
+      "fhir/sushi": 18,
+      "gradleup/shadow": 1,
+      "helm/helm": 8,
+      "hypothesisworks/hypothesis": 1,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 11,
+      "pypa/setuptools": 1,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 3,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 5,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 9,
+    "returns": 35,
+    "returns_touched": 11,
+    "reverses": 2,
+    "source": {
+      "conversation": 55,
+      "git": 20
+    },
+    "thread": {
+      "agreed": {
+        "00": 4,
+        "01": 6,
+        "10": 8,
+        "11": 16
+      },
+      "choice": 34,
+      "eligible": 55,
+      "paired": {
+        "00": 4,
+        "01": 6,
+        "10": 8,
+        "11": 18
+      },
+      "why": 24
+    },
+    "thread_cut": 14,
+    "tip": {
+      "agreed": {
+        "00": 29,
+        "01": 4,
+        "10": 10,
+        "11": 4
+      },
+      "choice": 19,
+      "eligible": 75,
+      "opposed": 3,
+      "paired": {
+        "00": 30,
+        "01": 4,
+        "10": 11,
+        "11": 4
+      },
+      "stated": 12,
+      "together": 4,
+      "why": 8
+    },
+    "tree": {
+      "agreed": {
+        "00": 27,
+        "01": 4,
+        "10": 12,
+        "11": 4
+      },
+      "choice": 21,
+      "eligible": 75,
+      "paired": {
+        "00": 28,
+        "01": 4,
+        "10": 13,
+        "11": 4
+      },
+      "why": 8
+    },
+    "twice_reason": 47,
+    "wide": {
+      "agreed": {
+        "00": 2,
+        "01": 5,
+        "10": 18,
+        "11": 22
+      },
+      "choice": 56,
+      "eligible": 75,
+      "noncopy_choice": 54,
+      "noncopy_why": 28,
+      "opposed": 23,
+      "paired": {
+        "00": 2,
+        "01": 5,
+        "10": 18,
+        "11": 24
+      },
+      "stated": 41,
+      "together": 17,
+      "why": 29
+    },
+    "window_365plus": 70,
+    "window_90plus": 74
+  },
+  "external": {
+    "any_later": 12,
+    "any_match": 12,
+    "any_return": 3,
+    "before_merge": 9,
+    "carries": 3,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "10": 2
+      },
+      "choice": 2,
+      "eligible": 12,
+      "opposed": 1,
+      "paired": {
+        "00": 5,
+        "10": 2
+      },
+      "stated": 2,
+      "together": 0,
+      "why": 0
+    },
+    "changes": 87,
+    "contest": {
+      "-": 8,
+      "B": 4
+    },
+    "first_90plus": 2,
+    "git": {
+      "agreed": {
+        "00": 6
+      },
+      "choice": 0,
+      "eligible": 9,
+      "paired": {
+        "00": 6
+      },
+      "why": 0
+    },
+    "has_reason": 7,
+    "history": 12,
+    "kinds": {
+      "E": 12
+    },
+    "local": {
+      "agreed": {
+        "00": 2,
+        "01": 2,
+        "10": 2,
+        "11": 1
+      },
+      "choice": 4,
+      "eligible": 12,
+      "noncopy_choice": 3,
+      "noncopy_why": 3,
+      "opposed": 1,
+      "paired": {
+        "00": 2,
+        "01": 2,
+        "10": 2,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 3
+    },
+    "n": 12,
+    "other_git": {
+      "agreed": {
+        "00": 7
+      },
+      "choice": 0,
+      "eligible": 12,
+      "paired": {
+        "00": 7
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 6,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 12,
+      "paired": {
+        "00": 6,
+        "01": 1
+      },
+      "why": 1
+    },
+    "outcome": {
+      "L": 2,
+      "N": 9,
+      "W": 1
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "10": 2
+      },
+      "choice": 2,
+      "eligible": 12,
+      "paired": {
+        "00": 5,
+        "10": 2
+      },
+      "why": 0
+    },
+    "patch_cut": 4,
+    "projects": {
+      "cli/cli": 1,
+      "django/django": 2,
+      "fhir/sushi": 1,
+      "gradleup/shadow": 1,
+      "helm/helm": 1,
+      "hypothesisworks/hypothesis": 1,
+      "pydata/xarray": 3,
+      "pypa/setuptools": 1,
+      "serverless/serverless": 1
+    },
+    "qualifies": 1,
+    "returns": 7,
+    "returns_touched": 1,
+    "reverses": 0,
+    "source": {
+      "conversation": 9,
+      "git": 3
+    },
+    "thread": {
+      "agreed": {
+        "00": 2,
+        "01": 2,
+        "10": 1,
+        "11": 1
+      },
+      "choice": 3,
+      "eligible": 9,
+      "paired": {
+        "00": 2,
+        "01": 2,
+        "10": 1,
+        "11": 1
+      },
+      "why": 3
+    },
+    "thread_cut": 5,
+    "tip": {
+      "agreed": {
+        "00": 5,
+        "10": 2
+      },
+      "choice": 2,
+      "eligible": 12,
+      "opposed": 0,
+      "paired": {
+        "00": 5,
+        "10": 2
+      },
+      "stated": 2,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 6,
+        "10": 1
+      },
+      "choice": 1,
+      "eligible": 12,
+      "paired": {
+        "00": 6,
+        "10": 1
+      },
+      "why": 0
+    },
+    "twice_reason": 7,
+    "wide": {
+      "agreed": {
+        "00": 2,
+        "01": 2,
+        "10": 2,
+        "11": 1
+      },
+      "choice": 4,
+      "eligible": 12,
+      "noncopy_choice": 3,
+      "noncopy_why": 3,
+      "opposed": 2,
+      "paired": {
+        "00": 2,
+        "01": 2,
+        "10": 2,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 3
+    },
+    "window_365plus": 12,
+    "window_90plus": 12
+  },
+  "imported": {
+    "any_later": 5,
+    "any_match": 5,
+    "any_return": 1,
+    "before_merge": 0,
+    "carries": 1,
+    "change": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "opposed": 0,
+      "paired": {
+        "00": 3
+      },
+      "stated": 0,
+      "together": 0,
+      "why": 0
+    },
+    "changes": 40,
+    "contest": {
+      "-": 5
+    },
+    "first_90plus": 0,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "has_reason": 3,
+    "history": 5,
+    "kinds": {
+      "E": 5
+    },
+    "local": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "noncopy_choice": 0,
+      "noncopy_why": 0,
+      "opposed": 0,
+      "paired": {
+        "00": 3
+      },
+      "stated": 0,
+      "together": 0,
+      "why": 0
+    },
+    "n": 5,
+    "other_git": {
+      "agreed": {
+        "00": 1,
+        "11": 1
+      },
+      "choice": 1,
+      "eligible": 5,
+      "paired": {
+        "00": 2,
+        "11": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 3
+      },
+      "why": 0
+    },
+    "outcome": {
+      "N": 5
+    },
+    "patch": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 3
+      },
+      "why": 0
+    },
+    "patch_cut": 1,
+    "projects": {
+      "aio-libs/aiohttp": 3,
+      "joshuakgoldberg/template-typescript-node-package": 2
+    },
+    "qualifies": 0,
+    "returns": 1,
+    "returns_touched": 0,
+    "reverses": 0,
+    "source": {
+      "git": 5
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "opposed": 0,
+      "paired": {
+        "00": 3
+      },
+      "stated": 0,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 3
+      },
+      "why": 0
+    },
+    "twice_reason": 2,
+    "wide": {
+      "agreed": {
+        "00": 1,
+        "11": 1
+      },
+      "choice": 1,
+      "eligible": 5,
+      "noncopy_choice": 0,
+      "noncopy_why": 0,
+      "opposed": 2,
+      "paired": {
+        "00": 2,
+        "11": 1
+      },
+      "stated": 1,
+      "together": 1,
+      "why": 1
+    },
+    "window_365plus": 4,
+    "window_90plus": 5
+  },
+  "intact": {
+    "any_later": 55,
+    "any_match": 51,
+    "any_return": 17,
+    "before_merge": 38,
+    "carries": 11,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "choice": 39,
+      "eligible": 55,
+      "opposed": 9,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 24,
+        "11": 7
+      },
+      "stated": 18,
+      "together": 7,
+      "why": 8
+    },
+    "changes": 377,
+    "contest": {
+      "-": 32,
+      "B": 17,
+      "R": 6
+    },
+    "first_90plus": 9,
+    "git": {
+      "agreed": {
+        "00": 14,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 38,
+      "paired": {
+        "00": 16,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 37,
+    "history": 54,
+    "kinds": {
+      "S": 55
+    },
+    "local": {
+      "agreed": {
+        "01": 2,
+        "10": 16,
+        "11": 17
+      },
+      "choice": 46,
+      "eligible": 55,
+      "noncopy_choice": 45,
+      "noncopy_why": 20,
+      "opposed": 15,
+      "paired": {
+        "01": 2,
+        "10": 16,
+        "11": 19
+      },
+      "stated": 31,
+      "together": 13,
+      "why": 21
+    },
+    "n": 55,
+    "other_git": {
+      "agreed": {
+        "00": 34,
+        "01": 1
+      },
+      "choice": 2,
+      "eligible": 55,
+      "paired": {
+        "00": 36,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 33,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 55,
+      "paired": {
+        "00": 35,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 37,
+      "N": 2,
+      "O": 5,
+      "U": 2,
+      "W": 9
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "choice": 39,
+      "eligible": 55,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 24,
+        "11": 7
+      },
+      "why": 8
+    },
+    "patch_cut": 13,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "devexpress/devextreme-react": 1,
+      "django/django": 3,
+      "eslint/eslint": 2,
+      "fhir/sushi": 16,
+      "helm/helm": 5,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 7,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 2,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 4,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 8,
+    "returns": 27,
+    "returns_touched": 10,
+    "reverses": 2,
+    "source": {
+      "conversation": 38,
+      "git": 17
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 12
+      },
+      "choice": 26,
+      "eligible": 38,
+      "paired": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 14
+      },
+      "why": 18
+    },
+    "thread_cut": 8,
+    "tip": {
+      "agreed": {
+        "00": 21,
+        "01": 2,
+        "10": 8,
+        "11": 4
+      },
+      "choice": 17,
+      "eligible": 55,
+      "opposed": 3,
+      "paired": {
+        "00": 22,
+        "01": 2,
+        "10": 9,
+        "11": 4
+      },
+      "stated": 10,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 18,
+        "01": 2,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 20,
+      "eligible": 55,
+      "paired": {
+        "00": 19,
+        "01": 2,
+        "10": 12,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 35,
+    "wide": {
+      "agreed": {
+        "01": 2,
+        "10": 15,
+        "11": 18
+      },
+      "choice": 47,
+      "eligible": 55,
+      "noncopy_choice": 46,
+      "noncopy_why": 21,
+      "opposed": 18,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 20
+      },
+      "stated": 32,
+      "together": 13,
+      "why": 22
+    },
+    "window_365plus": 50,
+    "window_90plus": 54
+  },
+  "largest": "fhir/sushi",
+  "main": {
+    "any_later": 55,
+    "any_match": 51,
+    "any_return": 17,
+    "before_merge": 38,
+    "carries": 11,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "choice": 39,
+      "eligible": 55,
+      "opposed": 9,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 24,
+        "11": 7
+      },
+      "stated": 18,
+      "together": 7,
+      "why": 8
+    },
+    "changes": 377,
+    "contest": {
+      "-": 32,
+      "B": 17,
+      "R": 6
+    },
+    "first_90plus": 9,
+    "git": {
+      "agreed": {
+        "00": 14,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 38,
+      "paired": {
+        "00": 16,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 37,
+    "history": 54,
+    "kinds": {
+      "S": 55
+    },
+    "local": {
+      "agreed": {
+        "01": 2,
+        "10": 16,
+        "11": 17
+      },
+      "choice": 46,
+      "eligible": 55,
+      "noncopy_choice": 45,
+      "noncopy_why": 20,
+      "opposed": 15,
+      "paired": {
+        "01": 2,
+        "10": 16,
+        "11": 19
+      },
+      "stated": 31,
+      "together": 13,
+      "why": 21
+    },
+    "n": 55,
+    "other_git": {
+      "agreed": {
+        "00": 34,
+        "01": 1
+      },
+      "choice": 2,
+      "eligible": 55,
+      "paired": {
+        "00": 36,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 33,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 55,
+      "paired": {
+        "00": 35,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 37,
+      "N": 2,
+      "O": 5,
+      "U": 2,
+      "W": 9
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 23,
+        "11": 6
+      },
+      "choice": 39,
+      "eligible": 55,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 24,
+        "11": 7
+      },
+      "why": 8
+    },
+    "patch_cut": 13,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "devexpress/devextreme-react": 1,
+      "django/django": 3,
+      "eslint/eslint": 2,
+      "fhir/sushi": 16,
+      "helm/helm": 5,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 7,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 2,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 4,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 8,
+    "returns": 27,
+    "returns_touched": 10,
+    "reverses": 2,
+    "source": {
+      "conversation": 38,
+      "git": 17
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 12
+      },
+      "choice": 26,
+      "eligible": 38,
+      "paired": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 14
+      },
+      "why": 18
+    },
+    "thread_cut": 8,
+    "tip": {
+      "agreed": {
+        "00": 21,
+        "01": 2,
+        "10": 8,
+        "11": 4
+      },
+      "choice": 17,
+      "eligible": 55,
+      "opposed": 3,
+      "paired": {
+        "00": 22,
+        "01": 2,
+        "10": 9,
+        "11": 4
+      },
+      "stated": 10,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 18,
+        "01": 2,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 20,
+      "eligible": 55,
+      "paired": {
+        "00": 19,
+        "01": 2,
+        "10": 12,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 35,
+    "wide": {
+      "agreed": {
+        "01": 2,
+        "10": 15,
+        "11": 18
+      },
+      "choice": 47,
+      "eligible": 55,
+      "noncopy_choice": 46,
+      "noncopy_why": 21,
+      "opposed": 18,
+      "paired": {
+        "01": 2,
+        "10": 15,
+        "11": 20
+      },
+      "stated": 32,
+      "together": 13,
+      "why": 22
+    },
+    "window_365plus": 50,
+    "window_90plus": 54
+  },
+  "main_conversation": {
+    "any_later": 38,
+    "any_match": 38,
+    "any_return": 11,
+    "before_merge": 38,
+    "carries": 8,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "10": 13,
+        "11": 5
+      },
+      "choice": 23,
+      "eligible": 38,
+      "opposed": 8,
+      "paired": {
+        "00": 5,
+        "10": 14,
+        "11": 6
+      },
+      "stated": 14,
+      "together": 6,
+      "why": 6
+    },
+    "changes": 281,
+    "contest": {
+      "-": 17,
+      "B": 16,
+      "R": 5
+    },
+    "first_90plus": 5,
+    "git": {
+      "agreed": {
+        "00": 14,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 38,
+      "paired": {
+        "00": 16,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 25,
+    "history": 37,
+    "kinds": {
+      "S": 38
+    },
+    "local": {
+      "agreed": {
+        "01": 1,
+        "10": 6,
+        "11": 16
+      },
+      "choice": 30,
+      "eligible": 38,
+      "noncopy_choice": 29,
+      "noncopy_why": 18,
+      "opposed": 14,
+      "paired": {
+        "01": 1,
+        "10": 6,
+        "11": 18
+      },
+      "stated": 27,
+      "together": 12,
+      "why": 19
+    },
+    "n": 38,
+    "other_git": {
+      "agreed": {
+        "00": 22,
+        "01": 1
+      },
+      "choice": 1,
+      "eligible": 38,
+      "paired": {
+        "00": 24,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 21,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 38,
+      "paired": {
+        "00": 23,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 21,
+      "N": 2,
+      "O": 4,
+      "U": 2,
+      "W": 9
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "10": 13,
+        "11": 5
+      },
+      "choice": 23,
+      "eligible": 38,
+      "paired": {
+        "00": 5,
+        "10": 14,
+        "11": 6
+      },
+      "why": 6
+    },
+    "patch_cut": 9,
+    "projects": {
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "devexpress/devextreme-react": 1,
+      "eslint/eslint": 1,
+      "fhir/sushi": 15,
+      "helm/helm": 5,
+      "pydata/xarray": 5,
+      "sanctuary-js/sanctuary": 1,
+      "serverless/serverless": 2,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 4,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 3,
+    "returns": 16,
+    "returns_touched": 5,
+    "reverses": 2,
+    "source": {
+      "conversation": 38
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 12
+      },
+      "choice": 26,
+      "eligible": 38,
+      "paired": {
+        "00": 1,
+        "01": 4,
+        "10": 6,
+        "11": 14
+      },
+      "why": 18
+    },
+    "thread_cut": 8,
+    "tip": {
+      "agreed": {
+        "00": 11,
+        "01": 2,
+        "10": 6,
+        "11": 4
+      },
+      "choice": 12,
+      "eligible": 38,
+      "opposed": 3,
+      "paired": {
+        "00": 12,
+        "01": 2,
+        "10": 7,
+        "11": 4
+      },
+      "stated": 7,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 8,
+        "01": 2,
+        "10": 9,
+        "11": 4
+      },
+      "choice": 15,
+      "eligible": 38,
+      "paired": {
+        "00": 9,
+        "01": 2,
+        "10": 10,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 23,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 5,
+        "11": 17
+      },
+      "choice": 31,
+      "eligible": 38,
+      "noncopy_choice": 30,
+      "noncopy_why": 19,
+      "opposed": 15,
+      "paired": {
+        "01": 1,
+        "10": 5,
+        "11": 19
+      },
+      "stated": 28,
+      "together": 12,
+      "why": 20
+    },
+    "window_365plus": 38,
+    "window_90plus": 38
+  },
+  "main_git": {
+    "any_later": 17,
+    "any_match": 13,
+    "any_return": 6,
+    "before_merge": 0,
+    "carries": 3,
+    "change": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 17,
+      "opposed": 1,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "changes": 96,
+    "contest": {
+      "-": 15,
+      "B": 1,
+      "R": 1
+    },
+    "first_90plus": 4,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "has_reason": 12,
+    "history": 17,
+    "kinds": {
+      "S": 17
+    },
+    "local": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 17,
+      "noncopy_choice": 16,
+      "noncopy_why": 2,
+      "opposed": 1,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "n": 17,
+    "other_git": {
+      "agreed": {
+        "00": 12
+      },
+      "choice": 1,
+      "eligible": 17,
+      "paired": {
+        "00": 12
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 12
+      },
+      "choice": 0,
+      "eligible": 17,
+      "paired": {
+        "00": 12
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 16,
+      "O": 1
+    },
+    "patch": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 17,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "why": 2
+    },
+    "patch_cut": 4,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "django/django": 3,
+      "eslint/eslint": 1,
+      "fhir/sushi": 1,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 2,
+      "pytest-dev/pytest": 1,
+      "scikit-build/scikit-build-core": 3,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 5,
+    "returns": 11,
+    "returns_touched": 5,
+    "reverses": 0,
+    "source": {
+      "git": 17
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 10,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 17,
+      "opposed": 0,
+      "paired": {
+        "00": 10,
+        "10": 2
+      },
+      "stated": 3,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 10,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 17,
+      "paired": {
+        "00": 10,
+        "10": 2
+      },
+      "why": 0
+    },
+    "twice_reason": 12,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 17,
+      "noncopy_choice": 16,
+      "noncopy_why": 2,
+      "opposed": 3,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "window_365plus": 12,
+    "window_90plus": 16
+  },
+  "no_cut": {
+    "any_later": 38,
+    "any_match": 34,
+    "any_return": 11,
+    "before_merge": 25,
+    "carries": 7,
+    "change": {
+      "agreed": {
+        "01": 1,
+        "10": 19,
+        "11": 4
+      },
+      "choice": 30,
+      "eligible": 38,
+      "opposed": 3,
+      "paired": {
+        "01": 1,
+        "10": 19,
+        "11": 5
+      },
+      "stated": 15,
+      "together": 5,
+      "why": 6
+    },
+    "changes": 247,
+    "contest": {
+      "-": 25,
+      "B": 10,
+      "R": 3
+    },
+    "first_90plus": 6,
+    "git": {
+      "agreed": {
+        "00": 7,
+        "10": 6,
+        "11": 1
+      },
+      "choice": 8,
+      "eligible": 25,
+      "paired": {
+        "00": 8,
+        "10": 6,
+        "11": 1
+      },
+      "why": 1
+    },
+    "has_reason": 25,
+    "history": 37,
+    "kinds": {
+      "S": 38
+    },
+    "local": {
+      "agreed": {
+        "01": 1,
+        "10": 13,
+        "11": 10
+      },
+      "choice": 33,
+      "eligible": 38,
+      "noncopy_choice": 32,
+      "noncopy_why": 11,
+      "opposed": 8,
+      "paired": {
+        "01": 1,
+        "10": 13,
+        "11": 11
+      },
+      "stated": 22,
+      "together": 8,
+      "why": 12
+    },
+    "n": 38,
+    "other_git": {
+      "agreed": {
+        "00": 23,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 38,
+      "paired": {
+        "00": 24,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 22,
+        "01": 2
+      },
+      "choice": 0,
+      "eligible": 38,
+      "paired": {
+        "00": 23,
+        "01": 2
+      },
+      "why": 2
+    },
+    "outcome": {
+      "L": 28,
+      "N": 1,
+      "O": 3,
+      "U": 2,
+      "W": 4
+    },
+    "patch": {
+      "agreed": {
+        "01": 1,
+        "10": 19,
+        "11": 4
+      },
+      "choice": 30,
+      "eligible": 38,
+      "paired": {
+        "01": 1,
+        "10": 19,
+        "11": 5
+      },
+      "why": 6
+    },
+    "patch_cut": 0,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apple/swift-syntax": 1,
+      "devexpress/devextreme-react": 1,
+      "django/django": 2,
+      "eslint/eslint": 1,
+      "fhir/sushi": 11,
+      "helm/helm": 3,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 3,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 2,
+      "serverless/serverless": 1,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 3,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 6,
+    "returns": 17,
+    "returns_touched": 6,
+    "reverses": 0,
+    "source": {
+      "conversation": 25,
+      "git": 13
+    },
+    "thread": {
+      "agreed": {
+        "01": 3,
+        "10": 4,
+        "11": 7
+      },
+      "choice": 18,
+      "eligible": 25,
+      "paired": {
+        "01": 3,
+        "10": 4,
+        "11": 8
+      },
+      "why": 11
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 11,
+        "01": 2,
+        "10": 7,
+        "11": 4
+      },
+      "choice": 15,
+      "eligible": 38,
+      "opposed": 2,
+      "paired": {
+        "00": 11,
+        "01": 2,
+        "10": 8,
+        "11": 4
+      },
+      "stated": 9,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 9,
+        "01": 2,
+        "10": 9,
+        "11": 4
+      },
+      "choice": 17,
+      "eligible": 38,
+      "paired": {
+        "00": 9,
+        "01": 2,
+        "10": 10,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 24,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 12,
+        "11": 11
+      },
+      "choice": 33,
+      "eligible": 38,
+      "noncopy_choice": 32,
+      "noncopy_why": 12,
+      "opposed": 9,
+      "paired": {
+        "01": 1,
+        "10": 12,
+        "11": 12
+      },
+      "stated": 22,
+      "together": 8,
+      "why": 13
+    },
+    "window_365plus": 35,
+    "window_90plus": 37
+  },
+  "omitting": {
+    "any_later": 39,
+    "any_match": 35,
+    "any_return": 13,
+    "before_merge": 23,
+    "carries": 8,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 18,
+        "11": 3
+      },
+      "choice": 26,
+      "eligible": 39,
+      "opposed": 5,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 18,
+        "11": 4
+      },
+      "stated": 8,
+      "together": 4,
+      "why": 5
+    },
+    "changes": 265,
+    "contest": {
+      "-": 24,
+      "B": 11,
+      "R": 4
+    },
+    "first_90plus": 8,
+    "git": {
+      "agreed": {
+        "00": 14,
+        "10": 1
+      },
+      "choice": 1,
+      "eligible": 23,
+      "paired": {
+        "00": 15,
+        "10": 1
+      },
+      "why": 0
+    },
+    "has_reason": 28,
+    "history": 39,
+    "kinds": {
+      "S": 39
+    },
+    "local": {
+      "agreed": {
+        "01": 2,
+        "10": 14,
+        "11": 11
+      },
+      "choice": 33,
+      "eligible": 39,
+      "noncopy_choice": 32,
+      "noncopy_why": 13,
+      "opposed": 8,
+      "paired": {
+        "01": 2,
+        "10": 14,
+        "11": 12
+      },
+      "stated": 19,
+      "together": 8,
+      "why": 14
+    },
+    "n": 39,
+    "other_git": {
+      "agreed": {
+        "00": 27
+      },
+      "choice": 2,
+      "eligible": 39,
+      "paired": {
+        "00": 28
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 27
+      },
+      "choice": 0,
+      "eligible": 39,
+      "paired": {
+        "00": 28
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 25,
+      "N": 2,
+      "O": 3,
+      "U": 2,
+      "W": 7
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "01": 1,
+        "10": 18,
+        "11": 3
+      },
+      "choice": 26,
+      "eligible": 39,
+      "paired": {
+        "00": 5,
+        "01": 1,
+        "10": 18,
+        "11": 4
+      },
+      "why": 5
+    },
+    "patch_cut": 8,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "devexpress/devextreme-react": 1,
+      "django/django": 3,
+      "eslint/eslint": 2,
+      "helm/helm": 5,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 7,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 2,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 4,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 7,
+    "returns": 21,
+    "returns_touched": 8,
+    "reverses": 1,
+    "source": {
+      "conversation": 23,
+      "git": 16
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 3,
+        "10": 3,
+        "11": 8
+      },
+      "choice": 15,
+      "eligible": 23,
+      "paired": {
+        "00": 1,
+        "01": 3,
+        "10": 3,
+        "11": 9
+      },
+      "why": 12
+    },
+    "thread_cut": 6,
+    "tip": {
+      "agreed": {
+        "00": 19,
+        "01": 2,
+        "10": 4,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 39,
+      "opposed": 1,
+      "paired": {
+        "00": 19,
+        "01": 2,
+        "10": 5,
+        "11": 2
+      },
+      "stated": 6,
+      "together": 2,
+      "why": 4
+    },
+    "tree": {
+      "agreed": {
+        "00": 17,
+        "01": 2,
+        "10": 6,
+        "11": 2
+      },
+      "choice": 12,
+      "eligible": 39,
+      "paired": {
+        "00": 17,
+        "01": 2,
+        "10": 7,
+        "11": 2
+      },
+      "why": 4
+    },
+    "twice_reason": 27,
+    "wide": {
+      "agreed": {
+        "01": 2,
+        "10": 14,
+        "11": 11
+      },
+      "choice": 34,
+      "eligible": 39,
+      "noncopy_choice": 33,
+      "noncopy_why": 13,
+      "opposed": 9,
+      "paired": {
+        "01": 2,
+        "10": 14,
+        "11": 12
+      },
+      "stated": 20,
+      "together": 8,
+      "why": 14
+    },
+    "window_365plus": 35,
+    "window_90plus": 38
+  },
+  "omitting_conversation": {
+    "any_later": 23,
+    "any_match": 23,
+    "any_return": 7,
+    "before_merge": 23,
+    "carries": 5,
+    "change": {
+      "agreed": {
+        "00": 5,
+        "10": 8,
+        "11": 2
+      },
+      "choice": 11,
+      "eligible": 23,
+      "opposed": 4,
+      "paired": {
+        "00": 5,
+        "10": 8,
+        "11": 3
+      },
+      "stated": 4,
+      "together": 3,
+      "why": 3
+    },
+    "changes": 174,
+    "contest": {
+      "-": 10,
+      "B": 10,
+      "R": 3
+    },
+    "first_90plus": 4,
+    "git": {
+      "agreed": {
+        "00": 14,
+        "10": 1
+      },
+      "choice": 1,
+      "eligible": 23,
+      "paired": {
+        "00": 15,
+        "10": 1
+      },
+      "why": 0
+    },
+    "has_reason": 16,
+    "history": 23,
+    "kinds": {
+      "S": 23
+    },
+    "local": {
+      "agreed": {
+        "01": 1,
+        "10": 4,
+        "11": 10
+      },
+      "choice": 18,
+      "eligible": 23,
+      "noncopy_choice": 17,
+      "noncopy_why": 11,
+      "opposed": 7,
+      "paired": {
+        "01": 1,
+        "10": 4,
+        "11": 11
+      },
+      "stated": 15,
+      "together": 7,
+      "why": 12
+    },
+    "n": 23,
+    "other_git": {
+      "agreed": {
+        "00": 15
+      },
+      "choice": 1,
+      "eligible": 23,
+      "paired": {
+        "00": 16
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 15
+      },
+      "choice": 0,
+      "eligible": 23,
+      "paired": {
+        "00": 16
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 10,
+      "N": 2,
+      "O": 2,
+      "U": 2,
+      "W": 7
+    },
+    "patch": {
+      "agreed": {
+        "00": 5,
+        "10": 8,
+        "11": 2
+      },
+      "choice": 11,
+      "eligible": 23,
+      "paired": {
+        "00": 5,
+        "10": 8,
+        "11": 3
+      },
+      "why": 3
+    },
+    "patch_cut": 5,
+    "projects": {
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "devexpress/devextreme-react": 1,
+      "eslint/eslint": 1,
+      "helm/helm": 5,
+      "pydata/xarray": 5,
+      "sanctuary-js/sanctuary": 1,
+      "serverless/serverless": 2,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 4,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 2,
+    "returns": 10,
+    "returns_touched": 3,
+    "reverses": 1,
+    "source": {
+      "conversation": 23
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "01": 3,
+        "10": 3,
+        "11": 8
+      },
+      "choice": 15,
+      "eligible": 23,
+      "paired": {
+        "00": 1,
+        "01": 3,
+        "10": 3,
+        "11": 9
+      },
+      "why": 12
+    },
+    "thread_cut": 6,
+    "tip": {
+      "agreed": {
+        "00": 9,
+        "01": 2,
+        "10": 2,
+        "11": 2
+      },
+      "choice": 5,
+      "eligible": 23,
+      "opposed": 1,
+      "paired": {
+        "00": 9,
+        "01": 2,
+        "10": 3,
+        "11": 2
+      },
+      "stated": 3,
+      "together": 2,
+      "why": 4
+    },
+    "tree": {
+      "agreed": {
+        "00": 7,
+        "01": 2,
+        "10": 4,
+        "11": 2
+      },
+      "choice": 7,
+      "eligible": 23,
+      "paired": {
+        "00": 7,
+        "01": 2,
+        "10": 5,
+        "11": 2
+      },
+      "why": 4
+    },
+    "twice_reason": 15,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 4,
+        "11": 10
+      },
+      "choice": 19,
+      "eligible": 23,
+      "noncopy_choice": 18,
+      "noncopy_why": 11,
+      "opposed": 7,
+      "paired": {
+        "01": 1,
+        "10": 4,
+        "11": 11
+      },
+      "stated": 16,
+      "together": 7,
+      "why": 12
+    },
+    "window_365plus": 23,
+    "window_90plus": 23
+  },
+  "omitting_git": {
+    "any_later": 16,
+    "any_match": 12,
+    "any_return": 6,
+    "before_merge": 0,
+    "carries": 3,
+    "change": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 15,
+      "eligible": 16,
+      "opposed": 1,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "changes": 91,
+    "contest": {
+      "-": 14,
+      "B": 1,
+      "R": 1
+    },
+    "first_90plus": 4,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "has_reason": 12,
+    "history": 16,
+    "kinds": {
+      "S": 16
+    },
+    "local": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 15,
+      "eligible": 16,
+      "noncopy_choice": 15,
+      "noncopy_why": 2,
+      "opposed": 1,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "n": 16,
+    "other_git": {
+      "agreed": {
+        "00": 12
+      },
+      "choice": 1,
+      "eligible": 16,
+      "paired": {
+        "00": 12
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 12
+      },
+      "choice": 0,
+      "eligible": 16,
+      "paired": {
+        "00": 12
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 15,
+      "O": 1
+    },
+    "patch": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 15,
+      "eligible": 16,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "why": 2
+    },
+    "patch_cut": 3,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "django/django": 3,
+      "eslint/eslint": 1,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 2,
+      "pytest-dev/pytest": 1,
+      "scikit-build/scikit-build-core": 3,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 5,
+    "returns": 11,
+    "returns_touched": 5,
+    "reverses": 0,
+    "source": {
+      "git": 16
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 10,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 16,
+      "opposed": 0,
+      "paired": {
+        "00": 10,
+        "10": 2
+      },
+      "stated": 3,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 10,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 16,
+      "paired": {
+        "00": 10,
+        "10": 2
+      },
+      "why": 0
+    },
+    "twice_reason": 12,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 15,
+      "eligible": 16,
+      "noncopy_choice": 15,
+      "noncopy_why": 2,
+      "opposed": 2,
+      "paired": {
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "window_365plus": 12,
+    "window_90plus": 15
+  },
+  "procedure": {
+    "any_later": 5,
+    "any_match": 5,
+    "any_return": 0,
+    "before_merge": 5,
+    "carries": 0,
+    "change": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "opposed": 0,
+      "paired": {
+        "00": 2
+      },
+      "stated": 0,
+      "together": 0,
+      "why": 0
+    },
+    "changes": 35,
+    "contest": {
+      "-": 3,
+      "B": 2
+    },
+    "first_90plus": 0,
+    "git": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 2
+      },
+      "why": 0
+    },
+    "has_reason": 2,
+    "history": 5,
+    "kinds": {
+      "P": 5
+    },
+    "local": {
+      "agreed": {
+        "00": 1,
+        "10": 1
+      },
+      "choice": 2,
+      "eligible": 5,
+      "noncopy_choice": 2,
+      "noncopy_why": 0,
+      "opposed": 3,
+      "paired": {
+        "00": 1,
+        "10": 1
+      },
+      "stated": 2,
+      "together": 0,
+      "why": 0
+    },
+    "n": 5,
+    "other_git": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 2
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 1,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 1,
+        "01": 1
+      },
+      "why": 1
+    },
+    "outcome": {
+      "L": 1,
+      "N": 3,
+      "U": 1
+    },
+    "patch": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 2
+      },
+      "why": 0
+    },
+    "patch_cut": 2,
+    "projects": {
+      "devexpress/devextreme-react": 1,
+      "eslint/eslint": 1,
+      "fhir/sushi": 1,
+      "pydata/xarray": 1,
+      "sympy/sympy": 1
+    },
+    "qualifies": 0,
+    "returns": 0,
+    "returns_touched": 0,
+    "reverses": 0,
+    "source": {
+      "conversation": 5
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "10": 1
+      },
+      "choice": 2,
+      "eligible": 5,
+      "paired": {
+        "00": 1,
+        "10": 1
+      },
+      "why": 0
+    },
+    "thread_cut": 1,
+    "tip": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "opposed": 0,
+      "paired": {
+        "00": 2
+      },
+      "stated": 0,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 2
+      },
+      "choice": 0,
+      "eligible": 5,
+      "paired": {
+        "00": 2
+      },
+      "why": 0
+    },
+    "twice_reason": 2,
+    "wide": {
+      "agreed": {
+        "01": 1,
+        "10": 1
+      },
+      "choice": 2,
+      "eligible": 5,
+      "noncopy_choice": 2,
+      "noncopy_why": 1,
+      "opposed": 3,
+      "paired": {
+        "01": 1,
+        "10": 1
+      },
+      "stated": 2,
+      "together": 0,
+      "why": 1
+    },
+    "window_365plus": 5,
+    "window_90plus": 5
+  },
+  "repeated": {
+    "any_later": 81,
+    "any_match": 77,
+    "any_return": 23,
+    "before_merge": 57,
+    "carries": 17,
+    "change": {
+      "agreed": {
+        "00": 14,
+        "01": 1,
+        "10": 30,
+        "11": 6
+      },
+      "choice": 46,
+      "eligible": 81,
+      "opposed": 10,
+      "paired": {
+        "00": 14,
+        "01": 1,
+        "10": 31,
+        "11": 7
+      },
+      "stated": 22,
+      "together": 7,
+      "why": 8
+    },
+    "changes": 571,
+    "contest": {
+      "-": 49,
+      "B": 26,
+      "R": 6
+    },
+    "first_90plus": 13,
+    "git": {
+      "agreed": {
+        "00": 25,
+        "10": 9,
+        "11": 2
+      },
+      "choice": 12,
+      "eligible": 57,
+      "paired": {
+        "00": 27,
+        "10": 9,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 53,
+    "history": 75,
+    "kinds": {
+      "E": 16,
+      "P": 5,
+      "S": 60
+    },
+    "local": {
+      "agreed": {
+        "00": 5,
+        "01": 4,
+        "10": 20,
+        "11": 22
+      },
+      "choice": 57,
+      "eligible": 81,
+      "noncopy_choice": 55,
+      "noncopy_why": 27,
+      "opposed": 19,
+      "paired": {
+        "00": 5,
+        "01": 4,
+        "10": 20,
+        "11": 24
+      },
+      "stated": 42,
+      "together": 18,
+      "why": 28
+    },
+    "n": 81,
+    "other_git": {
+      "agreed": {
+        "00": 49,
+        "01": 1,
+        "11": 1
+      },
+      "choice": 3,
+      "eligible": 81,
+      "paired": {
+        "00": 51,
+        "01": 1,
+        "11": 1
+      },
+      "why": 2
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 47,
+        "01": 4
+      },
+      "choice": 0,
+      "eligible": 81,
+      "paired": {
+        "00": 49,
+        "01": 4
+      },
+      "why": 4
+    },
+    "outcome": {
+      "L": 45,
+      "N": 18,
+      "O": 5,
+      "U": 3,
+      "W": 10
+    },
+    "patch": {
+      "agreed": {
+        "00": 14,
+        "01": 1,
+        "10": 30,
+        "11": 6
+      },
+      "choice": 46,
+      "eligible": 81,
+      "paired": {
+        "00": 14,
+        "01": 1,
+        "10": 31,
+        "11": 7
+      },
+      "why": 8
+    },
+    "patch_cut": 21,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "aio-libs/aiohttp": 2,
+      "apollographql/apollo-rs": 2,
+      "apple/swift-syntax": 1,
+      "cli/cli": 1,
+      "devexpress/devextreme-react": 2,
+      "django/django": 5,
+      "eslint/eslint": 3,
+      "fhir/sushi": 20,
+      "gradleup/shadow": 1,
+      "helm/helm": 8,
+      "hypothesisworks/hypothesis": 1,
+      "joshuakgoldberg/template-typescript-node-package": 3,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 11,
+      "pypa/setuptools": 1,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 3,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 5,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 9,
+    "returns": 37,
+    "returns_touched": 11,
+    "reverses": 2,
+    "source": {
+      "conversation": 57,
+      "git": 24
+    },
+    "thread": {
+      "agreed": {
+        "00": 4,
+        "01": 6,
+        "10": 9,
+        "11": 17
+      },
+      "choice": 36,
+      "eligible": 57,
+      "paired": {
+        "00": 4,
+        "01": 6,
+        "10": 9,
+        "11": 19
+      },
+      "why": 25
+    },
+    "thread_cut": 14,
+    "tip": {
+      "agreed": {
+        "00": 32,
+        "01": 4,
+        "10": 11,
+        "11": 4
+      },
+      "choice": 20,
+      "eligible": 81,
+      "opposed": 3,
+      "paired": {
+        "00": 33,
+        "01": 4,
+        "10": 12,
+        "11": 4
+      },
+      "stated": 13,
+      "together": 4,
+      "why": 8
+    },
+    "tree": {
+      "agreed": {
+        "00": 29,
+        "01": 4,
+        "10": 14,
+        "11": 4
+      },
+      "choice": 23,
+      "eligible": 81,
+      "paired": {
+        "00": 30,
+        "01": 4,
+        "10": 15,
+        "11": 4
+      },
+      "why": 8
+    },
+    "twice_reason": 51,
+    "wide": {
+      "agreed": {
+        "00": 3,
+        "01": 5,
+        "10": 19,
+        "11": 24
+      },
+      "choice": 59,
+      "eligible": 81,
+      "noncopy_choice": 56,
+      "noncopy_why": 29,
+      "opposed": 25,
+      "paired": {
+        "00": 3,
+        "01": 5,
+        "10": 19,
+        "11": 26
+      },
+      "stated": 44,
+      "together": 19,
+      "why": 31
+    },
+    "window_365plus": 75,
+    "window_90plus": 80
+  },
+  "returned": {
+    "any_later": 17,
+    "any_match": 17,
+    "any_return": 17,
+    "before_merge": 11,
+    "carries": 11,
+    "change": {
+      "agreed": {
+        "00": 1,
+        "10": 9,
+        "11": 3
+      },
+      "choice": 14,
+      "eligible": 17,
+      "opposed": 3,
+      "paired": {
+        "00": 1,
+        "10": 9,
+        "11": 4
+      },
+      "stated": 8,
+      "together": 4,
+      "why": 4
+    },
+    "changes": 132,
+    "contest": {
+      "-": 12,
+      "B": 4,
+      "R": 1
+    },
+    "first_90plus": 9,
+    "git": {
+      "agreed": {
+        "00": 4,
+        "10": 2,
+        "11": 2
+      },
+      "choice": 4,
+      "eligible": 11,
+      "paired": {
+        "00": 5,
+        "10": 2,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 14,
+    "history": 17,
+    "kinds": {
+      "S": 17
+    },
+    "local": {
+      "agreed": {
+        "10": 6,
+        "11": 7
+      },
+      "choice": 16,
+      "eligible": 17,
+      "noncopy_choice": 16,
+      "noncopy_why": 7,
+      "opposed": 3,
+      "paired": {
+        "10": 6,
+        "11": 8
+      },
+      "stated": 12,
+      "together": 6,
+      "why": 8
+    },
+    "n": 17,
+    "other_git": {
+      "agreed": {
+        "00": 12,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 17,
+      "paired": {
+        "00": 13,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 12,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 17,
+      "paired": {
+        "00": 13,
+        "01": 1
+      },
+      "why": 1
+    },
+    "outcome": {
+      "L": 11,
+      "O": 1,
+      "U": 1,
+      "W": 4
+    },
+    "patch": {
+      "agreed": {
+        "00": 1,
+        "10": 9,
+        "11": 3
+      },
+      "choice": 14,
+      "eligible": 17,
+      "paired": {
+        "00": 1,
+        "10": 9,
+        "11": 4
+      },
+      "why": 4
+    },
+    "patch_cut": 5,
+    "projects": {
+      "apollographql/apollo-rs": 1,
+      "devexpress/devextreme-react": 1,
+      "eslint/eslint": 1,
+      "fhir/sushi": 4,
+      "pydata/xarray": 3,
+      "pytest-dev/pytest": 1,
+      "scikit-build/scikit-build-core": 2,
+      "serverless/serverless": 1,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 1,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 8,
+    "returns": 27,
+    "returns_touched": 10,
+    "reverses": 2,
+    "source": {
+      "conversation": 11,
+      "git": 6
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "10": 2,
+        "11": 5
+      },
+      "choice": 9,
+      "eligible": 11,
+      "paired": {
+        "00": 1,
+        "10": 2,
+        "11": 6
+      },
+      "why": 6
+    },
+    "thread_cut": 1,
+    "tip": {
+      "agreed": {
+        "00": 8,
+        "10": 3,
+        "11": 2
+      },
+      "choice": 7,
+      "eligible": 17,
+      "opposed": 1,
+      "paired": {
+        "00": 8,
+        "10": 4,
+        "11": 2
+      },
+      "stated": 5,
+      "together": 2,
+      "why": 2
+    },
+    "tree": {
+      "agreed": {
+        "00": 7,
+        "10": 5,
+        "11": 1
+      },
+      "choice": 8,
+      "eligible": 17,
+      "paired": {
+        "00": 7,
+        "10": 6,
+        "11": 1
+      },
+      "why": 1
+    },
+    "twice_reason": 13,
+    "wide": {
+      "agreed": {
+        "10": 5,
+        "11": 8
+      },
+      "choice": 16,
+      "eligible": 17,
+      "noncopy_choice": 16,
+      "noncopy_why": 8,
+      "opposed": 5,
+      "paired": {
+        "10": 5,
+        "11": 9
+      },
+      "stated": 12,
+      "together": 6,
+      "why": 9
+    },
+    "window_365plus": 15,
+    "window_90plus": 17
+  },
+  "returned_conversation": {
+    "any_later": 11,
+    "any_match": 11,
+    "any_return": 11,
+    "before_merge": 11,
+    "carries": 8,
+    "change": {
+      "agreed": {
+        "00": 1,
+        "10": 5,
+        "11": 2
+      },
+      "choice": 8,
+      "eligible": 11,
+      "opposed": 3,
+      "paired": {
+        "00": 1,
+        "10": 5,
+        "11": 3
+      },
+      "stated": 5,
+      "together": 3,
+      "why": 3
+    },
+    "changes": 84,
+    "contest": {
+      "-": 7,
+      "B": 3,
+      "R": 1
+    },
+    "first_90plus": 5,
+    "git": {
+      "agreed": {
+        "00": 4,
+        "10": 2,
+        "11": 2
+      },
+      "choice": 4,
+      "eligible": 11,
+      "paired": {
+        "00": 5,
+        "10": 2,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 9,
+    "history": 11,
+    "kinds": {
+      "S": 11
+    },
+    "local": {
+      "agreed": {
+        "10": 2,
+        "11": 6
+      },
+      "choice": 10,
+      "eligible": 11,
+      "noncopy_choice": 10,
+      "noncopy_why": 6,
+      "opposed": 3,
+      "paired": {
+        "10": 2,
+        "11": 7
+      },
+      "stated": 9,
+      "together": 5,
+      "why": 7
+    },
+    "n": 11,
+    "other_git": {
+      "agreed": {
+        "00": 7,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 11,
+      "paired": {
+        "00": 8,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 7,
+        "01": 1
+      },
+      "choice": 0,
+      "eligible": 11,
+      "paired": {
+        "00": 8,
+        "01": 1
+      },
+      "why": 1
+    },
+    "outcome": {
+      "L": 5,
+      "O": 1,
+      "U": 1,
+      "W": 4
+    },
+    "patch": {
+      "agreed": {
+        "00": 1,
+        "10": 5,
+        "11": 2
+      },
+      "choice": 8,
+      "eligible": 11,
+      "paired": {
+        "00": 1,
+        "10": 5,
+        "11": 3
+      },
+      "why": 3
+    },
+    "patch_cut": 3,
+    "projects": {
+      "apollographql/apollo-rs": 1,
+      "devexpress/devextreme-react": 1,
+      "fhir/sushi": 4,
+      "pydata/xarray": 2,
+      "serverless/serverless": 1,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 1
+    },
+    "qualifies": 3,
+    "returns": 16,
+    "returns_touched": 5,
+    "reverses": 2,
+    "source": {
+      "conversation": 11
+    },
+    "thread": {
+      "agreed": {
+        "00": 1,
+        "10": 2,
+        "11": 5
+      },
+      "choice": 9,
+      "eligible": 11,
+      "paired": {
+        "00": 1,
+        "10": 2,
+        "11": 6
+      },
+      "why": 6
+    },
+    "thread_cut": 1,
+    "tip": {
+      "agreed": {
+        "00": 4,
+        "10": 2,
+        "11": 2
+      },
+      "choice": 5,
+      "eligible": 11,
+      "opposed": 1,
+      "paired": {
+        "00": 4,
+        "10": 3,
+        "11": 2
+      },
+      "stated": 3,
+      "together": 2,
+      "why": 2
+    },
+    "tree": {
+      "agreed": {
+        "00": 3,
+        "10": 4,
+        "11": 1
+      },
+      "choice": 6,
+      "eligible": 11,
+      "paired": {
+        "00": 3,
+        "10": 5,
+        "11": 1
+      },
+      "why": 1
+    },
+    "twice_reason": 8,
+    "wide": {
+      "agreed": {
+        "10": 1,
+        "11": 7
+      },
+      "choice": 10,
+      "eligible": 11,
+      "noncopy_choice": 10,
+      "noncopy_why": 7,
+      "opposed": 4,
+      "paired": {
+        "10": 1,
+        "11": 8
+      },
+      "stated": 9,
+      "together": 5,
+      "why": 8
+    },
+    "window_365plus": 11,
+    "window_90plus": 11
+  },
+  "returned_git": {
+    "any_later": 6,
+    "any_match": 6,
+    "any_return": 6,
+    "before_merge": 0,
+    "carries": 3,
+    "change": {
+      "agreed": {
+        "10": 4,
+        "11": 1
+      },
+      "choice": 6,
+      "eligible": 6,
+      "opposed": 0,
+      "paired": {
+        "10": 4,
+        "11": 1
+      },
+      "stated": 3,
+      "together": 1,
+      "why": 1
+    },
+    "changes": 48,
+    "contest": {
+      "-": 5,
+      "B": 1
+    },
+    "first_90plus": 4,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "has_reason": 5,
+    "history": 6,
+    "kinds": {
+      "S": 6
+    },
+    "local": {
+      "agreed": {
+        "10": 4,
+        "11": 1
+      },
+      "choice": 6,
+      "eligible": 6,
+      "noncopy_choice": 6,
+      "noncopy_why": 1,
+      "opposed": 0,
+      "paired": {
+        "10": 4,
+        "11": 1
+      },
+      "stated": 3,
+      "together": 1,
+      "why": 1
+    },
+    "n": 6,
+    "other_git": {
+      "agreed": {
+        "00": 5
+      },
+      "choice": 0,
+      "eligible": 6,
+      "paired": {
+        "00": 5
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 5
+      },
+      "choice": 0,
+      "eligible": 6,
+      "paired": {
+        "00": 5
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 6
+    },
+    "patch": {
+      "agreed": {
+        "10": 4,
+        "11": 1
+      },
+      "choice": 6,
+      "eligible": 6,
+      "paired": {
+        "10": 4,
+        "11": 1
+      },
+      "why": 1
+    },
+    "patch_cut": 2,
+    "projects": {
+      "eslint/eslint": 1,
+      "pydata/xarray": 1,
+      "pytest-dev/pytest": 1,
+      "scikit-build/scikit-build-core": 2,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 5,
+    "returns": 11,
+    "returns_touched": 5,
+    "reverses": 0,
+    "source": {
+      "git": 6
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 4,
+        "10": 1
+      },
+      "choice": 2,
+      "eligible": 6,
+      "opposed": 0,
+      "paired": {
+        "00": 4,
+        "10": 1
+      },
+      "stated": 2,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 4,
+        "10": 1
+      },
+      "choice": 2,
+      "eligible": 6,
+      "paired": {
+        "00": 4,
+        "10": 1
+      },
+      "why": 0
+    },
+    "twice_reason": 5,
+    "wide": {
+      "agreed": {
+        "10": 4,
+        "11": 1
+      },
+      "choice": 6,
+      "eligible": 6,
+      "noncopy_choice": 6,
+      "noncopy_why": 1,
+      "opposed": 1,
+      "paired": {
+        "10": 4,
+        "11": 1
+      },
+      "stated": 3,
+      "together": 1,
+      "why": 1
+    },
+    "window_365plus": 4,
+    "window_90plus": 6
+  },
+  "uncertain": {
+    "any_later": 2,
+    "any_match": 2,
+    "any_return": 1,
+    "before_merge": 2,
+    "carries": 1,
+    "change": {
+      "agreed": {},
+      "choice": 2,
+      "eligible": 2,
+      "opposed": 0,
+      "paired": {
+        "10": 1,
+        "11": 1
+      },
+      "stated": 1,
+      "together": 1,
+      "why": 1
+    },
+    "changes": 16,
+    "contest": {
+      "-": 1,
+      "B": 1
+    },
+    "first_90plus": 1,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 2,
+      "paired": {
+        "00": 2
+      },
+      "why": 0
+    },
+    "has_reason": 2,
+    "history": 2,
+    "kinds": {
+      "S": 2
+    },
+    "local": {
+      "agreed": {},
+      "choice": 2,
+      "eligible": 2,
+      "noncopy_choice": 2,
+      "noncopy_why": 2,
+      "opposed": 1,
+      "paired": {
+        "11": 2
+      },
+      "stated": 2,
+      "together": 1,
+      "why": 2
+    },
+    "n": 2,
+    "other_git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 2,
+      "paired": {
+        "00": 2
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 2,
+      "paired": {
+        "00": 2
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 2
+    },
+    "patch": {
+      "agreed": {},
+      "choice": 2,
+      "eligible": 2,
+      "paired": {
+        "10": 1,
+        "11": 1
+      },
+      "why": 1
+    },
+    "patch_cut": 1,
+    "projects": {
+      "fhir/sushi": 1,
+      "pydata/xarray": 1
+    },
+    "qualifies": 1,
+    "returns": 4,
+    "returns_touched": 1,
+    "reverses": 0,
+    "source": {
+      "conversation": 2
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 2,
+      "eligible": 2,
+      "paired": {
+        "11": 2
+      },
+      "why": 2
+    },
+    "thread_cut": 1,
+    "tip": {
+      "agreed": {},
+      "choice": 1,
+      "eligible": 2,
+      "opposed": 0,
+      "paired": {
+        "00": 1,
+        "10": 1
+      },
+      "stated": 0,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {},
+      "choice": 1,
+      "eligible": 2,
+      "paired": {
+        "00": 1,
+        "10": 1
+      },
+      "why": 0
+    },
+    "twice_reason": 0,
+    "wide": {
+      "agreed": {},
+      "choice": 2,
+      "eligible": 2,
+      "noncopy_choice": 2,
+      "noncopy_why": 2,
+      "opposed": 1,
+      "paired": {
+        "11": 2
+      },
+      "stated": 2,
+      "together": 1,
+      "why": 2
+    },
+    "window_365plus": 2,
+    "window_90plus": 2
+  },
+  "unique": {
+    "any_later": 72,
+    "any_match": 68,
+    "any_return": 20,
+    "before_merge": 52,
+    "carries": 14,
+    "change": {
+      "agreed": {
+        "00": 12,
+        "01": 1,
+        "10": 25,
+        "11": 6
+      },
+      "choice": 41,
+      "eligible": 72,
+      "opposed": 10,
+      "paired": {
+        "00": 12,
+        "01": 1,
+        "10": 26,
+        "11": 7
+      },
+      "stated": 20,
+      "together": 7,
+      "why": 8
+    },
+    "changes": 499,
+    "contest": {
+      "-": 43,
+      "B": 23,
+      "R": 6
+    },
+    "first_90plus": 11,
+    "git": {
+      "agreed": {
+        "00": 22,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 52,
+      "paired": {
+        "00": 24,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 46,
+    "history": 70,
+    "kinds": {
+      "E": 12,
+      "P": 5,
+      "S": 55
+    },
+    "local": {
+      "agreed": {
+        "00": 3,
+        "01": 4,
+        "10": 19,
+        "11": 18
+      },
+      "choice": 52,
+      "eligible": 72,
+      "noncopy_choice": 50,
+      "noncopy_why": 23,
+      "opposed": 19,
+      "paired": {
+        "00": 3,
+        "01": 4,
+        "10": 19,
+        "11": 20
+      },
+      "stated": 37,
+      "together": 14,
+      "why": 24
+    },
+    "n": 72,
+    "other_git": {
+      "agreed": {
+        "00": 43,
+        "01": 1
+      },
+      "choice": 2,
+      "eligible": 72,
+      "paired": {
+        "00": 45,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 40,
+        "01": 4
+      },
+      "choice": 0,
+      "eligible": 72,
+      "paired": {
+        "00": 42,
+        "01": 4
+      },
+      "why": 4
+    },
+    "outcome": {
+      "L": 40,
+      "N": 14,
+      "O": 5,
+      "U": 3,
+      "W": 10
+    },
+    "patch": {
+      "agreed": {
+        "00": 12,
+        "01": 1,
+        "10": 25,
+        "11": 6
+      },
+      "choice": 41,
+      "eligible": 72,
+      "paired": {
+        "00": 12,
+        "01": 1,
+        "10": 26,
+        "11": 7
+      },
+      "why": 8
+    },
+    "patch_cut": 19,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "cli/cli": 1,
+      "devexpress/devextreme-react": 2,
+      "django/django": 5,
+      "eslint/eslint": 3,
+      "fhir/sushi": 18,
+      "gradleup/shadow": 1,
+      "helm/helm": 6,
+      "hypothesisworks/hypothesis": 1,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 11,
+      "pypa/setuptools": 1,
+      "pytest-dev/pytest": 1,
+      "sanctuary-js/sanctuary": 1,
+      "scikit-build/scikit-build-core": 3,
+      "serverless/serverless": 3,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 5,
+      "systemd/mkosi": 1,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 9,
+    "returns": 34,
+    "returns_touched": 11,
+    "reverses": 2,
+    "source": {
+      "conversation": 52,
+      "git": 20
+    },
+    "thread": {
+      "agreed": {
+        "00": 4,
+        "01": 6,
+        "10": 8,
+        "11": 13
+      },
+      "choice": 31,
+      "eligible": 52,
+      "paired": {
+        "00": 4,
+        "01": 6,
+        "10": 8,
+        "11": 15
+      },
+      "why": 21
+    },
+    "thread_cut": 14,
+    "tip": {
+      "agreed": {
+        "00": 28,
+        "01": 2,
+        "10": 10,
+        "11": 4
+      },
+      "choice": 19,
+      "eligible": 72,
+      "opposed": 3,
+      "paired": {
+        "00": 29,
+        "01": 2,
+        "10": 11,
+        "11": 4
+      },
+      "stated": 12,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 26,
+        "01": 2,
+        "10": 12,
+        "11": 4
+      },
+      "choice": 21,
+      "eligible": 72,
+      "paired": {
+        "00": 27,
+        "01": 2,
+        "10": 13,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 44,
+    "wide": {
+      "agreed": {
+        "00": 2,
+        "01": 5,
+        "10": 18,
+        "11": 19
+      },
+      "choice": 53,
+      "eligible": 72,
+      "noncopy_choice": 51,
+      "noncopy_why": 25,
+      "opposed": 23,
+      "paired": {
+        "00": 2,
+        "01": 5,
+        "10": 18,
+        "11": 21
+      },
+      "stated": 38,
+      "together": 14,
+      "why": 26
+    },
+    "window_365plus": 67,
+    "window_90plus": 71
+  },
+  "unique_conversation": {
+    "any_later": 52,
+    "any_match": 52,
+    "any_return": 13,
+    "before_merge": 52,
+    "carries": 10,
+    "change": {
+      "agreed": {
+        "00": 11,
+        "10": 15,
+        "11": 5
+      },
+      "choice": 25,
+      "eligible": 52,
+      "opposed": 9,
+      "paired": {
+        "00": 11,
+        "10": 16,
+        "11": 6
+      },
+      "stated": 16,
+      "together": 6,
+      "why": 6
+    },
+    "changes": 379,
+    "contest": {
+      "-": 25,
+      "B": 22,
+      "R": 5
+    },
+    "first_90plus": 6,
+    "git": {
+      "agreed": {
+        "00": 22,
+        "10": 7,
+        "11": 2
+      },
+      "choice": 10,
+      "eligible": 52,
+      "paired": {
+        "00": 24,
+        "10": 7,
+        "11": 2
+      },
+      "why": 2
+    },
+    "has_reason": 33,
+    "history": 50,
+    "kinds": {
+      "E": 9,
+      "P": 5,
+      "S": 38
+    },
+    "local": {
+      "agreed": {
+        "00": 2,
+        "01": 3,
+        "10": 9,
+        "11": 17
+      },
+      "choice": 36,
+      "eligible": 52,
+      "noncopy_choice": 34,
+      "noncopy_why": 21,
+      "opposed": 18,
+      "paired": {
+        "00": 2,
+        "01": 3,
+        "10": 9,
+        "11": 19
+      },
+      "stated": 33,
+      "together": 13,
+      "why": 22
+    },
+    "n": 52,
+    "other_git": {
+      "agreed": {
+        "00": 30,
+        "01": 1
+      },
+      "choice": 1,
+      "eligible": 52,
+      "paired": {
+        "00": 32,
+        "01": 1
+      },
+      "why": 1
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 27,
+        "01": 4
+      },
+      "choice": 0,
+      "eligible": 52,
+      "paired": {
+        "00": 29,
+        "01": 4
+      },
+      "why": 4
+    },
+    "outcome": {
+      "L": 24,
+      "N": 11,
+      "O": 4,
+      "U": 3,
+      "W": 10
+    },
+    "patch": {
+      "agreed": {
+        "00": 11,
+        "10": 15,
+        "11": 5
+      },
+      "choice": 25,
+      "eligible": 52,
+      "paired": {
+        "00": 11,
+        "10": 16,
+        "11": 6
+      },
+      "why": 6
+    },
+    "patch_cut": 15,
+    "projects": {
+      "apollographql/apollo-rs": 1,
+      "apple/swift-syntax": 1,
+      "cli/cli": 1,
+      "devexpress/devextreme-react": 2,
+      "eslint/eslint": 2,
+      "fhir/sushi": 17,
+      "gradleup/shadow": 1,
+      "helm/helm": 6,
+      "hypothesisworks/hypothesis": 1,
+      "pydata/xarray": 8,
+      "pypa/setuptools": 1,
+      "sanctuary-js/sanctuary": 1,
+      "serverless/serverless": 3,
+      "sphinx-doc/sphinx": 1,
+      "sympy/sympy": 5,
+      "vyperlang/vyper": 1
+    },
+    "qualifies": 4,
+    "returns": 22,
+    "returns_touched": 6,
+    "reverses": 2,
+    "source": {
+      "conversation": 52
+    },
+    "thread": {
+      "agreed": {
+        "00": 4,
+        "01": 6,
+        "10": 8,
+        "11": 13
+      },
+      "choice": 31,
+      "eligible": 52,
+      "paired": {
+        "00": 4,
+        "01": 6,
+        "10": 8,
+        "11": 15
+      },
+      "why": 21
+    },
+    "thread_cut": 14,
+    "tip": {
+      "agreed": {
+        "00": 17,
+        "01": 2,
+        "10": 8,
+        "11": 4
+      },
+      "choice": 14,
+      "eligible": 52,
+      "opposed": 3,
+      "paired": {
+        "00": 18,
+        "01": 2,
+        "10": 9,
+        "11": 4
+      },
+      "stated": 9,
+      "together": 4,
+      "why": 6
+    },
+    "tree": {
+      "agreed": {
+        "00": 15,
+        "01": 2,
+        "10": 10,
+        "11": 4
+      },
+      "choice": 16,
+      "eligible": 52,
+      "paired": {
+        "00": 16,
+        "01": 2,
+        "10": 11,
+        "11": 4
+      },
+      "why": 6
+    },
+    "twice_reason": 31,
+    "wide": {
+      "agreed": {
+        "00": 1,
+        "01": 4,
+        "10": 8,
+        "11": 18
+      },
+      "choice": 37,
+      "eligible": 52,
+      "noncopy_choice": 35,
+      "noncopy_why": 23,
+      "opposed": 19,
+      "paired": {
+        "00": 1,
+        "01": 4,
+        "10": 8,
+        "11": 20
+      },
+      "stated": 34,
+      "together": 13,
+      "why": 24
+    },
+    "window_365plus": 52,
+    "window_90plus": 52
+  },
+  "unique_git": {
+    "any_later": 20,
+    "any_match": 16,
+    "any_return": 7,
+    "before_merge": 0,
+    "carries": 4,
+    "change": {
+      "agreed": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 20,
+      "opposed": 1,
+      "paired": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "changes": 120,
+    "contest": {
+      "-": 18,
+      "B": 1,
+      "R": 1
+    },
+    "first_90plus": 5,
+    "git": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "has_reason": 13,
+    "history": 20,
+    "kinds": {
+      "E": 3,
+      "S": 17
+    },
+    "local": {
+      "agreed": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 20,
+      "noncopy_choice": 16,
+      "noncopy_why": 2,
+      "opposed": 1,
+      "paired": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "n": 20,
+    "other_git": {
+      "agreed": {
+        "00": 13
+      },
+      "choice": 1,
+      "eligible": 20,
+      "paired": {
+        "00": 13
+      },
+      "why": 0
+    },
+    "other_thread": {
+      "agreed": {
+        "00": 13
+      },
+      "choice": 0,
+      "eligible": 20,
+      "paired": {
+        "00": 13
+      },
+      "why": 0
+    },
+    "outcome": {
+      "L": 16,
+      "N": 3,
+      "O": 1
+    },
+    "patch": {
+      "agreed": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 20,
+      "paired": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "why": 2
+    },
+    "patch_cut": 4,
+    "projects": {
+      "absinthe-graphql/absinthe": 1,
+      "django/django": 5,
+      "eslint/eslint": 1,
+      "fhir/sushi": 1,
+      "joshuakgoldberg/template-typescript-node-package": 1,
+      "phoenixframework/phoenix": 1,
+      "psf/black": 1,
+      "pyccel/pyccel": 1,
+      "pydata/xarray": 3,
+      "pytest-dev/pytest": 1,
+      "scikit-build/scikit-build-core": 3,
+      "systemd/mkosi": 1
+    },
+    "qualifies": 5,
+    "returns": 12,
+    "returns_touched": 5,
+    "reverses": 0,
+    "source": {
+      "git": 20
+    },
+    "thread": {
+      "agreed": {},
+      "choice": 0,
+      "eligible": 0,
+      "paired": {},
+      "why": 0
+    },
+    "thread_cut": 0,
+    "tip": {
+      "agreed": {
+        "00": 11,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 20,
+      "opposed": 0,
+      "paired": {
+        "00": 11,
+        "10": 2
+      },
+      "stated": 3,
+      "together": 0,
+      "why": 0
+    },
+    "tree": {
+      "agreed": {
+        "00": 11,
+        "10": 2
+      },
+      "choice": 5,
+      "eligible": 20,
+      "paired": {
+        "00": 11,
+        "10": 2
+      },
+      "why": 0
+    },
+    "twice_reason": 13,
+    "wide": {
+      "agreed": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "choice": 16,
+      "eligible": 20,
+      "noncopy_choice": 16,
+      "noncopy_why": 2,
+      "opposed": 4,
+      "paired": {
+        "00": 1,
+        "01": 1,
+        "10": 10,
+        "11": 1
+      },
+      "stated": 4,
+      "together": 1,
+      "why": 2
+    },
+    "window_365plus": 15,
+    "window_90plus": 19
+  }
+}

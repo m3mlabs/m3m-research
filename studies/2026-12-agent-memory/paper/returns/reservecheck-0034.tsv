@@ -1,0 +1,17 @@
+34	F11	Exclusion changes triggered a migration crash.
+35	F11	Alias selection regressed in a related query.
+36	K01	Removing version checks made the conversion unnecessary.
+37	K11	The limits of automatic output types guide the field fix.
+38	X00	The truncated identifier is in mypy.
+39	F11	Filtering support broke combined annotation use.
+40	X00	The workflow change belongs to packaging.
+41	X00	Dependabot was configured in spelling.
+42	F01	Admin pagination changes broke list layout.
+43	F01	The identifier addition left a tag open.
+44	F11	Multiline indentation produced false positives on a single line.
+45	F11	Removing interpolation left incompatible escaping in place.
+46	F01	Async streaming was broken in the test client.
+47	K01	Drops references to a previously removed feature.
+48	X10	The release preparation concerns yarl.
+49	X10	The issue belongs to multidict.
+50	F01	Changing keys broke session verification.

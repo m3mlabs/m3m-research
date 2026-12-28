@@ -1,0 +1,882 @@
+{
+  "all": {
+    "cases": 25,
+    "cut": 3,
+    "eligible": 35,
+    "events": 62,
+    "queries": 61,
+    "routes": {
+      "combined": [
+        21,
+        34,
+        41
+      ],
+      "combined_exact": [
+        8,
+        17,
+        22
+      ],
+      "discussion_task": [
+        13,
+        22,
+        28
+      ],
+      "exact": [
+        4,
+        14,
+        25
+      ],
+      "follow": [
+        19,
+        33,
+        45
+      ],
+      "git": [
+        4,
+        10,
+        18
+      ],
+      "landing": [
+        12,
+        24,
+        36
+      ],
+      "patch": [
+        11,
+        19,
+        33
+      ],
+      "paths": [
+        3,
+        11,
+        19
+      ],
+      "talk": [
+        2,
+        7,
+        11
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 61,
+        "git": 61,
+        "patch": 61,
+        "paths": 61,
+        "releases": 217,
+        "results": 224,
+        "talk": 54
+      },
+      "20": {
+        "combined": 1220,
+        "git": 1220,
+        "patch": 1220,
+        "paths": 1215,
+        "releases": 3623,
+        "results": 4236,
+        "talk": 1076
+      },
+      "5": {
+        "combined": 305,
+        "git": 305,
+        "patch": 305,
+        "paths": 305,
+        "releases": 1003,
+        "results": 1099,
+        "talk": 270
+      }
+    }
+  },
+  "conversation": {
+    "cases": 16,
+    "cut": 3,
+    "eligible": 35,
+    "events": 35,
+    "queries": 34,
+    "routes": {
+      "combined": [
+        17,
+        23,
+        25
+      ],
+      "combined_exact": [
+        4,
+        6,
+        6
+      ],
+      "discussion_task": [
+        13,
+        22,
+        28
+      ],
+      "exact": [
+        2,
+        7,
+        11
+      ],
+      "follow": [
+        17,
+        26,
+        31
+      ],
+      "git": [
+        3,
+        7,
+        9
+      ],
+      "landing": [
+        10,
+        17,
+        22
+      ],
+      "patch": [
+        9,
+        15,
+        21
+      ],
+      "paths": [
+        3,
+        8,
+        10
+      ],
+      "talk": [
+        2,
+        7,
+        11
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 34,
+        "git": 34,
+        "patch": 34,
+        "paths": 34,
+        "releases": 119,
+        "results": 126,
+        "talk": 34
+      },
+      "20": {
+        "combined": 680,
+        "git": 680,
+        "patch": 680,
+        "paths": 676,
+        "releases": 2099,
+        "results": 2458,
+        "talk": 680
+      },
+      "5": {
+        "combined": 170,
+        "git": 170,
+        "patch": 170,
+        "paths": 170,
+        "releases": 558,
+        "results": 630,
+        "talk": 170
+      }
+    }
+  },
+  "first": {
+    "cases": 25,
+    "cut": 0,
+    "eligible": 16,
+    "events": 25,
+    "queries": 25,
+    "routes": {
+      "combined": [
+        13,
+        18,
+        21
+      ],
+      "combined_exact": [
+        6,
+        9,
+        10
+      ],
+      "discussion_task": [
+        7,
+        12,
+        16
+      ],
+      "exact": [
+        3,
+        6,
+        13
+      ],
+      "follow": [
+        12,
+        18,
+        22
+      ],
+      "git": [
+        3,
+        6,
+        11
+      ],
+      "landing": [
+        9,
+        14,
+        17
+      ],
+      "patch": [
+        8,
+        13,
+        15
+      ],
+      "paths": [
+        3,
+        8,
+        11
+      ],
+      "talk": [
+        2,
+        3,
+        7
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 25,
+        "git": 25,
+        "patch": 25,
+        "paths": 25,
+        "releases": 87,
+        "results": 91,
+        "talk": 23
+      },
+      "20": {
+        "combined": 500,
+        "git": 500,
+        "patch": 500,
+        "paths": 499,
+        "releases": 1496,
+        "results": 1756,
+        "talk": 457
+      },
+      "5": {
+        "combined": 125,
+        "git": 125,
+        "patch": 125,
+        "paths": 125,
+        "releases": 411,
+        "results": 452,
+        "talk": 115
+      }
+    }
+  },
+  "from_file": {
+    "cases": 15,
+    "cut": 3,
+    "eligible": 19,
+    "events": 35,
+    "queries": 34,
+    "routes": {
+      "combined": [
+        12,
+        19,
+        23
+      ],
+      "combined_exact": [
+        2,
+        7,
+        11
+      ],
+      "discussion_task": [
+        7,
+        11,
+        13
+      ],
+      "exact": [
+        1,
+        5,
+        11
+      ],
+      "follow": [
+        9,
+        17,
+        25
+      ],
+      "git": [
+        3,
+        5,
+        9
+      ],
+      "landing": [
+        6,
+        12,
+        22
+      ],
+      "patch": [
+        6,
+        10,
+        20
+      ],
+      "paths": [
+        2,
+        6,
+        12
+      ],
+      "talk": [
+        0,
+        1,
+        2
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 34,
+        "git": 34,
+        "patch": 34,
+        "paths": 34,
+        "releases": 117,
+        "results": 122,
+        "talk": 29
+      },
+      "20": {
+        "combined": 680,
+        "git": 680,
+        "patch": 680,
+        "paths": 679,
+        "releases": 2012,
+        "results": 2361,
+        "talk": 577
+      },
+      "5": {
+        "combined": 170,
+        "git": 170,
+        "patch": 170,
+        "paths": 170,
+        "releases": 559,
+        "results": 614,
+        "talk": 145
+      }
+    }
+  },
+  "from_messages": {
+    "cases": 17,
+    "cut": 0,
+    "eligible": 16,
+    "events": 27,
+    "queries": 27,
+    "routes": {
+      "combined": [
+        9,
+        15,
+        18
+      ],
+      "combined_exact": [
+        6,
+        10,
+        11
+      ],
+      "discussion_task": [
+        6,
+        11,
+        15
+      ],
+      "exact": [
+        3,
+        9,
+        14
+      ],
+      "follow": [
+        10,
+        16,
+        20
+      ],
+      "git": [
+        1,
+        5,
+        9
+      ],
+      "landing": [
+        6,
+        12,
+        14
+      ],
+      "patch": [
+        5,
+        9,
+        13
+      ],
+      "paths": [
+        1,
+        5,
+        7
+      ],
+      "talk": [
+        2,
+        6,
+        9
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 27,
+        "git": 27,
+        "patch": 27,
+        "paths": 27,
+        "releases": 100,
+        "results": 102,
+        "talk": 25
+      },
+      "20": {
+        "combined": 540,
+        "git": 540,
+        "patch": 540,
+        "paths": 536,
+        "releases": 1611,
+        "results": 1875,
+        "talk": 499
+      },
+      "5": {
+        "combined": 135,
+        "git": 135,
+        "patch": 135,
+        "paths": 135,
+        "releases": 444,
+        "results": 485,
+        "talk": 125
+      }
+    }
+  },
+  "gap": {
+    "cases": 3,
+    "cut": 0,
+    "eligible": 4,
+    "events": 10,
+    "queries": 10,
+    "routes": {
+      "combined": [
+        4,
+        5,
+        7
+      ],
+      "combined_exact": [
+        1,
+        2,
+        4
+      ],
+      "discussion_task": [
+        2,
+        3,
+        4
+      ],
+      "exact": [
+        1,
+        1,
+        3
+      ],
+      "follow": [
+        4,
+        5,
+        6
+      ],
+      "git": [
+        0,
+        0,
+        1
+      ],
+      "landing": [
+        2,
+        2,
+        4
+      ],
+      "patch": [
+        2,
+        2,
+        4
+      ],
+      "paths": [
+        0,
+        0,
+        1
+      ],
+      "talk": [
+        0,
+        0,
+        1
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 10,
+        "git": 10,
+        "patch": 10,
+        "paths": 10,
+        "releases": 34,
+        "results": 34,
+        "talk": 4
+      },
+      "20": {
+        "combined": 200,
+        "git": 200,
+        "patch": 200,
+        "paths": 200,
+        "releases": 584,
+        "results": 627,
+        "talk": 80
+      },
+      "5": {
+        "combined": 50,
+        "git": 50,
+        "patch": 50,
+        "paths": 50,
+        "releases": 155,
+        "results": 162,
+        "talk": 20
+      }
+    }
+  },
+  "gap_first": {
+    "cases": 3,
+    "cut": 0,
+    "eligible": 2,
+    "events": 3,
+    "queries": 3,
+    "routes": {
+      "combined": [
+        2,
+        2,
+        2
+      ],
+      "combined_exact": [
+        1,
+        1,
+        1
+      ],
+      "discussion_task": [
+        0,
+        1,
+        2
+      ],
+      "exact": [
+        0,
+        0,
+        1
+      ],
+      "follow": [
+        1,
+        2,
+        2
+      ],
+      "git": [
+        0,
+        0,
+        0
+      ],
+      "landing": [
+        1,
+        1,
+        1
+      ],
+      "patch": [
+        1,
+        1,
+        1
+      ],
+      "paths": [
+        0,
+        0,
+        1
+      ],
+      "talk": [
+        0,
+        0,
+        1
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 3,
+        "git": 3,
+        "patch": 3,
+        "paths": 3,
+        "releases": 11,
+        "results": 11,
+        "talk": 2
+      },
+      "20": {
+        "combined": 60,
+        "git": 60,
+        "patch": 60,
+        "paths": 60,
+        "releases": 185,
+        "results": 205,
+        "talk": 40
+      },
+      "5": {
+        "combined": 15,
+        "git": 15,
+        "patch": 15,
+        "paths": 15,
+        "releases": 52,
+        "results": 55,
+        "talk": 10
+      }
+    }
+  },
+  "git": {
+    "cases": 9,
+    "cut": 0,
+    "eligible": 0,
+    "events": 27,
+    "queries": 27,
+    "routes": {
+      "combined": [
+        4,
+        11,
+        16
+      ],
+      "combined_exact": [
+        4,
+        11,
+        16
+      ],
+      "discussion_task": [
+        0,
+        0,
+        0
+      ],
+      "exact": [
+        2,
+        7,
+        14
+      ],
+      "follow": [
+        2,
+        7,
+        14
+      ],
+      "git": [
+        1,
+        3,
+        9
+      ],
+      "landing": [
+        2,
+        7,
+        14
+      ],
+      "patch": [
+        2,
+        4,
+        12
+      ],
+      "paths": [
+        0,
+        3,
+        9
+      ],
+      "talk": [
+        0,
+        0,
+        0
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 27,
+        "git": 27,
+        "patch": 27,
+        "paths": 27,
+        "releases": 98,
+        "results": 98,
+        "talk": 20
+      },
+      "20": {
+        "combined": 540,
+        "git": 540,
+        "patch": 540,
+        "paths": 539,
+        "releases": 1524,
+        "results": 1778,
+        "talk": 396
+      },
+      "5": {
+        "combined": 135,
+        "git": 135,
+        "patch": 135,
+        "paths": 135,
+        "releases": 445,
+        "results": 469,
+        "talk": 100
+      }
+    }
+  },
+  "no_sushi": {
+    "cases": 20,
+    "cut": 2,
+    "eligible": 24,
+    "events": 51,
+    "queries": 51,
+    "routes": {
+      "combined": [
+        15,
+        26,
+        33
+      ],
+      "combined_exact": [
+        5,
+        12,
+        17
+      ],
+      "discussion_task": [
+        9,
+        14,
+        19
+      ],
+      "exact": [
+        2,
+        8,
+        19
+      ],
+      "follow": [
+        14,
+        24,
+        35
+      ],
+      "git": [
+        1,
+        4,
+        12
+      ],
+      "landing": [
+        8,
+        17,
+        27
+      ],
+      "patch": [
+        7,
+        12,
+        24
+      ],
+      "paths": [
+        2,
+        6,
+        14
+      ],
+      "talk": [
+        0,
+        1,
+        5
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 51,
+        "git": 51,
+        "patch": 51,
+        "paths": 51,
+        "releases": 186,
+        "results": 189,
+        "talk": 44
+      },
+      "20": {
+        "combined": 1020,
+        "git": 1020,
+        "patch": 1020,
+        "paths": 1015,
+        "releases": 3043,
+        "results": 3544,
+        "talk": 876
+      },
+      "5": {
+        "combined": 255,
+        "git": 255,
+        "patch": 255,
+        "paths": 255,
+        "releases": 853,
+        "results": 921,
+        "talk": 220
+      }
+    }
+  },
+  "reason": {
+    "cases": 21,
+    "cut": 3,
+    "eligible": 33,
+    "events": 55,
+    "queries": 54,
+    "routes": {
+      "combined": [
+        20,
+        33,
+        39
+      ],
+      "combined_exact": [
+        8,
+        17,
+        22
+      ],
+      "discussion_task": [
+        13,
+        21,
+        26
+      ],
+      "exact": [
+        4,
+        14,
+        23
+      ],
+      "follow": [
+        18,
+        32,
+        42
+      ],
+      "git": [
+        4,
+        10,
+        17
+      ],
+      "landing": [
+        11,
+        23,
+        34
+      ],
+      "patch": [
+        11,
+        19,
+        32
+      ],
+      "paths": [
+        2,
+        10,
+        17
+      ],
+      "talk": [
+        2,
+        7,
+        10
+      ]
+    },
+    "sizes": {
+      "1": {
+        "combined": 54,
+        "git": 54,
+        "patch": 54,
+        "paths": 54,
+        "releases": 190,
+        "results": 197,
+        "talk": 47
+      },
+      "20": {
+        "combined": 1080,
+        "git": 1080,
+        "patch": 1080,
+        "paths": 1075,
+        "releases": 3223,
+        "results": 3739,
+        "talk": 939
+      },
+      "5": {
+        "combined": 270,
+        "git": 270,
+        "patch": 270,
+        "paths": 270,
+        "releases": 876,
+        "results": 966,
+        "talk": 235
+      }
+    }
+  }
+}

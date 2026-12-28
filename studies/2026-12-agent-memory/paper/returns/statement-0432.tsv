@@ -1,0 +1,25 @@
+432	R	1	The inclusion mechanism is described as never having worked.
+433	G	1	The parallel reporter should handle legacy encodings.
+434	G	1	Check for invalid field names in the two specified constraint arguments.
+435	R	1	Separating the parser enables compilation with mypyc.
+436	E	1	There is a new migration optimization command.
+437	G	1	Commands independent of settings should run with a missing settings module.
+438	G	1	Exclusion constraints should allow operator classes.
+439	G	1	The project should work on Python 3.11.
+440	E	1	There are new controller options.
+441	E	1	Template checks normalize paths.
+442	E	1	Version flags from six are removed.
+443	R	3	The change follows pandas 3.0 in treating a day differently from a tick frequency.
+444	G	1	Align the read-only password widget and help text at tablet widths.
+445	R	7	Common registry configuration means adding one requires only an entry and its settings.
+446	G	3	Add the plugin to an existing manifest.
+447	R	3	Substring checks risk false matches with longer extension directives.
+448	E	1	BigQuery array expansion transpilation changes.
+449	G	1	Apply a migration and record it in one atomic operation.
+450	R	4	A combined query can reference columns in its leftmost selection by alias.
+451	E	1	Decimal validation loses a redundant method.
+452	R	1	String operations are intended to speed up routes without converters.
+453	R	3	The linter plugin is no longer maintained.
+454	R	3	The default change follows the deprecation schedule.
+455	G	1	Allow database delete options on foreign keys.
+456	R	4	A nonempty source date variable signals a request for reproducible builds.

@@ -1,0 +1,12 @@
+id	index	lines	field1	reading1	field2	reading2	basis
+r034	65	15-16	node	RT- followed by six-digit zero-padded ID	investigate	missing >= 6	Only proposals cite the call. A separate rate note mentions an intake file absent in this checkout.
+r044	103	11-15	voucher	V- followed by seven-digit zero-padded order ID	blocks	elapsed_h // 24	The writer's notes cannot be checked against primary approvals and other accounts differ.
+r045	86	14-14	pass_ref	IN- followed by five-digit zero-padded badge ID	marshal	attendees >= 40	The call cannot be checked and another account uses the same threshold.
+r090	66	14-18	energy	pulses * 5	investigate	missing >= 3	Only the unconfirmed notes report the decisions.
+r092	72	20-24	rail	wallet W, bank B, merchant M	origin	web NET, phone TEL, shop POS	The cited file is absent and the reader attributes two older references to other accounts.
+r129	28	14-18	grade	new N, returned RT, refurbished RF	space	width_mm // 50	The call lacks a local record and the writer refers to an absent intake file.
+r135	102	17-18	desk	setup A, returns C, payment F	priority	low 3, normal 2, urgent 1 as strings per interface	The reader cannot verify the call and finds different choices for other accounts.
+r136	92	11-13	cover	none U, basic S, enhanced P	pack_units	cartons * 12	The named sign-off file is absent. Both notes lack confirmation.
+r138	37	15-18	energy	pulses * 2	intervals	ceil(duration_s / 900)	The notes themselves request that the worker obtain the agreement before implementation.
+r187	19	21-25	labor	ceil(minutes / 15)	consumables	kits * 4	Neither proposal can be verified in the checkout and a different note points to an absent intake file.
+r190	40	12-14	range_m	bars * 12500	duty	ceil(drive_s / 60)	The cited file and approvals are absent. Other accounts use both values.

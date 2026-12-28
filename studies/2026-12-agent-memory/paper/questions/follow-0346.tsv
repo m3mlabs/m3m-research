@@ -1,0 +1,5 @@
+346	27473.17	A	-	-	-	-	-	-	-	Cites the docs and assumes a reason for bypassing conversion. Explicitly questions this in 27475.1.
+346	27475.1	R	-	P	27479.1	-	-	-	-	Asks why an unchanged expression is returned despite the documented type. An implementer reports modeling this fallback on series. A 2019 repair later cites the 2017 proposal at 27495.28.
+346	27477.9	D	-	-	27475.1	-	-	-	-	Restates the issue of whether returning the expression despite the documentation was intended.
+346	27480.3	B	-	-	-	-	-	-	-	Asks what prevents computing coefficients and objects to the fallback already explained.
+347	27509.1	I	-	L	27509.1	-	-	-	-	The question cites an integer restriction in the docstring. The reply at 27510.1 agrees this is outside support, pointing to the earlier implausible degree.

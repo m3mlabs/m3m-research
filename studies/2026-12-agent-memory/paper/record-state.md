@@ -1,0 +1,15 @@
+# What is left of a pointer on the day of a new review?
+
+The [lookup replay](neighbor-lookups.md) records how many selections in a returned record were marked as changed or had a resolution other than `resolved`. That second group includes intact moves. It also tells us nothing about a record that did not come back. We noticed the ambiguity while preparing the explorer, before examining the replay results. The labels for earlier claims, the filing alternatives and previous retrieval studies are already known.
+
+## Check the record by identity
+
+Take all 986 references in that replay. Recreate each distinct target registration from the enriched inventory in an empty m3m 0.1.2 workspace, with the same eligibility checks, dates, sites, selection fallback and confirmation. A missing or refused registration stays missing. Only target registrations are needed. At the parent of each subsequent reference, use `show` by identifier. This gives the analyst a route the worker may never have. It measures whether m3m could follow the original links at that date, independent of a client's choice of search locations. Never use this route to increase the number of observed lookup hits.
+
+For every registered record separate the sides at the original path with unchanged content, moved sides with unchanged content, changed content and all other resolution failures. Preserve the reason for a nonresolution where the CLI supplies one. Keep the original number of sides even when one of them no longer resolves. Require identical state counts where the earlier lookup returned the record and require the same registration outcome and endpoint count. Investigate any mismatch before analysis. Use only a dated, isolated checkout, the allowlisted Git inputs and the same safe workspaces as in the lookup study.
+
+## A check on filtering
+
+Compare four rules for showing a returned target. Show every pointer. Require unchanged text on at least one side, including a move. Require unchanged text on every side, including moves. Require unchanged text on every side at the recorded path. Distinguish affirmative textual change from a failure to find the lines. Repeat for actual forward offers and the enriched inventory. Report all targets, those where the earlier statement was sustained or qualified, and each of those separately. Show the corresponding counts for a target absent from the first five combined Git results. Also report the state of registered records that lookup missed. Keep earlier and later periods, outside Django, separate paths and a year of age available in the tables.
+
+These are descriptive checks. No additional model calls, performance estimates or additions to the forty comparisons. Seeing the old text does not establish that it still governs. A developer can sustain an old reason after replacing the code, and can qualify a reason while the text is unchanged. We do not know the truth or usefulness of all the other returned pointers. This design cannot estimate the fraction of a real review queue a reader should discard.

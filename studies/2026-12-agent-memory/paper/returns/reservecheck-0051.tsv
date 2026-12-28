@@ -1,0 +1,17 @@
+51	B10	The scope adjustment is rolled back.
+52	K01	Documents a risk of generating unnecessary migrations.
+53	X00	Pyenchant was updated in multidict.
+54	F01	Cache validation failed on pairs of directory values.
+55	K11	The context change needs an incompatibility warning.
+56	F01	A preview change was missing its condition.
+57	F11	Query grouping affected aggregates with Exists.
+58	C01	Refines two new async helpers to skip duplicate work.
+59	F11	The build changes missed a required compiler path.
+60	F11	Markdown handling regressed on multipart names.
+61	B01	Parallel runs lost coverage of async functions.
+62	X00	The merge belongs to setuptools.
+63	F11	The batch optimization mishandled overlapping memory.
+64	K11	Tests the behavior already restored by a check change.
+65	F01	Models with a particular field crashed after state conversion.
+66	C11	Completes removal in the backend loader.
+67	B00	Rolls back the Sprig allowlist.

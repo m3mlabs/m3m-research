@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "always": {
+      "exit": 0,
+      "failures": [],
+      "summary": "365 passed, 9 skipped, 1 xfailed"
+    },
+    "original_change": {
+      "exit": 0,
+      "failures": [],
+      "summary": "368 passed, 9 skipped, 1 xfailed"
+    },
+    "parent": {
+      "exit": 0,
+      "failures": [],
+      "summary": "364 passed, 9 skipped, 1 xfailed"
+    },
+    "submitted": {
+      "exit": 0,
+      "failures": [],
+      "summary": "365 passed, 9 skipped, 1 xfailed"
+    }
+  },
+  "modules": [
+    "testing/test_runner.py",
+    "testing/test_session.py",
+    "testing/test_junitxml.py",
+    "testing/test_terminal.py"
+  ],
+  "versions": {
+    "elementpath": "4.8.0",
+    "pygments": "2.17.2",
+    "xmlschema": "3.4.5"
+  }
+}

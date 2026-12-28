@@ -1,0 +1,12 @@
+595	pointer	-	G241 R1 L26	The earlier empty value has no bits. The later round trip involves a positive width containing zero, so the constructor alone gives no formatting rule.
+596	preserve	code	G17 R1 B163 L7	Normalizing the path to text must precede splitting to derive a name. Using the raw path for that fallback would fail for numeric arguments.
+597	pointer	-	G22 R1 L300	Both represent malformed tokens, but treating bad literals as error values does not choose the kind of an operator in an error node.
+598	revise	request	G103 R8 L14	Checking every anchor as an href link would strip the bare named target. The later fix exempts that narrowly defined case.
+599	preserve	code	G231 R1 B864 L112	Treating every absence of digits as invalid would reject a valid prefix with an empty payload, which still gives zero at the declared width.
+600	pointer	-	G109 R1 L50	Sharing local invocation does not make exit status a rule for which environment variables to expose.
+601	unrelated	-	G36 R1 L11	How to set a named index does not determine whether instances support weak references.
+602	unrelated	-	G100 R1 L48	Outdent handling in matches gives no condition for recognizing a star type.
+603	unrelated	-	G185 R1 L8	Conditional operator positioning is unrelated to comment whitespace stability.
+604	revise	request	G22 R3 L12	Unconditional date access would fail for a missing birth date. The new guard returns early and still parses a present field.
+605	pointer	-	G123 R1 L368	Both concern responses from the object API, but a successful partial read does not determine a precondition failure.
+606	unrelated	-	G9 R1 L20	Preserving a JavaScript receiver gives no rule on spaces in a literal fallback.

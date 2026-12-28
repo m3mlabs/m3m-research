@@ -1,0 +1,24 @@
+251	E	1	An asynchronous password check is optimized.
+252	R	13	A valid terminal descriptor may lack a corresponding mounted device inside the sandbox.
+253	R	5	Losing the completion signal after an early disconnect risks leaking database connections.
+254	E	1	The fallback to the current user is deprecated.
+255	G	1	Reloading should reset the default renderer’s cached template loader.
+256	R	7	A function at the start of a WITH entry went unrecognized and caused parsing to fail.
+257	R	4	Reusing intermediate results reduces computation on deeply nested expressions.
+258	R	3	The user branch already switches execution mode and motivates matching behavior elsewhere.
+259	G	1	The project generator should accept SQLite as its database.
+260	G	1	Disallow sending email with commas.
+261	R	1	Version pinning is temporary while nightly dependency resolution fails.
+262	E	1	A decorator that adds an attribute triggers a crash.
+263	E	1	The reloader changes how it detects edits.
+264	R	4	A transitional cookie setting aids upgrading multiple instances of the same project.
+265	G	3	Continue only once the sandbox executes the specified command.
+266	R	9	The type declarations should accept dictionaries because the operators already do at runtime.
+267	R	1	The deprecation schedule calls for removing the nullable Boolean field class.
+268	R	3	Removing inline scripts permits use of a content security policy header.
+269	G	1	Prefer the Jinja extension for static templates when both spellings are available.
+270	R	3	A package rename makes the old name unavailable on newer Leap releases.
+271	G	1	Transpile DatetimeDiff for Snowflake.
+272	E	1	Python 3.8 support ends.
+273	G	1	Renaming permissions should honor the selected database.
+274	G	4	Provide color and extras options for variants that still use the light box.

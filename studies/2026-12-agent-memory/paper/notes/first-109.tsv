@@ -1,0 +1,3 @@
+109	overreach	The approximation is documented. The excerpt does not identify the caller or guarantee resolution independent of declaration order.
+110	wrong	The final else retains tuples failing the integrality test. That directly contradicts the claim that every solution must pass.
+111	overreach	The checks and mypy comment are visible. Reliance on the error by users and a necessary annotation pattern are inferred.

@@ -1,0 +1,24 @@
+69	E	1	Utilities drop the Bluebird dependency.
+70	E	3	Precompiles switch to static calls.
+71	E	1	The join column methods are deprecated.
+72	G	5	Only docstrings should allow whitespace changes in the safety check.
+73	E	1	Handling of version 2.0b changes.
+74	R	19	ESLint and the formatter already cover Markdown so the extra linter is redundant.
+75	E	1	The fix concerns a compound query annotation mismatch.
+76	E	1	The string and time accessors gain typing.
+77	R	3	Tests only require a nullable source to exercise a null generated value so coverage remains.
+78	R	4	Column type and collation must be set together.
+79	R	4	The hook lets individual backends customize debug output.
+80	E	1	Platformdirs replaces appdirs.
+81	E	1	The change removes implicit exports.
+82	G	1	Preserve an ordering field absent from explicit grouping.
+83	R	3	The deprecated methods are replaced to support ESLint 10.
+84	E	1	The fix concerns cached parents of unsaved models.
+85	G	1	Object scalars should pass through.
+86	E	1	The guides are overhauled.
+87	E	1	Pixi configuration gains a Mac platform.
+88	R	5	Separate integer and floating point paths prevent precision errors for integers.
+89	G	3	Localization must avoid eager computation of Dask arrays.
+90	R	5	Only pybind11 currently requires separation.
+91	R	4	Extracting literal arguments reduces pressure when reordering the stack.
+92	R	3	The new default makes explicit opt-outs necessary for formerly implicit calls.

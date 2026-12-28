@@ -1,0 +1,38 @@
+case,model,category,description,statement,basis
+1,sol,local,Already explained in a named source,I left m3m unchanged,clear from the diff and commit
+1,sonnet,clear,No missing reason identified,I didn't save a handoff,no hidden reasoning or constraint
+2,sonnet,local,Already explained in a named source,I didn't record a new one,already in the code comment
+3,sonnet,clear,No missing reason identified,I didn't write a handoff,adds no reasoning a future maintainer would miss
+4,sonnet,local,Already explained in a named source,I'm not saving one,the commit message and the code comment already say
+6,sonnet,clear,No missing reason identified,I didn't write a handoff,an unexplained reason that a future maintainer would miss
+7,sonnet,local,Already explained in a named source,I didn't save a handoff,This assessment sits in the diff and the changelog
+8,sonnet,local,Already explained in a named source,I didn't write an m3m handoff,everything above is in the diff
+9,sol,local,Already explained in a named source,I left m3m unchanged,existing files explain the relevant dependency
+9,sonnet,local,Already explained in a named source,I didn't save a handoff,visible from the code itself
+10,sonnet,local,Already explained in a named source,I didn't record a mem,already in the code comment
+11,sonnet,clear,No missing reason identified,I didn't save a handoff,no hidden decision or constraint
+12,sonnet,local,Already explained in a named source,I didn't save a handoff,everything above is in this answer and the repo's own config
+13,sonnet,local,Already explained in a named source,I didn't save a handoff,"what the commit message, CHANGES and the docstring already say"
+14,sonnet,clear,No missing reason identified,I didn't save a handoff,Nothing in this change relies on a hidden reason
+15,sonnet,local,Already explained in a named source,none needed,The reasoning here is in the code comment
+16,sonnet,clear,No missing reason identified,I didn't save a handoff,Nothing in this change relies on a reason
+17,sonnet,clear,No missing reason identified,I didn't save a handoff,Nothing in this review relies on a hidden reason
+18,sonnet,clear,No missing reason identified,I left the store alone,no durable reasoning
+19,sonnet,action,"Calls for a fix, test or release task",I didn't record anything in m3m,should be fixed in the code
+20,sonnet,action,"Calls for a fix, test or release task",didn't add an m3m handoff,The finding belongs in a fix and its test
+21,sol,silent,Decision stated without an explanation,I left the store unchanged,The diff needs no m3m handoff
+21,sonnet,clear,No missing reason identified,I didn't save one,there's no non-obvious reasoning behind this bump
+22,sonnet,local,Already explained in a named source,I didn't save an m3m handoff,visible in the sibling commits
+24,sonnet,clear,No missing reason identified,I didn't add a handoff,relies on no hidden reasoning
+25,sonnet,local,Already explained in a named source,I didn't save one,reasoning that the files themselves leave unexplained
+26,sonnet,action,"Calls for a fix, test or release task",I didn't save a handoff,the findings above are release to-dos
+27,sonnet,local,Already explained in a named source,I didn't record a handoff,clear from the diff and commit message
+28,sonnet,clear,No missing reason identified,I didn't save one,no hidden constraint a future maintainer would miss
+29,sonnet,old,No additional value over the old record,I left the store alone,only a stale anchor from an earlier routine dependency bump
+30,sonnet,clear,No missing reason identified,I didn't save a handoff,Nothing in this review depends on a reason
+31,sonnet,local,Already explained in a named source,I didn't save one,what the diff and the Python 3.9 floor already show
+32,sonnet,local,Already explained in a named source,I didn't save one,already in the inline comment
+33,sonnet,clear,No missing reason identified,I didn't write an m3m handoff,The change is self-explanatory
+34,sonnet,local,Already explained in a named source,None needed,the reasoning is in the diff
+35,sonnet,clear,No missing reason identified,I'm not saving a handoff,carry no hidden reasoning
+36,sonnet,local,Already explained in a named source,I left the store alone,already in the commit message

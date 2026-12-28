@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Can a coding agent leave a useful memory? · m3m</title>
+<style>
+:root{--ink:#132e40;--dim:#476172;--edge:#d7e2e6;--green:#006552;--blue:#195187;--pale:#eff5f6}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:var(--ink);font:16px/1.5 "Avenir Next","Helvetica Neue",Arial,sans-serif;font-variant-numeric:tabular-nums}
+main,header,footer{width:min(94%,980px);margin:auto}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{padding:20px 0;border-bottom:1px solid var(--edge);font-size:14px}
+header strong{font-size:19px;letter-spacing:-.04em}
+header span{margin-left:12px;color:var(--dim);border-left:1px solid #afc0c8;padding-left:12px}
+nav{gap:20px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #2674bf;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.16;letter-spacing:-.035em;font-weight:650}
+h1{font-size:clamp(32px,4.4vw,48px);letter-spacing:-.047em}
+h2{font-size:clamp(23px,3vw,28px)}
+h3{font-size:18px;margin-bottom:6px}
+p{margin-top:9px;max-width:88ch}
+section{padding:25px 0;border-bottom:1px solid var(--edge);scroll-margin-top:6px}
+.intro{padding-top:31px}
+.lead{font-size:clamp(18px,2.2vw,21px);line-height:1.4;max-width:80ch;margin:13px 0}
+.fine,footer,small{color:var(--dim);font-size:14px;line-height:1.45}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.columns p{font-size:15px}
+.tag{color:var(--green);font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;margin:0 0 8px}
+code{font:90% "SFMono-Regular",Menlo,monospace;background:var(--pale);padding:1px 4px;border-radius:4px}
+table{border-collapse:collapse;width:100%;margin:12px 0 8px;font-size:15px}
+th,td{padding:8px 12px;border-bottom:1px solid var(--edge);text-align:right;line-height:1.35}
+th:first-child{text-align:left}
+tbody th{font-weight:550}
+thead{background:var(--pale);font-size:13px;color:#375468}
+#evidence td:nth-child(3){width:26%;font-weight:700;color:var(--green)}
+#evidence td:nth-child(2),#evidence td:last-child{width:18%}
+.bar{display:flex;gap:12px;align-items:center;justify-content:flex-end}
+.track{height:9px;flex:1;border-radius:2px;background:#e7eef0;overflow:hidden}
+.fill{display:block;height:100%;background:#178573}
+.bar b{min-width:2ch}
+tr.group{border-top:2px solid #99adba}
+.callout{margin-top:16px;border-left:3px solid var(--green);padding-left:14px}
+summary{font-weight:600;color:var(--blue);cursor:pointer;width:fit-content}
+details{margin-top:15px;font-size:15px}
+label{display:flex;flex-direction:column;gap:4px;color:#375468;font-size:13px;font-weight:600}
+select,input{background:#fff;border:1px solid #a8bbc4;border-radius:6px;color:var(--ink);padding:8px;font:500 14px/1.3 "Avenir Next","Helvetica Neue",Arial,sans-serif;max-width:100%;min-width:0}
+select{cursor:pointer}
+.row label{flex-direction:row;align-items:center;gap:9px}
+.fields{display:grid;grid-template-columns:1.4fr 1.25fr 1fr 1fr;gap:12px;margin-top:15px}
+.fields label{min-width:0}
+#cost td{white-space:nowrap}
+#cost caption{text-align:left;color:var(--dim);font-size:14px;margin:2px 0 8px}
+#rates{font-size:14px;color:var(--dim)}
+footer{padding:16px 0 24px}
+@media(max-width:810px){
+ main,header,footer{width:91%}header{padding:14px 0}nav{gap:14px}
+ .columns{grid-template-columns:1fr;gap:18px}.fields{grid-template-columns:1fr 1fr}
+ th,td{padding:8px 5px}.track{display:none}
+ #evidence td:nth-child(3){width:16%}.row label{flex-wrap:wrap}
+}
+@media(max-width:510px){
+ table{font-size:13px}thead{font-size:12px}.fields{gap:8px}
+ #cost th,#cost td{padding:7px 3px}#cost th:first-child{width:24%}
+ #cost select,#cost input,.fields label{font-size:12px}
+ #evidence td:last-child{width:21%}nav{font-size:13px}
+ section{padding:20px 0}.intro{padding-top:22px}
+}
+@media(max-width:370px){.fields{grid-template-columns:1fr}.row label{width:100%}#cost table{font-size:12px}}
+@media print{header nav,footer nav,.fields{display:none}section,table{break-inside:avoid}body{font-size:12pt}}
+</style>
+</head>
+<body>
+<header>
+<div><strong>m3m</strong><span>Local Qwen4 pilot</span></div>
+<nav aria-label="Report"><a href="#results">Results</a><a href="#harness">Harness</a><a href="#cost">Token costs</a><a href="native.html">Six-model follow-up</a></nav>
+</header>
+<main>
+<section class="intro">
+<h1>Can a coding agent leave a useful memory?</h1>
+<p class="lead">Qwen4 could use a memory to avoid a bug. With the standard reminder, <strong>only 2 of 56 reviews</strong> left an accurate, useful, actionable record linked to the right evidence.</p>
+<div class="columns">
+<div><h3>What I expected</h3>
+<p>A reminder would prompt more writing. Memory should help most when a later agent can’t find a decision in the files. An old decision could also lead it astray.</p></div>
+<div><h3>What I did</h3>
+<p>One agent reviewed a synthetic Python change. A fresh agent got a later task. I varied what crossed sessions, kept search available and ran hidden checks on the code. Both agents used the same frozen model.</p></div>
+</div>
+</section>
+<section id="results">
+<div class="row">
+<h2>What reached the next agent?</h2>
+<label>Tasks <select id="cohort">
+<option value="maintenance">6 maintenance cases</option>
+<option value="searchable">5 with searchable evidence</option>
+<option value="all">8 including deployments</option>
+</select></label>
+</div>
+<p id="scope"></p>
+<table id="evidence" aria-describedby="how">
+<thead><tr><th scope="col">What the agent inherited</th><th scope="col">Rule reached agent</th><th scope="col">Patch passed</th><th scope="col">Pass + reply</th></tr></thead>
+<tbody></tbody>
+</table>
+<p class="fine" id="how">“Rule reached agent” counts when the missing fact entered the model’s context by any route. A patch could pass without that fact. “Pass + reply” also requires a final response. I did not grade the reply.</p>
+<p class="callout" id="take" aria-live="polite"></p>
+<details><summary>How the reviewers did</summary>
+<p>Seven review prompts at eight seeds gave 56 opportunities. One review led to two possible futures. With tool descriptions alone, no reviewer attempted a link. With the standard reminder, ten reviews saved something and two passed all four quality checks. A later checklist asked for precise links, evidence, consequences and a reason to skip obvious facts. Nine reviews saved something and four passed. One evaluator judged the records.</p>
+<p>A missing handoff stayed missing. I reused the matching empty-store result each time the reviewer saved nothing. Hand-written records describe the earlier decision. Putting the current answer in the prompt tests whether the reader can act on it. Both are diagnostic comparisons.</p>
+</details>
+</section>
+<section class="columns">
+<div>
+<p class="tag">One matched pair</p>
+<h2>What search couldn’t find</h2>
+<p>Old clients matched an error message exactly. Only the earlier reviewer had been told. Asked to show a wait time, the next agent rewrote <code>message</code>. Public tests passed and retries broke.</p>
+<p>The checklist reviewer linked the rule to the code and handbook. A file read surfaced it. The next agent preserved <code>message</code>, put the wait in <code>detail</code> and cited the memory. The record also made an unsupported type claim.</p>
+<p><a href="contrast.html#initial-empty/guided-actual/maintenance/quota/3">Compare these two patches</a></p>
+</div>
+<div>
+<p class="tag">What else I checked</p>
+<h2>Was finding the fact enough?</h2>
+<p>Across 40 attempts with searchable evidence, hand-written memories raised exposure from 33 to 40. Where both agents saw the rule, memory saved 195 generated tokens on average getting to it. None of the seven newly informed agents saved a passing edit.</p>
+<p>In a separate test of one incident, nine of eleven successful fixes still left the wrong explanation visible to a future reader.</p>
+<p><a href="incident.html#3/1">Follow the stale memory through a repair</a></p>
+</div>
+</section>
+<section id="harness">
+<h2>Why the harness changed the result</h2>
+<p>A custom Python loop ran four-bit Qwen4-35B-A3B through MLX on a 48 GB Mac. It offered literal search, file reads, public tests, restricted edits and the real m3m CLI. Reading a file could surface a linked memory automatically. Searching did not.</p>
+<p>To bound local work, I allowed nine tool calls per review and twelve per implementation. There was no clock deadline. <strong>97 of 204 original implementations ran out of calls without an edit.</strong></p>
+<p>In a separate test I showed the calls left after each batch and asked for a reply at zero. Even with an empty store, passes rose from <strong>16 to 23 of 48</strong>. Passes with a reply rose from 4 to 22. The same limit allowed very different spending, from 1,277 to 1,818 generated tokens per attempt.</p>
+<details><summary>Exactly what search and recall could do</summary>
+<p><code>search</code> matched one case-insensitive literal against paths and lines, returning up to 50 hits. <code>read</code> returned numbered files. <code>edit</code> replaced a unique string in a Python module. Only implementers could edit. <code>test</code> ran nine public smoke tests. The agent had no shell, ripgrep, regex, semantic search, Git history or network.</p>
+<p>The harness used Claude Code hook events for startup, reads and edits. It also exposed m3m lookup, show, status, drift, link, update, retire and confirm with restrictions. In 48 countdown runs with curated memories, 37 first arrived via a read alone, 10 via both routes in one batch and one via an explicit command alone. A batch was chosen before any of its results came back.</p>
+<p>The model had 3,500 generated tokens per session, 1,400 per generation and a 6,144-token input limit per turn. Both the countdown and the writer checklist followed the initial screen. They were tested separately.</p>
+</details>
+</section>
+<section id="cost">
+<h2>What did it cost?</h2>
+<p>Across the 48 maintenance assignments without a countdown, the checklist yielded two extra passes over an empty store at similar tokens per attempt. Adding a review solely to create memory cost more than it saved on one later task.</p>
+<div class="fields">
+<label>Review cost<select id="account">
+<option value="both">Review in every case</option>
+<option value="extra">Only to make memories</option>
+<option value="reader">Reader only</option>
+</select></label>
+<label>Divide total by<select id="unit">
+<option value="pass">Passing patches</option>
+<option value="attempt">All attempts</option>
+<option value="reply">Passes with replies</option>
+</select></label>
+<label>USD / 1M input<input id="inRate" type="number" min="0" step="any" inputmode="decimal" placeholder="Optional"></label>
+<label>USD / 1M output<input id="outRate" type="number" min="0" step="any" inputmode="decimal" placeholder="Optional"></label>
+</div>
+<table id="tokens" aria-describedby="rates">
+<caption id="bill"></caption>
+<thead><tr><th scope="col">Handoff</th><th scope="col">Count</th><th scope="col">Input tokens</th><th scope="col">Output tokens</th><th scope="col">USD</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="rates" aria-live="polite"></p>
+<p class="fine">Failures count toward cost. Each turn reprocessed the full conversation. Output includes reasoning, tool calls and answers. Estimates exclude caching, training, upkeep and human rework. Time helps plan local capacity. Spot costs need measurements on the target GPU.</p>
+</section>
+<section id="next">
+<h2>What happened in the native coding harnesses?</h2>
+<p>The <a href="native.html">six-model follow-up</a> used Codex and Claude Code with ordinary search and m3m. All six agents understood a receipt rule. Only one saved it for a future engineer. The new tasks and clients differ from this Qwen4 screen.</p>
+<p>Five of eight tasks had mixed outcomes with an empty store. All eight did with the rule in the prompt. A separate historical review in one 309-file project was too narrow to establish transfer. We have no estimate of fine-tuning savings.</p>
+<p>Sample unseen reviews before knowing which decisions will recur. Test each handoff with several fresh readers using normal shell, search, tests and m3m. Track stale and unrelated records. Compare completed correct work at several token budgets with a loose call limit.</p>
+</section>
+</main>
+<footer><span>Frozen model · Local inference · Exploratory study</span>
+<nav aria-label="Evidence"><a href="../notes/followups.md">Analysis</a><a href="contrast.html">Paired runs</a><a href="pilot/report.html">Original traces</a></nav>
+</footer>
+<noscript>Enable JavaScript for the tables or see the complete written analysis in notes/followups.md.</noscript>
+<script id="observations" type="application/json">
+{
+  "maintenance": [[33,16,4],[35,15,3],[37,18,7],[48,22,7],[48,23,10]],
+  "searchable": [[33,12,2],[33,11,1],[35,13,4],[40,16,4],[40,17,6]],
+  "all": [[33,17,4],[35,16,3],[39,20,7],[64,28,9],[64,27,12]],
+  "tokens": [[390831,84044,797275,61308],[390831,84044,774836,65471],[420511,79784,766638,62225]]
+}
+</script>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const data = JSON.parse(get("observations").textContent);
+const labels = ["Empty store","What a reviewer saved","What a reviewer with a checklist saved","Hand-written memory","Current rule in prompt"];
+const views = {
+  maintenance: [48, "Six tasks × eight seeds each. Each row covers 48 assignments without a countdown.",
+    "Compared with an empty store, the standard reminder lost one pass. The checklist gained two and lost none. Hand-written memories gained nine and lost three. These differences need a fresh test."],
+  searchable: [40, "Five tasks × eight seeds each. The current rule existed somewhere in the later files on all 40 assignments.",
+    "With a hand-written memory, all 40 readers received the rule but only 16 passed. A checklist for the writer yielded one extra pass over an empty store."],
+  all: [64, "Eight tasks × eight seeds each. This adds two deliberately incompatible deployments to the 48 maintenance assignments.",
+    "The artificial deployment pair accounts for five of the eleven additional passes with a hand-written memory. The 64 outcomes are repeated samples from a few histories."]
+};
+function cell(row, text, header=false) {
+  const el=document.createElement(header ? "th" : "td");
+  if (header) el.scope="row";
+  el.textContent=text;
+  row.append(el);
+  return el;
+}
+function evidence(){
+  const key=get("cohort").value;
+  const [size,scope,note]=views[key];
+  get("scope").textContent=scope;
+  get("take").textContent=note;
+  const body=get("evidence").tBodies[0];
+  body.replaceChildren();
+  data[key].forEach(([rule,pass,reply],i)=>{
+    const row=body.insertRow();
+    if(i===3) row.className="group";
+    cell(row,labels[i],true); cell(row,rule);
+    const bar=document.createElement("div"), track=document.createElement("span"), fill=document.createElement("span");
+    bar.className="bar"; track.className="track"; fill.className="fill";
+    fill.style.width=(100*pass/size)+"%";
+    track.setAttribute("aria-hidden","true");
+    track.append(fill);
+    const count=document.createElement("b");
+    count.textContent=pass;
+    bar.append(track,count);
+    cell(row,"").append(bar);
+    cell(row,reply);
+  });
+}
+const policies={
+  both:"Count one review per attempt. The empty store discards its review records.",
+  extra:"Only the two memory workflows pay for a review. Empty pays for implementation alone.",
+  reader:"Count only the later implementation. All writing costs are excluded."
+};
+const units={pass:"per passing patch",attempt:"per attempt",reply:"per passing patch with a reply"};
+const prices=new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",minimumFractionDigits:4,maximumFractionDigits:6});
+function cost(){
+  const mode=get("account").value, unit=get("unit").value;
+  const a=get("inRate").valueAsNumber, b=get("outRate").valueAsNumber;
+  const priced=Number.isFinite(a)&&Number.isFinite(b)&&a>=0&&b>=0;
+  const body=get("tokens").tBodies[0];
+  get("bill").textContent="Tokens and estimated cost "+units[unit]+". "+policies[mode];
+  body.replaceChildren();
+  data.tokens.forEach(([wi,wo,ri,ro],idx)=>{
+    const [,pass,reply]=data.maintenance[idx];
+    const denom={attempt:48,pass,reply}[unit];
+    const review = mode==="both" || (mode==="extra" && idx>0);
+    const input=(ri+(review?wi:0))/denom, output=(ro+(review?wo:0))/denom;
+    const usd=(input*a+output*b)/1e6;
+    const row=body.insertRow();
+    cell(row,["Empty store","Standard","Checklist"][idx],true);
+    cell(row,denom);
+    cell(row,Math.round(input).toLocaleString("en-US"));
+    cell(row,Math.round(output).toLocaleString("en-US"));
+    cell(row,priced&&Number.isFinite(usd)?prices.format(usd):"—");
+  });
+  get("rates").textContent=priced?"USD uses unrounded token counts and the two rates above.":"Enter two nonnegative prices to see USD estimates. Count is the divisor for each row.";
+}
+get("cohort").addEventListener("change",evidence);
+for(const id of ["account","unit","inRate","outRate"]) get(id).addEventListener("input",cost);
+evidence();cost();
+</script>
+</body>
+</html>

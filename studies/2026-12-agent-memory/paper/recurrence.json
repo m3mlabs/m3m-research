@@ -1,0 +1,80 @@
+{
+  "astra": {
+    "a_delivered": 32,
+    "a_only": 9,
+    "aligned": 7,
+    "both": 22,
+    "c_delivered": 25,
+    "c_only": 1,
+    "flips": 10,
+    "neither": 0
+  },
+  "cycles": [
+    {
+      "archive_expired": 0,
+      "archive_kept": 32,
+      "current_expired": 13,
+      "current_kept": 32
+    },
+    {
+      "archive_expired": 0,
+      "archive_kept": 32,
+      "current_expired": 14,
+      "current_kept": 32
+    },
+    {
+      "archive_expired": 0,
+      "archive_kept": 32,
+      "current_expired": 14,
+      "current_kept": 32
+    },
+    {
+      "archive_expired": 0,
+      "archive_kept": 32,
+      "current_expired": 14,
+      "current_kept": 32
+    }
+  ],
+  "opus": {
+    "a_delivered": 24,
+    "a_only": 6,
+    "aligned": 12,
+    "both": 18,
+    "c_delivered": 26,
+    "c_only": 7,
+    "flips": 13,
+    "neither": 1
+  },
+  "order": {
+    "a": {
+      "earlier": [
+        25,
+        33
+      ],
+      "later": [
+        30,
+        31
+      ]
+    },
+    "c": {
+      "earlier": [
+        29,
+        37
+      ],
+      "later": [
+        19,
+        27
+      ]
+    },
+    "named": {
+      "earlier": [
+        22,
+        30
+      ],
+      "later": [
+        26,
+        34
+      ]
+    }
+  }
+}

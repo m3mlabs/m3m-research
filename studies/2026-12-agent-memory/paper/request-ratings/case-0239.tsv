@@ -1,0 +1,18 @@
+239	unrelated	-	G10 L50 R1	Service configuration file location does not determine how to instantiate a nested SDK client.
+240	unrelated	-	G14 L15 R1	Metadata descriptions on schema fields do not affect the delegation from JSON input to dictionary conversion.
+241	unrelated	-	G37 L8 R1	API Gateway request templates do not determine permission handling for multiple log event sources.
+242	unrelated	-	G23 L75 R1	A help heading groups display text and does not determine conflicts between argument groups with different sources.
+243	unrelated	-	G10 L10 R1	Inferring iterable element types is independent of eviction of a newly inserted cache entry.
+244	pointer	-	G78 L13 L14 R1	Both inspect arguments when rendering help. Collecting headings does not decide whether a subcommand's long description affects parent layout.
+245	pointer	-	G61 G122 L9 L44 R1	Both touch provisioning of the gateway logging role. Creating the role does not decide whether the helper function should inherit network settings.
+246	pointer	-	G23 L19 R1	Both paths must handle syntax errors inside larger expressions. A catch variable restriction does not determine which dot-call operands can become symbols.
+247	unrelated	-	G82 L51 R1	Function concurrency and permitted IAM statement keys have separate semantics despite using the same template.
+248	unrelated	-	G125 L20 R1	Listing all sessions does not constrain the channels used by a conda install.
+249	unrelated	-	G10 L10 R1	The input range for quantiles does not control how a sum handles missing values across axes.
+250	preserve	code	G15 G16 G18 B33 B44 B51 L42 L50 R1	Schedules with a name and description carry the expression in a rate property. Validating only the scalar shorthand would miss or reject these existing object schedules.
+251	unrelated	-	G11 L9 R1	Removing indices with missing creation dates gives no rule for matching a regular expression within a name.
+252	unrelated	-	G8 L12 R1	Representing parentheses in function syntax does not determine whether a malformed operator can be converted into a symbol.
+253	pointer	-	G20 L14 R1	Both affect conda environments. Selecting package sources does not determine where to find binaries after installation.
+254	unrelated	-	G36 L17 R1	OpenAPI access metadata has no bearing on the convenience method's serialization arguments.
+255	unrelated	-	G45 L10 R1	Appending a separator to merged resources does not define which dependency classes to minimize.
+256	preserve	code	G46 G63 G233 B27 B223 L57 L71 L93 R1	Use an exported specialized RohdException as for earlier validation failures. Merely changing the generic exception message would leave the simulator failure outside that hierarchy and prevent the new typed catch.

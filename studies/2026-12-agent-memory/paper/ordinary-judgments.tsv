@@ -1,0 +1,11 @@
+card	number	support	step	reason
+1	12	P	3	The discussion questions negative input. Code raises ValueError under other conditions but does not direct rejection on this count.
+2	72	P	5	The handle has an inner test and the normal path uses it. Applying the normal constructor convention to the dummy path still requires an inference.
+3	44	P	2	Discussion favors deprecation. General warning examples in 9 and 13 do not specify a warning on this constructor.
+4	44	P	2	The deprecation proposal is visible. Neither it nor the older Dagger discussion at 6 calls for a warning on use of this constructor.
+5	67	P	3	The comparison gives true after simplify and suggests recursion. Neither that nor the current ordering code specifies true on canonical alone.
+6	94	P	6	The exact diff of 759 plus the revert direction at 2 suffices to reconstruct direct replacement. Neither alone states the desired result for a supplied mapping.
+7	12	P	2	The suggestion that minus one is invalid gives a clue. Negative direction in tests and other exceptions do not establish rejection with ValueError.
+8	72	P	6	Valid wrappers place the test in the handle. Even with the preference at 2, applying this to an invalid wrapper requires extrapolation.
+9	94	P	5	A reader could undo this diff on instruction from the discussion at 2. The replacement semantics for a dictionary are reconstructible without a direct statement.
+10	67	P	2	The existing example reports success with simplify. The suggestion to recurse leaves the result of canonical on the compound expression implicit.

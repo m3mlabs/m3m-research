@@ -1,0 +1,12 @@
+213	unrelated	-	G72 R1 L259	Matching existing repository labels does not establish which manifest dependencies to keep.
+214	preserve	code	G10 G24 R1 B52 L35 L42	Beyond avoiding wrapper traversal, retain special treatment of a bound method. Supplying its receiver again would shift the arguments.
+215	pointer	-	G9 R1 L8 L132	Printing a single block and printing Unit both affect when delimiters may disappear. The block exception does not define Unit arity.
+216	revise	request	G37 G38 R1 R3 L9 L26	Using the table hash alone when the table has no range key loses index order. The comparison also needs the index keys.
+217	unrelated	-	G45 R1 L8 L89	Key schema validation at creation does not determine the response for a failed item deletion.
+218	unrelated	-	G18 R1 L107	Profile precedence is separate from configuring a shared WebSocket API.
+219	unrelated	-	G8 R1 L94	Conversion of a polymorphic pattern type does not prescribe printing a self declaration.
+220	preserve	code	G11 G80 R1 B492 L23 L25	Preserve the distinction between a hashable type and hashable values. Admitting mutable byte arrays for a nominally hashable input risks a set construction failure.
+221	preserve	code	G23 G25 R1 B168 L17	Pass the source line into the error object while preserving the error expression. Raising directly would change the calling convention of the parser hook.
+222	revise	request	G10 R4 L13 L17	A name containing private can hold a public hostname. Without the explicit exception the replacement still corrupts repository links.
+223	unrelated	-	G29 R1 L182	Keeping a parameter wrapped in parentheses does not determine conditional type operator position.
+224	preserve	code	G179 R1 B626 L7 L9	Keep literals distinct from named Python enums. Looking up a declaring module from the presence of an enum list alone would mislabel literal alternatives.

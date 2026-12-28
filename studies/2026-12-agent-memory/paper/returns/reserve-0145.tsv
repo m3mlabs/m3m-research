@@ -1,0 +1,19 @@
+145	F01	A converter change caused crashes on backends lacking RETURNING.
+146	K11	Set operations needed Fortran return support.
+147	K11	Collation handling made a separate method unused.
+148	P10	The README link identifies a snapshot without tying requirements to benchmarks.
+149	X00	The ticket reference concerns towncrier.
+150	X00	The cited import belongs to importlib_metadata.
+151	X00	The workflow reference relates to spelling.
+152	F11	Supplies a test accidentally left out of the fix.
+153	X00	The configuration change belongs to cherry-picker.
+154	K11	The full logging repair permits dropping a slower workaround.
+155	F11	Columns still appeared in grouping after the earlier change.
+156	F01	Bulk logging stopped single deletion signals.
+157	K11	Removing admin classes made their icons redundant.
+158	C11	Revises input naming while preserving the old option.
+159	K01	The generated reference needs field metadata first.
+160	B00	The documentation is explicitly rolled back.
+161	F11	Moving optimization widened the scope of a union crash.
+162	U00	The validator discussion is hard to connect to a tutorial.
+163	X10	The revision is a yarl version bump.

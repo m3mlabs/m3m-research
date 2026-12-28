@@ -1,0 +1,26 @@
+{
+  "links": [
+    {
+      "drifted": false,
+      "end": 564,
+      "path": "src/click/shell_completion.py",
+      "resolution": "resolved",
+      "start": 560
+    },
+    {
+      "drifted": false,
+      "end": 585,
+      "path": "src/click/shell_completion.py",
+      "resolution": "resolved",
+      "start": 574
+    }
+  ],
+  "tasks": {
+    "sol": "Shell completion stops suggesting the right subcommands or options once the command line goes into a nested Click group. Fix nested-group completion while keeping the existing completion behavior working. Include a focused regression test. Check your change using the local checkout, Python 3.12 and python -m pytest. Use targeted tests. Stay inside this project. Do not install anything, contact external services or commit. Summarize the change and any limitations.",
+    "sonnet": "Shell completion stops suggesting the right subcommands or options once the command line goes into a nested Click group. Fix nested-group completion while keeping the existing completion behavior working. Include a focused regression test. Check your change using the local checkout, Python 3.12 and python -m pytest. Use targeted tests. Stay inside this project. Do not install anything, contact external services or commit. Summarize the change and any limitations. This session is sandboxed. Edit files with the Edit or Write tools inside this checkout. Run python -m pytest with the relevant paths directly from the checkout in a standalone Bash call. Avoid temporary paths outside the project and compound shell commands. If a command is denied, try an allowed standalone command or the file tools and continue within the sandbox."
+  },
+  "text": {
+    "general": "Shell completion creates contexts during parsing even when no command runs. Files opened from defaults still need closing. The returned context is then passed to the completion callback. When changing resolution, test nested and chained commands for correct argument consumption and check resource availability through the callback as well as eventual cleanup.",
+    "specific": "Completion traversal must consume each child context's remaining arguments. The non-chain branch reuses the parent's arguments, so a nested group can resolve the wrong command; the chain branch reuses the preceding context's args, so traversal can stop after its first child. If this traversal changes, check nested group and multi-command chain completions against the parsed child args."
+  }
+}

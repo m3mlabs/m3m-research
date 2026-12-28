@@ -1,0 +1,12 @@
+547	preserve	code	G17 R1 B182 L13 L17	Fixing the incomplete tag by rebuilding the error source without the supplied initial line would again misreport positions for embedded input.
+548	unrelated	-	G23 R1 L21	Missing quiet-mode report fragments are separate from a plugin swallowing setup errors.
+549	pointer	-	G234 R1 L20	The two issues involve file-backed variables, but resolving a whole JavaScript module does not decide how to format a continuation.
+550	unrelated	-	G11 R1 L94	Invalid auxiliary constructor syntax gives no rule for printing an anonymous self type.
+551	unrelated	-	G8 R1 L94	Handling polymorphic patterns does not constrain printing a template self.
+552	pointer	-	G11 R1 L10	Both parse binary strings but the early separator handling belongs to a different entry point from LogicValue conversion.
+553	pointer	-	G60 R1 L51	Both consider parentheses. The later example removes grouping around a receiver and has no arrow parameter annotation to preserve.
+554	preserve	code	G56 R1 B625 B711 L111	Dropping all dictionary argument traversal to avoid the attribute error would leave schema references to nested dataclass values without their definitions.
+555	unrelated	-	G63 R1 L75	Newline placement after catch gives no rule for a qualified export path.
+556	unrelated	-	G199 R1 L52	Restrictions on trait construction do not govern a tuple as an infix argument.
+557	unrelated	-	G14 R1 L33	Suppressing a completion warning does not determine diagnostics for a transpose call.
+558	preserve	code	G100 R1 B596 L127 L133	Stripping all enum keys to permit unfamiliar enum values would remove the choices for Literal fields too. The later guard is confined to the enum class path.

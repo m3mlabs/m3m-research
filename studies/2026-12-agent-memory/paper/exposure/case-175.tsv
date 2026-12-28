@@ -1,0 +1,7 @@
+175	revise	request	E1 G132 R1 R3 R5 L11 L12 L15	Inspecting the first separator assumes at least one remaining character. All-zero input needs an empty case that emits a zero.
+176	revise	code	E1 G478 G492 R1 B3996 B4008 L8 L21 L51 L61	Formatting the complete quoted result as one raw string is replaced by emitting quote delimiters separately and formatting the contents inside.
+177	preserve	code	E1 G92 G304 B674 B711 R1 L110 L111	Reworking generic dictionary arguments must preserve the options passed to nested definitions. Resetting them could reinstate enum validation inside a container.
+178	pointer	-	E1 G31 G271 R1 L85 L357 L364	Both exercise a query with grouping and sorting but a list of grouped fields does not establish support for date functions in sorting.
+179	preserve	code	E1 G22 G24 G87 G117 B184 B186 R1 L17 L19 L90	The expanded subclass initializer must still reset the schema cache or distinct classes using a shared discriminator base could inherit a sibling's schema.
+180	pointer	-	E1 G8 G12 R1 L7 L20	The log group belongs to the same resource merge, but checking additional policy statements does not decide whether every function gets a group.
+181	pointer	-	E1 G30 G56 R1 L24 L50	Both helpers use a predicate. Negation does not specify the branch convention for tagging with Either.

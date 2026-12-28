@@ -1,0 +1,7 @@
+28	revise	request	E1 G39 G138 R1 L10 L92	Requiring the literal Action and Resource keys rejects their newly permitted negative alternatives.
+29	revise	request	E1 G9 G41 R1 R99 R100 L8 L9	Accessing the length was adequate for empty arrays but would still throw when claims are undefined. The new guard covers both cases.
+30	pointer	-	E1 G9 G60 R1 L62 L65	The line table participates in hashing. Its construction at end of input does not settle how equality and hashing must agree.
+31	preserve	code	E1 G8 G9 G49 R1 B343 L14 L34 L35 L36	Combining a longer group of flags must still skip a missing abstract. Filling it with an empty string would restore the unwanted leading space.
+32	unrelated	-	E1 G8 G143 R1 L94 L165	Deciding whether a session may run external programs does not determine which sessions appear in a listing.
+33	pointer	-	E1 G16 G23 G240 R1 L140 L159 L250	The formatter contains both Unicode restoration and line-ending handling. The emoji option does not explain the lint difference.
+34	preserve	code	E1 G20 G22 G88 R1 B105 B584 B1396 L111 L113 L193	Passing enum options through optional fields must keep all alternatives after removing None. Taking only the first type would lose a variant of the tested union.

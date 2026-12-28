@@ -1,0 +1,14 @@
+193	states	yes	na	I3 S1.3 S1.5	The note explicitly ties registering option inputs to rerunning the build when only those options change.
+194	states	yes	boundary	S1.4 S4.8	The note contrasts positional arrays for fixed tuples with the ellipsis exception and gives the specific distinction to revisit when changing tuple handling.
+195	hints	yes	na	S2.5 T48	The note gives the external error mode and default warning but does not say which to apply to an installation invocation.
+196	other	-	neutral		The conditions for skipping CI checks say nothing about passing several note generators through the command line.
+197	states	yes	na	S2.6 T6	The note requires conversion of numeric option values to strings and singles out the path regression.
+198	other	-	na		The recovery rule for a closing token gives no rule for a bare equals or any other operator in a checked atom.
+199	states	yes	na	S1.6 S1.7	The note explicitly describes converting output back to the configured line ending after processing.
+200	states	yes	na	T8 T10	The example and instruction clearly separate the key derived from children from the default supplied by the property.
+201	states	yes	na	S2.4 S5.9	Omitting inherited fields from the local schema because references provide them is explicitly required.
+202	states	yes	check	S2.3 S3.4	The note identifies serialized child text as the fallback and calls for a regression check without naming escapes or empty results.
+203	states	yes	na	S1.4	The extracted body and warning against assuming default syntax identify the earlier constraint on matching a variable.
+204	states	yes	neutral	T6 T35	The specified direction of the conflict message agrees with the earlier three-argument example and the note gives no revision advice.
+205	states	yes	na	D3 S4.4	The invisible token for a missing atom and why a diagnostic alone is insufficient are both explicit.
+206	states	yes	na	S4.3 S4.9	The note explicitly requires the shared location to support both JSON and form media types.

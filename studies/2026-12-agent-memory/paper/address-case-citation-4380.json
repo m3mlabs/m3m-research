@@ -1,0 +1,550 @@
+{
+  "add": [
+    "xarray/computation/weighted.py"
+  ],
+  "project": "pydata/xarray",
+  "review": 4380,
+  "source": 3952,
+  "views": {
+    "extend": [
+      {
+        "head": "d4153f13201b28a743c693590bb837a3139c9f03",
+        "paths": 32,
+        "pos": 3952,
+        "registration": {
+          "adjusted": 0,
+          "registered": [
+            "xarray/core/accessor_str.py:850-850",
+            "xarray/core/dataarray.py:15-15",
+            "xarray/core/dataarray.py:2845-2845",
+            "xarray/core/dataset.py:26-26",
+            "xarray/core/dataset.py:5368-5368",
+            "xarray/core/dataset.py:5371-5371",
+            "xarray/core/datatree.py:237-237",
+            "xarray/core/weighted.py:185-185"
+          ],
+          "slot": "67de3a2854348717",
+          "spans": [
+            "xarray/core/accessor_str.py:850-850",
+            "xarray/core/dataarray.py:15-15",
+            "xarray/core/dataarray.py:2845-2845",
+            "xarray/core/dataset.py:26-26",
+            "xarray/core/dataset.py:5368-5368",
+            "xarray/core/dataset.py:5371-5371",
+            "xarray/core/datatree.py:237-237",
+            "xarray/core/weighted.py:185-185"
+          ],
+          "tag": "c590ed0074d7eccae6d60537edba23e79fac6f67290a4aec596bfb8b9bc79d5d",
+          "written": true
+        },
+        "signature": "20cf363730ff11e6ef668e62671ff9535c151b2ad792e3f9e075dccc12559dba"
+      },
+      {
+        "head": "7f6add6e2a425642b78905ea0e2102035999fdb3",
+        "paths": 33,
+        "pos": 4379,
+        "returned": true,
+        "sides": [
+          {
+            "drifted": false,
+            "end": 851,
+            "found": null,
+            "path": "xarray/core/accessor_str.py",
+            "resolution": "resolved",
+            "start": 851
+          },
+          {
+            "drifted": false,
+            "end": 16,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 16
+          },
+          {
+            "drifted": false,
+            "end": 2873,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 2873
+          },
+          {
+            "drifted": false,
+            "end": 24,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 24
+          },
+          {
+            "drifted": false,
+            "end": 5130,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5130
+          },
+          {
+            "drifted": false,
+            "end": 5133,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5133
+          },
+          {
+            "drifted": false,
+            "end": 305,
+            "found": null,
+            "path": "xarray/core/datatree.py",
+            "resolution": "resolved",
+            "start": 305
+          },
+          {
+            "drifted": false,
+            "end": 185,
+            "found": "xarray/computation/weighted.py",
+            "path": "xarray/core/weighted.py",
+            "resolution": "moved",
+            "start": 185
+          }
+        ],
+        "signature": "76ec49c455c074a0b1b0d76bd8cd9361dc31de5e2310f1e372d72bf5c15d8401"
+      },
+      {
+        "head": "34efef2192a65e0f26a340ae305b0d3ed9e91b19",
+        "paths": 33,
+        "pos": 4380,
+        "raised": true,
+        "returned": true,
+        "sides": [
+          {
+            "drifted": false,
+            "end": 851,
+            "found": null,
+            "path": "xarray/core/accessor_str.py",
+            "resolution": "resolved",
+            "start": 851
+          },
+          {
+            "drifted": false,
+            "end": 16,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 16
+          },
+          {
+            "drifted": false,
+            "end": 2873,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 2873
+          },
+          {
+            "drifted": false,
+            "end": 24,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 24
+          },
+          {
+            "drifted": false,
+            "end": 5131,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5131
+          },
+          {
+            "drifted": false,
+            "end": 5134,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5134
+          },
+          {
+            "drifted": false,
+            "end": 305,
+            "found": null,
+            "path": "xarray/core/datatree.py",
+            "resolution": "resolved",
+            "start": 305
+          },
+          {
+            "drifted": false,
+            "end": 185,
+            "found": "xarray/computation/weighted.py",
+            "path": "xarray/core/weighted.py",
+            "resolution": "moved",
+            "start": 185
+          }
+        ],
+        "signature": "87be374cbb0ea0397c917132a88261a37d4062b671a7b7002e04e5e58492fd91",
+        "unchanged": true
+      }
+    ],
+    "full": [
+      {
+        "head": "d4153f13201b28a743c693590bb837a3139c9f03",
+        "pos": 3952,
+        "registration": {
+          "adjusted": 0,
+          "registered": [
+            "xarray/core/accessor_str.py:850-850",
+            "xarray/core/dataarray.py:15-15",
+            "xarray/core/dataarray.py:2845-2845",
+            "xarray/core/dataset.py:26-26",
+            "xarray/core/dataset.py:5368-5368",
+            "xarray/core/dataset.py:5371-5371",
+            "xarray/core/datatree.py:237-237",
+            "xarray/core/weighted.py:185-185"
+          ],
+          "slot": "67de3a2854348717",
+          "spans": [
+            "xarray/core/accessor_str.py:850-850",
+            "xarray/core/dataarray.py:15-15",
+            "xarray/core/dataarray.py:2845-2845",
+            "xarray/core/dataset.py:26-26",
+            "xarray/core/dataset.py:5368-5368",
+            "xarray/core/dataset.py:5371-5371",
+            "xarray/core/datatree.py:237-237",
+            "xarray/core/weighted.py:185-185"
+          ],
+          "tag": "c590ed0074d7eccae6d60537edba23e79fac6f67290a4aec596bfb8b9bc79d5d",
+          "written": true
+        }
+      },
+      {
+        "head": "7f6add6e2a425642b78905ea0e2102035999fdb3",
+        "pos": 4379,
+        "returned": true,
+        "sides": [
+          {
+            "drifted": false,
+            "end": 851,
+            "found": null,
+            "path": "xarray/core/accessor_str.py",
+            "resolution": "resolved",
+            "start": 851
+          },
+          {
+            "drifted": false,
+            "end": 16,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 16
+          },
+          {
+            "drifted": false,
+            "end": 2873,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 2873
+          },
+          {
+            "drifted": false,
+            "end": 24,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 24
+          },
+          {
+            "drifted": false,
+            "end": 5130,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5130
+          },
+          {
+            "drifted": false,
+            "end": 5133,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5133
+          },
+          {
+            "drifted": false,
+            "end": 305,
+            "found": null,
+            "path": "xarray/core/datatree.py",
+            "resolution": "resolved",
+            "start": 305
+          },
+          {
+            "drifted": false,
+            "end": 185,
+            "found": "xarray/computation/weighted.py",
+            "path": "xarray/core/weighted.py",
+            "resolution": "moved",
+            "start": 185
+          }
+        ]
+      },
+      {
+        "head": "34efef2192a65e0f26a340ae305b0d3ed9e91b19",
+        "pos": 4380,
+        "raised": true,
+        "returned": true,
+        "sides": [
+          {
+            "drifted": false,
+            "end": 851,
+            "found": null,
+            "path": "xarray/core/accessor_str.py",
+            "resolution": "resolved",
+            "start": 851
+          },
+          {
+            "drifted": false,
+            "end": 16,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 16
+          },
+          {
+            "drifted": false,
+            "end": 2873,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 2873
+          },
+          {
+            "drifted": false,
+            "end": 24,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 24
+          },
+          {
+            "drifted": false,
+            "end": 5131,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5131
+          },
+          {
+            "drifted": false,
+            "end": 5134,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5134
+          },
+          {
+            "drifted": false,
+            "end": 305,
+            "found": null,
+            "path": "xarray/core/datatree.py",
+            "resolution": "resolved",
+            "start": 305
+          },
+          {
+            "drifted": false,
+            "end": 185,
+            "found": "xarray/computation/weighted.py",
+            "path": "xarray/core/weighted.py",
+            "resolution": "moved",
+            "start": 185
+          }
+        ],
+        "unchanged": true
+      }
+    ],
+    "projected": [
+      {
+        "head": "d4153f13201b28a743c693590bb837a3139c9f03",
+        "paths": 32,
+        "pos": 3952,
+        "registration": {
+          "adjusted": 0,
+          "registered": [
+            "xarray/core/accessor_str.py:850-850",
+            "xarray/core/dataarray.py:15-15",
+            "xarray/core/dataarray.py:2845-2845",
+            "xarray/core/dataset.py:26-26",
+            "xarray/core/dataset.py:5368-5368",
+            "xarray/core/dataset.py:5371-5371",
+            "xarray/core/datatree.py:237-237",
+            "xarray/core/weighted.py:185-185"
+          ],
+          "slot": "67de3a2854348717",
+          "spans": [
+            "xarray/core/accessor_str.py:850-850",
+            "xarray/core/dataarray.py:15-15",
+            "xarray/core/dataarray.py:2845-2845",
+            "xarray/core/dataset.py:26-26",
+            "xarray/core/dataset.py:5368-5368",
+            "xarray/core/dataset.py:5371-5371",
+            "xarray/core/datatree.py:237-237",
+            "xarray/core/weighted.py:185-185"
+          ],
+          "tag": "c590ed0074d7eccae6d60537edba23e79fac6f67290a4aec596bfb8b9bc79d5d",
+          "written": true
+        },
+        "signature": "20cf363730ff11e6ef668e62671ff9535c151b2ad792e3f9e075dccc12559dba"
+      },
+      {
+        "head": "7f6add6e2a425642b78905ea0e2102035999fdb3",
+        "paths": 32,
+        "pos": 4379,
+        "returned": true,
+        "sides": [
+          {
+            "drifted": false,
+            "end": 851,
+            "found": null,
+            "path": "xarray/core/accessor_str.py",
+            "resolution": "resolved",
+            "start": 851
+          },
+          {
+            "drifted": false,
+            "end": 16,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 16
+          },
+          {
+            "drifted": false,
+            "end": 2873,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 2873
+          },
+          {
+            "drifted": false,
+            "end": 24,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 24
+          },
+          {
+            "drifted": false,
+            "end": 5130,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5130
+          },
+          {
+            "drifted": false,
+            "end": 5133,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5133
+          },
+          {
+            "drifted": false,
+            "end": 305,
+            "found": null,
+            "path": "xarray/core/datatree.py",
+            "resolution": "resolved",
+            "start": 305
+          },
+          {
+            "drifted": false,
+            "end": null,
+            "found": null,
+            "path": "xarray/core/weighted.py",
+            "resolution": "missing",
+            "start": null
+          }
+        ],
+        "signature": "a77138a360dcff46852978051095a1f1b2f496fc40681c7428d95fdc662f79ce"
+      },
+      {
+        "head": "34efef2192a65e0f26a340ae305b0d3ed9e91b19",
+        "paths": 32,
+        "pos": 4380,
+        "raised": true,
+        "returned": true,
+        "sides": [
+          {
+            "drifted": false,
+            "end": 851,
+            "found": null,
+            "path": "xarray/core/accessor_str.py",
+            "resolution": "resolved",
+            "start": 851
+          },
+          {
+            "drifted": false,
+            "end": 16,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 16
+          },
+          {
+            "drifted": false,
+            "end": 2873,
+            "found": null,
+            "path": "xarray/core/dataarray.py",
+            "resolution": "resolved",
+            "start": 2873
+          },
+          {
+            "drifted": false,
+            "end": 24,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 24
+          },
+          {
+            "drifted": false,
+            "end": 5131,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5131
+          },
+          {
+            "drifted": false,
+            "end": 5134,
+            "found": null,
+            "path": "xarray/core/dataset.py",
+            "resolution": "resolved",
+            "start": 5134
+          },
+          {
+            "drifted": false,
+            "end": 305,
+            "found": null,
+            "path": "xarray/core/datatree.py",
+            "resolution": "resolved",
+            "start": 305
+          },
+          {
+            "drifted": false,
+            "end": null,
+            "found": null,
+            "path": "xarray/core/weighted.py",
+            "resolution": "missing",
+            "start": null
+          }
+        ],
+        "signature": "f8aef6d86dbf401fb12f81fe5b804124675ee7e2e1c65b6b1b336fc3334f1ba8",
+        "unchanged": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+560	B11	The optimization is partly undone to address a performance regression.
+561	C11	The dependency is reduced while accounting for the earlier Unicode limitation.
+562	F01	The primary key change caused raw queries to fail on Oracle.
+563	B00	The migration refactoring is reverted.
+564	K01	Microsecond support made a test workaround unnecessary.
+565	X00	The number names changes to signing in a PR action.
+566	K01	The new character representation follows the earlier lint rule.
+567	F01	The form update prevented optional password fields.
+568	B11	The reversal specifies the case in which ordering should survive.
+569	X00	The network command change belongs to python-on-whales.
+570	F01	The new parallel test setup missed framework initialization.
+571	X10	The entry is for a typing change in yarl.
+572	A10	The documentation is resubmitted with credits.
+573	X00	The release links to automated pytest-mock maintenance.
+574	C11	The generic migration hint is refined to save manual matching effort.
+575	X00	The cited endpoint change is in a checkout action.

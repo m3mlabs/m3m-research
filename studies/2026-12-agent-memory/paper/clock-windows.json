@@ -1,0 +1,112 @@
+{
+  "continuity": {
+    "final": {
+      "cells": 128,
+      "groups": {
+        "combined": {
+          "assigned": 128,
+          "complete": 64,
+          "delivered": 128,
+          "gains": 48,
+          "losses": 0,
+          "lower": 0.75,
+          "mean": 0.75,
+          "net": 48,
+          "pairs": 64,
+          "single": 0,
+          "upper": 0.75
+        }
+      }
+    },
+    "original": {
+      "cells": 0,
+      "groups": {
+        "combined": {
+          "assigned": 128,
+          "complete": 0,
+          "delivered": 0,
+          "gains": 0,
+          "losses": 0,
+          "lower": -1.0,
+          "mean": null,
+          "net": 0,
+          "pairs": 64,
+          "single": 0,
+          "upper": 1.0
+        }
+      }
+    }
+  },
+  "replication": {
+    "final": {
+      "cells": 642,
+      "groups": {
+        "adjacent": {
+          "assigned": 372,
+          "complete": 186,
+          "delivered": 372,
+          "gains": 13,
+          "losses": 6,
+          "lower": 0.03763440860215054,
+          "mean": 0.03763440860215054,
+          "net": 7,
+          "pairs": 186,
+          "single": 0,
+          "upper": 0.03763440860215054
+        },
+        "gap_bounds": [
+          -0.08207885304659499,
+          -0.08207885304659499
+        ],
+        "restates": {
+          "assigned": 270,
+          "complete": 135,
+          "delivered": 270,
+          "gains": 4,
+          "losses": 10,
+          "lower": -0.044444444444444446,
+          "mean": -0.044444444444444446,
+          "net": -6,
+          "pairs": 135,
+          "single": 0,
+          "upper": -0.044444444444444446
+        }
+      }
+    },
+    "original": {
+      "cells": 0,
+      "groups": {
+        "adjacent": {
+          "assigned": 372,
+          "complete": 0,
+          "delivered": 0,
+          "gains": 0,
+          "losses": 0,
+          "lower": -1.0,
+          "mean": null,
+          "net": 0,
+          "pairs": 186,
+          "single": 0,
+          "upper": 1.0
+        },
+        "gap_bounds": [
+          -2.0,
+          2.0
+        ],
+        "restates": {
+          "assigned": 270,
+          "complete": 0,
+          "delivered": 0,
+          "gains": 0,
+          "losses": 0,
+          "lower": -1.0,
+          "mean": null,
+          "net": 0,
+          "pairs": 135,
+          "single": 0,
+          "upper": 1.0
+        }
+      }
+    }
+  }
+}

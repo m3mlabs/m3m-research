@@ -1,0 +1,6 @@
+192	supported	direct	-	S5.4 S5.9 S1.4 S1.11 D6 I11	The list check replaces per-item rejection and gives explicit denial, meeting the stated matching rule.
+193	exceeds	direct	-	S1.4 S4.4 T10 I4 I5	The node split is correct, but the issue gives the bare form a mixed element type and only gives T for a parameterized list.
+194	supported	direct	-	S1.3 S3.3 S6.3 D3 D14 D16	The tokenizer record lacks text, and the new dot error has all three registrations described.
+195	supported	direct	-	S1.5 S1.6 S1.9 I16 D14 T17	Literal replacements explain the remaining slash and the test confirms the different word for a period.
+196	supported	direct	-	S2.4 S1.4 S3.4 I20 D6 T18	Both defaults and their equality check remove the schema, preventing the reported malformed constraint.
+197	supported	direct	-	S6.6 S4.4 S2.5 D21 T9 T18	The tree builder drops the empty child generator because the parser explicitly emits interior nodes, including reserved words.

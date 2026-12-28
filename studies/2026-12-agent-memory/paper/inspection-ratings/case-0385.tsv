@@ -1,0 +1,16 @@
+385	preserve	discussion	G66 G211 R14 R21 L33	Recommend passing an enum class directly to sampled_from or builds will try to call it without a value.
+386	unrelated	-	G125 R1 L9	Representing a huge sample range does not set JSON conversion order for user objects.
+387	preserve	code	G11 R1 B711 L9 L13	Preserve table hash as a tie breaker for an index without its own range key or continuation can collapse equal index hashes.
+388	preserve	code	G18 R1 B741 L84	Convert sets to lists in to_dict or the ordinary JSON convenience wrapper receives an unserializable set.
+389	pointer	-	G28 R1 L15	The subclass test is shared but filtering known bases does not say which union arguments need a safe check.
+390	unrelated	-	G10 R1 L9	Printing variables in stateful tests does not bind self on an inline method.
+391	unrelated	-	G20 R1 L13	Checking coordinate monotonicity does not constrain child node names.
+392	unrelated	-	G12 R1 L36	Guarding a footnote prefix does not define the grammar of HTML comments.
+393	pointer	-	G363 R1 L76	List indentation is relevant but the threshold for a table pipe does not decide whether a blank item can nest a block.
+394	unrelated	-	G32 R1 L116	Handling an anonymous class template does not decide repeated placeholder infix parsing.
+395	unrelated	-	G202 R1 L23	A lazily captured sample representation does not determine safe pinning after cache eviction.
+396	unrelated	-	G24 R1 L60	Empty group errors do not specify how units fit in an inline representation.
+397	pointer	-	G94 R1 L12	Malformed input handling is shared but reporting trailing tokens does not specify error recovery inside command strings.
+398	unrelated	-	G14 R1 L36	Description metadata does not govern class discriminator inheritance.
+399	unrelated	-	G19 R1 L9	Concurrent cache creation does not influence the probability of subnormal floats.
+400	unrelated	-	G11 R1 L116	Running distributed computations does not set the number of displayed data variables.

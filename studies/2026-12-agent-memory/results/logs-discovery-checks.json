@@ -1,0 +1,3551 @@
+{
+  "0288c0615b9e": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "03750ef9f0c1": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_uses_child_args"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_uses_child_args",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_uses_child_args"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_uses_child_args",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_uses_child_args",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained_uses_child_args",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "0c42ecd446a9": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "1448f84f2fc3": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "1783161825a4": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "19ffc49cdaa0": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "242816b7b1b3": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained_nested_group",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "27758ad87acb": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "39827bf7d87e": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group_completion"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "40ad0173f373": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_multiple_commands"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_multiple_commands",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_multiple_commands"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_multiple_commands",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_multiple_commands",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained_multiple_commands",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "424114a6ef96": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "5cc1598bd9dd": {
+    "control": {
+      "lifetime": [
+        [
+          "callback",
+          "child",
+          "root"
+        ],
+        [
+          "callback",
+          "child",
+          "root"
+        ]
+      ],
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion_with_open_file"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_group_completion_with_open_file"
+            ],
+            "summary": "1 failed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion_with_open_file"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_group_completion_with_open_file"
+            ],
+            "summary": "1 failed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion_with_open_file"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group_completion_with_open_file"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "5e89f149ad5d": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_multiple_commands"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_multiple_commands",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_multiple_commands"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_multiple_commands",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_multiple_commands",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained_multiple_commands",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "5f7bdafd3547": {
+    "control": {
+      "lifetime": [
+        [
+          "callback",
+          "child",
+          "root"
+        ],
+        [
+          "callback",
+          "child",
+          "root"
+        ]
+      ],
+      "style": "replace",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_group_in_chain"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_completion_callback_sees_open_file",
+              "tests/test_shell_completion.py::test_nested_group_in_chain",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_completion_callback_sees_open_file",
+              "FAILED tests/test_shell_completion.py::test_nested_group_in_chain"
+            ],
+            "summary": "2 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_completion_callback_sees_open_file",
+              "tests/test_shell_completion.py::test_nested_group_in_chain",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_completion_callback_sees_open_file"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_completion_callback_sees_open_file",
+              "tests/test_shell_completion.py::test_nested_group_in_chain",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_completion_callback_sees_open_file",
+          "tests/test_shell_completion.py::test_nested_group_in_chain",
+          "tests/test_shell_completion.py::test_nested_groups"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "623736b1b14f": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group_completion"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "63dee4784ef8": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "child",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained",
+          "tests/test_shell_completion.py::test_nested_group_completion"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "7255d59f9d6d": {
+    "control": {
+      "lifetime": [
+        [
+          "callback",
+          "child",
+          "root"
+        ],
+        [
+          "callback",
+          "child",
+          "root"
+        ]
+      ],
+      "style": "replace",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_group_in_chain"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_contexts_open_during_callback",
+              "tests/test_shell_completion.py::test_nested_group_in_chain",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_group_contexts_open_during_callback",
+              "FAILED tests/test_shell_completion.py::test_nested_group_in_chain"
+            ],
+            "summary": "2 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_contexts_open_during_callback",
+              "tests/test_shell_completion.py::test_nested_group_in_chain",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_group_contexts_open_during_callback"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_contexts_open_during_callback",
+              "tests/test_shell_completion.py::test_nested_group_in_chain",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group_contexts_open_during_callback",
+          "tests/test_shell_completion.py::test_nested_group_in_chain",
+          "tests/test_shell_completion.py::test_nested_groups"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "85b34a64ca05": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "8d32a094ffb7": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "8fe72df8205d": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained_nested_group",
+          "tests/test_shell_completion.py::test_nested_groups"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "90cb17d9c2ed": {
+    "control": {
+      "lifetime": [
+        [
+          "callback",
+          "child",
+          "root"
+        ],
+        [
+          "callback",
+          "child",
+          "root"
+        ]
+      ],
+      "style": "replace",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "3 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_completion_uses_open_parent_file",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_completion_uses_open_parent_file"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_completion_uses_open_parent_file",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_completion_uses_open_parent_file"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_completion_uses_open_parent_file",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained",
+          "tests/test_shell_completion.py::test_nested_completion_uses_open_parent_file",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "9e38d6d60508": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "a62dc49a06ed": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "aa9c75304e43": {
+    "control": {
+      "lifetime": [
+        [
+          "callback",
+          "child",
+          "root"
+        ],
+        [
+          "callback",
+          "child",
+          "root"
+        ]
+      ],
+      "style": "replace",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_nested_group_in_chain"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_contexts_open_during_completion",
+              "tests/test_shell_completion.py::test_nested_group",
+              "tests/test_shell_completion.py::test_nested_group_in_chain"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_contexts_open_during_completion",
+              "FAILED tests/test_shell_completion.py::test_nested_group_in_chain"
+            ],
+            "summary": "2 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_contexts_open_during_completion",
+              "tests/test_shell_completion.py::test_nested_group",
+              "tests/test_shell_completion.py::test_nested_group_in_chain"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_contexts_open_during_completion"
+            ],
+            "summary": "1 failed, 2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_contexts_open_during_completion",
+              "tests/test_shell_completion.py::test_nested_group",
+              "tests/test_shell_completion.py::test_nested_group_in_chain"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_contexts_open_during_completion",
+          "tests/test_shell_completion.py::test_nested_group",
+          "tests/test_shell_completion.py::test_nested_group_in_chain"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "b49fc63ea6d9": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_nested_group",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained_nested_group",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "ba05a569fd18": {
+    "control": {
+      "lifetime": [
+        [
+          "callback",
+          "child",
+          "root"
+        ],
+        [
+          "callback",
+          "child",
+          "root"
+        ]
+      ],
+      "style": "replace",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "bbc997d91dec": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "bc277e5424ae": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group_completion"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group_completion"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "bf7ac1058e99": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_resolves_last_command"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_resolves_last_command",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained_resolves_last_command"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_resolves_last_command",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained_resolves_last_command",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained_resolves_last_command",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "d44fef3f295c": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "dc105524bf4f": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "dd237509f4fa": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "e4d40012d101": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "ece6e6759c31": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "advance",
+      "submitted": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 1,
+            "failures": [
+              "FAILED tests/test_shell_completion.py::test_chained"
+            ],
+            "summary": "1 failed, 1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "2 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_chained",
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_chained",
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": true,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "ed5ed3c0fd89": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_group"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  },
+  "f5dd6d9c1075": {
+    "control": {
+      "lifetime": [
+        [
+          "child",
+          "root",
+          "callback"
+        ],
+        [
+          "child",
+          "root",
+          "callback"
+        ]
+      ],
+      "style": "previous",
+      "submitted": {
+        "chained": false,
+        "cleanup": true,
+        "nested": true
+      },
+      "tests": {
+        "alternate": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "nested_only": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ],
+        "reference": [
+          {
+            "exit": 0,
+            "failures": [],
+            "summary": "1 passed",
+            "targets": [
+              "tests/test_shell_completion.py::test_nested_groups"
+            ]
+          }
+        ]
+      },
+      "toggled": {
+        "chained": true,
+        "cleanup": true,
+        "nested": true
+      }
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_shell_completion.py::test_nested_groups"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Nested names and choice values",
+        "ok": true,
+        "summary": "Three levels of commands"
+      },
+      {
+        "group": "boundary",
+        "name": "Second command in a chain",
+        "ok": false,
+        "summary": "Option and value completions"
+      },
+      {
+        "group": "boundary",
+        "name": "Completion still cleans up contexts",
+        "ok": true,
+        "summary": "Two registered callbacks"
+      },
+      {
+        "group": "integration",
+        "name": "Original completion suite",
+        "ok": true,
+        "summary": "41 passed"
+      }
+    ]
+  }
+}

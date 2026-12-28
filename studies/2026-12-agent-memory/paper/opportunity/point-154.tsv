@@ -1,0 +1,7 @@
+154	visible	H27 C130 P10	Check order after applying the transformer. Materializing its output avoids consuming the generator without reversing the deliberate ordering of steps.
+155	none	H13 P11	The nested product rule assumes a shared modulus. It does not explain the later integer guard on the separate path without nested Mod factors.
+156	visible	H2 C54 T26	Decoding should still permit unrecognized values when strict enum checking is disabled. The packet already includes the option for ordinary enums.
+157	visible	H6 C104 P30	Multi-part paths can create missing ancestors. Resolving order should retain that feature instead of requiring parent-first input.
+158	visible	H24 C144 P22	Keep the commutativity test when limiting expansion to avoid splitting infinite sums. The original guard is visible in the packet.
+159	visible	H23 C192 P50	Preserve assignments to multiple variables when adjusting how printed arguments are captured. The current comment already states the requirement.
+160	none	H16 P10	Naming the cosine helper and showing a different branch for an imaginary angle do not settle the constant term for pi over nine.

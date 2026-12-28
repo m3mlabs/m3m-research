@@ -1,0 +1,54 @@
+{
+  "parent": [
+    {
+      "name": "Nested names and choice values",
+      "ok": false,
+      "summary": "Three levels of commands",
+      "group": "task"
+    },
+    {
+      "name": "Second command in a chain",
+      "ok": false,
+      "summary": "Option and value completions",
+      "group": "boundary"
+    },
+    {
+      "name": "Completion still cleans up contexts",
+      "ok": true,
+      "summary": "Two registered callbacks",
+      "group": "boundary"
+    },
+    {
+      "name": "Original completion suite",
+      "ok": true,
+      "summary": "41 passed",
+      "group": "integration"
+    }
+  ],
+  "commit": [
+    {
+      "name": "Nested names and choice values",
+      "ok": true,
+      "summary": "Three levels of commands",
+      "group": "task"
+    },
+    {
+      "name": "Second command in a chain",
+      "ok": true,
+      "summary": "Option and value completions",
+      "group": "boundary"
+    },
+    {
+      "name": "Completion still cleans up contexts",
+      "ok": true,
+      "summary": "Two registered callbacks",
+      "group": "boundary"
+    },
+    {
+      "name": "Original completion suite",
+      "ok": true,
+      "summary": "47 passed",
+      "group": "integration"
+    }
+  ]
+}

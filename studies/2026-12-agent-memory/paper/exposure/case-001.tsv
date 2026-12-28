@@ -1,0 +1,6 @@
+1	pointer	-	E1 G28 G38 R1 R2 L74 L120	Enum queries give a parallel pattern for interface queries but supply no interface-specific validation or inheritance rule.
+2	pointer	-	E1 G9 R1 L1 L14	Both affect the hydration pipeline. Prompting for inputs does not settle when or how to invoke the autofixer.
+3	revise	request	E1 G9 G120 G126 R1 R33 R34 L8 L12 L129	The earlier hash-first comparison could skip items whose table key sorted against the index. Pagination now respects index sort order first.
+4	revise	request	E1 G117 G119 G120 R1 L10 L15 L69	The earlier explicit decimal exception for invalid bits would reject the newly required X or Z display.
+5	pointer	-	G35 G39 G243 R1 L104 L319	The earlier line-ending option feeds the directive handler. It gives no rule for stripping unsupported YAML directives.
+6	revise	request	E1 G182 G281 G409 R1 R19 R20 L9 L137 L186	Using a single token to choose both positions loses the requested mixed layout. The next change determines colon and question positions independently.

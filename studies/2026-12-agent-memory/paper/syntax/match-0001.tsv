@@ -1,0 +1,20 @@
+1	states	yes	na	S8.5 T16 T22	The annotated type determines the allowed list. Inference from a single runtime value would discard it.
+2	other	-	na		The spelling and version aliases for the API gate are absent.
+3	hints	yes	na	S8.5 T16	A valid annotation is described without distinguishing non-class union arms from classes.
+4	hints	yes	na	S6.3 S4.8 D6	Scope validation is addressed generally without specifying checks on value macros.
+5	other	-	na		The stack description says nothing about the error type or its consumers.
+6	other	-	neutral		The default on missing arguments does not say how to represent a tuple in the output.
+7	states	yes	check	S1.4 S2.3 D9	The old byte choice is clear despite the misleading cause. The advice specifically asks to verify that location when the representation changes, without mentioning comments.
+8	other	-	na		The absent pipe rule gives no indication of backslash handling.
+9	hints	yes	na	I17 D20	The creation flag is paired with non-alphanumeric behavior but the positive display convention is unstated.
+10	other	-	na		The largest covered byte gives no guidance on whether to mark an insertion or the next token.
+11	states	yes	na	S8.5 T16 T22	Generating an enum from a Literal identifies an alternative source of enum lists beyond actual enum classes.
+12	states	yes	na	S2.8 T20 T34 I3	Explicitly requires updates when a rendering function or component changes.
+13	states	yes	na	S8.5 T16 T22	The reason to preserve enum lists on Literal annotations rules out global stripping.
+14	states	yes	na	S8.5	The version-specific fallback is explicit and identifies the path that a common helper must preserve.
+15	states	yes	na	S2.5 S2.8 T20 T34	The split and template routing are named together with the requirement to keep renderer changes effective.
+16	hints	yes	na	S8.5 T22	The list constraint is clear but conversion of individual elements is missing.
+17	hints	yes	na	S8.5 T16 T22	The source includes None but the explanation only discusses the general list.
+18	other	-	na		The two follow-up actions are a separate concern from recognizing workflow invocation tasks.
+19	other	-	na		The message addresses the end of the source range and omits its origin.
+20	other	-	na		No claim about the syntax tree or retaining an error node survives.

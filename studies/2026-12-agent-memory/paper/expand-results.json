@@ -1,0 +1,3449 @@
+{
+  "all": {
+    "code": {
+      "all": 76,
+      "control": 75,
+      "eligible": 71,
+      "expanded": {
+        "chars": 655701,
+        "files": 213,
+        "full": {
+          "all": 7,
+          "any": 25,
+          "mean": 0.200235,
+          "total": 38
+        },
+        "located": {
+          "all": 14,
+          "any": 35,
+          "mean": 0.324804,
+          "total": 69
+        },
+        "overlap": {
+          "all": 7,
+          "any": 25,
+          "mean": 0.200235,
+          "total": 38
+        }
+      },
+      "n": 208,
+      "older": 34,
+      "reply_excerpt": {
+        "3": 31,
+        "9": 39,
+        "30": 53
+      },
+      "reply_whole": {
+        "3": 34,
+        "9": 40,
+        "30": 52
+      },
+      "top3": {
+        "chars": 247160,
+        "files": 213,
+        "full": {
+          "all": 3,
+          "any": 17,
+          "mean": 0.111972,
+          "total": 20
+        },
+        "located": {
+          "all": 14,
+          "any": 35,
+          "mean": 0.324804,
+          "total": 69
+        },
+        "overlap": {
+          "all": 3,
+          "any": 20,
+          "mean": 0.138732,
+          "total": 26
+        }
+      },
+      "top30": {
+        "chars": 2495534,
+        "files": 2130,
+        "full": {
+          "all": 3,
+          "any": 27,
+          "mean": 0.171714,
+          "total": 33
+        },
+        "located": {
+          "all": 41,
+          "any": 61,
+          "mean": 0.728404,
+          "total": 150
+        },
+        "overlap": {
+          "all": 7,
+          "any": 34,
+          "mean": 0.261854,
+          "total": 48
+        }
+      },
+      "top9": {
+        "chars": 749297,
+        "files": 639,
+        "full": {
+          "all": 3,
+          "any": 23,
+          "mean": 0.149413,
+          "total": 29
+        },
+        "located": {
+          "all": 26,
+          "any": 49,
+          "mean": 0.520579,
+          "total": 107
+        },
+        "overlap": {
+          "all": 4,
+          "any": 27,
+          "mean": 0.198474,
+          "total": 39
+        }
+      },
+      "whole": {
+        "chars": 8962302,
+        "files": 213,
+        "full": {
+          "all": 14,
+          "any": 35,
+          "mean": 0.324804,
+          "total": 69
+        },
+        "located": {
+          "all": 14,
+          "any": 35,
+          "mean": 0.324804,
+          "total": 69
+        },
+        "overlap": {
+          "all": 14,
+          "any": 35,
+          "mean": 0.324804,
+          "total": 69
+        }
+      }
+    },
+    "informed": {
+      "all": 76,
+      "control": 75,
+      "eligible": 71,
+      "expanded": {
+        "chars": 701659,
+        "files": 213,
+        "full": {
+          "all": 19,
+          "any": 49,
+          "mean": 0.457003,
+          "total": 78
+        },
+        "located": {
+          "all": 35,
+          "any": 58,
+          "mean": 0.651487,
+          "total": 121
+        },
+        "overlap": {
+          "all": 19,
+          "any": 51,
+          "mean": 0.467567,
+          "total": 81
+        }
+      },
+      "n": 208,
+      "older": 34,
+      "reply_excerpt": {
+        "3": 64,
+        "9": 67,
+        "30": 71
+      },
+      "reply_whole": {
+        "3": 63,
+        "9": 67,
+        "30": 71
+      },
+      "top3": {
+        "chars": 250969,
+        "files": 213,
+        "full": {
+          "all": 9,
+          "any": 35,
+          "mean": 0.257786,
+          "total": 41
+        },
+        "located": {
+          "all": 35,
+          "any": 58,
+          "mean": 0.651487,
+          "total": 121
+        },
+        "overlap": {
+          "all": 13,
+          "any": 47,
+          "mean": 0.373983,
+          "total": 61
+        }
+      },
+      "top30": {
+        "chars": 2419031,
+        "files": 2123,
+        "full": {
+          "all": 12,
+          "any": 43,
+          "mean": 0.349413,
+          "total": 60
+        },
+        "located": {
+          "all": 57,
+          "any": 69,
+          "mean": 0.921596,
+          "total": 187
+        },
+        "overlap": {
+          "all": 19,
+          "any": 57,
+          "mean": 0.499648,
+          "total": 87
+        }
+      },
+      "top9": {
+        "chars": 734322,
+        "files": 639,
+        "full": {
+          "all": 10,
+          "any": 39,
+          "mean": 0.296596,
+          "total": 50
+        },
+        "located": {
+          "all": 46,
+          "any": 65,
+          "mean": 0.793662,
+          "total": 157
+        },
+        "overlap": {
+          "all": 15,
+          "any": 51,
+          "mean": 0.419836,
+          "total": 72
+        }
+      },
+      "whole": {
+        "chars": 10386059,
+        "files": 213,
+        "full": {
+          "all": 35,
+          "any": 58,
+          "mean": 0.651487,
+          "total": 121
+        },
+        "located": {
+          "all": 35,
+          "any": 58,
+          "mean": 0.651487,
+          "total": 121
+        },
+        "overlap": {
+          "all": 35,
+          "any": 58,
+          "mean": 0.651487,
+          "total": 121
+        }
+      }
+    },
+    "request": {
+      "all": 76,
+      "control": 75,
+      "eligible": 71,
+      "expanded": {
+        "chars": 643912,
+        "files": 213,
+        "full": {
+          "all": 3,
+          "any": 16,
+          "mean": 0.110681,
+          "total": 20
+        },
+        "located": {
+          "all": 6,
+          "any": 25,
+          "mean": 0.202739,
+          "total": 45
+        },
+        "overlap": {
+          "all": 3,
+          "any": 17,
+          "mean": 0.113028,
+          "total": 21
+        }
+      },
+      "n": 208,
+      "older": 34,
+      "reply_excerpt": {
+        "3": 33,
+        "9": 41,
+        "30": 52
+      },
+      "reply_whole": {
+        "3": 35,
+        "9": 42,
+        "30": 50
+      },
+      "top3": {
+        "chars": 247257,
+        "files": 213,
+        "full": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.070305,
+          "total": 12
+        },
+        "located": {
+          "all": 6,
+          "any": 25,
+          "mean": 0.202739,
+          "total": 45
+        },
+        "overlap": {
+          "all": 1,
+          "any": 13,
+          "mean": 0.084859,
+          "total": 15
+        }
+      },
+      "top30": {
+        "chars": 2493297,
+        "files": 2130,
+        "full": {
+          "all": 3,
+          "any": 16,
+          "mean": 0.113146,
+          "total": 21
+        },
+        "located": {
+          "all": 27,
+          "any": 53,
+          "mean": 0.568701,
+          "total": 115
+        },
+        "overlap": {
+          "all": 5,
+          "any": 30,
+          "mean": 0.211033,
+          "total": 37
+        }
+      },
+      "top9": {
+        "chars": 746375,
+        "files": 639,
+        "full": {
+          "all": 3,
+          "any": 13,
+          "mean": 0.099648,
+          "total": 17
+        },
+        "located": {
+          "all": 18,
+          "any": 39,
+          "mean": 0.392645,
+          "total": 77
+        },
+        "overlap": {
+          "all": 4,
+          "any": 18,
+          "mean": 0.140023,
+          "total": 23
+        }
+      },
+      "whole": {
+        "chars": 7417681,
+        "files": 213,
+        "full": {
+          "all": 6,
+          "any": 25,
+          "mean": 0.202739,
+          "total": 45
+        },
+        "located": {
+          "all": 6,
+          "any": 25,
+          "mean": 0.202739,
+          "total": 45
+        },
+        "overlap": {
+          "all": 6,
+          "any": 25,
+          "mean": 0.202739,
+          "total": 45
+        }
+      }
+    }
+  },
+  "all_clear": {
+    "code": {
+      "all": 47,
+      "control": 47,
+      "eligible": 43,
+      "expanded": {
+        "chars": 400183,
+        "files": 129,
+        "full": {
+          "all": 4,
+          "any": 13,
+          "mean": 0.170155,
+          "total": 22
+        },
+        "located": {
+          "all": 8,
+          "any": 18,
+          "mean": 0.283979,
+          "total": 39
+        },
+        "overlap": {
+          "all": 4,
+          "any": 13,
+          "mean": 0.170155,
+          "total": 22
+        }
+      },
+      "n": 134,
+      "older": 21,
+      "reply_excerpt": {
+        "3": 16,
+        "9": 21,
+        "30": 31
+      },
+      "reply_whole": {
+        "3": 19,
+        "9": 22,
+        "30": 30
+      },
+      "top3": {
+        "chars": 150729,
+        "files": 129,
+        "full": {
+          "all": 1,
+          "any": 9,
+          "mean": 0.080233,
+          "total": 11
+        },
+        "located": {
+          "all": 8,
+          "any": 18,
+          "mean": 0.283979,
+          "total": 39
+        },
+        "overlap": {
+          "all": 1,
+          "any": 9,
+          "mean": 0.095736,
+          "total": 13
+        }
+      },
+      "top30": {
+        "chars": 1522332,
+        "files": 1290,
+        "full": {
+          "all": 1,
+          "any": 16,
+          "mean": 0.150969,
+          "total": 21
+        },
+        "located": {
+          "all": 24,
+          "any": 35,
+          "mean": 0.691085,
+          "total": 92
+        },
+        "overlap": {
+          "all": 3,
+          "any": 18,
+          "mean": 0.214922,
+          "total": 27
+        }
+      },
+      "top9": {
+        "chars": 456837,
+        "files": 387,
+        "full": {
+          "all": 1,
+          "any": 12,
+          "mean": 0.114147,
+          "total": 17
+        },
+        "located": {
+          "all": 15,
+          "any": 27,
+          "mean": 0.472739,
+          "total": 64
+        },
+        "overlap": {
+          "all": 1,
+          "any": 13,
+          "mean": 0.141279,
+          "total": 20
+        }
+      },
+      "whole": {
+        "chars": 5192029,
+        "files": 129,
+        "full": {
+          "all": 8,
+          "any": 18,
+          "mean": 0.283979,
+          "total": 39
+        },
+        "located": {
+          "all": 8,
+          "any": 18,
+          "mean": 0.283979,
+          "total": 39
+        },
+        "overlap": {
+          "all": 8,
+          "any": 18,
+          "mean": 0.283979,
+          "total": 39
+        }
+      }
+    },
+    "informed": {
+      "all": 47,
+      "control": 47,
+      "eligible": 43,
+      "expanded": {
+        "chars": 425861,
+        "files": 129,
+        "full": {
+          "all": 11,
+          "any": 25,
+          "mean": 0.400323,
+          "total": 45
+        },
+        "located": {
+          "all": 20,
+          "any": 31,
+          "mean": 0.586951,
+          "total": 68
+        },
+        "overlap": {
+          "all": 11,
+          "any": 26,
+          "mean": 0.411951,
+          "total": 47
+        }
+      },
+      "n": 134,
+      "older": 21,
+      "reply_excerpt": {
+        "3": 41,
+        "9": 42,
+        "30": 46
+      },
+      "reply_whole": {
+        "3": 40,
+        "9": 42,
+        "30": 46
+      },
+      "top3": {
+        "chars": 152170,
+        "files": 129,
+        "full": {
+          "all": 4,
+          "any": 20,
+          "mean": 0.215568,
+          "total": 23
+        },
+        "located": {
+          "all": 20,
+          "any": 31,
+          "mean": 0.586951,
+          "total": 68
+        },
+        "overlap": {
+          "all": 6,
+          "any": 24,
+          "mean": 0.298902,
+          "total": 33
+        }
+      },
+      "top30": {
+        "chars": 1472537,
+        "files": 1290,
+        "full": {
+          "all": 6,
+          "any": 25,
+          "mean": 0.316473,
+          "total": 37
+        },
+        "located": {
+          "all": 34,
+          "any": 41,
+          "mean": 0.915891,
+          "total": 119
+        },
+        "overlap": {
+          "all": 9,
+          "any": 32,
+          "mean": 0.442442,
+          "total": 52
+        }
+      },
+      "top9": {
+        "chars": 446694,
+        "files": 387,
+        "full": {
+          "all": 5,
+          "any": 22,
+          "mean": 0.252519,
+          "total": 29
+        },
+        "located": {
+          "all": 27,
+          "any": 37,
+          "mean": 0.749225,
+          "total": 94
+        },
+        "overlap": {
+          "all": 7,
+          "any": 27,
+          "mean": 0.339729,
+          "total": 40
+        }
+      },
+      "whole": {
+        "chars": 6505343,
+        "files": 129,
+        "full": {
+          "all": 20,
+          "any": 31,
+          "mean": 0.586951,
+          "total": 68
+        },
+        "located": {
+          "all": 20,
+          "any": 31,
+          "mean": 0.586951,
+          "total": 68
+        },
+        "overlap": {
+          "all": 20,
+          "any": 31,
+          "mean": 0.586951,
+          "total": 68
+        }
+      }
+    },
+    "request": {
+      "all": 47,
+      "control": 47,
+      "eligible": 43,
+      "expanded": {
+        "chars": 397405,
+        "files": 129,
+        "full": {
+          "all": 2,
+          "any": 7,
+          "mean": 0.085078,
+          "total": 10
+        },
+        "located": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.149483,
+          "total": 21
+        },
+        "overlap": {
+          "all": 2,
+          "any": 8,
+          "mean": 0.088953,
+          "total": 11
+        }
+      },
+      "n": 134,
+      "older": 21,
+      "reply_excerpt": {
+        "3": 17,
+        "9": 23,
+        "30": 31
+      },
+      "reply_whole": {
+        "3": 19,
+        "9": 24,
+        "30": 29
+      },
+      "top3": {
+        "chars": 151051,
+        "files": 129,
+        "full": {
+          "all": 0,
+          "any": 5,
+          "mean": 0.045543,
+          "total": 5
+        },
+        "located": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.149483,
+          "total": 21
+        },
+        "overlap": {
+          "all": 0,
+          "any": 6,
+          "mean": 0.057946,
+          "total": 7
+        }
+      },
+      "top30": {
+        "chars": 1521161,
+        "files": 1290,
+        "full": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.079457,
+          "total": 11
+        },
+        "located": {
+          "all": 14,
+          "any": 28,
+          "mean": 0.490181,
+          "total": 64
+        },
+        "overlap": {
+          "all": 2,
+          "any": 14,
+          "mean": 0.15969,
+          "total": 19
+        }
+      },
+      "top9": {
+        "chars": 456021,
+        "files": 387,
+        "full": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.070736,
+          "total": 9
+        },
+        "located": {
+          "all": 9,
+          "any": 20,
+          "mean": 0.323514,
+          "total": 41
+        },
+        "overlap": {
+          "all": 2,
+          "any": 8,
+          "mean": 0.106395,
+          "total": 12
+        }
+      },
+      "whole": {
+        "chars": 4657486,
+        "files": 129,
+        "full": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.149483,
+          "total": 21
+        },
+        "located": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.149483,
+          "total": 21
+        },
+        "overlap": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.149483,
+          "total": 21
+        }
+      }
+    }
+  },
+  "all_outside": {
+    "code": {
+      "all": 48,
+      "control": 47,
+      "eligible": 45,
+      "expanded": {
+        "chars": 384675,
+        "files": 135,
+        "full": {
+          "all": 3,
+          "any": 15,
+          "mean": 0.177037,
+          "total": 20
+        },
+        "located": {
+          "all": 6,
+          "any": 20,
+          "mean": 0.269877,
+          "total": 38
+        },
+        "overlap": {
+          "all": 3,
+          "any": 15,
+          "mean": 0.177037,
+          "total": 20
+        }
+      },
+      "n": 131,
+      "older": 20,
+      "reply_excerpt": {
+        "3": 19,
+        "9": 26,
+        "30": 34
+      },
+      "reply_whole": {
+        "3": 20,
+        "9": 26,
+        "30": 34
+      },
+      "top3": {
+        "chars": 153800,
+        "files": 135,
+        "full": {
+          "all": 3,
+          "any": 11,
+          "mean": 0.134074,
+          "total": 13
+        },
+        "located": {
+          "all": 6,
+          "any": 20,
+          "mean": 0.269877,
+          "total": 38
+        },
+        "overlap": {
+          "all": 3,
+          "any": 13,
+          "mean": 0.154074,
+          "total": 16
+        }
+      },
+      "top30": {
+        "chars": 1564092,
+        "files": 1350,
+        "full": {
+          "all": 3,
+          "any": 19,
+          "mean": 0.205185,
+          "total": 21
+        },
+        "located": {
+          "all": 23,
+          "any": 38,
+          "mean": 0.688148,
+          "total": 88
+        },
+        "overlap": {
+          "all": 5,
+          "any": 22,
+          "mean": 0.267778,
+          "total": 29
+        }
+      },
+      "top9": {
+        "chars": 469366,
+        "files": 405,
+        "full": {
+          "all": 3,
+          "any": 16,
+          "mean": 0.177407,
+          "total": 18
+        },
+        "located": {
+          "all": 13,
+          "any": 31,
+          "mean": 0.484321,
+          "total": 59
+        },
+        "overlap": {
+          "all": 4,
+          "any": 18,
+          "mean": 0.227037,
+          "total": 24
+        }
+      },
+      "whole": {
+        "chars": 5183061,
+        "files": 135,
+        "full": {
+          "all": 6,
+          "any": 20,
+          "mean": 0.269877,
+          "total": 38
+        },
+        "located": {
+          "all": 6,
+          "any": 20,
+          "mean": 0.269877,
+          "total": 38
+        },
+        "overlap": {
+          "all": 6,
+          "any": 20,
+          "mean": 0.269877,
+          "total": 38
+        }
+      }
+    },
+    "informed": {
+      "all": 48,
+      "control": 47,
+      "eligible": 45,
+      "expanded": {
+        "chars": 436089,
+        "files": 135,
+        "full": {
+          "all": 12,
+          "any": 30,
+          "mean": 0.440494,
+          "total": 46
+        },
+        "located": {
+          "all": 18,
+          "any": 33,
+          "mean": 0.557531,
+          "total": 62
+        },
+        "overlap": {
+          "all": 12,
+          "any": 30,
+          "mean": 0.440494,
+          "total": 46
+        }
+      },
+      "n": 131,
+      "older": 20,
+      "reply_excerpt": {
+        "3": 41,
+        "9": 43,
+        "30": 44
+      },
+      "reply_whole": {
+        "3": 41,
+        "9": 43,
+        "30": 44
+      },
+      "top3": {
+        "chars": 157386,
+        "files": 135,
+        "full": {
+          "all": 9,
+          "any": 25,
+          "mean": 0.328025,
+          "total": 31
+        },
+        "located": {
+          "all": 18,
+          "any": 33,
+          "mean": 0.557531,
+          "total": 62
+        },
+        "overlap": {
+          "all": 11,
+          "any": 30,
+          "mean": 0.394691,
+          "total": 38
+        }
+      },
+      "top30": {
+        "chars": 1505326,
+        "files": 1343,
+        "full": {
+          "all": 10,
+          "any": 32,
+          "mean": 0.43,
+          "total": 45
+        },
+        "located": {
+          "all": 36,
+          "any": 43,
+          "mean": 0.90963,
+          "total": 117
+        },
+        "overlap": {
+          "all": 15,
+          "any": 38,
+          "mean": 0.542963,
+          "total": 58
+        }
+      },
+      "top9": {
+        "chars": 460235,
+        "files": 405,
+        "full": {
+          "all": 9,
+          "any": 29,
+          "mean": 0.378148,
+          "total": 39
+        },
+        "located": {
+          "all": 27,
+          "any": 40,
+          "mean": 0.757778,
+          "total": 94
+        },
+        "overlap": {
+          "all": 12,
+          "any": 34,
+          "mean": 0.455926,
+          "total": 48
+        }
+      },
+      "whole": {
+        "chars": 6834684,
+        "files": 135,
+        "full": {
+          "all": 18,
+          "any": 33,
+          "mean": 0.557531,
+          "total": 62
+        },
+        "located": {
+          "all": 18,
+          "any": 33,
+          "mean": 0.557531,
+          "total": 62
+        },
+        "overlap": {
+          "all": 18,
+          "any": 33,
+          "mean": 0.557531,
+          "total": 62
+        }
+      }
+    },
+    "request": {
+      "all": 48,
+      "control": 47,
+      "eligible": 45,
+      "expanded": {
+        "chars": 375066,
+        "files": 135,
+        "full": {
+          "all": 1,
+          "any": 10,
+          "mean": 0.105185,
+          "total": 11
+        },
+        "located": {
+          "all": 2,
+          "any": 16,
+          "mean": 0.184691,
+          "total": 29
+        },
+        "overlap": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.108889,
+          "total": 12
+        }
+      },
+      "n": 131,
+      "older": 20,
+      "reply_excerpt": {
+        "3": 21,
+        "9": 28,
+        "30": 33
+      },
+      "reply_whole": {
+        "3": 22,
+        "9": 28,
+        "30": 33
+      },
+      "top3": {
+        "chars": 154007,
+        "files": 135,
+        "full": {
+          "all": 1,
+          "any": 8,
+          "mean": 0.08963,
+          "total": 9
+        },
+        "located": {
+          "all": 2,
+          "any": 16,
+          "mean": 0.184691,
+          "total": 29
+        },
+        "overlap": {
+          "all": 1,
+          "any": 10,
+          "mean": 0.105185,
+          "total": 11
+        }
+      },
+      "top30": {
+        "chars": 1562590,
+        "files": 1350,
+        "full": {
+          "all": 3,
+          "any": 13,
+          "mean": 0.148889,
+          "total": 15
+        },
+        "located": {
+          "all": 14,
+          "any": 33,
+          "mean": 0.52321,
+          "total": 68
+        },
+        "overlap": {
+          "all": 3,
+          "any": 20,
+          "mean": 0.218148,
+          "total": 23
+        }
+      },
+      "top9": {
+        "chars": 466861,
+        "files": 405,
+        "full": {
+          "all": 3,
+          "any": 10,
+          "mean": 0.13037,
+          "total": 12
+        },
+        "located": {
+          "all": 10,
+          "any": 24,
+          "mean": 0.371358,
+          "total": 47
+        },
+        "overlap": {
+          "all": 3,
+          "any": 13,
+          "mean": 0.157037,
+          "total": 15
+        }
+      },
+      "whole": {
+        "chars": 3766271,
+        "files": 135,
+        "full": {
+          "all": 2,
+          "any": 16,
+          "mean": 0.184691,
+          "total": 29
+        },
+        "located": {
+          "all": 2,
+          "any": 16,
+          "mean": 0.184691,
+          "total": 29
+        },
+        "overlap": {
+          "all": 2,
+          "any": 16,
+          "mean": 0.184691,
+          "total": 29
+        }
+      }
+    }
+  },
+  "git": {
+    "code": {
+      "all": 43,
+      "control": 42,
+      "eligible": 42,
+      "expanded": {
+        "chars": 394385,
+        "files": 126,
+        "full": {
+          "all": 6,
+          "any": 18,
+          "mean": 0.247222,
+          "total": 27
+        },
+        "located": {
+          "all": 9,
+          "any": 23,
+          "mean": 0.355952,
+          "total": 44
+        },
+        "overlap": {
+          "all": 6,
+          "any": 18,
+          "mean": 0.247222,
+          "total": 27
+        }
+      },
+      "n": 128,
+      "older": 22,
+      "reply_excerpt": {
+        "3": 22,
+        "9": 27,
+        "30": 33
+      },
+      "reply_whole": {
+        "3": 23,
+        "9": 27,
+        "30": 33
+      },
+      "top3": {
+        "chars": 146393,
+        "files": 126,
+        "full": {
+          "all": 3,
+          "any": 13,
+          "mean": 0.15754,
+          "total": 16
+        },
+        "located": {
+          "all": 9,
+          "any": 23,
+          "mean": 0.355952,
+          "total": 44
+        },
+        "overlap": {
+          "all": 3,
+          "any": 14,
+          "mean": 0.175,
+          "total": 19
+        }
+      },
+      "top30": {
+        "chars": 1475562,
+        "files": 1260,
+        "full": {
+          "all": 3,
+          "any": 19,
+          "mean": 0.220833,
+          "total": 25
+        },
+        "located": {
+          "all": 27,
+          "any": 39,
+          "mean": 0.788889,
+          "total": 97
+        },
+        "overlap": {
+          "all": 6,
+          "any": 22,
+          "mean": 0.31369,
+          "total": 35
+        }
+      },
+      "top9": {
+        "chars": 443733,
+        "files": 378,
+        "full": {
+          "all": 3,
+          "any": 16,
+          "mean": 0.19504,
+          "total": 22
+        },
+        "located": {
+          "all": 16,
+          "any": 30,
+          "mean": 0.557937,
+          "total": 70
+        },
+        "overlap": {
+          "all": 4,
+          "any": 18,
+          "mean": 0.250198,
+          "total": 29
+        }
+      },
+      "whole": {
+        "chars": 5208144,
+        "files": 126,
+        "full": {
+          "all": 9,
+          "any": 23,
+          "mean": 0.355952,
+          "total": 44
+        },
+        "located": {
+          "all": 9,
+          "any": 23,
+          "mean": 0.355952,
+          "total": 44
+        },
+        "overlap": {
+          "all": 9,
+          "any": 23,
+          "mean": 0.355952,
+          "total": 44
+        }
+      }
+    },
+    "informed": {
+      "all": 43,
+      "control": 42,
+      "eligible": 42,
+      "expanded": {
+        "chars": 421437,
+        "files": 126,
+        "full": {
+          "all": 16,
+          "any": 33,
+          "mean": 0.552976,
+          "total": 54
+        },
+        "located": {
+          "all": 23,
+          "any": 37,
+          "mean": 0.715079,
+          "total": 82
+        },
+        "overlap": {
+          "all": 16,
+          "any": 34,
+          "mean": 0.562897,
+          "total": 56
+        }
+      },
+      "n": 128,
+      "older": 22,
+      "reply_excerpt": {
+        "3": 36,
+        "9": 38,
+        "30": 38
+      },
+      "reply_whole": {
+        "3": 35,
+        "9": 38,
+        "30": 38
+      },
+      "top3": {
+        "chars": 149510,
+        "files": 126,
+        "full": {
+          "all": 8,
+          "any": 26,
+          "mean": 0.337897,
+          "total": 32
+        },
+        "located": {
+          "all": 23,
+          "any": 37,
+          "mean": 0.715079,
+          "total": 82
+        },
+        "overlap": {
+          "all": 12,
+          "any": 31,
+          "mean": 0.450992,
+          "total": 42
+        }
+      },
+      "top30": {
+        "chars": 1436599,
+        "files": 1260,
+        "full": {
+          "all": 10,
+          "any": 30,
+          "mean": 0.435913,
+          "total": 43
+        },
+        "located": {
+          "all": 32,
+          "any": 42,
+          "mean": 0.930952,
+          "total": 115
+        },
+        "overlap": {
+          "all": 15,
+          "any": 36,
+          "mean": 0.564881,
+          "total": 56
+        }
+      },
+      "top9": {
+        "chars": 436439,
+        "files": 378,
+        "full": {
+          "all": 8,
+          "any": 28,
+          "mean": 0.374405,
+          "total": 36
+        },
+        "located": {
+          "all": 28,
+          "any": 40,
+          "mean": 0.827778,
+          "total": 99
+        },
+        "overlap": {
+          "all": 13,
+          "any": 34,
+          "mean": 0.499405,
+          "total": 48
+        }
+      },
+      "whole": {
+        "chars": 6732528,
+        "files": 126,
+        "full": {
+          "all": 23,
+          "any": 37,
+          "mean": 0.715079,
+          "total": 82
+        },
+        "located": {
+          "all": 23,
+          "any": 37,
+          "mean": 0.715079,
+          "total": 82
+        },
+        "overlap": {
+          "all": 23,
+          "any": 37,
+          "mean": 0.715079,
+          "total": 82
+        }
+      }
+    },
+    "request": {
+      "all": 43,
+      "control": 42,
+      "eligible": 42,
+      "expanded": {
+        "chars": 383521,
+        "files": 126,
+        "full": {
+          "all": 1,
+          "any": 10,
+          "mean": 0.099802,
+          "total": 11
+        },
+        "located": {
+          "all": 2,
+          "any": 15,
+          "mean": 0.185317,
+          "total": 25
+        },
+        "overlap": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.10377,
+          "total": 12
+        }
+      },
+      "n": 128,
+      "older": 22,
+      "reply_excerpt": {
+        "3": 23,
+        "9": 28,
+        "30": 33
+      },
+      "reply_whole": {
+        "3": 23,
+        "9": 28,
+        "30": 32
+      },
+      "top3": {
+        "chars": 146459,
+        "files": 126,
+        "full": {
+          "all": 1,
+          "any": 8,
+          "mean": 0.087103,
+          "total": 9
+        },
+        "located": {
+          "all": 2,
+          "any": 15,
+          "mean": 0.185317,
+          "total": 25
+        },
+        "overlap": {
+          "all": 1,
+          "any": 9,
+          "mean": 0.091865,
+          "total": 10
+        }
+      },
+      "top30": {
+        "chars": 1475532,
+        "files": 1260,
+        "full": {
+          "all": 3,
+          "any": 10,
+          "mean": 0.139683,
+          "total": 15
+        },
+        "located": {
+          "all": 17,
+          "any": 34,
+          "mean": 0.623413,
+          "total": 75
+        },
+        "overlap": {
+          "all": 4,
+          "any": 19,
+          "mean": 0.237698,
+          "total": 25
+        }
+      },
+      "top9": {
+        "chars": 441132,
+        "files": 378,
+        "full": {
+          "all": 3,
+          "any": 9,
+          "mean": 0.12877,
+          "total": 13
+        },
+        "located": {
+          "all": 11,
+          "any": 23,
+          "mean": 0.411111,
+          "total": 49
+        },
+        "overlap": {
+          "all": 3,
+          "any": 11,
+          "mean": 0.145437,
+          "total": 15
+        }
+      },
+      "whole": {
+        "chars": 4816914,
+        "files": 126,
+        "full": {
+          "all": 2,
+          "any": 15,
+          "mean": 0.185317,
+          "total": 25
+        },
+        "located": {
+          "all": 2,
+          "any": 15,
+          "mean": 0.185317,
+          "total": 25
+        },
+        "overlap": {
+          "all": 2,
+          "any": 15,
+          "mean": 0.185317,
+          "total": 25
+        }
+      }
+    }
+  },
+  "git_clear": {
+    "code": {
+      "all": 23,
+      "control": 23,
+      "eligible": 22,
+      "expanded": {
+        "chars": 210896,
+        "files": 66,
+        "full": {
+          "all": 3,
+          "any": 9,
+          "mean": 0.226515,
+          "total": 15
+        },
+        "located": {
+          "all": 6,
+          "any": 11,
+          "mean": 0.35303,
+          "total": 24
+        },
+        "overlap": {
+          "all": 3,
+          "any": 9,
+          "mean": 0.226515,
+          "total": 15
+        }
+      },
+      "n": 77,
+      "older": 11,
+      "reply_excerpt": {
+        "3": 12,
+        "9": 14,
+        "30": 19
+      },
+      "reply_whole": {
+        "3": 13,
+        "9": 14,
+        "30": 19
+      },
+      "top3": {
+        "chars": 78011,
+        "files": 66,
+        "full": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.111364,
+          "total": 8
+        },
+        "located": {
+          "all": 6,
+          "any": 11,
+          "mean": 0.35303,
+          "total": 24
+        },
+        "overlap": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.126515,
+          "total": 9
+        }
+      },
+      "top30": {
+        "chars": 780807,
+        "files": 660,
+        "full": {
+          "all": 1,
+          "any": 10,
+          "mean": 0.200379,
+          "total": 15
+        },
+        "located": {
+          "all": 14,
+          "any": 21,
+          "mean": 0.797727,
+          "total": 57
+        },
+        "overlap": {
+          "all": 2,
+          "any": 11,
+          "mean": 0.264773,
+          "total": 19
+        }
+      },
+      "top9": {
+        "chars": 235090,
+        "files": 198,
+        "full": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.151136,
+          "total": 12
+        },
+        "located": {
+          "all": 8,
+          "any": 15,
+          "mean": 0.513636,
+          "total": 39
+        },
+        "overlap": {
+          "all": 1,
+          "any": 8,
+          "mean": 0.189015,
+          "total": 14
+        }
+      },
+      "whole": {
+        "chars": 2791186,
+        "files": 66,
+        "full": {
+          "all": 6,
+          "any": 11,
+          "mean": 0.35303,
+          "total": 24
+        },
+        "located": {
+          "all": 6,
+          "any": 11,
+          "mean": 0.35303,
+          "total": 24
+        },
+        "overlap": {
+          "all": 6,
+          "any": 11,
+          "mean": 0.35303,
+          "total": 24
+        }
+      }
+    },
+    "informed": {
+      "all": 23,
+      "control": 23,
+      "eligible": 22,
+      "expanded": {
+        "chars": 220944,
+        "files": 66,
+        "full": {
+          "all": 8,
+          "any": 16,
+          "mean": 0.499621,
+          "total": 29
+        },
+        "located": {
+          "all": 11,
+          "any": 17,
+          "mean": 0.629545,
+          "total": 42
+        },
+        "overlap": {
+          "all": 8,
+          "any": 16,
+          "mean": 0.507197,
+          "total": 30
+        }
+      },
+      "n": 77,
+      "older": 11,
+      "reply_excerpt": {
+        "3": 22,
+        "9": 22,
+        "30": 22
+      },
+      "reply_whole": {
+        "3": 21,
+        "9": 22,
+        "30": 22
+      },
+      "top3": {
+        "chars": 78404,
+        "files": 66,
+        "full": {
+          "all": 3,
+          "any": 13,
+          "mean": 0.272348,
+          "total": 16
+        },
+        "located": {
+          "all": 11,
+          "any": 17,
+          "mean": 0.629545,
+          "total": 42
+        },
+        "overlap": {
+          "all": 5,
+          "any": 15,
+          "mean": 0.374621,
+          "total": 22
+        }
+      },
+      "top30": {
+        "chars": 754484,
+        "files": 660,
+        "full": {
+          "all": 4,
+          "any": 16,
+          "mean": 0.398864,
+          "total": 24
+        },
+        "located": {
+          "all": 16,
+          "any": 22,
+          "mean": 0.941667,
+          "total": 69
+        },
+        "overlap": {
+          "all": 6,
+          "any": 19,
+          "mean": 0.516288,
+          "total": 32
+        }
+      },
+      "top9": {
+        "chars": 229008,
+        "files": 198,
+        "full": {
+          "all": 3,
+          "any": 14,
+          "mean": 0.304167,
+          "total": 18
+        },
+        "located": {
+          "all": 13,
+          "any": 20,
+          "mean": 0.767424,
+          "total": 54
+        },
+        "overlap": {
+          "all": 5,
+          "any": 17,
+          "mean": 0.414015,
+          "total": 25
+        }
+      },
+      "whole": {
+        "chars": 3941276,
+        "files": 66,
+        "full": {
+          "all": 11,
+          "any": 17,
+          "mean": 0.629545,
+          "total": 42
+        },
+        "located": {
+          "all": 11,
+          "any": 17,
+          "mean": 0.629545,
+          "total": 42
+        },
+        "overlap": {
+          "all": 11,
+          "any": 17,
+          "mean": 0.629545,
+          "total": 42
+        }
+      }
+    },
+    "request": {
+      "all": 23,
+      "control": 23,
+      "eligible": 22,
+      "expanded": {
+        "chars": 211060,
+        "files": 66,
+        "full": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.060227,
+          "total": 4
+        },
+        "located": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.135606,
+          "total": 9
+        },
+        "overlap": {
+          "all": 0,
+          "any": 5,
+          "mean": 0.067803,
+          "total": 5
+        }
+      },
+      "n": 77,
+      "older": 11,
+      "reply_excerpt": {
+        "3": 12,
+        "9": 15,
+        "30": 19
+      },
+      "reply_whole": {
+        "3": 12,
+        "9": 15,
+        "30": 18
+      },
+      "top3": {
+        "chars": 78513,
+        "files": 66,
+        "full": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.051136,
+          "total": 3
+        },
+        "located": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.135606,
+          "total": 9
+        },
+        "overlap": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.060227,
+          "total": 4
+        }
+      },
+      "top30": {
+        "chars": 777988,
+        "files": 660,
+        "full": {
+          "all": 1,
+          "any": 3,
+          "mean": 0.090909,
+          "total": 7
+        },
+        "located": {
+          "all": 8,
+          "any": 17,
+          "mean": 0.566667,
+          "total": 39
+        },
+        "overlap": {
+          "all": 1,
+          "any": 8,
+          "mean": 0.17197,
+          "total": 12
+        }
+      },
+      "top9": {
+        "chars": 234482,
+        "files": 198,
+        "full": {
+          "all": 1,
+          "any": 3,
+          "mean": 0.085227,
+          "total": 6
+        },
+        "located": {
+          "all": 5,
+          "any": 11,
+          "mean": 0.354545,
+          "total": 25
+        },
+        "overlap": {
+          "all": 1,
+          "any": 4,
+          "mean": 0.094318,
+          "total": 7
+        }
+      },
+      "whole": {
+        "chars": 2802057,
+        "files": 66,
+        "full": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.135606,
+          "total": 9
+        },
+        "located": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.135606,
+          "total": 9
+        },
+        "overlap": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.135606,
+          "total": 9
+        }
+      }
+    }
+  },
+  "git_outside": {
+    "code": {
+      "all": 27,
+      "control": 26,
+      "eligible": 26,
+      "expanded": {
+        "chars": 227408,
+        "files": 78,
+        "full": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.248718,
+          "total": 16
+        },
+        "located": {
+          "all": 5,
+          "any": 14,
+          "mean": 0.347436,
+          "total": 27
+        },
+        "overlap": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.248718,
+          "total": 16
+        }
+      },
+      "n": 76,
+      "older": 13,
+      "reply_excerpt": {
+        "3": 14,
+        "9": 18,
+        "30": 21
+      },
+      "reply_whole": {
+        "3": 14,
+        "9": 18,
+        "30": 21
+      },
+      "top3": {
+        "chars": 88982,
+        "files": 78,
+        "full": {
+          "all": 3,
+          "any": 9,
+          "mean": 0.20641,
+          "total": 11
+        },
+        "located": {
+          "all": 5,
+          "any": 14,
+          "mean": 0.347436,
+          "total": 27
+        },
+        "overlap": {
+          "all": 3,
+          "any": 10,
+          "mean": 0.221795,
+          "total": 13
+        }
+      },
+      "top30": {
+        "chars": 902336,
+        "files": 780,
+        "full": {
+          "all": 3,
+          "any": 14,
+          "mean": 0.28141,
+          "total": 16
+        },
+        "located": {
+          "all": 17,
+          "any": 25,
+          "mean": 0.796795,
+          "total": 56
+        },
+        "overlap": {
+          "all": 5,
+          "any": 15,
+          "mean": 0.357692,
+          "total": 22
+        }
+      },
+      "top9": {
+        "chars": 271751,
+        "files": 234,
+        "full": {
+          "all": 3,
+          "any": 12,
+          "mean": 0.252564,
+          "total": 14
+        },
+        "located": {
+          "all": 10,
+          "any": 20,
+          "mean": 0.6,
+          "total": 42
+        },
+        "overlap": {
+          "all": 4,
+          "any": 13,
+          "mean": 0.319231,
+          "total": 19
+        }
+      },
+      "whole": {
+        "chars": 2775496,
+        "files": 78,
+        "full": {
+          "all": 5,
+          "any": 14,
+          "mean": 0.347436,
+          "total": 27
+        },
+        "located": {
+          "all": 5,
+          "any": 14,
+          "mean": 0.347436,
+          "total": 27
+        },
+        "overlap": {
+          "all": 5,
+          "any": 14,
+          "mean": 0.347436,
+          "total": 27
+        }
+      }
+    },
+    "informed": {
+      "all": 27,
+      "control": 26,
+      "eligible": 26,
+      "expanded": {
+        "chars": 261167,
+        "files": 78,
+        "full": {
+          "all": 10,
+          "any": 20,
+          "mean": 0.555128,
+          "total": 32
+        },
+        "located": {
+          "all": 13,
+          "any": 22,
+          "mean": 0.667949,
+          "total": 44
+        },
+        "overlap": {
+          "all": 10,
+          "any": 20,
+          "mean": 0.555128,
+          "total": 32
+        }
+      },
+      "n": 76,
+      "older": 13,
+      "reply_excerpt": {
+        "3": 22,
+        "9": 23,
+        "30": 23
+      },
+      "reply_whole": {
+        "3": 22,
+        "9": 23,
+        "30": 23
+      },
+      "top3": {
+        "chars": 91927,
+        "files": 78,
+        "full": {
+          "all": 8,
+          "any": 19,
+          "mean": 0.460897,
+          "total": 25
+        },
+        "located": {
+          "all": 13,
+          "any": 22,
+          "mean": 0.667949,
+          "total": 44
+        },
+        "overlap": {
+          "all": 10,
+          "any": 20,
+          "mean": 0.51859,
+          "total": 28
+        }
+      },
+      "top30": {
+        "chars": 878843,
+        "files": 780,
+        "full": {
+          "all": 9,
+          "any": 22,
+          "mean": 0.564744,
+          "total": 32
+        },
+        "located": {
+          "all": 21,
+          "any": 26,
+          "mean": 0.946154,
+          "total": 70
+        },
+        "overlap": {
+          "all": 12,
+          "any": 24,
+          "mean": 0.648077,
+          "total": 38
+        }
+      },
+      "top9": {
+        "chars": 268070,
+        "files": 234,
+        "full": {
+          "all": 8,
+          "any": 21,
+          "mean": 0.519872,
+          "total": 29
+        },
+        "located": {
+          "all": 18,
+          "any": 25,
+          "mean": 0.840385,
+          "total": 59
+        },
+        "overlap": {
+          "all": 11,
+          "any": 23,
+          "mean": 0.596795,
+          "total": 34
+        }
+      },
+      "whole": {
+        "chars": 4759557,
+        "files": 78,
+        "full": {
+          "all": 13,
+          "any": 22,
+          "mean": 0.667949,
+          "total": 44
+        },
+        "located": {
+          "all": 13,
+          "any": 22,
+          "mean": 0.667949,
+          "total": 44
+        },
+        "overlap": {
+          "all": 13,
+          "any": 22,
+          "mean": 0.667949,
+          "total": 44
+        }
+      }
+    },
+    "request": {
+      "all": 27,
+      "control": 26,
+      "eligible": 26,
+      "expanded": {
+        "chars": 219033,
+        "files": 78,
+        "full": {
+          "all": 1,
+          "any": 8,
+          "mean": 0.14359,
+          "total": 9
+        },
+        "located": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.219231,
+          "total": 20
+        },
+        "overlap": {
+          "all": 1,
+          "any": 9,
+          "mean": 0.15,
+          "total": 10
+        }
+      },
+      "n": 76,
+      "older": 13,
+      "reply_excerpt": {
+        "3": 15,
+        "9": 19,
+        "30": 21
+      },
+      "reply_whole": {
+        "3": 15,
+        "9": 19,
+        "30": 21
+      },
+      "top3": {
+        "chars": 89209,
+        "files": 78,
+        "full": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.135897,
+          "total": 8
+        },
+        "located": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.219231,
+          "total": 20
+        },
+        "overlap": {
+          "all": 1,
+          "any": 8,
+          "mean": 0.14359,
+          "total": 9
+        }
+      },
+      "top30": {
+        "chars": 903192,
+        "files": 780,
+        "full": {
+          "all": 3,
+          "any": 9,
+          "mean": 0.20641,
+          "total": 11
+        },
+        "located": {
+          "all": 11,
+          "any": 23,
+          "mean": 0.667308,
+          "total": 48
+        },
+        "overlap": {
+          "all": 3,
+          "any": 14,
+          "mean": 0.294231,
+          "total": 17
+        }
+      },
+      "top9": {
+        "chars": 269452,
+        "files": 234,
+        "full": {
+          "all": 3,
+          "any": 8,
+          "mean": 0.19359,
+          "total": 10
+        },
+        "located": {
+          "all": 8,
+          "any": 16,
+          "mean": 0.478205,
+          "total": 35
+        },
+        "overlap": {
+          "all": 3,
+          "any": 10,
+          "mean": 0.220513,
+          "total": 12
+        }
+      },
+      "whole": {
+        "chars": 2416647,
+        "files": 78,
+        "full": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.219231,
+          "total": 20
+        },
+        "located": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.219231,
+          "total": 20
+        },
+        "overlap": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.219231,
+          "total": 20
+        }
+      }
+    }
+  },
+  "other": {
+    "code": {
+      "all": 33,
+      "control": 33,
+      "eligible": 29,
+      "expanded": {
+        "chars": 261316,
+        "files": 87,
+        "full": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.132184,
+          "total": 11
+        },
+        "located": {
+          "all": 5,
+          "any": 12,
+          "mean": 0.279693,
+          "total": 25
+        },
+        "overlap": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.132184,
+          "total": 11
+        }
+      },
+      "n": 80,
+      "older": 12,
+      "reply_excerpt": {
+        "3": 9,
+        "9": 12,
+        "30": 20
+      },
+      "reply_whole": {
+        "3": 11,
+        "9": 13,
+        "30": 19
+      },
+      "top3": {
+        "chars": 100767,
+        "files": 87,
+        "full": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.045977,
+          "total": 4
+        },
+        "located": {
+          "all": 5,
+          "any": 12,
+          "mean": 0.279693,
+          "total": 25
+        },
+        "overlap": {
+          "all": 0,
+          "any": 6,
+          "mean": 0.086207,
+          "total": 7
+        }
+      },
+      "top30": {
+        "chars": 1019972,
+        "files": 870,
+        "full": {
+          "all": 0,
+          "any": 8,
+          "mean": 0.100575,
+          "total": 8
+        },
+        "located": {
+          "all": 14,
+          "any": 22,
+          "mean": 0.640805,
+          "total": 53
+        },
+        "overlap": {
+          "all": 1,
+          "any": 12,
+          "mean": 0.186782,
+          "total": 13
+        }
+      },
+      "top9": {
+        "chars": 305564,
+        "files": 261,
+        "full": {
+          "all": 0,
+          "any": 7,
+          "mean": 0.083333,
+          "total": 7
+        },
+        "located": {
+          "all": 10,
+          "any": 19,
+          "mean": 0.466475,
+          "total": 37
+        },
+        "overlap": {
+          "all": 0,
+          "any": 9,
+          "mean": 0.123563,
+          "total": 10
+        }
+      },
+      "whole": {
+        "chars": 3754158,
+        "files": 87,
+        "full": {
+          "all": 5,
+          "any": 12,
+          "mean": 0.279693,
+          "total": 25
+        },
+        "located": {
+          "all": 5,
+          "any": 12,
+          "mean": 0.279693,
+          "total": 25
+        },
+        "overlap": {
+          "all": 5,
+          "any": 12,
+          "mean": 0.279693,
+          "total": 25
+        }
+      }
+    },
+    "informed": {
+      "all": 33,
+      "control": 33,
+      "eligible": 29,
+      "expanded": {
+        "chars": 280222,
+        "files": 87,
+        "full": {
+          "all": 3,
+          "any": 16,
+          "mean": 0.318008,
+          "total": 24
+        },
+        "located": {
+          "all": 12,
+          "any": 21,
+          "mean": 0.559387,
+          "total": 39
+        },
+        "overlap": {
+          "all": 3,
+          "any": 17,
+          "mean": 0.329502,
+          "total": 25
+        }
+      },
+      "n": 80,
+      "older": 12,
+      "reply_excerpt": {
+        "3": 28,
+        "9": 29,
+        "30": 33
+      },
+      "reply_whole": {
+        "3": 28,
+        "9": 29,
+        "30": 33
+      },
+      "top3": {
+        "chars": 101459,
+        "files": 87,
+        "full": {
+          "all": 1,
+          "any": 9,
+          "mean": 0.141762,
+          "total": 9
+        },
+        "located": {
+          "all": 12,
+          "any": 21,
+          "mean": 0.559387,
+          "total": 39
+        },
+        "overlap": {
+          "all": 1,
+          "any": 16,
+          "mean": 0.262452,
+          "total": 19
+        }
+      },
+      "top30": {
+        "chars": 982432,
+        "files": 863,
+        "full": {
+          "all": 2,
+          "any": 13,
+          "mean": 0.224138,
+          "total": 17
+        },
+        "located": {
+          "all": 25,
+          "any": 27,
+          "mean": 0.908046,
+          "total": 72
+        },
+        "overlap": {
+          "all": 4,
+          "any": 21,
+          "mean": 0.405172,
+          "total": 31
+        }
+      },
+      "top9": {
+        "chars": 297883,
+        "files": 261,
+        "full": {
+          "all": 2,
+          "any": 11,
+          "mean": 0.183908,
+          "total": 14
+        },
+        "located": {
+          "all": 18,
+          "any": 25,
+          "mean": 0.744253,
+          "total": 58
+        },
+        "overlap": {
+          "all": 2,
+          "any": 17,
+          "mean": 0.304598,
+          "total": 24
+        }
+      },
+      "whole": {
+        "chars": 3653531,
+        "files": 87,
+        "full": {
+          "all": 12,
+          "any": 21,
+          "mean": 0.559387,
+          "total": 39
+        },
+        "located": {
+          "all": 12,
+          "any": 21,
+          "mean": 0.559387,
+          "total": 39
+        },
+        "overlap": {
+          "all": 12,
+          "any": 21,
+          "mean": 0.559387,
+          "total": 39
+        }
+      }
+    },
+    "request": {
+      "all": 33,
+      "control": 33,
+      "eligible": 29,
+      "expanded": {
+        "chars": 260391,
+        "files": 87,
+        "full": {
+          "all": 2,
+          "any": 6,
+          "mean": 0.126437,
+          "total": 9
+        },
+        "located": {
+          "all": 4,
+          "any": 10,
+          "mean": 0.227969,
+          "total": 20
+        },
+        "overlap": {
+          "all": 2,
+          "any": 6,
+          "mean": 0.126437,
+          "total": 9
+        }
+      },
+      "n": 80,
+      "older": 12,
+      "reply_excerpt": {
+        "3": 10,
+        "9": 13,
+        "30": 19
+      },
+      "reply_whole": {
+        "3": 12,
+        "9": 14,
+        "30": 18
+      },
+      "top3": {
+        "chars": 100798,
+        "files": 87,
+        "full": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.045977,
+          "total": 3
+        },
+        "located": {
+          "all": 4,
+          "any": 10,
+          "mean": 0.227969,
+          "total": 20
+        },
+        "overlap": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.074713,
+          "total": 5
+        }
+      },
+      "top30": {
+        "chars": 1017765,
+        "files": 870,
+        "full": {
+          "all": 0,
+          "any": 6,
+          "mean": 0.074713,
+          "total": 6
+        },
+        "located": {
+          "all": 10,
+          "any": 19,
+          "mean": 0.489464,
+          "total": 40
+        },
+        "overlap": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.172414,
+          "total": 12
+        }
+      },
+      "top9": {
+        "chars": 305243,
+        "files": 261,
+        "full": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.057471,
+          "total": 4
+        },
+        "located": {
+          "all": 7,
+          "any": 16,
+          "mean": 0.3659,
+          "total": 28
+        },
+        "overlap": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.132184,
+          "total": 8
+        }
+      },
+      "whole": {
+        "chars": 2600767,
+        "files": 87,
+        "full": {
+          "all": 4,
+          "any": 10,
+          "mean": 0.227969,
+          "total": 20
+        },
+        "located": {
+          "all": 4,
+          "any": 10,
+          "mean": 0.227969,
+          "total": 20
+        },
+        "overlap": {
+          "all": 4,
+          "any": 10,
+          "mean": 0.227969,
+          "total": 20
+        }
+      }
+    }
+  },
+  "other_clear": {
+    "code": {
+      "all": 24,
+      "control": 24,
+      "eligible": 21,
+      "expanded": {
+        "chars": 189287,
+        "files": 63,
+        "full": {
+          "all": 1,
+          "any": 4,
+          "mean": 0.111111,
+          "total": 7
+        },
+        "located": {
+          "all": 2,
+          "any": 7,
+          "mean": 0.21164,
+          "total": 15
+        },
+        "overlap": {
+          "all": 1,
+          "any": 4,
+          "mean": 0.111111,
+          "total": 7
+        }
+      },
+      "n": 57,
+      "older": 10,
+      "reply_excerpt": {
+        "3": 4,
+        "9": 7,
+        "30": 12
+      },
+      "reply_whole": {
+        "3": 6,
+        "9": 8,
+        "30": 11
+      },
+      "top3": {
+        "chars": 72718,
+        "files": 63,
+        "full": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.047619,
+          "total": 3
+        },
+        "located": {
+          "all": 2,
+          "any": 7,
+          "mean": 0.21164,
+          "total": 15
+        },
+        "overlap": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.063492,
+          "total": 4
+        }
+      },
+      "top30": {
+        "chars": 741525,
+        "files": 630,
+        "full": {
+          "all": 0,
+          "any": 6,
+          "mean": 0.099206,
+          "total": 6
+        },
+        "located": {
+          "all": 10,
+          "any": 14,
+          "mean": 0.579365,
+          "total": 35
+        },
+        "overlap": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.162698,
+          "total": 8
+        }
+      },
+      "top9": {
+        "chars": 221747,
+        "files": 189,
+        "full": {
+          "all": 0,
+          "any": 5,
+          "mean": 0.075397,
+          "total": 5
+        },
+        "located": {
+          "all": 7,
+          "any": 12,
+          "mean": 0.429894,
+          "total": 25
+        },
+        "overlap": {
+          "all": 0,
+          "any": 5,
+          "mean": 0.09127,
+          "total": 6
+        }
+      },
+      "whole": {
+        "chars": 2400843,
+        "files": 63,
+        "full": {
+          "all": 2,
+          "any": 7,
+          "mean": 0.21164,
+          "total": 15
+        },
+        "located": {
+          "all": 2,
+          "any": 7,
+          "mean": 0.21164,
+          "total": 15
+        },
+        "overlap": {
+          "all": 2,
+          "any": 7,
+          "mean": 0.21164,
+          "total": 15
+        }
+      }
+    },
+    "informed": {
+      "all": 24,
+      "control": 24,
+      "eligible": 21,
+      "expanded": {
+        "chars": 204917,
+        "files": 63,
+        "full": {
+          "all": 3,
+          "any": 9,
+          "mean": 0.296296,
+          "total": 16
+        },
+        "located": {
+          "all": 9,
+          "any": 14,
+          "mean": 0.542328,
+          "total": 26
+        },
+        "overlap": {
+          "all": 3,
+          "any": 10,
+          "mean": 0.312169,
+          "total": 17
+        }
+      },
+      "n": 57,
+      "older": 10,
+      "reply_excerpt": {
+        "3": 19,
+        "9": 20,
+        "30": 24
+      },
+      "reply_whole": {
+        "3": 19,
+        "9": 20,
+        "30": 24
+      },
+      "top3": {
+        "chars": 73766,
+        "files": 63,
+        "full": {
+          "all": 1,
+          "any": 7,
+          "mean": 0.156085,
+          "total": 7
+        },
+        "located": {
+          "all": 9,
+          "any": 14,
+          "mean": 0.542328,
+          "total": 26
+        },
+        "overlap": {
+          "all": 1,
+          "any": 9,
+          "mean": 0.219577,
+          "total": 11
+        }
+      },
+      "top30": {
+        "chars": 718053,
+        "files": 630,
+        "full": {
+          "all": 2,
+          "any": 9,
+          "mean": 0.230159,
+          "total": 13
+        },
+        "located": {
+          "all": 18,
+          "any": 19,
+          "mean": 0.888889,
+          "total": 50
+        },
+        "overlap": {
+          "all": 3,
+          "any": 13,
+          "mean": 0.365079,
+          "total": 20
+        }
+      },
+      "top9": {
+        "chars": 217686,
+        "files": 189,
+        "full": {
+          "all": 2,
+          "any": 8,
+          "mean": 0.198413,
+          "total": 11
+        },
+        "located": {
+          "all": 14,
+          "any": 17,
+          "mean": 0.730159,
+          "total": 40
+        },
+        "overlap": {
+          "all": 2,
+          "any": 10,
+          "mean": 0.261905,
+          "total": 15
+        }
+      },
+      "whole": {
+        "chars": 2564067,
+        "files": 63,
+        "full": {
+          "all": 9,
+          "any": 14,
+          "mean": 0.542328,
+          "total": 26
+        },
+        "located": {
+          "all": 9,
+          "any": 14,
+          "mean": 0.542328,
+          "total": 26
+        },
+        "overlap": {
+          "all": 9,
+          "any": 14,
+          "mean": 0.542328,
+          "total": 26
+        }
+      }
+    },
+    "request": {
+      "all": 24,
+      "control": 24,
+      "eligible": 21,
+      "expanded": {
+        "chars": 186345,
+        "files": 63,
+        "full": {
+          "all": 2,
+          "any": 3,
+          "mean": 0.111111,
+          "total": 6
+        },
+        "located": {
+          "all": 2,
+          "any": 5,
+          "mean": 0.164021,
+          "total": 12
+        },
+        "overlap": {
+          "all": 2,
+          "any": 3,
+          "mean": 0.111111,
+          "total": 6
+        }
+      },
+      "n": 57,
+      "older": 10,
+      "reply_excerpt": {
+        "3": 5,
+        "9": 8,
+        "30": 12
+      },
+      "reply_whole": {
+        "3": 7,
+        "9": 9,
+        "30": 11
+      },
+      "top3": {
+        "chars": 72538,
+        "files": 63,
+        "full": {
+          "all": 0,
+          "any": 2,
+          "mean": 0.039683,
+          "total": 2
+        },
+        "located": {
+          "all": 2,
+          "any": 5,
+          "mean": 0.164021,
+          "total": 12
+        },
+        "overlap": {
+          "all": 0,
+          "any": 2,
+          "mean": 0.055556,
+          "total": 3
+        }
+      },
+      "top30": {
+        "chars": 743173,
+        "files": 630,
+        "full": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.06746,
+          "total": 4
+        },
+        "located": {
+          "all": 6,
+          "any": 11,
+          "mean": 0.410053,
+          "total": 25
+        },
+        "overlap": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.146825,
+          "total": 7
+        }
+      },
+      "top9": {
+        "chars": 221539,
+        "files": 189,
+        "full": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.055556,
+          "total": 3
+        },
+        "located": {
+          "all": 4,
+          "any": 9,
+          "mean": 0.291005,
+          "total": 16
+        },
+        "overlap": {
+          "all": 1,
+          "any": 4,
+          "mean": 0.119048,
+          "total": 5
+        }
+      },
+      "whole": {
+        "chars": 1855429,
+        "files": 63,
+        "full": {
+          "all": 2,
+          "any": 5,
+          "mean": 0.164021,
+          "total": 12
+        },
+        "located": {
+          "all": 2,
+          "any": 5,
+          "mean": 0.164021,
+          "total": 12
+        },
+        "overlap": {
+          "all": 2,
+          "any": 5,
+          "mean": 0.164021,
+          "total": 12
+        }
+      }
+    }
+  },
+  "other_outside": {
+    "code": {
+      "all": 21,
+      "control": 21,
+      "eligible": 19,
+      "expanded": {
+        "chars": 157267,
+        "files": 57,
+        "full": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.078947,
+          "total": 4
+        },
+        "located": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.163743,
+          "total": 11
+        },
+        "overlap": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.078947,
+          "total": 4
+        }
+      },
+      "n": 55,
+      "older": 7,
+      "reply_excerpt": {
+        "3": 5,
+        "9": 8,
+        "30": 13
+      },
+      "reply_whole": {
+        "3": 6,
+        "9": 8,
+        "30": 13
+      },
+      "top3": {
+        "chars": 64818,
+        "files": 57,
+        "full": {
+          "all": 0,
+          "any": 2,
+          "mean": 0.035088,
+          "total": 2
+        },
+        "located": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.163743,
+          "total": 11
+        },
+        "overlap": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.061404,
+          "total": 3
+        }
+      },
+      "top30": {
+        "chars": 661756,
+        "files": 570,
+        "full": {
+          "all": 0,
+          "any": 5,
+          "mean": 0.100877,
+          "total": 5
+        },
+        "located": {
+          "all": 6,
+          "any": 13,
+          "mean": 0.539474,
+          "total": 32
+        },
+        "overlap": {
+          "all": 0,
+          "any": 7,
+          "mean": 0.144737,
+          "total": 7
+        }
+      },
+      "top9": {
+        "chars": 197615,
+        "files": 171,
+        "full": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.074561,
+          "total": 4
+        },
+        "located": {
+          "all": 3,
+          "any": 11,
+          "mean": 0.326023,
+          "total": 17
+        },
+        "overlap": {
+          "all": 0,
+          "any": 5,
+          "mean": 0.100877,
+          "total": 5
+        }
+      },
+      "whole": {
+        "chars": 2407565,
+        "files": 57,
+        "full": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.163743,
+          "total": 11
+        },
+        "located": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.163743,
+          "total": 11
+        },
+        "overlap": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.163743,
+          "total": 11
+        }
+      }
+    },
+    "informed": {
+      "all": 21,
+      "control": 21,
+      "eligible": 19,
+      "expanded": {
+        "chars": 174922,
+        "files": 57,
+        "full": {
+          "all": 2,
+          "any": 10,
+          "mean": 0.283626,
+          "total": 14
+        },
+        "located": {
+          "all": 5,
+          "any": 11,
+          "mean": 0.406433,
+          "total": 18
+        },
+        "overlap": {
+          "all": 2,
+          "any": 10,
+          "mean": 0.283626,
+          "total": 14
+        }
+      },
+      "n": 55,
+      "older": 7,
+      "reply_excerpt": {
+        "3": 19,
+        "9": 20,
+        "30": 21
+      },
+      "reply_whole": {
+        "3": 19,
+        "9": 20,
+        "30": 21
+      },
+      "top3": {
+        "chars": 65459,
+        "files": 57,
+        "full": {
+          "all": 1,
+          "any": 6,
+          "mean": 0.146199,
+          "total": 6
+        },
+        "located": {
+          "all": 5,
+          "any": 11,
+          "mean": 0.406433,
+          "total": 18
+        },
+        "overlap": {
+          "all": 1,
+          "any": 10,
+          "mean": 0.225146,
+          "total": 10
+        }
+      },
+      "top30": {
+        "chars": 626483,
+        "files": 563,
+        "full": {
+          "all": 1,
+          "any": 10,
+          "mean": 0.245614,
+          "total": 13
+        },
+        "located": {
+          "all": 15,
+          "any": 17,
+          "mean": 0.859649,
+          "total": 47
+        },
+        "overlap": {
+          "all": 3,
+          "any": 14,
+          "mean": 0.399123,
+          "total": 20
+        }
+      },
+      "top9": {
+        "chars": 192165,
+        "files": 171,
+        "full": {
+          "all": 1,
+          "any": 8,
+          "mean": 0.184211,
+          "total": 10
+        },
+        "located": {
+          "all": 9,
+          "any": 15,
+          "mean": 0.644737,
+          "total": 35
+        },
+        "overlap": {
+          "all": 1,
+          "any": 11,
+          "mean": 0.263158,
+          "total": 14
+        }
+      },
+      "whole": {
+        "chars": 2075127,
+        "files": 57,
+        "full": {
+          "all": 5,
+          "any": 11,
+          "mean": 0.406433,
+          "total": 18
+        },
+        "located": {
+          "all": 5,
+          "any": 11,
+          "mean": 0.406433,
+          "total": 18
+        },
+        "overlap": {
+          "all": 5,
+          "any": 11,
+          "mean": 0.406433,
+          "total": 18
+        }
+      }
+    },
+    "request": {
+      "all": 21,
+      "control": 21,
+      "eligible": 19,
+      "expanded": {
+        "chars": 156033,
+        "files": 57,
+        "full": {
+          "all": 0,
+          "any": 2,
+          "mean": 0.052632,
+          "total": 2
+        },
+        "located": {
+          "all": 1,
+          "any": 5,
+          "mean": 0.137427,
+          "total": 9
+        },
+        "overlap": {
+          "all": 0,
+          "any": 2,
+          "mean": 0.052632,
+          "total": 2
+        }
+      },
+      "n": 55,
+      "older": 7,
+      "reply_excerpt": {
+        "3": 6,
+        "9": 9,
+        "30": 12
+      },
+      "reply_whole": {
+        "3": 7,
+        "9": 9,
+        "30": 12
+      },
+      "top3": {
+        "chars": 64798,
+        "files": 57,
+        "full": {
+          "all": 0,
+          "any": 1,
+          "mean": 0.026316,
+          "total": 1
+        },
+        "located": {
+          "all": 1,
+          "any": 5,
+          "mean": 0.137427,
+          "total": 9
+        },
+        "overlap": {
+          "all": 0,
+          "any": 2,
+          "mean": 0.052632,
+          "total": 2
+        }
+      },
+      "top30": {
+        "chars": 659398,
+        "files": 570,
+        "full": {
+          "all": 0,
+          "any": 4,
+          "mean": 0.070175,
+          "total": 4
+        },
+        "located": {
+          "all": 3,
+          "any": 10,
+          "mean": 0.326023,
+          "total": 20
+        },
+        "overlap": {
+          "all": 0,
+          "any": 6,
+          "mean": 0.114035,
+          "total": 6
+        }
+      },
+      "top9": {
+        "chars": 197409,
+        "files": 171,
+        "full": {
+          "all": 0,
+          "any": 2,
+          "mean": 0.04386,
+          "total": 2
+        },
+        "located": {
+          "all": 2,
+          "any": 8,
+          "mean": 0.225146,
+          "total": 12
+        },
+        "overlap": {
+          "all": 0,
+          "any": 3,
+          "mean": 0.070175,
+          "total": 3
+        }
+      },
+      "whole": {
+        "chars": 1349624,
+        "files": 57,
+        "full": {
+          "all": 1,
+          "any": 5,
+          "mean": 0.137427,
+          "total": 9
+        },
+        "located": {
+          "all": 1,
+          "any": 5,
+          "mean": 0.137427,
+          "total": 9
+        },
+        "overlap": {
+          "all": 1,
+          "any": 5,
+          "mean": 0.137427,
+          "total": 9
+        }
+      }
+    }
+  }
+}

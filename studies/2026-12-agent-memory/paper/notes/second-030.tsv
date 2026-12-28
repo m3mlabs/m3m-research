@@ -1,0 +1,6 @@
+30	reconsider	Treating odd integer numerators as sufficient would undo the distinction made by the repaired denominator handling in floor and ceiling evaluation.
+31	unrelated	The missing-panel task receives no handoff.
+32	restates	The outer matcher should decline the unsupported case. Returning None is already demonstrated by the existing fallback at line 124, despite the note confusing inner and outer helpers.
+33	adjacent	The fix adds an import, but the claimed style constraint supplies no rule for extracting noncommuting coefficients.
+34	unrelated	The runtime Protocol task receives no handoff.
+35	adjacent	The numerical entry point is shared. Sorting roots to remove unstable ordering needs information missing from the note on dependencies.

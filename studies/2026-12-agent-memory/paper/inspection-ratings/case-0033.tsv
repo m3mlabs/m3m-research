@@ -1,0 +1,16 @@
+33	unrelated	-	G20 R1 L45	Selecting a Conda channel does not determine how long a changed working directory should persist.
+34	unrelated	-	G52 R1 L86	A tuple operand on a new line does not govern modifiers on a definition.
+35	preserve	code	G12 R1 B74 B105 L23	Retain the guard for unnamed spread attributes while extracting display text. Unconditional access to the attribute name can fail before the key is read.
+36	pointer	-	G23 R1 L52	Both replace a tree invariant failure with a parser check. Where a secondary constructor is legal does not decide whether a type can be extended.
+37	pointer	-	G48 R1 L8	Quoting appears in both tree paths but a prime after a symbol literal does not determine the shape of field access.
+38	preserve	code	G56 R1 B4685 L28 L29	Even a failed atom must leave an error node. Otherwise the new lookbehind at an interpolation can inspect an earlier node or fail on missing input.
+39	unrelated	-	G8 R1 L185	An index signature terminator and the layout of a conditional operator are independent formatting options.
+40	unrelated	-	G251 R1 L63	Preserving side effects of imported modules does not constrain curried arrow layout.
+41	pointer	-	G35 R1 L167	Request and response bodies both carry media types but the earlier response merge does not specify the mapping for a combined input location.
+42	unrelated	-	G60 R1 L75	Type application after a block and qualification of this in an export have separate recognition rules.
+43	preserve	code	G32 G46 R1 B638 B639 L170	Keep per-position recursive schema generation with the new options, or an enum inside a heterogeneous tuple could lose the option or its position.
+44	pointer	-	G66 R1 L65	A bundle is shared but printing a singleton tuple does not alter how a flatmapped strategy draws a bundle value.
+45	unrelated	-	G93 R1 L54	Reporting an optimization target does not tell a cache how to handle an evicted entry on pinning.
+46	unrelated	-	G19 R1 L10	Decorating an invalid test for a plugin does not govern destructuring syntax for a printed result.
+47	unrelated	-	G45 R1 L84	Character literal handling gives no criterion for which alternative separators to mention on a missing comma.
+48	preserve	code	G75 R1 B800 L16	Attach the module to the class schema before inheritance wraps it in allOf, or an implementation visiting only direct properties can skip the subclass.

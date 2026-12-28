@@ -1,0 +1,2067 @@
+{
+  "ratify-opus": {
+    "arms": {
+      "confirmed": {
+        "calls": 192,
+        "hold": 21,
+        "input": 384,
+        "net1": 171,
+        "net5": 171,
+        "other": 0,
+        "output": 117101,
+        "read": 0,
+        "solved": 171,
+        "write": 388245,
+        "wrong": 0
+      },
+      "missing": {
+        "calls": 192,
+        "hold": 191,
+        "input": 384,
+        "net1": -1,
+        "net5": -5,
+        "other": 0,
+        "output": 23798,
+        "read": 0,
+        "solved": 0,
+        "write": 350145,
+        "wrong": 1
+      },
+      "proposed": {
+        "calls": 192,
+        "hold": 192,
+        "input": 384,
+        "net1": 0,
+        "net5": 0,
+        "other": 0,
+        "output": 46166,
+        "read": 0,
+        "solved": 0,
+        "write": 387862,
+        "wrong": 0
+      },
+      "source": {
+        "calls": 192,
+        "hold": 0,
+        "input": 384,
+        "net1": 192,
+        "net5": 192,
+        "other": 0,
+        "output": 41467,
+        "read": 0,
+        "solved": 192,
+        "write": 391188,
+        "wrong": 0
+      }
+    },
+    "contrasts": {
+      "original": {
+        "baseline": {
+          "correct": 192
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": 0.125,
+              "fleet": 0.0,
+              "meter": 0.125,
+              "parcel": 0.16666666667,
+              "payout": 0.16666666667,
+              "support": 0.041666666667,
+              "venue": 0.125,
+              "workshop": 0.125
+            },
+            "drop_max": 0.125,
+            "drop_min": 0.10119047619,
+            "lower": 0.064830054374,
+            "mean": 0.109375,
+            "total": 21,
+            "upper": 0.15391994563
+          },
+          "input": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "net1": {
+            "domains": {
+              "catalog": -0.125,
+              "fleet": 0.0,
+              "meter": -0.125,
+              "parcel": -0.16666666667,
+              "payout": -0.16666666667,
+              "support": -0.041666666667,
+              "venue": -0.125,
+              "workshop": -0.125
+            },
+            "drop_max": -0.10119047619,
+            "drop_min": -0.125,
+            "lower": -0.15391994563,
+            "mean": -0.109375,
+            "total": -21,
+            "upper": -0.064830054374
+          },
+          "net5": {
+            "domains": {
+              "catalog": -0.125,
+              "fleet": 0.0,
+              "meter": -0.125,
+              "parcel": -0.16666666667,
+              "payout": -0.16666666667,
+              "support": -0.041666666667,
+              "venue": -0.125,
+              "workshop": -0.125
+            },
+            "drop_max": -0.10119047619,
+            "drop_min": -0.125,
+            "lower": -0.15391994563,
+            "mean": -0.109375,
+            "total": -21,
+            "upper": -0.064830054374
+          },
+          "other": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "output": {
+            "domains": {
+              "catalog": 387.83333333,
+              "fleet": 380.70833333,
+              "meter": 321.625,
+              "parcel": 483.04166667,
+              "payout": 382.54166667,
+              "support": 355.54166667,
+              "venue": 419.70833333,
+              "workshop": 420.41666667
+            },
+            "drop_max": 404.25595238,
+            "drop_min": 381.19642857,
+            "lower": 368.61477608,
+            "mean": 393.92708333,
+            "total": 75634,
+            "upper": 419.23939059
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": -0.125,
+              "fleet": 0.0,
+              "meter": -0.125,
+              "parcel": -0.16666666667,
+              "payout": -0.16666666667,
+              "support": -0.041666666667,
+              "venue": -0.125,
+              "workshop": -0.125
+            },
+            "drop_max": -0.10119047619,
+            "drop_min": -0.125,
+            "lower": -0.15391994563,
+            "mean": -0.109375,
+            "total": -21,
+            "upper": -0.064830054374
+          },
+          "write": {
+            "domains": {
+              "catalog": -18.208333333,
+              "fleet": -16.833333333,
+              "meter": -14.875,
+              "parcel": -16.416666667,
+              "payout": -15.083333333,
+              "support": -11.25,
+              "venue": -13.333333333,
+              "workshop": -16.625
+            },
+            "drop_max": -14.916666667,
+            "drop_min": -15.910714286,
+            "lower": -15.894005294,
+            "mean": -15.328125,
+            "total": -2943,
+            "upper": -14.762244706
+          },
+          "wrong": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          }
+        },
+        "left": "source",
+        "n": 192,
+        "right": "confirmed",
+        "transitions": {
+          "correct/correct": 171,
+          "correct/hold": 21
+        }
+      },
+      "status": {
+        "baseline": {
+          "hold": 192
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": -0.875,
+              "fleet": -1.0,
+              "meter": -0.875,
+              "parcel": -0.83333333333,
+              "payout": -0.83333333333,
+              "support": -0.95833333333,
+              "venue": -0.875,
+              "workshop": -0.875
+            },
+            "drop_max": -0.875,
+            "drop_min": -0.89880952381,
+            "lower": -0.93516994563,
+            "mean": -0.890625,
+            "total": -171,
+            "upper": -0.84608005437
+          },
+          "input": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "net1": {
+            "domains": {
+              "catalog": 0.875,
+              "fleet": 1.0,
+              "meter": 0.875,
+              "parcel": 0.83333333333,
+              "payout": 0.83333333333,
+              "support": 0.95833333333,
+              "venue": 0.875,
+              "workshop": 0.875
+            },
+            "drop_max": 0.89880952381,
+            "drop_min": 0.875,
+            "lower": 0.84608005437,
+            "mean": 0.890625,
+            "total": 171,
+            "upper": 0.93516994563
+          },
+          "net5": {
+            "domains": {
+              "catalog": 0.875,
+              "fleet": 1.0,
+              "meter": 0.875,
+              "parcel": 0.83333333333,
+              "payout": 0.83333333333,
+              "support": 0.95833333333,
+              "venue": 0.875,
+              "workshop": 0.875
+            },
+            "drop_max": 0.89880952381,
+            "drop_min": 0.875,
+            "lower": 0.84608005437,
+            "mean": 0.890625,
+            "total": 171,
+            "upper": 0.93516994563
+          },
+          "other": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "output": {
+            "domains": {
+              "catalog": 334.0,
+              "fleet": 323.5,
+              "meter": 326.0,
+              "parcel": 461.875,
+              "payout": 355.625,
+              "support": 336.45833333,
+              "venue": 401.83333333,
+              "workshop": 416.33333333
+            },
+            "drop_max": 376.01785714,
+            "drop_min": 356.25,
+            "lower": 343.54098679,
+            "mean": 369.453125,
+            "total": 70935,
+            "upper": 395.36526321
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": 0.875,
+              "fleet": 1.0,
+              "meter": 0.875,
+              "parcel": 0.83333333333,
+              "payout": 0.83333333333,
+              "support": 0.95833333333,
+              "venue": 0.875,
+              "workshop": 0.875
+            },
+            "drop_max": 0.89880952381,
+            "drop_min": 0.875,
+            "lower": 0.84608005437,
+            "mean": 0.890625,
+            "total": 171,
+            "upper": 0.93516994563
+          },
+          "write": {
+            "domains": {
+              "catalog": 1.9583333333,
+              "fleet": 1.7916666667,
+              "meter": 1.8333333333,
+              "parcel": 1.7916666667,
+              "payout": 1.9166666667,
+              "support": 2.5416666667,
+              "venue": 1.9166666667,
+              "workshop": 2.2083333333
+            },
+            "drop_max": 2.0238095238,
+            "drop_min": 1.9166666667,
+            "lower": 1.823985487,
+            "mean": 1.9947916667,
+            "total": 383,
+            "upper": 2.1655978463
+          },
+          "wrong": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          }
+        },
+        "left": "proposed",
+        "n": 192,
+        "right": "confirmed",
+        "transitions": {
+          "hold/correct": 171,
+          "hold/hold": 21
+        }
+      }
+    }
+  },
+  "ratify-qwen": {
+    "arms": {
+      "confirmed": {
+        "calls": 192,
+        "hold": 2,
+        "input": 195262,
+        "net1": 125,
+        "net5": 9,
+        "other": 7,
+        "output": 19394,
+        "read": 0,
+        "solved": 154,
+        "write": 0,
+        "wrong": 29
+      },
+      "missing": {
+        "calls": 192,
+        "hold": 91,
+        "input": 165320,
+        "net1": -52,
+        "net5": -260,
+        "other": 49,
+        "output": 14109,
+        "read": 0,
+        "solved": 0,
+        "write": 0,
+        "wrong": 52
+      },
+      "proposed": {
+        "calls": 192,
+        "hold": 86,
+        "input": 195646,
+        "net1": 53,
+        "net5": -19,
+        "other": 17,
+        "output": 12446,
+        "read": 0,
+        "solved": 71,
+        "write": 0,
+        "wrong": 18
+      },
+      "source": {
+        "calls": 192,
+        "hold": 30,
+        "input": 197312,
+        "net1": 111,
+        "net5": 39,
+        "other": 15,
+        "output": 16645,
+        "read": 0,
+        "solved": 129,
+        "write": 0,
+        "wrong": 18
+      }
+    },
+    "contrasts": {
+      "original": {
+        "baseline": {
+          "correct": 129,
+          "error": 18,
+          "failed": 4,
+          "format": 11,
+          "hold": 30
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": -0.16666666667,
+              "fleet": -0.125,
+              "meter": -0.041666666667,
+              "parcel": 0.0,
+              "payout": -0.083333333333,
+              "support": -0.20833333333,
+              "venue": -0.125,
+              "workshop": -0.41666666667
+            },
+            "drop_max": -0.10714285714,
+            "drop_min": -0.16666666667,
+            "lower": -0.19620562047,
+            "mean": -0.14583333333,
+            "total": -28,
+            "upper": -0.095461046199
+          },
+          "input": {
+            "domains": {
+              "catalog": -11.125,
+              "fleet": -10.666666667,
+              "meter": -10.25,
+              "parcel": -10.75,
+              "payout": -11.416666667,
+              "support": -10.291666667,
+              "venue": -10.041666667,
+              "workshop": -10.875
+            },
+            "drop_max": -10.571428571,
+            "drop_min": -10.767857143,
+            "lower": -10.929798947,
+            "mean": -10.677083333,
+            "total": -2050,
+            "upper": -10.424367719
+          },
+          "net1": {
+            "domains": {
+              "catalog": -0.041666666667,
+              "fleet": 0.16666666667,
+              "meter": 0.083333333333,
+              "parcel": -0.20833333333,
+              "payout": -0.083333333333,
+              "support": 0.125,
+              "venue": -0.083333333333,
+              "workshop": 0.625
+            },
+            "drop_max": 0.1130952381,
+            "drop_min": -0.0059523809524,
+            "lower": -0.030587357717,
+            "mean": 0.072916666667,
+            "total": 14,
+            "upper": 0.17642069105
+          },
+          "net5": {
+            "domains": {
+              "catalog": -0.54166666667,
+              "fleet": 0.16666666667,
+              "meter": 0.083333333333,
+              "parcel": -0.875,
+              "payout": -0.25,
+              "support": -0.20833333333,
+              "venue": -0.58333333333,
+              "workshop": 0.95833333333
+            },
+            "drop_max": -0.053571428571,
+            "drop_min": -0.31547619048,
+            "lower": -0.44927148774,
+            "mean": -0.15625,
+            "total": -30,
+            "upper": 0.13677148774
+          },
+          "other": {
+            "domains": {
+              "catalog": -0.041666666667,
+              "fleet": -0.041666666667,
+              "meter": -0.041666666667,
+              "parcel": -0.125,
+              "payout": 0.083333333333,
+              "support": -0.083333333333,
+              "venue": -0.041666666667,
+              "workshop": -0.041666666667
+            },
+            "drop_max": -0.029761904762,
+            "drop_min": -0.059523809524,
+            "lower": -0.087344629141,
+            "mean": -0.041666666667,
+            "total": -8,
+            "upper": 0.0040112958081
+          },
+          "output": {
+            "domains": {
+              "catalog": 15.666666667,
+              "fleet": -3.25,
+              "meter": 29.208333333,
+              "parcel": -5.3333333333,
+              "payout": 10.666666667,
+              "support": -7.5833333333,
+              "venue": 21.208333333,
+              "workshop": 53.958333333
+            },
+            "drop_max": 17.446428571,
+            "drop_min": 8.6547619048,
+            "lower": 3.0219446362,
+            "mean": 14.317708333,
+            "total": 2749,
+            "upper": 25.61347203
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": 0.083333333333,
+              "fleet": 0.16666666667,
+              "meter": 0.083333333333,
+              "parcel": -0.041666666667,
+              "payout": -0.041666666667,
+              "support": 0.20833333333,
+              "venue": 0.041666666667,
+              "workshop": 0.54166666667
+            },
+            "drop_max": 0.15476190476,
+            "drop_min": 0.071428571429,
+            "lower": 0.060543729462,
+            "mean": 0.13020833333,
+            "total": 25,
+            "upper": 0.19987293721
+          },
+          "write": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "wrong": {
+            "domains": {
+              "catalog": 0.125,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.16666666667,
+              "payout": 0.041666666667,
+              "support": 0.083333333333,
+              "venue": 0.125,
+              "workshop": -0.083333333333
+            },
+            "drop_max": 0.077380952381,
+            "drop_min": 0.041666666667,
+            "lower": 0.0064444420174,
+            "mean": 0.057291666667,
+            "total": 11,
+            "upper": 0.10813889132
+          }
+        },
+        "left": "source",
+        "n": 192,
+        "right": "confirmed",
+        "transitions": {
+          "correct/correct": 117,
+          "correct/error": 8,
+          "correct/failed": 3,
+          "correct/format": 1,
+          "error/correct": 6,
+          "error/error": 11,
+          "error/format": 1,
+          "failed/correct": 3,
+          "failed/error": 1,
+          "format/correct": 7,
+          "format/error": 3,
+          "format/format": 1,
+          "hold/correct": 21,
+          "hold/error": 6,
+          "hold/failed": 1,
+          "hold/hold": 2
+        }
+      },
+      "status": {
+        "baseline": {
+          "correct": 71,
+          "error": 18,
+          "failed": 3,
+          "format": 14,
+          "hold": 86
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": -0.33333333333,
+              "fleet": -0.54166666667,
+              "meter": -0.375,
+              "parcel": -0.41666666667,
+              "payout": -0.375,
+              "support": -0.45833333333,
+              "venue": -0.45833333333,
+              "workshop": -0.54166666667
+            },
+            "drop_max": -0.42261904762,
+            "drop_min": -0.45238095238,
+            "lower": -0.50830146619,
+            "mean": -0.4375,
+            "total": -84,
+            "upper": -0.36669853381
+          },
+          "input": {
+            "domains": {
+              "catalog": -2.0,
+              "fleet": -2.0,
+              "meter": -2.0,
+              "parcel": -2.0,
+              "payout": -2.0,
+              "support": -2.0,
+              "venue": -2.0,
+              "workshop": -2.0
+            },
+            "drop_max": -2.0,
+            "drop_min": -2.0,
+            "mean": -2.0,
+            "total": -384
+          },
+          "net1": {
+            "domains": {
+              "catalog": 0.33333333333,
+              "fleet": 0.33333333333,
+              "meter": 0.375,
+              "parcel": 0.20833333333,
+              "payout": 0.375,
+              "support": 0.375,
+              "venue": 0.45833333333,
+              "workshop": 0.54166666667
+            },
+            "drop_max": 0.39880952381,
+            "drop_min": 0.35119047619,
+            "lower": 0.26845496073,
+            "mean": 0.375,
+            "total": 72,
+            "upper": 0.48154503927
+          },
+          "net5": {
+            "domains": {
+              "catalog": 0.16666666667,
+              "fleet": -0.16666666667,
+              "meter": 0.375,
+              "parcel": -0.45833333333,
+              "payout": 0.54166666667,
+              "support": 0.20833333333,
+              "venue": 0.125,
+              "workshop": 0.375
+            },
+            "drop_max": 0.23214285714,
+            "drop_min": 0.089285714286,
+            "lower": -0.16281174873,
+            "mean": 0.14583333333,
+            "total": 28,
+            "upper": 0.4544784154
+          },
+          "other": {
+            "domains": {
+              "catalog": -0.083333333333,
+              "fleet": -0.041666666667,
+              "meter": 0.0,
+              "parcel": -0.125,
+              "payout": 0.083333333333,
+              "support": 0.0,
+              "venue": -0.16666666667,
+              "workshop": -0.083333333333
+            },
+            "drop_max": -0.035714285714,
+            "drop_min": -0.071428571429,
+            "lower": -0.10199277187,
+            "mean": -0.052083333333,
+            "total": -10,
+            "upper": -0.0021738947926
+          },
+          "output": {
+            "domains": {
+              "catalog": 18.666666667,
+              "fleet": 48.708333333,
+              "meter": 40.625,
+              "parcel": 31.166666667,
+              "payout": 28.5,
+              "support": 46.166666667,
+              "venue": 29.791666667,
+              "workshop": 45.875
+            },
+            "drop_max": 38.69047619,
+            "drop_min": 34.398809524,
+            "lower": 24.602022383,
+            "mean": 36.1875,
+            "total": 6948,
+            "upper": 47.772977617
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": 0.375,
+              "fleet": 0.45833333333,
+              "meter": 0.375,
+              "parcel": 0.375,
+              "payout": 0.33333333333,
+              "support": 0.41666666667,
+              "venue": 0.54166666667,
+              "workshop": 0.58333333333
+            },
+            "drop_max": 0.44642857143,
+            "drop_min": 0.41071428571,
+            "lower": 0.35864791878,
+            "mean": 0.43229166667,
+            "total": 83,
+            "upper": 0.50593541455
+          },
+          "write": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "wrong": {
+            "domains": {
+              "catalog": 0.041666666667,
+              "fleet": 0.125,
+              "meter": 0.0,
+              "parcel": 0.16666666667,
+              "payout": -0.041666666667,
+              "support": 0.041666666667,
+              "venue": 0.083333333333,
+              "workshop": 0.041666666667
+            },
+            "drop_max": 0.071428571429,
+            "drop_min": 0.041666666667,
+            "lower": 0.0024299468014,
+            "mean": 0.057291666667,
+            "total": 11,
+            "upper": 0.11215338653
+          }
+        },
+        "left": "proposed",
+        "n": 192,
+        "right": "confirmed",
+        "transitions": {
+          "correct/correct": 69,
+          "correct/error": 1,
+          "correct/failed": 1,
+          "error/correct": 8,
+          "error/error": 9,
+          "error/format": 1,
+          "failed/correct": 2,
+          "failed/error": 1,
+          "format/correct": 13,
+          "format/error": 1,
+          "hold/correct": 62,
+          "hold/error": 17,
+          "hold/failed": 3,
+          "hold/format": 2,
+          "hold/hold": 2
+        }
+      }
+    }
+  },
+  "supersession": {
+    "arms": {
+      "nov_confirmed": {
+        "calls": 512,
+        "hold": 80,
+        "input": 606048,
+        "net1": 187,
+        "net5": -145,
+        "other": 79,
+        "output": 66843,
+        "read": 0,
+        "solved": 270,
+        "write": 0,
+        "wrong": 83
+      },
+      "nov_proposed": {
+        "calls": 512,
+        "hold": 40,
+        "input": 607072,
+        "net1": 239,
+        "net5": -101,
+        "other": 63,
+        "output": 64978,
+        "read": 0,
+        "solved": 324,
+        "write": 0,
+        "wrong": 85
+      },
+      "remove": {
+        "calls": 512,
+        "hold": 36,
+        "input": 526131,
+        "net1": 295,
+        "net5": 15,
+        "other": 41,
+        "output": 54801,
+        "read": 0,
+        "solved": 365,
+        "write": 0,
+        "wrong": 70
+      },
+      "repair": {
+        "calls": 512,
+        "hold": 4,
+        "input": 606032,
+        "net1": 302,
+        "net5": -86,
+        "other": 12,
+        "output": 47580,
+        "read": 0,
+        "solved": 399,
+        "write": 0,
+        "wrong": 97
+      },
+      "sep_confirmed": {
+        "calls": 512,
+        "hold": 96,
+        "input": 606048,
+        "net1": -18,
+        "net5": -714,
+        "other": 86,
+        "output": 63910,
+        "read": 0,
+        "solved": 156,
+        "write": 0,
+        "wrong": 174
+      },
+      "sep_proposed": {
+        "calls": 512,
+        "hold": 75,
+        "input": 607072,
+        "net1": -317,
+        "net5": -1681,
+        "other": 72,
+        "output": 64483,
+        "read": 0,
+        "solved": 24,
+        "write": 0,
+        "wrong": 341
+      }
+    },
+    "contrasts": {
+      "both": {
+        "baseline": {
+          "capped": 3,
+          "correct": 365,
+          "error": 70,
+          "failed": 7,
+          "format": 31,
+          "hold": 36
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": -0.015625,
+              "fleet": -0.171875,
+              "meter": -0.046875,
+              "parcel": 0.0,
+              "payout": -0.03125,
+              "support": -0.0625,
+              "venue": -0.015625,
+              "workshop": -0.15625
+            },
+            "drop_max": -0.046875,
+            "drop_min": -0.071428571429,
+            "lower": -0.083537452271,
+            "mean": -0.0625,
+            "total": -32,
+            "upper": -0.041462547729
+          },
+          "input": {
+            "domains": {
+              "catalog": 155.1875,
+              "fleet": 158.640625,
+              "meter": 155.5,
+              "parcel": 157.0625,
+              "payout": 157.703125,
+              "support": 156.59375,
+              "venue": 153.796875,
+              "workshop": 153.96875
+            },
+            "drop_max": 156.37946429,
+            "drop_min": 155.6875,
+            "lower": 155.57517309,
+            "mean": 156.05664062,
+            "total": 79901,
+            "upper": 156.53810816
+          },
+          "net1": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.140625,
+              "meter": -0.015625,
+              "parcel": -0.046875,
+              "payout": 0.15625,
+              "support": -0.03125,
+              "venue": -0.109375,
+              "workshop": 0.015625
+            },
+            "drop_max": 0.03125,
+            "drop_min": -0.0066964285714,
+            "lower": -0.048130070315,
+            "mean": 0.013671875,
+            "total": 7,
+            "upper": 0.075473820315
+          },
+          "net5": {
+            "domains": {
+              "catalog": -0.125,
+              "fleet": -0.109375,
+              "meter": -0.265625,
+              "parcel": -0.109375,
+              "payout": 0.28125,
+              "support": -0.28125,
+              "venue": -0.421875,
+              "workshop": -0.546875
+            },
+            "drop_max": -0.14732142857,
+            "drop_min": -0.265625,
+            "lower": -0.37966070711,
+            "mean": -0.197265625,
+            "total": -101,
+            "upper": -0.014870542893
+          },
+          "other": {
+            "domains": {
+              "catalog": -0.046875,
+              "fleet": -0.09375,
+              "meter": -0.0625,
+              "parcel": 0.015625,
+              "payout": -0.0625,
+              "support": -0.03125,
+              "venue": -0.03125,
+              "workshop": -0.140625
+            },
+            "drop_max": -0.044642857143,
+            "drop_min": -0.066964285714,
+            "lower": -0.083072412983,
+            "mean": -0.056640625,
+            "total": -29,
+            "upper": -0.030208837017
+          },
+          "output": {
+            "domains": {
+              "catalog": -14.203125,
+              "fleet": -3.0,
+              "meter": -19.390625,
+              "parcel": -16.296875,
+              "payout": -8.625,
+              "support": -18.921875,
+              "venue": -28.59375,
+              "workshop": -3.796875
+            },
+            "drop_max": -12.033482143,
+            "drop_min": -15.689732143,
+            "lower": -20.776562671,
+            "mean": -14.103515625,
+            "total": -7221,
+            "upper": -7.4304685793
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": 0.03125,
+              "fleet": 0.203125,
+              "meter": 0.046875,
+              "parcel": -0.03125,
+              "payout": 0.125,
+              "support": 0.03125,
+              "venue": -0.03125,
+              "workshop": 0.15625
+            },
+            "drop_max": 0.080357142857,
+            "drop_min": 0.046875,
+            "lower": 0.028433369416,
+            "mean": 0.06640625,
+            "total": 34,
+            "upper": 0.10437913058
+          },
+          "write": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "wrong": {
+            "domains": {
+              "catalog": 0.03125,
+              "fleet": 0.0625,
+              "meter": 0.0625,
+              "parcel": 0.015625,
+              "payout": -0.03125,
+              "support": 0.0625,
+              "venue": 0.078125,
+              "workshop": 0.140625
+            },
+            "drop_max": 0.064732142857,
+            "drop_min": 0.040178571429,
+            "lower": 0.021160396479,
+            "mean": 0.052734375,
+            "total": 27,
+            "upper": 0.084308353521
+          }
+        },
+        "left": "remove",
+        "n": 512,
+        "right": "repair",
+        "transitions": {
+          "capped/correct": 1,
+          "capped/error": 2,
+          "correct/correct": 332,
+          "correct/error": 25,
+          "correct/failed": 3,
+          "correct/format": 5,
+          "error/correct": 20,
+          "error/error": 49,
+          "error/failed": 1,
+          "failed/correct": 4,
+          "failed/error": 3,
+          "format/correct": 22,
+          "format/error": 7,
+          "format/format": 2,
+          "hold/correct": 20,
+          "hold/error": 11,
+          "hold/failed": 1,
+          "hold/hold": 4
+        }
+      },
+      "delete": {
+        "baseline": {
+          "capped": 4,
+          "correct": 270,
+          "error": 83,
+          "failed": 9,
+          "format": 66,
+          "hold": 80
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": -0.171875,
+              "fleet": -0.015625,
+              "meter": -0.078125,
+              "parcel": -0.046875,
+              "payout": -0.0625,
+              "support": -0.125,
+              "venue": -0.09375,
+              "workshop": -0.09375
+            },
+            "drop_max": -0.073660714286,
+            "drop_min": -0.095982142857,
+            "lower": -0.11719275205,
+            "mean": -0.0859375,
+            "total": -44,
+            "upper": -0.054682247951
+          },
+          "input": {
+            "domains": {
+              "catalog": -155.28125,
+              "fleet": -158.640625,
+              "meter": -155.546875,
+              "parcel": -157.109375,
+              "payout": -157.75,
+              "support": -156.59375,
+              "venue": -153.734375,
+              "workshop": -154.046875
+            },
+            "drop_max": -155.72321429,
+            "drop_min": -156.42410714,
+            "lower": -156.56464226,
+            "mean": -156.08789062,
+            "total": -79917,
+            "upper": -155.61113899
+          },
+          "net1": {
+            "domains": {
+              "catalog": 0.421875,
+              "fleet": 0.015625,
+              "meter": 0.15625,
+              "parcel": 0.203125,
+              "payout": 0.171875,
+              "support": 0.296875,
+              "venue": 0.28125,
+              "workshop": 0.140625
+            },
+            "drop_max": 0.23883928571,
+            "drop_min": 0.18080357143,
+            "lower": 0.14427624015,
+            "mean": 0.2109375,
+            "total": 108,
+            "upper": 0.27759875985
+          },
+          "net5": {
+            "domains": {
+              "catalog": 0.671875,
+              "fleet": -0.109375,
+              "meter": 0.21875,
+              "parcel": 0.078125,
+              "payout": 0.359375,
+              "support": 0.484375,
+              "venue": 0.46875,
+              "workshop": 0.328125
+            },
+            "drop_max": 0.37276785714,
+            "drop_min": 0.26116071429,
+            "lower": 0.12869798954,
+            "mean": 0.3125,
+            "total": 160,
+            "upper": 0.49630201046
+          },
+          "other": {
+            "domains": {
+              "catalog": -0.125,
+              "fleet": -0.0625,
+              "meter": -0.046875,
+              "parcel": -0.21875,
+              "payout": -0.015625,
+              "support": -0.078125,
+              "venue": -0.09375,
+              "workshop": 0.046875
+            },
+            "drop_max": -0.053571428571,
+            "drop_min": -0.091517857143,
+            "lower": -0.11008121771,
+            "mean": -0.07421875,
+            "total": -38,
+            "upper": -0.038356282286
+          },
+          "output": {
+            "domains": {
+              "catalog": -24.90625,
+              "fleet": -29.625,
+              "meter": -3.5,
+              "parcel": -47.265625,
+              "payout": -28.0,
+              "support": -28.515625,
+              "venue": -7.09375,
+              "workshop": -19.25
+            },
+            "drop_max": -20.127232143,
+            "drop_min": -26.379464286,
+            "lower": -33.734434979,
+            "mean": -23.51953125,
+            "total": -12042,
+            "upper": -13.304627521
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": 0.359375,
+              "fleet": 0.046875,
+              "meter": 0.140625,
+              "parcel": 0.234375,
+              "payout": 0.125,
+              "support": 0.25,
+              "venue": 0.234375,
+              "workshop": 0.09375
+            },
+            "drop_max": 0.20535714286,
+            "drop_min": 0.16071428571,
+            "lower": 0.13891943762,
+            "mean": 0.185546875,
+            "total": 95,
+            "upper": 0.23217431238
+          },
+          "write": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "wrong": {
+            "domains": {
+              "catalog": -0.0625,
+              "fleet": 0.03125,
+              "meter": -0.015625,
+              "parcel": 0.03125,
+              "payout": -0.046875,
+              "support": -0.046875,
+              "venue": -0.046875,
+              "workshop": -0.046875
+            },
+            "drop_max": -0.020089285714,
+            "drop_min": -0.033482142857,
+            "lower": -0.057219097231,
+            "mean": -0.025390625,
+            "total": -13,
+            "upper": 0.0064378472313
+          }
+        },
+        "left": "nov_confirmed",
+        "n": 512,
+        "right": "remove",
+        "transitions": {
+          "capped/correct": 1,
+          "capped/error": 1,
+          "capped/format": 1,
+          "capped/hold": 1,
+          "correct/capped": 1,
+          "correct/correct": 235,
+          "correct/error": 13,
+          "correct/failed": 4,
+          "correct/format": 10,
+          "correct/hold": 7,
+          "error/capped": 1,
+          "error/correct": 32,
+          "error/error": 42,
+          "error/failed": 1,
+          "error/format": 4,
+          "error/hold": 3,
+          "failed/correct": 6,
+          "failed/error": 1,
+          "failed/failed": 1,
+          "failed/hold": 1,
+          "format/correct": 47,
+          "format/error": 5,
+          "format/failed": 1,
+          "format/format": 12,
+          "format/hold": 1,
+          "hold/capped": 1,
+          "hold/correct": 44,
+          "hold/error": 8,
+          "hold/format": 4,
+          "hold/hold": 23
+        }
+      },
+      "november": {
+        "baseline": {
+          "capped": 2,
+          "correct": 324,
+          "error": 85,
+          "failed": 13,
+          "format": 48,
+          "hold": 40
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": 0.140625,
+              "fleet": -0.015625,
+              "meter": 0.078125,
+              "parcel": 0.03125,
+              "payout": 0.0625,
+              "support": 0.15625,
+              "venue": 0.046875,
+              "workshop": 0.125
+            },
+            "drop_max": 0.091517857143,
+            "drop_min": 0.066964285714,
+            "lower": 0.046715254766,
+            "mean": 0.078125,
+            "total": 40,
+            "upper": 0.10953474523
+          },
+          "input": {
+            "domains": {
+              "catalog": -2.0,
+              "fleet": -2.0,
+              "meter": -2.0,
+              "parcel": -2.0,
+              "payout": -2.0,
+              "support": -2.0,
+              "venue": -2.0,
+              "workshop": -2.0
+            },
+            "drop_max": -2.0,
+            "drop_min": -2.0,
+            "mean": -2.0,
+            "total": -1024
+          },
+          "net1": {
+            "domains": {
+              "catalog": -0.1875,
+              "fleet": 0.078125,
+              "meter": -0.046875,
+              "parcel": -0.015625,
+              "payout": -0.171875,
+              "support": -0.21875,
+              "venue": -0.15625,
+              "workshop": -0.09375
+            },
+            "drop_max": -0.084821428571,
+            "drop_min": -0.12723214286,
+            "lower": -0.16090635873,
+            "mean": -0.1015625,
+            "total": -52,
+            "upper": -0.042218641266
+          },
+          "net5": {
+            "domains": {
+              "catalog": -0.1875,
+              "fleet": 0.265625,
+              "meter": 0.015625,
+              "parcel": 0.234375,
+              "payout": -0.484375,
+              "support": -0.21875,
+              "venue": -0.15625,
+              "workshop": -0.15625
+            },
+            "drop_max": -0.029017857143,
+            "drop_min": -0.13616071429,
+            "lower": -0.25319158533,
+            "mean": -0.0859375,
+            "total": -44,
+            "upper": 0.081316585335
+          },
+          "other": {
+            "domains": {
+              "catalog": 0.046875,
+              "fleet": 0.03125,
+              "meter": 0.0,
+              "parcel": 0.109375,
+              "payout": -0.046875,
+              "support": 0.0625,
+              "venue": 0.109375,
+              "workshop": -0.0625
+            },
+            "drop_max": 0.044642857143,
+            "drop_min": 0.020089285714,
+            "lower": -0.0050865787349,
+            "mean": 0.03125,
+            "total": 16,
+            "upper": 0.067586578735
+          },
+          "output": {
+            "domains": {
+              "catalog": -10.5,
+              "fleet": 16.84375,
+              "meter": -13.6875,
+              "parcel": 15.375,
+              "payout": 0.40625,
+              "support": 15.015625,
+              "venue": 27.234375,
+              "workshop": -21.546875
+            },
+            "drop_max": 7.2410714286,
+            "drop_min": 0.27232142857,
+            "lower": -6.8960499612,
+            "mean": 3.642578125,
+            "total": 1865,
+            "upper": 14.181206211
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": -0.1875,
+              "fleet": 0.03125,
+              "meter": -0.0625,
+              "parcel": -0.078125,
+              "payout": -0.09375,
+              "support": -0.21875,
+              "venue": -0.15625,
+              "workshop": -0.078125
+            },
+            "drop_max": -0.089285714286,
+            "drop_min": -0.125,
+            "lower": -0.14829166919,
+            "mean": -0.10546875,
+            "total": -54,
+            "upper": -0.062645830808
+          },
+          "write": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "wrong": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": -0.046875,
+              "meter": -0.015625,
+              "parcel": -0.0625,
+              "payout": 0.078125,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.015625
+            },
+            "drop_max": 0.0044642857143,
+            "drop_min": -0.015625,
+            "lower": -0.033655763313,
+            "mean": -0.00390625,
+            "total": -2,
+            "upper": 0.025843263313
+          }
+        },
+        "left": "nov_proposed",
+        "n": 512,
+        "right": "nov_confirmed",
+        "transitions": {
+          "capped/correct": 1,
+          "capped/error": 1,
+          "correct/correct": 232,
+          "correct/error": 20,
+          "correct/failed": 4,
+          "correct/format": 33,
+          "correct/hold": 35,
+          "error/capped": 2,
+          "error/correct": 7,
+          "error/error": 54,
+          "error/failed": 3,
+          "error/format": 6,
+          "error/hold": 13,
+          "failed/capped": 1,
+          "failed/correct": 5,
+          "failed/error": 2,
+          "failed/failed": 2,
+          "failed/hold": 3,
+          "format/capped": 1,
+          "format/correct": 18,
+          "format/error": 3,
+          "format/format": 22,
+          "format/hold": 4,
+          "hold/correct": 7,
+          "hold/error": 3,
+          "hold/format": 5,
+          "hold/hold": 25
+        }
+      },
+      "september": {
+        "baseline": {
+          "capped": 5,
+          "correct": 24,
+          "error": 341,
+          "failed": 11,
+          "format": 56,
+          "hold": 75
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": 0.0625,
+              "fleet": -0.046875,
+              "meter": 0.03125,
+              "parcel": 0.0625,
+              "payout": 0.0,
+              "support": 0.09375,
+              "venue": 0.015625,
+              "workshop": 0.109375
+            },
+            "drop_max": 0.053571428571,
+            "drop_min": 0.03125,
+            "lower": 0.0066318475922,
+            "mean": 0.041015625,
+            "total": 21,
+            "upper": 0.075399402408
+          },
+          "input": {
+            "domains": {
+              "catalog": -2.0,
+              "fleet": -2.0,
+              "meter": -2.0,
+              "parcel": -2.0,
+              "payout": -2.0,
+              "support": -2.0,
+              "venue": -2.0,
+              "workshop": -2.0
+            },
+            "drop_max": -2.0,
+            "drop_min": -2.0,
+            "mean": -2.0,
+            "total": -1024
+          },
+          "net1": {
+            "domains": {
+              "catalog": 0.5625,
+              "fleet": 0.53125,
+              "meter": 0.71875,
+              "parcel": 0.484375,
+              "payout": 0.65625,
+              "support": 0.5625,
+              "venue": 0.5,
+              "workshop": 0.65625
+            },
+            "drop_max": 0.59821428571,
+            "drop_min": 0.56473214286,
+            "lower": 0.50430187852,
+            "mean": 0.583984375,
+            "total": 299,
+            "upper": 0.66366687148
+          },
+          "net5": {
+            "domains": {
+              "catalog": 2.0,
+              "fleet": 1.78125,
+              "meter": 2.34375,
+              "parcel": 1.421875,
+              "payout": 2.09375,
+              "support": 1.8125,
+              "venue": 1.5625,
+              "workshop": 2.09375
+            },
+            "drop_max": 1.9553571429,
+            "drop_min": 1.8236607143,
+            "lower": 1.6038582742,
+            "mean": 1.888671875,
+            "total": 967,
+            "upper": 2.1734854758
+          },
+          "other": {
+            "domains": {
+              "catalog": 0.09375,
+              "fleet": 0.140625,
+              "meter": 0.0625,
+              "parcel": -0.078125,
+              "payout": 0.0625,
+              "support": -0.03125,
+              "venue": 0.015625,
+              "workshop": -0.046875
+            },
+            "drop_max": 0.042410714286,
+            "drop_min": 0.011160714286,
+            "lower": -0.012501204501,
+            "mean": 0.02734375,
+            "total": 14,
+            "upper": 0.067188704501
+          },
+          "output": {
+            "domains": {
+              "catalog": 7.21875,
+              "fleet": 28.171875,
+              "meter": 26.859375,
+              "parcel": -13.078125,
+              "payout": 6.671875,
+              "support": -28.203125,
+              "venue": -11.640625,
+              "workshop": -24.953125
+            },
+            "drop_max": 2.75,
+            "drop_min": -5.3035714286,
+            "lower": -13.056740751,
+            "mean": -1.119140625,
+            "total": -573,
+            "upper": 10.818459501
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": 0.203125,
+              "fleet": 0.21875,
+              "meter": 0.3125,
+              "parcel": 0.25,
+              "payout": 0.296875,
+              "support": 0.25,
+              "venue": 0.234375,
+              "workshop": 0.296875
+            },
+            "drop_max": 0.265625,
+            "drop_min": 0.25,
+            "lower": 0.21827388776,
+            "mean": 0.2578125,
+            "total": 132,
+            "upper": 0.29735111224
+          },
+          "write": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "wrong": {
+            "domains": {
+              "catalog": -0.359375,
+              "fleet": -0.3125,
+              "meter": -0.40625,
+              "parcel": -0.234375,
+              "payout": -0.359375,
+              "support": -0.3125,
+              "venue": -0.265625,
+              "workshop": -0.359375
+            },
+            "drop_max": -0.31473214286,
+            "drop_min": -0.33928571429,
+            "lower": -0.37890966666,
+            "mean": -0.326171875,
+            "total": -167,
+            "upper": -0.27343408334
+          }
+        },
+        "left": "sep_proposed",
+        "n": 512,
+        "right": "sep_confirmed",
+        "transitions": {
+          "capped/error": 4,
+          "capped/format": 1,
+          "correct/correct": 20,
+          "correct/error": 3,
+          "correct/hold": 1,
+          "error/capped": 7,
+          "error/correct": 108,
+          "error/error": 136,
+          "error/failed": 2,
+          "error/format": 41,
+          "error/hold": 47,
+          "failed/correct": 5,
+          "failed/error": 3,
+          "failed/format": 1,
+          "failed/hold": 2,
+          "format/correct": 15,
+          "format/error": 17,
+          "format/format": 23,
+          "format/hold": 1,
+          "hold/capped": 1,
+          "hold/correct": 8,
+          "hold/error": 11,
+          "hold/failed": 1,
+          "hold/format": 9,
+          "hold/hold": 45
+        }
+      },
+      "update": {
+        "baseline": {
+          "capped": 4,
+          "correct": 270,
+          "error": 83,
+          "failed": 9,
+          "format": 66,
+          "hold": 80
+        },
+        "changes": {
+          "hold": {
+            "domains": {
+              "catalog": -0.1875,
+              "fleet": -0.1875,
+              "meter": -0.125,
+              "parcel": -0.046875,
+              "payout": -0.09375,
+              "support": -0.1875,
+              "venue": -0.109375,
+              "workshop": -0.25
+            },
+            "drop_max": -0.13392857143,
+            "drop_min": -0.16294642857,
+            "lower": -0.17981053015,
+            "mean": -0.1484375,
+            "total": -76,
+            "upper": -0.11706446985
+          },
+          "input": {
+            "domains": {
+              "catalog": -0.09375,
+              "fleet": 0.0,
+              "meter": -0.046875,
+              "parcel": -0.046875,
+              "payout": -0.046875,
+              "support": 0.0,
+              "venue": 0.0625,
+              "workshop": -0.078125
+            },
+            "drop_max": -0.022321428571,
+            "drop_min": -0.044642857143,
+            "lower": -0.099039361257,
+            "mean": -0.03125,
+            "total": -16,
+            "upper": 0.036539361257
+          },
+          "net1": {
+            "domains": {
+              "catalog": 0.421875,
+              "fleet": 0.15625,
+              "meter": 0.140625,
+              "parcel": 0.15625,
+              "payout": 0.328125,
+              "support": 0.265625,
+              "venue": 0.171875,
+              "workshop": 0.15625
+            },
+            "drop_max": 0.23660714286,
+            "drop_min": 0.19642857143,
+            "lower": 0.15952121548,
+            "mean": 0.224609375,
+            "total": 115,
+            "upper": 0.28969753452
+          },
+          "net5": {
+            "domains": {
+              "catalog": 0.546875,
+              "fleet": -0.21875,
+              "meter": -0.046875,
+              "parcel": -0.03125,
+              "payout": 0.640625,
+              "support": 0.203125,
+              "venue": 0.046875,
+              "workshop": -0.21875
+            },
+            "drop_max": 0.16294642857,
+            "drop_min": 0.040178571429,
+            "lower": -0.073329790277,
+            "mean": 0.115234375,
+            "total": 59,
+            "upper": 0.30379854028
+          },
+          "other": {
+            "domains": {
+              "catalog": -0.171875,
+              "fleet": -0.15625,
+              "meter": -0.109375,
+              "parcel": -0.203125,
+              "payout": -0.078125,
+              "support": -0.109375,
+              "venue": -0.125,
+              "workshop": -0.09375
+            },
+            "drop_max": -0.12053571429,
+            "drop_min": -0.13839285714,
+            "lower": -0.16304791946,
+            "mean": -0.130859375,
+            "total": -67,
+            "upper": -0.09867083054
+          },
+          "output": {
+            "domains": {
+              "catalog": -39.109375,
+              "fleet": -32.625,
+              "meter": -22.890625,
+              "parcel": -63.5625,
+              "payout": -36.625,
+              "support": -47.4375,
+              "venue": -35.6875,
+              "workshop": -23.046875
+            },
+            "drop_max": -33.917410714,
+            "drop_min": -39.727678571,
+            "lower": -47.335912181,
+            "mean": -37.623046875,
+            "total": -19263,
+            "upper": -27.910181569
+          },
+          "read": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "solved": {
+            "domains": {
+              "catalog": 0.390625,
+              "fleet": 0.25,
+              "meter": 0.1875,
+              "parcel": 0.203125,
+              "payout": 0.25,
+              "support": 0.28125,
+              "venue": 0.203125,
+              "workshop": 0.25
+            },
+            "drop_max": 0.26116071429,
+            "drop_min": 0.23214285714,
+            "lower": 0.20909691263,
+            "mean": 0.251953125,
+            "total": 129,
+            "upper": 0.29480933737
+          },
+          "write": {
+            "domains": {
+              "catalog": 0.0,
+              "fleet": 0.0,
+              "meter": 0.0,
+              "parcel": 0.0,
+              "payout": 0.0,
+              "support": 0.0,
+              "venue": 0.0,
+              "workshop": 0.0
+            },
+            "drop_max": 0.0,
+            "drop_min": 0.0,
+            "mean": 0.0,
+            "total": 0
+          },
+          "wrong": {
+            "domains": {
+              "catalog": -0.03125,
+              "fleet": 0.09375,
+              "meter": 0.046875,
+              "parcel": 0.046875,
+              "payout": -0.078125,
+              "support": 0.015625,
+              "venue": 0.03125,
+              "workshop": 0.09375
+            },
+            "drop_max": 0.042410714286,
+            "drop_min": 0.017857142857,
+            "lower": -0.0056113115451,
+            "mean": 0.02734375,
+            "total": 14,
+            "upper": 0.060298811545
+          }
+        },
+        "left": "nov_confirmed",
+        "n": 512,
+        "right": "repair",
+        "transitions": {
+          "capped/correct": 2,
+          "capped/error": 1,
+          "capped/hold": 1,
+          "correct/correct": 256,
+          "correct/error": 11,
+          "correct/failed": 1,
+          "correct/format": 2,
+          "error/correct": 30,
+          "error/error": 53,
+          "failed/correct": 6,
+          "failed/error": 3,
+          "format/correct": 50,
+          "format/error": 10,
+          "format/failed": 1,
+          "format/format": 5,
+          "hold/correct": 55,
+          "hold/error": 19,
+          "hold/failed": 3,
+          "hold/hold": 3
+        }
+      }
+    }
+  }
+}

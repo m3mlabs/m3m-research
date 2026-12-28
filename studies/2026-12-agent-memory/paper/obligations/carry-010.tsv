@@ -1,0 +1,9 @@
+10	D	The example identifies printing the name instead of the drawn value as the bug, requiring the literal for zero.
+11	P	The note offers a retention flag and discusses tuple defaults without specifying preservation of nested keys under current defaults.
+12	P	The exact ellipsis call fails but the note leaves open which spelling the library should accept.
+13	P	Passing module globals may help resolve hints, but the two expected types are unspecified.
+14	N	The writer abstained on this requirement.
+15	B!	The two explicit probability mass functions imply different expectations for p and both conventions are discussed.
+16	P	The lost phase term is analogous, but the example concerns positive powers at negative infinity rather than this limit at zero.
+17	P	Adding subnormal examples could improve the odds but the note leaves their signs and sufficiency unsettled.
+18	B!	The old ring example gives both zeros alongside the convention to use zero content, and another proposal would raise instead.

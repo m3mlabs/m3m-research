@@ -1,0 +1,16 @@
+907	unrelated	-	G69 R1 L20	Indentation inside an argument list does not determine which modifiers may precede a class.
+908	unrelated	-	G100 R1 L20	Counting question mark tokens in expressions has no bearing on the legality of transparent classes.
+909	preserve	code	G18 G114 R1 B1272 B1285 L166 L209	Keep both the package and service names in the conventional fields so the supplied name can replace the template name in both files.
+910	unrelated	-	G39 R1 L33	Spacing a self-closing JSX tag does not constrain whether a comment on a parameter requires parentheses.
+911	unrelated	-	G59 R1 L49	Separating comments at a case boundary and removing parentheses from a name involve different layout choices.
+912	preserve	code	G143 G325 R1 B619 L65 L66	Integers already denote literal types. Looking for the following colon keeps a numeric key from absorbing a standalone integer value.
+913	unrelated	-	G59 R1 L18	The protection of a documented argument does not establish which lines count in deciding braces around a conditional.
+914	unrelated	-	G11 R1 L8	The distributed compute protocol has no bearing on the lack of an index for a scalar.
+915	pointer	-	G109 R1 L61	Both consult source positions, but forcing imports onto one line supplies no rule for retaining an operator's position.
+916	unrelated	-	G72 R1 L31	Selection via a composite coordinate and avoiding write-through during polynomial fitting impose different constraints.
+917	preserve	code	G44 G173 R1 B693 L16	Non-class annotations such as Literal are legal. Restricting union arms to actual classes to avoid subclass errors would discard them too.
+918	pointer	-	G9 G13 R1 L27	Drop appears in an adjacent reflowed entry but the earlier index fix does not distinguish a set from a list of variable names.
+919	preserve	code	G420 R1 B162 B3370 L26	Keep syntactic assignment distinct from callable identifiers or keyword conversion in a call would lose the equals marker.
+920	unrelated	-	G10 R1 L10	Mutation after construction of a sampling strategy has no effect on the requiredness of keys in a typed dictionary.
+921	preserve	code	G22 R1 R13 B111 L9	Strip only the null arm before enum detection. Selecting the first alternative would also treat a broader optional union as a single enum.
+922	unrelated	-	G86 R1 L8	Erased constructor parameters impose no constraint on arity of an infix method given empty parentheses.

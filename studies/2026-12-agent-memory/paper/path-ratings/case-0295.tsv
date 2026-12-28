@@ -1,0 +1,12 @@
+295	preserve	code	E1 G9 R2 B61 B433 L12 L37	The optional union includes None. Converting every value as the unwrapped enum would reject a legal absent value.
+296	pointer	-	E1 G20 R1 L38	Error nodes can arise in literals, but detecting directional controls does not settle incomplete command conversion.
+297	preserve	code	E1 G434 R1 B272 L12 L17	Keep the tuple of arguments for prefix dot calls and limit operator symbol construction to the other path. Collapsing them would lose dotted keyword call structure.
+298	pointer	-	E1 G10 R1 L32	The given decorator appears in both but receiver binding supplies no ordering rule for skips and failed examples.
+299	unrelated	-	E1 G251 R1 L9	Import side effects do not constrain parentheses around a numeric receiver.
+300	unrelated	-	E1 G24 R1 L228	Blank lines inside block comments do not determine a property quoting policy.
+301	pointer	-	E1 G14 R1 L18	Both address significant indentation, but the macro exception after equals gives no rule for multiple outdent tokens.
+302	pointer	-	E1 G9 R1 L10	Type strategy resolution is shared, but generic compatibility does not identify optional keys within a TypedDict.
+303	pointer	-	E1 G42 R1 L121	Private caches recur in conversion, but their names supply no fallback for missing type arguments.
+304	preserve	code	E1 G27 G28 R1 B148 B149 L13	Keep the complete session catalog distinct from the filtered queue. Valid names outside the queue could otherwise be reported as unknown.
+305	unrelated	-	E1 G27 R1 L75	Polymorphic case patterns do not govern the path in a qualified export.
+306	unrelated	-	E1 G10 R1 L133	Quantile input ranges have no demonstrated role in reproducible dataset tokens.

@@ -1,0 +1,119 @@
+{
+  "mismatches": [
+    {
+      "after": [
+        [
+          54,
+          "lf"
+        ]
+      ],
+      "kind": "none",
+      "later": "e843dce94ab0aec36c3837a21adc059acc0911ca",
+      "line": 54,
+      "move": "78687da21a7ecda84f585cb159262125ca7c82df",
+      "prior": {
+        "resolution": "moved",
+        "unchanged": true
+      },
+      "project": "microsoft/kiota",
+      "status": null,
+      "uid": "edda0bab6e537421"
+    },
+    {
+      "after": [
+        [
+          284,
+          "none"
+        ]
+      ],
+      "kind": "lf",
+      "later": "c4a25c65e5946dfbaf2847672b92e23fd83b50cc",
+      "line": 274,
+      "move": "307c2d6a8bf25f5d3e06c34ac09097e5e9e4b0f1",
+      "prior": {
+        "resolution": "moved",
+        "unchanged": true
+      },
+      "project": "microsoft/kiota",
+      "status": null,
+      "uid": "480123a6608ed1c9"
+    },
+    {
+      "after": [
+        [
+          13,
+          "lf"
+        ]
+      ],
+      "kind": "none",
+      "later": "007e53a3de920fe3bec19ba6707be9ec4af55e9a",
+      "line": 13,
+      "move": "5e3ab5dcabfd17c703729fd20c57e1ddf867ad9b",
+      "prior": {
+        "resolution": "moved",
+        "unchanged": true
+      },
+      "project": "microsoft/kiota",
+      "status": null,
+      "uid": "b55e54c82aba7d81"
+    },
+    {
+      "after": [
+        [
+          20,
+          "lf"
+        ],
+        [
+          74,
+          "lf"
+        ]
+      ],
+      "kind": "lf",
+      "later": "2fb17ba334c4e2e966e2d3ed58b2a34f2d726c31",
+      "line": 13,
+      "move": "14db44e03a8622da5cfe11f61ff43131ffd1fade",
+      "prior": null,
+      "project": "sympy/sympy",
+      "status": {
+        "resolution": "ambiguous",
+        "unchanged": false
+      },
+      "uid": "2cb493496e9576b7"
+    }
+  ],
+  "panels": {
+    "deletion": {
+      "confirmed_missing": 48,
+      "ending_only": 0,
+      "missing": 68,
+      "new_missing": 48,
+      "new_visible_missing": 43
+    },
+    "early": {
+      "confirmed_missing": 29,
+      "confirmed_several": 1,
+      "confirmed_unique": 219,
+      "ending_only": 0,
+      "missing": 41,
+      "new_missing": 29,
+      "new_several": 1,
+      "new_unique": 0,
+      "new_visible_missing": 28,
+      "new_visible_several": 1,
+      "new_visible_unique": 0,
+      "several": 2,
+      "unique": 340
+    },
+    "exposed": {
+      "confirmed_missing": 214,
+      "confirmed_unique": 3,
+      "ending_only": 3,
+      "missing": 314,
+      "new_missing": 214,
+      "new_unique": 0,
+      "new_visible_missing": 212,
+      "new_visible_unique": 0,
+      "unique": 3
+    }
+  }
+}

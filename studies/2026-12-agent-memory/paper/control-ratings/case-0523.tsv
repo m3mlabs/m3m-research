@@ -1,0 +1,18 @@
+523	pointer	-	G66 L147 R1	Completing an enum case's members and suggesting an enum name concern different completion contexts.
+524	preserve	code	G8 B62 B63 L144 R1	Before lowering, the command has its own cmdstring node. Treating unfinished backticks as an ordinary string would return the wrong REPL tag.
+525	unrelated	-	G19 L9 R1	Quoted defaults for files do not determine logging resource references.
+526	preserve	code	G43 G46 B895 B930 L37 R1	A state merely beginning with Ref must still allow a plain definition. Wrapping every definition in substitution would break that case.
+527	revise	code	G39 G83 B974 L9 L24 R1	Skipping only the listed trivia kinds leaves a zero-width error in the way. The backward scan must skip that synthetic node as well to find the expression before the comment.
+528	unrelated	-	G50 L31 R1	Separating a packaged artifact path does not address dots in a handler module.
+529	unrelated	-	G29 L130 R1	The function deployment shorthand has no bearing on enabling bucket acceleration.
+530	unrelated	-	G9 L87 R1	Naming an external module does not determine implementation of the power operator.
+531	unrelated	-	G18 L8 R1	Deprecating a transpose alias does not concern zero-dimensional indexers.
+532	pointer	-	G61 L9 R1	Both concern class generation but an unresolved annotation does not determine which constructor alias to use.
+533	unrelated	-	G355 L19 R1	Resetting a simulated device and resetting the simulation clock are distinct operations.
+534	unrelated	-	G34 L234 R1	An API path placeholder does not dictate what to load from a JavaScript module.
+535	unrelated	-	G83 L55 R1	Trigger count does not decide how to represent multi-bit states in VCD.
+536	unrelated	-	G29 L14 R1	Normalizing gateway keys has no effect on the location of an SSM parameter.
+537	unrelated	-	G181 L65 R1	Dotted function names do not constrain separators following a generator.
+538	unrelated	-	G11 L45 R1	Weak references provide no rule for missing panels in coordinate combinations.
+539	unrelated	-	G39 L49 R1	Multi-index selection and boolean weighting are independent operations.
+540	preserve	code	G60 B2039 L44 L99 R1	Existing syntax tests expect even single-child parentheses. Removing them for every caller would erase expected structure, so the test conversion opts in explicitly.

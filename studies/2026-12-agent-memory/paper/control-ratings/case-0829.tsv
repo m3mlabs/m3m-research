@@ -1,0 +1,18 @@
+829	unrelated	-	G85 L31 R1	Caching a specification supplies no requirement for displaying units and epochs.
+830	unrelated	-	G10 L37 R1	Binding self in a decorated method does not affect the order of printed dictionary keys.
+831	preserve	request	G11 R3 R5 L102 L165	Binary underscores carry no numeric value. Treating them as digits or emitting them without stripping them on input would break round trips.
+832	unrelated	-	G39 L68 R1	Tokenizing coordinate names gives no validity condition for a multidimensional coordinate named after a dimension.
+833	pointer	-	G138 L34 L38 R1	Static method reflection is involved in both, but implicit enum methods do not dictate how to rename a declared private method.
+834	unrelated	-	G26 L42 R1	Escaping route names is independent of support for plugins outside the registry.
+835	unrelated	-	G33 L36 R1	Diagnosing a list passed to transpose is unrelated to preserving indexes when assigning coordinates.
+836	unrelated	-	G82 L35 R1	String checks on environment values do not specify how to split dotted handler paths.
+837	unrelated	-	G11 L19 R1	The auxiliary constructor parameter restriction does not govern a partial function written with fewer braces.
+838	unrelated	-	G34 L8 R1	Handling a missing configuration file does not determine the header of a preflight response.
+839	pointer	-	G9 L170 L182 L185 R1	An escape at the end of input is worth checking in both scans, though an unescaping diagnostic does not specify how to balance formatting controls.
+840	unrelated	-	G42 L38 R1	Return type selection for a method identifier does not constrain a mapping subscript.
+841	pointer	-	G32 L36 R1	Both concern index consistency after a dataset change, but checking level name conflicts gives no rule for retaining other index implementations.
+842	unrelated	-	G20 L50 R1	Continuing a custom variable is separate from obtaining a nested provider client.
+843	unrelated	-	G14 L22 R1	Regional parameter resolution gives no template rule for exposing an HTTP API ID.
+844	pointer	-	G9 G10 R12 L9	Optional tags explain how the displayed collection could be empty, without deciding which fields the representation should suppress.
+845	pointer	-	G39 L30 L55 R1	The same main class fixture supports tests of the produced JAR, but manifest fallback gives no cache input for exclusion patterns.
+846	unrelated	-	G10 G125 L42 R1	The integrated change diagnoses an unknown subcommand. A known install command acting on an unlisted package reaches a different check.

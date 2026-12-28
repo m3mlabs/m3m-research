@@ -1,0 +1,24 @@
+288	R	3	Moving resolution into the query lets subqueries accept as many source expressions as they return.
+289	E	1	The project guides change.
+290	G	1	A conditional join should allow a condition on the join itself.
+291	R	10	An overlapping assignment can overwrite a value before its final read.
+292	R	4	Reorganizing the build projects should make them easier to use for testing package specifications.
+293	G	1	Cookie storage should conform to the specified cookie format standard.
+294	R	1	Geographic lookups made the older specialized node redundant.
+295	G	1	Item iteration should preserve special characters in JSON strings.
+296	R	10	One dynamic printer avoids duplicate printing code for list methods.
+297	E	1	The edit optimizes form entry retrieval.
+298	G	1	JSON should accept Unicode escapes.
+299	R	6	Annotating folded values simplifies type checking and permits checking intermediate expressions.
+300	E	1	The edit changes upload name validation.
+301	E	1	Alias ordering failed with a related-object query.
+302	E	1	The patch concerns an admin check for references to proxy models.
+303	G	1	The message class should be importable directly from the messages package.
+304	R	3	Support for the older test framework was dropped in version eight.
+305	E	1	A linter dependency is updated.
+306	R	5	Annotating and validating before export exposes type information to downstream tools.
+307	E	1	The message identifies a branch merge.
+308	E	1	A loop in a translation view is removed.
+309	E	1	The edit corrects teardown error reporting under a failure limit.
+310	E	1	The patch tests an archive naming option.
+311	G	1	Formsets should be able to prohibit creation of new objects.

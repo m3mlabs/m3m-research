@@ -1,0 +1,12 @@
+571	preserve	code	G451 R1 B1418 L314	Extension widgets such as validators have a separate base. Importing the new HTML options for every widget would give parent-bound extensions element props too.
+572	pointer	-	G271 R1 L357	Grouping can coexist with ordering, but accepting a list of group fields does not decide how to represent an ordering function.
+573	unrelated	-	G34 R1 L19	Reporting a missing cluster does not determine the type of a snapshot made on stop.
+574	revise	request	G82 R2 R6 L47	A directory probe itself can fail with a permission exception. Leaving the earlier predicate unguarded would bypass the database fallback.
+575	pointer	-	G25 R1 L24	Both resolve typing forms but selecting strategies for iterables does not define the required keys of a TypedDict.
+576	unrelated	-	G413 R1 L33	Conditional operator placement does not govern retention of a comment inside arrow parameters.
+577	unrelated	-	G52 R1 L75	Infix tuple arguments do not constrain which paths can supply export names.
+578	pointer	-	G24 R1 L64	Both flag invalid syntax with error nodes, but the earlier diagnostic cannot identify the struct exception for const.
+579	unrelated	-	G10 R1 L12	Traversing pattern type results gives no rule for star suffixes in anonymous parameters.
+580	preserve	code	G203 R1 B10376 L20	Avoiding all copies by reusing the child would change its parent in place. Disabling copies only during alignment preserves the earlier isolation.
+581	unrelated	-	G65 R1 L16	Detection of optional unions is independent of the presence of module names in OpenAPI schemas.
+582	unrelated	-	G14 R1 L19	Measuring comment indentation offers no constraint on emitting type arguments.

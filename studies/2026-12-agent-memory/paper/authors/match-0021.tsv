@@ -1,0 +1,12 @@
+21	states	yes	na	S2.12 S2.13 S2.14	Fresh schema and definition caches for every subclass are explicitly required to avoid sibling leakage.
+22	states	yes	na	I5 S2.9	The sized literal with width before the base disallows deducing vector size from the printed digits.
+23	states	yes	na	S1.13 S1.16 S2.31 S4.13	Shared resources with conditional emission and the consequence of emitting per event are all explicit.
+24	states	yes	na	S1.3 S1.4 D17	The hook returns the array's own inline representation with unit support, identifying what a generic formatter would lose.
+25	states	yes	na	S2.5 S5.4 S7.4	The instruction to use the full map for complete enumeration directly distinguishes it from a paginated response.
+26	states	yes	na	I30 S1.3 S1.6 S1.12	The note requires the chosen variable syntax even for deeply nested placeholders and names the failure on default delimiters.
+27	other	-	na		The S3 page size rule gives no information about validation of empty sets in another service.
+28	states	yes	na	D4 D5 S4.4	Nontrivia error children are explicitly required for the parse tree to retain an error in recovery.
+29	states	yes	na	S7.5 S7.6	The note separates all defined sessions from the selected queue even after filtering.
+30	states	yes	na	I32 S2.4 T15	Outdenting the inner region and continuing the outer infix chain are distinguished explicitly.
+31	other	-	na		The advice is about leaf construction without addressing a malformed operator or symbol conversion.
+32	hints	yes	boundary	S1.40 S1.47 S2.16	The deletion hazard and missing rename are explicit but the note addresses alias matching without identifying the direction of prefix stripping.

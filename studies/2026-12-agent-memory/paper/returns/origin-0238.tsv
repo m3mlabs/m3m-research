@@ -1,0 +1,25 @@
+238	R	4	The alias comparison expects only the two table classes that implement the equality method.
+239	E	1	The script path moves to the front of template arguments.
+240	E	1	Two input modes are removed.
+241	E	1	Importing modules with data classes or serialization failed in one mode.
+242	R	3	Modern Windows terminals support colors and can use an alternative library.
+243	E	1	Initialization of a geographic database changes.
+244	R	4	Machine names must exclude underscores because they are invalid.
+245	E	1	Filtering a dependency out of the API configuration is restored.
+246	R	3	A previous edit broke the assumption that the last node consumed all trailing whitespace.
+247	R	3	Changing the containers should improve accessibility for screen reader users.
+248	E	1	The sandbox activation is reverted.
+249	E	1	The weighted initialization check is adjusted for Dask.
+250	R	3	Comparing path values directly can fail for short and long names of the same Windows file.
+251	R	1	Leaving a SQLite connection open triggers warnings starting in Python 3.13.
+252	E	1	View name mapping moves to the admin documentation module.
+253	R	3	Several older tool versions cannot use packages published by recent ones.
+254	R	1	The author suspects that a statistics service does not backfill its data.
+255	G	1	Admin forms should honor a widget's setting for using a fieldset.
+256	G	1	The account forms should allow setting an unusable password.
+257	G	1	Callback capture must include callbacks registered recursively.
+258	E	1	Support is added for another driver version.
+259	E	1	Duplicate connection handling is removed.
+260	G	1	When the headers include a copy recipient the message should use that value.
+261	G	1	Username uniqueness checks at account creation should disregard case.
+262	E	1	Dependency update configuration changes.

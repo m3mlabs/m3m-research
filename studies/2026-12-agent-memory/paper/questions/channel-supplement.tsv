@@ -1,0 +1,29 @@
+150	-	The scope change and merge identify a different solution to a related problem. Neither discusses hard coding the name.
+171	u1.7H,u3.1S,u4.5S,u8.1S*	An issue quotes guidance on preferring the extensions package to Core. After a challenge over which versions it covered, a follow-up reports confirmation. The description and commit share the ranking and wording.
+201	u1.7H	The branch message pairs the names and compares results. It does not state that a translation is necessary or explain the default naming rule.
+239	-	The changes name the tests and functions, without discussing which inverse is needed or why.
+262	u1.5S+,u5.1S+*,u6.9S+*,u13.1H	The issue expressly calls for disabling the methods while adding tests. The description and quotations resemble the commit closely. A review response adds the missing dimensions concern.
+304	u1.1S*,u3.3H,u4.1S+*	The description names the destination. A separate comment in the same review gives the support email context, ease of use and workflow rationale in words shared with the commit.
+329	u11.1H+,u17.1H+,u35.1H,u36.5S+*	The description matches the commit. One reviewer cannot recall the support decision but spells out the constraint. Another recommends withholding support in this mode.
+465	u2.1S+,u3.1H	A branch commit describes isolating the new function and the compatibility requirement in one sentence. A later commit names the interface.
+542	u1.3O	The branch adds HTTPRoute to the starter template. Removing support for one API version does not reverse the broader decision.
+753	u5.1S,u6.1Y+,u8.1O	A reviewer describes the initial write behavior and questions the round trip. An example shows the convenience of reading an individual group. The last inline reply explicitly changes the default to false.
+773	u2.1S	The review identifies the final wheel path as the new subject of matching. The following comment explains the plan to treat this as a bug fix.
+793	u3.6S,u6.2S	The examples and a suggested note identify both names. A participant specifically questions the value of including a pull request link.
+972	u1.13S+*	The description and commit share both the version argument for the helper and the reasons to limit its use.
+983	-	The title announces support and omits the prior workarounds.
+994	u1.3S*	The description and commit make the same claim about the redundant object and refer to the same external review.
+1190	u4.45S+*	The rationale for matching and the warning about having to synchronize versions appear in both the pull request and the commit.
+1226	u1.1H	The first branch subject identifies the refactor. None mentions the change to the argument or the consequences for products.
+1271	u1.9H,u4.17S+*	The issue identifies the symptom and suggests custom filtering. The description at lines 15 to 17 shares the diagnosis and reported trial of removing the setting with the commit.
+1337	u1.5S	The branch specifies Swift 5.11 and private imports. It explains the warnings but leaves out why the feature test failed.
+1404	u1.1H+*	The same justification and link appear in the description. Its wording refers to this parameter without naming it. The patch establishes the name.
+1446	u1.9S+*	The description at lines 7 and 9 identifies both the failure mode and the fallback in language repeated in the commit.
+1502	u1.1S*,u2.1H	The branch message is the second part of the merge message. The description links to Slack without specifying what the example demonstrates.
+1539	u3.1H	The branch mentions enabling the endpoint. Other messages change how deployment works. None mentions the SDK issue or signature version.
+1580	u1.1S	The subject names the addition without explaining the consistency argument.
+1651	u1.5S+	The branch message at lines 3 to 6 explains the flag, the compatibility rule and how an earlier note scheduled the new default.
+1655	-	The available conversation concerns quotation marks. It gives no evidence about file lists or the change to glibc.
+1709	u4.1S+*,u6.4H	The description shares the explanation with the commit. An inline discussion asks about wording after the removal.
+1716	-	The branch lists edits and tests, without any statement of the specific convention at issue.
+1882	u1.10H	The description explains the two options added in CI. It does not say that another was deliberately avoided or why.

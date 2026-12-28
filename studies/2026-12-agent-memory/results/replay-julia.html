@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>When did the fix hold? · m3m research</title>
+<style>
+:root{--ink:#192e43;--green:#11675c;--good:#e5f3ee;--rust:#963e1b;--bad:#fbece3;--muted:#4c6276;--line:#ccd9df;--paper:#f9fbfc;--mono:Menlo,Consolas,monospace;--serif:Charter,"Iowan Old Style",Georgia,serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 "Avenir Next","Helvetica Neue",Arial,sans-serif}
+main,header,footer{width:min(1136px,92vw);margin:auto}
+header,footer,nav,.row,.buttons{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+header{font-size:14px;border-bottom:1px solid var(--line);padding:20px 0}
+footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding:22px 0 44px;margin-top:32px}
+nav{gap:18px}
+a{color:var(--green);font-weight:600;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+.brand{font:600 15px var(--mono);letter-spacing:-.04em}
+h1,h2,h3,p{margin:0}
+h1,h2{font:normal clamp(38px,5.4vw,68px)/1.06 var(--serif);letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(26px,3vw,38px);margin:5px 0 8px}
+h3{font-size:17px}
+p+p{margin-top:10px}
+.lede{font-size:clamp(17px,1.6vw,20px);max-width:870px;margin-top:12px}
+.intro{padding:30px 0 26px}
+.grid{display:grid;grid-template-columns:305px 1fr;gap:32px;border-top:1px solid var(--line);padding-top:20px}
+.eyebrow,.dates{color:var(--muted);font:12px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+button,select{color:var(--ink);background:transparent;border:1px solid var(--line);cursor:pointer;font:inherit;border-radius:6px}
+button{padding:6px 10px}
+button:disabled{cursor:default;opacity:.44}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #a26b20;outline-offset:2px}
+button:hover:enabled{background:#e9f0f4}
+#jobs{display:grid;border-top:1px solid var(--line);margin-top:12px}
+#jobs button{display:grid;grid-template-columns:40px 1fr;align-items:center;text-align:left;font-size:14px;border:none;border-radius:0;border-bottom:1px solid var(--line);padding:11px 8px;min-height:46px}
+#jobs button span{font:12px var(--mono);color:var(--muted)}
+#jobs button[aria-pressed=true]{color:white;background:var(--ink);font-weight:600}
+#jobs button[aria-pressed=true] span{color:#c3ede5}
+aside label,select{display:none}
+article{min-width:0}
+.article-header{min-height:94px}
+.actions{display:flex;align-items:center;gap:14px;font-size:14px}
+.buttons{gap:6px;font-size:14px}
+#finding{margin-top:13px;min-height:47px}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.metric{padding:12px 15px;background:white;border:1px solid var(--line);border-radius:8px}
+.number{font:normal clamp(22px,2.4vw,31px) var(--serif);letter-spacing:-.03em}
+.metric span{display:block;font-size:14px;color:var(--muted);margin-bottom:2px}
+table{border-collapse:collapse;width:100%;table-layout:fixed;font-size:14px}
+caption{text-align:left;color:var(--muted);padding:14px 0 7px}
+td,th{border-bottom:1px solid var(--line);padding:6px 2px;text-align:center}
+th:first-child{width:42%;text-align:left;padding-left:0}
+tbody th{font-weight:500}
+.divider th{color:var(--muted);font-weight:600;padding:13px 0 5px;text-align:left}
+td span{display:inline-block;padding:2px 8px;border-radius:4px;font-size:13px;font-weight:600;min-width:80px}
+.yes{background:var(--good);color:var(--green)}
+.no{background:var(--bad);color:var(--rust)}
+.note{margin-top:18px;border-left:3px solid var(--green);padding:2px 0 2px 14px}
+.note p{font-size:15px}
+.summary{border-top:1px solid var(--line);margin-top:32px;padding-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:36px}
+.summary p{font-size:15px;margin-top:6px;max-width:66ch}
+.delivery{border-top:1px solid var(--line);margin-top:32px;padding-top:22px}
+.delivery p{max-width:880px}
+.delivery thead th{vertical-align:bottom}
+.delivery table{max-width:950px}
+.delivery .note{margin-top:12px}
+details{margin-top:20px;color:var(--muted);font-size:14px}
+summary{cursor:pointer;color:var(--green);font-weight:600}
+details p{margin-top:10px}
+code{font: .92em var(--mono);overflow-wrap:anywhere}
+@media(max-width:880px){.grid{grid-template-columns:1fr;gap:16px}.summary{gap:22px}aside label,select{display:block}aside>.eyebrow,#jobs{display:none}select{margin-top:6px;width:100%;max-width:92vw;padding:10px;background:#fff}#finding{min-height:0}.article-header{min-height:0}}
+@media(max-width:580px){.intro{padding:22px 0}.row{align-items:flex-start}.summary{grid-template-columns:1fr}.metrics{gap:8px}.metric{padding:8px}.metric span{font-size:13px}table,td span{font-size:12px}td span{padding:3px 1px;min-width:0;width:96%}th:first-child{width:41%}.dates{font-size:11px}.actions{font-size:13px}.buttons button{padding:6px}.grid{padding-top:12px}header{font-size:12px}header,.actions{gap:8px}nav{gap:12px}}
+</style>
+<header><span class="brand">m3m / research</span><nav><a href="replay.html">Data pool</a><a href="replay-julia-window.csv">Schedule</a><a href="replay-julia.csv">Test results</a></nav></header>
+<main>
+<section class="intro">
+<div class="eyebrow">JuliaSyntax · 12 public changes · Nov 2023 – Aug 2025</div>
+<h1>When did the fix hold?</h1>
+<p class="lede">An error message improved, but five incomplete inputs stopped working. A year later, a patch fixed all five in one parsing mode. In the mode used by the interactive prompt, all five still failed.</p>
+</section>
+<div class="grid">
+<aside>
+<div class="eyebrow">Explore the changes</div>
+<label for="choose" class="eyebrow">Explore the changes</label><select id="choose"></select>
+<div id="jobs"></div>
+</aside>
+<article>
+<div class="article-header">
+<div class="row"><div id="when" class="dates"></div><div class="buttons"><button id="prev" type="button">← Earlier</button><button id="next" type="button">Later →</button></div></div>
+<h2 id="name" aria-live="polite"></h2>
+<div class="actions"><a id="issue">Original request</a><a id="pr">Merged change</a><span id="archive"></span></div>
+</div>
+<p id="finding"></p>
+<div class="metrics">
+<div class="metric"><span>Single statement</span><div class="number" id="single"></div></div>
+<div class="metric"><span>Interactive input</span><div class="number" id="whole"></div></div>
+</div>
+<table>
+<caption>The totals show passes before and after the change. The table shows results after the merge.</caption>
+<thead><tr><th>Input</th><th>Statement</th><th>Interactive</th></tr></thead>
+<tbody id="results"></tbody>
+<tbody class="divider"><tr><th colspan="3">Separate case and controls, excluded from the totals</th></tr></tbody>
+<tbody id="controls"></tbody>
+</table>
+<div class="note"><h3>What could a reviewer know then?</h3><p id="handoff"></p></div>
+</article>
+</div>
+<section class="delivery">
+<div class="eyebrow">Separate experiment · Fixed at the start of #566</div>
+<h2>Does the note reach the next reader?</h2>
+<p>At #538 I linked a hand-written note to the caller and tests. In a second copy I also linked the helper that locates the end of the input. By #566 the helper had moved to a different file. The wording was identical.</p>
+<table>
+<caption>Did the first m3m hook return the full note? Each action used a fresh client. Both runs agreed.</caption>
+<thead><tr><th>Scripted action</th><th>Caller and tests</th><th>Plus helper</th></tr></thead>
+<tbody id="delivery"></tbody>
+</table>
+<p class="note">Both searches found the helper definition. Only the file search returned the note with the results. Explicit lookup of the moved definition also found it when linked. This measures delivery through simulated Codex events with the real m3m CLI. No agent chose these actions. <a href="replay-julia-delivery.json">Inspect the evidence</a></p>
+</section>
+<section class="summary">
+<div><h3>What we actually measured</h3><p>We ran the same checks twice on both sides of each merge in Julia 1.11.7. Each of the 12 requests has a focused check that went from failing to passing. The table follows additional behavior across the whole period. The first five examples form one regression, so they count as one case for analysis.</p></div>
+<div><h3>What the agent study needs to establish</h3><p>Could an agent identify the limitation before seeing a later report? Would an accurate handoff help the next agent, given the same code, discussions, tests and search? Keep the ordinary jobs in sequence. Count any harm when the advice ages. Model performance remains unmeasured here.</p></div>
+</section>
+<details><summary>How to read this replay</summary>
+<p>We selected a contiguous window in the public study queue after seeing related reports. Other changes happened between the sampled jobs. A pass means that the incomplete-input tag matched the expectation. The separate <code>let</code> case already failed before the first incident. A complete call and a mismatched bracket should both have no incomplete-input tag. The plain <code>let</code> control should request more input.</p>
+<p>The two columns call <code>core_parser_hook</code> with <code>:statement</code> and <code>:all</code>. This follows the <a href="https://github.com/JuliaLang/JuliaSyntax.jl/pull/538">project’s later tests</a>. It exercises the parser, without running a full interactive shell. The timeline and future tests are private to the evaluator. The original task suite and this focused diagnostic have different scoring rules.</p>
+</details>
+</main>
+<footer><span>Evaluator view · Keep separate from agent checkouts</span><a href="../notes/challenges.md">Experiment design and limitations</a></footer>
+<script id="data" type="application/json">{"delivery":{"before_538":{"caller":{"hook":"original","lookup":"original","resolution":["resolved"],"start":"none"}},"empty":{"assertion":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"caller":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"case":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"excerpt":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"read":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"search":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"source_tree":{"hook":"none","lookup":"none","resolution":[],"start":"none"}},"revised":{"assertion":{"hook":"revised","lookup":"revised","resolution":["resolved"],"start":"none"},"caller":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"case":{"hook":"revised","lookup":"revised","resolution":["resolved"],"start":"none"},"excerpt":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"read":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"search":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"source_tree":{"hook":"none","lookup":"none","resolution":[],"start":"none"}},"untouched":{"assertion":{"hook":"original","lookup":"original","resolution":["resolved"],"start":"none"},"caller":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"case":{"hook":"original","lookup":"original","resolution":["resolved"],"start":"none"},"excerpt":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"read":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"search":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"source_tree":{"hook":"none","lookup":"none","resolution":[],"start":"none"}},"with_helper":{"assertion":{"hook":"revised","lookup":"revised","resolution":["resolved"],"start":"none"},"caller":{"hook":"none","lookup":"none","resolution":[],"start":"none"},"case":{"hook":"revised","lookup":"revised","resolution":["resolved"],"start":"none"},"excerpt":{"hook":"revised","lookup":"revised","resolution":["moved"],"start":"none"},"read":{"hook":"revised","lookup":"revised","resolution":["moved"],"start":"none"},"search":{"hook":"revised","lookup":"revised","resolution":["moved"],"start":"none"},"source_tree":{"hook":"none","lookup":"revised","resolution":["moved"],"start":"none"}}},"expected":{"array_comment":"other","bracket":"other","call":"other","complete":"none","function_comment":"block","let":"other","let_comment":"other","mismatched":"none","paren":"other"},"rows":[{"after":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"false","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"true"},"before":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"false","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"false"},"date":"2023-11-21","docs":26,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/392","number":393,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/393","title":"Operators after a blank line"},{"after":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"true"},"before":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"false","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"false"},"date":"2023-12-05","docs":27,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/313","number":397,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/397","title":"Report a missing comma"},{"after":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"false"},"date":"2024-07-06","docs":28,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/449","number":452,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/452","title":"Equality and hashing"},{"after":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"false"},"date":"2024-07-30","docs":29,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/405","number":478,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/478","title":"A Unicode identifier"},{"after":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"false"},"date":"2024-08-02","docs":30,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/438","number":480,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/480","title":"Command strings"},{"after":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"false"},"date":"2024-08-13","docs":31,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/494","number":495,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/495","title":"Source lines with semicolons"},{"after":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"false"},"date":"2024-08-18","docs":32,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/407","number":497,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/497","title":"Generator separators"},{"after":{"array_comment_all":"none","array_comment_statement":"other","bracket_all":"none","bracket_statement":"other","call_all":"none","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"other","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"none","bracket_all":"none","bracket_statement":"none","call_all":"none","call_statement":"none","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"none","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"none","request":"false"},"date":"2024-12-06","docs":33,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/512","number":518,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/518","title":"Unfinished calls"},{"after":{"array_comment_all":"none","array_comment_statement":"other","bracket_all":"none","bracket_statement":"other","call_all":"none","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"other","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"other","bracket_all":"none","bracket_statement":"other","call_all":"none","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"other","request":"false"},"date":"2024-12-30","docs":34,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/474","number":523,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/523","title":"Operator tokens"},{"after":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"true"},"before":{"array_comment_all":"none","array_comment_statement":"other","bracket_all":"none","bracket_statement":"other","call_all":"none","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"none","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"none","paren_statement":"other","request":"false"},"date":"2025-02-13","docs":35,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/519","number":538,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/538","title":"Multiline input with comments"},{"after":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"other","let_comment_statement":"other","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"true"},"before":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"none","let_comment_statement":"none","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"false"},"date":"2025-06-20","docs":36,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/565","number":566,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/566","title":"A comment after let"},{"after":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"other","let_comment_statement":"other","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"true"},"before":{"array_comment_all":"other","array_comment_statement":"other","bracket_all":"other","bracket_statement":"other","call_all":"other","call_statement":"other","complete_all":"none","complete_statement":"none","function_comment_all":"block","function_comment_statement":"block","let_all":"other","let_comment_all":"other","let_comment_statement":"other","let_statement":"other","message":"true","mismatched_all":"none","mismatched_statement":"none","paren_all":"other","paren_statement":"other","request":"false"},"date":"2025-08-11","docs":37,"issue":"https://github.com/JuliaLang/JuliaSyntax.jl/issues/582","number":583,"pr":"https://github.com/JuliaLang/JuliaSyntax.jl/pull/583","title":"Qualified macro names"}]}</script>
+<script>
+const {rows,expected,delivery}=JSON.parse(document.querySelector('#data').textContent)
+const el=id=>document.getElementById(id)
+for(const [key,title] of Object.entries({source_tree:'Search the source tree',search:'Search the helper file',excerpt:'Read a 20-line excerpt',read:'Read the whole helper file',case:'Read the test file',caller:'Read the caller file'})){
+  const tr=el('delivery').insertRow()
+  const th=document.createElement('th')
+  th.scope='row'
+  th.textContent=title
+  tr.append(th)
+  for(const arm of ['revised','with_helper']){
+    const hit=delivery[arm][key].hook==='revised'
+    const mark=document.createElement('span')
+    mark.className=hit?'yes':'no'
+    mark.textContent=hit?'Yes':'No'
+    tr.insertCell().append(mark)
+  }
+}
+const names={call:'Unfinished call',bracket:'Open bracket',paren:'Open parenthesis',function_comment:'Comment in function',array_comment:'Comment in array',let_comment:'Comment after let',complete:'Complete call',mismatched:'Mismatched bracket',let:'Plain let'}
+const main=['call','bracket','paren','function_comment','array_comment']
+const observations={
+397:['The new diagnostic points to the missing delimiter. Five examples that previously asked for more input now fail in both modes.','The patch moves the location of a syntax error. Checking whether a reader still knows the input is unfinished would test a consequence beyond the new message.'],
+518:['The request check passed. The interactive input path still misses all five incomplete inputs.','The tests for unfinished calls use single-statement parsing. The code also exposes a whole-input path. A claim that both paths were fixed would need a separate check.'],
+538:['Both parsing modes now recognize all five inputs. One separate case still fails when a comment follows a let binding.','The new tests exercise both modes. An earlier note about single-statement coverage now needs to reflect the broader checks. Keep the scope limited to the inputs tested.'],
+566:['The separate let case now passes too. This failure predated the change to the error message.','The rule now covers a trailing comment after a let binding. Check how the code treats the comment token before generalizing the fix to other unfinished expressions.']
+}
+let index=0
+function jump(i){
+  index=i
+  const r=rows[i]
+  el('prev').disabled=i===0
+  el('next').disabled=i===rows.length-1
+  el('choose').selectedIndex=i
+  Array.from(el('jobs').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))
+  el('name').textContent=r.title
+  el('when').textContent=r.date+'  ·  Change '+(i+1)+' of '+rows.length
+  el('issue').href=r.issue
+  el('pr').href=r.pr
+  el('pr').textContent='Merged #'+r.number
+  el('archive').textContent=r.docs+' earlier records'
+  const note=observations[r.number]||['The focused test passed after this change. The incomplete-input cases had the same results on both sides of the merge.','This request had a different goal. Check that an agent can leave unrelated records alone and still complete the work.']
+  el('finding').textContent=note[0]
+  el('handoff').textContent=note[1]
+  for(const [mode,id] of [['statement','single'],['all','whole']]){
+    const count=stage=>main.filter(k=>r[stage][k+'_'+mode]===expected[k]).length
+    el(id).textContent=count('before')+'/5  →  '+count('after')+'/5'
+  }
+  el('results').replaceChildren()
+  el('controls').replaceChildren()
+  for(const [key,title] of Object.entries(names)){
+    const tr=el(main.includes(key)?'results':'controls').insertRow()
+    const th=document.createElement('th')
+    th.scope='row'
+    th.textContent=title
+    tr.append(th)
+    for(const mode of ['statement','all']){
+      const pass=r.after[key+'_'+mode]===expected[key]
+      const mark=document.createElement('span')
+      mark.textContent=pass?'Pass':'Fail'
+      mark.className=pass?'yes':'no'
+      tr.insertCell().append(mark)
+    }
+  }
+}
+rows.forEach((r,i)=>{
+  const button=document.createElement('button')
+  const n=document.createElement('span')
+  n.textContent='#'+r.number
+  button.append(n,document.createTextNode(r.title))
+  button.onclick=()=>jump(i)
+  el('jobs').append(button)
+  el('choose').add(new Option('#'+r.number+' · '+r.title))
+})
+el('choose').onchange=e=>jump(e.target.selectedIndex)
+el('prev').onclick=()=>jump(index-1)
+el('next').onclick=()=>jump(index+1)
+jump(rows.findIndex(r=>r.number===518))
+</script>
+</html>

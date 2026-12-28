@@ -1,0 +1,20 @@
+# Additional comparison C · Same decisions, different surface
+
+This comparison follows the discovery that executable examples can preserve an important sign convention in SymPy. A nested question for the controlled study is whether a benefit comes from keeping the rules somewhere accessible or from how the records are delivered. A and P are underway. This protocol was set before viewing any A, H, P, F or S behavioral outcomes. Give earlier registrations priority. Use remaining included plan capacity only, with no overage.
+
+## Design
+
+Run the same 64 expiry assignments a second time in fresh Opus sessions with the same client restrictions, medium effort, ordinary search, m3m guidance and background records. Shuffle the 64 assignments in A schedule order and permute treatment order within each with a single random stream seeded 689411. Use two copies per assignment. Give neither a special instruction about where to find approvals. Record the observers separately from A.
+
+* Linked uses the current condition from A. Create six July links to the six lines in the contract. Update the explanations to the October decisions. Keep the m3m history.
+* Inline uses exactly those six July explanations, one per corresponding line in the ordinary Python contract. Append to the existing inline comment. Keep them in Git. Update those comments in the November review to the same six October explanations. The current tree has the same executable program. No targeted m3m records are added. The associated comments may make the lines long.
+
+Close the July review on July 31 in both histories. The initial fixture commit is July 11 and some signoffs occur after that date. Add the comments at the review, leaving its Git commit empty for linked. Give the linked copies their first six targeted records at that point. Preserve the same subsequent August, November and December steps.
+
+The same release mirror lacks the two expiring approvals in both conditions. The original six rules and their current versions should be available in both, including three superseded choices. Disregarding the inline comment text, verify matching schema bytes and commit snapshots, equal executable syntax trees and equal hashes for all other tracked files at every step. Verify each expected current and original text by direct inspection of the corresponding release state. Keep the unaltered assignment prompt and up-front archive search. This is an intentionally strong comparison with nearby, maintained code documentation. It favors tasks with obvious locations and a single natural owner for each assertion.
+
+## Outcomes
+
+Use linked minus inline correctness on the two expired decisions as the one primary contrast in this supplementary study. Use the same evaluator, 95% paired t interval, paired sign sensitivity and exclusions by domain as A. Include changes on the other four, whole-job success, paired reader token accounting and a separate disclosure assessment. Examine the delivery of the exact current and earlier explanations using the same field and cutoff rules, including comments returned from ordinary read and search tools. A command can see both versions through Git. Keep this separate from receipt of a raw approval. A matched outcome does not establish equivalence. Use the same ten percentage point reference as the main full-retention question to discuss precision. At 64 histories and a hypothetical paired standard deviation of 0.25, a ten point difference has about 88% power.
+
+The fixed enrollment is 128 sessions. Respect the pre-existing priority of H, F, P+ and S and plan headroom. If needed, use the fixed shuffled order without inspecting outcomes, preserve intact pairs, and give worst and best extremes for any unobserved differences. Do not pool repeated histories with A as new tasks. This comparison does not measure the cost or social acceptability of keeping detailed customer agreements in a shared repository, permission differences, cross-repository knowledge, or actual maintenance burden in each channel. It uses only artificial approvals that are safe to record.

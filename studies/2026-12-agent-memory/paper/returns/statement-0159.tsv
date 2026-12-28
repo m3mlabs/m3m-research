@@ -1,0 +1,23 @@
+159	E	1	The message names the Diktat API.
+160	R	9	The earlier fix required cancellation of the waiter alone.
+161	E	1	A constraint crashes for some GIS lookups.
+162	E	1	Admin breadcrumbs gain a navigation landmark.
+163	R	3	Lazy values would be lost unless the position itself also becomes lazy.
+164	E	1	Optional timing output is added.
+165	E	1	The default timedelta decoding behavior changes.
+166	G	3	The docs and debug views should use the view class without relying on the name.
+167	E	1	Cookie examples lose a leading dot.
+168	E	1	A database feature replaces a flag.
+169	E	1	Validation fails with a dynamic reference inside a nested template.
+170	G	1	Serialization should support natural keys.
+171	E	1	Admin selection gains an accessibility label.
+172	R	5	A built-in release default makes images more consistent across hosts.
+173	E	1	The annotation dependency version changes.
+174	E	1	CI loses some certificate stages.
+175	G	1	PostgreSQL connections should accept a service name.
+176	G	1	Display coordinates in dimension order.
+177	G	1	Controller middleware attributes should be inherited.
+178	R	3	Skipping the cache for quick steps allows settings changes without a full rebuild.
+179	R	4	Test helpers support both APIs to ease migration.
+180	R	7	Avoiding reference errors motivated changing the test deletion call.
+181	R	1	More informative test output is intended to simplify debugging.

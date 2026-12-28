@@ -1,0 +1,243 @@
+{
+  "21": {
+    "commit": {
+      "baseline": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {
+        "ignore-words-list": "afile,asser,assertio,feld,hove,ned,noes,notin,paramete,parth,socio-economic,tesults,varius,wil",
+        "skip": "*/plugin_list.rst",
+        "write-changes": true
+      },
+      "current": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 608
+      },
+      "exclusions": [],
+      "files": 608,
+      "hook": {
+        "additional_dependencies": [
+          "tomli"
+        ],
+        "args": [
+          "--toml=pyproject.toml"
+        ],
+        "id": "codespell"
+      },
+      "refresh": {
+        "changed": [],
+        "exit": 0,
+        "findings": [],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": "v2.3.0"
+    },
+    "parent": {
+      "baseline": {
+        "changed": [],
+        "exit": 65,
+        "findings": [
+          "doc/en/reference/plugin_list.rst:50: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:95: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:128: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:288: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:295: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:587: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:687: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:761: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:809: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:810: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:970: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:1180: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:1393: Tesults ==> Results",
+          "doc/en/reference/plugin_list.rst:1650: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:1965: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:2196: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:3316: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:3365: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:5409: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:6109: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:6627: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:6963: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:6970: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:8090: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:9560: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:11051: Tesults ==> Results"
+        ],
+        "selected": 1
+      },
+      "catalog_edited": false,
+      "config": {},
+      "current": {
+        "changed": [],
+        "exit": 65,
+        "findings": [
+          "AUTHORS:302: Ned ==> Need, End, Nod",
+          "AUTHORS:321: Parth ==> Path",
+          "AUTHORS:447: Wil ==> Will, Well",
+          "CODE_OF_CONDUCT.md:9: socio-economic ==> socioeconomic",
+          "CONTRIBUTING.rst:546: requestor ==> requester",
+          "doc/en/announce/release-2.3.0.rst:9: re-use ==> reuse",
+          "doc/en/announce/release-2.3.0.rst:12: re-usable ==> reusable",
+          "doc/en/announce/release-3.0.5.rst:21: Ned ==> Need, End, Nod",
+          "doc/en/announce/release-3.10.1.rst:15: Feld ==> Field",
+          "doc/en/announce/release-3.7.0.rst:34: Wil ==> Will, Well",
+          "doc/en/changelog.rst:218: discribed ==> described",
+          "doc/en/changelog.rst:322: concurent ==> concurrent",
+          "doc/en/changelog.rst:333: flakyness ==> flakiness",
+          "doc/en/changelog.rst:679: interchangably ==> interchangeably",
+          "doc/en/changelog.rst:10533: Hove ==> Have, Hover, Love",
+          "doc/en/deprecations.rst:46: supress ==> suppress",
+          "doc/en/example/reportingdemo.rst:678: Asser ==> Assert",
+          "doc/en/example/reportingdemo.rst:683: asser ==> assert",
+          "doc/en/example/reportingdemo.rst:685: Asser ==> Assert",
+          "doc/en/example/reportingdemo.rst:688: asser ==> assert",
+          "doc/en/example/reportingdemo.rst:710: Assertio ==> Assertion",
+          "doc/en/explanation/ci.rst:43: varius ==> various",
+          "doc/en/explanation/ci.rst:69: varius ==> various",
+          "doc/en/explanation/fixtures.rst:78: re-use ==> reuse",
+          "doc/en/funcarg_compare.rst:19: re-use ==> reuse",
+          "doc/en/funcarg_compare.rst:110: re-use ==> reuse",
+          "doc/en/funcarg_compare.rst:167: co-ordinates ==> coordinates",
+          "doc/en/how-to/fixtures.rst:1354: asser ==> assert",
+          "doc/en/how-to/fixtures.rst:1490: re-use ==> reuse",
+          "doc/en/how-to/output.rst:133: asser ==> assert",
+          "doc/en/how-to/output.rst:205: asser ==> assert",
+          "doc/en/how-to/unittest.rst:112: re-use ==> reuse",
+          "doc/en/reference/plugin_list.rst:50: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:95: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:128: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:288: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:295: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:587: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:687: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:761: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:809: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:810: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:970: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:1180: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:1393: Tesults ==> Results",
+          "doc/en/reference/plugin_list.rst:1650: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:1965: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:2196: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:3316: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:3365: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:5409: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:6109: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:6627: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:6963: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:6970: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:8090: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:9560: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:11051: Tesults ==> Results",
+          "src/_pytest/assertion/rewrite.py:543: NotIn ==> noting, not in, notion",
+          "src/_pytest/config/__init__.py:363: thats ==> that's",
+          "src/_pytest/debugging.py:335: re-use ==> reuse",
+          "testing/python/fixtures.py:4341: paramaterized ==> parameterized",
+          "testing/test_config.py:920: explicity ==> explicitly",
+          "testing/test_runner.py:638: noes ==> nose, knows, nodes, does",
+          "testing/test_tmpdir.py:468: afile ==> a file, agile",
+          "testing/test_tmpdir.py:468: afile ==> a file, agile",
+          "testing/test_tmpdir.py:469: afile ==> a file, agile"
+        ],
+        "selected": 607
+      },
+      "exclusions": [],
+      "files": 607,
+      "hook": {},
+      "refresh": {
+        "changed": [],
+        "exit": 65,
+        "findings": [
+          "doc/en/reference/plugin_list.rst:50: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:95: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:128: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:288: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:295: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:587: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:688: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:762: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:810: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:811: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:971: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:1181: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:1394: Tesults ==> Results",
+          "doc/en/reference/plugin_list.rst:1651: interract ==> interact",
+          "doc/en/reference/plugin_list.rst:1966: colection ==> collection",
+          "doc/en/reference/plugin_list.rst:2197: automatical ==> automatically, automatic, automated",
+          "doc/en/reference/plugin_list.rst:3317: erros ==> errors",
+          "doc/en/reference/plugin_list.rst:3366: faillure ==> failure",
+          "doc/en/reference/plugin_list.rst:5410: fowards ==> forwards",
+          "doc/en/reference/plugin_list.rst:6117: runnig ==> running",
+          "doc/en/reference/plugin_list.rst:6635: automaticly ==> automatically",
+          "doc/en/reference/plugin_list.rst:6971: reprot ==> report",
+          "doc/en/reference/plugin_list.rst:6978: higlighting ==> highlighting",
+          "doc/en/reference/plugin_list.rst:8098: paramete ==> parameter",
+          "doc/en/reference/plugin_list.rst:9568: Sycronise ==> Synchronise",
+          "doc/en/reference/plugin_list.rst:11059: Tesults ==> Results"
+        ],
+        "selected": 1
+      },
+      "typo_py": true,
+      "typo_rst": true,
+      "version": null
+    }
+  },
+  "36": {
+    "commit": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "later": {
+        "exit": 0,
+        "failures": [],
+        "summary": "80 passed"
+      },
+      "probe": {
+        "adapter_last": true,
+        "both_calls": true,
+        "direct": true,
+        "independent": true,
+        "ordinary_last": true,
+        "plain_input": true,
+        "with_arguments": true,
+        "wrapped_input": false
+      }
+    },
+    "parent": {
+      "existing": {
+        "exit": 0,
+        "failures": [],
+        "summary": "78 passed"
+      },
+      "later": {
+        "exit": 1,
+        "failures": [
+          "FAILED tests/test_converters.py::TestConverter::test_annotations_if_last_in_pipe",
+          "FAILED tests/test_converters.py::TestPipe::test_wrapped_annotation"
+        ],
+        "summary": "2 failed, 78 passed"
+      },
+      "probe": {
+        "adapter_last": false,
+        "both_calls": true,
+        "direct": false,
+        "independent": false,
+        "ordinary_last": false,
+        "plain_input": true,
+        "with_arguments": false,
+        "wrapped_input": false
+      }
+    }
+  }
+}

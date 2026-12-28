@@ -1,0 +1,18 @@
+1009	pointer	-	G44 L81 L91 R1	Dropping parenthesis wrappers changes the tree being compared but does not specify its equality or hash fields.
+1010	unrelated	-	G22 L45 R1	Deep expansion of variables does not determine whether to import an API from another stack.
+1011	unrelated	-	G14 L83 R1	A request authorizer is unrelated to cron syntax checks.
+1012	unrelated	-	G37 L27 R1	Rendering a loop input does not establish how to reset nodes and storage for another run.
+1013	pointer	-	G80 L40 L50 R1	The task integration examples have a common definition shape, without a conversion rule for an array of references in that definition.
+1014	unrelated	-	G9 L71 R1	A comma diagnostic gives no representation for names along a qualified macro path.
+1015	pointer	-	G12 L7 L9 R1	Both distinguish premature input from another syntax error, but the prompt's completion check does not choose the unexpected token message.
+1016	preserve	code	G20 B864 B875 L33 L34 R1	State definitions may contain a null result path. A replacement pass that walks every object without checking for null can break a previously valid machine.
+1017	unrelated	-	G11 L21 R1	Auxiliary constructor parameters do not determine whether a class may use the transparent modifier.
+1018	unrelated	-	G83 L9 R1	Flagging syntactic trivia gives no wording for consecutive comma errors.
+1019	preserve	code	G158 G163 B181 B183 L68 L74 R1	Nested components already supply options. Treating every child as a template as well would register a spurious template where nested settings were supplied.
+1020	revise	request	G37 R12 R14 L8 L9	An earlier snapshot commits to singular wording for the command operand. Keeping that snapshot would reject the new wording that allows a subcommand path.
+1021	preserve	code	G58 B920 B934 L12 L15 R1	Ref must match an exact key. Replacing array elements based on a Ref prefix would consume ordinary states such as RefreshLead.
+1022	unrelated	-	G14 L28 R1	Combining array assignments does not decide which separator to print in a radix string.
+1023	preserve	code	G9 G26 B298 B299 L9 L10 R1	The shared cleaner respects quoted spaces. Stripping whitespace indiscriminately before replacing the variable body would lose matches for quoted fallback values.
+1024	unrelated	-	G20 L218 R1	A custom variable delimiter does not govern how a resource identifies the GovCloud partition.
+1025	unrelated	-	G8 L11 R1	Hints about which help flag to use do not govern default values during recovery from a command error.
+1026	unrelated	-	G58 L9 R1	Exception conversion in Meta.parse does not constrain how to consume newlines before a subtype operator.

@@ -1,0 +1,7 @@
+161	preserve	code	E1 G129 G150 R1 B126 B224 L27 L29 L31	Emoji replacement still needs the configured CRLF conversion afterward. Returning its intermediate bytes directly would bypass the selected line ending.
+162	revise	request	E1 G11 G13 R1 R4 R7 L13 L28 L34	Replacing the first copy of each separator leaves later copies in a route. The new rule replaces repeated punctuation throughout.
+163	preserve	code	E1 G24 G25 B428 R1 R8 L216 L231 L232	A true skip condition must still blank a supplied default. Treating the callback as a constant truthy object would blank other locales too.
+164	revise	request	E1 G131 G132 R1 R2 B129 B1105 L165 L233 L238	Extending the old draft exclusion from ordinary fields to computed properties would suppress the read-only flag now expected in the default schema.
+165	pointer	-	E1 G26 G151 R1 L14 L123	The same parameter-store syntax occurs in a boolean example. Conversion of a value does not determine which region to query.
+166	preserve	code	E1 G9 G103 B673 B685 R1 L26 L35 L58	Extracting named-type parsing must carry the collected modifiers into TypedParam. Rebuilding it with an empty list would lose erased.
+167	preserve	code	E1 G671 G675 R1 B1260 B1261 B1934 L9 L97 L100	An optional exclusion should retain other columns and their indexed values. Hard-coding only time columns would drop a user field.

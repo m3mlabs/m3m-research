@@ -1,0 +1,7 @@
+112	preserve	code	E1 G100 G102 B636 B688 R1 L10 L14 L17	Line propagation still needs a distinct incomplete result. Converting every failure to an annotated parse error would break continuation.
+113	preserve	code	E1 G39 G40 B57 R1 L14 L20 L21	Dispatching attribute completion through the existing subject check retains suppression after string arguments. Bypassing that gate could revive spurious suggestions.
+114	preserve	request	E1 G341 G342 R1 R11 R13 L9 L11 L44	Optional wrapping must still allow the original unrecognized value to survive disabled enum validation. Rejecting it would lose permissive decoding.
+115	revise	discussion	E1 G131 R1 R44 R46 R48 L8 L9	The initial accumulator takes dimension order from the first operand. The proposed swap places the coordinate first to restore the output layout.
+116	unrelated	-	E1 G16 G150 R1 L8 L156 L370	A neighboring setting for line endings does not set a policy for block versus flow sequences.
+117	preserve	code	E1 G15 G42 R1 B27 L80 L84 L152 L229	Invalid ports must reject unsanitary names. Silently assigning a sanitized name for an empty port would violate that distinction.
+118	pointer	-	E1 G22 G89 G92 R1 L234 L877 L881	A shared conversion helper has an integer-compatible fallback. That does not determine when a controller can skip allocating the whole workflow.

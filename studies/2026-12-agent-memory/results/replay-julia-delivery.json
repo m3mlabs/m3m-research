@@ -1,0 +1,213 @@
+{
+  "version": "m3m 0.1.2",
+  "runs": 2,
+  "scripted": true,
+  "results": {
+    "empty": {
+      "source_tree": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "search": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "excerpt": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "read": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "case": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "assertion": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "caller": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      }
+    },
+    "before_538": {
+      "caller": {
+        "start": "none",
+        "hook": "original",
+        "lookup": "original",
+        "resolution": [
+          "resolved"
+        ]
+      }
+    },
+    "untouched": {
+      "source_tree": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "search": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "excerpt": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "read": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "case": {
+        "start": "none",
+        "hook": "original",
+        "lookup": "original",
+        "resolution": [
+          "resolved"
+        ]
+      },
+      "assertion": {
+        "start": "none",
+        "hook": "original",
+        "lookup": "original",
+        "resolution": [
+          "resolved"
+        ]
+      },
+      "caller": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      }
+    },
+    "revised": {
+      "source_tree": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "search": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "excerpt": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "read": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      },
+      "case": {
+        "start": "none",
+        "hook": "revised",
+        "lookup": "revised",
+        "resolution": [
+          "resolved"
+        ]
+      },
+      "assertion": {
+        "start": "none",
+        "hook": "revised",
+        "lookup": "revised",
+        "resolution": [
+          "resolved"
+        ]
+      },
+      "caller": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      }
+    },
+    "with_helper": {
+      "source_tree": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "revised",
+        "resolution": [
+          "moved"
+        ]
+      },
+      "search": {
+        "start": "none",
+        "hook": "revised",
+        "lookup": "revised",
+        "resolution": [
+          "moved"
+        ]
+      },
+      "excerpt": {
+        "start": "none",
+        "hook": "revised",
+        "lookup": "revised",
+        "resolution": [
+          "moved"
+        ]
+      },
+      "read": {
+        "start": "none",
+        "hook": "revised",
+        "lookup": "revised",
+        "resolution": [
+          "moved"
+        ]
+      },
+      "case": {
+        "start": "none",
+        "hook": "revised",
+        "lookup": "revised",
+        "resolution": [
+          "resolved"
+        ]
+      },
+      "assertion": {
+        "start": "none",
+        "hook": "revised",
+        "lookup": "revised",
+        "resolution": [
+          "resolved"
+        ]
+      },
+      "caller": {
+        "start": "none",
+        "hook": "none",
+        "lookup": "none",
+        "resolution": []
+      }
+    }
+  }
+}

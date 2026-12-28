@@ -1,0 +1,22 @@
+204	E	1	Admin form help text gains an identifier.
+205	G	1	Permit connection while checking for an ongoing disconnection.
+206	E	1	Authentication gains a header mechanism.
+207	R	3	The generic database exception made it hard to distinguish a zero-row update from an integrity error.
+208	R	41	Running an unlisted compiler can fail if the default compiler is absent and reloads are unconfigured.
+209	R	3	The replacement handles expressions generically without special cases by type.
+210	E	1	Linting gets a separate workflow.
+211	G	1	The authentication generator should default to Argon2.
+212	G	1	Long case blocks should split across lines.
+213	G	1	The manifest storage backend should handle ES modules.
+214	R	4	EXISTS is easier to optimize and avoids the null membership problem.
+215	G	1	Assertion rewriting should work with the assignment expression operator.
+216	G	7	Opening and closing quotes should have equal indentation.
+217	G	1	MySQL should allow adding a nullable field with a default.
+218	G	1	The streaming response should support asynchronous use.
+219	G	1	Allow lookup registration on individual field instances.
+220	R	8	Stored location metadata duplicates information obtainable from operands and can become invalid after edits.
+221	G	1	Avoid grouping when aggregating over nonaggregates.
+222	G	1	The API should require a non-null value for advisoriesUpdated.
+223	R	4	All preparation methods now return the same object.
+224	G	1	Follow symbolic links when making source distributions.
+225	E	1	The executable scripts setting changes scope.

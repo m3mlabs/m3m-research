@@ -1,0 +1,7 @@
+147	pointer	-	E1 G58 G60 G98 R1 L15 L17	The earlier error adapter and current tag calculation share the parser hook. The adapter offers no rule for trailing whitespace.
+148	revise	request	E1 G51 G59 R1 R5 R9 L45 L47	Carrying over the original two-type whitelist would exclude the private API required for VPC endpoint association.
+149	revise	code	E1 G102 R1 R5 B43 L22 L23 L59	Treating every backslash as the start of a Unicode escape can erase ordinary text. The later scanner looks ahead for the marker.
+150	unrelated	-	E1 G11 G79 R1 L20 L93	An asterisk and its variance in a type do not resolve the grammar for an erased parameter declaration.
+151	preserve	code	E1 G95 G174 B44 B1806 R1 L11 L233 L430	A real unterminated multiline comment still deserves the comment tag. Treating every trailing comment as insignificant would lose that continuation.
+152	preserve	code	E1 G259 G260 R1 B130 B131 L62 L63	Falling back only for a missing file keeps the previous manifest merge. Starting every hydration from an empty object could discard existing dependencies.
+153	unrelated	-	E1 G8 G28 R1 L8 L21 L144	The shared options infrastructure alone gives no control-flow placement rule from positioning operators in conditional types.

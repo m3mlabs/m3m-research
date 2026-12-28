@@ -1,0 +1,22 @@
+118	R	3	The shorter verb avoids implying a security boundary.
+119	E	1	The fix concerns displaying a block.
+120	R	3	A regular library release removes the need for the proposed updates channel.
+121	E	1	Decimal precision was lost in a formatting filter.
+122	E	1	This change concerns path-based access control.
+123	R	3	Wrapping ordering as an expression simplifies the mixin and allows reuse in windows.
+124	R	3	Shorter group access is available from Python 3.6 and slightly faster.
+125	E	1	A plugin drops a library.
+126	E	1	The change underlines links in the main admin area.
+127	G	1	Sender information is available even inside internal functions.
+128	R	5	Extending hook lifetime captures more exceptions that cannot be raised normally.
+129	R	3	The empty result optimization applies when all aggregate expressions provide a value for that case.
+130	G	3	Aggregation without aggregate annotations should avoid a needless subquery.
+131	E	1	The edit corrects backend feature handling and associated storage engine tests.
+132	G	1	Click 8.2.0 no longer accepts the mixed error stream parameter.
+133	R	3	Ordering by position avoids ambiguity when aliases collide.
+134	R	3	Test reruns were meant to handle deadline failures caused by a variable CI environment.
+135	R	3	Subquery annotations can be left out of grouping unless explicitly grouped.
+136	R	6	Positional arguments remain valid with a warning so existing callers can migrate.
+137	G	1	A model rename should have no effect when a database table name is explicit.
+138	R	3	Two built-ins can evaluate data out of order if arguments touch the same state.
+139	E	1	The fix concerns lookups on extreme decimal values.

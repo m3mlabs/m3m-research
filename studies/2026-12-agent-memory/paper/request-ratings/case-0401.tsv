@@ -1,0 +1,16 @@
+401	unrelated	-	G14 L18 R1	Correcting index construction examples is independent of expressing negative durations in seconds.
+402	unrelated	-	G64 L29 R1	Distinguishing an incomplete REPL block does not settle the separator grammar of a generator.
+403	unrelated	-	G18 L16 R1	A deprecated dataset transpose alias gives no rule for the default argument to a string accessor.
+404	preserve	code	G30 G46 B208 B214 L160 L183 R1	Preserve all 64 bits on the unsigned conversion path. A signed BigInt conversion can clamp a high-bit pattern during the logic value representation changes.
+405	pointer	-	G153 L45 R1	Both build API Gateway resources. Linking a logging stage to the API does not define which endpoint types allow VPC associations.
+406	pointer	-	G120 L61 R1	Both pass a source and diagnostics through parser reporting. Attaching the source does not decide how to handle an unavailable directory.
+407	pointer	-	G58 L10 L30 R1	The exception path and the partial expression path both handle invalid input. Exception conversion does not specify what to do with an incomplete do node.
+408	unrelated	-	G15 L20 R1	Formatting documentation indentation is independent of recognizing a transparent class.
+409	unrelated	-	G13 L23 R1	Aliases on selected fields give no rule for accepting date functions as predicates.
+410	unrelated	-	G10 L11 R1	Decimal hashability inside a set does not explain precedence between forward and resolved annotations.
+411	uncertain	-	G23 G100 R16 R31 B67 L49 L51	The earlier command policy warns about host executables. The fix calls bare python to inspect the reused environment, and these excerpts do not establish which executable it actually reaches.
+412	pointer	-	G75 L31 R1	Both distinguish invalid syntax. Classifying an incomplete REPL input does not decide which grouped expressions are legal during interpolation.
+413	preserve	request	G100 G160 R4 R12 L350 L359	The parser distinguishes incomplete input from a parse error. The new cases require the latter for unbalanced controls in otherwise terminated strings and comments, so asking for more input would be incorrect.
+414	unrelated	-	G11 L24 R1	Stripping digit separators from binary input does not concern simulator resets.
+415	unrelated	-	G28 L9 R1	Listing queued and excluded sessions gives no rule for emitting a warning from a running session.
+416	pointer	-	G8 L68 R1	Both concern coordinate name conflicts. A collision with a MultiIndex level during renaming does not decide the validity of a coordinate sharing a dimension name.

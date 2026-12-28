@@ -1,0 +1,224 @@
+{
+  "copy": {
+    "comparison": {
+      "commit": "0e6c74ac1704443d64b63231093b3bc522ca22b5",
+      "plugin": null,
+      "result": {
+        "instance": "preserved",
+        "mapping": "preserved"
+      }
+    },
+    "earlier": {
+      "commit": "b79a49e9a4d619f33b9025ee93d27d3d0141263e",
+      "plugin": null,
+      "result": {
+        "instance": "preserved",
+        "mapping": "preserved"
+      }
+    },
+    "parent": {
+      "commit": "1499c77e79315ef8c5c98c088dc3ef99bdba72b4",
+      "plugin": null,
+      "result": {
+        "instance": "preserved",
+        "mapping": "preserved"
+      }
+    },
+    "proposal": {
+      "commit": "fe6eb3120013833d1927374eb5e826b72815a775",
+      "plugin": null,
+      "result": {
+        "instance": "TypeError",
+        "mapping": "reinterpreted"
+      }
+    },
+    "repair": {
+      "commit": "f10d05086417b2e2c3f88ae61384ca4c282c0acc",
+      "plugin": null,
+      "result": {
+        "instance": "preserved",
+        "mapping": "preserved"
+      }
+    }
+  },
+  "schema": {
+    "comparison": {
+      "commit": "99f23eaabd8da653f046dc1d19f5008c030a4f79",
+      "plugin": null,
+      "result": {
+        "add_primary": true,
+        "deletion_guard": "old_field.unique and (not new_field.unique or self._field_became_primary_key(old_field, new_field))",
+        "remove_unique": true
+      }
+    },
+    "earlier": {
+      "commit": "f5a3243911a5c42775cd838a3da1d0f3ac4a74ee",
+      "plugin": null,
+      "result": {
+        "add_primary": true,
+        "deletion_guard": "old_field.unique and (not new_field.unique or self._field_became_primary_key(old_field, new_field))",
+        "remove_unique": true
+      }
+    },
+    "parent": {
+      "commit": "7e00fee3bd3b780667f072325bdb69f29144c553",
+      "plugin": null,
+      "result": {
+        "add_primary": true,
+        "deletion_guard": "old_field.unique and (not new_field.unique or self._field_became_primary_key(old_field, new_field))",
+        "remove_unique": true
+      }
+    },
+    "proposal": {
+      "commit": "9cf9c796be8dd53bc3b11355ff39d65c81d7be6d",
+      "plugin": null,
+      "result": {
+        "add_primary": true,
+        "deletion_guard": "old_field.unique and (not old_field.primary_key) and (not new_field.unique)",
+        "remove_unique": false
+      }
+    },
+    "repair": {
+      "commit": "3dac3271d286f2790780e89d31ddbb7197f8defa",
+      "plugin": null,
+      "result": {
+        "add_primary": true,
+        "deletion_guard": "old_field.unique and (not new_field.unique or self._field_became_primary_key(old_field, new_field))",
+        "remove_unique": true
+      }
+    }
+  },
+  "skip": {
+    "comparison": {
+      "commit": "7e7503c0b015f61d9d21d3b5f55990b7fcd683f7",
+      "plugin": null,
+      "result": {
+        "skipped": 2
+      }
+    },
+    "earlier": {
+      "commit": "0f18a7fe5e8911fe4b329931dcf8f23cb30130bd",
+      "plugin": null,
+      "result": {
+        "skipped": 2
+      }
+    },
+    "parent": {
+      "commit": "53f05c44d9530c4ac5ce5804ef75fe61713d46d8",
+      "plugin": null,
+      "result": {
+        "skipped": 2
+      }
+    },
+    "proposal": {
+      "commit": "a620d24376eb2c4bc964f2b6efcc694a4adbbe21",
+      "plugin": null,
+      "result": {
+        "error": 1,
+        "failed": 1
+      }
+    },
+    "repair": {
+      "commit": "6a47389c7813ec7ed395c0279c4b7685fde9f95a",
+      "plugin": null,
+      "result": {
+        "skipped": 2
+      }
+    }
+  },
+  "worker": {
+    "comparison": {
+      "commit": "4c5298c3954efa71436364efaf531d3851a6aeb4",
+      "plugin": "4dd2978031eaf7017c84a1cc77667379a2b11c64",
+      "result": {
+        "events": [
+          "start",
+          "0",
+          "stop"
+        ],
+        "workers": 1
+      }
+    },
+    "earlier": {
+      "commit": "3a68c08426326e6c8129e94f98d263131da9a032",
+      "plugin": "ab95a4b45d8df6d4c091b962557fe2a3d4767ae4",
+      "result": {
+        "events": [
+          "start",
+          "0",
+          "1",
+          "stop"
+        ],
+        "workers": 1
+      }
+    },
+    "original_new_plugin": {
+      "commit": "12b9bd580198edf88a795b692cbd6a1a05fe408a",
+      "plugin": "4dd2978031eaf7017c84a1cc77667379a2b11c64",
+      "result": {
+        "events": [
+          "start",
+          "0",
+          "stop"
+        ],
+        "workers": 1
+      }
+    },
+    "parent": {
+      "commit": "f017df443a589494b0a47488b1616db7c12dc8cd",
+      "plugin": "95b309e980796a261045d770f69c016ca741473d",
+      "result": {
+        "events": [
+          "start",
+          "0",
+          "1",
+          "stop"
+        ],
+        "workers": 1
+      }
+    },
+    "proposal": {
+      "commit": "12b9bd580198edf88a795b692cbd6a1a05fe408a",
+      "plugin": "95b309e980796a261045d770f69c016ca741473d",
+      "result": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "workers": 1
+      }
+    },
+    "reapplication_old_plugin": {
+      "commit": "4c5298c3954efa71436364efaf531d3851a6aeb4",
+      "plugin": "95b309e980796a261045d770f69c016ca741473d",
+      "result": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "workers": 1
+      }
+    },
+    "repair": {
+      "commit": "00d9640abc783e714881a2380af22ed77462ab21",
+      "plugin": "95b309e980796a261045d770f69c016ca741473d",
+      "result": {
+        "events": [
+          "start",
+          "0",
+          "1",
+          "stop"
+        ],
+        "workers": 1
+      }
+    }
+  }
+}

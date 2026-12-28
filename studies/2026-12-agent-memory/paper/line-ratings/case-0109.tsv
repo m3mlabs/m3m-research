@@ -1,0 +1,9 @@
+109	revise	request	G20 G32 R4 R5 L10 L12 L35	Rejecting every non-string value broke configurations with unquoted numbers. Convert these values before deployment.
+110	preserve	code	G66 G69 B686 L90 L91 L94 R1	The guarded argument extraction must retain tuple arity. Defaulting all containers to a pair of generic arguments would impose the wrong bounds on typed tuples.
+111	revise	request	G35 R4 R5 L55 L56	Single underscore exclusion hides the requested database identifier. Narrow the private prefix check to allow it.
+112	revise	request	G22 G23 R3 L8 L11 L12	The earlier date parser dereferences the builder unconditionally. Handle absent birth dates before accessing data.
+113	pointer	-	G29 G36 L106 L107 R1	Another option increments the same configuration count. The do-while position behavior does not constrain the JSX setting.
+114	revise	request	G39 R6 R7 L8 L10	Requiring Action and Resource literally rejects valid alternatives. Validate each pair of permitted fields instead.
+115	preserve	code	G451 B1418 L320 L321 L323 R1	Keep selecting the base class per widget while adding the HTML options import. A fixed ordinary component import would break extension behavior.
+116	revise	request	G132 R3 R5 L8 L11	Indexing the first character assumes trimming leaves some digits. Handle the empty result when the value is zero.
+117	unrelated	-	G459 G461 L235 L238 R1	Reformatting projected field arrays in distance examples provides no rule for grouping multiple fields.

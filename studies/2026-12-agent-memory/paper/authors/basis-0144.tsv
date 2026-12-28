@@ -1,0 +1,6 @@
+144	supported	direct	-	S4.3 S4.5 S3.7 S3.8 I13 T19 T26	The utility defers binding self to the member resolver and both type expectations are visible.
+145	wrong	direct	-	S2.10 S6.8 D8 D13 D15	The report always contained text even for unchanged input. The author distinguishes the separator oversight as a separate discovery.
+146	supported	direct	-	S7.4 S6.4 T17 T28	The shared invocation check replaces the creation guard and the fixture generates a constructor on the attribute class.
+147	supported	direct	-	S1.4 S2.4 D4 T6 T17	Both assignments now copy the variable and the tests protect index attributes for both named joins.
+148	supported	direct	-	S1.6 D3 I9 T20 T23 T30	The key falls back after unescaping and both forms of the apostrophe example require the same lookup.
+149	supported	direct	-	S5.8 S5.17 S5.18 S8.8 D3 T44 T47	The opt-in wraps synthetic fields, directly indexes the return annotation and excludes these read-only fields from required keys.

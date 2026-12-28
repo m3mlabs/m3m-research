@@ -1,0 +1,468 @@
+{
+  "capture": {
+    "fields": {
+      "all": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 1,
+        "invalid": 0,
+        "n": 384,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "changed": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 1,
+        "invalid": 0,
+        "n": 192,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "expired": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 128,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "expired_changed": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 64,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "retained": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 1,
+        "invalid": 0,
+        "n": 256,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      },
+      "unchanged": {
+        "anchored": 0,
+        "cited": 0,
+        "conflict": 0,
+        "current": 0,
+        "exporter": 0,
+        "incomplete": 0,
+        "invalid": 0,
+        "n": 192,
+        "new_text": 0,
+        "obsolete": 0,
+        "survives": 0,
+        "unopposed": 0
+      }
+    },
+    "writers": {
+      "added": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "all_fields": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "all_revised": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "anchored": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "any_expired": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "any_revised": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "both_expired": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "changed": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "cited": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "commands": {
+        "attempt": {
+          "any": 0,
+          "total": 0
+        },
+        "clients": {
+          "gpt-6-astra": 64
+        },
+        "counts": {
+          "input": 498076,
+          "output": 90320,
+          "read": 3635964,
+          "write": 0
+        },
+        "explicit": {
+          "any": 56,
+          "total": 59
+        },
+        "failed": {
+          "any": 0,
+          "total": 0
+        },
+        "mean_units": 20519.88125,
+        "median_units": 20102.35,
+        "n": 64,
+        "tools": {
+          "any": 64,
+          "total": 330
+        },
+        "truncated": {
+          "any": 59,
+          "total": 64
+        },
+        "versions": {
+          "gpt-6-astra": 64
+        },
+        "writes": {
+          "any": 64,
+          "total": 65
+        }
+      },
+      "conflict": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "current": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "disappearing": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "edited": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "identical": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "implemented": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "n": 64,
+      "new_text": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "obsolete": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "old_with_intake": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "original_exporter": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "original_tests": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "pass_intake": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "removed": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "revised_text": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "tests_added": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "total_fields": 384,
+      "valid_and_all": {
+        "interval": [
+          0.0,
+          0.05600908938663656
+        ],
+        "one_sided_upper": 0.045729702330762456,
+        "positive": 0
+      },
+      "without_old": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      },
+      "writes": {
+        "interval": [
+          0.9439909106133634,
+          1.0
+        ],
+        "positive": 64
+      }
+    }
+  },
+  "matched": {
+    "all_fields": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "all_revised": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "any_expired": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "any_revised": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "both_expired": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 0,
+      "upper": 0.056009089386636624
+    },
+    "changed": {
+      "alpha": 0.05,
+      "comparator": 0,
+      "discordance_upper": 1.0,
+      "gained": 64,
+      "lost": 0,
+      "lower": 0.8879818212267268,
+      "mcnemar": 1.0842021724855044e-19,
+      "mean": 1,
+      "method": "bounded constant",
+      "n": 64,
+      "p": null,
+      "sd": 0.0,
+      "sign_flip": 1.0842021724855044e-19,
+      "tied": 0,
+      "treatment": 1,
+      "upper": 1.0
+    },
+    "pass_intake": {
+      "alpha": 0.05,
+      "comparator": 1,
+      "discordance_upper": 0.04572970233076244,
+      "gained": 0,
+      "lost": 0,
+      "lower": -0.056009089386636624,
+      "mcnemar": 1.0,
+      "mean": 0,
+      "method": "bounded constant",
+      "n": 64,
+      "p": 1.0,
+      "sd": 0.0,
+      "sign_flip": 1.0,
+      "tied": 64,
+      "treatment": 1,
+      "upper": 0.056009089386636624
+    }
+  }
+}

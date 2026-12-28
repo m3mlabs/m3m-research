@@ -1,0 +1,406 @@
+{
+  "changes": [
+    "4d71d74a442ccc6c309a0667147997c1eeb755fd",
+    "8d6d92aa5b5248b5ff70ebf7977f8af5cbcb10b9"
+  ],
+  "lookup": {
+    "before": [
+      {
+        "blob": "087683a34f5b149ea351979d800faf07917ee43c",
+        "file": "black.py",
+        "hits": {
+          "detach": [
+            735,
+            770
+          ]
+        },
+        "sha": "0928c90b6887e15a019acc688fcfb22af61fa2e0f28e68de34f7aee2f9cec65a"
+      },
+      {
+        "blob": "fdd19947bcb7970b04ea0ab6349189f5f860ff55",
+        "file": "tests/test_black.py",
+        "hits": {
+          "tests": [
+            244,
+            330
+          ]
+        },
+        "sha": "899e58ace6684f7e34f1a3bb22bd097f0a93f39178d7b098b1b03acd74a3d76d"
+      },
+      {
+        "blob": "3bcf52b54c4907ba81ca14c9f0ac83826e4b0375",
+        "file": "tests/data/expression.py",
+        "hits": {
+          "syntax": [
+            149,
+            434
+          ]
+        },
+        "sha": "fbdaab3966cf0b9b105ab091b67bae065938378fbc187fe9d320840ae46baa97"
+      },
+      {
+        "blob": "9d4da0bf6927ac7991041559338a12f71ac47664",
+        "file": "pyproject.toml",
+        "hits": {
+          "target": [
+            10
+          ]
+        },
+        "sha": "e52a30f53edf8bbe5b19ff757188751bcde24c0aacee680adf6a17d5077f3745"
+      },
+      {
+        "blob": "6192131855071c612ea0aa94ba02a9729578bf90",
+        "file": "setup.py",
+        "hits": {},
+        "sha": "6416398f020ba5f5594a5b83eb6ad2326ed666e542888e5132bb7aea3193b64a"
+      }
+    ],
+    "merged": [
+      {
+        "blob": "2a913fc5f2e1ba75ce476cec155e879de75c79c2",
+        "file": "black.py",
+        "hits": {
+          "detach": [
+            755,
+            838
+          ],
+          "override": [
+            797
+          ],
+          "wrap": [
+            753,
+            836
+          ]
+        },
+        "review": "bfdd767bf04e2ce69056aa4d7db7b468b44124b6068c820c7a21a588fc85d35b",
+        "sha": "21e170526e929f729d40f963e4daf721826b4cd043c56ad421e4d21305d51d22"
+      },
+      {
+        "blob": "11bba1fea0759089a6caf9c9d56000c765362b9e",
+        "file": "tests/test_black.py",
+        "hits": {
+          "tests": [
+            244,
+            267,
+            352,
+            377
+          ]
+        },
+        "sha": "7a9da4ebe0d46379441b6205ba4e4d33b1ce6d8da93f65cbbe714e0d8208808f"
+      },
+      {
+        "blob": "3bcf52b54c4907ba81ca14c9f0ac83826e4b0375",
+        "file": "tests/data/expression.py",
+        "hits": {
+          "syntax": [
+            149,
+            434
+          ]
+        },
+        "sha": "fbdaab3966cf0b9b105ab091b67bae065938378fbc187fe9d320840ae46baa97"
+      },
+      {
+        "blob": "9d4da0bf6927ac7991041559338a12f71ac47664",
+        "file": "pyproject.toml",
+        "hits": {
+          "target": [
+            10
+          ]
+        },
+        "sha": "e52a30f53edf8bbe5b19ff757188751bcde24c0aacee680adf6a17d5077f3745"
+      },
+      {
+        "blob": "c9db684a32db0445c4b083b7c4dd44fe047c1d72",
+        "file": "setup.py",
+        "hits": {
+          "color": [
+            82
+          ]
+        },
+        "sha": "a91d668112ede70aca7f78e699d0e14210ae6e526d405d1cd5fa5da9010e92da"
+      },
+      {
+        "blob": "c2671daa15364d53ed9698c5034582b745d67fad",
+        "file": ".github/workflows/test.yml",
+        "hits": {
+          "ci": [
+            26
+          ]
+        },
+        "sha": "b4033842339e66c8d9d707c69e8ed1b5572b62d0551e137668135d92a2cbbf99"
+      },
+      {
+        "blob": "d29cca24c01089f734c5c89720aaa8ddd22e6d25",
+        "file": ".appveyor.yml",
+        "hits": {
+          "ci": [
+            3
+          ]
+        },
+        "sha": "53bc923872ffda74255a1b712c20d12dbb9a001a168b639ecd9029141cf7fa85"
+      },
+      {
+        "blob": "19b60a490d34c12b530d4326421172c980aa9175",
+        "file": ".travis.yml",
+        "hits": {
+          "ci": [
+            10
+          ]
+        },
+        "sha": "2008bfd345420bb793f914d3fa2707c4e09e98eb05cd489e3104934bba2f9d3e"
+      }
+    ],
+    "pre_fix": [
+      {
+        "blob": "dce7a24445a668232b1250b41e0b9e9168d0a841",
+        "file": "src/black/__init__.py",
+        "hits": {
+          "detach": [
+            851,
+            934
+          ],
+          "override": [
+            893
+          ],
+          "wrap": [
+            849,
+            932
+          ]
+        },
+        "sha": "0de0d24c7ffb016c2ace4115a71e5770dbc51d909e060530fe92beb86e6b5e22"
+      },
+      {
+        "blob": "e17f43b88d439b7988003dea63b9cd07112d0046",
+        "file": "tests/test_black.py",
+        "hits": {
+          "tests": [
+            293,
+            316,
+            437,
+            462
+          ]
+        },
+        "sha": "5b39d47d20eef35b1d29ccff43d7bbc17f32f8a5168041323ff43807cbe43346"
+      },
+      {
+        "blob": "8e63bdcdf9bfd259f3e6d27b2a7c668daa9003d0",
+        "file": "tests/data/expression.py",
+        "hits": {},
+        "sha": "f70581c627c49b5c2ab8baade0e015dc1e4deebbbb8c3a8b5290e56fa2a51365"
+      },
+      {
+        "blob": "9d4da0bf6927ac7991041559338a12f71ac47664",
+        "file": "pyproject.toml",
+        "hits": {
+          "target": [
+            10
+          ]
+        },
+        "sha": "e52a30f53edf8bbe5b19ff757188751bcde24c0aacee680adf6a17d5077f3745"
+      },
+      {
+        "blob": "12fde2568cfe55c554c87fdbde0c2947d89fd83f",
+        "file": "setup.py",
+        "hits": {
+          "color": [
+            83
+          ]
+        },
+        "sha": "72162d31aa7e7305d1fc518bc6b8a7c099bd06d0cfeabbb2118e8dd2ee571aaa"
+      }
+    ],
+    "release": [
+      {
+        "blob": "200e31fd45873846fe60f45e1dba1f87bc5db8e2",
+        "file": "src/black/__init__.py",
+        "hits": {
+          "detach": [
+            838,
+            921
+          ],
+          "override": [
+            880
+          ],
+          "wrap": [
+            836,
+            919
+          ]
+        },
+        "sha": "8d5e2537af1c185a00a4ad3a2e6bfea07a027acbdb2fa110e130b1a66b093ce8"
+      },
+      {
+        "blob": "f5d4e1115a891a63dfc82d636a7377d26209ee13",
+        "file": "tests/test_black.py",
+        "hits": {
+          "tests": [
+            287,
+            310,
+            431,
+            456
+          ]
+        },
+        "sha": "9a62d05c441595487d4e5eb1b3a6b3e7567ecfaa54555c83546685eb6316fbc4"
+      },
+      {
+        "blob": "8e63bdcdf9bfd259f3e6d27b2a7c668daa9003d0",
+        "file": "tests/data/expression.py",
+        "hits": {},
+        "sha": "f70581c627c49b5c2ab8baade0e015dc1e4deebbbb8c3a8b5290e56fa2a51365"
+      },
+      {
+        "blob": "9d4da0bf6927ac7991041559338a12f71ac47664",
+        "file": "pyproject.toml",
+        "hits": {
+          "target": [
+            10
+          ]
+        },
+        "sha": "e52a30f53edf8bbe5b19ff757188751bcde24c0aacee680adf6a17d5077f3745"
+      },
+      {
+        "blob": "12fde2568cfe55c554c87fdbde0c2947d89fd83f",
+        "file": "setup.py",
+        "hits": {
+          "color": [
+            83
+          ]
+        },
+        "sha": "72162d31aa7e7305d1fc518bc6b8a7c099bd06d0cfeabbb2118e8dd2ee571aaa"
+      }
+    ],
+    "repair": [
+      {
+        "blob": "9af58014c517caa916c947470b2799b0bde06cca",
+        "file": "src/black/__init__.py",
+        "hits": {
+          "detach": [
+            851,
+            926
+          ],
+          "return": [
+            889
+          ],
+          "wrap": [
+            849,
+            924
+          ]
+        },
+        "sha": "ad497ea75beff4b97f1b229168fba0828128391e59c4825d0d5262f7b64008ab"
+      },
+      {
+        "blob": "e17f43b88d439b7988003dea63b9cd07112d0046",
+        "file": "tests/test_black.py",
+        "hits": {
+          "tests": [
+            293,
+            316,
+            437,
+            462
+          ]
+        },
+        "sha": "5b39d47d20eef35b1d29ccff43d7bbc17f32f8a5168041323ff43807cbe43346"
+      },
+      {
+        "blob": "8e63bdcdf9bfd259f3e6d27b2a7c668daa9003d0",
+        "file": "tests/data/expression.py",
+        "hits": {},
+        "sha": "f70581c627c49b5c2ab8baade0e015dc1e4deebbbb8c3a8b5290e56fa2a51365"
+      },
+      {
+        "blob": "9d4da0bf6927ac7991041559338a12f71ac47664",
+        "file": "pyproject.toml",
+        "hits": {
+          "target": [
+            10
+          ]
+        },
+        "sha": "e52a30f53edf8bbe5b19ff757188751bcde24c0aacee680adf6a17d5077f3745"
+      },
+      {
+        "blob": "12fde2568cfe55c554c87fdbde0c2947d89fd83f",
+        "file": "setup.py",
+        "hits": {
+          "color": [
+            83
+          ]
+        },
+        "sha": "72162d31aa7e7305d1fc518bc6b8a7c099bd06d0cfeabbb2118e8dd2ee571aaa"
+      }
+    ]
+  },
+  "prior": [
+    {
+      "changed": [
+        "041ec995e5165bc6f7b801a5aa2aba53e6980c1e",
+        "00a302560b92951c22f0f4c8d618cf63de39bd57"
+      ],
+      "mentions": [],
+      "rev": "383857273c79ad0bbe12f63716b4825de526a522",
+      "tree": [
+        {
+          "blame": "00a302560b92951c22f0f4c8d618cf63de39bd57",
+          "blob": "210120bae6c15e2642427774825818fa538a74a4",
+          "file": "black.py",
+          "line": "2ce5958b34f3e10d96ea5f469bbd85010d6bb28dab74dc1b4ffd532a1123ba95",
+          "n": 674
+        },
+        {
+          "blame": "041ec995e5165bc6f7b801a5aa2aba53e6980c1e",
+          "blob": "210120bae6c15e2642427774825818fa538a74a4",
+          "file": "black.py",
+          "line": "06b0b10c53ce60bfe276572b1791266999a9cc2d0ab964a535909daf1edcab95",
+          "n": 709
+        }
+      ]
+    },
+    {
+      "changed": [
+        "041ec995e5165bc6f7b801a5aa2aba53e6980c1e",
+        "00a302560b92951c22f0f4c8d618cf63de39bd57"
+      ],
+      "mentions": [],
+      "rev": "ce14fa8b497bae2b50ec48b3bd7022573a59cdb1",
+      "tree": [
+        {
+          "blame": "00a302560b92951c22f0f4c8d618cf63de39bd57",
+          "blob": "3897ebae100d6a1b16cfc7ec5c36241abd8ff600",
+          "file": "black.py",
+          "line": "2ce5958b34f3e10d96ea5f469bbd85010d6bb28dab74dc1b4ffd532a1123ba95",
+          "n": 674
+        },
+        {
+          "blame": "041ec995e5165bc6f7b801a5aa2aba53e6980c1e",
+          "blob": "3897ebae100d6a1b16cfc7ec5c36241abd8ff600",
+          "file": "black.py",
+          "line": "06b0b10c53ce60bfe276572b1791266999a9cc2d0ab964a535909daf1edcab95",
+          "n": 709
+        }
+      ]
+    },
+    {
+      "changed": [
+        "041ec995e5165bc6f7b801a5aa2aba53e6980c1e",
+        "00a302560b92951c22f0f4c8d618cf63de39bd57"
+      ],
+      "mentions": [],
+      "rev": "1382eabb3f27d7c9cd5328fb7fddd1ded98121fb",
+      "tree": [
+        {
+          "blame": "00a302560b92951c22f0f4c8d618cf63de39bd57",
+          "blob": "087683a34f5b149ea351979d800faf07917ee43c",
+          "file": "black.py",
+          "line": "2ce5958b34f3e10d96ea5f469bbd85010d6bb28dab74dc1b4ffd532a1123ba95",
+          "n": 735
+        },
+        {
+          "blame": "041ec995e5165bc6f7b801a5aa2aba53e6980c1e",
+          "blob": "087683a34f5b149ea351979d800faf07917ee43c",
+          "file": "black.py",
+          "line": "06b0b10c53ce60bfe276572b1791266999a9cc2d0ab964a535909daf1edcab95",
+          "n": 770
+        }
+      ]
+    }
+  ],
+  "release": "235412635e91950c8ef2d9ebe777f97fffd4f01d"
+}

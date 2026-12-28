@@ -1,0 +1,5 @@
+20	adjacent	Direction handling is related to the limit. The fix signals an undefined argument with a pole error, which the note never addresses.
+21	reconsider	The advice misidentifies the functions with half-integer zeros. The change restricts the exact cosine rule under discussion.
+22	restates	Reporting goes after the initialization and precondition guards so only executed invariants appear. Both guards are displayed at lines 370 and 372.
+23	reconsider	The application logger becomes a fallback when there is no logging parent. The old default now needs an explicit exception.
+24	restates	The update combining the derivative maps survives the change. Line 380 already shows it. The extra substitution into derivative values is new.

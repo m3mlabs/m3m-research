@@ -1,0 +1,5 @@
+16	visible	H11 H15 C20 P24 P33	Canonicalizing the polynomial must preserve the pair and triple return forms. The ex=True example in current code already unpacks three results.
+17	visible	H5 C82 C85 P13 P14	Special value handling should leave precision-dependent tolerances for finite inputs instead of changing all comparisons to exact equality.
+18	visible	H33 C95 C203 P48	A grouped reduction uses the group dimension when none is provided. This avoids collapsing other dimensions and is explicit in the existing quantile path.
+19	visible	H12 C73 P28	Row truncation should leave the empty sentinel in place for an empty mapping. The window already contains that branch.
+20	visible	H17 C114 P51	Apply the operation to the first component of each dyadic argument and preserve the rest. The visible evalf method demonstrates the same representation.

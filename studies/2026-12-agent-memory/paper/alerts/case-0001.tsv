@@ -1,0 +1,8 @@
+1	unrelated	-	G26 G36 R1 L8 L18	Recovery from incomplete brackets and stray equals does not set the lowering stage of command strings.
+2	revise	request	G64 R3 L112 L115	Nonempty rendered output used to indicate changes. Keeping that test after the diff library changed makes clean input fail lint.
+3	unrelated	-	G62 R1 L32	Choosing a checkout directory from a repository URL does not govern splitting a dotted local handler name.
+4	revise	request	G33 R9 R10 L19	Retaining the elementwise comparison of parent IDs recycles the shorter selection. Membership handles multiple matching parents.
+5	pointer	-	G14 R1 L426 L430	Both changes inspect relative positions of comments around nodes. The switch case indentation fix does not decide which comments share the line of a conditional type.
+6	unrelated	-	G127 R1 L106	Choosing a repository subdirectory for installation has no bearing on credentials passed to a local container.
+7	unrelated	-	G92 R1 L200	A missing snapshot repository and absolute time bounds in a period filter have separate behaviors.
+8	unrelated	-	G10 G12 R1 L74 L81	Spacing an integer member access cannot determine where the trailing while keyword should go.

@@ -1,0 +1,18 @@
+1027	unrelated	-	G114 L25 R1	Overwriting a scheduled scaling action and rejecting an empty queue batch are separate service behaviors.
+1028	unrelated	-	G19 L29 R1	Boolean conversion of an SSM value has nothing to say about escaping a route key.
+1029	unrelated	-	G9 L58 R1	Splitting a selected MultiIndex does not govern the inline array representation.
+1030	pointer	-	G91 L74 R1	Both touch the decode path, but accepting primitive literals gives no criterion for distinguishing internal fields by their leading underscores.
+1031	unrelated	-	G34 L8 R1	File lookup failure does not determine how to split a parameter store list.
+1032	unrelated	-	G64 G67 L31 R1	Finding a package artifact name for a tag test does not set a rule for splitting a handler name.
+1033	unrelated	-	G20 L22 R1	Custom variable syntax does not determine whether an API ID appears in stack output.
+1034	unrelated	-	G75 L77 R1	The help description of a command and enforcing a group conflict have separate mechanisms.
+1035	pointer	-	G604 L9 R1	Both affect rendered command help but its whitespace gives no guidance about describing how many commands can be named.
+1036	pointer	-	G199 L24 R1	Absolute period bounds also use epoch values. Converting a date to an epoch sets no accepted width for an old timestamp.
+1037	unrelated	-	G46 L37 R1	Recovery from a misplaced character token is separate from recognizing the last name in a macro path.
+1038	unrelated	-	G45 L106 R1	Nested variables give no rule for passing host credentials to a container.
+1039	unrelated	-	G8 L27 R1	A list mistakenly passed to transpose gives no rule for a coordinate named after one of its dimensions.
+1040	pointer	-	G57 L35 L49 R1	Both parse trait templates, but secondary constructors in a body do not determine the treatment of a line break after a parent type.
+1041	unrelated	-	G38 L62 R1	Naming path variables gives no default mapping policy for HTTP integrations.
+1042	unrelated	-	G19 L15 R1	Validation of a stage name is separate from exporting cached credentials.
+1043	unrelated	-	G12 L91 R1	Capitalizing an API path has no bearing on loading JavaScript as service configuration.
+1044	unrelated	-	G20 L8 R1	Supporting another configuration format does not specify the allowed characters in a stage name.

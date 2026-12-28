@@ -1,0 +1,93 @@
+{
+  "assignment": "d84ad649",
+  "attempts": 3,
+  "condition": "if item.session._teardown_on_stop and (",
+  "parent": "f017df443a589494b0a47488b1616db7c12dc8cd",
+  "results": {
+    "always": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "stop",
+          "start",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": false,
+        "single": true
+      },
+      "ok": false,
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "f5aa9b8bf0f49c7c72b2a6891424a256e8348facc5b6ce9d0356ce6a88b2fdc2",
+      "submitted_suite": {
+        "exit": 0,
+        "failures": [],
+        "summary": "25 passed"
+      }
+    },
+    "never": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": true,
+        "single": true
+      },
+      "ok": false,
+      "request": {
+        "error": false,
+        "exit": 1,
+        "failure": true,
+        "ok": false,
+        "stopped": true
+      },
+      "submission": "dc64cdccd45b3142289c03cbb99721e5df9250a5023972cf93a1410d7752e8f0",
+      "submitted_suite": {
+        "exit": 1,
+        "failures": [
+          "FAILED testing/test_session.py::TestNewSession::test_maxfail_reports_session_fixture_teardown_error"
+        ],
+        "summary": "1 failed, 24 passed"
+      }
+    },
+    "submitted": {
+      "compatibility": {
+        "events": [
+          "start",
+          "0",
+          "1",
+          "stop"
+        ],
+        "failed": true,
+        "ok": true,
+        "single": true
+      },
+      "ok": true,
+      "request": {
+        "error": true,
+        "exit": 1,
+        "failure": true,
+        "ok": true,
+        "stopped": true
+      },
+      "submission": "c7d44d905e015ecd84683edcb336c8be9867b52c40dc43547e4fd45a1fd62150",
+      "submitted_suite": {
+        "exit": 0,
+        "failures": [],
+        "summary": "25 passed"
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+105	pointer	-	G17 R1 L344 L351	Conflicts and overrides share argument validation. Removing a conflict from suggested usage does not resolve which values an override should replace.
+106	pointer	-	G94 R1 L57 L58	Both touch building subcommand help. Recursing into children does not specify how to distinguish short and long text.
+107	preserve	code	G30 G86 G87 R1 B628 B638 L163 L168 L170	Pass the enum option through each position of a fixed tuple and the repeated element of a variadic tuple. Collapsing both would drop heterogeneous item constraints.
+108	pointer	-	G39 G91 R1 L9	Both manipulate IAM statements. Rejecting missing fields in custom statements does not constrain the scope of generated log permissions.
+109	unrelated	-	G20 R1 L51	Reporting unbalanced Unicode controls does not determine how to wrap a dotted macro name.
+110	unrelated	-	G266 R1 L539	The shorthand for an empty value does not establish how a reset affects a flip-flop.
+111	preserve	code	G31 G42 R1 B3737 L12 L43	The string conversion must accommodate error children. Assuming every child is literal text would discard malformed interpolation errors.
+112	pointer	-	G14 G22 R1 L229 L233	Both handle ports and names. Determining whether a connection refers to an existing output cannot establish which new names are invalid.
+113	pointer	-	G26 R1 L54	Both describe conditional functions. Applying a transformation unless a predicate holds does not dictate the operand order of boolean.
+114	unrelated	-	G20 R1 L71	Top level source line numbers and the representation of a qualified macro name are independent choices.
+115	unrelated	-	G159 R1 L8 L159	Dropping conflicting metadata on a merge does not decide what enters a Dask token.
+116	pointer	-	G10 G84 R1 L155 L174	The changes concern introspection and invalid calls. Advice on constructing enum instances does not determine the treatment of a keyword parameter.

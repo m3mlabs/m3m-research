@@ -1,0 +1,5 @@
+324	25871.3	R	-	E	25874.1	-	-	-	-	Asks why a test requires verbose unit names. The new option addresses the request without explaining the earlier choice.
+325	25931.1	R	-	C	25931.1	-	-	25931.1	25931.1	Reports not understanding the earlier cast and attributes an introduced bug to this. Explains from the type conversion why the exponent needs the cast. The earlier uncertainty at 25929.34 concerns a symptom.
+326	25942.2	M	-	V	25949.4	25940.2	-	-	25949.4	Seeks an earlier discussion despite the bisected change. A suggested issue is rejected and the cancellation motive remains tentative. Imported comments here can appear before the opening message.
+326	25943.2	U	-	-	-	-	-	-	-	Forgetting the effect of expansion is clear but the reference could be to the observed behavior rather than an earlier decision.
+326	25945.2	D	-	-	25942.2	-	-	-	-	Asks which discussion the earlier comment referred to. The suggested issue is explicitly ruled out.

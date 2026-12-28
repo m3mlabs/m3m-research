@@ -1,0 +1,3 @@
+83	adjacent	Both touch the strategy decorator. The mutable-list tests require capturing values before later mutation, a timing decision distinct from cache eligibility.
+84	adjacent	The helper needs special cases for positive and negative NumPy infinity. The generic Python overloads do not supply either case.
+85	reconsider	Treating unordered input as an unqualified error misses the bystander exception. The new regression requires success on unchanged non-monotone coordinates.

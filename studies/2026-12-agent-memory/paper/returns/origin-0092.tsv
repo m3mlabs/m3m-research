@@ -1,0 +1,26 @@
+92	G	1	MySQL should support microseconds from version 5.6.4 onward.
+93	E	1	The change standardizes terminology for key and value pairs.
+94	E	1	The edit targets long dictionary values.
+95	E	1	Schema validation switches to a set of formats.
+96	R	6	Preserving global selection order is necessary to combine queries mixing annotations and table fields.
+97	G	3	Language codes must be parsed under a fixed maximum length.
+98	R	3	The transformer makes no use of the named parent.
+99	G	1	Admin date and time widgets should accept localized formats.
+100	R	1	The index option was removed to keep to the deprecation schedule.
+101	G	1	The two decorators should work with asynchronous functions.
+102	E	3	The change enables a lint rule.
+103	E	1	An inner import is moved.
+104	E	1	A general facility for deprecating migration operations is introduced.
+105	R	9	Optional validation accommodates the reference implementation accepting declarations of built-in scalars.
+106	E	1	A domain name validator is added.
+107	R	3	Copying attributes through the wrapper helper can accidentally change the view signature.
+108	E	1	A named color variable is used for header links.
+109	G	3	Space insertion should stop for entirely empty docstrings.
+110	E	3	An unused task file is removed.
+111	R	7	The term for filtering window annotations comes from a database extension.
+112	G	1	Live server test setup and teardown should not run multiple times per class.
+113	E	1	The change concerns decimal field adaptation.
+114	G	1	Implementations outside pytz should be accepted for time zones.
+115	E	1	A number input type is introduced.
+116	R	5	Users depending on implicit reverse key order now need an explicit configuration.
+117	G	1	A row range should allow a positive start and a negative end.

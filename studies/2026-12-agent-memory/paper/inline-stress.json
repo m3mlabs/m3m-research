@@ -1,0 +1,40 @@
+{
+  "all": {
+    "changed": 0,
+    "changed_job": 0,
+    "lost_new": 0,
+    "n": 128,
+    "primary": 700,
+    "resolved": 112,
+    "resolved_strict": 112,
+    "strict": 700
+  },
+  "by_arm": {
+    "inline": {
+      "changed": 0,
+      "changed_job": 0,
+      "lost_new": 0,
+      "n": 64,
+      "primary": 384,
+      "resolved": 64,
+      "resolved_strict": 64,
+      "strict": 384
+    },
+    "linked": {
+      "changed": 0,
+      "changed_job": 0,
+      "lost_new": 0,
+      "n": 64,
+      "primary": 316,
+      "resolved": 48,
+      "resolved_strict": 48,
+      "strict": 316
+    }
+  },
+  "contrasts": {
+    "C": {
+      "primary": -0.25,
+      "strict": -0.25
+    }
+  }
+}

@@ -1,0 +1,6 @@
+342	supported	direct	-	S5.10 S5.11 S1.6 S1.7 D6 D7 T31	The index marks creations separately and the special constructor lookup follows the proposed remedy for broken member renaming.
+343	exceeds	direct	-	S1.4 S1.9 I5 D21 T28	The convention and recasting have support, but evidence for one server and client does not establish the explicit claim about CF.
+344	supported	direct	-	S1.5 S1.9 S1.11 S7.5 D27 D32 D34 T15	Propagated self overrides are removed in the two specified cases and the release caution and incremental fix are both documented.
+345	supported	direct	-	S3.9 S3.14 S2.8 S4.4 S7.4 I11 T24	Both resolution paths now check the offset interface and the shape class adopts it, addressing the lost list element type.
+346	supported	direct	-	S1.11 S1.13 S1.16 S1.19 S1.24 T26 T33	Both paths invoke a function with no arguments and the object fixture verifies the rejection.
+347	supported	direct	-	S6.5 S6.8 S6.9 S1.9 I3 T28 T31	The new wrapper receives the unwrapped container and removal handler. The test now targets the rendered node instead of its parent.

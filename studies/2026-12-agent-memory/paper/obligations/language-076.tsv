@@ -1,0 +1,1 @@
+76	76 P32456.34,32456.48 N D32480.2,32481.1 - The initial comparison includes empty zeros but never sorts them. Later the reviewer guards the call and the author handles empty inputs within the sorter. Both seek the same empty result.

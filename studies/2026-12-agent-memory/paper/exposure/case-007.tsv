@@ -1,0 +1,7 @@
+7	unrelated	-	E1 G8 G142 R1 L8 L82	Allowing a service object does not decide whether repeated handler names generate warnings.
+8	preserve	code	E1 G25 G30 G60 R1 B38 B43 L8 L9	The permission belongs under the default-role existence guard. Installing it unconditionally during the partition change could break custom roles again.
+9	unrelated	-	E1 G158 G366 R1 L26 L152	Skipping an unavailable interpreter is a runtime decision. Listing all configured sessions concerns the selection filter.
+10	revise	request	E1 G22 G23 R1 R148 R151 L11 L12 L16	The unconditional data access fails when the birth date is absent. The later change guards absence while retaining parsing for populated data.
+11	pointer	-	E1 G136 G151 R1 L8 L143	Interpreter discovery and command discovery both consult executable paths. A platform restriction on interpreters gives no rule for allowing an external command.
+12	revise	code	E1 G20 G21 R1 B5023 B5024 L89 L90 L91	The old comma test required an empty span. Preserving that exact result would defeat the new diagnostic that covers the offending character.
+13	preserve	code	E1 G56 G67 G451 R1 B337 B341 B1418 L92 L314	The generator distinguishes extensions attached to another component. Generating ordinary element options for every widget would also expose them on extensions excluded by the new guard.

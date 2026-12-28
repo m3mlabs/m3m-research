@@ -1,0 +1,6 @@
+132	P24453.1,24454.8,24455.8,24455.18	The mypy error gives the expected type and the example shows how to access variables. The stored representation is missing.
+133	N	No earlier event in this assignment.
+134	P25103.15,25103.17,25103.27,25103.33	The report points to the special case and an earlier commit without any mention of the sign invariant.
+138	N	No earlier event in this assignment.
+143	P25929.30,25929.32,25929.34 J25929.30,25929.32,25929.34	In 25929 the diff removes the int conversion and the very next line reports gmpy_gcd receiving Integer instead of mpz. Evidence of a failure under the change leaves room for other causes.
+144	P26029.1,26029.3,26029.4,26029.8 J26029.1,26029.3,26029.4	26029 explicitly lists the two extensions, with both expressions. The same comment proposes copying and adapting the tokenizer.

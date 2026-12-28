@@ -1,0 +1,13 @@
+27	F11	Removing a deprecated option broke rendering for historical migrations.
+28	F11	The expression type refactor chose a wrong positive integer output.
+29	F11	The change for customization introduced a thread safety problem.
+30	C01	The old stream parameter is removed after going unused since its creation.
+31	X00	The linked update belongs to the trustme package.
+32	F01	The join optimization produced wrong counts on non-primary target fields.
+33	X00	The pluggy release is the source of the ambiguous number.
+34	F01	Dropping key column introspection broke older SQLite migrations.
+35	C00	A log option for two containers is extended to the main container with a related reference.
+36	F11	The documentation correction missed an assertion denying availability in internal functions.
+37	C01	The library removal made a lint exclusion obsolete.
+38	F11	Annotation pruning and pushdown changes are blamed for a combined query count crash.
+39	X00	The number in the requests notes concerns URI handling, unrelated to checkout.

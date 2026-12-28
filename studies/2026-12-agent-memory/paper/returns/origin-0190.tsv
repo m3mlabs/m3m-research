@@ -1,0 +1,25 @@
+190	R	3	Delaying annotation until references resolve permits aggregation over a query with the same alias.
+191	R	4	Existing interpolation by the constraint generator rules out a second pass by the connection.
+192	G	1	The technical missing-page response should display the exception message.
+193	E	1	The admin change and view pages get subtitles.
+194	G	1	Three spatial functions should be available starting with MariaDB 11.7.
+195	E	1	Two savepoint capability flags and tests change.
+196	E	1	A constraint removal migration crashed on older MySQL versions.
+197	E	1	A metadata plugin is introduced and a possible requirement is struck out.
+198	R	3	Existing model field collections already exclude many-to-many fields.
+199	R	3	The new bulk insert strategy is expected to speed up literal-only values on PostgreSQL.
+200	G	7	An alignment failure should report the path.
+201	G	3	Expected failures should accept the new exception matchers.
+202	G	5	A template filter expression must parse numbers written in scientific notation.
+203	G	1	Cache the migration table check when the table exists.
+204	E	1	The change concerns safe handling of column aliases.
+205	E	1	The development server uses logging for request and response output.
+206	R	1	The temporary rollback keeps breaking changes out of a bugfix release.
+207	R	3	The installed dependency cannot read newer compressed metadata used by two distributions.
+208	R	13	Restricting the cleanup to directory structure reduces conflicts with open work.
+209	E	3	The build invokes a script using Python 3.
+210	E	1	Type names in the formatter documentation are clarified.
+211	G	1	Image fields without dimension fields should skip the initialization signal connection.
+212	G	1	Threads in simple test cases must not connect to the database.
+213	G	3	The package name must be URL encoded for the packages endpoint.
+214	E	1	Path handling moves to storage during filename generation.

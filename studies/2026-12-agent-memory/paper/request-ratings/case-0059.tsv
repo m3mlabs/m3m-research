@@ -1,0 +1,16 @@
+59	pointer	-	G24 G28 L73 L92 R1	Both touch translation defaults. Suppressing a value in the output hash does not determine how to visit nested calls in the lexer.
+60	unrelated	-	G15 L50 R1	The number of dead-letter targets does not influence how provider-independent local variables are set.
+61	pointer	-	G25 G55 L12 L39 L40 R1	Both involve expressions built on parse errors. Line propagation through the hook does not settle how many parts an incomplete command string can contain.
+62	pointer	-	G58 G60 L9 L20 R1	Both concern syntax diagnostics. Passing through the exception object does not specify how to report an extra comma.
+63	unrelated	-	G26 L64 R1	Access to scalar declarations supplies no decision about the direction of variable type compatibility for nullable arguments.
+64	unrelated	-	G36 L28 R1	A warning on importing dask is unrelated to missing-value behavior in an integer sum.
+65	unrelated	-	G27 L23 R1	Deep variable resolution does not constrain exporting an HTTP API identifier.
+66	preserve	code	G25 G118 B408 B409 L44 L50 R1	Add channel arguments inside the existing guarded install path. Running a separate conda command to set a channel could still invoke conda when a reused environment is explicitly skipping installs.
+67	unrelated	-	G238 L71 R1	Preserving emoji during decoding is independent of filtering directories in path traversal.
+68	unrelated	-	G22 L10 R1	Detecting chunked variables for netCDF output does not specify how a remote array's bytes should be interpreted.
+69	pointer	-	G9 L11 R1	Both address builds, but suggesting a sampling strategy for enums does not help resolve a recursive forward reference.
+70	pointer	-	G59 L38 R1	Both use extracted keys and defaults. A locale-dependent choice of default does not determine whether to decode JSX entities.
+71	revise	request	G38 G42 R16 R20 L47 L52	The reuse check queried real_prefix unconditionally. That fails for interpreters without it, so the comparison needs a fallback on both sides.
+72	unrelated	-	G44 L218 R1	Resolving deeply nested variables does not address partition-specific custom resource deployment.
+73	unrelated	-	G8 L62 R1	Excluding view methods during spec generation does not establish whether the OAuth callback URL should be absolute.
+74	pointer	-	G7 G20 L19 L31 R1	Both recover from malformed expressions, but marking an absent closer as trivia gives no rule for preserving an error node in operator position.

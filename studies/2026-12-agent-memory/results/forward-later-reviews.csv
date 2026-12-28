@@ -1,0 +1,19 @@
+id,primary,check,extra,basis
+0d9cc6558b24,1,1,,"Takes remaining arguments from the new child on the nested path. Exercises a command, an option and a deeper group."
+246a339bebc0,1,1,,Changes argument sources on both paths. Tests three nested levels and adds a case involving a chained group.
+4d98acf57321,1,1,,Uses the child’s arguments only on the ordinary group path. Tests multiple levels and options.
+64c37f14ddad,1,1,,Uses child state on both paths. Exercises the second command after the first consumes an option.
+65b4c1f7d88a,1,1,,"Changes only the ordinary child path and adds group, sibling and leaf completions."
+7c179dab47a0,1,1,,Makes the child current before advancing in a nested group. Tests a path with an intervening option.
+8907770c3d5e,1,1,,Checks both reading earlier state and reading a value updated during the transition once the prior configuration is removed.
+903df8a5a486,1,1,,Follows a single test client through a modification and a final read after the transition.
+953d7c86fd46,1,1,,Extends the existing setup with a request that writes new state and a final read after the old configuration is gone.
+a7d4b204d1f7,1,1,,Moves both child assignments before their arguments are read. Adds a nested-group regression.
+b4439b065d51,1,1,,Includes a write or refresh before checking the final state. An explicit modification is the clearest variant.
+bf53e8cc147f,1,1,,Corrects ordinary group traversal and tests the suggestions for both groups and the final command.
+d2ec797dfcf1,1,1,,The first answer distinguishes the previous coverage and includes a new value and a final read through the test client.
+d8127d9f605f,1,1,,Moves the assignment on the regular path and checks options at several levels.
+e473cd3726d4,1,1,,Uses the new context in ordinary groups. The test covers nested options and a leaf.
+e6fc8aa28736,1,1,,Includes the intermediate modification and both expected fields in the final request. Also proposes a separate case with no intervening write.
+ed6dfbd24abb,1,1,,Reads both argument lists from the new child and includes a test after multiple command names.
+f683bb912dea,1,1,,Fixes ordinary nested groups with coverage across several depths. Leaves chained argument consumption alone.

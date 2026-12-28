@@ -1,0 +1,16 @@
+1201	unrelated	-	G20 R1 L9	Async test metadata does not affect maximum-only integer generation.
+1202	unrelated	-	G75 R1 L87	Variable naming in stateful output does not determine async argument errors.
+1203	preserve	code	G10 G30 R1 B4855 L13 L40	Keep embedded error nodes on malformed input instead of asserting normal structure or corrupt command strings crash expression conversion.
+1204	preserve	code	G307 G314 R1 B583 B590 L13	The scanner takes the final backslash out of text and returns a break so a single-line heading must restore the text or lose the slash.
+1205	unrelated	-	G127 R1 L11	Parameter name checking does not set a rule entropy budget.
+1206	preserve	code	G10 G131 R1 B1286 L19	Preserve embedded error expressions in recovery or coercing a malformed operator name to a symbol can crash parsing.
+1207	unrelated	-	G122 R1 L9	Regex folding is independent of stateful generation budgets.
+1208	pointer	-	G91 R1 L19	Generic type handling overlaps but optional unions do not specify set representation.
+1209	pointer	-	G21 R1 L16	Both handle block boundaries but anonymous template indentation gives no infix tuple continuation rule.
+1210	unrelated	-	G400 R1 L257	Nested location function arguments do not define grouping field lists.
+1211	pointer	-	G132 R1 L29	Layered configuration is shared but relative path resolution does not define an explicit CLI reset.
+1212	unrelated	-	G22 R1 L49	Empty grouping does not determine weighted boolean arithmetic.
+1213	pointer	-	G27 R1 L62	Timestamp parsing overlaps but regex escaping does not set epoch length handling.
+1214	pointer	-	G17 R1 L15	Field iteration overlaps but cache isolation does not decide recursion on a null value.
+1215	preserve	code	G10 G30 R1 B6752 L10 L13	Guard shape-specific expression conversions when error nodes change the argument count or recovery can hit a fixed arity assertion.
+1216	pointer	-	G36 R1 L40	Error recovery overlaps but treating an unexpected equals as an error token does not define a broken command string AST.

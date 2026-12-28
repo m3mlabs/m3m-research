@@ -1,0 +1,1786 @@
+{
+  "changed_records": 34,
+  "changed_returns": [
+    {
+      "change": "added",
+      "channel": "query",
+      "dated": [
+        "site",
+        1,
+        8
+      ],
+      "id": "c6f457a73db40e4b113497883bd330e0dcec28d1",
+      "original": null,
+      "path": 1498,
+      "policy": "forward",
+      "project": "vyperlang/vyper",
+      "source": "1c3809b3f6df8591e55a1e7ef12e4315329f3fb1",
+      "target": false
+    }
+  ],
+  "changed_returns_by_type": {
+    "added": 1
+  },
+  "changed_target_positions": [],
+  "dated_mismatches": 0,
+  "former_mismatches": [
+    {
+      "id": "80fe2f439102dc748ff8ddd661d94935915bd3e7",
+      "lookup": [
+        0,
+        8
+      ],
+      "policy": "enriched",
+      "project": "django/django",
+      "show": [
+        1,
+        8
+      ]
+    },
+    {
+      "id": "aa73c1edd3a7c1d61abe986fe4b8d172f1b54e1e",
+      "lookup": [
+        4,
+        6
+      ],
+      "policy": "enriched",
+      "project": "pydata/xarray",
+      "show": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "371fcfb4685457a73c8898d968795e0d0aa5aaef",
+      "lookup": [
+        1,
+        8
+      ],
+      "policy": "enriched",
+      "project": "pydata/xarray",
+      "show": [
+        0,
+        8
+      ]
+    }
+  ],
+  "lookups": {
+    "enriched": 2722,
+    "forward": 2722
+  },
+  "sides": [
+    {
+      "dated": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "d18164c338c739668c82a5c080cbc12766322a5a",
+      "project": "apple/swift-argument-parser",
+      "side": 2,
+      "source": "4f680a7e9c702b6a1086f891a9520b4320a664ca"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 19,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 18,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "d18164c338c739668c82a5c080cbc12766322a5a",
+      "project": "apple/swift-argument-parser",
+      "side": 3,
+      "source": "4f680a7e9c702b6a1086f891a9520b4320a664ca"
+    },
+    {
+      "dated": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "d18164c338c739668c82a5c080cbc12766322a5a",
+      "project": "apple/swift-argument-parser",
+      "side": 4,
+      "source": "4f680a7e9c702b6a1086f891a9520b4320a664ca"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 19,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 18,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "d18164c338c739668c82a5c080cbc12766322a5a",
+      "project": "apple/swift-argument-parser",
+      "side": 5,
+      "source": "4f680a7e9c702b6a1086f891a9520b4320a664ca"
+    },
+    {
+      "dated": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "d18164c338c739668c82a5c080cbc12766322a5a",
+      "project": "apple/swift-argument-parser",
+      "side": 6,
+      "source": "4f680a7e9c702b6a1086f891a9520b4320a664ca"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 19,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 18,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "d18164c338c739668c82a5c080cbc12766322a5a",
+      "project": "apple/swift-argument-parser",
+      "side": 7,
+      "source": "4f680a7e9c702b6a1086f891a9520b4320a664ca"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 7,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 2,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "id": "3ebc2aee49b04efbe79c10f59143b3536e1fabe7",
+      "project": "argoproj/argo",
+      "side": 3,
+      "source": "ece9e9007a63971d73ebe7b81bd755fe22913e39"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 7,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 2,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "id": "3ebc2aee49b04efbe79c10f59143b3536e1fabe7",
+      "project": "argoproj/argo",
+      "side": 4,
+      "source": "ece9e9007a63971d73ebe7b81bd755fe22913e39"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 7,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 2,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "id": "3ebc2aee49b04efbe79c10f59143b3536e1fabe7",
+      "project": "argoproj/argo",
+      "side": 5,
+      "source": "ece9e9007a63971d73ebe7b81bd755fe22913e39"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 7,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 2,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "id": "3ebc2aee49b04efbe79c10f59143b3536e1fabe7",
+      "project": "argoproj/argo",
+      "side": 7,
+      "source": "ece9e9007a63971d73ebe7b81bd755fe22913e39"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 5,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "id": "80fe2f439102dc748ff8ddd661d94935915bd3e7",
+      "project": "django/django",
+      "side": 4,
+      "source": "bcf7e9a9fe037eff4d5dea0cdd8c35104590e1a8"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 6,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "80fe2f439102dc748ff8ddd661d94935915bd3e7",
+      "project": "django/django",
+      "side": 5,
+      "source": "bcf7e9a9fe037eff4d5dea0cdd8c35104590e1a8"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "8ad3e80e88201f4c557f6fa79fcfc0f8a0961830",
+      "project": "django/django",
+      "side": 7,
+      "source": "58cd4902a71a3695dd6c21dc957f59c333db364c"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 9,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 4,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "fac26684fd6228669a38104502a2f7b76340ebd2",
+      "project": "django/django",
+      "side": 2,
+      "source": "269e921756371bee6d35a967bc2ffe84d1ae39eb"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 53,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 32,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "9ba2e8821fd88205f029b0e515015ddfb938ba12",
+      "project": "django/django",
+      "side": 5,
+      "source": "38f1fe3b35c212136d959538a309c33bf2d340a9"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e79ae5c317c4fe94c9ed9593309c07d9cf3bbbdf",
+      "project": "django/django",
+      "side": 3,
+      "source": "47ddd6a4082d55d8856b7e6beac553485dd627f7"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e79ae5c317c4fe94c9ed9593309c07d9cf3bbbdf",
+      "project": "django/django",
+      "side": 4,
+      "source": "47ddd6a4082d55d8856b7e6beac553485dd627f7"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e79ae5c317c4fe94c9ed9593309c07d9cf3bbbdf",
+      "project": "django/django",
+      "side": 5,
+      "source": "47ddd6a4082d55d8856b7e6beac553485dd627f7"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e79ae5c317c4fe94c9ed9593309c07d9cf3bbbdf",
+      "project": "django/django",
+      "side": 6,
+      "source": "47ddd6a4082d55d8856b7e6beac553485dd627f7"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 2,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "8e3b1cf098018b4632de63c359ef6d761e92ec04",
+      "project": "django/django",
+      "side": 2,
+      "source": "f9698c43918c118a29516cbef4e23c197eb2dc25"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "8e3b1cf098018b4632de63c359ef6d761e92ec04",
+      "project": "django/django",
+      "side": 8,
+      "source": "f9698c43918c118a29516cbef4e23c197eb2dc25"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 12,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 10,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "id": "c35b81b864ffa84751bac7d73046840f576491f9",
+      "project": "django/django",
+      "side": 2,
+      "source": "3caf957ed5eaa831a485abcb89f27266dbf3e82b"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "f5df7ed7e62585c7d0289a88a327dab8d608efcf",
+      "project": "django/django",
+      "side": 1,
+      "source": "46c7707e50400e237cbd774a31ad801669ca3905"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "f5df7ed7e62585c7d0289a88a327dab8d608efcf",
+      "project": "django/django",
+      "side": 2,
+      "source": "46c7707e50400e237cbd774a31ad801669ca3905"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 71,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 40,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "f4e592e3837f0625bf5327cc8ce8444279b4deb3",
+      "project": "django/django",
+      "side": 3,
+      "source": "22da5f8817ffff3917bcf8a652dce84f382c9202"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "ddf321479b0e006bc4efafe57726d54869f38c14",
+      "project": "django/django",
+      "side": 1,
+      "source": "715ccfde24f9f2b7f6710429370a1eff3c78fc2a"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "0db0a25d8421ff7fda7ef2c5999b263261b04d93",
+      "project": "django/django",
+      "side": 2,
+      "source": "0c7633178fa9410f102e4708cef979b873bccb76"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "0db0a25d8421ff7fda7ef2c5999b263261b04d93",
+      "project": "django/django",
+      "side": 3,
+      "source": "0c7633178fa9410f102e4708cef979b873bccb76"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 3,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "0db0a25d8421ff7fda7ef2c5999b263261b04d93",
+      "project": "django/django",
+      "side": 4,
+      "source": "0c7633178fa9410f102e4708cef979b873bccb76"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "0a3c6fe6b2c43b0bb90cb9df3840dcb70edc22a1",
+      "project": "django/django",
+      "side": 2,
+      "source": "0c7633178fa9410f102e4708cef979b873bccb76"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "0a3c6fe6b2c43b0bb90cb9df3840dcb70edc22a1",
+      "project": "django/django",
+      "side": 3,
+      "source": "0c7633178fa9410f102e4708cef979b873bccb76"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 3,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "0a3c6fe6b2c43b0bb90cb9df3840dcb70edc22a1",
+      "project": "django/django",
+      "side": 4,
+      "source": "0c7633178fa9410f102e4708cef979b873bccb76"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "c7ba2e3cbb478d5337dc160610e4b05d062e8a03",
+      "project": "django/django",
+      "side": 1,
+      "source": "7b2f2e74adb36a4334e83130f6abc2f79d395235"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 173,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 168,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "60a9c70496e5d7b971928ce3da5b47c8836a4def",
+      "project": "django/django",
+      "side": 1,
+      "source": "34bd3ed944bf38792c631b55e581963d44d52284"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "370909c484631a16a1f9786cc620211557f2d86c",
+      "project": "getmoto/moto",
+      "side": 2,
+      "source": "a7f3b367b48040270bf9af5c7f3f905d5a85c93a"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "c9ddc5f348d9911b02aacef642331066318bed71",
+      "project": "joshuakgoldberg/template-typescript-node-package",
+      "side": 1,
+      "source": "c7a0881d339953c127f169ee90a4eed59d6d67af"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 3,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "c9ddc5f348d9911b02aacef642331066318bed71",
+      "project": "joshuakgoldberg/template-typescript-node-package",
+      "side": 2,
+      "source": "c7a0881d339953c127f169ee90a4eed59d6d67af"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 9,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "c9ddc5f348d9911b02aacef642331066318bed71",
+      "project": "joshuakgoldberg/template-typescript-node-package",
+      "side": 3,
+      "source": "c7a0881d339953c127f169ee90a4eed59d6d67af"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "55d83ddf651608de6a12f4c2d8cbe0ab9716dac5",
+      "project": "joshuakgoldberg/template-typescript-node-package",
+      "side": 1,
+      "source": "6ea80114fcb1f96e16b95f44ef14c2bab5c0fc88"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 3,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "aecf5c75ffc74d5a9f96553edb1c28aef4476d06",
+      "project": "phoenixframework/phoenix",
+      "side": 3,
+      "source": "3db60a5edf63faf55d5f6c0702657929572c6e00"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "18521490b0b933d7f64db02b47700a3b9cc4892d",
+      "project": "phoenixframework/phoenix",
+      "side": 2,
+      "source": "dad413ff2f944649073a022b7cb958f5a67ce157"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "62339b6729b59e837241d0a1562a88f0229cd7bd",
+      "project": "phoenixframework/phoenix",
+      "side": 2,
+      "source": "85b44b1e154f0f33a3ddd7c076e18cc913e72143"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 6,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "5e2bb528e09df368ed7dea6b7fb9c53e799a569f",
+      "project": "psf/black",
+      "side": 1,
+      "source": "6aef6c9d458e8df88f510e94c18f216232b6a786"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "5e2bb528e09df368ed7dea6b7fb9c53e799a569f",
+      "project": "psf/black",
+      "side": 2,
+      "source": "6aef6c9d458e8df88f510e94c18f216232b6a786"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 6,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "5e2bb528e09df368ed7dea6b7fb9c53e799a569f",
+      "project": "psf/black",
+      "side": 3,
+      "source": "6aef6c9d458e8df88f510e94c18f216232b6a786"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 6,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "5e2bb528e09df368ed7dea6b7fb9c53e799a569f",
+      "project": "psf/black",
+      "side": 4,
+      "source": "6aef6c9d458e8df88f510e94c18f216232b6a786"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 6,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "5e2bb528e09df368ed7dea6b7fb9c53e799a569f",
+      "project": "psf/black",
+      "side": 5,
+      "source": "6aef6c9d458e8df88f510e94c18f216232b6a786"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 50,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 29,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e462ae3b25e515bd4670188c16ec0575b83cc601",
+      "project": "pydata/xarray",
+      "side": 1,
+      "source": "656f8bd05e44880c21c1ad56a03cfd1b4d0f38ee"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 49,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 30,
+        "lines": 0,
+        "relocated": null,
+        "state": "ambiguous"
+      },
+      "id": "371fcfb4685457a73c8898d968795e0d0aa5aaef",
+      "project": "pydata/xarray",
+      "side": 1,
+      "source": "a7fb5a9fa1a2b829181ea9e4986b959f315350dd"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "371fcfb4685457a73c8898d968795e0d0aa5aaef",
+      "project": "pydata/xarray",
+      "side": 3,
+      "source": "a7fb5a9fa1a2b829181ea9e4986b959f315350dd"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "371fcfb4685457a73c8898d968795e0d0aa5aaef",
+      "project": "pydata/xarray",
+      "side": 4,
+      "source": "a7fb5a9fa1a2b829181ea9e4986b959f315350dd"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "371fcfb4685457a73c8898d968795e0d0aa5aaef",
+      "project": "pydata/xarray",
+      "side": 5,
+      "source": "a7fb5a9fa1a2b829181ea9e4986b959f315350dd"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "371fcfb4685457a73c8898d968795e0d0aa5aaef",
+      "project": "pydata/xarray",
+      "side": 6,
+      "source": "a7fb5a9fa1a2b829181ea9e4986b959f315350dd"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "371fcfb4685457a73c8898d968795e0d0aa5aaef",
+      "project": "pydata/xarray",
+      "side": 8,
+      "source": "a7fb5a9fa1a2b829181ea9e4986b959f315350dd"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "ad5140491f9d670f9229db1935250bf6c55aa246",
+      "project": "pydata/xarray",
+      "side": 1,
+      "source": "17358922d480c038e66430735bf4c365a7677df8"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "ad5140491f9d670f9229db1935250bf6c55aa246",
+      "project": "pydata/xarray",
+      "side": 2,
+      "source": "17358922d480c038e66430735bf4c365a7677df8"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "missing"
+      },
+      "id": "ad5140491f9d670f9229db1935250bf6c55aa246",
+      "project": "pydata/xarray",
+      "side": 8,
+      "source": "17358922d480c038e66430735bf4c365a7677df8"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "aa73c1edd3a7c1d61abe986fe4b8d172f1b54e1e",
+      "project": "pydata/xarray",
+      "side": 2,
+      "source": "76d5c0c075628475b555997b82c55dd18a34936e"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "aa73c1edd3a7c1d61abe986fe4b8d172f1b54e1e",
+      "project": "pydata/xarray",
+      "side": 4,
+      "source": "76d5c0c075628475b555997b82c55dd18a34936e"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": true,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "aa73c1edd3a7c1d61abe986fe4b8d172f1b54e1e",
+      "project": "pydata/xarray",
+      "side": 7,
+      "source": "76d5c0c075628475b555997b82c55dd18a34936e"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 4,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 2,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "5c22af4c74052178f5f5d44e4f2322e7bbc17684",
+      "project": "pydata/xarray",
+      "side": 1,
+      "source": "ab5b16288b23108bfedaf8229e5fde18691a5826"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "a16f7d0aa2b5b6a505b65788d0a84bcfef4d3c8c",
+      "project": "tobymao/sqlglot",
+      "side": 4,
+      "source": "06d7f9e7a969428b9716ace1ced7b431ff0f8c18"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "463c015289c5098641d208265f0902e4ea6e7c43",
+      "project": "tobymao/sqlglot",
+      "side": 6,
+      "source": "35ba6a77eebdd382d1147707e2e2264bdd192de7"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "463c015289c5098641d208265f0902e4ea6e7c43",
+      "project": "tobymao/sqlglot",
+      "side": 7,
+      "source": "35ba6a77eebdd382d1147707e2e2264bdd192de7"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 3,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e4d2ea50bdbbe8c38a2d69b43810bc21d48638b3",
+      "project": "tobymao/sqlglot",
+      "side": 1,
+      "source": "20b745a871fe6048c210dda53cbe918c1d9b6a84"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "moved"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e4d2ea50bdbbe8c38a2d69b43810bc21d48638b3",
+      "project": "tobymao/sqlglot",
+      "side": 2,
+      "source": "20b745a871fe6048c210dda53cbe918c1d9b6a84"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 3,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e4d2ea50bdbbe8c38a2d69b43810bc21d48638b3",
+      "project": "tobymao/sqlglot",
+      "side": 4,
+      "source": "20b745a871fe6048c210dda53cbe918c1d9b6a84"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "e4d2ea50bdbbe8c38a2d69b43810bc21d48638b3",
+      "project": "tobymao/sqlglot",
+      "side": 5,
+      "source": "20b745a871fe6048c210dda53cbe918c1d9b6a84"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 28,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 9,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "ad2c98d771a9818a521e15e26dbea3833ed0295a",
+      "project": "tobymao/sqlglot",
+      "side": 8,
+      "source": "8256e08e55bb12ac3598e2b1f936e5ef380e2cf8"
+    },
+    {
+      "dated": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 15,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": true,
+        "cause": null,
+        "different": false,
+        "files": 10,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "694f001af88a50c3f049db09f0dfa45f9a6d6f0b",
+      "project": "vyperlang/vyper",
+      "side": 2,
+      "source": "7bdebbf12798ccda4285653f630c1a6b1d4af5b8"
+    },
+    {
+      "dated": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 1,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "former": {
+        "candidate": false,
+        "cause": null,
+        "different": false,
+        "files": 0,
+        "lines": 0,
+        "relocated": null,
+        "state": "broken"
+      },
+      "id": "bb45f5081a41129ad64a943a96b9a9ada6d8d399",
+      "project": "vyperlang/vyper",
+      "side": 3,
+      "source": "ebe3c0ccfc2a6935dfab10372625d68e8292b4f6"
+    }
+  ],
+  "transitions": {
+    "ambiguous/ambiguous": 6,
+    "broken/ambiguous": 3,
+    "broken/broken": 25,
+    "broken/moved": 9,
+    "missing/ambiguous": 7,
+    "missing/moved": 20,
+    "moved/ambiguous": 1
+  }
+}

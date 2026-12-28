@@ -1,0 +1,22 @@
+93	G	1	The tokenizer should skip lines containing only a slash and whitespace.
+94	G	1	Check for multiple template tag modules with the same name.
+95	E	1	The project removes uses of type helpers from six.
+96	G	1	Pull requests should receive a coverage summary.
+97	G	1	For Http404 the debug page should show the URL patterns attempted.
+98	R	3	Limiting large allocations aims to prevent pointer calculation overflow.
+99	R	3	Widespread use of pip made the manual removal instructions obsolete.
+100	R	39	The action changes seek to avoid possible template injection.
+101	E	3	The project adopts comprehension lint rules.
+102	R	5	Testing zero in the modulo tests causes a floating point exception.
+103	E	1	Use of a deprecated module ends.
+104	E	1	The fix concerns reading nulls in LayerMapping.
+105	E	1	The admin uses updated icons.
+106	G	5	Warn when character array dimension names or lengths may change.
+107	E	1	Support ends for GEOS 3.4.
+108	R	5	The reverted change lost coverage for asynchronous methods.
+109	E	1	Development moves to Pixi.
+110	R	5	The library mishandled an alias used as a YAML key.
+111	G	1	The test command should accept automatic parallelism.
+112	E	1	The change replaces a use of flatMap.
+113	R	9	Python 3.12 deprecates a constant field so the change removes its use.
+114	R	4	The version range keeps name casing consistent across both distribution formats.

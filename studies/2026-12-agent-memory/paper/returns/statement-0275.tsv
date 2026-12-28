@@ -1,0 +1,22 @@
+275	E	1	The change removes self from classes.
+276	R	5	Tailwind 4.0.9 allows the icon plugin to work.
+277	E	1	Search previews use an anchor.
+278	R	3	Treating warnings as errors makes the new coverage warning fatal on Python 3.14.
+279	E	1	Release notes get a union merge attribute.
+280	G	1	Spark and Databricks should support DATE_ADD.
+281	G	1	The test client should follow redirects to a domain root even without a trailing slash.
+282	G	1	Keyboard focus should visit filters before the table.
+283	G	1	The timestamp column should store values in UTC.
+284	G	1	Queries performed at import should trigger a runtime warning.
+285	R	11	Empty parameters leave the placeholder without signatures and thus outside the dependency graph.
+286	R	9	Cancellation on disconnect is needed to stop expensive queries when a connection breaks.
+287	G	1	Admin search should allow quoted phrases.
+288	G	7	Calendar extraction should raise an error on cftime.
+289	R	11	Spark 3 and later reject single digits for the two-digit month and day pattern.
+290	R	7	Limiting the pool to two threads is intended to avoid oversubscription.
+291	G	1	Axis naming should match the subplots convention.
+292	G	1	Serve static files on loops lacking sendfile.
+293	G	1	Split docstrings only on newline characters.
+294	R	1	Starting at zero for an empty page agrees with the ending index.
+295	R	3	A method-level parameter required every implementation to accept any model subtype.
+296	E	1	Builds now use a temporary directory.

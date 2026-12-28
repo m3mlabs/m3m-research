@@ -1,0 +1,18 @@
+325	pointer	-	G522 L263 L270 R1	The member body generator handles both features but the choice of separator cannot determine quoting consistency.
+326	unrelated	-	G8 L10 R1	Indexing with a scalar array is independent of counting nonmissing entries across axes.
+327	preserve	code	G24 G95 B448 L35 L37 R1	Attribute expressions are valid on the iterable side of a loop. Applying the new Name restriction there instead of to the target would reject nested array traversal.
+328	unrelated	-	G9 L23 R1	An instance state reason supplies no image filtering rule.
+329	preserve	code	G16 G60 B4753 B4754 L36 L47 R1	Source locations use byte offsets and allow a position just past the text. Resetting the offset of an extracted source fragment would misplace diagnostics.
+330	pointer	-	G107 L18 R1	Another template illustrates scaffolding without specifying Azure's TypeScript conventions.
+331	unrelated	-	G25 L52 R1	Decoding formatter defaults does not determine how to aggregate processing errors.
+332	unrelated	-	G83 L312 R1	Module definition deduplication does not govern operations on unassembled structures.
+333	pointer	-	G9 L9 R1	Both use type inference but inferring nullable arguments supplies no compatibility test for generic subclasses.
+334	pointer	-	G84 L11 R1	Array operations are shared but collapsing an assignment does not determine selection semantics.
+335	unrelated	-	G53 L8 R1	A C++ operator has no connection to the choice of HTML line numbering.
+336	unrelated	-	G96 L8 R1	The type of an exception for invalid syntax does not define how command literals are represented.
+337	unrelated	-	G43 L20 R1	Authorizer naming and reusing a REST API identifier are separate gateway configuration choices.
+338	unrelated	-	G38 L137 R1	Normalizing an API path cannot determine whether to request S3 transfer acceleration.
+339	pointer	-	G12 L36 R1	The earlier publishing example supplies context without deciding which JVM version metadata to export.
+340	unrelated	-	G11 L9 R1	Gateway name normalization and partition-aware log comparisons use different inputs.
+341	unrelated	-	G38 L15 R1	Variable URL segments give no validation rule for a service object.
+342	pointer	-	G34 L49 R1	Both affect failing examples, but a separate score report does not determine iteration order inside the printed input.

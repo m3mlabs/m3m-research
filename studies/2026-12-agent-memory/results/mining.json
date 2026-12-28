@@ -1,0 +1,38 @@
+{
+  "revision": "f169a922155f3966192aac1fd06ef83c2b52f457",
+  "first": "fb2a74d1ba4e5706519b34ad54925a8d1e17fe54",
+  "earlier_commits": 100,
+  "horizon": 20,
+  "touches_rust": 37,
+  "any_repeat": 32,
+  "no_repeat": 5,
+  "with_different_issue": 26,
+  "candidate_pairs": {
+    "different": 84,
+    "same": 36
+  },
+  "overlap_by_pair": {
+    "different": {
+      "near": 8,
+      "direct": 21,
+      "file_only": 55
+    },
+    "same": {
+      "direct": 21,
+      "file_only": 13,
+      "near": 2
+    }
+  },
+  "strongest_per_earlier_commit": {
+    "different": {
+      "direct": 8,
+      "near": 3,
+      "file_only": 15
+    },
+    "same": {
+      "direct": 14,
+      "file_only": 5,
+      "near": 1
+    }
+  }
+}

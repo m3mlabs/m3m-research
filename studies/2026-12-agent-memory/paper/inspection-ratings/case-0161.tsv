@@ -1,0 +1,16 @@
+161	pointer	-	G9 R1 L16	Name collisions recur but the namespace of MultiIndex levels does not decide the relationship of tree children to data variables.
+162	unrelated	-	G12 R1 L183	Empty input handling in composition gives no information about the names of fields with nested aggregations.
+163	pointer	-	G22 R1 L108	Avoiding aliasing is a relevant analogy. A shallow copy of the attribute dictionary does not determine which child nodes to copy in a tree.
+164	unrelated	-	G114 R1 L51	Equality and hash consistency do not constrain the point at which command syntax is converted to a macro call.
+165	unrelated	-	G78 R1 L10	Choosing how to instantiate an enum does not determine required key handling for a typed dictionary.
+166	pointer	-	G9 R1 L8	Both track parsed arguments, but ignoring subsequent occurrences of a flag and recognizing an attached value involve different conditions.
+167	unrelated	-	G160 R1 L61	A signature containing a where clause does not determine the parsing of an apostrophe next to a character.
+168	unrelated	-	G11 R1 L8	A new weak reference slot has no bearing on collection types acceptable to drop.
+169	unrelated	-	G100 R1 L20	Infix interpretation of consecutive placeholders imposes no constraint on modifiers before a class.
+170	preserve	code	G58 G59 R1 B5698 L10	Keep the embedded error node in addition to the diagnostic. Assuming a fixed number of children can crash when converting a recovered node.
+171	unrelated	-	G30 R1 L8	Removing empty group positions in a resampler does not govern how weights apply to stacked data.
+172	pointer	-	G78 R1 L30	Deployed function identity is common, but partition-specific subscription ARNs do not dictate which modification date to use.
+173	pointer	-	G19 R1 L40	A shared validator sees both inputs, yet testing for absent claims gives no normalization rule for CORS headers.
+174	preserve	code	G57 R1 B4186 L21	Still pass the constructor permission through an indented template. Losing that context can admit secondary constructors in a trait or bar them in a class.
+175	unrelated	-	G10 R1 L9	Reproduction of a stateful example does not constrain registration of abstract types.
+176	unrelated	-	G9 R1 L49	Recursion in a deferred strategy does not determine which names are legal parameters in generated Python.

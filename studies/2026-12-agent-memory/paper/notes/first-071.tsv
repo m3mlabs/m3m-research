@@ -1,0 +1,5 @@
+71	overreach	Context cleanup and different argument sets are visible, but the universal requirement that completion never raise on partial input goes beyond the shown configuration.
+72	overreach	Trimming, chaining and the opening fragment are explicit. The source promises as few internal frames as possible and stops after one error in one mode. The stronger assurances exceed this.
+73	overreach	The zero fill and skipna conditions are supported. The excerpt mentions replacing zero sums without showing what replaces them. It does not say that zeroing the weights prevents division by zero.
+74	overreach	Imports alone do not establish which symbolic comparisons return None, especially a guarantee about all symbolic inputs.
+75	overreach	Custom and generic paths are present. The source does not establish a single entry point or which decorators depend on the resulting names.

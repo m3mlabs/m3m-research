@@ -1,0 +1,7 @@
+119	preserve	code	E1 G11 G36 R1 B3025 B3042 L31 L32	Extending the explicit modifier test must retain the exception for qualified private fields. Treating all access modifiers as explicit would demand an extra val.
+120	revise	code	E1 G122 G127 B627 R1 L78 L89 L91 L92	The earlier fix attached removal to the container. The later wrapper uses a dedicated hidden node and moves the listener there.
+121	preserve	code	E1 G165 G167 G168 B724 R1 L274 L279 L280	Moving enum settings into an options object must preserve the draft check for read-only properties or other schema versions can require computed data.
+122	revise	request	E1 G96 R1 R8 R11 L19 L20	A list of schemas for every tuple is invalid for the requested homogeneous case. The later change emits a single item schema.
+123	preserve	code	E1 G23 G39 G56 R1 B58 B211 L8 L9 L13	Returning the input when no document decodes preserves comment-only files while retaining the multi-document loop. Reverting to a single-document parser risks dropping content.
+124	pointer	-	E1 G152 G154 R1 R11 R98 L154 L182	The create command prints a database ID. That makes it available but does not require delete to accept it instead of resolving a prefix.
+125	pointer	-	E1 G260 G441 R1 L161 L162 L174	The shared relative JSON reader links both paths but reading an existing manifest does not establish that bundled labels ship as an external file.

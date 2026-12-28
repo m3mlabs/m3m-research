@@ -1,0 +1,7 @@
+168	preserve	code	E1 G100 G173 B641 R1 L58 L61	Moving to a shared arguments helper must retain the older literal value fallback or the enum can lose allowed values on earlier runtimes.
+169	revise	request	E1 G36 B221 R1 R34 L35 L36 L86	Fixing the function name left a hard-coded partition. Using it for another partition makes an unchanged subscription appear different.
+170	preserve	code	E1 G9 G58 B3783 R1 L460 L463	The translator must recognize an exact Ref key. Accepting every state name with that prefix can misclassify an ordinary state as a reference.
+171	revise	code	E1 G12 G13 B38 R1 L7 L8 L11 L15 L17	The early rejection based on error position now needs an exception for unfinished multiline comments. Otherwise a valid continuation can look like a hard error.
+172	preserve	code	E1 G70 G72 G73 B3721 R1 L99 L100	Reading the validated signature still supplies the parameter defaults needed for optional inference. Switching to annotations alone would lose that evidence.
+173	pointer	-	E1 G13 G19 R1 L15 L21	Default runtime variables share the local invocation environment but do not determine whether an absent credential field should be added.
+174	preserve	code	E1 G11 G144 B182 B188 R1 L8 L15	Double-underscore storage for the new class option avoids reserving another single-underscore name that a user can have declared as a field.

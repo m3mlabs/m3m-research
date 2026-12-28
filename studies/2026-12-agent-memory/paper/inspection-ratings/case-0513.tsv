@@ -1,0 +1,16 @@
+513	preserve	code	G9 R1 B711 L21	Keep checking whether the next token permits leading infix before suppressing outdent or a standalone operator can absorb a new statement.
+514	preserve	code	G18 R1 B786 L31	Append enum validation after the existing positional arguments or to_json will pass the old validation flag to the wrong parameter.
+515	unrelated	-	G8 R1 L13	Recognition of tagged template calls does not determine escaping of child JSX text.
+516	unrelated	-	G11 R1 L8	Distributed execution does not set custom inline unit rendering.
+517	unrelated	-	G62 R1 L44	Validator exclusivity is independent of counting explicit arguments for help.
+518	preserve	code	G12 G46 R1 B72 L9 L13	Retain guarded defaults lookup while changing key derivation or a spread attribute can break extraction of the supplied default.
+519	unrelated	-	G10 R1 L11	Unicode regex case folding does not choose a strategy for enums.
+520	pointer	-	G9 R1 L66	Soft modifier recognition is shared but enabling transparent classes does not imply erased is allowed on constructor parameters.
+521	unrelated	-	G9 R1 L9	Recursion caps do not define handling of evicted entries.
+522	unrelated	-	G43 R1 L96	Changing a heading link title does not govern code line number styles.
+523	unrelated	-	G9 R1 L143	Reporting high scores does not set a safe recursion depth for type resolution.
+524	unrelated	-	G37 R1 L94	A restriction on master-only connections does not specify missing repository errors.
+525	unrelated	-	G99 R1 L19	Concurrent strategy construction does not determine which indices a slice can sample.
+526	unrelated	-	G24 R1 L12	The required variable after catch does not control the conversion of equals to keyword arguments.
+527	revise	code	G16 G17 R1 B791 L9	Stripping spaces only from the container can leave a spaced fallback unmatched so normalize the replacement target too.
+528	unrelated	-	G19 R1 L53	An anonymous template self type does not set the grammar of qualified this in an export.

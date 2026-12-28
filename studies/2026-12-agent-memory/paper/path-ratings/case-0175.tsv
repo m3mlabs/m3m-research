@@ -1,0 +1,12 @@
+175	unrelated	-	E1 G38 R1 L13	API Gateway path variable naming does not govern multi-value header delivery on ALB.
+176	pointer	-	E1 G11 R1 L33	Both rely on comment positions, but blank lines before switch cases do not set the parentheses rule for an arrow parameter.
+177	pointer	-	E1 G9 R1 L31	Removing multiple coordinate names during update does not establish whether multidimensional coordinates may share a dimension name.
+178	unrelated	-	E1 G24 R1 L15	Catch specifier syntax does not determine how trailing trivia affects the end position.
+179	revise	code	E1 G13 R1 B3023 B3042 L31	Counting every remaining modifier as explicit would incorrectly require val on an erased parameter. Erased joins the exceptions.
+180	pointer	-	E1 G96 R1 L9 L23	Parser error translation is adjacent to the new diagnostic but does not choose which catch expressions are legal.
+181	preserve	code	E1 G28 R1 B1402 L9	Keep credentials resolved through the profile precedence chain when overriding a region. Reconstructing credentials from service settings alone could discard the CLI override.
+182	unrelated	-	E1 G110 R1 L31	Multiple variables in declarations do not set the permitted structure of a string interpolation.
+183	pointer	-	E1 G57 R1 L9	Help wording is shared but a short versus long distinction does not decide whether to describe a sequence of commands.
+184	pointer	-	E1 G47 R1 L110	Template parent parsing is nearby, but restricting secondary constructors does not settle newlines before generic parameters.
+185	unrelated	-	E1 G20 R1 L274	Display headings do not determine which flag values should be removed on override.
+186	pointer	-	E1 G11 R1 L61	Both improve type strategy diagnostics. Advising sampled_from for enums does not fix unresolved annotations.

@@ -1,0 +1,7 @@
+91	visible	H26 C80 T11	Return a list of eigenvalues even at size one. A scalar would conflict with the documented list contract.
+92	incremental	H2 H12 C14 C23 P9	The old change explicitly reserves single underscore names for user fields. The packet mixes single and double prefixes without that rationale. A single underscore discriminator can collide, and the patch uses a double prefix.
+93	visible	H57 C35 P10 T22	Automatic detection remains enabled. Changing the default equality setting should let the user method run without requiring explicit opt-in.
+94	visible	H4 C114 P29	Preserve the ability to abort a draw after nested calls by restoring the outer cap. The packet already shows that a limit can interrupt drawing even though the retry site has changed.
+95	visible	H17 C105 P23	An inadmissible combination can return zero even for individually valid half integers. The packet already uses that outcome for a nonzero sum.
+96	none	H24 P18	The adjustment for asymmetric angles does not tell when to classify the middle angle as singular. The earlier direct formulas shown as deletions are not a continuing rule.
+97	visible	H4 C71 T34	A field with an unconstrained schema can still be required. The default required flag is separate from the schema type in the displayed helper.

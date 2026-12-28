@@ -1,0 +1,1435 @@
+{
+  "proposals": {
+    "0836876cf470": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "0d9cc6558b24": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group_completion"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group_completion"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group_completion"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "14bda572a30e": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "246a339bebc0": {
+      "both": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group_in_chain",
+        "tests/test_shell_completion.py::test_nested_groups"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "2 passed"
+      }
+    },
+    "3d7e87d0059d": {
+      "both": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "nested": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained_nested_group",
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "2 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_chained_nested_group",
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      }
+    },
+    "428b51813ce4": {
+      "both": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_files_closed"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_files_closed",
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "2 failed"
+      },
+      "nested": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_files_closed"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_files_closed",
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "2 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_files_closed",
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "2 passed"
+      }
+    },
+    "4d98acf57321": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "55739e89e036": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group_completion"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group_completion"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group_completion"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "64c37f14ddad": {
+      "both": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_chained_commands_after_options",
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "2 passed"
+      }
+    },
+    "6516b54df489": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "65b4c1f7d88a": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "759bc0f6e0cb": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "7c179dab47a0": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_groups"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "91ec15ed1ab4": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "94f7028460e5": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "968098aa1d7e": {
+      "both": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_chained",
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "2 passed"
+      }
+    },
+    "994db02c3d36": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_groups"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "a7d4b204d1f7": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "bf53e8cc147f": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "ca48d022937d": {
+      "both": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "nested": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained",
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "2 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_chained",
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained"
+        ],
+        "summary": "1 failed, 1 passed"
+      }
+    },
+    "cd6c7cdf142b": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "d32a92287d95": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_groups"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_groups"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "d8127d9f605f": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "e473cd3726d4": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "e898c587f6aa": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "ea8ccb6d6fc3": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "ea9c66ee21e9": {
+      "both": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_chained",
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "2 passed"
+      }
+    },
+    "ed6dfbd24abb": {
+      "both": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "nested": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained"
+        ],
+        "summary": "1 failed, 1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained",
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "2 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "2 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_chained",
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_chained"
+        ],
+        "summary": "1 failed, 1 passed"
+      }
+    },
+    "f683bb912dea": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group_completion"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group_completion"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group_completion"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    },
+    "fc9e4d85658b": {
+      "both": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "chain": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "nested": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "parent": {
+        "failures": [
+          "FAILED tests/test_shell_completion.py::test_nested_group"
+        ],
+        "summary": "1 failed"
+      },
+      "submitted": {
+        "failures": [],
+        "summary": "1 passed"
+      },
+      "targets": [
+        "tests/test_shell_completion.py::test_nested_group"
+      ],
+      "toggled": {
+        "failures": [],
+        "summary": "1 passed"
+      }
+    }
+  },
+  "timeline": [
+    {
+      "chained": true,
+      "cleanup": false,
+      "commit": "d8763b93021c416549b5f8b4b5497234619410db",
+      "date": "2024-11-03",
+      "file": "6fd9e542231c5ef7d51d9f57dc78a7165e781e73",
+      "nested": true,
+      "step": -1,
+      "tests": "3e7a2bd7fd1da8094046a131f07f53ed5939d6a0"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "0ef55fda47bb3d0dece21197d81d8d72a4250e73",
+      "date": "2024-11-03",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 0,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "d791537317947448a3960662d00acf160eff2602",
+      "date": "2024-11-04",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 1,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "0d69b6ce8b25fe31ea580c608adb8e45df3805bb",
+      "date": "2024-11-07",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 2,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "2cabbe3175026695210fe0bf9b179fd62d52634f",
+      "date": "2024-11-08",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 3,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "3b06e0b75aaa68533c7fbd4f89053309f2e4ed8a",
+      "date": "2024-11-09",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 4,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "fde47b4b4f978f179b9dff34583cb2b99021f482",
+      "date": "2024-11-09",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 5,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "5961d31fb566f089ad468a5b26a32f1ebfa7f63e",
+      "date": "2024-11-29",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 6,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "88328fc8743d43566081d9f17acad5f5552f5a87",
+      "date": "2024-12-19",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 7,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "b5464b7e065bdfd952b1532880941f1be07e4e2b",
+      "date": "2024-12-22",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 8,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "4ffa1ef3b6d23208f65ac54f688f02856aa0d660",
+      "date": "2024-12-22",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 9,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "45f89cd5d39db37b9aa1a014da000f12da532ddc",
+      "date": "2024-12-22",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 10,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "8a47580a00f3404e7071b9ecfec3692a1e18309f",
+      "date": "2024-12-23",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 11,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "4ece17a107d7b2e8bc3bd14356c2b53038fe41cf",
+      "date": "2025-01-12",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 12,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "82089af2e66f5150edd1355f390f7b5e4028aeff",
+      "date": "2025-01-12",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 13,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "24969c08cd312c01e7f590cf199452c6f51f6e0c",
+      "date": "2025-01-12",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 14,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "8fcf9b0c5bbfcc9231298d76cde29ae8b0fc50d0",
+      "date": "2025-01-12",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 15,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "5dd628854c0b61bbdc07f22004c5da8fa8ee9481",
+      "date": "2025-01-25",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 16,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "854cfb14c68fd6aadd56ecf454758115cb4d83eb",
+      "date": "2025-03-15",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 17,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "0bf333e1b77b4ae0e85d387531b38930fc657f12",
+      "date": "2025-03-16",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 18,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "c9f7d9d8a02f0cf9b24db6210b083e687a5cf020",
+      "date": "2025-03-18",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 19,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "f84395c517c3c3c9e793f7988fd3f954da293ec6",
+      "date": "2025-04-12",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 20,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "ab21233fc8f9e29d4194956d643af8bc180c7153",
+      "date": "2025-04-12",
+      "file": "c8655b12aabea2f1f0bb3d36f78ba07ec45df13c",
+      "nested": false,
+      "step": 21,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "b7c0ab471c339488766d9413349947b2a7b21543",
+      "date": "2025-04-24",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 22,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "7318f5f11bd59de62e4f7f73585d19300deb32b2",
+      "date": "2025-05-09",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 23,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "9982faee85f2715a9cde03639f8c0382561c09ce",
+      "date": "2025-05-09",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 24,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "f14b75063fb36b9208b13a920326926363616b39",
+      "date": "2025-05-10",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 25,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "498f8826040fd6644d0f410c4d574df09c35d4b2",
+      "date": "2025-05-10",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 26,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "041aa81bf11f2dfeb74a3bc01c4bef4d60508da8",
+      "date": "2025-05-10",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 27,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "e3abce688d2ee999196a459442a8a0f2a3725ddf",
+      "date": "2025-05-11",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 28,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "b88c4841ad53247e9ca6f9fd39d510e99d6c18f7",
+      "date": "2025-05-11",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 29,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "af73ce4793bf38edf11a16e959ef0d8a0dbf6c1f",
+      "date": "2025-05-11",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 30,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "2e1c74264b8f8966b31a3d713358f753d6ea1b13",
+      "date": "2025-05-15",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 31,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "17251573cde0f6d00f1b49badc6bc0f0d5c111bd",
+      "date": "2025-05-18",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 32,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "dce3f9e9828f26936cfd80c69fb59e253b34415b",
+      "date": "2025-05-18",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 33,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "937c68dd15130c4ca85011cb72fdb0a7d18fc77e",
+      "date": "2025-05-18",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 34,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "2aecb2d71084ef724b7ee61d7dae1b46540b288c",
+      "date": "2025-05-18",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 35,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "9ce34f20d2370f2e298268227edf0ffce6b9725f",
+      "date": "2025-05-19",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 36,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "011b9f9d190c71310264e6c54bae6259f5e38a9f",
+      "date": "2025-05-19",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 37,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": false,
+      "cleanup": true,
+      "commit": "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "date": "2025-05-20",
+      "file": "cdb58222c5b0fd5fd6c4c328e940b29caab3a2fb",
+      "nested": false,
+      "step": 38,
+      "tests": "3511f0743ab7100aa565b4f37d4f1ae75b9c7501"
+    },
+    {
+      "chained": true,
+      "cleanup": true,
+      "commit": "b7cf06970e40a3144eb963ff34ed7c38934afb40",
+      "date": "2025-05-20",
+      "file": "6c39d5eb3889000b499d37262cc5f7de8b7a443e",
+      "nested": true,
+      "step": 39,
+      "tests": "fb39486dcc23d441d74f8244657574a5496282c6"
+    }
+  ]
+}

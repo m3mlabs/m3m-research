@@ -1,0 +1,7 @@
+84	visible	H41 H46 C104 P16	Check ordering along the inferred concatenation dimensions instead of every dimension. The current code already has the distinguishing list.
+85	visible	H16 C102 P9 T13	Recursive factoring has to leave terminal objects alone. The atom branch already illustrates this for the outer call before the inner handler gains a guard.
+86	visible	H35 C19 T28	Variable names refer to existing coordinates or variables. Rejecting unknown names explicitly follows the requirement visible in the current documentation.
+87	visible	H57 C38 P27	The class accepts any hashable name and None. Restricting names to strings while repairing the default object would narrow the current contract.
+88	none	H13 P10	Literal annotation detection does not specify how inherited schemas should refer to their bases. Deleted version names give no reference path.
+89	visible	H10 H27 C56 C81 P31	Preserve special handling of custom signatures while changing the fallback call. The window already separates those cases.
+90	visible	H25 H27 C54 P47	A shorter replacement must still use the original end for the unchanged suffix. The current splice already distinguishes the input and result bounds.

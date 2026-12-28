@@ -1,0 +1,5 @@
+80	80 P30589.5 P30590.32,30591.5 P30599.13 - The original exception is in a different call. An early comment proposes testing the exact input but shows only a failure and leaves the expected return implicit.
+81	81 P20446.3,20446.6 N N - The request asks to allow the name by changing a prefix. Whether inclusion is required by default remains open.
+82	82 X20405.3,20405.24 D!20406.3,20406.18 N - The decorator proposal misses the class keyword. The later comment explicitly proposes the keyword with the exact tuple to enable the requested read-only feature.
+83	83 D7707.3 N D7708.3 - The issue proposes generating titled fields and the description repeats that requirement.
+84	84 D7746.26,7746.98 D7747.5,7748.3 D!7751.3,7753.1 - The issue and comments give the exact threaded reproducer as a test. The description adopts a cache per thread and reports a passing regression test.

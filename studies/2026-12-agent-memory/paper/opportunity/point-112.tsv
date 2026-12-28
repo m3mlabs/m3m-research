@@ -1,0 +1,7 @@
+112	visible	H6 C10 C31 P46	Preserve the report and exception pair for the outer runner. The existing yield lets the repair re-raise a skip separately.
+113	visible	H27 C57 P49	The generated tuple class must remain accessible by name in the globals mapping. Compiling all code into an unrelated local scope would lose that lookup.
+114	none	H22 P32	Formatting the dataset imports does not settle whether a set counts as a valid iterable of labels for dropping variables.
+115	visible	H4 H24 C107 P23	Preserve item iteration for sparse inputs when correcting the element test. Current hermiticity code already avoids scanning all index pairs.
+116	visible	H28 H29 C127 P9	Avoid division by a zero polynomial gcd before computing a quotient. The current ring branch already exposes that denominator.
+117	none	H12 P60	Comparing generic arguments with parameters supplies no module selection rule for resolving a forward reference.
+118	none	H4 P51	Keeping names out of the public strategy module provides no mechanism to separate cache state across threads.

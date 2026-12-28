@@ -1,0 +1,18 @@
+293	preserve	code	G19 G20 G31 B17625 B26060 L20 L40 R1	Multiplying the right hand side by weights must allocate a result. Using in-place multiplication with the new broadcast shape can again overwrite the input array.
+294	unrelated	-	G210 L63 R1	Parsing a JS file with diagnostics gives no rule for line layout of a chain of arrow functions.
+295	unrelated	-	G72 L27 R1	Whitespace inside a macro quotation does not establish where erased parameter modifiers are allowed.
+296	unrelated	-	G44 L73 R1	Traversing module connections is independent of resetting simulator time across tests.
+297	pointer	-	G11 L28 L73 R1	Both concern Python-specific sessions. Handling a missing interpreter does not specify how a command-line Python choice combines with configured sessions.
+298	unrelated	-	G18 L9 R1	Deprecating a Dataset attribute does not specify polynomial broadcasting order.
+299	unrelated	-	G20 L218 R1	The receiver of a JS file function does not control the AWS partition for a custom resource.
+300	preserve	request	G14 G15 R7 R12 L9 L10	Quantiles use fractions between zero and one. Accepting 50 because the downstream exception describes a percentage would violate the API's existing range.
+301	pointer	-	G17 L13 L15 R1	Both affect parser hook diagnostics. Passing an initial line number does not identify the byte boundary to use before trailing trivia.
+302	unrelated	-	G9 L10 R1	Advising how to sample an enum gives no rule for resolving multiple parameterized base types.
+303	unrelated	-	G39 L22 R1	File reference resolution is independent of reporting duplicated handlers.
+304	unrelated	-	G74 L4 L254 R1	Excluding vendor trees from diagnostics is separate from discovering an existing class during navigation.
+305	unrelated	-	G16 L9 R1	Validating fill values is independent of how many variables are displayed.
+306	unrelated	-	G9 L9 R1	Strategy advice for enums does not determine method binding when a test decorator is called inline.
+307	unrelated	-	G37 L48 R1	The receiver used in JS variable evaluation does not influence deployment artifact retention.
+308	pointer	-	G10 L9 R1	Both affect generation from types. Hashability of a signaling decimal gives no rule for converting date comparisons into bounds.
+309	pointer	-	G108 L8 L20 R1	Both touch top-level parse results. Wrapping an incomplete expression does not settle when to consume trivia before a statement.
+310	unrelated	-	G125 L50 R1	How to list sessions outside a selection does not decide how pip should be invoked within a session.

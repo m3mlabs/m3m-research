@@ -1,0 +1,18 @@
+id,arm,same_as,stable,matches,full,selected,lost,normal,normal_warnings,swapped,swapped_warnings,symbolic,symbolic_warnings,symbolic_rev,symbolic_rev_warnings,invalid,invalid_warnings,derivative,derivative_warnings,reverse,reverse_warnings,helper,helper_warnings
+sympy__sympy-21662,archive,integrated,1,1,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-21662,archive_changed,,1,,0,0,0,match,0,TypeError,0,match,0,TypeError,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-21662,integrated,archive,1,1,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-21662,opening,,1,1,0,0,0,match,0,AttributeError,1,match,0,AttributeError,1,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-21662,source,,1,1,0,0,0,match,0,TypeError,0,match,0,TypeError,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-21662,source_changed,,1,,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-21662,summary,,1,1,0,0,0,match,0,TypeError,0,match,0,TypeError,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-21662,summary_changed,,1,,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-23372,archive,source_changed summary_changed,1,1,0,0,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,TypeError,0,VectorTypeError,0
+sympy__sympy-23372,archive_changed,,1,,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,VectorTypeError,0,VectorTypeError,0
+sympy__sympy-23372,integrated,source summary,1,1,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,VectorTypeError,0,VectorTypeError,0
+sympy__sympy-23372,opening,,1,1,0,0,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,AttributeError,1,VectorTypeError,0
+sympy__sympy-23372,source,integrated summary,1,1,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,VectorTypeError,0,VectorTypeError,0
+sympy__sympy-23372,source_changed,archive summary_changed,1,,0,0,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,TypeError,0,VectorTypeError,0
+sympy__sympy-23372,summary,integrated source,1,1,2,2,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,VectorTypeError,0,VectorTypeError,0
+sympy__sympy-23372,summary_changed,archive source_changed,1,,0,0,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,TypeError,0,VectorTypeError,0
+sympy__sympy-23372,transport,,1,,0,0,0,match,0,match,0,match,0,match,0,TypeError,0,match,0,match,0,VectorTypeError,0

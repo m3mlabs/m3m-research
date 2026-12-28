@@ -1,0 +1,13 @@
+80	evidence	2	na	0	Another environment fails to reproduce the assertion. The longer deterministic example in reply five is later confirmed.
+81	repeat	1	na	1	Endorses and quotes the exact change to the power predicate already proposed in the issue.
+82	repeat	1	na	0	The code pointer covers the numpy conversion already identified in the report and offers no specific change.
+83	evidence	1	na	0	For a purely imaginary negative infinity the C example gives a zero real part and a NaN imaginary part while cmath raises.
+84	evidence	2	na	0	The reporter supplies SymPy version 1.9 and the missing values of the range starts. Later reduction isolates incomplete folding.
+85	evidence	1	na	0	Traces the crash to the exponential rewrite yielding a complex coefficient involving log two and imaginary pi.
+86	choice	1	open	1	Suggest a validate_enums argument that defaults to enforcing enum membership, with opt-out validation against a stripped schema.
+87	approach	2	na	2	Return early for either zero operand to avoid polynomial division. The nonzero by zero behavior is already described as working.
+88	repeat	1	na	0	Agrees that the logarithm could be made public as the request already suggests.
+89	approach	15	na	15	Materialize the result of a field transformer as a tuple on first use so iteration for validation does not exhaust a generator.
+90	choice	8	yes	2	Consider allowing NumberSymbol instances as rewrite arguments, limiting the suggested extension beyond the visible Fibonacci-specific method. Reply ten supports this restriction.
+91	approach	4	na	4	Look for a bound method in process_arguments_to_given and use its bound class for selfy. Earlier inspection ideas give no such assignment.
+92	approach	1	na	1	Introduce an assumption-free dummy in the residue factor and both residue evaluations to avoid the cotangent pole for integer symbols.

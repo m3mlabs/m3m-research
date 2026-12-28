@@ -1,0 +1,11 @@
+27	G	5	Positional arguments should cease to be accepted by the fixture decorator.
+28	E	1	Correct the README link on assertion statements.
+29	R	9	Third-party updates on rolling distributions can break all CI jobs, so pin a snapshot to isolate that risk to the update.
+30	G	3	Sum quadrature error over all intervals.
+31	R	9	Loose comparisons with null also match undefined, which can produce unintended results.
+32	R	7	Remove the build helper because its user no longer needs it.
+33	R	7	The sleeping loop was driving high idle CPU use and a longer sleep reduced the observed load.
+34	E	3	Describes fixing an infinite loop in interface covariance.
+35	E	3	Enable a specified lint rule.
+36	R	15	The previous maxfail change makes session teardown execute repeatedly with the distributed runner.
+37	R	10	LLVM is adopting Python 3 so leaving the runner on the system Python 2 risks incompatibilities.

@@ -1,0 +1,19 @@
+# Registration T · Do earlier decisions still have executable protection?
+
+The public portfolio has 614 earlier release and later job pairings. Nine of its 59 jobs have a direct line or reference relationship to one of those releases. These counts, the first write failures and the earlier patch reproducibility checks are known. No F reader has started. No P task grade has been computed. This mechanism and outcome audit is supplemental. It has no effect on the other assignments, graders or denominators.
+
+## An existing test can carry a decision
+
+For every earlier repair in [P](registration-public.md), choose the latest permitted opening checkout among subsequent P jobs in the same repository. Require the earlier release to have been available at assignment, integrated in the reader's history and reachable through its Git ancestor chain. Break timestamp ties by the later identifier. This yields one opportunity per earlier repair with any later assignment, including the many changes unrelated to the later request. It measures persistence, independently of which file the later agent opens. Report results per project. Multiple repairs can have the same destination checkout.
+
+Follow the exact original failing pytest identifiers, including parameter names. On an untouched later checkout ask which still execute and pass. With the same tests, try to reverse the historical production patch as a unit, with Git's ordinary context requirements and no three-way merge. Include a reversal as an experiment only when Git accepts it. Record whether a previously passing historical check fails after reversal. Repeat any putative failure on a fresh checkout in both states. Require the same named test to pass twice before and fail twice afterwards. A module import failure, rename, missing test or timeout is unresolved. Keep those cases. Test the same process at integration, as a calibration. The unit is the earlier repair, even when it has several selectors.
+
+A repeatable failure means the currently available tests guard at least part of the old repair against an exact reversal. It does not show that the earlier implementation is still required word for word, that an agent would remember to run that test, or that a subtle regression would fail it. An inapplicable patch measures the limits of the probe. Report test survival, reversal coverage and the positive control separately. Give the fraction with demonstrated protection out of **all** later opportunities and out of evaluable reversals. Do not treat unverified cases as a lack of protection.
+
+## Are there regressions outside the new issue?
+
+For every release and job pairing in [F](registration-extensions.md), recover earlier regression selectors present and passing on the job's original checkout. Check them against the historical maintainer solution on that same base. Retain selectors that pass twice on the base and once after the solution, using the old tests in both states. If an agent submission changes production files, run those same checks independently from the primary hidden suite. Keep an earlier regression only when a named check actually fails twice on that submission. Report execution failures separately.
+
+Report the number of jobs with protection, jobs already exercising the same checks in the primary evaluation, regressions by intervention, and any primary successes lost under this extra criterion. Keep untestable submissions visible. A single failing check disqualifies a job under this secondary condition. Use histories as units for paired comparisons. Neither the 614 repeated pairings nor all individual pytest names are independent trials.
+
+All code executes only under the same restricted evaluator used in P. Only Git state and task metadata go to the evaluator. No retroactive annotations or tests reach a participant.

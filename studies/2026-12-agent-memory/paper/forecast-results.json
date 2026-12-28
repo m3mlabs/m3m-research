@@ -1,0 +1,922 @@
+{
+  "authors": 898,
+  "choice": {
+    "chance": 1.6345238095238095,
+    "displayed_first": 1,
+    "lexical_first": 1,
+    "locations_changed": 7,
+    "n": 8
+  },
+  "content_bound": 1,
+  "future": {
+    "capped": {
+      "days": {
+        "maximum": 658.8796064814815,
+        "mean": 658.8796064814815,
+        "median": 658.8796064814815,
+        "n": 1,
+        "p95": 658.8796064814815,
+        "total": 658.8796064814815
+      },
+      "decision": 0,
+      "exposures": {
+        "maximum": 20,
+        "mean": 20.0,
+        "median": 20,
+        "n": 1,
+        "p95": 20,
+        "total": 20
+      },
+      "n": 1
+    },
+    "format": {
+      "days": {
+        "maximum": 2229.2088194444445,
+        "mean": 764.6690231481481,
+        "median": 634.9475289351852,
+        "n": 180,
+        "p95": 1818.7191087962963,
+        "total": 137640.42416666666
+      },
+      "decision": 65,
+      "exposures": {
+        "maximum": 95,
+        "mean": 19.16111111111111,
+        "median": 12.0,
+        "n": 180,
+        "p95": 57,
+        "total": 3449
+      },
+      "n": 180
+    },
+    "no_site": {
+      "days": {
+        "maximum": 2372.0669560185183,
+        "mean": 526.6975026135007,
+        "median": 315.683900462963,
+        "n": 31,
+        "p95": 1437.9883101851851,
+        "total": 16327.622581018515
+      },
+      "decision": 0,
+      "exposures": {
+        "maximum": 105,
+        "mean": 15.32258064516129,
+        "median": 11,
+        "n": 31,
+        "p95": 33,
+        "total": 475
+      },
+      "n": 31
+    },
+    "save": {
+      "days": {
+        "maximum": 1531.060150462963,
+        "mean": 677.5331854423869,
+        "median": 525.0179050925926,
+        "n": 9,
+        "p95": 1531.060150462963,
+        "total": 6097.798668981482
+      },
+      "decision": 2,
+      "exposures": {
+        "maximum": 53,
+        "mean": 16.333333333333332,
+        "median": 9,
+        "n": 9,
+        "p95": 53,
+        "total": 147
+      },
+      "n": 9
+    },
+    "skip": {
+      "days": {
+        "maximum": 2665.325474537037,
+        "mean": 848.0048248160457,
+        "median": 764.2538425925926,
+        "n": 677,
+        "p95": 2114.1296296296296,
+        "total": 574099.2664004634
+      },
+      "decision": 172,
+      "exposures": {
+        "maximum": 111,
+        "mean": 22.610044313146233,
+        "median": 13,
+        "n": 677,
+        "p95": 72,
+        "total": 15307
+      },
+      "n": 677
+    }
+  },
+  "jobs": 952,
+  "keep": {
+    "authored": {
+      "authors": 2,
+      "jobs": 6,
+      "pairs": 6
+    },
+    "chosen": {
+      "lookup": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "read": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "saved": {
+        "authors": 2,
+        "jobs": 6,
+        "pairs": 6
+      },
+      "usable": {
+        "authors": 1,
+        "jobs": 1,
+        "pairs": 1
+      }
+    },
+    "first": {
+      "lookup": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "explicit_point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "read": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "explicit_point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "saved": {
+        "authors": 2,
+        "jobs": 6,
+        "pairs": 6
+      },
+      "usable": {
+        "authors": 1,
+        "jobs": 1,
+        "pairs": 1
+      }
+    },
+    "identified": {
+      "authors": 210,
+      "jobs": 212,
+      "pairs": 347
+    },
+    "scope": {
+      "absent": 341,
+      "na": 6
+    },
+    "stated": {
+      "authors": 2,
+      "jobs": 6,
+      "pairs": 6
+    },
+    "strict": {
+      "authors": 1,
+      "jobs": 1,
+      "pairs": 1
+    },
+    "supported_point": {
+      "authors": 2,
+      "jobs": 6,
+      "pairs": 6
+    },
+    "transfer": {
+      "absent": 341,
+      "states": 6
+    }
+  },
+  "multiple": {
+    "authored": {
+      "authors": 2,
+      "jobs": 6,
+      "pairs": 6
+    },
+    "chosen": {
+      "lookup": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "read": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "saved": {
+        "authors": 2,
+        "jobs": 6,
+        "pairs": 6
+      },
+      "usable": {
+        "authors": 1,
+        "jobs": 1,
+        "pairs": 1
+      }
+    },
+    "first": {
+      "lookup": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "explicit_point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "read": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "explicit_point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "point": {
+          "authors": 1,
+          "jobs": 2,
+          "pairs": 2
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "saved": {
+        "authors": 2,
+        "jobs": 6,
+        "pairs": 6
+      },
+      "usable": {
+        "authors": 1,
+        "jobs": 1,
+        "pairs": 1
+      }
+    },
+    "identified": {
+      "authors": 153,
+      "jobs": 172,
+      "pairs": 271
+    },
+    "scope": {
+      "absent": 265,
+      "na": 6
+    },
+    "stated": {
+      "authors": 2,
+      "jobs": 6,
+      "pairs": 6
+    },
+    "strict": {
+      "authors": 1,
+      "jobs": 1,
+      "pairs": 1
+    },
+    "supported_point": {
+      "authors": 2,
+      "jobs": 6,
+      "pairs": 6
+    },
+    "transfer": {
+      "absent": 265,
+      "states": 6
+    }
+  },
+  "pairs": 19398,
+  "placements": {
+    "lookup": {
+      "both": 0,
+      "chosen": {
+        "fraction": 0.0,
+        "hi": 0.0,
+        "if_outside": 0,
+        "lo": 0.0,
+        "n": 0,
+        "projects": 0
+      },
+      "first": {
+        "fraction": 0.0,
+        "hi": 0.0,
+        "if_outside": 0,
+        "lo": 0.0,
+        "n": 0,
+        "projects": 0
+      },
+      "gain": 0,
+      "lost": 0
+    },
+    "read": {
+      "both": 0,
+      "chosen": {
+        "fraction": 0.0,
+        "hi": 0.0,
+        "if_outside": 0,
+        "lo": 0.0,
+        "n": 0,
+        "projects": 0
+      },
+      "first": {
+        "fraction": 0.0,
+        "hi": 0.0,
+        "if_outside": 0,
+        "lo": 0.0,
+        "n": 0,
+        "projects": 0
+      },
+      "gain": 0,
+      "lost": 0
+    }
+  },
+  "pressure": {
+    "characters": {
+      "chosen": {
+        "maximum": 208,
+        "mean": 1.9041578576462297,
+        "median": 0,
+        "n": 1419,
+        "p95": 0,
+        "total": 2702
+      },
+      "first": {
+        "maximum": 498,
+        "mean": 2.2142353770260748,
+        "median": 0,
+        "n": 1419,
+        "p95": 0,
+        "total": 3142
+      }
+    },
+    "counts": {
+      "chosen/lookup": 6,
+      "first/lookup": 8,
+      "first/mention": 2,
+      "first/read": 2
+    }
+  },
+  "repeats": {
+    "detail": 3,
+    "grade": 3,
+    "n": 3
+  },
+  "returns": {
+    "chosen_lookup": {
+      "all": {
+        "authors": 1,
+        "jobs": 6,
+        "pairs": 6
+      },
+      "multiple": {
+        "authors": 1,
+        "jobs": 6,
+        "pairs": 6
+      },
+      "outside": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "types": {
+        "pointer": 4,
+        "unrelated": 2
+      }
+    },
+    "chosen_read": {
+      "all": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "multiple": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "outside": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "types": {}
+    },
+    "first_lookup": {
+      "all": {
+        "authors": 1,
+        "jobs": 8,
+        "pairs": 8
+      },
+      "multiple": {
+        "authors": 1,
+        "jobs": 8,
+        "pairs": 8
+      },
+      "outside": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "types": {
+        "pointer": 4,
+        "preserve": 2,
+        "unrelated": 2
+      }
+    },
+    "first_read": {
+      "all": {
+        "authors": 1,
+        "jobs": 2,
+        "pairs": 2
+      },
+      "multiple": {
+        "authors": 1,
+        "jobs": 2,
+        "pairs": 2
+      },
+      "outside": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "types": {
+        "preserve": 2
+      }
+    }
+  },
+  "revise": {
+    "authored": {
+      "authors": 0,
+      "jobs": 0,
+      "pairs": 0
+    },
+    "chosen": {
+      "lookup": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "read": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "saved": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "usable": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "first": {
+      "lookup": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "read": {
+        "boundary": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "carries": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "delivered": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "explicit_point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "point": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "strict_extra": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "saved": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      },
+      "usable": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "identified": {
+      "authors": 56,
+      "jobs": 56,
+      "pairs": 64
+    },
+    "scope": {
+      "absent": 64
+    },
+    "stated": {
+      "authors": 0,
+      "jobs": 0,
+      "pairs": 0
+    },
+    "strict": {
+      "authors": 0,
+      "jobs": 0,
+      "pairs": 0
+    },
+    "supported_point": {
+      "authors": 0,
+      "jobs": 0,
+      "pairs": 0
+    },
+    "transfer": {
+      "absent": 64
+    }
+  },
+  "sample": {
+    "grades": {
+      "supported": 1
+    },
+    "locations": {
+      "direct": 1
+    },
+    "n": 256,
+    "status": {
+      "format": 63,
+      "no_site": 9,
+      "save": 1,
+      "skip": 183
+    }
+  },
+  "status": {
+    "capped": 1,
+    "format": 180,
+    "no_site": 31,
+    "save": 9,
+    "skip": 677
+  },
+  "stored": {
+    "chosen": 9,
+    "first": 9
+  },
+  "tokens": {
+    "input": 1450845,
+    "output": 14657
+  }
+}

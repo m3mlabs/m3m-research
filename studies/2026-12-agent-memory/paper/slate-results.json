@@ -1,0 +1,8356 @@
+{
+  "costs": {
+    "appearances": 3030,
+    "clipped": 542,
+    "empty": 0,
+    "excerpt_clipped": 2378,
+    "excerpt_tokens": 223472,
+    "histogram": {
+      "1": 2050,
+      "10": 2,
+      "12": 1,
+      "2": 231,
+      "3": 79,
+      "31": 1,
+      "4": 24,
+      "5": 11,
+      "6": 5,
+      "7": 3,
+      "8": 2
+    },
+    "identical": 24,
+    "max_gap": 0.0,
+    "maximum_reuse": 31,
+    "one_use_input": 1716443,
+    "one_use_output": 248516,
+    "over50": 241,
+    "readers": 4872,
+    "repeat_input": 62991,
+    "repeated_sources": 359,
+    "same_top": 24,
+    "token_cap": 242,
+    "total_read": 11165185,
+    "visible": 183161,
+    "write_input": 1353268,
+    "write_output": 198503,
+    "writers": 2409
+  },
+  "past": {
+    "flags": {
+      "disordered": 4,
+      "identifier": 4,
+      "message_cut": 30,
+      "partial": 0,
+      "patch_cut": 412,
+      "query_cut": 82,
+      "shortened": 1,
+      "source_short": 6
+    },
+    "frame": {
+      "both": {
+        "after": 306,
+        "alpha": 0.025,
+        "before": 306,
+        "best": 0,
+        "changed": 63,
+        "contributions": {
+          "aio-libs/aiohttp": [
+            12,
+            1,
+            0
+          ],
+          "analysis-dev/diktat": [
+            3,
+            0,
+            0
+          ],
+          "apollographql/apollo-rs": [
+            3,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "apple/swift-syntax": [
+            2,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            2,
+            0,
+            0
+          ],
+          "clap-rs/clap": [
+            2,
+            0,
+            0
+          ],
+          "django/django": [
+            495,
+            15,
+            12
+          ],
+          "ember-cli/eslint-plugin-ember": [
+            1,
+            0,
+            0
+          ],
+          "eslint/eslint": [
+            6,
+            0,
+            1
+          ],
+          "fhir/sushi": [
+            1,
+            0,
+            0
+          ],
+          "getmoto/moto": [
+            4,
+            0,
+            1
+          ],
+          "google/yamlfmt": [
+            2,
+            0,
+            0
+          ],
+          "gradleup/shadow": [
+            1,
+            0,
+            1
+          ],
+          "i18next/i18next-parser": [
+            1,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            8,
+            0,
+            0
+          ],
+          "joshuakgoldberg/template-typescript-node-package": [
+            4,
+            0,
+            0
+          ],
+          "julialang/juliasyntax.jl": [
+            3,
+            0,
+            0
+          ],
+          "laravel/framework": [
+            3,
+            0,
+            0
+          ],
+          "mpmath/mpmath": [
+            2,
+            0,
+            0
+          ],
+          "neurodatawithoutborders/pynwb": [
+            1,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            19,
+            0,
+            1
+          ],
+          "phpactor/phpactor": [
+            2,
+            0,
+            0
+          ],
+          "psf/black": [
+            19,
+            1,
+            0
+          ],
+          "pyccel/pyccel": [
+            13,
+            1,
+            1
+          ],
+          "pydata/xarray": [
+            18,
+            1,
+            0
+          ],
+          "pypa/setuptools": [
+            1,
+            0,
+            0
+          ],
+          "pyqtgraph/pyqtgraph": [
+            2,
+            0,
+            0
+          ],
+          "pytest-dev/pytest": [
+            18,
+            0,
+            1
+          ],
+          "python-attrs/attrs": [
+            7,
+            0,
+            0
+          ],
+          "scalameta/scalameta": [
+            3,
+            1,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            8,
+            1,
+            1
+          ],
+          "sphinx-doc/sphinx": [
+            4,
+            0,
+            0
+          ],
+          "stac-utils/pystac": [
+            2,
+            0,
+            0
+          ],
+          "sympy/sympy": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            11,
+            0,
+            0
+          ],
+          "tobymao/sqlglot": [
+            1,
+            0,
+            0
+          ],
+          "vyperlang/vyper": [
+            51,
+            2,
+            4
+          ]
+        },
+        "equal": -0.027188291584576415,
+        "gained": 23,
+        "grouped_tail": 1.0,
+        "lost": 23,
+        "lower": -0.0206269718,
+        "mean": 0.0,
+        "n": 739,
+        "n_missing": 0,
+        "negative": 6,
+        "net0": 5,
+        "net1": 15,
+        "omit_max": 0.0029069767441860465,
+        "omit_min": -0.012295081967213115,
+        "positive": 5,
+        "sign_flip": 1.0,
+        "tie": 27,
+        "tied": 693,
+        "upper": 0.0206269718,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 125,
+          "flipped_hit": 99,
+          "from_git": 112,
+          "lose_git": 55,
+          "low_mass": 21,
+          "mrr": 0.49233198,
+          "positions": {
+            "0": 287,
+            "1": 306,
+            "2": 74,
+            "3": 40,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9522389,
+          "probability_median": 0.991976638,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 1500246,
+          "tokens1": 1500246,
+          "top": 306,
+          "top0": 298,
+          "top1": 305,
+          "two": 380
+        },
+        "excerpt": {
+          "flip": 125,
+          "flipped_hit": 90,
+          "from_git": 105,
+          "lose_git": 73,
+          "low_mass": 0,
+          "mrr": 0.47516915,
+          "positions": {
+            "0": 287,
+            "1": 281,
+            "2": 97,
+            "3": 42,
+            "4": 25,
+            "5": 7
+          },
+          "probability_mean": 0.9976544,
+          "probability_median": 0.9997205285,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 626081,
+          "tokens1": 626081,
+          "top": 281,
+          "top0": 285,
+          "top1": 271,
+          "two": 378
+        },
+        "git": {
+          "mrr": 0.43996392,
+          "positions": {
+            "0": 287,
+            "1": 249,
+            "2": 86,
+            "3": 61,
+            "4": 32,
+            "5": 24
+          },
+          "top": 249,
+          "two": 335
+        },
+        "note": {
+          "flip": 107,
+          "flipped_hit": 73,
+          "from_git": 120,
+          "lose_git": 62,
+          "low_mass": 9,
+          "mrr": 0.49436175,
+          "positions": {
+            "0": 287,
+            "1": 307,
+            "2": 79,
+            "3": 34,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9800005,
+          "probability_median": 0.9991830150000001,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 588352,
+          "tokens1": 588352,
+          "top": 307,
+          "top0": 296,
+          "top1": 297,
+          "two": 386
+        },
+        "source": {
+          "flip": 122,
+          "flipped_hit": 83,
+          "from_git": 112,
+          "lose_git": 55,
+          "low_mass": 1,
+          "mrr": 0.49073072,
+          "positions": {
+            "0": 287,
+            "1": 306,
+            "2": 67,
+            "3": 48,
+            "4": 19,
+            "5": 12
+          },
+          "probability_mean": 0.9942087,
+          "probability_median": 0.9990961094999999,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 1321511,
+          "tokens1": 1321511,
+          "top": 306,
+          "top0": 293,
+          "top1": 290,
+          "two": 373
+        }
+      },
+      "n": 739,
+      "note": {
+        "after": 307,
+        "alpha": 0.025,
+        "before": 281,
+        "best": 26,
+        "changed": 94,
+        "contributions": {
+          "aio-libs/aiohttp": [
+            12,
+            0,
+            2
+          ],
+          "analysis-dev/diktat": [
+            3,
+            0,
+            0
+          ],
+          "apollographql/apollo-rs": [
+            3,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "apple/swift-syntax": [
+            2,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            2,
+            0,
+            0
+          ],
+          "clap-rs/clap": [
+            2,
+            0,
+            0
+          ],
+          "django/django": [
+            495,
+            38,
+            15
+          ],
+          "ember-cli/eslint-plugin-ember": [
+            1,
+            0,
+            0
+          ],
+          "eslint/eslint": [
+            6,
+            1,
+            1
+          ],
+          "fhir/sushi": [
+            1,
+            1,
+            0
+          ],
+          "getmoto/moto": [
+            4,
+            0,
+            0
+          ],
+          "google/yamlfmt": [
+            2,
+            0,
+            0
+          ],
+          "gradleup/shadow": [
+            1,
+            0,
+            0
+          ],
+          "i18next/i18next-parser": [
+            1,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            8,
+            0,
+            0
+          ],
+          "joshuakgoldberg/template-typescript-node-package": [
+            4,
+            0,
+            0
+          ],
+          "julialang/juliasyntax.jl": [
+            3,
+            0,
+            0
+          ],
+          "laravel/framework": [
+            3,
+            0,
+            0
+          ],
+          "mpmath/mpmath": [
+            2,
+            0,
+            0
+          ],
+          "neurodatawithoutborders/pynwb": [
+            1,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            19,
+            3,
+            2
+          ],
+          "phpactor/phpactor": [
+            2,
+            0,
+            0
+          ],
+          "psf/black": [
+            19,
+            0,
+            0
+          ],
+          "pyccel/pyccel": [
+            13,
+            1,
+            2
+          ],
+          "pydata/xarray": [
+            18,
+            0,
+            0
+          ],
+          "pypa/setuptools": [
+            1,
+            0,
+            0
+          ],
+          "pyqtgraph/pyqtgraph": [
+            2,
+            0,
+            0
+          ],
+          "pytest-dev/pytest": [
+            18,
+            0,
+            0
+          ],
+          "python-attrs/attrs": [
+            7,
+            0,
+            1
+          ],
+          "scalameta/scalameta": [
+            3,
+            0,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            8,
+            1,
+            0
+          ],
+          "sphinx-doc/sphinx": [
+            4,
+            0,
+            0
+          ],
+          "stac-utils/pystac": [
+            2,
+            0,
+            0
+          ],
+          "sympy/sympy": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            11,
+            1,
+            0
+          ],
+          "tobymao/sqlglot": [
+            1,
+            0,
+            0
+          ],
+          "vyperlang/vyper": [
+            51,
+            4,
+            1
+          ]
+        },
+        "equal": 0.025983735770683792,
+        "gained": 50,
+        "grouped_tail": 0.3359375,
+        "lost": 24,
+        "lower": 0.0091827942,
+        "mean": 0.035182679296346414,
+        "n": 739,
+        "n_missing": 0,
+        "negative": 3,
+        "net0": 11,
+        "net1": 26,
+        "omit_max": 0.03851444291609354,
+        "omit_min": 0.012295081967213115,
+        "positive": 6,
+        "sign_flip": 0.0033722333341480717,
+        "tie": 29,
+        "tied": 665,
+        "upper": 0.0611825644,
+        "worst": 26
+      },
+      "projects": 38,
+      "reached": 452,
+      "sources": 620
+    },
+    "goal": {
+      "both": {
+        "after": 92,
+        "alpha": 0.05,
+        "before": 92,
+        "best": 0,
+        "changed": 11,
+        "gained": 5,
+        "lost": 5,
+        "lower": -0.0327438493,
+        "mean": 0.0,
+        "n": 191,
+        "n_missing": 0,
+        "net0": 8,
+        "net1": 4,
+        "sign_flip": 1.0,
+        "tied": 181,
+        "upper": 0.0327438493,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 20,
+          "flipped_hit": 17,
+          "from_git": 29,
+          "lose_git": 11,
+          "low_mass": 3,
+          "mrr": 0.54746946,
+          "positions": {
+            "0": 68,
+            "1": 92,
+            "2": 17,
+            "3": 8,
+            "4": 4,
+            "5": 2
+          },
+          "probability_mean": 0.9587642,
+          "probability_median": 0.9932057784999999,
+          "probability_min": 0.070133725,
+          "tied": 0,
+          "tokens0": 410563,
+          "tokens1": 410563,
+          "top": 92,
+          "top0": 95,
+          "top1": 90,
+          "two": 109
+        },
+        "excerpt": {
+          "flip": 27,
+          "flipped_hit": 21,
+          "from_git": 26,
+          "lose_git": 14,
+          "low_mass": 0,
+          "mrr": 0.53202443,
+          "positions": {
+            "0": 68,
+            "1": 86,
+            "2": 22,
+            "3": 11,
+            "4": 3,
+            "5": 1
+          },
+          "probability_mean": 0.9983626,
+          "probability_median": 0.9997553435,
+          "probability_min": 0.91654293,
+          "tied": 0,
+          "tokens0": 173465,
+          "tokens1": 173465,
+          "top": 86,
+          "top0": 93,
+          "top1": 86,
+          "two": 108
+        },
+        "git": {
+          "mrr": 0.48603839,
+          "positions": {
+            "0": 68,
+            "1": 74,
+            "2": 23,
+            "3": 13,
+            "4": 8,
+            "5": 5
+          },
+          "top": 74,
+          "two": 97
+        },
+        "note": {
+          "flip": 28,
+          "flipped_hit": 22,
+          "from_git": 31,
+          "lose_git": 13,
+          "low_mass": 2,
+          "mrr": 0.54921466,
+          "positions": {
+            "0": 68,
+            "1": 92,
+            "2": 18,
+            "3": 9,
+            "4": 2,
+            "5": 2
+          },
+          "probability_mean": 0.986176,
+          "probability_median": 0.999205694,
+          "probability_min": 0.091842346,
+          "tied": 0,
+          "tokens0": 163210,
+          "tokens1": 163210,
+          "top": 92,
+          "top0": 87,
+          "top1": 95,
+          "two": 110
+        },
+        "source": {
+          "flip": 26,
+          "flipped_hit": 19,
+          "from_git": 30,
+          "lose_git": 12,
+          "low_mass": 0,
+          "mrr": 0.54642234,
+          "positions": {
+            "0": 68,
+            "1": 92,
+            "2": 15,
+            "3": 11,
+            "4": 4,
+            "5": 1
+          },
+          "probability_mean": 0.9963845,
+          "probability_median": 0.999354156,
+          "probability_min": 0.903551526,
+          "tied": 0,
+          "tokens0": 361925,
+          "tokens1": 361925,
+          "top": 92,
+          "top0": 87,
+          "top1": 86,
+          "two": 107
+        }
+      },
+      "n": 191,
+      "note": {
+        "after": 92,
+        "alpha": 0.05,
+        "before": 86,
+        "best": 6,
+        "changed": 19,
+        "gained": 11,
+        "lost": 5,
+        "lower": -0.0097597674,
+        "mean": 0.031413612565445025,
+        "n": 191,
+        "n_missing": 0,
+        "net0": -6,
+        "net1": 9,
+        "sign_flip": 0.210113525390625,
+        "tied": 175,
+        "upper": 0.0725869926,
+        "worst": 6
+      },
+      "projects": 26,
+      "reached": 123,
+      "sources": 173
+    },
+    "hidden": {
+      "both": {
+        "after": 302,
+        "alpha": 0.05,
+        "before": 302,
+        "best": 0,
+        "changed": 63,
+        "gained": 23,
+        "lost": 23,
+        "lower": -0.0181280892,
+        "mean": 0.0,
+        "n": 735,
+        "n_missing": 0,
+        "net0": 5,
+        "net1": 15,
+        "sign_flip": 1.0,
+        "tied": 689,
+        "upper": 0.0181280892,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 125,
+          "flipped_hit": 99,
+          "from_git": 110,
+          "lose_git": 55,
+          "low_mass": 21,
+          "mrr": 0.48956916,
+          "positions": {
+            "0": 287,
+            "1": 302,
+            "2": 74,
+            "3": 40,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9520816,
+          "probability_median": 0.9919993739999999,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 1484078,
+          "tokens1": 1484078,
+          "top": 302,
+          "top0": 294,
+          "top1": 301,
+          "two": 376
+        },
+        "excerpt": {
+          "flip": 125,
+          "flipped_hit": 90,
+          "from_git": 103,
+          "lose_git": 73,
+          "low_mass": 0,
+          "mrr": 0.47231293,
+          "positions": {
+            "0": 287,
+            "1": 277,
+            "2": 97,
+            "3": 42,
+            "4": 25,
+            "5": 7
+          },
+          "probability_mean": 0.9976495,
+          "probability_median": 0.9997217119999999,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 618890,
+          "tokens1": 618890,
+          "top": 277,
+          "top0": 281,
+          "top1": 267,
+          "two": 374
+        },
+        "git": {
+          "mrr": 0.43895692,
+          "positions": {
+            "0": 287,
+            "1": 247,
+            "2": 86,
+            "3": 61,
+            "4": 30,
+            "5": 24
+          },
+          "top": 247,
+          "two": 333
+        },
+        "note": {
+          "flip": 107,
+          "flipped_hit": 73,
+          "from_git": 118,
+          "lose_git": 62,
+          "low_mass": 9,
+          "mrr": 0.49160998,
+          "positions": {
+            "0": 287,
+            "1": 303,
+            "2": 79,
+            "3": 34,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9798605,
+          "probability_median": 0.999173841,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 581373,
+          "tokens1": 581373,
+          "top": 303,
+          "top0": 292,
+          "top1": 293,
+          "two": 382
+        },
+        "source": {
+          "flip": 122,
+          "flipped_hit": 83,
+          "from_git": 110,
+          "lose_git": 55,
+          "low_mass": 1,
+          "mrr": 0.48795918,
+          "positions": {
+            "0": 287,
+            "1": 302,
+            "2": 67,
+            "3": 48,
+            "4": 19,
+            "5": 12
+          },
+          "probability_mean": 0.99426,
+          "probability_median": 0.9991005385,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 1307051,
+          "tokens1": 1307051,
+          "top": 302,
+          "top0": 289,
+          "top1": 286,
+          "two": 369
+        }
+      },
+      "n": 735,
+      "note": {
+        "after": 303,
+        "alpha": 0.05,
+        "before": 277,
+        "best": 26,
+        "changed": 94,
+        "gained": 50,
+        "lost": 24,
+        "lower": 0.0125248343,
+        "mean": 0.03537414965986395,
+        "n": 735,
+        "n_missing": 0,
+        "net0": 11,
+        "net1": 26,
+        "sign_flip": 0.0033722333341480717,
+        "tied": 661,
+        "upper": 0.058223465,
+        "worst": 26
+      },
+      "projects": 38,
+      "reached": 448,
+      "sources": 616
+    },
+    "identifier": {
+      "both": {
+        "after": 4,
+        "alpha": 0.05,
+        "before": 4,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.6023646356,
+        "mean": 0.0,
+        "n": 4,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 4,
+        "upper": 0.6023646356,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 1.0,
+          "positions": {
+            "1": 4
+          },
+          "probability_mean": 0.969849,
+          "probability_median": 0.989406851,
+          "probability_min": 0.905975282,
+          "tied": 0,
+          "tokens0": 16168,
+          "tokens1": 16168,
+          "top": 4,
+          "top0": 4,
+          "top1": 4,
+          "two": 4
+        },
+        "excerpt": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 1.0,
+          "positions": {
+            "1": 4
+          },
+          "probability_mean": 0.998202,
+          "probability_median": 0.999655175,
+          "probability_min": 0.993291955,
+          "tied": 0,
+          "tokens0": 7191,
+          "tokens1": 7191,
+          "top": 4,
+          "top0": 4,
+          "top1": 4,
+          "two": 4
+        },
+        "git": {
+          "mrr": 0.625,
+          "positions": {
+            "1": 2,
+            "4": 2
+          },
+          "top": 2,
+          "two": 2
+        },
+        "note": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 1.0,
+          "positions": {
+            "1": 4
+          },
+          "probability_mean": 0.9956891,
+          "probability_median": 0.9995421760000001,
+          "probability_min": 0.98407241,
+          "tied": 0,
+          "tokens0": 6979,
+          "tokens1": 6979,
+          "top": 4,
+          "top0": 4,
+          "top1": 4,
+          "two": 4
+        },
+        "source": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 1.0,
+          "positions": {
+            "1": 4
+          },
+          "probability_mean": 0.98847,
+          "probability_median": 0.997754649,
+          "probability_min": 0.923192601,
+          "tied": 0,
+          "tokens0": 14460,
+          "tokens1": 14460,
+          "top": 4,
+          "top0": 4,
+          "top1": 4,
+          "two": 4
+        }
+      },
+      "n": 4,
+      "note": {
+        "after": 4,
+        "alpha": 0.05,
+        "before": 4,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.6023646356,
+        "mean": 0.0,
+        "n": 4,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 4,
+        "upper": 0.6023646356,
+        "worst": 0
+      },
+      "projects": 4,
+      "reached": 4,
+      "sources": 4
+    },
+    "initial": {
+      "both": {
+        "after": 161,
+        "alpha": 0.05,
+        "before": 160,
+        "best": 1,
+        "changed": 32,
+        "gained": 12,
+        "lost": 11,
+        "lower": -0.0219823489,
+        "mean": 0.0026041666666666665,
+        "n": 384,
+        "n_missing": 0,
+        "net0": 8,
+        "net1": 8,
+        "sign_flip": 1.0,
+        "tied": 361,
+        "upper": 0.0271906823,
+        "worst": 1
+      },
+      "methods": {
+        "both": {
+          "flip": 71,
+          "flipped_hit": 56,
+          "from_git": 61,
+          "lose_git": 30,
+          "low_mass": 10,
+          "mrr": 0.49622396,
+          "positions": {
+            "0": 148,
+            "1": 161,
+            "2": 37,
+            "3": 21,
+            "4": 13,
+            "5": 4
+          },
+          "probability_mean": 0.9535758,
+          "probability_median": 0.992107371,
+          "probability_min": 0.070133725,
+          "tied": 0,
+          "tokens0": 784524,
+          "tokens1": 784524,
+          "top": 161,
+          "top0": 158,
+          "top1": 158,
+          "two": 198
+        },
+        "excerpt": {
+          "flip": 69,
+          "flipped_hit": 47,
+          "from_git": 57,
+          "lose_git": 41,
+          "low_mass": 0,
+          "mrr": 0.47747396,
+          "positions": {
+            "0": 148,
+            "1": 146,
+            "2": 54,
+            "3": 18,
+            "4": 15,
+            "5": 3
+          },
+          "probability_mean": 0.9977087,
+          "probability_median": 0.9997284390000001,
+          "probability_min": 0.76674301,
+          "tied": 0,
+          "tokens0": 326776,
+          "tokens1": 326776,
+          "top": 146,
+          "top0": 146,
+          "top1": 139,
+          "two": 200
+        },
+        "git": {
+          "mrr": 0.44396701,
+          "positions": {
+            "0": 148,
+            "1": 130,
+            "2": 49,
+            "3": 28,
+            "4": 17,
+            "5": 12
+          },
+          "top": 130,
+          "two": 179
+        },
+        "note": {
+          "flip": 55,
+          "flipped_hit": 37,
+          "from_git": 62,
+          "lose_git": 37,
+          "low_mass": 1,
+          "mrr": 0.48723958,
+          "positions": {
+            "0": 148,
+            "1": 155,
+            "2": 40,
+            "3": 24,
+            "4": 14,
+            "5": 3
+          },
+          "probability_mean": 0.9843503,
+          "probability_median": 0.9992643695,
+          "probability_min": 0.089470881,
+          "tied": 0,
+          "tokens0": 306941,
+          "tokens1": 306941,
+          "top": 155,
+          "top0": 149,
+          "top1": 152,
+          "two": 195
+        },
+        "source": {
+          "flip": 64,
+          "flipped_hit": 44,
+          "from_git": 59,
+          "lose_git": 29,
+          "low_mass": 0,
+          "mrr": 0.49292535,
+          "positions": {
+            "0": 148,
+            "1": 160,
+            "2": 35,
+            "3": 22,
+            "4": 13,
+            "5": 6
+          },
+          "probability_mean": 0.9948135,
+          "probability_median": 0.9991325959999999,
+          "probability_min": 0.748472179,
+          "tied": 0,
+          "tokens0": 691260,
+          "tokens1": 691260,
+          "top": 160,
+          "top0": 150,
+          "top1": 150,
+          "two": 195
+        }
+      },
+      "n": 384,
+      "note": {
+        "after": 155,
+        "alpha": 0.05,
+        "before": 146,
+        "best": 9,
+        "changed": 45,
+        "gained": 22,
+        "lost": 13,
+        "lower": -0.0068023072,
+        "mean": 0.0234375,
+        "n": 384,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": 13,
+        "sign_flip": 0.17546524899080396,
+        "tied": 349,
+        "upper": 0.0536773072,
+        "worst": 9
+      },
+      "projects": 29,
+      "reached": 236,
+      "sources": 338
+    },
+    "landed": {
+      "both": {
+        "after": 306,
+        "alpha": 0.05,
+        "before": 306,
+        "best": 0,
+        "changed": 63,
+        "contributions": {
+          "aio-libs/aiohttp": [
+            7,
+            1,
+            0
+          ],
+          "analysis-dev/diktat": [
+            2,
+            0,
+            0
+          ],
+          "apollographql/apollo-rs": [
+            1,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "apple/swift-syntax": [
+            1,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            1,
+            0,
+            0
+          ],
+          "django/django": [
+            316,
+            15,
+            12
+          ],
+          "eslint/eslint": [
+            3,
+            0,
+            1
+          ],
+          "fhir/sushi": [
+            1,
+            0,
+            0
+          ],
+          "getmoto/moto": [
+            3,
+            0,
+            1
+          ],
+          "google/yamlfmt": [
+            2,
+            0,
+            0
+          ],
+          "gradleup/shadow": [
+            1,
+            0,
+            1
+          ],
+          "i18next/i18next-parser": [
+            1,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            6,
+            0,
+            0
+          ],
+          "julialang/juliasyntax.jl": [
+            1,
+            0,
+            0
+          ],
+          "laravel/framework": [
+            1,
+            0,
+            0
+          ],
+          "mpmath/mpmath": [
+            1,
+            0,
+            0
+          ],
+          "neurodatawithoutborders/pynwb": [
+            1,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            11,
+            0,
+            1
+          ],
+          "phpactor/phpactor": [
+            1,
+            0,
+            0
+          ],
+          "psf/black": [
+            6,
+            1,
+            0
+          ],
+          "pyccel/pyccel": [
+            9,
+            1,
+            1
+          ],
+          "pydata/xarray": [
+            8,
+            1,
+            0
+          ],
+          "pypa/setuptools": [
+            1,
+            0,
+            0
+          ],
+          "pyqtgraph/pyqtgraph": [
+            2,
+            0,
+            0
+          ],
+          "pytest-dev/pytest": [
+            11,
+            0,
+            1
+          ],
+          "python-attrs/attrs": [
+            4,
+            0,
+            0
+          ],
+          "scalameta/scalameta": [
+            1,
+            1,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            4,
+            1,
+            1
+          ],
+          "sphinx-doc/sphinx": [
+            2,
+            0,
+            0
+          ],
+          "sympy/sympy": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            5,
+            0,
+            0
+          ],
+          "tobymao/sqlglot": [
+            1,
+            0,
+            0
+          ],
+          "vyperlang/vyper": [
+            33,
+            2,
+            4
+          ]
+        },
+        "equal": -0.013678630255324222,
+        "gained": 23,
+        "grouped_tail": 1.0,
+        "lost": 23,
+        "lower": -0.0295213736,
+        "mean": 0.0,
+        "n": 452,
+        "n_missing": 0,
+        "negative": 6,
+        "net0": 5,
+        "net1": 15,
+        "omit_max": 0.00477326968973747,
+        "omit_min": -0.022058823529411766,
+        "positive": 5,
+        "sign_flip": 1.0,
+        "tie": 23,
+        "tied": 406,
+        "upper": 0.0295213736,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 125,
+          "flipped_hit": 99,
+          "from_git": 112,
+          "lose_git": 55,
+          "low_mass": 21,
+          "mrr": 0.804941,
+          "positions": {
+            "1": 306,
+            "2": 74,
+            "3": 40,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9522389,
+          "probability_median": 0.991976638,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 1500246,
+          "tokens1": 1500246,
+          "top": 306,
+          "top0": 298,
+          "top1": 305,
+          "two": 380
+        },
+        "excerpt": {
+          "flip": 125,
+          "flipped_hit": 90,
+          "from_git": 105,
+          "lose_git": 73,
+          "low_mass": 0,
+          "mrr": 0.77688053,
+          "positions": {
+            "1": 281,
+            "2": 97,
+            "3": 42,
+            "4": 25,
+            "5": 7
+          },
+          "probability_mean": 0.9976544,
+          "probability_median": 0.9997205285,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 626081,
+          "tokens1": 626081,
+          "top": 281,
+          "top0": 285,
+          "top1": 271,
+          "two": 378
+        },
+        "git": {
+          "mrr": 0.71932153,
+          "positions": {
+            "1": 249,
+            "2": 86,
+            "3": 61,
+            "4": 32,
+            "5": 24
+          },
+          "top": 249,
+          "two": 335
+        },
+        "note": {
+          "flip": 107,
+          "flipped_hit": 73,
+          "from_git": 120,
+          "lose_git": 62,
+          "low_mass": 9,
+          "mrr": 0.80825959,
+          "positions": {
+            "1": 307,
+            "2": 79,
+            "3": 34,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9800005,
+          "probability_median": 0.9991830150000001,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 588352,
+          "tokens1": 588352,
+          "top": 307,
+          "top0": 296,
+          "top1": 297,
+          "two": 386
+        },
+        "source": {
+          "flip": 122,
+          "flipped_hit": 83,
+          "from_git": 112,
+          "lose_git": 55,
+          "low_mass": 1,
+          "mrr": 0.80232301,
+          "positions": {
+            "1": 306,
+            "2": 67,
+            "3": 48,
+            "4": 19,
+            "5": 12
+          },
+          "probability_mean": 0.9942087,
+          "probability_median": 0.9990961094999999,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 1321511,
+          "tokens1": 1321511,
+          "top": 306,
+          "top0": 293,
+          "top1": 290,
+          "two": 373
+        }
+      },
+      "n": 452,
+      "note": {
+        "after": 307,
+        "alpha": 0.05,
+        "before": 281,
+        "best": 26,
+        "changed": 94,
+        "contributions": {
+          "aio-libs/aiohttp": [
+            7,
+            0,
+            2
+          ],
+          "analysis-dev/diktat": [
+            2,
+            0,
+            0
+          ],
+          "apollographql/apollo-rs": [
+            1,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "apple/swift-syntax": [
+            1,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            1,
+            0,
+            0
+          ],
+          "django/django": [
+            316,
+            38,
+            15
+          ],
+          "eslint/eslint": [
+            3,
+            1,
+            1
+          ],
+          "fhir/sushi": [
+            1,
+            1,
+            0
+          ],
+          "getmoto/moto": [
+            3,
+            0,
+            0
+          ],
+          "google/yamlfmt": [
+            2,
+            0,
+            0
+          ],
+          "gradleup/shadow": [
+            1,
+            0,
+            0
+          ],
+          "i18next/i18next-parser": [
+            1,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            6,
+            0,
+            0
+          ],
+          "julialang/juliasyntax.jl": [
+            1,
+            0,
+            0
+          ],
+          "laravel/framework": [
+            1,
+            0,
+            0
+          ],
+          "mpmath/mpmath": [
+            1,
+            0,
+            0
+          ],
+          "neurodatawithoutborders/pynwb": [
+            1,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            11,
+            3,
+            2
+          ],
+          "phpactor/phpactor": [
+            1,
+            0,
+            0
+          ],
+          "psf/black": [
+            6,
+            0,
+            0
+          ],
+          "pyccel/pyccel": [
+            9,
+            1,
+            2
+          ],
+          "pydata/xarray": [
+            8,
+            0,
+            0
+          ],
+          "pypa/setuptools": [
+            1,
+            0,
+            0
+          ],
+          "pyqtgraph/pyqtgraph": [
+            2,
+            0,
+            0
+          ],
+          "pytest-dev/pytest": [
+            11,
+            0,
+            0
+          ],
+          "python-attrs/attrs": [
+            4,
+            0,
+            1
+          ],
+          "scalameta/scalameta": [
+            1,
+            0,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            4,
+            1,
+            0
+          ],
+          "sphinx-doc/sphinx": [
+            2,
+            0,
+            0
+          ],
+          "sympy/sympy": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            5,
+            1,
+            0
+          ],
+          "tobymao/sqlglot": [
+            1,
+            0,
+            0
+          ],
+          "vyperlang/vyper": [
+            33,
+            4,
+            1
+          ]
+        },
+        "equal": 0.03111110573880492,
+        "gained": 50,
+        "grouped_tail": 0.3359375,
+        "lost": 24,
+        "lower": 0.0204591809,
+        "mean": 0.05752212389380531,
+        "n": 452,
+        "n_missing": 0,
+        "negative": 3,
+        "net0": 11,
+        "net1": 26,
+        "omit_max": 0.06292134831460675,
+        "omit_min": 0.022058823529411766,
+        "positive": 6,
+        "sign_flip": 0.0033722333341480717,
+        "tie": 25,
+        "tied": 378,
+        "upper": 0.0945850669,
+        "worst": 26
+      },
+      "projects": 34,
+      "reached": 452,
+      "sources": 379
+    },
+    "once": {
+      "both": {
+        "after": 269,
+        "alpha": 0.05,
+        "before": 273,
+        "best": -4,
+        "changed": 51,
+        "gained": 18,
+        "lost": 22,
+        "lower": -0.0264938769,
+        "mean": -0.0064516129032258064,
+        "n": 620,
+        "n_missing": 0,
+        "net0": -3,
+        "net1": 7,
+        "sign_flip": 0.6358280026288412,
+        "tied": 580,
+        "upper": 0.0135906511,
+        "worst": -4
+      },
+      "methods": {
+        "both": {
+          "flip": 99,
+          "flipped_hit": 80,
+          "from_git": 95,
+          "lose_git": 38,
+          "low_mass": 17,
+          "mrr": 0.50083333,
+          "positions": {
+            "0": 249,
+            "1": 269,
+            "2": 57,
+            "3": 26,
+            "4": 11,
+            "5": 8
+          },
+          "probability_mean": 0.9515455,
+          "probability_median": 0.991772587,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 1227825,
+          "tokens1": 1227825,
+          "top": 269,
+          "top0": 260,
+          "top1": 268,
+          "two": 326
+        },
+        "excerpt": {
+          "flip": 99,
+          "flipped_hit": 77,
+          "from_git": 92,
+          "lose_git": 50,
+          "low_mass": 0,
+          "mrr": 0.48919355,
+          "positions": {
+            "0": 249,
+            "1": 254,
+            "2": 72,
+            "3": 27,
+            "4": 14,
+            "5": 4
+          },
+          "probability_mean": 0.9975067,
+          "probability_median": 0.999714054,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 510832,
+          "tokens1": 510832,
+          "top": 254,
+          "top0": 256,
+          "top1": 245,
+          "two": 326
+        },
+        "git": {
+          "mrr": 0.43865591,
+          "positions": {
+            "0": 249,
+            "1": 212,
+            "2": 69,
+            "3": 47,
+            "4": 24,
+            "5": 19
+          },
+          "top": 212,
+          "two": 281
+        },
+        "note": {
+          "flip": 76,
+          "flipped_hit": 53,
+          "from_git": 101,
+          "lose_git": 41,
+          "low_mass": 8,
+          "mrr": 0.50274194,
+          "positions": {
+            "0": 249,
+            "1": 272,
+            "2": 53,
+            "3": 24,
+            "4": 16,
+            "5": 6
+          },
+          "probability_mean": 0.9797801,
+          "probability_median": 0.9992492695,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 479489,
+          "tokens1": 479489,
+          "top": 272,
+          "top0": 263,
+          "top1": 260,
+          "two": 325
+        },
+        "source": {
+          "flip": 99,
+          "flipped_hit": 70,
+          "from_git": 98,
+          "lose_git": 37,
+          "low_mass": 1,
+          "mrr": 0.50346774,
+          "positions": {
+            "0": 249,
+            "1": 273,
+            "2": 51,
+            "3": 27,
+            "4": 13,
+            "5": 7
+          },
+          "probability_mean": 0.9938921,
+          "probability_median": 0.9990233829999999,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 1081463,
+          "tokens1": 1081463,
+          "top": 273,
+          "top0": 263,
+          "top1": 261,
+          "two": 324
+        }
+      },
+      "n": 620,
+      "note": {
+        "after": 272,
+        "alpha": 0.05,
+        "before": 254,
+        "best": 18,
+        "changed": 74,
+        "gained": 39,
+        "lost": 21,
+        "lower": 0.004584841,
+        "mean": 0.02903225806451613,
+        "n": 620,
+        "n_missing": 0,
+        "net0": 7,
+        "net1": 15,
+        "sign_flip": 0.027340133868077935,
+        "tied": 560,
+        "upper": 0.0534796752,
+        "worst": 18
+      },
+      "projects": 38,
+      "reached": 371,
+      "sources": 620
+    },
+    "ordered": {
+      "both": {
+        "after": 304,
+        "alpha": 0.05,
+        "before": 305,
+        "best": -1,
+        "changed": 61,
+        "gained": 22,
+        "lost": 23,
+        "lower": -0.0193960194,
+        "mean": -0.0013679890560875513,
+        "n": 731,
+        "n_missing": 0,
+        "net0": 4,
+        "net1": 14,
+        "sign_flip": 1.0,
+        "tied": 686,
+        "upper": 0.0166600413,
+        "worst": -1
+      },
+      "methods": {
+        "both": {
+          "flip": 124,
+          "flipped_hit": 99,
+          "from_git": 111,
+          "lose_git": 54,
+          "low_mass": 21,
+          "mrr": 0.49430005,
+          "positions": {
+            "0": 283,
+            "1": 304,
+            "2": 74,
+            "3": 40,
+            "4": 20,
+            "5": 10
+          },
+          "probability_mean": 0.952024,
+          "probability_median": 0.991976638,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 1487289,
+          "tokens1": 1487289,
+          "top": 304,
+          "top0": 296,
+          "top1": 303,
+          "two": 378
+        },
+        "excerpt": {
+          "flip": 123,
+          "flipped_hit": 89,
+          "from_git": 104,
+          "lose_git": 72,
+          "low_mass": 0,
+          "mrr": 0.47649339,
+          "positions": {
+            "0": 283,
+            "1": 279,
+            "2": 96,
+            "3": 41,
+            "4": 25,
+            "5": 7
+          },
+          "probability_mean": 0.9977107,
+          "probability_median": 0.9997217119999999,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 620390,
+          "tokens1": 620390,
+          "top": 279,
+          "top0": 284,
+          "top1": 269,
+          "two": 375
+        },
+        "git": {
+          "mrr": 0.44090287,
+          "positions": {
+            "0": 283,
+            "1": 247,
+            "2": 85,
+            "3": 60,
+            "4": 32,
+            "5": 24
+          },
+          "top": 247,
+          "two": 332
+        },
+        "note": {
+          "flip": 105,
+          "flipped_hit": 72,
+          "from_git": 120,
+          "lose_git": 61,
+          "low_mass": 7,
+          "mrr": 0.49703602,
+          "positions": {
+            "0": 283,
+            "1": 306,
+            "2": 78,
+            "3": 34,
+            "4": 20,
+            "5": 10
+          },
+          "probability_mean": 0.9817655,
+          "probability_median": 0.9991941895,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 583040,
+          "tokens1": 583040,
+          "top": 306,
+          "top0": 295,
+          "top1": 295,
+          "two": 384
+        },
+        "source": {
+          "flip": 120,
+          "flipped_hit": 83,
+          "from_git": 111,
+          "lose_git": 53,
+          "low_mass": 1,
+          "mrr": 0.49366165,
+          "positions": {
+            "0": 283,
+            "1": 305,
+            "2": 67,
+            "3": 47,
+            "4": 18,
+            "5": 11
+          },
+          "probability_mean": 0.9942486,
+          "probability_median": 0.999098096,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 1310094,
+          "tokens1": 1310094,
+          "top": 305,
+          "top0": 292,
+          "top1": 289,
+          "two": 372
+        }
+      },
+      "n": 731,
+      "note": {
+        "after": 306,
+        "alpha": 0.05,
+        "before": 279,
+        "best": 27,
+        "changed": 92,
+        "gained": 50,
+        "lost": 23,
+        "lower": 0.0141310696,
+        "mean": 0.036935704514363885,
+        "n": 731,
+        "n_missing": 0,
+        "net0": 11,
+        "net1": 26,
+        "sign_flip": 0.002118172746400632,
+        "tied": 658,
+        "upper": 0.0597403394,
+        "worst": 27
+      },
+      "projects": 38,
+      "reached": 448,
+      "sources": 618
+    },
+    "other": {
+      "both": {
+        "after": 93,
+        "alpha": 0.05,
+        "before": 96,
+        "best": -3,
+        "changed": 24,
+        "gained": 8,
+        "lost": 11,
+        "lower": -0.0475218885,
+        "mean": -0.012295081967213115,
+        "n": 244,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": 0,
+        "sign_flip": 0.6476058959960938,
+        "tied": 225,
+        "upper": 0.0229317246,
+        "worst": -3
+      },
+      "methods": {
+        "both": {
+          "flip": 42,
+          "flipped_hit": 29,
+          "from_git": 33,
+          "lose_git": 18,
+          "low_mass": 8,
+          "mrr": 0.45170765,
+          "positions": {
+            "0": 108,
+            "1": 93,
+            "2": 22,
+            "3": 14,
+            "4": 3,
+            "5": 4
+          },
+          "probability_mean": 0.9428766,
+          "probability_median": 0.9898933594999999,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 484335,
+          "tokens1": 484335,
+          "top": 93,
+          "top0": 90,
+          "top1": 91,
+          "two": 115
+        },
+        "excerpt": {
+          "flip": 35,
+          "flipped_hit": 28,
+          "from_git": 33,
+          "lose_git": 20,
+          "low_mass": 0,
+          "mrr": 0.45122951,
+          "positions": {
+            "0": 108,
+            "1": 91,
+            "2": 29,
+            "3": 9,
+            "4": 4,
+            "5": 3
+          },
+          "probability_mean": 0.9962205,
+          "probability_median": 0.9997020365,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 197256,
+          "tokens1": 197256,
+          "top": 91,
+          "top0": 93,
+          "top1": 85,
+          "two": 120
+        },
+        "git": {
+          "mrr": 0.41413934,
+          "positions": {
+            "0": 108,
+            "1": 78,
+            "2": 32,
+            "3": 12,
+            "4": 5,
+            "5": 9
+          },
+          "top": 78,
+          "two": 110
+        },
+        "note": {
+          "flip": 30,
+          "flipped_hit": 16,
+          "from_git": 34,
+          "lose_git": 18,
+          "low_mass": 4,
+          "mrr": 0.45259563,
+          "positions": {
+            "0": 108,
+            "1": 94,
+            "2": 22,
+            "3": 7,
+            "4": 10,
+            "5": 3
+          },
+          "probability_mean": 0.9699036,
+          "probability_median": 0.9992492695,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 187401,
+          "tokens1": 187401,
+          "top": 94,
+          "top0": 86,
+          "top1": 92,
+          "two": 116
+        },
+        "source": {
+          "flip": 38,
+          "flipped_hit": 25,
+          "from_git": 37,
+          "lose_git": 19,
+          "low_mass": 1,
+          "mrr": 0.4567623,
+          "positions": {
+            "0": 108,
+            "1": 96,
+            "2": 19,
+            "3": 12,
+            "4": 3,
+            "5": 6
+          },
+          "probability_mean": 0.9890428,
+          "probability_median": 0.9985750535,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 429085,
+          "tokens1": 429085,
+          "top": 96,
+          "top0": 88,
+          "top1": 91,
+          "two": 115
+        }
+      },
+      "n": 244,
+      "note": {
+        "after": 94,
+        "alpha": 0.05,
+        "before": 91,
+        "best": 3,
+        "changed": 29,
+        "gained": 12,
+        "lost": 9,
+        "lower": -0.0247428171,
+        "mean": 0.012295081967213115,
+        "n": 244,
+        "n_missing": 0,
+        "net0": -7,
+        "net1": 7,
+        "sign_flip": 0.6636238098144531,
+        "tied": 223,
+        "upper": 0.049332981,
+        "worst": 3
+      },
+      "projects": 37,
+      "reached": 136,
+      "sources": 233
+    },
+    "overlap": {
+      "both": {
+        "after": 304,
+        "alpha": 0.05,
+        "before": 304,
+        "best": 0,
+        "changed": 63,
+        "gained": 23,
+        "lost": 23,
+        "lower": -0.0227899643,
+        "mean": 0.0,
+        "n": 585,
+        "n_missing": 0,
+        "net0": 4,
+        "net1": 15,
+        "sign_flip": 1.0,
+        "tied": 539,
+        "upper": 0.0227899643,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 124,
+          "flipped_hit": 98,
+          "from_git": 110,
+          "lose_git": 55,
+          "low_mass": 21,
+          "mrr": 0.61709402,
+          "positions": {
+            "0": 137,
+            "1": 304,
+            "2": 73,
+            "3": 39,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9518502,
+          "probability_median": 0.9919240595000001,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 1487593,
+          "tokens1": 1487593,
+          "top": 304,
+          "top0": 295,
+          "top1": 303,
+          "two": 377
+        },
+        "excerpt": {
+          "flip": 124,
+          "flipped_hit": 89,
+          "from_git": 103,
+          "lose_git": 73,
+          "low_mass": 0,
+          "mrr": 0.59541311,
+          "positions": {
+            "0": 137,
+            "1": 279,
+            "2": 96,
+            "3": 41,
+            "4": 25,
+            "5": 7
+          },
+          "probability_mean": 0.9976364,
+          "probability_median": 0.9997191635,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 621049,
+          "tokens1": 621049,
+          "top": 279,
+          "top0": 283,
+          "top1": 270,
+          "two": 375
+        },
+        "git": {
+          "mrr": 0.55387464,
+          "positions": {
+            "0": 137,
+            "1": 249,
+            "2": 86,
+            "3": 59,
+            "4": 31,
+            "5": 23
+          },
+          "top": 249,
+          "two": 335
+        },
+        "note": {
+          "flip": 106,
+          "flipped_hit": 73,
+          "from_git": 118,
+          "lose_git": 62,
+          "low_mass": 9,
+          "mrr": 0.61965812,
+          "positions": {
+            "0": 137,
+            "1": 305,
+            "2": 78,
+            "3": 33,
+            "4": 22,
+            "5": 10
+          },
+          "probability_mean": 0.9798736,
+          "probability_median": 0.9991710265,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 583606,
+          "tokens1": 583606,
+          "top": 305,
+          "top0": 294,
+          "top1": 295,
+          "two": 383
+        },
+        "source": {
+          "flip": 121,
+          "flipped_hit": 83,
+          "from_git": 110,
+          "lose_git": 55,
+          "low_mass": 1,
+          "mrr": 0.61507123,
+          "positions": {
+            "0": 137,
+            "1": 304,
+            "2": 66,
+            "3": 47,
+            "4": 19,
+            "5": 12
+          },
+          "probability_mean": 0.99424,
+          "probability_median": 0.999098096,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 1310491,
+          "tokens1": 1310491,
+          "top": 304,
+          "top0": 291,
+          "top1": 288,
+          "two": 370
+        }
+      },
+      "n": 585,
+      "note": {
+        "after": 305,
+        "alpha": 0.05,
+        "before": 279,
+        "best": 26,
+        "changed": 94,
+        "gained": 50,
+        "lost": 24,
+        "lower": 0.0157655142,
+        "mean": 0.044444444444444446,
+        "n": 585,
+        "n_missing": 0,
+        "net0": 11,
+        "net1": 25,
+        "sign_flip": 0.0033722333341480717,
+        "tied": 511,
+        "upper": 0.0731233747,
+        "worst": 26
+      },
+      "projects": 36,
+      "reached": 448,
+      "sources": 492
+    },
+    "precedent": {
+      "both": {
+        "after": 30,
+        "alpha": 0.05,
+        "before": 30,
+        "best": 0,
+        "changed": 7,
+        "gained": 3,
+        "lost": 3,
+        "lower": -0.0307189205,
+        "mean": 0.0,
+        "n": 158,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 152,
+        "upper": 0.0307189205,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 15,
+          "flipped_hit": 14,
+          "from_git": 15,
+          "lose_git": 3,
+          "low_mass": 1,
+          "mrr": 0.2378692,
+          "positions": {
+            "0": 111,
+            "1": 30,
+            "2": 12,
+            "3": 4,
+            "4": 1
+          },
+          "probability_mean": 0.94402,
+          "probability_median": 0.991485801,
+          "probability_min": 0.466016254,
+          "tied": 0,
+          "tokens0": 151037,
+          "tokens1": 151037,
+          "top": 30,
+          "top0": 29,
+          "top1": 27,
+          "two": 42
+        },
+        "excerpt": {
+          "flip": 15,
+          "flipped_hit": 14,
+          "from_git": 13,
+          "lose_git": 5,
+          "low_mass": 0,
+          "mrr": 0.22225738,
+          "positions": {
+            "0": 111,
+            "1": 26,
+            "2": 15,
+            "3": 2,
+            "4": 3,
+            "5": 1
+          },
+          "probability_mean": 0.9971673,
+          "probability_median": 0.9998172869999999,
+          "probability_min": 0.911523646,
+          "tied": 0,
+          "tokens0": 60913,
+          "tokens1": 60913,
+          "top": 26,
+          "top0": 27,
+          "top1": 27,
+          "two": 41
+        },
+        "git": {
+          "mrr": 0.18301688,
+          "positions": {
+            "0": 111,
+            "1": 18,
+            "2": 13,
+            "3": 8,
+            "4": 3,
+            "5": 5
+          },
+          "top": 18,
+          "two": 31
+        },
+        "note": {
+          "flip": 9,
+          "flipped_hit": 6,
+          "from_git": 17,
+          "lose_git": 4,
+          "low_mass": 1,
+          "mrr": 0.23649789,
+          "positions": {
+            "0": 111,
+            "1": 31,
+            "2": 8,
+            "3": 5,
+            "4": 2,
+            "5": 1
+          },
+          "probability_mean": 0.972978,
+          "probability_median": 0.9994021995,
+          "probability_min": 0.251272918,
+          "tied": 0,
+          "tokens0": 56976,
+          "tokens1": 56976,
+          "top": 31,
+          "top0": 30,
+          "top1": 30,
+          "two": 39
+        },
+        "source": {
+          "flip": 20,
+          "flipped_hit": 17,
+          "from_git": 16,
+          "lose_git": 4,
+          "low_mass": 0,
+          "mrr": 0.23681435,
+          "positions": {
+            "0": 111,
+            "1": 30,
+            "2": 11,
+            "3": 5,
+            "4": 1
+          },
+          "probability_mean": 0.993694,
+          "probability_median": 0.9989390335,
+          "probability_min": 0.924609702,
+          "tied": 0,
+          "tokens0": 132524,
+          "tokens1": 132524,
+          "top": 30,
+          "top0": 26,
+          "top1": 27,
+          "two": 41
+        }
+      },
+      "n": 158,
+      "note": {
+        "after": 31,
+        "alpha": 0.05,
+        "before": 26,
+        "best": 5,
+        "changed": 13,
+        "gained": 8,
+        "lost": 3,
+        "lower": -0.0096478132,
+        "mean": 0.03164556962025317,
+        "n": 158,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": 3,
+        "sign_flip": 0.2265625,
+        "tied": 147,
+        "upper": 0.0729389524,
+        "worst": 5
+      },
+      "projects": 26,
+      "reached": 47,
+      "sources": 155
+    },
+    "qualified": {
+      "both": {
+        "after": 10,
+        "alpha": 0.05,
+        "before": 14,
+        "best": -4,
+        "changed": 4,
+        "gained": 0,
+        "lost": 4,
+        "lower": -0.3024629552,
+        "mean": -0.15384615384615385,
+        "n": 26,
+        "n_missing": 0,
+        "net0": -2,
+        "net1": -1,
+        "sign_flip": 0.125,
+        "tied": 22,
+        "upper": -0.0052293525,
+        "worst": -4
+      },
+      "methods": {
+        "both": {
+          "flip": 5,
+          "flipped_hit": 5,
+          "from_git": 4,
+          "lose_git": 3,
+          "low_mass": 0,
+          "mrr": 0.51282051,
+          "positions": {
+            "0": 9,
+            "1": 10,
+            "2": 6,
+            "3": 1
+          },
+          "probability_mean": 0.9518371,
+          "probability_median": 0.9913088095,
+          "probability_min": 0.616442923,
+          "tied": 0,
+          "tokens0": 60391,
+          "tokens1": 60391,
+          "top": 10,
+          "top0": 10,
+          "top1": 13,
+          "two": 16
+        },
+        "excerpt": {
+          "flip": 5,
+          "flipped_hit": 5,
+          "from_git": 5,
+          "lose_git": 2,
+          "low_mass": 0,
+          "mrr": 0.55128205,
+          "positions": {
+            "0": 9,
+            "1": 12,
+            "2": 4,
+            "3": 1
+          },
+          "probability_mean": 0.9980862,
+          "probability_median": 0.9996041355,
+          "probability_min": 0.976821037,
+          "tied": 0,
+          "tokens0": 25511,
+          "tokens1": 25511,
+          "top": 12,
+          "top0": 13,
+          "top1": 14,
+          "two": 16
+        },
+        "git": {
+          "mrr": 0.48076923,
+          "positions": {
+            "0": 9,
+            "1": 9,
+            "2": 5,
+            "3": 3
+          },
+          "top": 9,
+          "two": 14
+        },
+        "note": {
+          "flip": 2,
+          "flipped_hit": 1,
+          "from_git": 6,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 0.60897436,
+          "positions": {
+            "0": 9,
+            "1": 15,
+            "2": 1,
+            "3": 1
+          },
+          "probability_mean": 0.983469,
+          "probability_median": 0.998843656,
+          "probability_min": 0.792635984,
+          "tied": 0,
+          "tokens0": 24252,
+          "tokens1": 24252,
+          "top": 15,
+          "top0": 14,
+          "top1": 15,
+          "two": 16
+        },
+        "source": {
+          "flip": 3,
+          "flipped_hit": 2,
+          "from_git": 6,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.58974359,
+          "positions": {
+            "0": 9,
+            "1": 14,
+            "2": 2,
+            "3": 1
+          },
+          "probability_mean": 0.9961933,
+          "probability_median": 0.997649426,
+          "probability_min": 0.982317586,
+          "tied": 0,
+          "tokens0": 53503,
+          "tokens1": 53503,
+          "top": 14,
+          "top0": 12,
+          "top1": 14,
+          "two": 16
+        }
+      },
+      "n": 26,
+      "note": {
+        "after": 15,
+        "alpha": 0.05,
+        "before": 12,
+        "best": 3,
+        "changed": 7,
+        "gained": 5,
+        "lost": 2,
+        "lower": -0.0929923098,
+        "mean": 0.11538461538461539,
+        "n": 26,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 1,
+        "sign_flip": 0.453125,
+        "tied": 19,
+        "upper": 0.3237615405,
+        "worst": 3
+      },
+      "projects": 10,
+      "reached": 17,
+      "sources": 26
+    },
+    "quarter": {
+      "both": {
+        "after": 137,
+        "alpha": 0.05,
+        "before": 135,
+        "best": 2,
+        "changed": 25,
+        "gained": 10,
+        "lost": 8,
+        "lower": -0.0213435319,
+        "mean": 0.006711409395973154,
+        "n": 298,
+        "n_missing": 0,
+        "net0": 6,
+        "net1": 6,
+        "sign_flip": 0.8145294189453125,
+        "tied": 280,
+        "upper": 0.0347663507,
+        "worst": 2
+      },
+      "methods": {
+        "both": {
+          "flip": 56,
+          "flipped_hit": 41,
+          "from_git": 52,
+          "lose_git": 31,
+          "low_mass": 5,
+          "mrr": 0.55486577,
+          "positions": {
+            "0": 86,
+            "1": 137,
+            "2": 32,
+            "3": 21,
+            "4": 19,
+            "5": 3
+          },
+          "probability_mean": 0.9670603,
+          "probability_median": 0.9935810675000001,
+          "probability_min": 0.092138459,
+          "tied": 0,
+          "tokens0": 698261,
+          "tokens1": 698261,
+          "top": 137,
+          "top0": 135,
+          "top1": 136,
+          "two": 169
+        },
+        "excerpt": {
+          "flip": 61,
+          "flipped_hit": 41,
+          "from_git": 45,
+          "lose_git": 38,
+          "low_mass": 0,
+          "mrr": 0.53378076,
+          "positions": {
+            "0": 86,
+            "1": 123,
+            "2": 48,
+            "3": 23,
+            "4": 16,
+            "5": 2
+          },
+          "probability_mean": 0.9987067,
+          "probability_median": 0.9997155865,
+          "probability_min": 0.911523646,
+          "tied": 0,
+          "tokens0": 295316,
+          "tokens1": 295316,
+          "top": 123,
+          "top0": 123,
+          "top1": 118,
+          "two": 171
+        },
+        "git": {
+          "mrr": 0.51208054,
+          "positions": {
+            "0": 86,
+            "1": 116,
+            "2": 42,
+            "3": 30,
+            "4": 16,
+            "5": 8
+          },
+          "top": 116,
+          "two": 158
+        },
+        "note": {
+          "flip": 42,
+          "flipped_hit": 26,
+          "from_git": 55,
+          "lose_git": 34,
+          "low_mass": 2,
+          "mrr": 0.55995526,
+          "positions": {
+            "0": 86,
+            "1": 137,
+            "2": 41,
+            "3": 14,
+            "4": 14,
+            "5": 6
+          },
+          "probability_mean": 0.9869431,
+          "probability_median": 0.999228644,
+          "probability_min": 0.356089791,
+          "tied": 0,
+          "tokens0": 276707,
+          "tokens1": 276707,
+          "top": 137,
+          "top0": 132,
+          "top1": 136,
+          "two": 178
+        },
+        "source": {
+          "flip": 56,
+          "flipped_hit": 39,
+          "from_git": 49,
+          "lose_git": 30,
+          "low_mass": 0,
+          "mrr": 0.54966443,
+          "positions": {
+            "0": 86,
+            "1": 135,
+            "2": 32,
+            "3": 24,
+            "4": 12,
+            "5": 9
+          },
+          "probability_mean": 0.9968745,
+          "probability_median": 0.999303367,
+          "probability_min": 0.924609702,
+          "tied": 0,
+          "tokens0": 615364,
+          "tokens1": 615364,
+          "top": 135,
+          "top0": 129,
+          "top1": 130,
+          "two": 167
+        }
+      },
+      "n": 298,
+      "note": {
+        "after": 137,
+        "alpha": 0.05,
+        "before": 123,
+        "best": 14,
+        "changed": 43,
+        "gained": 24,
+        "lost": 10,
+        "lower": 0.0087825574,
+        "mean": 0.04697986577181208,
+        "n": 298,
+        "n_missing": 0,
+        "net0": 9,
+        "net1": 18,
+        "sign_flip": 0.024306510109454393,
+        "tied": 264,
+        "upper": 0.0851771742,
+        "worst": 14
+      },
+      "projects": 24,
+      "reached": 212,
+      "sources": 233
+    },
+    "reason": {
+      "both": {
+        "after": 90,
+        "alpha": 0.05,
+        "before": 93,
+        "best": -3,
+        "changed": 25,
+        "gained": 8,
+        "lost": 11,
+        "lower": -0.0454630431,
+        "mean": -0.011764705882352941,
+        "n": 255,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 2,
+        "sign_flip": 0.6476058959960938,
+        "tied": 236,
+        "upper": 0.0219336314,
+        "worst": -3
+      },
+      "methods": {
+        "both": {
+          "flip": 49,
+          "flipped_hit": 38,
+          "from_git": 28,
+          "lose_git": 20,
+          "low_mass": 7,
+          "mrr": 0.4348366,
+          "positions": {
+            "0": 114,
+            "1": 90,
+            "2": 29,
+            "3": 13,
+            "4": 5,
+            "5": 4
+          },
+          "probability_mean": 0.9461718,
+          "probability_median": 0.989680362,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 496256,
+          "tokens1": 496256,
+          "top": 90,
+          "top0": 87,
+          "top1": 93,
+          "two": 119
+        },
+        "excerpt": {
+          "flip": 53,
+          "flipped_hit": 41,
+          "from_git": 31,
+          "lose_git": 28,
+          "low_mass": 0,
+          "mrr": 0.42457516,
+          "positions": {
+            "0": 114,
+            "1": 85,
+            "2": 34,
+            "3": 11,
+            "4": 8,
+            "5": 3
+          },
+          "probability_mean": 0.9954688,
+          "probability_median": 0.9996468605,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 200277,
+          "tokens1": 200277,
+          "top": 85,
+          "top0": 82,
+          "top1": 73,
+          "two": 119
+        },
+        "git": {
+          "mrr": 0.41052288,
+          "positions": {
+            "0": 114,
+            "1": 82,
+            "2": 28,
+            "3": 16,
+            "4": 7,
+            "5": 8
+          },
+          "top": 82,
+          "two": 110
+        },
+        "note": {
+          "flip": 41,
+          "flipped_hit": 25,
+          "from_git": 32,
+          "lose_git": 23,
+          "low_mass": 7,
+          "mrr": 0.43490196,
+          "positions": {
+            "0": 114,
+            "1": 91,
+            "2": 26,
+            "3": 12,
+            "4": 10,
+            "5": 2
+          },
+          "probability_mean": 0.9642808,
+          "probability_median": 0.9990879535,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 189517,
+          "tokens1": 189517,
+          "top": 91,
+          "top0": 87,
+          "top1": 80,
+          "two": 117
+        },
+        "source": {
+          "flip": 42,
+          "flipped_hit": 27,
+          "from_git": 31,
+          "lose_git": 20,
+          "low_mass": 0,
+          "mrr": 0.43771242,
+          "positions": {
+            "0": 114,
+            "1": 93,
+            "2": 22,
+            "3": 17,
+            "4": 3,
+            "5": 6
+          },
+          "probability_mean": 0.9932171,
+          "probability_median": 0.998855218,
+          "probability_min": 0.748472179,
+          "tied": 0,
+          "tokens0": 439420,
+          "tokens1": 439420,
+          "top": 93,
+          "top0": 86,
+          "top1": 91,
+          "two": 115
+        }
+      },
+      "n": 255,
+      "note": {
+        "after": 91,
+        "alpha": 0.05,
+        "before": 85,
+        "best": 6,
+        "changed": 30,
+        "gained": 15,
+        "lost": 9,
+        "lower": -0.0142678144,
+        "mean": 0.023529411764705882,
+        "n": 255,
+        "n_missing": 0,
+        "net0": 5,
+        "net1": 7,
+        "sign_flip": 0.30745625495910645,
+        "tied": 231,
+        "upper": 0.0613266379,
+        "worst": 6
+      },
+      "projects": 23,
+      "reached": 141,
+      "sources": 217
+    },
+    "repair": {
+      "both": {
+        "after": 243,
+        "alpha": 0.05,
+        "before": 247,
+        "best": -4,
+        "changed": 47,
+        "gained": 14,
+        "lost": 18,
+        "lower": -0.0310485148,
+        "mean": -0.008213552361396304,
+        "n": 487,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 10,
+        "sign_flip": 0.5966148958541453,
+        "tied": 455,
+        "upper": 0.0146214101,
+        "worst": -4
+      },
+      "methods": {
+        "both": {
+          "flip": 92,
+          "flipped_hit": 71,
+          "from_git": 82,
+          "lose_git": 48,
+          "low_mass": 15,
+          "mrr": 0.59175222,
+          "positions": {
+            "0": 129,
+            "1": 243,
+            "2": 56,
+            "3": 34,
+            "4": 17,
+            "5": 8
+          },
+          "probability_mean": 0.9567326,
+          "probability_median": 0.9922397165,
+          "probability_min": 0.070133725,
+          "tied": 0,
+          "tokens0": 1185954,
+          "tokens1": 1185954,
+          "top": 243,
+          "top0": 239,
+          "top1": 246,
+          "two": 299
+        },
+        "excerpt": {
+          "flip": 99,
+          "flipped_hit": 69,
+          "from_git": 78,
+          "lose_git": 64,
+          "low_mass": 0,
+          "mrr": 0.57255305,
+          "positions": {
+            "0": 129,
+            "1": 223,
+            "2": 77,
+            "3": 37,
+            "4": 16,
+            "5": 5
+          },
+          "probability_mean": 0.9976472,
+          "probability_median": 0.999711442,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 495207,
+          "tokens1": 495207,
+          "top": 223,
+          "top0": 226,
+          "top1": 215,
+          "two": 300
+        },
+        "git": {
+          "mrr": 0.54312115,
+          "positions": {
+            "0": 129,
+            "1": 209,
+            "2": 60,
+            "3": 48,
+            "4": 26,
+            "5": 15
+          },
+          "top": 209,
+          "two": 269
+        },
+        "note": {
+          "flip": 79,
+          "flipped_hit": 54,
+          "from_git": 87,
+          "lose_git": 53,
+          "low_mass": 6,
+          "mrr": 0.59493498,
+          "positions": {
+            "0": 129,
+            "1": 243,
+            "2": 64,
+            "3": 28,
+            "4": 16,
+            "5": 7
+          },
+          "probability_mean": 0.9818678,
+          "probability_median": 0.9991519035,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 464825,
+          "tokens1": 464825,
+          "top": 243,
+          "top0": 238,
+          "top1": 236,
+          "two": 307
+        },
+        "source": {
+          "flip": 85,
+          "flipped_hit": 56,
+          "from_git": 81,
+          "lose_git": 43,
+          "low_mass": 1,
+          "mrr": 0.59428474,
+          "positions": {
+            "0": 129,
+            "1": 247,
+            "2": 48,
+            "3": 38,
+            "4": 15,
+            "5": 10
+          },
+          "probability_mean": 0.9950122,
+          "probability_median": 0.999146349,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 1044805,
+          "tokens1": 1044805,
+          "top": 247,
+          "top0": 238,
+          "top1": 236,
+          "two": 295
+        }
+      },
+      "n": 487,
+      "note": {
+        "after": 243,
+        "alpha": 0.05,
+        "before": 223,
+        "best": 20,
+        "changed": 73,
+        "gained": 39,
+        "lost": 19,
+        "lower": 0.0105280243,
+        "mean": 0.04106776180698152,
+        "n": 487,
+        "n_missing": 0,
+        "net0": 12,
+        "net1": 21,
+        "sign_flip": 0.011928139715763175,
+        "tied": 429,
+        "upper": 0.0716074993,
+        "worst": 20
+      },
+      "projects": 29,
+      "reached": 358,
+      "sources": 395
+    },
+    "reserve": {
+      "both": {
+        "after": 145,
+        "alpha": 0.05,
+        "before": 146,
+        "best": -1,
+        "changed": 31,
+        "gained": 11,
+        "lost": 12,
+        "lower": -0.0294215152,
+        "mean": -0.0028169014084507044,
+        "n": 355,
+        "n_missing": 0,
+        "net0": -3,
+        "net1": 7,
+        "sign_flip": 1.0,
+        "tied": 332,
+        "upper": 0.0237877124,
+        "worst": -1
+      },
+      "methods": {
+        "both": {
+          "flip": 54,
+          "flipped_hit": 43,
+          "from_git": 51,
+          "lose_git": 25,
+          "low_mass": 11,
+          "mrr": 0.48812207,
+          "positions": {
+            "0": 139,
+            "1": 145,
+            "2": 37,
+            "3": 19,
+            "4": 9,
+            "5": 6
+          },
+          "probability_mean": 0.9507782,
+          "probability_median": 0.9919228920000001,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 715722,
+          "tokens1": 715722,
+          "top": 145,
+          "top0": 140,
+          "top1": 147,
+          "two": 182
+        },
+        "excerpt": {
+          "flip": 56,
+          "flipped_hit": 43,
+          "from_git": 48,
+          "lose_git": 32,
+          "low_mass": 0,
+          "mrr": 0.47267606,
+          "positions": {
+            "0": 139,
+            "1": 135,
+            "2": 43,
+            "3": 24,
+            "4": 10,
+            "5": 4
+          },
+          "probability_mean": 0.997595,
+          "probability_median": 0.9996977845,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 299305,
+          "tokens1": 299305,
+          "top": 135,
+          "top0": 139,
+          "top1": 132,
+          "two": 178
+        },
+        "git": {
+          "mrr": 0.4356338,
+          "positions": {
+            "0": 139,
+            "1": 119,
+            "2": 37,
+            "3": 33,
+            "4": 15,
+            "5": 12
+          },
+          "top": 119,
+          "two": 156
+        },
+        "note": {
+          "flip": 52,
+          "flipped_hit": 36,
+          "from_git": 58,
+          "lose_git": 25,
+          "low_mass": 8,
+          "mrr": 0.50206573,
+          "positions": {
+            "0": 139,
+            "1": 152,
+            "2": 39,
+            "3": 10,
+            "4": 8,
+            "5": 7
+          },
+          "probability_mean": 0.975248,
+          "probability_median": 0.9990626195000001,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 281411,
+          "tokens1": 281411,
+          "top": 152,
+          "top0": 147,
+          "top1": 145,
+          "two": 191
+        },
+        "source": {
+          "flip": 58,
+          "flipped_hit": 39,
+          "from_git": 53,
+          "lose_git": 26,
+          "low_mass": 1,
+          "mrr": 0.48835681,
+          "positions": {
+            "0": 139,
+            "1": 146,
+            "2": 32,
+            "3": 26,
+            "4": 6,
+            "5": 6
+          },
+          "probability_mean": 0.993548,
+          "probability_median": 0.9990347635000001,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 630251,
+          "tokens1": 630251,
+          "top": 146,
+          "top0": 143,
+          "top1": 140,
+          "two": 178
+        }
+      },
+      "n": 355,
+      "note": {
+        "after": 152,
+        "alpha": 0.05,
+        "before": 135,
+        "best": 17,
+        "changed": 49,
+        "gained": 28,
+        "lost": 11,
+        "lower": 0.0136049221,
+        "mean": 0.04788732394366197,
+        "n": 355,
+        "n_missing": 0,
+        "net0": 8,
+        "net1": 13,
+        "sign_flip": 0.009475304279476404,
+        "tied": 316,
+        "upper": 0.0821697258,
+        "worst": 17
+      },
+      "projects": 30,
+      "reached": 216,
+      "sources": 322
+    },
+    "revision": {
+      "both": {
+        "after": 33,
+        "alpha": 0.05,
+        "before": 29,
+        "best": 4,
+        "changed": 9,
+        "gained": 6,
+        "lost": 2,
+        "lower": -0.0168767746,
+        "mean": 0.0425531914893617,
+        "n": 94,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 5,
+        "sign_flip": 0.2890625,
+        "tied": 86,
+        "upper": 0.1019831576,
+        "worst": 4
+      },
+      "methods": {
+        "both": {
+          "flip": 18,
+          "flipped_hit": 14,
+          "from_git": 15,
+          "lose_git": 4,
+          "low_mass": 5,
+          "mrr": 0.40496454,
+          "positions": {
+            "0": 47,
+            "1": 33,
+            "2": 6,
+            "3": 2,
+            "4": 4,
+            "5": 2
+          },
+          "probability_mean": 0.9262287,
+          "probability_median": 0.9900369715,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 163255,
+          "tokens1": 163255,
+          "top": 33,
+          "top0": 30,
+          "top1": 32,
+          "two": 39
+        },
+        "excerpt": {
+          "flip": 11,
+          "flipped_hit": 7,
+          "from_git": 14,
+          "lose_git": 4,
+          "low_mass": 0,
+          "mrr": 0.39574468,
+          "positions": {
+            "0": 47,
+            "1": 32,
+            "2": 5,
+            "3": 3,
+            "4": 6,
+            "5": 1
+          },
+          "probability_mean": 0.9981967,
+          "probability_median": 0.99965361,
+          "probability_min": 0.929290434,
+          "tied": 0,
+          "tokens0": 69961,
+          "tokens1": 69961,
+          "top": 32,
+          "top0": 32,
+          "top1": 29,
+          "two": 37
+        },
+        "git": {
+          "mrr": 0.33741135,
+          "positions": {
+            "0": 47,
+            "1": 22,
+            "2": 13,
+            "3": 5,
+            "4": 3,
+            "5": 4
+          },
+          "top": 22,
+          "two": 35
+        },
+        "note": {
+          "flip": 19,
+          "flipped_hit": 13,
+          "from_git": 16,
+          "lose_git": 5,
+          "low_mass": 2,
+          "mrr": 0.40673759,
+          "positions": {
+            "0": 47,
+            "1": 33,
+            "2": 7,
+            "3": 1,
+            "4": 4,
+            "5": 2
+          },
+          "probability_mean": 0.9728004,
+          "probability_median": 0.9990860925,
+          "probability_min": 0.089470881,
+          "tied": 0,
+          "tokens0": 66551,
+          "tokens1": 66551,
+          "top": 33,
+          "top0": 28,
+          "top1": 31,
+          "two": 40
+        },
+        "source": {
+          "flip": 17,
+          "flipped_hit": 10,
+          "from_git": 15,
+          "lose_git": 8,
+          "low_mass": 0,
+          "mrr": 0.38102837,
+          "positions": {
+            "0": 47,
+            "1": 29,
+            "2": 8,
+            "3": 5,
+            "4": 3,
+            "5": 2
+          },
+          "probability_mean": 0.9886032,
+          "probability_median": 0.9980048610000001,
+          "probability_min": 0.748472179,
+          "tied": 0,
+          "tokens0": 144182,
+          "tokens1": 144182,
+          "top": 29,
+          "top0": 29,
+          "top1": 27,
+          "two": 37
+        }
+      },
+      "n": 94,
+      "note": {
+        "after": 33,
+        "alpha": 0.05,
+        "before": 32,
+        "best": 1,
+        "changed": 8,
+        "gained": 3,
+        "lost": 2,
+        "lower": -0.0368026106,
+        "mean": 0.010638297872340425,
+        "n": 94,
+        "n_missing": 0,
+        "net0": -4,
+        "net1": 2,
+        "sign_flip": 1.0,
+        "tied": 89,
+        "upper": 0.0580792063,
+        "worst": 1
+      },
+      "projects": 25,
+      "reached": 47,
+      "sources": 93
+    },
+    "separate": {
+      "both": {
+        "after": 2,
+        "alpha": 0.05,
+        "before": 2,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.0236691484,
+        "mean": 0.0,
+        "n": 154,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 154,
+        "upper": 0.0236691484,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 1,
+          "flipped_hit": 1,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 0.01839827,
+          "positions": {
+            "0": 150,
+            "1": 2,
+            "2": 1,
+            "3": 1
+          },
+          "probability_mean": 0.9957662,
+          "probability_median": 0.998330744,
+          "probability_min": 0.982455967,
+          "tied": 0,
+          "tokens0": 12653,
+          "tokens1": 12653,
+          "top": 2,
+          "top0": 3,
+          "top1": 2,
+          "two": 3
+        },
+        "excerpt": {
+          "flip": 1,
+          "flipped_hit": 1,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 0.01839827,
+          "positions": {
+            "0": 150,
+            "1": 2,
+            "2": 1,
+            "3": 1
+          },
+          "probability_mean": 0.9996656,
+          "probability_median": 0.999784011,
+          "probability_min": 0.999079478,
+          "tied": 0,
+          "tokens0": 5032,
+          "tokens1": 5032,
+          "top": 2,
+          "top0": 2,
+          "top1": 1,
+          "two": 3
+        },
+        "git": {
+          "mrr": 0.00725108,
+          "positions": {
+            "0": 150,
+            "3": 2,
+            "4": 1,
+            "5": 1
+          },
+          "top": 0,
+          "two": 0
+        },
+        "note": {
+          "flip": 1,
+          "flipped_hit": 0,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 0.01839827,
+          "positions": {
+            "0": 150,
+            "1": 2,
+            "2": 1,
+            "3": 1
+          },
+          "probability_mean": 0.9942171,
+          "probability_median": 0.999795945,
+          "probability_min": 0.965716682,
+          "tied": 0,
+          "tokens0": 4746,
+          "tokens1": 4746,
+          "top": 2,
+          "top0": 2,
+          "top1": 2,
+          "two": 3
+        },
+        "source": {
+          "flip": 1,
+          "flipped_hit": 0,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 0.01839827,
+          "positions": {
+            "0": 150,
+            "1": 2,
+            "2": 1,
+            "3": 1
+          },
+          "probability_mean": 0.9907048,
+          "probability_median": 0.9983260095,
+          "probability_min": 0.939457675,
+          "tied": 0,
+          "tokens0": 11020,
+          "tokens1": 11020,
+          "top": 2,
+          "top0": 2,
+          "top1": 2,
+          "two": 3
+        }
+      },
+      "n": 154,
+      "note": {
+        "after": 2,
+        "alpha": 0.05,
+        "before": 2,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.0236691484,
+        "mean": 0.0,
+        "n": 154,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 1,
+        "sign_flip": 1.0,
+        "tied": 154,
+        "upper": 0.0236691484,
+        "worst": 0
+      },
+      "projects": 19,
+      "reached": 4,
+      "sources": 147
+    },
+    "sustained": {
+      "both": {
+        "after": 40,
+        "alpha": 0.05,
+        "before": 43,
+        "best": -3,
+        "changed": 3,
+        "gained": 0,
+        "lost": 3,
+        "lower": -0.0753308414,
+        "mean": -0.03529411764705882,
+        "n": 85,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": -3,
+        "sign_flip": 0.25,
+        "tied": 82,
+        "upper": 0.0047426061,
+        "worst": -3
+      },
+      "methods": {
+        "both": {
+          "flip": 11,
+          "flipped_hit": 10,
+          "from_git": 13,
+          "lose_git": 4,
+          "low_mass": 2,
+          "mrr": 0.52490196,
+          "positions": {
+            "0": 34,
+            "1": 40,
+            "2": 7,
+            "3": 2,
+            "4": 1,
+            "5": 1
+          },
+          "probability_mean": 0.9494277,
+          "probability_median": 0.989881782,
+          "probability_min": 0.341033548,
+          "tied": 0,
+          "tokens0": 183895,
+          "tokens1": 183895,
+          "top": 40,
+          "top0": 41,
+          "top1": 37,
+          "two": 47
+        },
+        "excerpt": {
+          "flip": 11,
+          "flipped_hit": 10,
+          "from_git": 11,
+          "lose_git": 3,
+          "low_mass": 0,
+          "mrr": 0.52058824,
+          "positions": {
+            "0": 34,
+            "1": 39,
+            "2": 8,
+            "3": 3,
+            "4": 1
+          },
+          "probability_mean": 0.9967145,
+          "probability_median": 0.999739959,
+          "probability_min": 0.911523646,
+          "tied": 0,
+          "tokens0": 78516,
+          "tokens1": 78516,
+          "top": 39,
+          "top0": 40,
+          "top1": 36,
+          "two": 47
+        },
+        "git": {
+          "mrr": 0.45941176,
+          "positions": {
+            "0": 34,
+            "1": 31,
+            "2": 13,
+            "4": 3,
+            "5": 4
+          },
+          "top": 31,
+          "two": 44
+        },
+        "note": {
+          "flip": 15,
+          "flipped_hit": 12,
+          "from_git": 14,
+          "lose_git": 4,
+          "low_mass": 1,
+          "mrr": 0.53431373,
+          "positions": {
+            "0": 34,
+            "1": 41,
+            "2": 7,
+            "3": 2,
+            "4": 1
+          },
+          "probability_mean": 0.9732588,
+          "probability_median": 0.9991942925,
+          "probability_min": 0.251272918,
+          "tied": 0,
+          "tokens0": 74339,
+          "tokens1": 74339,
+          "top": 41,
+          "top0": 42,
+          "top1": 40,
+          "two": 48
+        },
+        "source": {
+          "flip": 11,
+          "flipped_hit": 10,
+          "from_git": 14,
+          "lose_git": 2,
+          "low_mass": 0,
+          "mrr": 0.54352941,
+          "positions": {
+            "0": 34,
+            "1": 43,
+            "2": 4,
+            "3": 3,
+            "5": 1
+          },
+          "probability_mean": 0.9943459,
+          "probability_median": 0.9992630044999999,
+          "probability_min": 0.748472179,
+          "tied": 0,
+          "tokens0": 163617,
+          "tokens1": 163617,
+          "top": 43,
+          "top0": 38,
+          "top1": 40,
+          "two": 47
+        }
+      },
+      "n": 85,
+      "note": {
+        "after": 41,
+        "alpha": 0.05,
+        "before": 39,
+        "best": 2,
+        "changed": 5,
+        "gained": 3,
+        "lost": 1,
+        "lower": -0.0232614039,
+        "mean": 0.023529411764705882,
+        "n": 85,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": 4,
+        "sign_flip": 0.625,
+        "tied": 81,
+        "upper": 0.0703202275,
+        "worst": 2
+      },
+      "projects": 16,
+      "reached": 51,
+      "sources": 80
+    },
+    "unclipped": {
+      "both": {
+        "after": 31,
+        "alpha": 0.05,
+        "before": 29,
+        "best": 2,
+        "changed": 6,
+        "gained": 4,
+        "lost": 2,
+        "lower": -0.0808308517,
+        "mean": 0.05405405405405406,
+        "n": 37,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": -2,
+        "sign_flip": 0.6875,
+        "tied": 31,
+        "upper": 0.1889389598,
+        "worst": 2
+      },
+      "methods": {
+        "both": {
+          "flip": 11,
+          "flipped_hit": 10,
+          "from_git": 13,
+          "lose_git": 2,
+          "low_mass": 0,
+          "mrr": 0.8972973,
+          "positions": {
+            "1": 31,
+            "2": 2,
+            "3": 3,
+            "5": 1
+          },
+          "probability_mean": 0.9744783,
+          "probability_median": 0.9927207545,
+          "probability_min": 0.781900442,
+          "tied": 0,
+          "tokens0": 102195,
+          "tokens1": 102195,
+          "top": 31,
+          "top0": 26,
+          "top1": 28,
+          "two": 33
+        },
+        "excerpt": {
+          "flip": 11,
+          "flipped_hit": 8,
+          "from_git": 9,
+          "lose_git": 5,
+          "low_mass": 0,
+          "mrr": 0.8018018,
+          "positions": {
+            "1": 24,
+            "2": 9,
+            "3": 2,
+            "4": 2
+          },
+          "probability_mean": 0.9994386,
+          "probability_median": 0.999758001,
+          "probability_min": 0.99453554,
+          "tied": 0,
+          "tokens0": 40026,
+          "tokens1": 40026,
+          "top": 24,
+          "top0": 23,
+          "top1": 25,
+          "two": 33
+        },
+        "git": {
+          "mrr": 0.69774775,
+          "positions": {
+            "1": 20,
+            "2": 5,
+            "3": 5,
+            "4": 5,
+            "5": 2
+          },
+          "top": 20,
+          "two": 25
+        },
+        "note": {
+          "flip": 7,
+          "flipped_hit": 6,
+          "from_git": 11,
+          "lose_git": 3,
+          "low_mass": 1,
+          "mrr": 0.85585586,
+          "positions": {
+            "1": 28,
+            "2": 5,
+            "3": 2,
+            "4": 2
+          },
+          "probability_mean": 0.9757319,
+          "probability_median": 0.99938911,
+          "probability_min": 0.089470881,
+          "tied": 0,
+          "tokens0": 36880,
+          "tokens1": 36880,
+          "top": 28,
+          "top0": 26,
+          "top1": 28,
+          "two": 33
+        },
+        "source": {
+          "flip": 8,
+          "flipped_hit": 5,
+          "from_git": 10,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.86576577,
+          "positions": {
+            "1": 29,
+            "2": 4,
+            "3": 1,
+            "4": 2,
+            "5": 1
+          },
+          "probability_mean": 0.99484,
+          "probability_median": 0.9990893839999999,
+          "probability_min": 0.932620433,
+          "tied": 0,
+          "tokens0": 87635,
+          "tokens1": 87635,
+          "top": 29,
+          "top0": 27,
+          "top1": 30,
+          "two": 33
+        }
+      },
+      "n": 37,
+      "note": {
+        "after": 28,
+        "alpha": 0.05,
+        "before": 24,
+        "best": 4,
+        "changed": 9,
+        "gained": 6,
+        "lost": 2,
+        "lower": -0.0447590253,
+        "mean": 0.10810810810810811,
+        "n": 37,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": 3,
+        "sign_flip": 0.2890625,
+        "tied": 29,
+        "upper": 0.2609752415,
+        "worst": 4
+      },
+      "projects": 11,
+      "reached": 37,
+      "sources": 36
+    },
+    "under90": {
+      "both": {
+        "after": 112,
+        "alpha": 0.05,
+        "before": 113,
+        "best": -1,
+        "changed": 26,
+        "gained": 9,
+        "lost": 10,
+        "lower": -0.0415850513,
+        "mean": -0.004329004329004329,
+        "n": 231,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 6,
+        "sign_flip": 1.0,
+        "tied": 212,
+        "upper": 0.0329270426,
+        "worst": -1
+      },
+      "methods": {
+        "both": {
+          "flip": 43,
+          "flipped_hit": 36,
+          "from_git": 34,
+          "lose_git": 19,
+          "low_mass": 12,
+          "mrr": 0.55411255,
+          "positions": {
+            "0": 80,
+            "1": 112,
+            "2": 22,
+            "3": 12,
+            "5": 5
+          },
+          "probability_mean": 0.9423664,
+          "probability_median": 0.990048254,
+          "probability_min": 0.057339484,
+          "tied": 0,
+          "tokens0": 511644,
+          "tokens1": 511644,
+          "top": 112,
+          "top0": 110,
+          "top1": 112,
+          "two": 134
+        },
+        "excerpt": {
+          "flip": 45,
+          "flipped_hit": 36,
+          "from_git": 32,
+          "lose_git": 26,
+          "low_mass": 0,
+          "mrr": 0.53477633,
+          "positions": {
+            "0": 80,
+            "1": 103,
+            "2": 30,
+            "3": 13,
+            "4": 4,
+            "5": 1
+          },
+          "probability_mean": 0.9960652,
+          "probability_median": 0.9996632135,
+          "probability_min": 0.760766858,
+          "tied": 0,
+          "tokens0": 212076,
+          "tokens1": 212076,
+          "top": 103,
+          "top0": 108,
+          "top1": 100,
+          "two": 133
+        },
+        "git": {
+          "mrr": 0.50685426,
+          "positions": {
+            "0": 80,
+            "1": 97,
+            "2": 24,
+            "3": 13,
+            "4": 7,
+            "5": 10
+          },
+          "top": 97,
+          "two": 121
+        },
+        "note": {
+          "flip": 35,
+          "flipped_hit": 24,
+          "from_git": 35,
+          "lose_git": 22,
+          "low_mass": 6,
+          "mrr": 0.54935065,
+          "positions": {
+            "0": 80,
+            "1": 110,
+            "2": 23,
+            "3": 12,
+            "4": 4,
+            "5": 2
+          },
+          "probability_mean": 0.9687109,
+          "probability_median": 0.9990839,
+          "probability_min": 0.02719807,
+          "tied": 0,
+          "tokens0": 199971,
+          "tokens1": 199971,
+          "top": 110,
+          "top0": 107,
+          "top1": 103,
+          "two": 133
+        },
+        "source": {
+          "flip": 41,
+          "flipped_hit": 26,
+          "from_git": 36,
+          "lose_git": 20,
+          "low_mass": 0,
+          "mrr": 0.55533911,
+          "positions": {
+            "0": 80,
+            "1": 113,
+            "2": 19,
+            "3": 13,
+            "4": 5,
+            "5": 1
+          },
+          "probability_mean": 0.9919899,
+          "probability_median": 0.9985904640000001,
+          "probability_min": 0.748472179,
+          "tied": 0,
+          "tokens0": 451440,
+          "tokens1": 451440,
+          "top": 113,
+          "top0": 110,
+          "top1": 106,
+          "two": 132
+        }
+      },
+      "n": 231,
+      "note": {
+        "after": 110,
+        "alpha": 0.05,
+        "before": 103,
+        "best": 7,
+        "changed": 27,
+        "gained": 14,
+        "lost": 7,
+        "lower": -0.0086709302,
+        "mean": 0.030303030303030304,
+        "n": 231,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": 3,
+        "sign_flip": 0.18924713134765625,
+        "tied": 210,
+        "upper": 0.0692769908,
+        "worst": 7
+      },
+      "projects": 33,
+      "reached": 151,
+      "sources": 216
+    },
+    "visited": {
+      "both": {
+        "after": 50,
+        "alpha": 0.05,
+        "before": 57,
+        "best": -7,
+        "changed": 7,
+        "gained": 0,
+        "lost": 7,
+        "lower": -0.1089932893,
+        "mean": -0.06306306306306306,
+        "n": 111,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": -4,
+        "sign_flip": 0.015625,
+        "tied": 104,
+        "upper": -0.0171328369,
+        "worst": -7
+      },
+      "methods": {
+        "both": {
+          "flip": 16,
+          "flipped_hit": 15,
+          "from_git": 17,
+          "lose_git": 7,
+          "low_mass": 2,
+          "mrr": 0.52207207,
+          "positions": {
+            "0": 43,
+            "1": 50,
+            "2": 13,
+            "3": 3,
+            "4": 1,
+            "5": 1
+          },
+          "probability_mean": 0.95003,
+          "probability_median": 0.990163433,
+          "probability_min": 0.341033548,
+          "tied": 0,
+          "tokens0": 244286,
+          "tokens1": 244286,
+          "top": 50,
+          "top0": 51,
+          "top1": 50,
+          "two": 63
+        },
+        "excerpt": {
+          "flip": 16,
+          "flipped_hit": 15,
+          "from_git": 16,
+          "lose_git": 5,
+          "low_mass": 0,
+          "mrr": 0.52777778,
+          "positions": {
+            "0": 43,
+            "1": 51,
+            "2": 12,
+            "3": 4,
+            "4": 1
+          },
+          "probability_mean": 0.9970574,
+          "probability_median": 0.9997052865,
+          "probability_min": 0.911523646,
+          "tied": 0,
+          "tokens0": 104027,
+          "tokens1": 104027,
+          "top": 51,
+          "top0": 53,
+          "top1": 50,
+          "two": 63
+        },
+        "git": {
+          "mrr": 0.46441441,
+          "positions": {
+            "0": 43,
+            "1": 40,
+            "2": 18,
+            "3": 3,
+            "4": 3,
+            "5": 4
+          },
+          "top": 40,
+          "two": 58
+        },
+        "note": {
+          "flip": 17,
+          "flipped_hit": 13,
+          "from_git": 20,
+          "lose_git": 4,
+          "low_mass": 1,
+          "mrr": 0.5518018,
+          "positions": {
+            "0": 43,
+            "1": 56,
+            "2": 8,
+            "3": 3,
+            "4": 1
+          },
+          "probability_mean": 0.9758113,
+          "probability_median": 0.9991578915,
+          "probability_min": 0.251272918,
+          "tied": 0,
+          "tokens0": 98591,
+          "tokens1": 98591,
+          "top": 56,
+          "top0": 56,
+          "top1": 55,
+          "two": 64
+        },
+        "source": {
+          "flip": 14,
+          "flipped_hit": 12,
+          "from_git": 20,
+          "lose_git": 3,
+          "low_mass": 0,
+          "mrr": 0.55435435,
+          "positions": {
+            "0": 43,
+            "1": 57,
+            "2": 6,
+            "3": 4,
+            "5": 1
+          },
+          "probability_mean": 0.9948078,
+          "probability_median": 0.9990205165,
+          "probability_min": 0.748472179,
+          "tied": 0,
+          "tokens0": 217120,
+          "tokens1": 217120,
+          "top": 57,
+          "top0": 50,
+          "top1": 54,
+          "two": 63
+        }
+      },
+      "n": 111,
+      "note": {
+        "after": 56,
+        "alpha": 0.05,
+        "before": 51,
+        "best": 5,
+        "changed": 12,
+        "gained": 8,
+        "lost": 3,
+        "lower": -0.013825558,
+        "mean": 0.04504504504504504,
+        "n": 111,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": 5,
+        "sign_flip": 0.2265625,
+        "tied": 100,
+        "upper": 0.1039156481,
+        "worst": 5
+      },
+      "projects": 19,
+      "reached": 68,
+      "sources": 105
+    },
+    "year": {
+      "both": {
+        "after": 57,
+        "alpha": 0.05,
+        "before": 58,
+        "best": -1,
+        "changed": 12,
+        "gained": 4,
+        "lost": 5,
+        "lower": -0.0329842934,
+        "mean": -0.004761904761904762,
+        "n": 210,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": 3,
+        "sign_flip": 1.0,
+        "tied": 201,
+        "upper": 0.0234604839,
+        "worst": -1
+      },
+      "methods": {
+        "both": {
+          "flip": 26,
+          "flipped_hit": 22,
+          "from_git": 26,
+          "lose_git": 5,
+          "low_mass": 4,
+          "mrr": 0.33563492,
+          "positions": {
+            "0": 121,
+            "1": 57,
+            "2": 20,
+            "3": 7,
+            "4": 3,
+            "5": 2
+          },
+          "probability_mean": 0.9336839,
+          "probability_median": 0.9915462795000001,
+          "probability_min": 0.070133725,
+          "tied": 0,
+          "tokens0": 290341,
+          "tokens1": 290341,
+          "top": 57,
+          "top0": 53,
+          "top1": 57,
+          "two": 77
+        },
+        "excerpt": {
+          "flip": 19,
+          "flipped_hit": 13,
+          "from_git": 28,
+          "lose_git": 9,
+          "low_mass": 0,
+          "mrr": 0.32642857,
+          "positions": {
+            "0": 121,
+            "1": 55,
+            "2": 19,
+            "3": 6,
+            "4": 5,
+            "5": 4
+          },
+          "probability_mean": 0.9978441,
+          "probability_median": 0.9997713895,
+          "probability_min": 0.929290434,
+          "tied": 0,
+          "tokens0": 118689,
+          "tokens1": 118689,
+          "top": 55,
+          "top0": 54,
+          "top1": 53,
+          "two": 74
+        },
+        "git": {
+          "mrr": 0.26404762,
+          "positions": {
+            "0": 121,
+            "1": 36,
+            "2": 20,
+            "3": 18,
+            "4": 9,
+            "5": 6
+          },
+          "top": 36,
+          "two": 56
+        },
+        "note": {
+          "flip": 30,
+          "flipped_hit": 23,
+          "from_git": 30,
+          "lose_git": 6,
+          "low_mass": 1,
+          "mrr": 0.34079365,
+          "positions": {
+            "0": 121,
+            "1": 60,
+            "2": 15,
+            "3": 8,
+            "4": 4,
+            "5": 2
+          },
+          "probability_mean": 0.9826175,
+          "probability_median": 0.999253424,
+          "probability_min": 0.251272918,
+          "tied": 0,
+          "tokens0": 111674,
+          "tokens1": 111674,
+          "top": 60,
+          "top0": 57,
+          "top1": 58,
+          "two": 75
+        },
+        "source": {
+          "flip": 25,
+          "flipped_hit": 18,
+          "from_git": 27,
+          "lose_git": 5,
+          "low_mass": 1,
+          "mrr": 0.33603175,
+          "positions": {
+            "0": 121,
+            "1": 58,
+            "2": 16,
+            "3": 11,
+            "4": 2,
+            "5": 2
+          },
+          "probability_mean": 0.9916234,
+          "probability_median": 0.9989852619999999,
+          "probability_min": 0.357587234,
+          "tied": 0,
+          "tokens0": 254707,
+          "tokens1": 254707,
+          "top": 58,
+          "top0": 54,
+          "top1": 54,
+          "two": 74
+        }
+      },
+      "n": 210,
+      "note": {
+        "after": 60,
+        "alpha": 0.05,
+        "before": 55,
+        "best": 5,
+        "changed": 24,
+        "gained": 12,
+        "lost": 7,
+        "lower": -0.0170788074,
+        "mean": 0.023809523809523808,
+        "n": 210,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": 5,
+        "sign_flip": 0.359283447265625,
+        "tied": 191,
+        "upper": 0.064697855,
+        "worst": 5
+      },
+      "projects": 21,
+      "reached": 89,
+      "sources": 202
+    }
+  },
+  "recent": {
+    "flags": {
+      "disordered": 0,
+      "identifier": 3,
+      "message_cut": 16,
+      "partial": 0,
+      "patch_cut": 136,
+      "query_cut": 63,
+      "shortened": 0,
+      "source_short": 4
+    },
+    "frame": {
+      "both": {
+        "after": 111,
+        "alpha": 0.05,
+        "before": 108,
+        "best": 3,
+        "changed": 22,
+        "contributions": {
+          "absinthe-graphql/absinthe": [
+            4,
+            0,
+            0
+          ],
+          "aio-libs/aiohttp": [
+            1,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            4,
+            0,
+            0
+          ],
+          "clap-rs/clap": [
+            1,
+            0,
+            0
+          ],
+          "dart-lang/pub-dev": [
+            8,
+            1,
+            0
+          ],
+          "django/django": [
+            98,
+            6,
+            3
+          ],
+          "ember-cli/eslint-plugin-ember": [
+            1,
+            0,
+            0
+          ],
+          "getmoto/moto": [
+            1,
+            0,
+            0
+          ],
+          "hdmf-dev/hdmf": [
+            1,
+            0,
+            0
+          ],
+          "helm/helm": [
+            4,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            2,
+            0,
+            0
+          ],
+          "joshuakgoldberg/template-typescript-node-package": [
+            2,
+            0,
+            1
+          ],
+          "laravel/framework": [
+            12,
+            0,
+            0
+          ],
+          "mpmath/mpmath": [
+            2,
+            0,
+            1
+          ],
+          "pallets/click": [
+            2,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            12,
+            0,
+            1
+          ],
+          "psf/black": [
+            4,
+            0,
+            0
+          ],
+          "pydata/xarray": [
+            27,
+            1,
+            1
+          ],
+          "pytest-dev/pytest": [
+            4,
+            0,
+            0
+          ],
+          "scalameta/scalameta": [
+            8,
+            0,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            5,
+            0,
+            0
+          ],
+          "serverless/serverless": [
+            2,
+            0,
+            0
+          ],
+          "sympy/sympy": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            9,
+            0,
+            0
+          ],
+          "theacodes/nox": [
+            9,
+            0,
+            0
+          ],
+          "tobymao/sqlglot": [
+            14,
+            1,
+            0
+          ],
+          "vyperlang/vyper": [
+            6,
+            1,
+            0
+          ]
+        },
+        "equal": -0.024629494655004858,
+        "gained": 10,
+        "grouped_tail": 0.671875,
+        "lost": 7,
+        "lower": -0.0207645999,
+        "mean": 0.012145748987854251,
+        "n": 247,
+        "n_missing": 0,
+        "negative": 3,
+        "net0": 4,
+        "net1": -4,
+        "omit_max": 0.01702127659574468,
+        "omit_min": 0.0,
+        "positive": 4,
+        "sign_flip": 0.629058837890625,
+        "tie": 21,
+        "tied": 230,
+        "upper": 0.0450560978,
+        "worst": 3
+      },
+      "methods": {
+        "both": {
+          "flip": 45,
+          "flipped_hit": 36,
+          "from_git": 44,
+          "lose_git": 17,
+          "low_mass": 6,
+          "mrr": 0.51835358,
+          "positions": {
+            "0": 93,
+            "1": 111,
+            "2": 24,
+            "3": 7,
+            "4": 6,
+            "5": 6
+          },
+          "probability_mean": 0.9382912,
+          "probability_median": 0.985038077,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 553848,
+          "tokens1": 553848,
+          "top": 111,
+          "top0": 107,
+          "top1": 107,
+          "two": 135
+        },
+        "excerpt": {
+          "flip": 36,
+          "flipped_hit": 23,
+          "from_git": 41,
+          "lose_git": 17,
+          "low_mass": 1,
+          "mrr": 0.50978408,
+          "positions": {
+            "0": 93,
+            "1": 108,
+            "2": 23,
+            "3": 11,
+            "4": 7,
+            "5": 5
+          },
+          "probability_mean": 0.9909004,
+          "probability_median": 0.9993657525,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 240511,
+          "tokens1": 240511,
+          "top": 108,
+          "top0": 101,
+          "top1": 108,
+          "two": 131
+        },
+        "git": {
+          "mrr": 0.44838057,
+          "positions": {
+            "0": 93,
+            "1": 84,
+            "2": 33,
+            "3": 18,
+            "4": 9,
+            "5": 10
+          },
+          "top": 84,
+          "two": 117
+        },
+        "note": {
+          "flip": 42,
+          "flipped_hit": 34,
+          "from_git": 37,
+          "lose_git": 16,
+          "low_mass": 6,
+          "mrr": 0.50917679,
+          "positions": {
+            "0": 93,
+            "1": 105,
+            "2": 32,
+            "3": 8,
+            "4": 6,
+            "5": 3
+          },
+          "probability_mean": 0.9722152,
+          "probability_median": 0.9989455205,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 228166,
+          "tokens1": 228166,
+          "top": 105,
+          "top0": 103,
+          "top1": 105,
+          "two": 137
+        },
+        "source": {
+          "flip": 48,
+          "flipped_hit": 36,
+          "from_git": 42,
+          "lose_git": 18,
+          "low_mass": 2,
+          "mrr": 0.51437247,
+          "positions": {
+            "0": 93,
+            "1": 108,
+            "2": 29,
+            "3": 6,
+            "4": 7,
+            "5": 4
+          },
+          "probability_mean": 0.9803091,
+          "probability_median": 0.996666549,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 492382,
+          "tokens1": 492382,
+          "top": 108,
+          "top0": 103,
+          "top1": 111,
+          "two": 137
+        }
+      },
+      "n": 247,
+      "note": {
+        "after": 105,
+        "alpha": 0.05,
+        "before": 108,
+        "best": -3,
+        "changed": 33,
+        "contributions": {
+          "absinthe-graphql/absinthe": [
+            4,
+            0,
+            0
+          ],
+          "aio-libs/aiohttp": [
+            1,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            4,
+            0,
+            0
+          ],
+          "clap-rs/clap": [
+            1,
+            0,
+            0
+          ],
+          "dart-lang/pub-dev": [
+            8,
+            1,
+            0
+          ],
+          "django/django": [
+            98,
+            1,
+            7
+          ],
+          "ember-cli/eslint-plugin-ember": [
+            1,
+            0,
+            0
+          ],
+          "getmoto/moto": [
+            1,
+            0,
+            0
+          ],
+          "hdmf-dev/hdmf": [
+            1,
+            0,
+            0
+          ],
+          "helm/helm": [
+            4,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            2,
+            0,
+            0
+          ],
+          "joshuakgoldberg/template-typescript-node-package": [
+            2,
+            0,
+            1
+          ],
+          "laravel/framework": [
+            12,
+            1,
+            0
+          ],
+          "mpmath/mpmath": [
+            2,
+            0,
+            0
+          ],
+          "pallets/click": [
+            2,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            12,
+            0,
+            1
+          ],
+          "psf/black": [
+            4,
+            0,
+            0
+          ],
+          "pydata/xarray": [
+            27,
+            2,
+            3
+          ],
+          "pytest-dev/pytest": [
+            4,
+            1,
+            0
+          ],
+          "scalameta/scalameta": [
+            8,
+            1,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            5,
+            0,
+            0
+          ],
+          "serverless/serverless": [
+            2,
+            0,
+            0
+          ],
+          "sympy/sympy": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            9,
+            0,
+            0
+          ],
+          "theacodes/nox": [
+            9,
+            0,
+            0
+          ],
+          "tobymao/sqlglot": [
+            14,
+            1,
+            0
+          ],
+          "vyperlang/vyper": [
+            6,
+            1,
+            0
+          ]
+        },
+        "equal": 0.004994061116510095,
+        "gained": 9,
+        "grouped_tail": 0.912109375,
+        "lost": 12,
+        "lower": -0.0487310386,
+        "mean": -0.012145748987854251,
+        "n": 247,
+        "n_missing": 0,
+        "negative": 4,
+        "net0": 2,
+        "net1": -3,
+        "omit_max": 0.020134228187919462,
+        "omit_min": -0.017167381974248927,
+        "positive": 6,
+        "sign_flip": 0.6636238098144531,
+        "tie": 18,
+        "tied": 226,
+        "upper": 0.0244395406,
+        "worst": -3
+      },
+      "projects": 28,
+      "reached": 154,
+      "sources": 233
+    },
+    "goal": {
+      "both": {
+        "after": 37,
+        "alpha": 0.05,
+        "before": 34,
+        "best": 3,
+        "changed": 8,
+        "gained": 5,
+        "lost": 2,
+        "lower": -0.0314562908,
+        "mean": 0.041666666666666664,
+        "n": 72,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 0.453125,
+        "tied": 65,
+        "upper": 0.1147896241,
+        "worst": 3
+      },
+      "methods": {
+        "both": {
+          "flip": 15,
+          "flipped_hit": 12,
+          "from_git": 14,
+          "lose_git": 4,
+          "low_mass": 2,
+          "mrr": 0.59189815,
+          "positions": {
+            "0": 22,
+            "1": 37,
+            "2": 9,
+            "3": 2,
+            "4": 1,
+            "5": 1
+          },
+          "probability_mean": 0.9442116,
+          "probability_median": 0.9865927409999999,
+          "probability_min": 0.426155799,
+          "tied": 0,
+          "tokens0": 186376,
+          "tokens1": 186376,
+          "top": 37,
+          "top0": 37,
+          "top1": 35,
+          "two": 46
+        },
+        "excerpt": {
+          "flip": 12,
+          "flipped_hit": 9,
+          "from_git": 12,
+          "lose_git": 3,
+          "low_mass": 0,
+          "mrr": 0.58333333,
+          "positions": {
+            "0": 22,
+            "1": 36,
+            "2": 8,
+            "3": 6
+          },
+          "probability_mean": 0.9911445,
+          "probability_median": 0.9993053555,
+          "probability_min": 0.742066675,
+          "tied": 0,
+          "tokens0": 84180,
+          "tokens1": 84180,
+          "top": 36,
+          "top0": 33,
+          "top1": 36,
+          "two": 44
+        },
+        "git": {
+          "mrr": 0.48425926,
+          "positions": {
+            "0": 22,
+            "1": 27,
+            "2": 8,
+            "3": 5,
+            "4": 4,
+            "5": 6
+          },
+          "top": 27,
+          "two": 35
+        },
+        "note": {
+          "flip": 18,
+          "flipped_hit": 17,
+          "from_git": 14,
+          "lose_git": 6,
+          "low_mass": 3,
+          "mrr": 0.58449074,
+          "positions": {
+            "0": 22,
+            "1": 35,
+            "2": 13,
+            "3": 1,
+            "4": 1
+          },
+          "probability_mean": 0.9647363,
+          "probability_median": 0.998649496,
+          "probability_min": 0.403902237,
+          "tied": 0,
+          "tokens0": 80260,
+          "tokens1": 80260,
+          "top": 35,
+          "top0": 34,
+          "top1": 33,
+          "two": 48
+        },
+        "source": {
+          "flip": 11,
+          "flipped_hit": 8,
+          "from_git": 14,
+          "lose_git": 7,
+          "low_mass": 0,
+          "mrr": 0.56712963,
+          "positions": {
+            "0": 22,
+            "1": 34,
+            "2": 10,
+            "3": 4,
+            "4": 2
+          },
+          "probability_mean": 0.9858679,
+          "probability_median": 0.9963288180000001,
+          "probability_min": 0.77450757,
+          "tied": 0,
+          "tokens0": 166317,
+          "tokens1": 166317,
+          "top": 34,
+          "top0": 37,
+          "top1": 35,
+          "two": 44
+        }
+      },
+      "n": 72,
+      "note": {
+        "after": 35,
+        "alpha": 0.05,
+        "before": 36,
+        "best": -1,
+        "changed": 12,
+        "gained": 4,
+        "lost": 5,
+        "lower": -0.0974883136,
+        "mean": -0.013888888888888888,
+        "n": 72,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": -3,
+        "sign_flip": 1.0,
+        "tied": 63,
+        "upper": 0.0697105358,
+        "worst": -1
+      },
+      "projects": 17,
+      "reached": 50,
+      "sources": 67
+    },
+    "hidden": {
+      "both": {
+        "after": 109,
+        "alpha": 0.05,
+        "before": 106,
+        "best": 3,
+        "changed": 21,
+        "gained": 10,
+        "lost": 7,
+        "lower": -0.0210223284,
+        "mean": 0.012295081967213115,
+        "n": 244,
+        "n_missing": 0,
+        "net0": 4,
+        "net1": -4,
+        "sign_flip": 0.629058837890625,
+        "tied": 227,
+        "upper": 0.0456124923,
+        "worst": 3
+      },
+      "methods": {
+        "both": {
+          "flip": 44,
+          "flipped_hit": 35,
+          "from_git": 43,
+          "lose_git": 16,
+          "low_mass": 6,
+          "mrr": 0.51448087,
+          "positions": {
+            "0": 93,
+            "1": 109,
+            "2": 23,
+            "3": 7,
+            "4": 6,
+            "5": 6
+          },
+          "probability_mean": 0.9386402,
+          "probability_median": 0.9852364105,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 542759,
+          "tokens1": 542759,
+          "top": 109,
+          "top0": 105,
+          "top1": 104,
+          "two": 132
+        },
+        "excerpt": {
+          "flip": 35,
+          "flipped_hit": 22,
+          "from_git": 40,
+          "lose_git": 16,
+          "low_mass": 0,
+          "mrr": 0.50580601,
+          "positions": {
+            "0": 93,
+            "1": 106,
+            "2": 22,
+            "3": 11,
+            "4": 7,
+            "5": 5
+          },
+          "probability_mean": 0.9940922,
+          "probability_median": 0.9993771760000001,
+          "probability_min": 0.742066675,
+          "tied": 0,
+          "tokens0": 235429,
+          "tokens1": 235429,
+          "top": 106,
+          "top0": 99,
+          "top1": 105,
+          "two": 128
+        },
+        "git": {
+          "mrr": 0.44364754,
+          "positions": {
+            "0": 93,
+            "1": 82,
+            "2": 32,
+            "3": 18,
+            "4": 9,
+            "5": 10
+          },
+          "top": 82,
+          "two": 114
+        },
+        "note": {
+          "flip": 41,
+          "flipped_hit": 33,
+          "from_git": 36,
+          "lose_git": 16,
+          "low_mass": 5,
+          "mrr": 0.50314208,
+          "positions": {
+            "0": 93,
+            "1": 102,
+            "2": 32,
+            "3": 8,
+            "4": 6,
+            "5": 3
+          },
+          "probability_mean": 0.9747031,
+          "probability_median": 0.998961493,
+          "probability_min": 0.321939606,
+          "tied": 0,
+          "tokens0": 223342,
+          "tokens1": 223342,
+          "top": 102,
+          "top0": 101,
+          "top1": 102,
+          "two": 134
+        },
+        "source": {
+          "flip": 47,
+          "flipped_hit": 35,
+          "from_git": 41,
+          "lose_git": 17,
+          "low_mass": 1,
+          "mrr": 0.51045082,
+          "positions": {
+            "0": 93,
+            "1": 106,
+            "2": 28,
+            "3": 6,
+            "4": 7,
+            "5": 4
+          },
+          "probability_mean": 0.9833645,
+          "probability_median": 0.9969776065,
+          "probability_min": 0.451244535,
+          "tied": 0,
+          "tokens0": 482474,
+          "tokens1": 482474,
+          "top": 106,
+          "top0": 101,
+          "top1": 108,
+          "two": 134
+        }
+      },
+      "n": 244,
+      "note": {
+        "after": 102,
+        "alpha": 0.05,
+        "before": 106,
+        "best": -4,
+        "changed": 32,
+        "gained": 8,
+        "lost": 12,
+        "lower": -0.052511161,
+        "mean": -0.01639344262295082,
+        "n": 244,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": -3,
+        "sign_flip": 0.5034446716308594,
+        "tied": 224,
+        "upper": 0.0197242758,
+        "worst": -4
+      },
+      "projects": 27,
+      "reached": 151,
+      "sources": 230
+    },
+    "identifier": {
+      "both": {
+        "after": 2,
+        "alpha": 0.05,
+        "before": 2,
+        "best": 0,
+        "changed": 1,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.7075982262,
+        "mean": 0.0,
+        "n": 3,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 3,
+        "upper": 0.7075982262,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 1,
+          "flipped_hit": 1,
+          "from_git": 1,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.83333333,
+          "positions": {
+            "1": 2,
+            "2": 1
+          },
+          "probability_mean": 0.9207239,
+          "probability_median": 0.9225985395,
+          "probability_min": 0.843781329,
+          "tied": 0,
+          "tokens0": 11089,
+          "tokens1": 11089,
+          "top": 2,
+          "top0": 2,
+          "top1": 3,
+          "two": 3
+        },
+        "excerpt": {
+          "flip": 1,
+          "flipped_hit": 1,
+          "from_git": 1,
+          "lose_git": 1,
+          "low_mass": 1,
+          "mrr": 0.83333333,
+          "positions": {
+            "1": 2,
+            "2": 1
+          },
+          "probability_mean": 0.830249,
+          "probability_median": 0.9946896755,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 5082,
+          "tokens1": 5082,
+          "top": 2,
+          "top0": 2,
+          "top1": 3,
+          "two": 3
+        },
+        "git": {
+          "mrr": 0.83333333,
+          "positions": {
+            "1": 2,
+            "2": 1
+          },
+          "top": 2,
+          "two": 3
+        },
+        "note": {
+          "flip": 1,
+          "flipped_hit": 1,
+          "from_git": 1,
+          "lose_git": 0,
+          "low_mass": 1,
+          "mrr": 1.0,
+          "positions": {
+            "1": 3
+          },
+          "probability_mean": 0.8469884,
+          "probability_median": 0.982150615,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 4824,
+          "tokens1": 4824,
+          "top": 3,
+          "top0": 2,
+          "top1": 3,
+          "two": 3
+        },
+        "source": {
+          "flip": 1,
+          "flipped_hit": 1,
+          "from_git": 1,
+          "lose_git": 1,
+          "low_mass": 1,
+          "mrr": 0.83333333,
+          "positions": {
+            "1": 2,
+            "2": 1
+          },
+          "probability_mean": 0.8265247,
+          "probability_median": 0.989636293,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 9908,
+          "tokens1": 9908,
+          "top": 2,
+          "top0": 2,
+          "top1": 3,
+          "two": 3
+        }
+      },
+      "n": 3,
+      "note": {
+        "after": 3,
+        "alpha": 0.05,
+        "before": 2,
+        "best": 1,
+        "changed": 1,
+        "gained": 1,
+        "lost": 0,
+        "lower": -1.1008842432,
+        "mean": 0.3333333333333333,
+        "n": 3,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 2,
+        "upper": 1.7675509099,
+        "worst": 1
+      },
+      "projects": 3,
+      "reached": 3,
+      "sources": 3
+    },
+    "initial": {
+      "n": 0
+    },
+    "landed": {
+      "both": {
+        "after": 111,
+        "alpha": 0.05,
+        "before": 108,
+        "best": 3,
+        "changed": 22,
+        "contributions": {
+          "absinthe-graphql/absinthe": [
+            2,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            1,
+            0,
+            0
+          ],
+          "dart-lang/pub-dev": [
+            5,
+            1,
+            0
+          ],
+          "django/django": [
+            66,
+            6,
+            3
+          ],
+          "hdmf-dev/hdmf": [
+            1,
+            0,
+            0
+          ],
+          "helm/helm": [
+            2,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            1,
+            0,
+            0
+          ],
+          "joshuakgoldberg/template-typescript-node-package": [
+            1,
+            0,
+            1
+          ],
+          "laravel/framework": [
+            8,
+            0,
+            0
+          ],
+          "mpmath/mpmath": [
+            2,
+            0,
+            1
+          ],
+          "pallets/click": [
+            2,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            7,
+            0,
+            1
+          ],
+          "psf/black": [
+            2,
+            0,
+            0
+          ],
+          "pydata/xarray": [
+            22,
+            1,
+            1
+          ],
+          "pytest-dev/pytest": [
+            4,
+            0,
+            0
+          ],
+          "scalameta/scalameta": [
+            1,
+            0,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            2,
+            0,
+            0
+          ],
+          "serverless/serverless": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            6,
+            0,
+            0
+          ],
+          "theacodes/nox": [
+            7,
+            0,
+            0
+          ],
+          "tobymao/sqlglot": [
+            6,
+            1,
+            0
+          ],
+          "vyperlang/vyper": [
+            2,
+            1,
+            0
+          ]
+        },
+        "equal": -0.031771127423301335,
+        "gained": 10,
+        "grouped_tail": 0.671875,
+        "lost": 7,
+        "lower": -0.0334940568,
+        "mean": 0.01948051948051948,
+        "n": 154,
+        "n_missing": 0,
+        "negative": 3,
+        "net0": 4,
+        "net1": -4,
+        "omit_max": 0.027210884353741496,
+        "omit_min": 0.0,
+        "positive": 4,
+        "sign_flip": 0.629058837890625,
+        "tie": 16,
+        "tied": 137,
+        "upper": 0.0724550958,
+        "worst": 3
+      },
+      "methods": {
+        "both": {
+          "flip": 45,
+          "flipped_hit": 36,
+          "from_git": 44,
+          "lose_git": 17,
+          "low_mass": 6,
+          "mrr": 0.83138528,
+          "positions": {
+            "1": 111,
+            "2": 24,
+            "3": 7,
+            "4": 6,
+            "5": 6
+          },
+          "probability_mean": 0.9382912,
+          "probability_median": 0.985038077,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 553848,
+          "tokens1": 553848,
+          "top": 111,
+          "top0": 107,
+          "top1": 107,
+          "two": 135
+        },
+        "excerpt": {
+          "flip": 36,
+          "flipped_hit": 23,
+          "from_git": 41,
+          "lose_git": 17,
+          "low_mass": 1,
+          "mrr": 0.81764069,
+          "positions": {
+            "1": 108,
+            "2": 23,
+            "3": 11,
+            "4": 7,
+            "5": 5
+          },
+          "probability_mean": 0.9909004,
+          "probability_median": 0.9993657525,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 240511,
+          "tokens1": 240511,
+          "top": 108,
+          "top0": 101,
+          "top1": 108,
+          "two": 131
+        },
+        "git": {
+          "mrr": 0.71915584,
+          "positions": {
+            "1": 84,
+            "2": 33,
+            "3": 18,
+            "4": 9,
+            "5": 10
+          },
+          "top": 84,
+          "two": 117
+        },
+        "note": {
+          "flip": 42,
+          "flipped_hit": 34,
+          "from_git": 37,
+          "lose_git": 16,
+          "low_mass": 6,
+          "mrr": 0.81666667,
+          "positions": {
+            "1": 105,
+            "2": 32,
+            "3": 8,
+            "4": 6,
+            "5": 3
+          },
+          "probability_mean": 0.9722152,
+          "probability_median": 0.9989455205,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 228166,
+          "tokens1": 228166,
+          "top": 105,
+          "top0": 103,
+          "top1": 105,
+          "two": 137
+        },
+        "source": {
+          "flip": 48,
+          "flipped_hit": 36,
+          "from_git": 42,
+          "lose_git": 18,
+          "low_mass": 2,
+          "mrr": 0.825,
+          "positions": {
+            "1": 108,
+            "2": 29,
+            "3": 6,
+            "4": 7,
+            "5": 4
+          },
+          "probability_mean": 0.9803091,
+          "probability_median": 0.996666549,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 492382,
+          "tokens1": 492382,
+          "top": 108,
+          "top0": 103,
+          "top1": 111,
+          "two": 137
+        }
+      },
+      "n": 154,
+      "note": {
+        "after": 105,
+        "alpha": 0.05,
+        "before": 108,
+        "best": -3,
+        "changed": 33,
+        "contributions": {
+          "absinthe-graphql/absinthe": [
+            2,
+            0,
+            0
+          ],
+          "apple/swift-argument-parser": [
+            3,
+            0,
+            0
+          ],
+          "argoproj/argo": [
+            1,
+            0,
+            0
+          ],
+          "dart-lang/pub-dev": [
+            5,
+            1,
+            0
+          ],
+          "django/django": [
+            66,
+            1,
+            7
+          ],
+          "hdmf-dev/hdmf": [
+            1,
+            0,
+            0
+          ],
+          "helm/helm": [
+            2,
+            0,
+            0
+          ],
+          "jetbrains/exposed": [
+            1,
+            0,
+            0
+          ],
+          "joshuakgoldberg/template-typescript-node-package": [
+            1,
+            0,
+            1
+          ],
+          "laravel/framework": [
+            8,
+            1,
+            0
+          ],
+          "mpmath/mpmath": [
+            2,
+            0,
+            0
+          ],
+          "pallets/click": [
+            2,
+            0,
+            0
+          ],
+          "phoenixframework/phoenix": [
+            7,
+            0,
+            1
+          ],
+          "psf/black": [
+            2,
+            0,
+            0
+          ],
+          "pydata/xarray": [
+            22,
+            2,
+            3
+          ],
+          "pytest-dev/pytest": [
+            4,
+            1,
+            0
+          ],
+          "scalameta/scalameta": [
+            1,
+            1,
+            0
+          ],
+          "scikit-build/scikit-build-core": [
+            2,
+            0,
+            0
+          ],
+          "serverless/serverless": [
+            1,
+            0,
+            0
+          ],
+          "systemd/mkosi": [
+            6,
+            0,
+            0
+          ],
+          "theacodes/nox": [
+            7,
+            0,
+            0
+          ],
+          "tobymao/sqlglot": [
+            6,
+            1,
+            0
+          ],
+          "vyperlang/vyper": [
+            2,
+            1,
+            0
+          ]
+        },
+        "equal": 0.0418454733672125,
+        "gained": 9,
+        "grouped_tail": 0.912109375,
+        "lost": 12,
+        "lower": -0.0783778094,
+        "mean": -0.01948051948051948,
+        "n": 154,
+        "n_missing": 0,
+        "negative": 4,
+        "net0": 2,
+        "net1": -3,
+        "omit_max": 0.03409090909090909,
+        "omit_min": -0.0273972602739726,
+        "positive": 6,
+        "sign_flip": 0.6636238098144531,
+        "tie": 13,
+        "tied": 133,
+        "upper": 0.0394167704,
+        "worst": -3
+      },
+      "projects": 23,
+      "reached": 154,
+      "sources": 147
+    },
+    "once": {
+      "both": {
+        "after": 107,
+        "alpha": 0.05,
+        "before": 104,
+        "best": 3,
+        "changed": 22,
+        "gained": 10,
+        "lost": 7,
+        "lower": -0.0220246794,
+        "mean": 0.012875536480686695,
+        "n": 233,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": -4,
+        "sign_flip": 0.629058837890625,
+        "tied": 216,
+        "upper": 0.0477757523,
+        "worst": 3
+      },
+      "methods": {
+        "both": {
+          "flip": 42,
+          "flipped_hit": 34,
+          "from_git": 43,
+          "lose_git": 16,
+          "low_mass": 6,
+          "mrr": 0.52446352,
+          "positions": {
+            "0": 87,
+            "1": 107,
+            "2": 21,
+            "3": 6,
+            "4": 6,
+            "5": 6
+          },
+          "probability_mean": 0.9357761,
+          "probability_median": 0.984620563,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 525648,
+          "tokens1": 525648,
+          "top": 107,
+          "top0": 101,
+          "top1": 103,
+          "two": 128
+        },
+        "excerpt": {
+          "flip": 31,
+          "flipped_hit": 21,
+          "from_git": 40,
+          "lose_git": 15,
+          "low_mass": 1,
+          "mrr": 0.51895565,
+          "positions": {
+            "0": 87,
+            "1": 105,
+            "2": 21,
+            "3": 8,
+            "4": 7,
+            "5": 5
+          },
+          "probability_mean": 0.9906692,
+          "probability_median": 0.9993705475000001,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 228370,
+          "tokens1": 228370,
+          "top": 105,
+          "top0": 98,
+          "top1": 105,
+          "two": 126
+        },
+        "git": {
+          "mrr": 0.45228898,
+          "positions": {
+            "0": 87,
+            "1": 80,
+            "2": 32,
+            "3": 16,
+            "4": 9,
+            "5": 9
+          },
+          "top": 80,
+          "two": 112
+        },
+        "note": {
+          "flip": 39,
+          "flipped_hit": 31,
+          "from_git": 36,
+          "lose_git": 14,
+          "low_mass": 5,
+          "mrr": 0.51723891,
+          "positions": {
+            "0": 87,
+            "1": 102,
+            "2": 28,
+            "3": 8,
+            "4": 5,
+            "5": 3
+          },
+          "probability_mean": 0.9729697,
+          "probability_median": 0.9989325295,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 216877,
+          "tokens1": 216877,
+          "top": 102,
+          "top0": 99,
+          "top1": 102,
+          "two": 130
+        },
+        "source": {
+          "flip": 43,
+          "flipped_hit": 33,
+          "from_git": 41,
+          "lose_git": 17,
+          "low_mass": 2,
+          "mrr": 0.52095851,
+          "positions": {
+            "0": 87,
+            "1": 104,
+            "2": 27,
+            "3": 4,
+            "4": 7,
+            "5": 4
+          },
+          "probability_mean": 0.9796205,
+          "probability_median": 0.996422856,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 467167,
+          "tokens1": 467167,
+          "top": 104,
+          "top0": 98,
+          "top1": 107,
+          "two": 131
+        }
+      },
+      "n": 233,
+      "note": {
+        "after": 102,
+        "alpha": 0.05,
+        "before": 105,
+        "best": -3,
+        "changed": 29,
+        "gained": 9,
+        "lost": 12,
+        "lower": -0.0516733698,
+        "mean": -0.012875536480686695,
+        "n": 233,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": -3,
+        "sign_flip": 0.6636238098144531,
+        "tied": 212,
+        "upper": 0.0259222968,
+        "worst": -3
+      },
+      "projects": 28,
+      "reached": 146,
+      "sources": 233
+    },
+    "ordered": {
+      "both": {
+        "after": 111,
+        "alpha": 0.05,
+        "before": 108,
+        "best": 3,
+        "changed": 22,
+        "gained": 10,
+        "lost": 7,
+        "lower": -0.0210223284,
+        "mean": 0.012295081967213115,
+        "n": 244,
+        "n_missing": 0,
+        "net0": 4,
+        "net1": -4,
+        "sign_flip": 0.629058837890625,
+        "tied": 227,
+        "upper": 0.0456124923,
+        "worst": 3
+      },
+      "methods": {
+        "both": {
+          "flip": 45,
+          "flipped_hit": 36,
+          "from_git": 44,
+          "lose_git": 17,
+          "low_mass": 6,
+          "mrr": 0.52472678,
+          "positions": {
+            "0": 90,
+            "1": 111,
+            "2": 24,
+            "3": 7,
+            "4": 6,
+            "5": 6
+          },
+          "probability_mean": 0.9382912,
+          "probability_median": 0.985038077,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 553848,
+          "tokens1": 553848,
+          "top": 111,
+          "top0": 107,
+          "top1": 107,
+          "two": 135
+        },
+        "excerpt": {
+          "flip": 36,
+          "flipped_hit": 23,
+          "from_git": 41,
+          "lose_git": 17,
+          "low_mass": 1,
+          "mrr": 0.51605191,
+          "positions": {
+            "0": 90,
+            "1": 108,
+            "2": 23,
+            "3": 11,
+            "4": 7,
+            "5": 5
+          },
+          "probability_mean": 0.9909004,
+          "probability_median": 0.9993657525,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 240511,
+          "tokens1": 240511,
+          "top": 108,
+          "top0": 101,
+          "top1": 108,
+          "two": 131
+        },
+        "git": {
+          "mrr": 0.45389344,
+          "positions": {
+            "0": 90,
+            "1": 84,
+            "2": 33,
+            "3": 18,
+            "4": 9,
+            "5": 10
+          },
+          "top": 84,
+          "two": 117
+        },
+        "note": {
+          "flip": 42,
+          "flipped_hit": 34,
+          "from_git": 37,
+          "lose_git": 16,
+          "low_mass": 6,
+          "mrr": 0.51543716,
+          "positions": {
+            "0": 90,
+            "1": 105,
+            "2": 32,
+            "3": 8,
+            "4": 6,
+            "5": 3
+          },
+          "probability_mean": 0.9722152,
+          "probability_median": 0.9989455205,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 228166,
+          "tokens1": 228166,
+          "top": 105,
+          "top0": 103,
+          "top1": 105,
+          "two": 137
+        },
+        "source": {
+          "flip": 48,
+          "flipped_hit": 36,
+          "from_git": 42,
+          "lose_git": 18,
+          "low_mass": 2,
+          "mrr": 0.52069672,
+          "positions": {
+            "0": 90,
+            "1": 108,
+            "2": 29,
+            "3": 6,
+            "4": 7,
+            "5": 4
+          },
+          "probability_mean": 0.9803091,
+          "probability_median": 0.996666549,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 492382,
+          "tokens1": 492382,
+          "top": 108,
+          "top0": 103,
+          "top1": 111,
+          "two": 137
+        }
+      },
+      "n": 244,
+      "note": {
+        "after": 105,
+        "alpha": 0.05,
+        "before": 108,
+        "best": -3,
+        "changed": 33,
+        "gained": 9,
+        "lost": 12,
+        "lower": -0.049332981,
+        "mean": -0.012295081967213115,
+        "n": 244,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": -3,
+        "sign_flip": 0.6636238098144531,
+        "tied": 223,
+        "upper": 0.0247428171,
+        "worst": -3
+      },
+      "projects": 28,
+      "reached": 154,
+      "sources": 230
+    },
+    "other": {
+      "both": {
+        "after": 60,
+        "alpha": 0.05,
+        "before": 60,
+        "best": 0,
+        "changed": 11,
+        "gained": 4,
+        "lost": 4,
+        "lower": -0.0376387215,
+        "mean": 0.0,
+        "n": 149,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": -4,
+        "sign_flip": 1.0,
+        "tied": 141,
+        "upper": 0.0376387215,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 23,
+          "flipped_hit": 18,
+          "from_git": 26,
+          "lose_git": 11,
+          "low_mass": 4,
+          "mrr": 0.4746085,
+          "positions": {
+            "0": 61,
+            "1": 60,
+            "2": 14,
+            "3": 5,
+            "4": 5,
+            "5": 4
+          },
+          "probability_mean": 0.9277265,
+          "probability_median": 0.9786247345,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 328020,
+          "tokens1": 328020,
+          "top": 60,
+          "top0": 60,
+          "top1": 60,
+          "two": 74
+        },
+        "excerpt": {
+          "flip": 20,
+          "flipped_hit": 11,
+          "from_git": 26,
+          "lose_git": 10,
+          "low_mass": 1,
+          "mrr": 0.47315436,
+          "positions": {
+            "0": 61,
+            "1": 61,
+            "2": 10,
+            "3": 6,
+            "4": 6,
+            "5": 5
+          },
+          "probability_mean": 0.9867904,
+          "probability_median": 0.9994011224999999,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 141021,
+          "tokens1": 141021,
+          "top": 61,
+          "top0": 59,
+          "top1": 62,
+          "two": 71
+        },
+        "git": {
+          "mrr": 0.41241611,
+          "positions": {
+            "0": 61,
+            "1": 45,
+            "2": 20,
+            "3": 12,
+            "4": 5,
+            "5": 6
+          },
+          "top": 45,
+          "two": 65
+        },
+        "note": {
+          "flip": 22,
+          "flipped_hit": 15,
+          "from_git": 26,
+          "lose_git": 7,
+          "low_mass": 4,
+          "mrr": 0.49228188,
+          "positions": {
+            "0": 61,
+            "1": 64,
+            "2": 12,
+            "3": 6,
+            "4": 3,
+            "5": 3
+          },
+          "probability_mean": 0.9722877,
+          "probability_median": 0.9991528705,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 134922,
+          "tokens1": 134922,
+          "top": 64,
+          "top0": 59,
+          "top1": 62,
+          "two": 76
+        },
+        "source": {
+          "flip": 23,
+          "flipped_hit": 15,
+          "from_git": 27,
+          "lose_git": 12,
+          "low_mass": 2,
+          "mrr": 0.47885906,
+          "positions": {
+            "0": 61,
+            "1": 60,
+            "2": 17,
+            "3": 3,
+            "4": 5,
+            "5": 3
+          },
+          "probability_mean": 0.9719555,
+          "probability_median": 0.9957221665,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 291933,
+          "tokens1": 291933,
+          "top": 60,
+          "top0": 57,
+          "top1": 64,
+          "two": 77
+        }
+      },
+      "n": 149,
+      "note": {
+        "after": 64,
+        "alpha": 0.05,
+        "before": 61,
+        "best": 3,
+        "changed": 20,
+        "gained": 8,
+        "lost": 5,
+        "lower": -0.0277343194,
+        "mean": 0.020134228187919462,
+        "n": 149,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 0.5810546875,
+        "tied": 136,
+        "upper": 0.0680027758,
+        "worst": 3
+      },
+      "projects": 27,
+      "reached": 88,
+      "sources": 145
+    },
+    "overlap": {
+      "both": {
+        "after": 111,
+        "alpha": 0.05,
+        "before": 108,
+        "best": 3,
+        "changed": 22,
+        "gained": 10,
+        "lost": 7,
+        "lower": -0.0254435735,
+        "mean": 0.01485148514851485,
+        "n": 202,
+        "n_missing": 0,
+        "net0": 4,
+        "net1": -4,
+        "sign_flip": 0.629058837890625,
+        "tied": 185,
+        "upper": 0.0551465438,
+        "worst": 3
+      },
+      "methods": {
+        "both": {
+          "flip": 45,
+          "flipped_hit": 36,
+          "from_git": 44,
+          "lose_git": 17,
+          "low_mass": 6,
+          "mrr": 0.63382838,
+          "positions": {
+            "0": 48,
+            "1": 111,
+            "2": 24,
+            "3": 7,
+            "4": 6,
+            "5": 6
+          },
+          "probability_mean": 0.9382912,
+          "probability_median": 0.985038077,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 553848,
+          "tokens1": 553848,
+          "top": 111,
+          "top0": 107,
+          "top1": 107,
+          "two": 135
+        },
+        "excerpt": {
+          "flip": 36,
+          "flipped_hit": 23,
+          "from_git": 41,
+          "lose_git": 17,
+          "low_mass": 1,
+          "mrr": 0.62334983,
+          "positions": {
+            "0": 48,
+            "1": 108,
+            "2": 23,
+            "3": 11,
+            "4": 7,
+            "5": 5
+          },
+          "probability_mean": 0.9909004,
+          "probability_median": 0.9993657525,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 240511,
+          "tokens1": 240511,
+          "top": 108,
+          "top0": 101,
+          "top1": 108,
+          "two": 131
+        },
+        "git": {
+          "mrr": 0.54826733,
+          "positions": {
+            "0": 48,
+            "1": 84,
+            "2": 33,
+            "3": 18,
+            "4": 9,
+            "5": 10
+          },
+          "top": 84,
+          "two": 117
+        },
+        "note": {
+          "flip": 42,
+          "flipped_hit": 34,
+          "from_git": 37,
+          "lose_git": 16,
+          "low_mass": 6,
+          "mrr": 0.62260726,
+          "positions": {
+            "0": 48,
+            "1": 105,
+            "2": 32,
+            "3": 8,
+            "4": 6,
+            "5": 3
+          },
+          "probability_mean": 0.9722152,
+          "probability_median": 0.9989455205,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 228166,
+          "tokens1": 228166,
+          "top": 105,
+          "top0": 103,
+          "top1": 105,
+          "two": 137
+        },
+        "source": {
+          "flip": 48,
+          "flipped_hit": 36,
+          "from_git": 42,
+          "lose_git": 18,
+          "low_mass": 2,
+          "mrr": 0.6289604,
+          "positions": {
+            "0": 48,
+            "1": 108,
+            "2": 29,
+            "3": 6,
+            "4": 7,
+            "5": 4
+          },
+          "probability_mean": 0.9803091,
+          "probability_median": 0.996666549,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 492382,
+          "tokens1": 492382,
+          "top": 108,
+          "top0": 103,
+          "top1": 111,
+          "two": 137
+        }
+      },
+      "n": 202,
+      "note": {
+        "after": 105,
+        "alpha": 0.05,
+        "before": 108,
+        "best": -3,
+        "changed": 33,
+        "gained": 9,
+        "lost": 12,
+        "lower": -0.0596481456,
+        "mean": -0.01485148514851485,
+        "n": 202,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": -3,
+        "sign_flip": 0.6636238098144531,
+        "tied": 181,
+        "upper": 0.0299451753,
+        "worst": -3
+      },
+      "projects": 25,
+      "reached": 154,
+      "sources": 191
+    },
+    "precedent": {
+      "both": {
+        "after": 12,
+        "alpha": 0.05,
+        "before": 12,
+        "best": 0,
+        "changed": 2,
+        "gained": 1,
+        "lost": 1,
+        "lower": -0.0540563016,
+        "mean": 0.0,
+        "n": 53,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": -1,
+        "sign_flip": 1.0,
+        "tied": 51,
+        "upper": 0.0540563016,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 6,
+          "flipped_hit": 4,
+          "from_git": 5,
+          "lose_git": 2,
+          "low_mass": 0,
+          "mrr": 0.26477987,
+          "positions": {
+            "0": 35,
+            "1": 12,
+            "2": 2,
+            "3": 1,
+            "4": 2,
+            "5": 1
+          },
+          "probability_mean": 0.9557644,
+          "probability_median": 0.9868765415,
+          "probability_min": 0.700497603,
+          "tied": 0,
+          "tokens0": 66700,
+          "tokens1": 66700,
+          "top": 12,
+          "top0": 11,
+          "top1": 11,
+          "two": 14
+        },
+        "excerpt": {
+          "flip": 3,
+          "flipped_hit": 2,
+          "from_git": 6,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.28836478,
+          "positions": {
+            "0": 35,
+            "1": 14,
+            "2": 1,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "probability_mean": 0.9840575,
+          "probability_median": 0.999324771,
+          "probability_min": 0.742066675,
+          "tied": 0,
+          "tokens0": 30263,
+          "tokens1": 30263,
+          "top": 14,
+          "top0": 13,
+          "top1": 15,
+          "two": 15
+        },
+        "git": {
+          "mrr": 0.22358491,
+          "positions": {
+            "0": 35,
+            "1": 9,
+            "2": 2,
+            "3": 3,
+            "4": 1,
+            "5": 3
+          },
+          "top": 9,
+          "two": 11
+        },
+        "note": {
+          "flip": 4,
+          "flipped_hit": 3,
+          "from_git": 6,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.29150943,
+          "positions": {
+            "0": 35,
+            "1": 14,
+            "2": 2,
+            "4": 1,
+            "5": 1
+          },
+          "probability_mean": 0.9723407,
+          "probability_median": 0.998039271,
+          "probability_min": 0.531282318,
+          "tied": 0,
+          "tokens0": 29010,
+          "tokens1": 29010,
+          "top": 14,
+          "top0": 12,
+          "top1": 13,
+          "two": 16
+        },
+        "source": {
+          "flip": 5,
+          "flipped_hit": 2,
+          "from_git": 5,
+          "lose_git": 2,
+          "low_mass": 0,
+          "mrr": 0.26477987,
+          "positions": {
+            "0": 35,
+            "1": 12,
+            "2": 2,
+            "3": 1,
+            "4": 2,
+            "5": 1
+          },
+          "probability_mean": 0.9834495,
+          "probability_median": 0.9958101555000001,
+          "probability_min": 0.875911844,
+          "tied": 0,
+          "tokens0": 59339,
+          "tokens1": 59339,
+          "top": 12,
+          "top0": 10,
+          "top1": 12,
+          "two": 14
+        }
+      },
+      "n": 53,
+      "note": {
+        "after": 14,
+        "alpha": 0.05,
+        "before": 14,
+        "best": 0,
+        "changed": 4,
+        "gained": 1,
+        "lost": 1,
+        "lower": -0.0540563016,
+        "mean": 0.0,
+        "n": 53,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": -2,
+        "sign_flip": 1.0,
+        "tied": 51,
+        "upper": 0.0540563016,
+        "worst": 0
+      },
+      "projects": 24,
+      "reached": 18,
+      "sources": 51
+    },
+    "qualified": {
+      "both": {
+        "after": 8,
+        "alpha": 0.05,
+        "before": 8,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.2849141529,
+        "mean": 0.0,
+        "n": 11,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": -3,
+        "sign_flip": 1.0,
+        "tied": 11,
+        "upper": 0.2849141529,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 2,
+          "flipped_hit": 2,
+          "from_git": 2,
+          "lose_git": 1,
+          "low_mass": 1,
+          "mrr": 0.81818182,
+          "positions": {
+            "0": 1,
+            "1": 8,
+            "2": 2
+          },
+          "probability_mean": 0.9352575,
+          "probability_median": 0.978430583,
+          "probability_min": 0.431617785,
+          "tied": 0,
+          "tokens0": 36283,
+          "tokens1": 36283,
+          "top": 8,
+          "top0": 7,
+          "top1": 7,
+          "two": 10
+        },
+        "excerpt": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 0.86363636,
+          "positions": {
+            "0": 1,
+            "1": 9,
+            "2": 1
+          },
+          "probability_mean": 0.9958456,
+          "probability_median": 0.999517547,
+          "probability_min": 0.944164872,
+          "tied": 0,
+          "tokens0": 15159,
+          "tokens1": 15159,
+          "top": 9,
+          "top0": 9,
+          "top1": 9,
+          "two": 10
+        },
+        "git": {
+          "mrr": 0.74545455,
+          "positions": {
+            "0": 1,
+            "1": 7,
+            "2": 2,
+            "5": 1
+          },
+          "top": 7,
+          "two": 9
+        },
+        "note": {
+          "flip": 1,
+          "flipped_hit": 1,
+          "from_git": 2,
+          "lose_git": 0,
+          "low_mass": 1,
+          "mrr": 0.84090909,
+          "positions": {
+            "0": 1,
+            "1": 9,
+            "4": 1
+          },
+          "probability_mean": 0.9686557,
+          "probability_median": 0.999201022,
+          "probability_min": 0.407503669,
+          "tied": 0,
+          "tokens0": 14326,
+          "tokens1": 14326,
+          "top": 9,
+          "top0": 8,
+          "top1": 9,
+          "two": 9
+        },
+        "source": {
+          "flip": 3,
+          "flipped_hit": 3,
+          "from_git": 2,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.81818182,
+          "positions": {
+            "0": 1,
+            "1": 8,
+            "2": 2
+          },
+          "probability_mean": 0.9942451,
+          "probability_median": 0.9985204335,
+          "probability_min": 0.972293537,
+          "tied": 0,
+          "tokens0": 32318,
+          "tokens1": 32318,
+          "top": 8,
+          "top0": 7,
+          "top1": 10,
+          "two": 10
+        }
+      },
+      "n": 11,
+      "note": {
+        "after": 9,
+        "alpha": 0.05,
+        "before": 9,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.2849141529,
+        "mean": 0.0,
+        "n": 11,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 11,
+        "upper": 0.2849141529,
+        "worst": 0
+      },
+      "projects": 7,
+      "reached": 10,
+      "sources": 11
+    },
+    "quarter": {
+      "both": {
+        "after": 39,
+        "alpha": 0.05,
+        "before": 37,
+        "best": 2,
+        "changed": 10,
+        "gained": 5,
+        "lost": 3,
+        "lower": -0.0474259877,
+        "mean": 0.025974025974025976,
+        "n": 77,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": 0,
+        "sign_flip": 0.7265625,
+        "tied": 69,
+        "upper": 0.0993740396,
+        "worst": 2
+      },
+      "methods": {
+        "both": {
+          "flip": 18,
+          "flipped_hit": 14,
+          "from_git": 14,
+          "lose_git": 5,
+          "low_mass": 1,
+          "mrr": 0.60281385,
+          "positions": {
+            "0": 20,
+            "1": 39,
+            "2": 10,
+            "3": 5,
+            "4": 3
+          },
+          "probability_mean": 0.9487609,
+          "probability_median": 0.9845440510000001,
+          "probability_min": 0.452056317,
+          "tied": 0,
+          "tokens0": 201074,
+          "tokens1": 201074,
+          "top": 39,
+          "top0": 38,
+          "top1": 38,
+          "two": 49
+        },
+        "excerpt": {
+          "flip": 16,
+          "flipped_hit": 12,
+          "from_git": 13,
+          "lose_git": 4,
+          "low_mass": 0,
+          "mrr": 0.60649351,
+          "positions": {
+            "0": 20,
+            "1": 39,
+            "2": 11,
+            "3": 6,
+            "5": 1
+          },
+          "probability_mean": 0.9921734,
+          "probability_median": 0.999309252,
+          "probability_min": 0.742066675,
+          "tied": 0,
+          "tokens0": 89246,
+          "tokens1": 89246,
+          "top": 39,
+          "top0": 32,
+          "top1": 40,
+          "two": 50
+        },
+        "git": {
+          "mrr": 0.51515152,
+          "positions": {
+            "0": 20,
+            "1": 30,
+            "2": 11,
+            "3": 5,
+            "4": 6,
+            "5": 5
+          },
+          "top": 30,
+          "two": 41
+        },
+        "note": {
+          "flip": 19,
+          "flipped_hit": 17,
+          "from_git": 10,
+          "lose_git": 5,
+          "low_mass": 2,
+          "mrr": 0.58160173,
+          "positions": {
+            "0": 20,
+            "1": 35,
+            "2": 16,
+            "3": 4,
+            "4": 1,
+            "5": 1
+          },
+          "probability_mean": 0.9715951,
+          "probability_median": 0.9989900700000001,
+          "probability_min": 0.403902237,
+          "tied": 0,
+          "tokens0": 84257,
+          "tokens1": 84257,
+          "top": 35,
+          "top0": 31,
+          "top1": 36,
+          "two": 51
+        },
+        "source": {
+          "flip": 20,
+          "flipped_hit": 14,
+          "from_git": 13,
+          "lose_git": 6,
+          "low_mass": 0,
+          "mrr": 0.59199134,
+          "positions": {
+            "0": 20,
+            "1": 37,
+            "2": 13,
+            "3": 4,
+            "4": 3
+          },
+          "probability_mean": 0.9865415,
+          "probability_median": 0.997399939,
+          "probability_min": 0.77450757,
+          "tied": 0,
+          "tokens0": 178722,
+          "tokens1": 178722,
+          "top": 37,
+          "top0": 36,
+          "top1": 38,
+          "two": 50
+        }
+      },
+      "n": 77,
+      "note": {
+        "after": 35,
+        "alpha": 0.05,
+        "before": 39,
+        "best": -4,
+        "changed": 13,
+        "gained": 2,
+        "lost": 6,
+        "lower": -0.1246248951,
+        "mean": -0.05194805194805195,
+        "n": 77,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": -4,
+        "sign_flip": 0.2890625,
+        "tied": 69,
+        "upper": 0.0207287912,
+        "worst": -4
+      },
+      "projects": 16,
+      "reached": 57,
+      "sources": 71
+    },
+    "reason": {
+      "both": {
+        "after": 57,
+        "alpha": 0.05,
+        "before": 56,
+        "best": 1,
+        "changed": 5,
+        "gained": 3,
+        "lost": 2,
+        "lower": -0.0319378159,
+        "mean": 0.009259259259259259,
+        "n": 108,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": -4,
+        "sign_flip": 1.0,
+        "tied": 103,
+        "upper": 0.0504563344,
+        "worst": 1
+      },
+      "methods": {
+        "both": {
+          "flip": 18,
+          "flipped_hit": 17,
+          "from_git": 22,
+          "lose_git": 7,
+          "low_mass": 4,
+          "mrr": 0.57407407,
+          "positions": {
+            "0": 39,
+            "1": 57,
+            "2": 7,
+            "3": 3,
+            "4": 2
+          },
+          "probability_mean": 0.9328928,
+          "probability_median": 0.9821792325,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 240861,
+          "tokens1": 240861,
+          "top": 57,
+          "top0": 52,
+          "top1": 53,
+          "two": 64
+        },
+        "excerpt": {
+          "flip": 12,
+          "flipped_hit": 5,
+          "from_git": 18,
+          "lose_git": 8,
+          "low_mass": 1,
+          "mrr": 0.54305556,
+          "positions": {
+            "0": 39,
+            "1": 52,
+            "2": 9,
+            "3": 3,
+            "4": 3,
+            "5": 2
+          },
+          "probability_mean": 0.9882487,
+          "probability_median": 0.9992959889999999,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 100624,
+          "tokens1": 100624,
+          "top": 52,
+          "top0": 50,
+          "top1": 51,
+          "two": 61
+        },
+        "git": {
+          "mrr": 0.49089506,
+          "positions": {
+            "0": 39,
+            "1": 42,
+            "2": 15,
+            "3": 8,
+            "4": 1,
+            "5": 3
+          },
+          "top": 42,
+          "two": 57
+        },
+        "note": {
+          "flip": 16,
+          "flipped_hit": 12,
+          "from_git": 14,
+          "lose_git": 7,
+          "low_mass": 3,
+          "mrr": 0.5316358,
+          "positions": {
+            "0": 39,
+            "1": 49,
+            "2": 12,
+            "3": 5,
+            "4": 3
+          },
+          "probability_mean": 0.9695497,
+          "probability_median": 0.999099045,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 95000,
+          "tokens1": 95000,
+          "top": 49,
+          "top0": 51,
+          "top1": 51,
+          "two": 61
+        },
+        "source": {
+          "flip": 20,
+          "flipped_hit": 19,
+          "from_git": 19,
+          "lose_git": 5,
+          "low_mass": 2,
+          "mrr": 0.57407407,
+          "positions": {
+            "0": 39,
+            "1": 56,
+            "2": 11,
+            "4": 2
+          },
+          "probability_mean": 0.9753166,
+          "probability_median": 0.9972764000000001,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 213438,
+          "tokens1": 213438,
+          "top": 56,
+          "top0": 50,
+          "top1": 57,
+          "two": 67
+        }
+      },
+      "n": 108,
+      "note": {
+        "after": 49,
+        "alpha": 0.05,
+        "before": 52,
+        "best": -3,
+        "changed": 13,
+        "gained": 2,
+        "lost": 5,
+        "lower": -0.076276724,
+        "mean": -0.027777777777777776,
+        "n": 108,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 0,
+        "sign_flip": 0.453125,
+        "tied": 101,
+        "upper": 0.0207211684,
+        "worst": -3
+      },
+      "projects": 19,
+      "reached": 69,
+      "sources": 100
+    },
+    "repair": {
+      "both": {
+        "after": 78,
+        "alpha": 0.05,
+        "before": 77,
+        "best": 1,
+        "changed": 15,
+        "gained": 6,
+        "lost": 5,
+        "lower": -0.0364196173,
+        "mean": 0.006535947712418301,
+        "n": 153,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": -2,
+        "sign_flip": 1.0,
+        "tied": 142,
+        "upper": 0.0494915127,
+        "worst": 1
+      },
+      "methods": {
+        "both": {
+          "flip": 31,
+          "flipped_hit": 24,
+          "from_git": 29,
+          "lose_git": 10,
+          "low_mass": 5,
+          "mrr": 0.58671024,
+          "positions": {
+            "0": 47,
+            "1": 78,
+            "2": 18,
+            "3": 5,
+            "4": 2,
+            "5": 3
+          },
+          "probability_mean": 0.9426146,
+          "probability_median": 0.9868165215,
+          "probability_min": 0.34758261,
+          "tied": 0,
+          "tokens0": 374548,
+          "tokens1": 374548,
+          "top": 78,
+          "top0": 76,
+          "top1": 76,
+          "two": 96
+        },
+        "excerpt": {
+          "flip": 24,
+          "flipped_hit": 17,
+          "from_git": 28,
+          "lose_git": 11,
+          "low_mass": 1,
+          "mrr": 0.58082789,
+          "positions": {
+            "0": 47,
+            "1": 76,
+            "2": 19,
+            "3": 8,
+            "4": 2,
+            "5": 1
+          },
+          "probability_mean": 0.9913252,
+          "probability_median": 0.99948046,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 163484,
+          "tokens1": 163484,
+          "top": 76,
+          "top0": 71,
+          "top1": 78,
+          "two": 95
+        },
+        "git": {
+          "mrr": 0.51230937,
+          "positions": {
+            "0": 47,
+            "1": 59,
+            "2": 28,
+            "3": 10,
+            "4": 5,
+            "5": 4
+          },
+          "top": 59,
+          "two": 87
+        },
+        "note": {
+          "flip": 31,
+          "flipped_hit": 28,
+          "from_git": 24,
+          "lose_git": 10,
+          "low_mass": 6,
+          "mrr": 0.57320261,
+          "positions": {
+            "0": 47,
+            "1": 73,
+            "2": 24,
+            "3": 6,
+            "4": 2,
+            "5": 1
+          },
+          "probability_mean": 0.9686347,
+          "probability_median": 0.999009484,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 154623,
+          "tokens1": 154623,
+          "top": 73,
+          "top0": 72,
+          "top1": 74,
+          "two": 97
+        },
+        "source": {
+          "flip": 33,
+          "flipped_hit": 27,
+          "from_git": 29,
+          "lose_git": 11,
+          "low_mass": 1,
+          "mrr": 0.58572985,
+          "positions": {
+            "0": 47,
+            "1": 77,
+            "2": 20,
+            "3": 5,
+            "4": 3,
+            "5": 1
+          },
+          "probability_mean": 0.9809949,
+          "probability_median": 0.9972728405,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 332599,
+          "tokens1": 332599,
+          "top": 77,
+          "top0": 75,
+          "top1": 78,
+          "two": 97
+        }
+      },
+      "n": 153,
+      "note": {
+        "after": 73,
+        "alpha": 0.05,
+        "before": 76,
+        "best": -3,
+        "changed": 22,
+        "gained": 6,
+        "lost": 9,
+        "lower": -0.0696855638,
+        "mean": -0.0196078431372549,
+        "n": 153,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": -4,
+        "sign_flip": 0.60723876953125,
+        "tied": 138,
+        "upper": 0.0304698775,
+        "worst": -3
+      },
+      "projects": 24,
+      "reached": 106,
+      "sources": 145
+    },
+    "reserve": {
+      "n": 0
+    },
+    "revision": {
+      "both": {
+        "after": 21,
+        "alpha": 0.05,
+        "before": 19,
+        "best": 2,
+        "changed": 5,
+        "gained": 3,
+        "lost": 1,
+        "lower": -0.0498085556,
+        "mean": 0.04878048780487805,
+        "n": 41,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": -1,
+        "sign_flip": 0.625,
+        "tied": 37,
+        "upper": 0.1473695312,
+        "worst": 2
+      },
+      "methods": {
+        "both": {
+          "flip": 8,
+          "flipped_hit": 8,
+          "from_git": 10,
+          "lose_git": 5,
+          "low_mass": 1,
+          "mrr": 0.59105691,
+          "positions": {
+            "0": 11,
+            "1": 21,
+            "2": 4,
+            "3": 1,
+            "4": 2,
+            "5": 2
+          },
+          "probability_mean": 0.9125309,
+          "probability_median": 0.971536322,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 112600,
+          "tokens1": 112600,
+          "top": 21,
+          "top0": 20,
+          "top1": 20,
+          "two": 25
+        },
+        "excerpt": {
+          "flip": 9,
+          "flipped_hit": 4,
+          "from_git": 7,
+          "lose_git": 5,
+          "low_mass": 0,
+          "mrr": 0.53089431,
+          "positions": {
+            "0": 11,
+            "1": 18,
+            "2": 3,
+            "3": 2,
+            "4": 4,
+            "5": 3
+          },
+          "probability_mean": 0.9935053,
+          "probability_median": 0.9989200840000001,
+          "probability_min": 0.909532977,
+          "tied": 0,
+          "tokens0": 46764,
+          "tokens1": 46764,
+          "top": 18,
+          "top0": 17,
+          "top1": 15,
+          "two": 21
+        },
+        "git": {
+          "mrr": 0.5004065,
+          "positions": {
+            "0": 11,
+            "1": 16,
+            "2": 3,
+            "3": 5,
+            "4": 3,
+            "5": 3
+          },
+          "top": 16,
+          "two": 19
+        },
+        "note": {
+          "flip": 7,
+          "flipped_hit": 3,
+          "from_git": 7,
+          "lose_git": 5,
+          "low_mass": 0,
+          "mrr": 0.55162602,
+          "positions": {
+            "0": 11,
+            "1": 18,
+            "2": 6,
+            "3": 2,
+            "4": 3,
+            "5": 1
+          },
+          "probability_mean": 0.9847908,
+          "probability_median": 0.9984457135,
+          "probability_min": 0.781986949,
+          "tied": 0,
+          "tokens0": 44533,
+          "tokens1": 44533,
+          "top": 18,
+          "top0": 19,
+          "top1": 18,
+          "two": 24
+        },
+        "source": {
+          "flip": 10,
+          "flipped_hit": 7,
+          "from_git": 8,
+          "lose_git": 5,
+          "low_mass": 1,
+          "mrr": 0.57073171,
+          "positions": {
+            "0": 11,
+            "1": 19,
+            "2": 7,
+            "4": 2,
+            "5": 2
+          },
+          "probability_mean": 0.9760019,
+          "probability_median": 0.995717932,
+          "probability_min": 0.451244535,
+          "tied": 0,
+          "tokens0": 100444,
+          "tokens1": 100444,
+          "top": 19,
+          "top0": 18,
+          "top1": 21,
+          "two": 26
+        }
+      },
+      "n": 41,
+      "note": {
+        "after": 18,
+        "alpha": 0.05,
+        "before": 18,
+        "best": 0,
+        "changed": 7,
+        "gained": 2,
+        "lost": 2,
+        "lower": -0.099813799,
+        "mean": 0.0,
+        "n": 41,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": 3,
+        "sign_flip": 1.0,
+        "tied": 37,
+        "upper": 0.099813799,
+        "worst": 0
+      },
+      "projects": 12,
+      "reached": 30,
+      "sources": 41
+    },
+    "separate": {
+      "both": {
+        "after": 0,
+        "alpha": 0.05,
+        "before": 0,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.0787051004,
+        "mean": 0.0,
+        "n": 45,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 45,
+        "upper": 0.0787051004,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 0,
+          "lose_git": 0,
+          "mrr": 0.0,
+          "positions": {
+            "0": 45
+          },
+          "tied": 0,
+          "tokens0": 0,
+          "tokens1": 0,
+          "top": 0,
+          "top0": 0,
+          "top1": 0,
+          "two": 0
+        },
+        "excerpt": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 0,
+          "lose_git": 0,
+          "mrr": 0.0,
+          "positions": {
+            "0": 45
+          },
+          "tied": 0,
+          "tokens0": 0,
+          "tokens1": 0,
+          "top": 0,
+          "top0": 0,
+          "top1": 0,
+          "two": 0
+        },
+        "git": {
+          "mrr": 0.0,
+          "positions": {
+            "0": 45
+          },
+          "top": 0,
+          "two": 0
+        },
+        "note": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 0,
+          "lose_git": 0,
+          "mrr": 0.0,
+          "positions": {
+            "0": 45
+          },
+          "tied": 0,
+          "tokens0": 0,
+          "tokens1": 0,
+          "top": 0,
+          "top0": 0,
+          "top1": 0,
+          "two": 0
+        },
+        "source": {
+          "flip": 0,
+          "flipped_hit": 0,
+          "from_git": 0,
+          "lose_git": 0,
+          "mrr": 0.0,
+          "positions": {
+            "0": 45
+          },
+          "tied": 0,
+          "tokens0": 0,
+          "tokens1": 0,
+          "top": 0,
+          "top0": 0,
+          "top1": 0,
+          "two": 0
+        }
+      },
+      "n": 45,
+      "note": {
+        "after": 0,
+        "alpha": 0.05,
+        "before": 0,
+        "best": 0,
+        "changed": 0,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.0787051004,
+        "mean": 0.0,
+        "n": 45,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 45,
+        "upper": 0.0787051004,
+        "worst": 0
+      },
+      "projects": 18,
+      "reached": 0,
+      "sources": 43
+    },
+    "sustained": {
+      "both": {
+        "after": 40,
+        "alpha": 0.05,
+        "before": 39,
+        "best": 1,
+        "changed": 10,
+        "gained": 5,
+        "lost": 4,
+        "lower": -0.0668456667,
+        "mean": 0.013333333333333334,
+        "n": 75,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": -3,
+        "sign_flip": 1.0,
+        "tied": 66,
+        "upper": 0.0935123333,
+        "worst": 1
+      },
+      "methods": {
+        "both": {
+          "flip": 14,
+          "flipped_hit": 13,
+          "from_git": 16,
+          "lose_git": 5,
+          "low_mass": 4,
+          "mrr": 0.59444444,
+          "positions": {
+            "0": 25,
+            "1": 40,
+            "2": 8,
+            "3": 1,
+            "4": 1
+          },
+          "probability_mean": 0.9243721,
+          "probability_median": 0.9849384750000001,
+          "probability_min": 0.34758261,
+          "tied": 0,
+          "tokens0": 181844,
+          "tokens1": 181844,
+          "top": 40,
+          "top0": 40,
+          "top1": 37,
+          "two": 48
+        },
+        "excerpt": {
+          "flip": 4,
+          "flipped_hit": 4,
+          "from_git": 14,
+          "lose_git": 3,
+          "low_mass": 1,
+          "mrr": 0.59777778,
+          "positions": {
+            "0": 25,
+            "1": 40,
+            "2": 9,
+            "3": 1
+          },
+          "probability_mean": 0.9854331,
+          "probability_median": 0.9993053555,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 81037,
+          "tokens1": 81037,
+          "top": 40,
+          "top0": 39,
+          "top1": 39,
+          "two": 49
+        },
+        "git": {
+          "mrr": 0.49577778,
+          "positions": {
+            "0": 25,
+            "1": 29,
+            "2": 11,
+            "3": 4,
+            "4": 3,
+            "5": 3
+          },
+          "top": 29,
+          "two": 40
+        },
+        "note": {
+          "flip": 14,
+          "flipped_hit": 13,
+          "from_git": 15,
+          "lose_git": 4,
+          "low_mass": 3,
+          "mrr": 0.59777778,
+          "positions": {
+            "0": 25,
+            "1": 40,
+            "2": 9,
+            "3": 1
+          },
+          "probability_mean": 0.9621063,
+          "probability_median": 0.99883242,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 77529,
+          "tokens1": 77529,
+          "top": 40,
+          "top0": 40,
+          "top1": 39,
+          "two": 49
+        },
+        "source": {
+          "flip": 12,
+          "flipped_hit": 11,
+          "from_git": 15,
+          "lose_git": 5,
+          "low_mass": 1,
+          "mrr": 0.58555556,
+          "positions": {
+            "0": 25,
+            "1": 39,
+            "2": 8,
+            "3": 2,
+            "4": 1
+          },
+          "probability_mean": 0.9731555,
+          "probability_median": 0.996570298,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 161425,
+          "tokens1": 161425,
+          "top": 39,
+          "top0": 41,
+          "top1": 40,
+          "two": 47
+        }
+      },
+      "n": 75,
+      "note": {
+        "after": 40,
+        "alpha": 0.05,
+        "before": 40,
+        "best": 0,
+        "changed": 6,
+        "gained": 3,
+        "lost": 3,
+        "lower": -0.0655144266,
+        "mean": 0.0,
+        "n": 75,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 69,
+        "upper": 0.0655144266,
+        "worst": 0
+      },
+      "projects": 22,
+      "reached": 50,
+      "sources": 72
+    },
+    "unclipped": {
+      "both": {
+        "after": 11,
+        "alpha": 0.05,
+        "before": 11,
+        "best": 0,
+        "changed": 2,
+        "gained": 1,
+        "lost": 1,
+        "lower": -0.2467019729,
+        "mean": 0.0,
+        "n": 13,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 11,
+        "upper": 0.2467019729,
+        "worst": 0
+      },
+      "methods": {
+        "both": {
+          "flip": 3,
+          "flipped_hit": 2,
+          "from_git": 4,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.91025641,
+          "positions": {
+            "1": 11,
+            "2": 1,
+            "3": 1
+          },
+          "probability_mean": 0.9498655,
+          "probability_median": 0.984307659,
+          "probability_min": 0.705088613,
+          "tied": 0,
+          "tokens0": 39708,
+          "tokens1": 39708,
+          "top": 11,
+          "top0": 11,
+          "top1": 11,
+          "two": 12
+        },
+        "excerpt": {
+          "flip": 2,
+          "flipped_hit": 1,
+          "from_git": 3,
+          "lose_git": 1,
+          "low_mass": 0,
+          "mrr": 0.87179487,
+          "positions": {
+            "1": 10,
+            "2": 2,
+            "3": 1
+          },
+          "probability_mean": 0.9919861,
+          "probability_median": 0.9993460285,
+          "probability_min": 0.919928095,
+          "tied": 0,
+          "tokens0": 15929,
+          "tokens1": 15929,
+          "top": 10,
+          "top0": 9,
+          "top1": 10,
+          "two": 12
+        },
+        "git": {
+          "mrr": 0.7525641,
+          "positions": {
+            "1": 8,
+            "2": 2,
+            "3": 1,
+            "4": 1,
+            "5": 1
+          },
+          "top": 8,
+          "two": 10
+        },
+        "note": {
+          "flip": 2,
+          "flipped_hit": 2,
+          "from_git": 3,
+          "lose_git": 1,
+          "low_mass": 2,
+          "mrr": 0.88461538,
+          "positions": {
+            "1": 10,
+            "2": 3
+          },
+          "probability_mean": 0.9482475,
+          "probability_median": 0.999476415,
+          "probability_min": 0.321939606,
+          "tied": 0,
+          "tokens0": 14957,
+          "tokens1": 14957,
+          "top": 10,
+          "top0": 12,
+          "top1": 10,
+          "two": 13
+        },
+        "source": {
+          "flip": 2,
+          "flipped_hit": 1,
+          "from_git": 3,
+          "lose_git": 0,
+          "low_mass": 0,
+          "mrr": 0.91025641,
+          "positions": {
+            "1": 11,
+            "2": 1,
+            "3": 1
+          },
+          "probability_mean": 0.9833855,
+          "probability_median": 0.9981580845,
+          "probability_min": 0.817839214,
+          "tied": 0,
+          "tokens0": 34472,
+          "tokens1": 34472,
+          "top": 11,
+          "top0": 10,
+          "top1": 11,
+          "two": 12
+        }
+      },
+      "n": 13,
+      "note": {
+        "after": 10,
+        "alpha": 0.05,
+        "before": 10,
+        "best": 0,
+        "changed": 1,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.247052638,
+        "mean": 0.0,
+        "n": 13,
+        "n_missing": 0,
+        "net0": 3,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 13,
+        "upper": 0.247052638,
+        "worst": 0
+      },
+      "projects": 6,
+      "reached": 13,
+      "sources": 13
+    },
+    "under90": {
+      "both": {
+        "after": 37,
+        "alpha": 0.05,
+        "before": 38,
+        "best": -1,
+        "changed": 5,
+        "gained": 1,
+        "lost": 2,
+        "lower": -0.0524472249,
+        "mean": -0.011764705882352941,
+        "n": 85,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": -2,
+        "sign_flip": 1.0,
+        "tied": 82,
+        "upper": 0.0289178131,
+        "worst": -1
+      },
+      "methods": {
+        "both": {
+          "flip": 18,
+          "flipped_hit": 14,
+          "from_git": 14,
+          "lose_git": 8,
+          "low_mass": 2,
+          "mrr": 0.51098039,
+          "positions": {
+            "0": 32,
+            "1": 37,
+            "2": 10,
+            "3": 1,
+            "4": 2,
+            "5": 3
+          },
+          "probability_mean": 0.9484884,
+          "probability_median": 0.9884533424999999,
+          "probability_min": 0.34758261,
+          "tied": 0,
+          "tokens0": 188332,
+          "tokens1": 188332,
+          "top": 37,
+          "top0": 37,
+          "top1": 39,
+          "two": 47
+        },
+        "excerpt": {
+          "flip": 11,
+          "flipped_hit": 6,
+          "from_git": 14,
+          "lose_git": 6,
+          "low_mass": 1,
+          "mrr": 0.52137255,
+          "positions": {
+            "0": 32,
+            "1": 39,
+            "2": 7,
+            "3": 2,
+            "4": 3,
+            "5": 2
+          },
+          "probability_mean": 0.9866528,
+          "probability_median": 0.99948046,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 80747,
+          "tokens1": 80747,
+          "top": 39,
+          "top0": 39,
+          "top1": 39,
+          "two": 46
+        },
+        "git": {
+          "mrr": 0.4672549,
+          "positions": {
+            "0": 32,
+            "1": 31,
+            "2": 12,
+            "3": 5,
+            "4": 1,
+            "5": 4
+          },
+          "top": 31,
+          "two": 43
+        },
+        "note": {
+          "flip": 11,
+          "flipped_hit": 9,
+          "from_git": 14,
+          "lose_git": 4,
+          "low_mass": 4,
+          "mrr": 0.53568627,
+          "positions": {
+            "0": 32,
+            "1": 41,
+            "2": 6,
+            "3": 1,
+            "4": 4,
+            "5": 1
+          },
+          "probability_mean": 0.9623392,
+          "probability_median": 0.998708141,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 76389,
+          "tokens1": 76389,
+          "top": 41,
+          "top0": 41,
+          "top1": 40,
+          "two": 47
+        },
+        "source": {
+          "flip": 15,
+          "flipped_hit": 12,
+          "from_git": 13,
+          "lose_git": 6,
+          "low_mass": 1,
+          "mrr": 0.51745098,
+          "positions": {
+            "0": 32,
+            "1": 38,
+            "2": 9,
+            "3": 1,
+            "4": 3,
+            "5": 2
+          },
+          "probability_mean": 0.9726214,
+          "probability_median": 0.9962295889999999,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 167289,
+          "tokens1": 167289,
+          "top": 38,
+          "top0": 35,
+          "top1": 41,
+          "two": 47
+        }
+      },
+      "n": 85,
+      "note": {
+        "after": 41,
+        "alpha": 0.05,
+        "before": 39,
+        "best": 2,
+        "changed": 10,
+        "gained": 4,
+        "lost": 2,
+        "lower": -0.0338909912,
+        "mean": 0.023529411764705882,
+        "n": 85,
+        "n_missing": 0,
+        "net0": 2,
+        "net1": 1,
+        "sign_flip": 0.6875,
+        "tied": 79,
+        "upper": 0.0809498147,
+        "worst": 2
+      },
+      "projects": 22,
+      "reached": 53,
+      "sources": 82
+    },
+    "visited": {
+      "both": {
+        "after": 48,
+        "alpha": 0.05,
+        "before": 47,
+        "best": 1,
+        "changed": 10,
+        "gained": 5,
+        "lost": 4,
+        "lower": -0.0580919898,
+        "mean": 0.011627906976744186,
+        "n": 86,
+        "n_missing": 0,
+        "net0": -1,
+        "net1": -6,
+        "sign_flip": 1.0,
+        "tied": 77,
+        "upper": 0.0813478038,
+        "worst": 1
+      },
+      "methods": {
+        "both": {
+          "flip": 16,
+          "flipped_hit": 15,
+          "from_git": 18,
+          "lose_git": 6,
+          "low_mass": 5,
+          "mrr": 0.62306202,
+          "positions": {
+            "0": 26,
+            "1": 48,
+            "2": 10,
+            "3": 1,
+            "4": 1
+          },
+          "probability_mean": 0.9261863,
+          "probability_median": 0.9839174909999999,
+          "probability_min": 0.34758261,
+          "tied": 0,
+          "tokens0": 218127,
+          "tokens1": 218127,
+          "top": 48,
+          "top0": 47,
+          "top1": 44,
+          "two": 58
+        },
+        "excerpt": {
+          "flip": 4,
+          "flipped_hit": 4,
+          "from_git": 16,
+          "lose_git": 3,
+          "low_mass": 1,
+          "mrr": 0.63178295,
+          "positions": {
+            "0": 26,
+            "1": 49,
+            "2": 10,
+            "3": 1
+          },
+          "probability_mean": 0.9871685,
+          "probability_median": 0.9993894645,
+          "probability_min": 0.008583927,
+          "tied": 0,
+          "tokens0": 96196,
+          "tokens1": 96196,
+          "top": 49,
+          "top0": 48,
+          "top1": 48,
+          "two": 59
+        },
+        "git": {
+          "mrr": 0.52771318,
+          "positions": {
+            "0": 26,
+            "1": 36,
+            "2": 13,
+            "3": 4,
+            "4": 3,
+            "5": 4
+          },
+          "top": 36,
+          "two": 49
+        },
+        "note": {
+          "flip": 15,
+          "flipped_hit": 14,
+          "from_git": 17,
+          "lose_git": 4,
+          "low_mass": 4,
+          "mrr": 0.62887597,
+          "positions": {
+            "0": 26,
+            "1": 49,
+            "2": 9,
+            "3": 1,
+            "4": 1
+          },
+          "probability_mean": 0.9631978,
+          "probability_median": 0.998959369,
+          "probability_min": 0.150568973,
+          "tied": 0,
+          "tokens0": 91855,
+          "tokens1": 91855,
+          "top": 49,
+          "top0": 48,
+          "top1": 48,
+          "two": 58
+        },
+        "source": {
+          "flip": 15,
+          "flipped_hit": 14,
+          "from_git": 17,
+          "lose_git": 6,
+          "low_mass": 1,
+          "mrr": 0.61531008,
+          "positions": {
+            "0": 26,
+            "1": 47,
+            "2": 10,
+            "3": 2,
+            "4": 1
+          },
+          "probability_mean": 0.9766704,
+          "probability_median": 0.9968196549999999,
+          "probability_min": 0.01195859,
+          "tied": 0,
+          "tokens0": 193743,
+          "tokens1": 193743,
+          "top": 47,
+          "top0": 48,
+          "top1": 50,
+          "two": 57
+        }
+      },
+      "n": 86,
+      "note": {
+        "after": 49,
+        "alpha": 0.05,
+        "before": 49,
+        "best": 0,
+        "changed": 6,
+        "gained": 3,
+        "lost": 3,
+        "lower": -0.056962867,
+        "mean": 0.0,
+        "n": 86,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 80,
+        "upper": 0.056962867,
+        "worst": 0
+      },
+      "projects": 23,
+      "reached": 60,
+      "sources": 83
+    },
+    "year": {
+      "both": {
+        "after": 35,
+        "alpha": 0.05,
+        "before": 33,
+        "best": 2,
+        "changed": 7,
+        "gained": 4,
+        "lost": 2,
+        "lower": -0.0338909912,
+        "mean": 0.023529411764705882,
+        "n": 85,
+        "n_missing": 0,
+        "net0": 0,
+        "net1": -2,
+        "sign_flip": 0.6875,
+        "tied": 79,
+        "upper": 0.0809498147,
+        "worst": 2
+      },
+      "methods": {
+        "both": {
+          "flip": 9,
+          "flipped_hit": 8,
+          "from_git": 16,
+          "lose_git": 4,
+          "low_mass": 3,
+          "mrr": 0.44921569,
+          "positions": {
+            "0": 41,
+            "1": 35,
+            "2": 4,
+            "3": 1,
+            "4": 1,
+            "5": 3
+          },
+          "probability_mean": 0.912445,
+          "probability_median": 0.972784647,
+          "probability_min": 0.252101234,
+          "tied": 0,
+          "tokens0": 164442,
+          "tokens1": 164442,
+          "top": 35,
+          "top0": 32,
+          "top1": 30,
+          "two": 39
+        },
+        "excerpt": {
+          "flip": 9,
+          "flipped_hit": 5,
+          "from_git": 14,
+          "lose_git": 7,
+          "low_mass": 0,
+          "mrr": 0.41058824,
+          "positions": {
+            "0": 41,
+            "1": 30,
+            "2": 5,
+            "3": 3,
+            "4": 4,
+            "5": 2
+          },
+          "probability_mean": 0.9943677,
+          "probability_median": 0.9992885595000001,
+          "probability_min": 0.909532977,
+          "tied": 0,
+          "tokens0": 70518,
+          "tokens1": 70518,
+          "top": 30,
+          "top0": 30,
+          "top1": 29,
+          "two": 35
+        },
+        "git": {
+          "mrr": 0.36901961,
+          "positions": {
+            "0": 41,
+            "1": 23,
+            "2": 10,
+            "3": 8,
+            "4": 2,
+            "5": 1
+          },
+          "top": 23,
+          "two": 33
+        },
+        "note": {
+          "flip": 12,
+          "flipped_hit": 8,
+          "from_git": 13,
+          "lose_git": 7,
+          "low_mass": 0,
+          "mrr": 0.41705882,
+          "positions": {
+            "0": 41,
+            "1": 29,
+            "2": 10,
+            "3": 3,
+            "4": 1,
+            "5": 1
+          },
+          "probability_mean": 0.9849145,
+          "probability_median": 0.9989492415000001,
+          "probability_min": 0.531282318,
+          "tied": 0,
+          "tokens0": 67520,
+          "tokens1": 67520,
+          "top": 29,
+          "top0": 31,
+          "top1": 29,
+          "two": 39
+        },
+        "source": {
+          "flip": 13,
+          "flipped_hit": 10,
+          "from_git": 16,
+          "lose_git": 6,
+          "low_mass": 1,
+          "mrr": 0.44098039,
+          "positions": {
+            "0": 41,
+            "1": 33,
+            "2": 7,
+            "3": 1,
+            "4": 1,
+            "5": 2
+          },
+          "probability_mean": 0.9814957,
+          "probability_median": 0.996046955,
+          "probability_min": 0.451244535,
+          "tied": 0,
+          "tokens0": 146371,
+          "tokens1": 146371,
+          "top": 33,
+          "top0": 32,
+          "top1": 32,
+          "two": 40
+        }
+      },
+      "n": 85,
+      "note": {
+        "after": 29,
+        "alpha": 0.05,
+        "before": 30,
+        "best": -1,
+        "changed": 10,
+        "gained": 3,
+        "lost": 4,
+        "lower": -0.0739781436,
+        "mean": -0.011764705882352941,
+        "n": 85,
+        "n_missing": 0,
+        "net0": 1,
+        "net1": 0,
+        "sign_flip": 1.0,
+        "tied": 78,
+        "upper": 0.0504487319,
+        "worst": -1
+      },
+      "projects": 19,
+      "reached": 44,
+      "sources": 83
+    }
+  }
+}

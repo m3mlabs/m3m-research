@@ -1,0 +1,18 @@
+361	pointer	-	G17 L9 R1	The core hook reports parse errors but carrying the original line number does not decide how to skip comments.
+362	unrelated	-	G13 L9 R1	Resolving port identities is independent of naming the external module definition.
+363	unrelated	-	G24 L231 R1	Catch variable validation has no bearing on command lowering.
+364	unrelated	-	G52 L19 R1	License serialization does not define rules for selecting configuration overrides.
+365	unrelated	-	G16 L8 R1	Removing bad HTTP parameters does not decide whether to load an absent plugin.
+366	preserve	code	G38 G39 G40 B44 B46 L42 R1	A schedule can be an object with rate and a separate enabled flag. Validating the entire object as a cron string would reject supported events.
+367	preserve	code	G469 G472 B645 L46 L49 R1	A function parameter can be text or a nested function. Assuming all parameters are expressions would mishandle ordinary field names during aggregate detection.
+368	unrelated	-	G34 L38 R1	Missing variable files and dispatch to a nested provider client involve different resolution paths.
+369	unrelated	-	G14 L45 R1	Selecting a request authorizer does not dictate expansion of nested variables.
+370	unrelated	-	G20 L13 R1	Custom variable syntax does not constrain encoding of gateway route names.
+371	unrelated	-	G122 L9 R1	Unicode case handling in a strategy is independent of binding an inline decorator.
+372	pointer	-	G41 L70 R1	Both work with Lambda ARNs but traversing a Map for permissions does not define substitution inside a string.
+373	unrelated	-	G22 L22 R1	An unfinished character escape is independent of the tree representation of a dot.
+374	unrelated	-	G11 L37 R1	Weak reference support does not determine coordinate assignment behavior.
+375	unrelated	-	G8 L18 R1	A list passed to transpose cannot decide the meaning of elapsed seconds.
+376	unrelated	-	G9 L9 R1	A truncated character escape and a zero-width node after a comment require different handling.
+377	pointer	-	G42 L10 R1	Both encounter malformed input but formatting a source range supplies no arity rule for an incomplete do node.
+378	pointer	-	G86 L8 R1	Command construction is shared but recursive initialization does not specify which flags negate requirements.

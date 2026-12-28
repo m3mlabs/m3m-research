@@ -1,0 +1,9 @@
+137	revise	request	G82 R10 R11 R13 L8 L9	Testing only the declared type for enum membership misses optional enums. Unwrap the optional wrapper or permissive decoding will still raise.
+138	revise	code	G88 G92 B446 L49 L50 L54 R1	The dialect alone no longer identifies the compiled validator. Key by the enum option too or a previously compiled strict schema may be reused in permissive mode.
+139	preserve	code	G55 B248 L120 L134 L136 L137 R1	Keep replacing removed images with bracketed alternative text during the HTML migration. Simply removing the node loses that visible fallback.
+140	preserve	code	G11 G15 G21 B102 B105 L32 L38 R1	Continue supplying missing parentheses around arguments. Requiring an existing opening token as the insertion point would break bare construction sites.
+141	revise	request	G70 R22 R24 L99 L100	A direct signature read can accept a keyword as a parameter name and pass it into invalid generated code. Use the checked helper for this path as well.
+142	preserve	request	G72 R8 R9 R11 L68 L58	The endpoint type list must coexist with the new identifiers. Replacing it with just the identifiers would lose the private designation.
+143	revise	request	G49 R43 R46 L558 L559 L561 L564	Rejecting an already loaded namespace makes cached specs fail on duplicates. Warn and skip those entries while loading the others.
+144	preserve	code	G136 G149 B1428 L24 L62 L91 R1	Keep single underscore fields when introducing property descriptors. Treating all such names as internal would drop the supported database identifier on serialization.
+145	preserve	code	G31 G37 B1487 L81 L40 L85 R1	Retain the optional split suffix while adding a region. Reading its old capture index would mistake the parameter name for the split setting.

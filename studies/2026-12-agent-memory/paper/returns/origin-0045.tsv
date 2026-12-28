@@ -1,0 +1,24 @@
+45	E	1	The author adjusts margins in wide admin forms.
+46	E	3	A request stub loses a sanitizing step.
+47	G	1	A signal should accept asynchronous handlers.
+48	R	10	Converting empty lazy arrays to NumPy works around a failure saving zero-length dimensions.
+49	R	11	Leaving the empty alternative implicit is preferred to an explicit empty branch.
+50	E	1	The pre-commit documentation changes.
+51	R	3	Repeated traversal of the syntax tree makes build time quadratic.
+52	R	1	Preserving query ordering is pointless when bulk retrieval discards it.
+53	R	3	Deprecation of the old standard library parser led to an earlier local copy.
+54	E	1	Comments and Python 2 compatibility code are removed.
+55	G	1	Admin filter checks should cover many-to-many relationships with intermediate tables.
+56	G	1	Deleting after a distinct query should give an error.
+57	R	5	The markup rules prohibit a button inside a link.
+58	E	1	The edit concerns formatting long time intervals.
+59	G	3	A missing closing token should be reported just past the last valid token.
+60	E	1	The change adds a generated model field.
+61	R	3	Checking returned data length protects decoding when a contract check is skipped.
+62	E	1	The controller reuses a workflow informer.
+63	G	1	Ordering must accept transforms on annotations.
+64	U	1	The merge subject identifies no particular change.
+65	R	3	Enabling implicit aliases preserves the selected grouping expressions on supported systems.
+66	R	5	A missing bounds check can make the same input decode inconsistently.
+67	E	1	Form rendering moves to templates.
+68	R	11	Avoiding a copy of the indexers is intended to improve efficiency.

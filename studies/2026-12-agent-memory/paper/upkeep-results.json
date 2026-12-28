@@ -1,0 +1,990 @@
+{
+  "all": {
+    "actions": {
+      "": 1920,
+      "!": 7,
+      "?": 5,
+      "^": 3
+    },
+    "amendments": {
+      "exception": 1,
+      "replace": 3,
+      "retire": 3
+    },
+    "cases": 37,
+    "drift": {
+      "before": 15,
+      "ever": 15,
+      "gross": 548,
+      "hit": 6,
+      "if_possible": 6,
+      "maximum": 126,
+      "median": 0,
+      "only_new": 18,
+      "returns": 28,
+      "returns_in_records": 12,
+      "through": 284,
+      "underlying": {
+        "": 520,
+        "B": 10,
+        "C": 14,
+        "R": 4
+      },
+      "violations": 2
+    },
+    "events": 1935,
+    "file": {
+      "before": 51,
+      "ever": 35,
+      "gross": 1928,
+      "hit": 7,
+      "if_possible": 9,
+      "maximum": 911,
+      "median": 11,
+      "only_new": 35,
+      "returns": 49,
+      "returns_in_records": 19,
+      "through": 1653,
+      "underlying": {
+        "": 1879,
+        "B": 20,
+        "C": 25,
+        "R": 4
+      },
+      "violations": 3
+    },
+    "fresh": {
+      "before": 2,
+      "ever": 15,
+      "gross": 15,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 1,
+      "median": 0,
+      "only_new": 5,
+      "returns": 9,
+      "returns_in_records": 9,
+      "through": 15,
+      "underlying": {
+        "": 6,
+        "B": 2,
+        "C": 4,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "kinds": {
+      "": 1879,
+      "B": 23,
+      "C": 29,
+      "R": 4
+    },
+    "literal": {
+      "before": 2,
+      "ever": 17,
+      "gross": 18,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 2,
+      "median": 0,
+      "only_new": 7,
+      "returns": 12,
+      "returns_in_records": 11,
+      "through": 18,
+      "underlying": {
+        "": 6,
+        "B": 3,
+        "C": 6,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "near": {
+      "before": 2,
+      "ever": 22,
+      "gross": 35,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 5,
+      "median": 1,
+      "only_new": 9,
+      "returns": 17,
+      "returns_in_records": 14,
+      "through": 35,
+      "underlying": {
+        "": 18,
+        "B": 6,
+        "C": 8,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "possible": 11,
+    "projects": 17,
+    "recurring": 19,
+    "status": {
+      "confirmed": 33,
+      "no_site": 1,
+      "refused": 3
+    }
+  },
+  "combined": {
+    "after90": 12,
+    "any": 25,
+    "choices": 55,
+    "counts": {
+      "B": 24,
+      "C": 34,
+      "R": 4
+    },
+    "decisions": {
+      "B": 13,
+      "C": 17,
+      "R": 3
+    },
+    "extra": [
+      465,
+      994,
+      1337,
+      1404,
+      1446,
+      1580,
+      1856,
+      1881
+    ],
+    "median_days": 77,
+    "median_gap": 67,
+    "previous": 17,
+    "why": 21
+  },
+  "omit_hint": {
+    "actions": {
+      "": 1887,
+      "!": 7,
+      "?": 5,
+      "^": 3
+    },
+    "amendments": {
+      "exception": 1,
+      "replace": 3,
+      "retire": 3
+    },
+    "cases": 36,
+    "drift": {
+      "before": 15,
+      "ever": 15,
+      "gross": 548,
+      "hit": 6,
+      "if_possible": 6,
+      "maximum": 126,
+      "median": 0.0,
+      "only_new": 18,
+      "returns": 28,
+      "returns_in_records": 12,
+      "through": 284,
+      "underlying": {
+        "": 520,
+        "B": 10,
+        "C": 14,
+        "R": 4
+      },
+      "violations": 2
+    },
+    "events": 1902,
+    "file": {
+      "before": 51,
+      "ever": 34,
+      "gross": 1895,
+      "hit": 7,
+      "if_possible": 9,
+      "maximum": 911,
+      "median": 11.0,
+      "only_new": 35,
+      "returns": 49,
+      "returns_in_records": 19,
+      "through": 1620,
+      "underlying": {
+        "": 1846,
+        "B": 20,
+        "C": 25,
+        "R": 4
+      },
+      "violations": 3
+    },
+    "fresh": {
+      "before": 2,
+      "ever": 15,
+      "gross": 15,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 1,
+      "median": 0.0,
+      "only_new": 5,
+      "returns": 9,
+      "returns_in_records": 9,
+      "through": 15,
+      "underlying": {
+        "": 6,
+        "B": 2,
+        "C": 4,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "kinds": {
+      "": 1846,
+      "B": 23,
+      "C": 29,
+      "R": 4
+    },
+    "literal": {
+      "before": 2,
+      "ever": 17,
+      "gross": 18,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 2,
+      "median": 0.0,
+      "only_new": 7,
+      "returns": 12,
+      "returns_in_records": 11,
+      "through": 18,
+      "underlying": {
+        "": 6,
+        "B": 3,
+        "C": 6,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "near": {
+      "before": 2,
+      "ever": 22,
+      "gross": 35,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 5,
+      "median": 1.0,
+      "only_new": 9,
+      "returns": 17,
+      "returns_in_records": 14,
+      "through": 35,
+      "underlying": {
+        "": 18,
+        "B": 6,
+        "C": 8,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "possible": 11,
+    "projects": 17,
+    "recurring": 19,
+    "status": {
+      "confirmed": 32,
+      "no_site": 1,
+      "refused": 3
+    }
+  },
+  "omit_largest_path": {
+    "actions": {
+      "": 1009,
+      "!": 7,
+      "?": 5,
+      "^": 3
+    },
+    "amendments": {
+      "exception": 1,
+      "replace": 3,
+      "retire": 3
+    },
+    "cases": 36,
+    "drift": {
+      "before": 15,
+      "ever": 15,
+      "gross": 548,
+      "hit": 6,
+      "if_possible": 6,
+      "maximum": 126,
+      "median": 0.0,
+      "only_new": 18,
+      "returns": 28,
+      "returns_in_records": 12,
+      "through": 284,
+      "underlying": {
+        "": 520,
+        "B": 10,
+        "C": 14,
+        "R": 4
+      },
+      "violations": 2
+    },
+    "events": 1024,
+    "file": {
+      "before": 51,
+      "ever": 34,
+      "gross": 1017,
+      "hit": 7,
+      "if_possible": 9,
+      "maximum": 166,
+      "median": 11.0,
+      "only_new": 35,
+      "returns": 49,
+      "returns_in_records": 19,
+      "through": 742,
+      "underlying": {
+        "": 968,
+        "B": 20,
+        "C": 25,
+        "R": 4
+      },
+      "violations": 3
+    },
+    "fresh": {
+      "before": 2,
+      "ever": 15,
+      "gross": 15,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 1,
+      "median": 0.0,
+      "only_new": 5,
+      "returns": 9,
+      "returns_in_records": 9,
+      "through": 15,
+      "underlying": {
+        "": 6,
+        "B": 2,
+        "C": 4,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "kinds": {
+      "": 968,
+      "B": 23,
+      "C": 29,
+      "R": 4
+    },
+    "literal": {
+      "before": 2,
+      "ever": 17,
+      "gross": 18,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 2,
+      "median": 0.0,
+      "only_new": 7,
+      "returns": 12,
+      "returns_in_records": 11,
+      "through": 18,
+      "underlying": {
+        "": 6,
+        "B": 3,
+        "C": 6,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "near": {
+      "before": 2,
+      "ever": 22,
+      "gross": 35,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 5,
+      "median": 1.0,
+      "only_new": 9,
+      "returns": 17,
+      "returns_in_records": 14,
+      "through": 35,
+      "underlying": {
+        "": 18,
+        "B": 6,
+        "C": 8,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "possible": 11,
+    "projects": 17,
+    "recurring": 19,
+    "status": {
+      "confirmed": 32,
+      "no_site": 1,
+      "refused": 3
+    }
+  },
+  "omit_most_reports": {
+    "actions": {
+      "": 1657,
+      "!": 5,
+      "?": 4,
+      "^": 3
+    },
+    "amendments": {
+      "exception": 1,
+      "replace": 2,
+      "retire": 2
+    },
+    "cases": 25,
+    "drift": {
+      "before": 15,
+      "ever": 11,
+      "gross": 414,
+      "hit": 4,
+      "if_possible": 3,
+      "maximum": 126,
+      "median": 0,
+      "only_new": 14,
+      "returns": 21,
+      "returns_in_records": 8,
+      "through": 263,
+      "underlying": {
+        "": 393,
+        "B": 7,
+        "C": 11,
+        "R": 3
+      },
+      "violations": 2
+    },
+    "events": 1669,
+    "file": {
+      "before": 50,
+      "ever": 24,
+      "gross": 1663,
+      "hit": 5,
+      "if_possible": 6,
+      "maximum": 911,
+      "median": 12,
+      "only_new": 30,
+      "returns": 40,
+      "returns_in_records": 15,
+      "through": 1501,
+      "underlying": {
+        "": 1623,
+        "B": 15,
+        "C": 22,
+        "R": 3
+      },
+      "violations": 3
+    },
+    "fresh": {
+      "before": 2,
+      "ever": 11,
+      "gross": 11,
+      "hit": 2,
+      "if_possible": 2,
+      "maximum": 1,
+      "median": 0,
+      "only_new": 3,
+      "returns": 5,
+      "returns_in_records": 5,
+      "through": 11,
+      "underlying": {
+        "": 6,
+        "B": 1,
+        "C": 2,
+        "R": 2
+      },
+      "violations": 1
+    },
+    "kinds": {
+      "": 1623,
+      "B": 18,
+      "C": 25,
+      "R": 3
+    },
+    "literal": {
+      "before": 2,
+      "ever": 13,
+      "gross": 14,
+      "hit": 3,
+      "if_possible": 3,
+      "maximum": 2,
+      "median": 1,
+      "only_new": 5,
+      "returns": 8,
+      "returns_in_records": 7,
+      "through": 14,
+      "underlying": {
+        "": 6,
+        "B": 2,
+        "C": 4,
+        "R": 2
+      },
+      "violations": 1
+    },
+    "near": {
+      "before": 2,
+      "ever": 17,
+      "gross": 29,
+      "hit": 3,
+      "if_possible": 3,
+      "maximum": 5,
+      "median": 1,
+      "only_new": 7,
+      "returns": 12,
+      "returns_in_records": 10,
+      "through": 29,
+      "underlying": {
+        "": 17,
+        "B": 4,
+        "C": 6,
+        "R": 2
+      },
+      "violations": 1
+    },
+    "possible": 8,
+    "projects": 16,
+    "recurring": 15,
+    "status": {
+      "confirmed": 22,
+      "no_site": 1,
+      "refused": 2
+    }
+  },
+  "omit_most_visits": {
+    "actions": {
+      "": 906,
+      "!": 7,
+      "?": 3,
+      "^": 3
+    },
+    "amendments": {
+      "exception": 1,
+      "replace": 3,
+      "retire": 3
+    },
+    "cases": 34,
+    "drift": {
+      "before": 15,
+      "ever": 14,
+      "gross": 510,
+      "hit": 6,
+      "if_possible": 6,
+      "maximum": 126,
+      "median": 0.0,
+      "only_new": 15,
+      "returns": 23,
+      "returns_in_records": 11,
+      "through": 246,
+      "underlying": {
+        "": 487,
+        "B": 8,
+        "C": 11,
+        "R": 4
+      },
+      "violations": 2
+    },
+    "events": 919,
+    "file": {
+      "before": 51,
+      "ever": 32,
+      "gross": 914,
+      "hit": 7,
+      "if_possible": 8,
+      "maximum": 166,
+      "median": 10.0,
+      "only_new": 28,
+      "returns": 39,
+      "returns_in_records": 17,
+      "through": 639,
+      "underlying": {
+        "": 875,
+        "B": 15,
+        "C": 20,
+        "R": 4
+      },
+      "violations": 3
+    },
+    "fresh": {
+      "before": 2,
+      "ever": 14,
+      "gross": 14,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 1,
+      "median": 0.0,
+      "only_new": 5,
+      "returns": 9,
+      "returns_in_records": 9,
+      "through": 14,
+      "underlying": {
+        "": 5,
+        "B": 2,
+        "C": 4,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "kinds": {
+      "": 875,
+      "B": 17,
+      "C": 23,
+      "R": 4
+    },
+    "literal": {
+      "before": 2,
+      "ever": 16,
+      "gross": 17,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 2,
+      "median": 0.0,
+      "only_new": 7,
+      "returns": 12,
+      "returns_in_records": 11,
+      "through": 17,
+      "underlying": {
+        "": 5,
+        "B": 3,
+        "C": 6,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "near": {
+      "before": 2,
+      "ever": 20,
+      "gross": 29,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 5,
+      "median": 1.0,
+      "only_new": 8,
+      "returns": 15,
+      "returns_in_records": 13,
+      "through": 29,
+      "underlying": {
+        "": 14,
+        "B": 4,
+        "C": 8,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "possible": 9,
+    "projects": 16,
+    "recurring": 17,
+    "status": {
+      "confirmed": 30,
+      "no_site": 1,
+      "refused": 3
+    }
+  },
+  "omit_partial_unmask": {
+    "actions": {
+      "": 1833,
+      "!": 6,
+      "?": 5,
+      "^": 3
+    },
+    "amendments": {
+      "exception": 1,
+      "replace": 2,
+      "retire": 3
+    },
+    "cases": 36,
+    "drift": {
+      "before": 15,
+      "ever": 14,
+      "gross": 460,
+      "hit": 5,
+      "if_possible": 5,
+      "maximum": 126,
+      "median": 0.0,
+      "only_new": 18,
+      "returns": 26,
+      "returns_in_records": 11,
+      "through": 283,
+      "underlying": {
+        "": 434,
+        "B": 10,
+        "C": 13,
+        "R": 3
+      },
+      "violations": 2
+    },
+    "events": 1847,
+    "file": {
+      "before": 51,
+      "ever": 34,
+      "gross": 1840,
+      "hit": 6,
+      "if_possible": 8,
+      "maximum": 911,
+      "median": 11.0,
+      "only_new": 35,
+      "returns": 47,
+      "returns_in_records": 18,
+      "through": 1652,
+      "underlying": {
+        "": 1793,
+        "B": 20,
+        "C": 24,
+        "R": 3
+      },
+      "violations": 3
+    },
+    "fresh": {
+      "before": 2,
+      "ever": 14,
+      "gross": 14,
+      "hit": 3,
+      "if_possible": 3,
+      "maximum": 1,
+      "median": 0.0,
+      "only_new": 5,
+      "returns": 8,
+      "returns_in_records": 8,
+      "through": 14,
+      "underlying": {
+        "": 6,
+        "B": 2,
+        "C": 4,
+        "R": 2
+      },
+      "violations": 1
+    },
+    "kinds": {
+      "": 1793,
+      "B": 23,
+      "C": 28,
+      "R": 3
+    },
+    "literal": {
+      "before": 2,
+      "ever": 16,
+      "gross": 17,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 2,
+      "median": 0.0,
+      "only_new": 7,
+      "returns": 11,
+      "returns_in_records": 10,
+      "through": 17,
+      "underlying": {
+        "": 6,
+        "B": 3,
+        "C": 6,
+        "R": 2
+      },
+      "violations": 1
+    },
+    "near": {
+      "before": 2,
+      "ever": 21,
+      "gross": 34,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 5,
+      "median": 1.0,
+      "only_new": 9,
+      "returns": 16,
+      "returns_in_records": 13,
+      "through": 34,
+      "underlying": {
+        "": 18,
+        "B": 6,
+        "C": 8,
+        "R": 2
+      },
+      "violations": 1
+    },
+    "possible": 10,
+    "projects": 17,
+    "recurring": 18,
+    "status": {
+      "confirmed": 32,
+      "no_site": 1,
+      "refused": 3
+    }
+  },
+  "registered": {
+    "actions": {
+      "": 1901,
+      "!": 6,
+      "?": 4,
+      "^": 3
+    },
+    "amendments": {
+      "exception": 1,
+      "replace": 2,
+      "retire": 3
+    },
+    "cases": 33,
+    "drift": {
+      "before": 15,
+      "ever": 15,
+      "gross": 548,
+      "hit": 6,
+      "if_possible": 6,
+      "maximum": 126,
+      "median": 0,
+      "only_new": 18,
+      "returns": 28,
+      "returns_in_records": 12,
+      "through": 284,
+      "underlying": {
+        "": 520,
+        "B": 10,
+        "C": 14,
+        "R": 4
+      },
+      "violations": 2
+    },
+    "events": 1914,
+    "file": {
+      "before": 51,
+      "ever": 32,
+      "gross": 1910,
+      "hit": 6,
+      "if_possible": 8,
+      "maximum": 911,
+      "median": 12,
+      "only_new": 31,
+      "returns": 44,
+      "returns_in_records": 17,
+      "through": 1646,
+      "underlying": {
+        "": 1866,
+        "B": 17,
+        "C": 23,
+        "R": 4
+      },
+      "violations": 3
+    },
+    "fresh": {
+      "before": 2,
+      "ever": 15,
+      "gross": 15,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 1,
+      "median": 0,
+      "only_new": 5,
+      "returns": 9,
+      "returns_in_records": 9,
+      "through": 15,
+      "underlying": {
+        "": 6,
+        "B": 2,
+        "C": 4,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "kinds": {
+      "": 1866,
+      "B": 19,
+      "C": 25,
+      "R": 4
+    },
+    "literal": {
+      "before": 2,
+      "ever": 15,
+      "gross": 15,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 1,
+      "median": 0,
+      "only_new": 5,
+      "returns": 9,
+      "returns_in_records": 9,
+      "through": 15,
+      "underlying": {
+        "": 6,
+        "B": 2,
+        "C": 4,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "near": {
+      "before": 2,
+      "ever": 20,
+      "gross": 32,
+      "hit": 4,
+      "if_possible": 4,
+      "maximum": 5,
+      "median": 1,
+      "only_new": 7,
+      "returns": 14,
+      "returns_in_records": 12,
+      "through": 32,
+      "underlying": {
+        "": 18,
+        "B": 5,
+        "C": 6,
+        "R": 3
+      },
+      "violations": 1
+    },
+    "possible": 9,
+    "projects": 16,
+    "recurring": 17,
+    "status": {
+      "confirmed": 33
+    }
+  },
+  "tip": {
+    "A": {
+      "elsewhere": 0,
+      "files": {
+        "absent": 2,
+        "ok": 3
+      },
+      "flagged": 5,
+      "lookup": 3,
+      "ranked": 1,
+      "ranked_reason": 0,
+      "reasons": 4,
+      "total": 5,
+      "verbatim": 0
+    },
+    "K": {
+      "elsewhere": 0,
+      "files": {
+        "absent": 2,
+        "ok": 23
+      },
+      "flagged": 9,
+      "lookup": 23,
+      "ranked": 14,
+      "ranked_reason": 4,
+      "reasons": 19,
+      "total": 25,
+      "verbatim": 16
+    },
+    "U": {
+      "elsewhere": 0,
+      "files": {
+        "absent": 1,
+        "ok": 2
+      },
+      "flagged": 1,
+      "lookup": 2,
+      "ranked": 0,
+      "ranked_reason": 0,
+      "reasons": 3,
+      "total": 3,
+      "verbatim": 2
+    },
+    "all": {
+      "elsewhere": 0,
+      "files": {
+        "absent": 5,
+        "ok": 28
+      },
+      "flagged": 15,
+      "lookup": 28,
+      "ranked": 15,
+      "ranked_reason": 4,
+      "reasons": 26,
+      "total": 33,
+      "verbatim": 18
+    }
+  }
+}

@@ -1,0 +1,16 @@
+99	X00	The bundle change is from codeql-action.
+100	X00	The tomli change belongs to slotscheck.
+101	A00	The earlier drop is simply reapplied by undoing another commit.
+102	X00	The automation entry belongs to virtualenv.
+103	B00	The constant declaration is explicitly undone.
+104	F11	The wrapping change is blamed for consumption of iterators.
+105	X00	The automated update is from platformdirs.
+106	X00	The runner requirement belongs to the QEMU action.
+107	X10	The handling of quoted paths belongs to platformdirs.
+108	F01	The serialization change is tied to a crash on SQLite.
+109	F01	Adding the build target broke existing binary interfaces.
+110	F11	Eager version handling broke the short option.
+111	B01	The change in client behavior makes explicit disconnect codes unnecessary.
+112	B11	The writer follows the upstream rollback of a resampling change.
+113	X00	The later reference concerns multidict.
+114	X10	The coverage loader shares a number with unrelated FAQ work.

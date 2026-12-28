@@ -1,0 +1,12 @@
+93	hints	yes	na	S3.5 S3.7	The note explains how naming affects printed steps but does not distinguish retained references from drawing raw values.
+94	states	yes	na	S4.13 S4.15	The distinct incomplete result needed for further input is stated directly.
+95	hints	yes	na	T16 S2.10	Separate parameters are recognized in the note but their introduction by a semicolon within a call is unspecified.
+96	states	yes	na	S1.4 T41	The exact comparison is given with a concrete state name that would fail a prefix test.
+97	states	yes	na	D12 S3.7	The note covers every document through both decoding and emission.
+98	states	yes	na	T26 S1.4	The Boolean false example and advice against filtering its text explicitly preserve that default.
+99	states	yes	na	S2.4 S5.7 S7.3	The flag's default and the template paths that may enable it are stated as a required distinction.
+100	states	yes	na	S1.11	The loop is expressly restricted to concatenated dimensions with a counterexample for side dimensions.
+101	states	yes	na	S6.6 S6.7 S6.8	The note specifies recreation on a failed reuse check, distinguishing actual reuse from a request to reuse.
+102	hints	yes	na	T13 S5.3	The closing diagnostic before trailing junk is described but the option of a missing comma is absent.
+103	other	-	na		Deferring encoded word decoding gives no rule for inserting missing address separators outside angle brackets.
+104	states	yes	na	S1.5 S1.7 T10	The containing prefix and the duplicate value conflict identify exactly which scope must be checked.

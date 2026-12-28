@@ -1,0 +1,3564 @@
+{
+  "calendar": {
+    "1d": {
+      "affected": 55,
+      "differences": {
+        "available-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -10816.08993324,
+              "mean": -4852.35438596,
+              "n": 114,
+              "upper": 1111.38116131
+            },
+            "flat_cache": {
+              "lower": -76273.99714326,
+              "mean": -33998.21052632,
+              "n": 114,
+              "upper": 8277.57609063
+            },
+            "high_output": {
+              "lower": -18468.10355819,
+              "mean": -8284.44342105,
+              "n": 114,
+              "upper": 1899.21671608
+            },
+            "low_output": {
+              "lower": -11754.41406551,
+              "mean": -5271.39078947,
+              "n": 114,
+              "upper": 1211.63248656
+            },
+            "raw": {
+              "lower": -72970.17140533,
+              "mean": -32491.68421053,
+              "n": 114,
+              "upper": 7986.80298428
+            },
+            "reference": {
+              "lower": -14263.64335932,
+              "mean": -6401.28552632,
+              "n": 114,
+              "upper": 1461.07230669
+            }
+          },
+          "gains": 5,
+          "known": 114,
+          "losses": 3,
+          "net": 2,
+          "range": [
+            2,
+            3
+          ]
+        },
+        "linked-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -12171.68469508,
+              "mean": -6388.44078947,
+              "n": 114,
+              "upper": -605.19688387
+            },
+            "flat_cache": {
+              "lower": -101937.72302637,
+              "mean": -59754.78947368,
+              "n": 114,
+              "upper": -17571.855921
+            },
+            "high_output": {
+              "lower": -21155.16655488,
+              "mean": -11244.92982456,
+              "n": 114,
+              "upper": -1334.69309424
+            },
+            "low_output": {
+              "lower": -14351.04668284,
+              "mean": -7994.33333333,
+              "n": 114,
+              "upper": -1637.61998383
+            },
+            "raw": {
+              "lower": -98596.33060901,
+              "mean": -58129.49122807,
+              "n": 114,
+              "upper": -17662.65184713
+            },
+            "reference": {
+              "lower": -16889.95341365,
+              "mean": -9213.30701754,
+              "n": 114,
+              "upper": -1536.66062144
+            }
+          },
+          "gains": 6,
+          "known": 114,
+          "losses": 4,
+          "net": 2,
+          "range": [
+            2,
+            3
+          ]
+        },
+        "linked-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -4001.69414681,
+              "mean": -1536.08640351,
+              "n": 114,
+              "upper": 929.52133979
+            },
+            "flat_cache": {
+              "lower": -43136.26443563,
+              "mean": -25756.57894737,
+              "n": 114,
+              "upper": -8376.89345911
+            },
+            "high_output": {
+              "lower": -7207.09234945,
+              "mean": -2960.48640351,
+              "n": 114,
+              "upper": 1286.11954243
+            },
+            "low_output": {
+              "lower": -5305.22591165,
+              "mean": -2722.94254386,
+              "n": 114,
+              "upper": -140.65917607
+            },
+            "raw": {
+              "lower": -42371.36556124,
+              "mean": -25637.80701754,
+              "n": 114,
+              "upper": -8904.24847385
+            },
+            "reference": {
+              "lower": -5990.64608116,
+              "mean": -2812.02149123,
+              "n": 114,
+              "upper": 366.6030987
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 2,
+          "net": 0,
+          "range": [
+            -1,
+            1
+          ]
+        },
+        "linked-preserved": {
+          "costs": {
+            "fast_cache": {
+              "lower": -2034.50575267,
+              "mean": -69.50087719,
+              "n": 114,
+              "upper": 1895.50399828
+            },
+            "flat_cache": {
+              "lower": -12547.58218195,
+              "mean": -58.60526316,
+              "n": 114,
+              "upper": 12430.37165563
+            },
+            "high_output": {
+              "lower": -3309.29450952,
+              "mean": -3.55438596,
+              "n": 114,
+              "upper": 3302.18573759
+            },
+            "low_output": {
+              "lower": -2139.69214555,
+              "mean": -110.43157895,
+              "n": 114,
+              "upper": 1918.82898765
+            },
+            "raw": {
+              "lower": -12012.27779533,
+              "mean": -112.04385965,
+              "n": 114,
+              "upper": 11788.19007603
+            },
+            "reference": {
+              "lower": -2562.1710481,
+              "mean": -70.35263158,
+              "n": 114,
+              "upper": 2421.46578494
+            }
+          },
+          "gains": 6,
+          "known": 114,
+          "losses": 2,
+          "net": 4,
+          "range": [
+            4,
+            5
+          ]
+        },
+        "preserved-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -12134.94739258,
+              "mean": -6318.93991228,
+              "n": 114,
+              "upper": -502.93243198
+            },
+            "flat_cache": {
+              "lower": -103270.66448212,
+              "mean": -59696.18421053,
+              "n": 114,
+              "upper": -16121.70393894
+            },
+            "high_output": {
+              "lower": -21210.79143978,
+              "mean": -11241.3754386,
+              "n": 114,
+              "upper": -1271.95943742
+            },
+            "low_output": {
+              "lower": -14379.96397652,
+              "mean": -7883.90175439,
+              "n": 114,
+              "upper": -1387.83953225
+            },
+            "raw": {
+              "lower": -99905.57034015,
+              "mean": -58017.44736842,
+              "n": 114,
+              "upper": -16129.3243967
+            },
+            "reference": {
+              "lower": -16926.30561223,
+              "mean": -9142.95438596,
+              "n": 114,
+              "upper": -1359.6031597
+            }
+          },
+          "gains": 3,
+          "known": 114,
+          "losses": 5,
+          "net": -2,
+          "range": [
+            -2,
+            -2
+          ]
+        },
+        "preserved-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -4249.76210409,
+              "mean": -1466.58552632,
+              "n": 114,
+              "upper": 1316.59105146
+            },
+            "flat_cache": {
+              "lower": -45591.86215425,
+              "mean": -25697.97368421,
+              "n": 114,
+              "upper": -5804.08521418
+            },
+            "high_output": {
+              "lower": -7835.88145879,
+              "mean": -2956.93201754,
+              "n": 114,
+              "upper": 1922.01742371
+            },
+            "low_output": {
+              "lower": -5550.37573583,
+              "mean": -2612.51096491,
+              "n": 114,
+              "upper": 325.353806
+            },
+            "raw": {
+              "lower": -44570.99218415,
+              "mean": -25525.76315789,
+              "n": 114,
+              "upper": -6480.53413164
+            },
+            "reference": {
+              "lower": -6380.63090497,
+              "mean": -2741.66885965,
+              "n": 114,
+              "upper": 897.29318568
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 6,
+          "net": -4,
+          "range": [
+            -5,
+            -4
+          ]
+        }
+      },
+      "files": 51352,
+      "notes": 13235,
+      "policies": {
+        "absent": {
+          "correct": 89,
+          "fast_cache": {
+            "readers": 8565056.75,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 40144305,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 13213502.25,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2630,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 8501214.25,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 589036,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 51,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 51,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 50,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 37788161,
+            "writers": 0
+          },
+          "read": {
+            "readers": 34065310,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 10268322.25,
+            "writers": 0.0
+          },
+          "repeated": 89,
+          "write": {
+            "readers": 3131185,
+            "writers": 0
+          }
+        },
+        "available": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "linked": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 7556627.0,
+            "writers": 280147.5
+          },
+          "flat_cache": {
+            "readers": 33086097,
+            "writers": 246162
+          },
+          "high_output": {
+            "readers": 11541322.75,
+            "writers": 390257.5
+          },
+          "input": {
+            "readers": 2360,
+            "writers": 110
+          },
+          "low_output": {
+            "readers": 7375778.75,
+            "writers": 214081.5
+          },
+          "observations": 114,
+          "output": {
+            "readers": 520693,
+            "writers": 22022
+          },
+          "pre_discussion": {
+            "delivered": 89,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 52,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 89,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 88,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 31003325,
+            "writers": 158074
+          },
+          "read": {
+            "readers": 27624615,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 8937857.75,
+            "writers": 280147.5
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 2855657,
+            "writers": 135942
+          }
+        },
+        "preserved": {
+          "correct": 87,
+          "fast_cache": {
+            "readers": 7564550.1,
+            "writers": 280147.5
+          },
+          "flat_cache": {
+            "readers": 33092778,
+            "writers": 246162
+          },
+          "high_output": {
+            "readers": 11541727.95,
+            "writers": 390257.5
+          },
+          "input": {
+            "readers": 2366,
+            "writers": 110
+          },
+          "low_output": {
+            "readers": 7388367.95,
+            "writers": 214081.5
+          },
+          "observations": 114,
+          "output": {
+            "readers": 519170,
+            "writers": 22022
+          },
+          "pre_discussion": {
+            "delivered": 51,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 52,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 51,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 50,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 31016098,
+            "writers": 158074
+          },
+          "read": {
+            "readers": 27626557,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 8945877.95,
+            "writers": 280147.5
+          },
+          "repeated": 87,
+          "write": {
+            "readers": 2868005,
+            "writers": 135942
+          }
+        }
+      },
+      "projects": 7,
+      "writers": 52
+    },
+    "30d": {
+      "affected": 27,
+      "differences": {
+        "available-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -4057.93983359,
+              "mean": -991.94385965,
+              "n": 114,
+              "upper": 2074.05211429
+            },
+            "flat_cache": {
+              "lower": -23960.32159336,
+              "mean": -4771.89473684,
+              "n": 114,
+              "upper": 14416.53211967
+            },
+            "high_output": {
+              "lower": -6823.11504976,
+              "mean": -1696.37017544,
+              "n": 114,
+              "upper": 3430.37469888
+            },
+            "low_output": {
+              "lower": -4055.25651325,
+              "mean": -892.44035088,
+              "n": 114,
+              "upper": 2270.3758115
+            },
+            "raw": {
+              "lower": -22628.11307793,
+              "mean": -4369.92982456,
+              "n": 114,
+              "upper": 13888.2534288
+            },
+            "reference": {
+              "lower": -5085.96600942,
+              "mean": -1193.91403509,
+              "n": 114,
+              "upper": 2698.13793925
+            }
+          },
+          "gains": 4,
+          "known": 114,
+          "losses": 2,
+          "net": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "linked-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -5428.68349882,
+              "mean": -2303.87324561,
+              "n": 114,
+              "upper": 820.93700759
+            },
+            "flat_cache": {
+              "lower": -45213.93820744,
+              "mean": -23649.48245614,
+              "n": 114,
+              "upper": -2085.02670484
+            },
+            "high_output": {
+              "lower": -9443.96666101,
+              "mean": -4169.47894737,
+              "n": 114,
+              "upper": 1105.00876628
+            },
+            "low_output": {
+              "lower": -6344.36026475,
+              "mean": -2989.40877193,
+              "n": 114,
+              "upper": 365.54272089
+            },
+            "raw": {
+              "lower": -43707.15964664,
+              "mean": -23059.44736842,
+              "n": 114,
+              "upper": -2411.7350902
+            },
+            "reference": {
+              "lower": -7497.41947247,
+              "mean": -3431.93508772,
+              "n": 114,
+              "upper": 633.54929703
+            }
+          },
+          "gains": 5,
+          "known": 114,
+          "losses": 3,
+          "net": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "linked-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3236.69785885,
+              "mean": -1311.92938596,
+              "n": 114,
+              "upper": 612.83908692
+            },
+            "flat_cache": {
+              "lower": -33860.05090601,
+              "mean": -18877.5877193,
+              "n": 114,
+              "upper": -3895.12453258
+            },
+            "high_output": {
+              "lower": -5828.10325902,
+              "mean": -2473.10877193,
+              "n": 114,
+              "upper": 881.88571516
+            },
+            "low_output": {
+              "lower": -4223.82391964,
+              "mean": -2096.96842105,
+              "n": 114,
+              "upper": 29.88707754
+            },
+            "raw": {
+              "lower": -33156.53165666,
+              "mean": -18689.51754386,
+              "n": 114,
+              "upper": -4222.50343106
+            },
+            "reference": {
+              "lower": -4809.17889778,
+              "mean": -2238.02105263,
+              "n": 114,
+              "upper": 333.13679252
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 2,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "linked-preserved": {
+          "costs": {
+            "fast_cache": {
+              "lower": -1868.66447379,
+              "mean": -236.01096491,
+              "n": 114,
+              "upper": 1396.64254397
+            },
+            "flat_cache": {
+              "lower": -10350.54498704,
+              "mean": -537.5877193,
+              "n": 114,
+              "upper": 9275.36954845
+            },
+            "high_output": {
+              "lower": -3104.71447493,
+              "mean": -315.375,
+              "n": 114,
+              "upper": 2473.96447493
+            },
+            "low_output": {
+              "lower": -1850.17840936,
+              "mean": -216.42763158,
+              "n": 114,
+              "upper": 1417.32314621
+            },
+            "raw": {
+              "lower": -9738.84025918,
+              "mean": -488.11403509,
+              "n": 114,
+              "upper": 8762.612189
+            },
+            "reference": {
+              "lower": -2309.8388116,
+              "mean": -253.53289474,
+              "n": 114,
+              "upper": 1802.77302213
+            }
+          },
+          "gains": 5,
+          "known": 114,
+          "losses": 1,
+          "net": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "preserved-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -4804.89398622,
+              "mean": -2067.8622807,
+              "n": 114,
+              "upper": 669.16942481
+            },
+            "flat_cache": {
+              "lower": -42057.08158831,
+              "mean": -23111.89473684,
+              "n": 114,
+              "upper": -4166.70788537
+            },
+            "high_output": {
+              "lower": -8366.51708349,
+              "mean": -3854.10394737,
+              "n": 114,
+              "upper": 658.30918876
+            },
+            "low_output": {
+              "lower": -5747.56097301,
+              "mean": -2772.98114035,
+              "n": 114,
+              "upper": 201.59869231
+            },
+            "raw": {
+              "lower": -40797.65386486,
+              "mean": -22571.33333333,
+              "n": 114,
+              "upper": -4345.01280181
+            },
+            "reference": {
+              "lower": -6721.73601301,
+              "mean": -3178.40219298,
+              "n": 114,
+              "upper": 364.93162704
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 4,
+          "net": -2,
+          "range": [
+            -2,
+            -2
+          ]
+        },
+        "preserved-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3198.23833944,
+              "mean": -1075.91842105,
+              "n": 114,
+              "upper": 1046.40149733
+            },
+            "flat_cache": {
+              "lower": -34548.58274639,
+              "mean": -18340.0,
+              "n": 114,
+              "upper": -2131.41725361
+            },
+            "high_output": {
+              "lower": -5904.47402725,
+              "mean": -2157.73377193,
+              "n": 114,
+              "upper": 1589.00648339
+            },
+            "low_output": {
+              "lower": -4169.33254055,
+              "mean": -1880.54078947,
+              "n": 114,
+              "upper": 408.2509616
+            },
+            "raw": {
+              "lower": -33763.89189896,
+              "mean": -18201.40350877,
+              "n": 114,
+              "upper": -2638.91511858
+            },
+            "reference": {
+              "lower": -4807.22744552,
+              "mean": -1984.48815789,
+              "n": 114,
+              "upper": 838.25112974
+            }
+          },
+          "gains": 1,
+          "known": 114,
+          "losses": 5,
+          "net": -4,
+          "range": [
+            -4,
+            -4
+          ]
+        }
+      },
+      "files": 33479,
+      "notes": 6247,
+      "policies": {
+        "absent": {
+          "correct": 89,
+          "fast_cache": {
+            "readers": 8124969.95,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36812505,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12462461.9,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2518,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 8002013.9,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 557556,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 76,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 76,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 75,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34582281,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30994239,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9674681.9,
+            "writers": 0.0
+          },
+          "repeated": 89,
+          "write": {
+            "readers": 3027968,
+            "writers": 0
+          }
+        },
+        "available": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "linked": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 7712488.15,
+            "writers": 149840.25
+          },
+          "flat_cache": {
+            "readers": 33985363,
+            "writers": 131101
+          },
+          "high_output": {
+            "readers": 11781211.05,
+            "writers": 205930.25
+          },
+          "input": {
+            "readers": 2414,
+            "writers": 54
+          },
+          "low_output": {
+            "readers": 7545035.05,
+            "writers": 116186.25
+          },
+          "observations": 114,
+          "output": {
+            "readers": 529522,
+            "writers": 11218
+          },
+          "pre_discussion": {
+            "delivered": 94,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 24,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 94,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 93,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 31867275,
+            "writers": 86229
+          },
+          "read": {
+            "readers": 28422258,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9133601.05,
+            "writers": 149840.25
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 2913081,
+            "writers": 74957
+          }
+        },
+        "preserved": {
+          "correct": 87,
+          "fast_cache": {
+            "readers": 7739393.4,
+            "writers": 149840.25
+          },
+          "flat_cache": {
+            "readers": 34046648,
+            "writers": 131101
+          },
+          "high_output": {
+            "readers": 11817163.8,
+            "writers": 205930.25
+          },
+          "input": {
+            "readers": 2408,
+            "writers": 54
+          },
+          "low_output": {
+            "readers": 7569707.8,
+            "writers": 116186.25
+          },
+          "observations": 114,
+          "output": {
+            "readers": 530932,
+            "writers": 11218
+          },
+          "pre_discussion": {
+            "delivered": 76,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 24,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 76,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 75,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 31922920,
+            "writers": 86229
+          },
+          "read": {
+            "readers": 28462208,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9162503.8,
+            "writers": 149840.25
+          },
+          "repeated": 87,
+          "write": {
+            "readers": 2927372,
+            "writers": 74957
+          }
+        }
+      },
+      "projects": 7,
+      "writers": 24
+    },
+    "7d": {
+      "affected": 40,
+      "differences": {
+        "available-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3971.33824707,
+              "mean": -812.19736842,
+              "n": 114,
+              "upper": 2346.94351023
+            },
+            "flat_cache": {
+              "lower": -25398.73343105,
+              "mean": -5375.61403509,
+              "n": 114,
+              "upper": 14647.50536087
+            },
+            "high_output": {
+              "lower": -6698.67957147,
+              "mean": -1411.54605263,
+              "n": 114,
+              "upper": 3875.58746621
+            },
+            "low_output": {
+              "lower": -4113.27878178,
+              "mean": -840.45833333,
+              "n": 114,
+              "upper": 2432.36211512
+            },
+            "raw": {
+              "lower": -24164.81745786,
+              "mean": -5090.07017544,
+              "n": 114,
+              "upper": 13984.67710698
+            },
+            "reference": {
+              "lower": -5074.42448228,
+              "mean": -1054.61622807,
+              "n": 114,
+              "upper": 2965.19202614
+            }
+          },
+          "gains": 4,
+          "known": 114,
+          "losses": 2,
+          "net": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "linked-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -5710.36799168,
+              "mean": -2551.85833333,
+              "n": 114,
+              "upper": 606.65132501
+            },
+            "flat_cache": {
+              "lower": -53781.03606486,
+              "mean": -31573.0,
+              "n": 114,
+              "upper": -9364.96393514
+            },
+            "high_output": {
+              "lower": -10007.34987049,
+              "mean": -4660.47982456,
+              "n": 114,
+              "upper": 686.39022137
+            },
+            "low_output": {
+              "lower": -7142.14490384,
+              "mean": -3738.02368421,
+              "n": 114,
+              "upper": -333.90246458
+            },
+            "raw": {
+              "lower": -52417.12637599,
+              "mean": -31111.77192982,
+              "n": 114,
+              "upper": -9806.41748366
+            },
+            "reference": {
+              "lower": -8202.331508,
+              "mean": -4083.94473684,
+              "n": 114,
+              "upper": 34.44203432
+            }
+          },
+          "gains": 5,
+          "known": 114,
+          "losses": 3,
+          "net": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "linked-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3857.42987085,
+              "mean": -1739.66096491,
+              "n": 114,
+              "upper": 378.10794103
+            },
+            "flat_cache": {
+              "lower": -42479.32566563,
+              "mean": -26197.38596491,
+              "n": 114,
+              "upper": -9915.4462642
+            },
+            "high_output": {
+              "lower": -6891.25824579,
+              "mean": -3248.93377193,
+              "n": 114,
+              "upper": 393.39070193
+            },
+            "low_output": {
+              "lower": -5250.60612281,
+              "mean": -2897.56535088,
+              "n": 114,
+              "upper": -544.52457894
+            },
+            "raw": {
+              "lower": -41774.70170583,
+              "mean": -26021.70175439,
+              "n": 114,
+              "upper": -10268.70180294
+            },
+            "reference": {
+              "lower": -5844.68275822,
+              "mean": -3029.32850877,
+              "n": 114,
+              "upper": -213.97425932
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 2,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "linked-preserved": {
+          "costs": {
+            "fast_cache": {
+              "lower": -2207.78964481,
+              "mean": -383.20526316,
+              "n": 114,
+              "upper": 1441.3791185
+            },
+            "flat_cache": {
+              "lower": -14474.00395777,
+              "mean": -3345.64912281,
+              "n": 114,
+              "upper": 7782.70571215
+            },
+            "high_output": {
+              "lower": -3693.29552806,
+              "mean": -596.61008772,
+              "n": 114,
+              "upper": 2500.07535262
+            },
+            "low_output": {
+              "lower": -2352.78281888,
+              "mean": -507.4872807,
+              "n": 114,
+              "upper": 1337.80825747
+            },
+            "raw": {
+              "lower": -13838.6758306,
+              "mean": -3301.0877193,
+              "n": 114,
+              "upper": 7236.500392
+            },
+            "reference": {
+              "lower": -2842.54509493,
+              "mean": -540.90833333,
+              "n": 114,
+              "upper": 1760.72842827
+            }
+          },
+          "gains": 5,
+          "known": 114,
+          "losses": 1,
+          "net": 4,
+          "range": [
+            4,
+            4
+          ]
+        },
+        "preserved-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -5093.46636587,
+              "mean": -2168.65307018,
+              "n": 114,
+              "upper": 756.16022552
+            },
+            "flat_cache": {
+              "lower": -49076.56534776,
+              "mean": -28227.35087719,
+              "n": 114,
+              "upper": -7378.13640663
+            },
+            "high_output": {
+              "lower": -8964.87246554,
+              "mean": -4063.86973684,
+              "n": 114,
+              "upper": 837.13299186
+            },
+            "low_output": {
+              "lower": -6416.43547325,
+              "mean": -3230.53640351,
+              "n": 114,
+              "upper": -44.63733377
+            },
+            "raw": {
+              "lower": -47872.04850819,
+              "mean": -27810.68421053,
+              "n": 114,
+              "upper": -7749.31991286
+            },
+            "reference": {
+              "lower": -7358.24928482,
+              "mean": -3543.03640351,
+              "n": 114,
+              "upper": 272.1764778
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 4,
+          "net": -2,
+          "range": [
+            -2,
+            -2
+          ]
+        },
+        "preserved-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3753.54348435,
+              "mean": -1356.45570175,
+              "n": 114,
+              "upper": 1040.63208084
+            },
+            "flat_cache": {
+              "lower": -40986.83546606,
+              "mean": -22851.73684211,
+              "n": 114,
+              "upper": -4716.63821815
+            },
+            "high_output": {
+              "lower": -6842.09038493,
+              "mean": -2652.32368421,
+              "n": 114,
+              "upper": 1537.44301651
+            },
+            "low_output": {
+              "lower": -5003.20913806,
+              "mean": -2390.07807018,
+              "n": 114,
+              "upper": 223.05299771
+            },
+            "raw": {
+              "lower": -40166.32855636,
+              "mean": -22720.61403509,
+              "n": 114,
+              "upper": -5274.89951382
+            },
+            "reference": {
+              "lower": -5672.75979692,
+              "mean": -2488.42017544,
+              "n": 114,
+              "upper": 695.91944605
+            }
+          },
+          "gains": 1,
+          "known": 114,
+          "losses": 5,
+          "net": -4,
+          "range": [
+            -4,
+            -4
+          ]
+        }
+      },
+      "files": 41989,
+      "notes": 9439,
+      "policies": {
+        "absent": {
+          "correct": 89,
+          "fast_cache": {
+            "readers": 8104478.85,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36881329,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12429991.95,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2522,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7996087.95,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 554238,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 65,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 65,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 64,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34664377,
+            "writers": 0
+          },
+          "read": {
+            "readers": 31086462,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9658801.95,
+            "writers": 0.0
+          },
+          "repeated": 89,
+          "write": {
+            "readers": 3021155,
+            "writers": 0
+          }
+        },
+        "available": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "linked": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 7604714.5,
+            "writers": 208852.5
+          },
+          "flat_cache": {
+            "readers": 33098765,
+            "writers": 183242
+          },
+          "high_output": {
+            "readers": 11609124.75,
+            "writers": 289572.5
+          },
+          "input": {
+            "readers": 2358,
+            "writers": 80
+          },
+          "low_output": {
+            "readers": 7409532.75,
+            "writers": 160420.5
+          },
+          "observations": 114,
+          "output": {
+            "readers": 524949,
+            "writers": 16144
+          },
+          "pre_discussion": {
+            "delivered": 91,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 37,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 91,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 90,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 30998969,
+            "writers": 118666
+          },
+          "read": {
+            "readers": 27593305,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 8984379.75,
+            "writers": 208852.5
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 2878357,
+            "writers": 102442
+          }
+        },
+        "preserved": {
+          "correct": 87,
+          "fast_cache": {
+            "readers": 7648399.9,
+            "writers": 208852.5
+          },
+          "flat_cache": {
+            "readers": 33480169,
+            "writers": 183242
+          },
+          "high_output": {
+            "readers": 11677138.3,
+            "writers": 289572.5
+          },
+          "input": {
+            "readers": 2384,
+            "writers": 80
+          },
+          "low_output": {
+            "readers": 7467386.3,
+            "writers": 160420.5
+          },
+          "observations": 114,
+          "output": {
+            "readers": 526219,
+            "writers": 16144
+          },
+          "pre_discussion": {
+            "delivered": 65,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 37,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 65,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 64,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 31375293,
+            "writers": 118666
+          },
+          "read": {
+            "readers": 27952868,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9046043.3,
+            "writers": 208852.5
+          },
+          "repeated": 87,
+          "write": {
+            "readers": 2893822,
+            "writers": 102442
+          }
+        }
+      },
+      "projects": 7,
+      "writers": 37
+    },
+    "90d": {
+      "affected": 19,
+      "differences": {
+        "available-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -2659.92849119,
+              "mean": 85.08991228,
+              "n": 114,
+              "upper": 2830.10831575
+            },
+            "flat_cache": {
+              "lower": -14785.80709494,
+              "mean": 2210.94736842,
+              "n": 114,
+              "upper": 19207.70183178
+            },
+            "high_output": {
+              "lower": -4491.66076371,
+              "mean": 81.80921053,
+              "n": 114,
+              "upper": 4655.27918476
+            },
+            "low_output": {
+              "lower": -2546.29580232,
+              "mean": 267.56359649,
+              "n": 114,
+              "upper": 3081.4229953
+            },
+            "raw": {
+              "lower": -13867.45802947,
+              "mean": 2303.8245614,
+              "n": 114,
+              "upper": 18475.10715228
+            },
+            "reference": {
+              "lower": -3270.86334215,
+              "mean": 197.90570175,
+              "n": 114,
+              "upper": 3666.67474565
+            }
+          },
+          "gains": 3,
+          "known": 114,
+          "losses": 0,
+          "net": 3,
+          "range": [
+            3,
+            3
+          ]
+        },
+        "linked-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -4414.45836359,
+              "mean": -1545.3254386,
+              "n": 114,
+              "upper": 1323.8074864
+            },
+            "flat_cache": {
+              "lower": -37808.75907152,
+              "mean": -17722.51754386,
+              "n": 114,
+              "upper": 2363.7239838
+            },
+            "high_output": {
+              "lower": -7725.36226484,
+              "mean": -2910.1004386,
+              "n": 114,
+              "upper": 1905.16138765
+            },
+            "low_output": {
+              "lower": -5204.89772398,
+              "mean": -2091.78464912,
+              "n": 114,
+              "upper": 1021.32842573
+            },
+            "raw": {
+              "lower": -36587.26506716,
+              "mean": -17313.35964912,
+              "n": 114,
+              "upper": 1960.54576892
+            },
+            "reference": {
+              "lower": -6142.30746785,
+              "mean": -2398.65307018,
+              "n": 114,
+              "upper": 1345.00132749
+            }
+          },
+          "gains": 4,
+          "known": 114,
+          "losses": 2,
+          "net": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "linked-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3458.923341,
+              "mean": -1630.41535088,
+              "n": 114,
+              "upper": 198.09263924
+            },
+            "flat_cache": {
+              "lower": -34620.57627403,
+              "mean": -19933.46491228,
+              "n": 114,
+              "upper": -5246.35355053
+            },
+            "high_output": {
+              "lower": -6182.98855786,
+              "mean": -2991.90964912,
+              "n": 114,
+              "upper": 199.16925961
+            },
+            "low_output": {
+              "lower": -4412.95659449,
+              "mean": -2359.34824561,
+              "n": 114,
+              "upper": -305.73989674
+            },
+            "raw": {
+              "lower": -33820.19083059,
+              "mean": -19617.18421053,
+              "n": 114,
+              "upper": -5414.17759046
+            },
+            "reference": {
+              "lower": -5063.46686187,
+              "mean": -2596.55877193,
+              "n": 114,
+              "upper": -129.65068199
+            }
+          },
+          "gains": 1,
+          "known": 114,
+          "losses": 2,
+          "net": -1,
+          "range": [
+            -1,
+            -1
+          ]
+        },
+        "linked-preserved": {
+          "costs": {
+            "fast_cache": {
+              "lower": -1079.07509059,
+              "mean": 93.61052632,
+              "n": 114,
+              "upper": 1266.29614323
+            },
+            "flat_cache": {
+              "lower": -4874.66144396,
+              "mean": 1864.80701754,
+              "n": 114,
+              "upper": 8604.27547905
+            },
+            "high_output": {
+              "lower": -1676.23058509,
+              "mean": 266.52149123,
+              "n": 114,
+              "upper": 2209.27356755
+            },
+            "low_output": {
+              "lower": -1045.01483251,
+              "mean": 137.67938596,
+              "n": 114,
+              "upper": 1320.37360444
+            },
+            "raw": {
+              "lower": -4577.72580141,
+              "mean": 1800.38596491,
+              "n": 114,
+              "upper": 8178.49773123
+            },
+            "reference": {
+              "lower": -1269.24500654,
+              "mean": 185.99517544,
+              "n": 114,
+              "upper": 1641.23535741
+            }
+          },
+          "gains": 3,
+          "known": 114,
+          "losses": 0,
+          "net": 3,
+          "range": [
+            3,
+            3
+          ]
+        },
+        "preserved-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -4216.5283257,
+              "mean": -1638.93596491,
+              "n": 114,
+              "upper": 938.65639588
+            },
+            "flat_cache": {
+              "lower": -37757.38335722,
+              "mean": -19587.3245614,
+              "n": 114,
+              "upper": -1417.26576559
+            },
+            "high_output": {
+              "lower": -7432.04291588,
+              "mean": -3176.62192982,
+              "n": 114,
+              "upper": 1078.79905623
+            },
+            "low_output": {
+              "lower": -5048.21550335,
+              "mean": -2229.46403509,
+              "n": 114,
+              "upper": 589.28743317
+            },
+            "raw": {
+              "lower": -36614.735002,
+              "mean": -19113.74561404,
+              "n": 114,
+              "upper": -1612.75622607
+            },
+            "reference": {
+              "lower": -5934.53472112,
+              "mean": -2584.64824561,
+              "n": 114,
+              "upper": 765.23822989
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 3,
+          "net": -1,
+          "range": [
+            -1,
+            -1
+          ]
+        },
+        "preserved-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3490.66010956,
+              "mean": -1724.02587719,
+              "n": 114,
+              "upper": 42.60835517
+            },
+            "flat_cache": {
+              "lower": -36272.70861595,
+              "mean": -21798.27192982,
+              "n": 114,
+              "upper": -7323.8352437
+            },
+            "high_output": {
+              "lower": -6390.06622214,
+              "mean": -3258.43114035,
+              "n": 114,
+              "upper": -126.79605856
+            },
+            "low_output": {
+              "lower": -4466.12363484,
+              "mean": -2497.02763158,
+              "n": 114,
+              "upper": -527.93162832
+            },
+            "raw": {
+              "lower": -35385.36953584,
+              "mean": -21417.57017544,
+              "n": 114,
+              "upper": -7449.77081503
+            },
+            "reference": {
+              "lower": -5175.09068962,
+              "mean": -2782.55394737,
+              "n": 114,
+              "upper": -390.01720511
+            }
+          },
+          "gains": 0,
+          "known": 114,
+          "losses": 4,
+          "net": -4,
+          "range": [
+            -4,
+            -4
+          ]
+        }
+      },
+      "files": 29062,
+      "notes": 4501,
+      "policies": {
+        "absent": {
+          "correct": 88,
+          "fast_cache": {
+            "readers": 8002188.1,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36016461,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12259749.45,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2488,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7869773.45,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 548747,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 82,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 82,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 81,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 33821473,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30276527,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9516014.45,
+            "writers": 0.0
+          },
+          "repeated": 88,
+          "write": {
+            "readers": 2993711,
+            "writers": 0
+          }
+        },
+        "available": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "linked": {
+          "correct": 90,
+          "fast_cache": {
+            "readers": 7710953.0,
+            "writers": 115068.0
+          },
+          "flat_cache": {
+            "readers": 33895934,
+            "writers": 100160
+          },
+          "high_output": {
+            "readers": 11772440.0,
+            "writers": 155558.0
+          },
+          "input": {
+            "readers": 2406,
+            "writers": 38
+          },
+          "low_output": {
+            "readers": 7540536.0,
+            "writers": 90774.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 528988,
+            "writers": 8098
+          },
+          "pre_discussion": {
+            "delivered": 95,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 17,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 95,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 94,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 31779982,
+            "writers": 67768
+          },
+          "read": {
+            "readers": 28330940,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9127500.0,
+            "writers": 115068.0
+          },
+          "repeated": 90,
+          "write": {
+            "readers": 2917648,
+            "writers": 59632
+          }
+        },
+        "preserved": {
+          "correct": 87,
+          "fast_cache": {
+            "readers": 7700281.4,
+            "writers": 115068.0
+          },
+          "flat_cache": {
+            "readers": 33683346,
+            "writers": 100160
+          },
+          "high_output": {
+            "readers": 11742056.55,
+            "writers": 155558.0
+          },
+          "input": {
+            "readers": 2390,
+            "writers": 38
+          },
+          "low_output": {
+            "readers": 7524840.55,
+            "writers": 90774.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 527152,
+            "writers": 8098
+          },
+          "pre_discussion": {
+            "delivered": 82,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 17,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 82,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 81,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 31574738,
+            "writers": 67768
+          },
+          "read": {
+            "readers": 28120303,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9106296.55,
+            "writers": 115068.0
+          },
+          "repeated": 87,
+          "write": {
+            "readers": 2924893,
+            "writers": 59632
+          }
+        }
+      },
+      "projects": 5,
+      "writers": 17
+    },
+    "all": {
+      "affected": 114,
+      "differences": {
+        "available-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -20548.47239068,
+              "mean": -12591.7627193,
+              "n": 114,
+              "upper": -4635.05304791
+            },
+            "flat_cache": {
+              "lower": -135523.43511272,
+              "mean": -79790.14912281,
+              "n": 114,
+              "upper": -24056.86313289
+            },
+            "high_output": {
+              "lower": -34271.1017541,
+              "mean": -20923.16359649,
+              "n": 114,
+              "upper": -7575.22543889
+            },
+            "low_output": {
+              "lower": -22080.66155627,
+              "mean": -13323.44429825,
+              "n": 114,
+              "upper": -4566.22704023
+            },
+            "raw": {
+              "lower": -129553.89875139,
+              "mean": -75990.28947368,
+              "n": 114,
+              "upper": -22426.68019598
+            },
+            "reference": {
+              "lower": -26618.16383958,
+              "mean": -16173.33903509,
+              "n": 114,
+              "upper": -5728.5142306
+            }
+          },
+          "gains": 12,
+          "known": 114,
+          "losses": 5,
+          "net": 7,
+          "range": [
+            7,
+            8
+          ]
+        },
+        "linked-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -21926.63749675,
+              "mean": -13625.9245614,
+              "n": 114,
+              "upper": -5325.21162605
+            },
+            "flat_cache": {
+              "lower": -184311.66757365,
+              "mean": -125523.21052632,
+              "n": 114,
+              "upper": -66734.75347899
+            },
+            "high_output": {
+              "lower": -37892.25246451,
+              "mean": -23920.64078947,
+              "n": 114,
+              "upper": -9949.02911444
+            },
+            "low_output": {
+              "lower": -26090.71962917,
+              "mean": -16928.07938596,
+              "n": 114,
+              "upper": -7765.43914276
+            },
+            "raw": {
+              "lower": -178530.48068179,
+              "mean": -122026.92982456,
+              "n": 114,
+              "upper": -65523.37896734
+            },
+            "reference": {
+              "lower": -30480.55140257,
+              "mean": -19550.28991228,
+              "n": 114,
+              "upper": -8620.028422
+            }
+          },
+          "gains": 13,
+          "known": 114,
+          "losses": 7,
+          "net": 6,
+          "range": [
+            6,
+            7
+          ]
+        },
+        "linked-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -4265.60651859,
+              "mean": -1034.16184211,
+              "n": 114,
+              "upper": 2197.28283438
+            },
+            "flat_cache": {
+              "lower": -67717.82638153,
+              "mean": -45733.06140351,
+              "n": 114,
+              "upper": -23748.29642549
+            },
+            "high_output": {
+              "lower": -8488.16209582,
+              "mean": -2997.47719298,
+              "n": 114,
+              "upper": 2493.20770986
+            },
+            "low_output": {
+              "lower": -6975.1666066,
+              "mean": -3604.63508772,
+              "n": 114,
+              "upper": -234.10356883
+            },
+            "raw": {
+              "lower": -67199.2817618,
+              "mean": -46036.64035088,
+              "n": 114,
+              "upper": -24873.99893995
+            },
+            "reference": {
+              "lower": -7501.54103486,
+              "mean": -3376.95087719,
+              "n": 114,
+              "upper": 747.63928047
+            }
+          },
+          "gains": 2,
+          "known": 114,
+          "losses": 3,
+          "net": -1,
+          "range": [
+            -2,
+            0
+          ]
+        },
+        "linked-preserved": {
+          "costs": {
+            "fast_cache": {
+              "lower": -3518.19455157,
+              "mean": 713.99473684,
+              "n": 114,
+              "upper": 4946.18402526
+            },
+            "flat_cache": {
+              "lower": -29790.55736658,
+              "mean": -1970.92105263,
+              "n": 114,
+              "upper": 25848.71526132
+            },
+            "high_output": {
+              "lower": -6318.63569075,
+              "mean": 848.48070175,
+              "n": 114,
+              "upper": 8015.59709426
+            },
+            "low_output": {
+              "lower": -4023.5030804,
+              "mean": 416.97192982,
+              "n": 114,
+              "upper": 4857.44694005
+            },
+            "raw": {
+              "lower": -28726.61565995,
+              "mean": -2186.6754386,
+              "n": 114,
+              "upper": 24353.26478275
+            },
+            "reference": {
+              "lower": -4863.16895208,
+              "mean": 578.7877193,
+              "n": 114,
+              "upper": 6020.74439068
+            }
+          },
+          "gains": 9,
+          "known": 114,
+          "losses": 5,
+          "net": 4,
+          "range": [
+            4,
+            5
+          ]
+        },
+        "preserved-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": -22455.25491738,
+              "mean": -14339.91929825,
+              "n": 114,
+              "upper": -6224.58367911
+            },
+            "flat_cache": {
+              "lower": -181395.9308113,
+              "mean": -123552.28947368,
+              "n": 114,
+              "upper": -65708.64813607
+            },
+            "high_output": {
+              "lower": -38462.85210728,
+              "mean": -24769.12149123,
+              "n": 114,
+              "upper": -11075.39087518
+            },
+            "low_output": {
+              "lower": -26324.13541184,
+              "mean": -17345.05131579,
+              "n": 114,
+              "upper": -8365.96721974
+            },
+            "raw": {
+              "lower": -175418.18703668,
+              "mean": -119840.25438596,
+              "n": 114,
+              "upper": -64262.32173525
+            },
+            "reference": {
+              "lower": -30842.8187055,
+              "mean": -20129.07763158,
+              "n": 114,
+              "upper": -9415.33655766
+            }
+          },
+          "gains": 8,
+          "known": 114,
+          "losses": 6,
+          "net": 2,
+          "range": [
+            2,
+            2
+          ]
+        },
+        "preserved-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": -6144.92447925,
+              "mean": -1748.15657895,
+              "n": 114,
+              "upper": 2648.61132136
+            },
+            "flat_cache": {
+              "lower": -73734.0747053,
+              "mean": -43762.14035088,
+              "n": 114,
+              "upper": -13790.20599646
+            },
+            "high_output": {
+              "lower": -11447.35167887,
+              "mean": -3845.95789474,
+              "n": 114,
+              "upper": 3755.43588939
+            },
+            "low_output": {
+              "lower": -8630.47285693,
+              "mean": -4021.60701754,
+              "n": 114,
+              "upper": 587.25882184
+            },
+            "raw": {
+              "lower": -72431.84111923,
+              "mean": -43849.96491228,
+              "n": 114,
+              "upper": -15268.08870533
+            },
+            "reference": {
+              "lower": -9662.28864116,
+              "mean": -3955.73859649,
+              "n": 114,
+              "upper": 1750.81144818
+            }
+          },
+          "gains": 4,
+          "known": 114,
+          "losses": 9,
+          "net": -5,
+          "range": [
+            -6,
+            -5
+          ]
+        }
+      },
+      "files": 112703,
+      "notes": 28334,
+      "policies": {
+        "absent": {
+          "correct": 84,
+          "fast_cache": {
+            "readers": 9447349.3,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 45364586,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 14654316.35,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2796,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 9419148.35,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 654396,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 42747002,
+            "writers": 0
+          },
+          "read": {
+            "readers": 38699741,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 11382336.35,
+            "writers": 0.0
+          },
+          "repeated": 84,
+          "write": {
+            "readers": 3390069,
+            "writers": 0
+          }
+        },
+        "available": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "linked": {
+          "correct": 90,
+          "fast_cache": {
+            "readers": 7299134.65,
+            "writers": 594859.25
+          },
+          "flat_cache": {
+            "readers": 30531371,
+            "writers": 523569
+          },
+          "high_output": {
+            "readers": 11094324.05,
+            "writers": 833039.25
+          },
+          "input": {
+            "readers": 2234,
+            "writers": 228
+          },
+          "low_output": {
+            "readers": 7037396.05,
+            "writers": 451951.25
+          },
+          "observations": 114,
+          "output": {
+            "readers": 507116,
+            "writers": 47636
+          },
+          "pre_discussion": {
+            "delivered": 77,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 109,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 77,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 75,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 28502907,
+            "writers": 333025
+          },
+          "read": {
+            "readers": 25192188,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 8558744.05,
+            "writers": 594859.25
+          },
+          "repeated": 90,
+          "write": {
+            "readers": 2801369,
+            "writers": 285161
+          }
+        },
+        "preserved": {
+          "correct": 86,
+          "fast_cache": {
+            "readers": 7217739.25,
+            "writers": 594859.25
+          },
+          "flat_cache": {
+            "readers": 30756056,
+            "writers": 523569
+          },
+          "high_output": {
+            "readers": 10997597.25,
+            "writers": 833039.25
+          },
+          "input": {
+            "readers": 2280,
+            "writers": 228
+          },
+          "low_output": {
+            "readers": 6989861.25,
+            "writers": 451951.25
+          },
+          "observations": 114,
+          "output": {
+            "readers": 500967,
+            "writers": 47636
+          },
+          "pre_discussion": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 109,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 28752188,
+            "writers": 333025
+          },
+          "read": {
+            "readers": 25500460,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 8492762.25,
+            "writers": 594859.25
+          },
+          "repeated": 86,
+          "write": {
+            "readers": 2748481,
+            "writers": 285161
+          }
+        }
+      },
+      "projects": 8,
+      "writers": 109
+    },
+    "never": {
+      "affected": 0,
+      "differences": {
+        "available-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "flat_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "high_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "low_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "raw": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "reference": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            }
+          },
+          "gains": 0,
+          "known": 114,
+          "losses": 0,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "linked-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "flat_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "high_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "low_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "raw": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "reference": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            }
+          },
+          "gains": 0,
+          "known": 114,
+          "losses": 0,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "linked-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "flat_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "high_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "low_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "raw": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "reference": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            }
+          },
+          "gains": 0,
+          "known": 114,
+          "losses": 0,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "linked-preserved": {
+          "costs": {
+            "fast_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "flat_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "high_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "low_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "raw": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "reference": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            }
+          },
+          "gains": 0,
+          "known": 114,
+          "losses": 0,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "preserved-absent": {
+          "costs": {
+            "fast_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "flat_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "high_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "low_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "raw": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "reference": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            }
+          },
+          "gains": 0,
+          "known": 114,
+          "losses": 0,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        },
+        "preserved-available": {
+          "costs": {
+            "fast_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "flat_cache": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "high_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "low_output": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "raw": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            },
+            "reference": {
+              "lower": 0.0,
+              "mean": 0.0,
+              "n": 114,
+              "upper": 0.0
+            }
+          },
+          "gains": 0,
+          "known": 114,
+          "losses": 0,
+          "net": 0,
+          "range": [
+            0,
+            0
+          ]
+        }
+      },
+      "files": 0,
+      "notes": 0,
+      "policies": {
+        "absent": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "available": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "linked": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        },
+        "preserved": {
+          "correct": 91,
+          "fast_cache": {
+            "readers": 8011888.35,
+            "writers": 0.0
+          },
+          "flat_cache": {
+            "readers": 36268509,
+            "writers": 0
+          },
+          "high_output": {
+            "readers": 12269075.7,
+            "writers": 0.0
+          },
+          "input": {
+            "readers": 2506,
+            "writers": 0
+          },
+          "low_output": {
+            "readers": 7900275.7,
+            "writers": 0.0
+          },
+          "observations": 114,
+          "output": {
+            "readers": 546100,
+            "writers": 0
+          },
+          "pre_discussion": {
+            "delivered": 100,
+            "observed": 114
+          },
+          "pre_handoff": {
+            "delivered": 0,
+            "observed": 114
+          },
+          "pre_target": {
+            "delivered": 99,
+            "observed": 114
+          },
+          "pre_thread": {
+            "delivered": 98,
+            "observed": 114
+          },
+          "raw": {
+            "readers": 34084109,
+            "writers": 0
+          },
+          "read": {
+            "readers": 30533747,
+            "writers": 0
+          },
+          "reference": {
+            "readers": 9538575.7,
+            "writers": 0.0
+          },
+          "repeated": 91,
+          "write": {
+            "readers": 3001756,
+            "writers": 0
+          }
+        }
+      },
+      "projects": 0,
+      "writers": 0
+    }
+  },
+  "compared": {
+    "bounded": [
+      -0.15446907,
+      0.05677261
+    ],
+    "choice": {
+      "base": 21,
+      "losses": 1,
+      "n": 24,
+      "net": -1,
+      "treated": 20,
+      "wins": 0
+    },
+    "double": -5,
+    "histogram": {
+      "-1": 9,
+      "0": 101,
+      "1": 4
+    },
+    "main": {
+      "alpha": 0.05,
+      "gained": 4,
+      "lost": 9,
+      "lower": -0.10626326,
+      "mean": -0.04385965,
+      "n": 114,
+      "sign_flip": 0.2668457,
+      "tied": 101,
+      "upper": 0.01854396
+    },
+    "missing": [
+      -0.04385965,
+      -0.04385965
+    ],
+    "n": 114,
+    "observed": {
+      "base": 91,
+      "losses": 9,
+      "n": 114,
+      "net": -5,
+      "treated": 86,
+      "wins": 4
+    },
+    "projects": {
+      "hypothesisworks/hypothesis": {
+        "mean": -0.22727273,
+        "n": 22,
+        "net": -5,
+        "omit": 0.0
+      },
+      "ipython/traitlets": {
+        "mean": 0.0,
+        "n": 1,
+        "net": 0,
+        "omit": -0.04424779
+      },
+      "mpmath/mpmath": {
+        "mean": 0.0,
+        "n": 4,
+        "net": 0,
+        "omit": -0.04545455
+      },
+      "pallets/click": {
+        "mean": -0.25,
+        "n": 4,
+        "net": -1,
+        "omit": -0.03636364
+      },
+      "pydata/xarray": {
+        "mean": 0.0,
+        "n": 9,
+        "net": 0,
+        "omit": -0.04761905
+      },
+      "python-attrs/attrs": {
+        "mean": -0.22222222,
+        "n": 9,
+        "net": -2,
+        "omit": -0.02857143
+      },
+      "s-knibbs/dataclasses-jsonschema": {
+        "mean": 0.25,
+        "n": 4,
+        "net": 1,
+        "omit": -0.05454545
+      },
+      "sympy/sympy": {
+        "mean": 0.03278689,
+        "n": 61,
+        "net": 2,
+        "omit": -0.13207547
+      }
+    },
+    "selector": {
+      "base": 21,
+      "losses": 1,
+      "n": 24,
+      "net": -1,
+      "treated": 20,
+      "wins": 0
+    },
+    "sensitivity": {
+      "drop_max": 0.0,
+      "drop_min": -0.13207547,
+      "equal_weight": -0.05208851,
+      "grouped_tail": 0.625,
+      "groups": 8,
+      "negative": 3,
+      "positive": 2,
+      "tied": 3
+    },
+    "strata": {
+      "added": {
+        "base": 13,
+        "losses": 4,
+        "n": 17,
+        "net": -3,
+        "treated": 10,
+        "wins": 1
+      },
+      "archive_or_source": {
+        "base": 4,
+        "losses": 0,
+        "n": 5,
+        "net": 1,
+        "treated": 5,
+        "wins": 1
+      },
+      "choice": {
+        "base": 21,
+        "losses": 2,
+        "n": 24,
+        "net": -2,
+        "treated": 19,
+        "wins": 0
+      },
+      "choice_open": {
+        "base": 8,
+        "losses": 0,
+        "n": 10,
+        "net": 0,
+        "treated": 8,
+        "wins": 0
+      },
+      "choice_yes": {
+        "base": 13,
+        "losses": 2,
+        "n": 14,
+        "net": -2,
+        "treated": 11,
+        "wins": 0
+      },
+      "clipped": {
+        "base": 8,
+        "losses": 0,
+        "n": 11,
+        "net": 0,
+        "treated": 8,
+        "wins": 0
+      },
+      "complete_request": {
+        "base": 83,
+        "losses": 9,
+        "n": 103,
+        "net": -5,
+        "treated": 78,
+        "wins": 4
+      },
+      "evidence_B": {
+        "base": 9,
+        "losses": 0,
+        "n": 11,
+        "net": 1,
+        "treated": 10,
+        "wins": 1
+      },
+      "evidence_D": {
+        "base": 49,
+        "losses": 0,
+        "n": 57,
+        "net": 2,
+        "treated": 51,
+        "wins": 2
+      },
+      "evidence_P": {
+        "base": 25,
+        "losses": 8,
+        "n": 34,
+        "net": -8,
+        "treated": 17,
+        "wins": 0
+      },
+      "evidence_X": {
+        "base": 8,
+        "losses": 1,
+        "n": 12,
+        "net": 0,
+        "treated": 8,
+        "wins": 1
+      },
+      "firm": {
+        "base": 40,
+        "losses": 0,
+        "n": 48,
+        "net": 3,
+        "treated": 43,
+        "wins": 3
+      },
+      "long": {
+        "base": 45,
+        "losses": 5,
+        "n": 56,
+        "net": -4,
+        "treated": 41,
+        "wins": 1
+      },
+      "no_proposal": {
+        "base": 24,
+        "losses": 3,
+        "n": 34,
+        "net": -1,
+        "treated": 23,
+        "wins": 2
+      },
+      "not_added": {
+        "base": 78,
+        "losses": 5,
+        "n": 97,
+        "net": -2,
+        "treated": 76,
+        "wins": 3
+      },
+      "note": {
+        "base": 87,
+        "losses": 9,
+        "n": 109,
+        "net": -6,
+        "treated": 81,
+        "wins": 3
+      },
+      "other": {
+        "base": 70,
+        "losses": 7,
+        "n": 90,
+        "net": -3,
+        "treated": 67,
+        "wins": 4
+      },
+      "other_support": {
+        "base": 51,
+        "losses": 9,
+        "n": 66,
+        "net": -8,
+        "treated": 43,
+        "wins": 1
+      },
+      "proposal": {
+        "base": 67,
+        "losses": 6,
+        "n": 80,
+        "net": -4,
+        "treated": 63,
+        "wins": 2
+      },
+      "recent": {
+        "base": 49,
+        "losses": 4,
+        "n": 58,
+        "net": -1,
+        "treated": 48,
+        "wins": 3
+      },
+      "short": {
+        "base": 46,
+        "losses": 4,
+        "n": 58,
+        "net": -1,
+        "treated": 45,
+        "wins": 3
+      },
+      "week": {
+        "base": 42,
+        "losses": 5,
+        "n": 56,
+        "net": -4,
+        "treated": 38,
+        "wins": 1
+      }
+    },
+    "strict": {
+      "base": 91,
+      "losses": 9,
+      "n": 114,
+      "net": -5,
+      "treated": 86,
+      "wins": 4
+    },
+    "uncertain": [
+      -0.05263158,
+      -0.04385965
+    ]
+  }
+}

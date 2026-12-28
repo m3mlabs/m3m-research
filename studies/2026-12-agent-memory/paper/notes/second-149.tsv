@@ -1,0 +1,4 @@
+149	adjacent	The failure involves a different checksol call on boolean equations. Neither exclusion handling nor imageset restoration fixes that case.
+150	reconsider	Rejecting fractional powers would conflict with examples decomposing exp of a rational multiple and canonicalizing rational bases.
+151	reconsider	Preserving the explicit indexed root construction keeps the dictionary multiplicity bug. The later patch delegates to all_roots instead.
+152	reconsider	Insisting on registration would exclude the unregistered custom function whose own precedence the fix needs to respect.

@@ -1,0 +1,17 @@
+# If the first collection window closes on battery
+
+We recorded this plan on December 24, 2026, around 18:40 UTC. The local computer has lost AC power. We have 3,530 of 5,120 writer assignments in [allocation](allocation.md). No readers there have started. Neither [review-time writing](at-review.md) nor [quiet search](quiet-search.md) has started. We have monitored counts, speed and the technical interruption only. The writer choices and subsequent scores remain sealed. We already know the results of the nine displays and the earlier review comparison.
+
+The original schedule fit an earlier research window ending on December 25 at 07:17 UTC. The current window lasts until 17:01 UTC. At observed speeds the remaining allocation work alone may take more than four hours on mains power. We can use extra time to finish the exact same tasks. We will retain the original time limits for the first analyses. Nothing in this amendment changes earlier completed results, client settings, test conditions, model, seeds, prompt order, review capacity, number of runs or access permissions.
+
+## Keep the original deadlines
+
+All times below are UTC on December 25. The original runs stop admitting histories for allocation at 04:30, review-time summaries at 05:10 and quiet search at 05:20. Preserve every completed call. A history already in progress may finish. On a power interruption retain an unfinished history. Within this first window finish the writers before allocation readers. Start review-time writing only after allocation finishes or its window closes. Quiet search still requires completed review-time writing.
+
+Before any later calls, once all three clocks have closed and no call is in progress, seal the counts and ordered receipt digests for the five streams, including zero counts. Commit the seal privately. If the whole schedule has already finished, no additional window is needed. In either case retain all original cases for the [forty comparisons](forty.md), including their full-range intervals wherever first-window observations are incomplete. Preserve the first-window bounds and observed paired differences for each affected primary endpoint.
+
+## A second period for the missing part of the schedule
+
+Start only after 05:20 and after sealing. Stop starting new histories at 14:30. Use local Qwen4 on AC power only. Respect every resource guard. There is no cloud or subscription substitute. Resume at the first incomplete position in allocation writers, allocation readers, review-time writing and quiet search, in that order. Before continuing a stream verify the prefix against the seal. Start no later stream until the preceding streams are full. Keep any earlier partial review work even if allocation never finishes. Do not replace a returned response or run additional cases. Do not inspect a study’s outcomes until collection for that study has finished or closed. Never decide to continue based on results.
+
+Report the number of calls in each period. Use exactly the original analyses for the combined schedule and label any estimate using later observations as supplementary. For a truncated schedule apply the same missing-data rules to the remaining cases. Compare the first period to the combined schedule using the same identities, with a separate record of observations arriving after the cutoffs. Never pool the two analyses as independent replicates. Count inference once per actual call. Report both windows even when a power interruption prevents all further work.

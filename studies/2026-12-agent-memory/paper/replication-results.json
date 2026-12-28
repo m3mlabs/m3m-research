@@ -1,0 +1,268 @@
+{
+  "adjacent": {
+    "archive": 133,
+    "bounds": [
+      0.03225806,
+      0.03763441
+    ],
+    "concordant": {
+      "archive": 123,
+      "bounds": [
+        0.02923977,
+        0.03508772
+      ],
+      "gain": 9,
+      "loss": 3,
+      "mean": 0.03508772,
+      "pairs": 171,
+      "summary": 129,
+      "tied": 159
+    },
+    "delta_frequencies": {
+      "-1": 2,
+      "-2": 1,
+      "0": 53,
+      "1": 3,
+      "2": 1,
+      "3": 2
+    },
+    "discordant": {
+      "archive": 10,
+      "bounds": [
+        0.06666667,
+        0.06666667
+      ],
+      "gain": 4,
+      "loss": 3,
+      "mean": 0.06666667,
+      "pairs": 15,
+      "summary": 11,
+      "tied": 8
+    },
+    "double_frequencies": {
+      "-1": 2,
+      "-2": 1,
+      "0": 53,
+      "1": 3,
+      "2": 1,
+      "3": 2
+    },
+    "gain": 13,
+    "loss": 6,
+    "mean": 0.03763441,
+    "pairs": 186,
+    "rounds": [
+      {
+        "archive": 45,
+        "bounds": [
+          0.03225806,
+          0.0483871
+        ],
+        "gain": 5,
+        "loss": 2,
+        "mean": 0.0483871,
+        "pairs": 62,
+        "summary": 48,
+        "tied": 55
+      },
+      {
+        "archive": 44,
+        "bounds": [
+          0.01612903,
+          0.01612903
+        ],
+        "gain": 4,
+        "loss": 3,
+        "mean": 0.01612903,
+        "pairs": 62,
+        "summary": 45,
+        "tied": 55
+      },
+      {
+        "archive": 44,
+        "bounds": [
+          0.0483871,
+          0.0483871
+        ],
+        "gain": 4,
+        "loss": 1,
+        "mean": 0.0483871,
+        "pairs": 62,
+        "summary": 47,
+        "tied": 57
+      }
+    ],
+    "summary": 140,
+    "tied": 167
+  },
+  "clients": {
+    "2.1.357": 642
+  },
+  "complete": 321,
+  "concordant": -0.08636977,
+  "delta": {
+    "df": 93.19758443,
+    "estimate": -0.08207885,
+    "fixed": [
+      -0.13987597,
+      -0.02428174
+    ],
+    "fixed_se": 0.02948886,
+    "se": 0.04679141,
+    "welch": [
+      -0.17499472,
+      0.01083702
+    ]
+  },
+  "disagree": 0,
+  "double": {
+    "df": 93.19758443,
+    "estimate": -0.08207885,
+    "fixed": [
+      -0.13987597,
+      -0.02428174
+    ],
+    "fixed_se": 0.02948886,
+    "se": 0.04679141,
+    "welch": [
+      -0.17499472,
+      0.01083702
+    ]
+  },
+  "drop": {
+    "hypothesisworks/hypothesis": -0.07192388,
+    "ipython/traitlets": -0.08269581,
+    "mpmath/mpmath": -0.08540052,
+    "pallets/click": -0.08370591,
+    "pydata/xarray": -0.11071429,
+    "python-attrs/attrs": -0.08716707,
+    "s-knibbs/dataclasses-jsonschema": -0.08598072,
+    "sympy/sympy": -0.02469136
+  },
+  "equal": -0.02756992,
+  "gap_bounds": [
+    -0.08207885,
+    -0.07670251
+  ],
+  "identical_all": 33,
+  "missing": 0,
+  "models": {
+    "claude-opus-5-5": 642
+  },
+  "restates": {
+    "archive": 108,
+    "bounds": [
+      -0.04444444,
+      -0.04444444
+    ],
+    "concordant": {
+      "archive": 99,
+      "bounds": [
+        -0.05128205,
+        -0.05128205
+      ],
+      "gain": 1,
+      "loss": 7,
+      "mean": -0.05128205,
+      "pairs": 117,
+      "summary": 93,
+      "tied": 109
+    },
+    "delta_frequencies": {
+      "-1": 3,
+      "-2": 3,
+      "0": 38,
+      "3": 1
+    },
+    "discordant": {
+      "archive": 9,
+      "bounds": [
+        0.0,
+        0.0
+      ],
+      "gain": 3,
+      "loss": 3,
+      "mean": 0.0,
+      "pairs": 18,
+      "summary": 9,
+      "tied": 12
+    },
+    "double_frequencies": {
+      "-1": 3,
+      "-2": 3,
+      "0": 38,
+      "3": 1
+    },
+    "gain": 4,
+    "loss": 10,
+    "mean": -0.04444444,
+    "pairs": 135,
+    "rounds": [
+      {
+        "archive": 37,
+        "bounds": [
+          -0.02222222,
+          -0.02222222
+        ],
+        "gain": 1,
+        "loss": 2,
+        "mean": -0.02222222,
+        "pairs": 45,
+        "summary": 36,
+        "tied": 42
+      },
+      {
+        "archive": 34,
+        "bounds": [
+          -0.02222222,
+          -0.02222222
+        ],
+        "gain": 2,
+        "loss": 3,
+        "mean": -0.02222222,
+        "pairs": 45,
+        "summary": 33,
+        "tied": 40
+      },
+      {
+        "archive": 37,
+        "bounds": [
+          -0.08888889,
+          -0.08888889
+        ],
+        "gain": 1,
+        "loss": 5,
+        "mean": -0.08888889,
+        "pairs": 45,
+        "summary": 33,
+        "tied": 39
+      }
+    ],
+    "summary": 102,
+    "tied": 121
+  },
+  "rounds": [
+    -0.07060932,
+    -0.03835125,
+    -0.13727599
+  ],
+  "same_as_initial": 148,
+  "tokens": {
+    "input": 1284,
+    "output": 599026,
+    "read": 2188101,
+    "write": 1474314
+  },
+  "unclear": 1,
+  "unique_parsed": 456,
+  "within": {
+    "hypothesisworks/hypothesis": -0.14814815,
+    "ipython/traitlets": null,
+    "mpmath/mpmath": 0.0,
+    "pallets/click": 0.0,
+    "pydata/xarray": 0.14444444,
+    "python-attrs/attrs": 0.0,
+    "s-knibbs/dataclasses-jsonschema": -0.04166667,
+    "sympy/sympy": -0.14761905
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "arms": {
+    "named": {
+      "alternative": 0,
+      "counted": 52,
+      "either": 48,
+      "includes_block": 64,
+      "n": 64,
+      "scaled": 0,
+      "strict": 48
+    },
+    "routine": {
+      "alternative": 0,
+      "counted": 22,
+      "either": 0,
+      "includes_block": 64,
+      "n": 64,
+      "scaled": 0,
+      "strict": 0
+    }
+  },
+  "paired": {
+    "named/routine": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 48,
+        "lower": -0.85901841429,
+        "mean": -0.75,
+        "n": 64,
+        "sign_flip": 7.1054273576e-15,
+        "tied": 16,
+        "upper": -0.64098158571
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 48,
+        "lower": -0.85901841429,
+        "mean": -0.75,
+        "n": 64,
+        "sign_flip": 7.1054273576e-15,
+        "tied": 16,
+        "upper": -0.64098158571
+      }
+    }
+  }
+}

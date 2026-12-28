@@ -1,0 +1,3 @@
+132	132 P31461.5 P31462.11 D31466.13 - The example and first proposed restriction address an exception. The exact ordered tuple is printed later.
+133	133 P7738.1,7738.12 P7740.7 P7745.1 - The original example explicitly supplies the threshold. The test omits it. Discussion of combinations and silent failure leaves this policy open.
+134	134 P7881.1 N D7884.3 - The issue reports a crash on case conversion. Review explicitly considers the negated pattern and preventing invalid strings.

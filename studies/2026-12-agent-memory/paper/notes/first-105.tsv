@@ -1,0 +1,4 @@
+105	overreach	The excerpt distinguishes the exceptions but supplies no tests and does not show a manual loop solving the constants.
+106	wrong	The note requires the coefficient to be one to enter reduction. The displayed preprocessing branch tests the opposite.
+107	wrong	The swap is conditional on the original coefficient being nonnumeric. Some branches multiply directly instead of calling _from_args.
+108	overreach	The normalization tuple and checks are shown. Required restoration of inserted dimensions in downstream results is inferred from names.

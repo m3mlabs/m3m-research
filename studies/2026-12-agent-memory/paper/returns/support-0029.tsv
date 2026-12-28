@@ -1,0 +1,14 @@
+29	D	0	0	1	Names the filter and big integers in scientific notation.
+30	D	0	0	3,4	Same field values but different object after serialization.
+31	D	0	0	3,4,5,6	Explains how parameter-only alternatives were mishandled.
+32	D	0	0	5	Explicitly names FilterExpression and scientific numbers.
+33	P	0	0	3	Gives the delegation but omits queryset resolution as its basis.
+34	P	0	0	1	Names the preserved length check without its decoding purpose.
+35	D	0	0	1,19	Specifies the order of transformation and validation.
+36	D	0	0	1,3	Names replacement and the forwarding limits it supports.
+37	D	0	0	1	Links field removal to the deprecation schedule.
+38	D	0	0	1,3	Connects unpickling failure to the parallel runner crash.
+39	D	0	0	1	Explicitly separates binding from SQL concatenation.
+40	D	0	0	1	Attributes removal to the timeline.
+41	D	0	0	1	Requires disconnection when the environment is torn down.
+42	D	0	0	1,5	Explicitly forwards options to the database tool.

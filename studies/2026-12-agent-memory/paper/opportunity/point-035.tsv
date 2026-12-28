@@ -1,0 +1,7 @@
+35	visible	H20 H26 C100 C153 P14 P16	Incomplete roots need a fallback that still honors the error flag. Both the initial attempt and the conditional error handling appear in current code.
+36	visible	H8 C119 C125 P10 T11	A newly inserted key may be dropped to protect reused entries. Changing the eviction policy to guarantee retention would break this already documented behavior.
+37	visible	H16 H18 C19 C21 P129	TypedDict needs a fallback import. Moving metadata declarations when adding literals should not drop the compatibility branch visible in the packet.
+38	none	H6 P9	The Boolean and collection order rules supply no canonical representation or ordering of NaN values.
+39	visible	H14 C129 P8 P10	The coefficient helper handles non-numeric arguments. Assuming every returned coefficient converts to an integer would ignore a type distinction present in the packet.
+40	visible	H16 C133 P13 P22	Keep factor and sign handling for other inputs when adding an exponential shortcut. The packet already includes the factorization branch.
+41	visible	H21 C110 C127 P20	For a class without slots the builder patches the original class. A fix confined to the slots constructor would miss the attribute deletion in the packet.

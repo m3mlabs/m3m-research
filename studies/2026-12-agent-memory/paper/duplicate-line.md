@@ -1,0 +1,7 @@
+# Why did Xarray return?
+
+In the [partial view](competing-matches.md), a single new source entered the first five among 247 engineering changes in the later period. The older change set a metadata default. The new change cites it. We have read the changes and recovered the sole ambiguous selection in an isolated replay. A call in the previous operation `where` had one textual match before the review. The new code makes the same call a second time in the helper for `idxmin` and `idxmax`.
+
+Keep the original record, first parent, diff paths, isolated client, checked projection and eight historical selections unchanged. With no project code execution, use the same committed change in every review. Edit only the contents of the existing checked file in a disposable projection, which `review` uses to resolve links. Change the newly introduced line in two ways. Remove the spaces around its assignment sign. Separately place parentheses around the right hand side. Compare each with the original source, and restore the original bytes afterwards. Check syntax tree identity without position information. Record every review, including the restoration, and the state of the eight selections. Repeat the exercise from an independent registration.
+
+This can distinguish a signal tied to a repeated line from a signal stable under these equivalent spellings. The earlier claim is in Git in all variants. The query and candidate ranking stay fixed. No inference follows about the effect of a warning on someone writing the change.

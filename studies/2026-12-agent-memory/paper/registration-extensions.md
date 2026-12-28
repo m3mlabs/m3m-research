@@ -1,0 +1,31 @@
+# Wider checks and their priority
+
+This protocol supplements the original registration. The experiments below have no scored participants yet. It follows the preliminary rank comparison, detection of high generation truncation in P and operational checks of the native sessions. Nothing here alters allocation or inference in A, H, P or R. Run A and H first on their planned subscription, with these checks in the remaining plan headroom. Keep the order of work independent of results. Give priority to F, then P+, then S. Give each completed extension a distinct section. Do not pool their estimates.
+
+## F. A real portfolio in a native client
+
+Use every member of the [59-job schedule](../results/replay-episodes.csv). These are historical episodes in Hypothesis, xarray and dataclasses-jsonschema. Reset each job to the actual pre-opening production tree. Give a fresh file-editing agent the original dated issue and the permitted local discussion archive. Expose ordinary repository and archive search. No future patch or hidden tests. Use the same incoming task, source and tools with an empty m3m store and with the eligible earlier releases recorded. Randomize which arm runs first, with seed 411743, after shuffling the scheduled jobs in that stream. Never select a case because of a probe at the later location.
+
+The handoff policy is historical and mechanical. For each earlier integrated job in the schedule, preserve its issue title, a reference to the regression test and a pointer to the earlier change. Ground it in up to eight substantive changed production spans selected in file and line order. Use the actual m3m client. Only consider earlier work present on the branch and available before the current assignment. Keep other intervening history. Charge mistakes and stale pointers to this policy. The effect is that of a modest record of historical intent and regression coverage. Do not call this an expert-written explanation or an upper bound. Public issue content may already be familiar to the agents.
+
+The primary outcome is paired resolution under the hidden checks in P, one reading per arm. Keep aborted or incomplete attempts with the original technical failure rules. If no earlier mem exists, both stores coincide. Use one attempt, report its absolute score once and assign a zero difference for that history. Track which memories surfaced, tool routes, the share with useful antecedents, scope limitations and tokens. The intended client is Opus. Use complete pairs and log any budget-based move to a smaller native sibling. To isolate public code, file tools and local search operate against a fresh snapshot. Prohibit arbitrary execution of repository code in an authenticated client. Run all tests independently under the restricted evaluator.
+
+Estimate the difference over the full panel, plus equal-project weighting, leave-one-project-out differences, exact McNemar and 95% task-level intervals. These sessions form a real-world validity check in just three projects. With small discordance or little delivery, bound what could have changed and test the mechanism directly. A count of independent jobs does not give the number of independent organizations. This panel alone cannot exclude a small effect.
+
+## P+. A capable reader facing the same repairs
+
+Use all 167 tasks and all three inputs of the [public patch experiment](registration-public.md). Give the identical visible source, issue, historical authors and edit grammar to Opus through a fresh text-only restricted Claude Code process. No tools, network retrieval, checkout or external conversation. Use the first paired order, one sample. There is no controllable model seed through this client. Reuse exactly coincident inputs. Use the same parser, grading and two paired comparisons at 97.5% as P. Count the complete operating cost of this measurement separately.
+
+This tests whether a weak result in the local diagnostic could be a limitation of patch production. A cross-client difference cannot identify parameter scale. No conclusion about spontaneous retrieval follows from forced delivery in either panel.
+
+## S. Can a purpose-built archive query replace delivery?
+
+The structured contracts deliberately have stable account relationships. For every synthetic history try an ordinary query that expands its account through the registry, matches each approval channel to that account and keeps the latest approved record per output name. The retrieval function may read the task, registry, contract and worklog. It has no permission to read a hidden policy, random seed, treatment, expected field value, model trace or grade. Compare coverage of the retained and expired decisions with the automatic search from A. Test that flipping the expired policies does not change the answer. If ordinary indexing already finds every retained rule, this is a strong alternative to maintaining a separate record.
+
+Allocate a supplementary matched execution to the 64 originally Opus-assigned full-retention histories. Run the normal current-summary treatment from A and the ordinary archive treatment with the automatic query hits appended, with the same client and tools. Randomize case and arm order with seed 141471. This new pair avoids relying on wall-clock comparisons with A. A raw record arrives at assignment and an m3m record can arrive later on a read. The comparison estimates two ways to deliver evidence, conditional on this unusually regular archive.
+
+The main estimate is the paired difference in the fraction of six correct decisions, current minus automatic joined archive. Also report whole jobs, cache-aware cost and the same 95% intervals and sensitivity to domain removal as F. Treat this as a separate mechanism test. A purpose-built query is a real intervention with its own implementation cost. This experiment does not measure that setup cost.
+
+## Common stopping rule
+
+Never activate overage. Keep allocations on a single account serial. If an extension cannot fit the remaining subscription or study window, use the frozen order and publish coverage and missing-case bounds. Report any unstarted study explicitly. Do not draw an overall conclusion from a significance threshold in one of these checks. Report all directions, effect sizes and uncertainties.

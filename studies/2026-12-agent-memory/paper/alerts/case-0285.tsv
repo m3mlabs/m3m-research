@@ -1,0 +1,12 @@
+285	unrelated	-	G28 R1 L69	Wildcard value comparison does not govern when a flip-flop resets or what it stores.
+286	preserve	code	G10 R1 B12 L9	Building the new expression over the filtered set must still exclude blank values or an empty alternative corrupts the whole log.
+287	pointer	-	G28 R1 L8	The decoder uses per-class state, but isolating caches does not decide whether a custom decoder precedes NewType handling.
+288	unrelated	-	G8 R1 L189	Class index signature punctuation and JSX closing bracket placement involve distinct printing choices.
+289	revise	request	G49 R4 R14 L15	Comparing the error to the raw end of the input misclassifies unfinished calls with trailing spaces, so use the position before trivia.
+290	pointer	-	G32 R1 L24	Earlier validation of decorated tests takes an argument specification but gives no policy on removing the receiver of a bound method.
+291	pointer	-	G88 R1 L11	The parser handles both cases, but deciding where flags leave a positional does not decide when to add defaults after an ignored error.
+292	revise	request	G98 R8 R11 L168	Throwing immediately on an open bracket is wrong for interactive input that can still be completed.
+293	revise	request	G11 R3 L18	Parsing the stripped binary string directly as a signed integer can overflow, so use unsigned conversion while keeping separator removal.
+294	preserve	code	G21 R1 B46 L42 L52	A stricter syntax check must still accept a rate without an enabled property or a valid default-on schedule ceases to work.
+295	revise	code	G56 R5 B4703 L58 L59	Attaching the diagnostic directly to an invisible placeholder gives it the wrong span, so emit it separately while retaining the error node.
+296	pointer	-	G14 R1 L31	Port lookup is shared, but identity during output tracing does not determine how to request an optional input.

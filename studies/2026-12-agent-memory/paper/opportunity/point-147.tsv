@@ -1,0 +1,7 @@
+147	visible	H28 C135 P49	Reuse the symbol for a previously mapped algebraic expression. The existing mapping is already present and avoids introducing two independent variables.
+148	visible	H11 C95 P20	Keep the coprime input assumptions for the existing modular inverse branch. The packet already states the precondition before additional cases are handled.
+149	visible	H11 C109 P11 P12	This solver path is for two terms. Extract a base and exponent for each instead of extending to arbitrary sums, in line with the visible guard.
+150	visible	H18 C101 T12	Keep the array format for a long row and repair its alignment argument. The current threshold already distinguishes it from an ordinary short matrix.
+151	visible	H18 C119 P8	The diagonal and general block branches should retain their separate result types. The packet shows this distinction even though the final fallback is revised.
+152	visible	H22 H24 C116 P20	Keep filtering the set of names that may be assigned during restoration. Iteration over arbitrary serialized names could include a non-writable weak reference.
+153	visible	H15 C36 P26 P64	Drawing has a byte limit. The packet shows that a step count alone cannot control a high entropy workload, even if the historical code gives no precise threshold.

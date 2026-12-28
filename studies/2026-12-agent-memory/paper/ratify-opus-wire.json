@@ -1,0 +1,186 @@
+{
+  "arms": {
+    "confirmed": {
+      "alternative": 0,
+      "counted": 54,
+      "either": 171,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 0,
+      "strict": 171
+    },
+    "missing": {
+      "alternative": 0,
+      "counted": 0,
+      "either": 0,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 0,
+      "strict": 0
+    },
+    "proposed": {
+      "alternative": 0,
+      "counted": 0,
+      "either": 0,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 0,
+      "strict": 0
+    },
+    "source": {
+      "alternative": 0,
+      "counted": 57,
+      "either": 192,
+      "includes_block": 57,
+      "n": 192,
+      "scaled": 0,
+      "strict": 192
+    }
+  },
+  "paired": {
+    "confirmed/missing": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 171,
+        "lower": -0.93516994563,
+        "mean": -0.890625,
+        "n": 192,
+        "sign_flip": 6.6819117752e-52,
+        "tied": 21,
+        "upper": -0.84608005437
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 171,
+        "lower": -0.93516994563,
+        "mean": -0.890625,
+        "n": 192,
+        "sign_flip": 6.6819117752e-52,
+        "tied": 21,
+        "upper": -0.84608005437
+      }
+    },
+    "confirmed/proposed": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 171,
+        "lower": -0.93516994563,
+        "mean": -0.890625,
+        "n": 192,
+        "sign_flip": 6.6819117752e-52,
+        "tied": 21,
+        "upper": -0.84608005437
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 171,
+        "lower": -0.93516994563,
+        "mean": -0.890625,
+        "n": 192,
+        "sign_flip": 6.6819117752e-52,
+        "tied": 21,
+        "upper": -0.84608005437
+      }
+    },
+    "confirmed/source": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 21,
+        "lost": 0,
+        "lower": 0.064830054374,
+        "mean": 0.109375,
+        "n": 192,
+        "sign_flip": 9.5367431641e-07,
+        "tied": 171,
+        "upper": 0.15391994563
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 21,
+        "lost": 0,
+        "lower": 0.064830054374,
+        "mean": 0.109375,
+        "n": 192,
+        "sign_flip": 9.5367431641e-07,
+        "tied": 171,
+        "upper": 0.15391994563
+      }
+    },
+    "missing/proposed": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.019029522169,
+        "mean": 0.0,
+        "n": 192,
+        "sign_flip": 1.0,
+        "tied": 192,
+        "upper": 0.019029522169
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.019029522169,
+        "mean": 0.0,
+        "n": 192,
+        "sign_flip": 1.0,
+        "tied": 192,
+        "upper": 0.019029522169
+      }
+    },
+    "missing/source": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 192,
+        "lost": 0,
+        "lower": 0.96194095566,
+        "mean": 1.0,
+        "n": 192,
+        "sign_flip": 3.1861838223e-58,
+        "tied": 0,
+        "upper": 1.0
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 192,
+        "lost": 0,
+        "lower": 0.96194095566,
+        "mean": 1.0,
+        "n": 192,
+        "sign_flip": 3.1861838223e-58,
+        "tied": 0,
+        "upper": 1.0
+      }
+    },
+    "proposed/source": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 192,
+        "lost": 0,
+        "lower": 0.96194095566,
+        "mean": 1.0,
+        "n": 192,
+        "sign_flip": 3.1861838223e-58,
+        "tied": 0,
+        "upper": 1.0
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 192,
+        "lost": 0,
+        "lower": 0.96194095566,
+        "mean": 1.0,
+        "n": 192,
+        "sign_flip": 3.1861838223e-58,
+        "tied": 0,
+        "upper": 1.0
+      }
+    }
+  }
+}

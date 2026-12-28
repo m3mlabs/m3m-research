@@ -1,0 +1,4 @@
+118	unrelated	The precision safeguards on power and nth roots give no information about the separate complex square-root branch for infinite imaginary parts.
+119	adjacent	Neighboring quaternion formulas and doctests offer no naming rule for the logarithm or reason to give it a public method.
+120	adjacent	The cache warning concerns encoder changes. It does not explain why sibling subclasses require separate cache state.
+121	reconsider	Preserving the earlier negative-coefficient rule unconditionally would conflict with the added noncommutative case, which retains the original numerator.

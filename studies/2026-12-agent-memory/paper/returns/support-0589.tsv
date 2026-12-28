@@ -1,0 +1,14 @@
+589	D	0	0	3	Gives the maximum number of characters.
+590	D	0	0	3	Explains why tables in new schemas were omitted.
+591	D	0	0	6,7,8,9	Host replacement is tied to later mount failures.
+592	N	0	0	-	A default switch omits the precision issue.
+593	D	0	0	1,32	Names transaction avoidance for read-only requests.
+594	D	0	0	1	Log format support applies to both types.
+595	D	0	0	5,6	Provides both reasons for string formatting.
+596	D	0	0	1	Names the failure and the resulting crash.
+597	D	0	0	1	Explicit support for streaming during SQLite iteration.
+598	P	0	0	1	Identifies a cursor replacement without cleanup semantics.
+599	P	0	0	1	Identifies the factory without describing the degree of control.
+600	P	0	0	1	New objects can be displayed but previous loading is unstated.
+601	D	0	0	1	Formsets may prevent additional objects.
+602	D	0	0	1,3	The case-insensitive uniqueness check is explicit.

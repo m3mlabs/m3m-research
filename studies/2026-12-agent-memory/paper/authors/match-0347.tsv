@@ -1,0 +1,14 @@
+347	states	yes	na	S1.5 S2.4	The final entry is explicitly a sentinel and the note gives the correction to the last real line.
+348	states	yes	na	S1.3 T11	The note explicitly requires treating a change of deletion timestamp as significant to avoid losing a pod failure.
+349	other	-	na		Disposition of a session with a missing interpreter gives no mapping from requested version text to a resolved executable.
+350	hints	yes	na	S1.17 T17	The note links arity to the type list without stating that the public function length must reflect the full argument count.
+351	other	-	na		Lexical recognition of two permitted units supplies no placement rule for functions in an ordering clause.
+352	states	yes	na	S1.4 S1.6 S1.7	The note gives an unresolved string annotation and describes its error on entering inference without resolution.
+353	states	yes	na	I14 S1.5	The note requires the CLI profile to override service configuration and other credential sources.
+354	other	-	neutral		Recovering a missing atom when a closing token is present does not give the message for an expected but missing closer.
+355	states	yes	na	S2.16	The note explicitly names the decoder cache among the caches that each subclass must initialize separately.
+356	other	-	na		The validation key distinguishes strict from relaxed enum validation without mentioning version-dependent extension metadata.
+357	states	yes	na	S2.4 S2.5	Removing the null member and retaining every other type is explicitly distinguished from keeping the first alone.
+358	states	yes	na	S2.12 T33	The note specifies the per-class cache reset and the danger of sharing a schema with another child.
+359	states	yes	na	S2.4	The name guard explicitly covers extracting attributes in the presence of a spread.
+360	states	yes	na	S1.4 S2.5	The note names both checks and explicitly directs that the option bypass both of them.

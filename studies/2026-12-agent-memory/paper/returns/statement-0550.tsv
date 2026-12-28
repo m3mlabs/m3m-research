@@ -1,0 +1,25 @@
+550	R	3	Native journal forwarding now supports the required limits and can replace manual setup.
+551	G	1	Requests and their subclasses should be pickleable.
+552	G	1	Make invokable rules the default.
+553	G	5	When settings are required, report loading errors to standard error and exit unsuccessfully.
+554	R	3	The fetch modes aim to reduce database queries with minimal effort.
+555	G	1	Always send structured JSON logs to standard output in the logging setup.
+556	R	1	Removing the extra clone is intended to avoid duplicate Redis connections.
+557	G	1	Leave the original view unmodified when applying this decorator.
+558	E	1	An AWS mock is introduced.
+559	E	3	A linting rule about null equality is named.
+560	E	1	The autodetector switches to model states.
+561	R	9	A preset still needs a corresponding local setting for the improved detection to help.
+562	E	1	The plugin build adopts isolated projects.
+563	R	3	An explicit instance parameter improves clarity and permits earlier hinting.
+564	G	1	Permit customization of password validation messages.
+565	R	11	The recurring CI failure is normally ignored so masking the unit avoids checking the specific error.
+566	E	1	The admin gains a sidebar.
+567	R	4	A standalone extension build lacks modinfo inside the image root.
+568	R	3	The default compiler configurations derive from sysconfig.
+569	E	3	A snapshot setting is added.
+570	R	1	The action button rename aims to improve accessibility.
+571	E	1	Formatter discovery in tests is parameterized.
+572	R	3	The earlier change leaked internal details of the condition tree into the query class.
+573	E	1	The fix concerns composite constraints and indexes involving MySQL foreign keys.
+574	G	1	New many-to-many entries added with the plus control should appear in dropdown lists.

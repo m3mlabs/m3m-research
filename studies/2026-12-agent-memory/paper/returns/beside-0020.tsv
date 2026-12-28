@@ -1,0 +1,6 @@
+20	S	1	Unconditionally using Python 3 protects the switch and removes the fallback to the earlier mechanism.
+21	L	5	The mirror problem concerns the implementation of snapshots without revisiting isolation of CI failures.
+22	S	3	A condition replaces the sleep to address the same CPU problem when polling an empty queue.
+23	L	3	Repairing documentation tests leaves accumulation of interval errors unmentioned.
+24	S	5	The same obsolete comments and Kythe problems motivate cleanup of further packages.
+25	L	3	The rollback does not explain the negative index case.

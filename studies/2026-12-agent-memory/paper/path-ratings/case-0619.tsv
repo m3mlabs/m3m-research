@@ -1,0 +1,12 @@
+619	unrelated	-	G119 R1 L72	The guard for comments in single-line imports does not determine the indentation of multiline strings.
+620	unrelated	-	G243 R1 L8	Deployment bucket configuration provides no constraint on valid stage characters.
+621	unrelated	-	G24 R1 L73	Assignment operator classification does not govern separators after a generator.
+622	unrelated	-	G9 R1 L29	Avoiding index name collisions does not handle gaps in resampled periods.
+623	unrelated	-	G9 R1 L12	Tracking parentheses on a term before a postfix operation does not constrain a star at the end of a type.
+624	unrelated	-	G18 R1 L41	Selecting a local profile is distinct from whether the deployment template requests an acceleration change.
+625	preserve	code	G17 R1 B183 L44	Computing the last byte before comments must leave the supplied starting line intact. Rebuilding errors from the trimmed text alone could relocate a multiline diagnostic.
+626	unrelated	-	G59 R1 L10	Switch comment spacing gives no rule on printing accessor assertions.
+627	unrelated	-	G27 R1 L26	Which ownership type a validator callback receives does not constrain the list rendered when no value is provided.
+628	unrelated	-	G413 R1 L9	Ternary line breaks do not specify removable grouping around identifiers.
+629	unrelated	-	G40 R1 L228	Attaching a comment to a disappearing comma gives no rule for deciding whether other property keys should be quoted.
+630	unrelated	-	G185 R1 L10	Operator position preferences do not constrain retention of type assertions on accessors.

@@ -1,0 +1,7 @@
+182	pointer	-	E1 G19 G22 R1 L9 L23	The core hook calls the parser but its treatment of failures does not specify a valid catch binding.
+183	pointer	-	E1 G566 G665 R1 L161 L174	The setup runner invokes label hydration. Its instrumentation supplies no packaging rule for the missing label data.
+184	preserve	code	E1 G31 G142 B747 B3919 R1 L37 L40 L78	Adding a region capture must retain the split suffix for list parameters. Dropping it changes the resolved value from an array to a string.
+185	pointer	-	E1 G5 G24 R1 L8 L11 L14	The Lambda permission helper is a nearby precedent but does not establish the resource scope for nested workflow execution.
+186	pointer	-	E1 G18 G156 R1 L26 L151	Both provide conversions for parameter values but the explicit list split does not define boolean semantics for a scalar string.
+187	pointer	-	E1 G11 G17 R1 L16 L23	The earlier change handles missing generic arguments. It does not establish how to filter non-class alternatives in a union.
+188	pointer	-	E1 G38 G87 R1 L43 L100	The same generated OPTIONS resource is involved. Recording its logical ID places no requirement on the optional cache header.

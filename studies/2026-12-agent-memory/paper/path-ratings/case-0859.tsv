@@ -1,0 +1,16 @@
+859	pointer	-	G22 R1 L11	Tree construction for malformed tokens matters to recovery, though the representation of literal errors does not classify an unfinished comment.
+860	unrelated	-	G13 R1 L12	Explicit inclusion of a schema and the absolute address of an authentication redirect have distinct causes.
+861	unrelated	-	G40 R1 L39	Line length policy for imports does not decide whitespace inside a JSX opening tag.
+862	preserve	code	G105 G135 R1 B868 B898 L436 L438	Directive uses on the enum and on each value are separate. Collapsing the two location tokens would authorize the wrong targets.
+863	preserve	code	G28 G42 R1 B4985 B5558 L155	Respect the caller's wrapping flag when checking parameter names, or wrapped asynchronous tests can again inspect the wrong signature.
+864	pointer	-	G45 R1 L16	Both involve types entering ranges, but the old list of admissible objects does not determine the class type of a reduction on a container.
+865	unrelated	-	G11 R1 L22	Supporting weak references does not disambiguate user dimensions from keyword arguments to selection.
+866	unrelated	-	G69 R1 L85	Parsing named elements in type lists and counting arguments to an infix term depend on different syntax.
+867	unrelated	-	G199 R1 L85	Secondary constructor validation in traits imposes no rule for the arity of an infix application.
+868	unrelated	-	G8 R1 L28	Template self types and erased parameters occur at different positions with separate parsing decisions.
+869	unrelated	-	G63 R1 L85	A new line after catch and an empty argument clause on an infix operator have no common criterion.
+870	pointer	-	G10 R1 L8	Comment formatting recurs but case-specific spacing between comments gives no remedy for the interior of one block.
+871	unrelated	-	G8 R1 L8	Iterables of labels on drop do not determine axes to which polynomial weights are applied.
+872	unrelated	-	G184 R1 L118	Diagnostic handling for a dotted literal does not define structural equality between parsed trees.
+873	unrelated	-	G52 R1 L72	Restoring a comment next to a removed comma has no bearing on indentation within quoted text.
+874	pointer	-	G10 R1 L74	Both change dialect switches for infix syntax but the switch for leading operators cannot predict which versions need a Unit argument.

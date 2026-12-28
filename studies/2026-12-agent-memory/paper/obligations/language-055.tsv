@@ -1,0 +1,7 @@
+55	55 X10604.33,10604.36 P10605.3 N - The requested imaginary NaN conflicts with the assertion. The discussion compares C and cmath with a hyperbolic analogue. The later reference alone supplies no expected value.
+56	56 P32730.9,32730.21 X32731.1,32732.6 D32733.14,32733.20,32733.25 - A fix confined to field unification leaves the earlier polynomial output unchanged. The later example explicitly reduces that polynomial.
+57	57 P20448.1 N N - The report says conversion raises on a None enum. It leaves the choice of preserving or omitting the nested value open.
+58	58 P20440.1,20440.6 N N - Recognizing optionality is explicit by implication. The schema keyword and treatment of multiple alternatives remain open.
+59	59 P7702.26,7702.31 N P7705.3,7706.3 - The report identifies the circular reference and review discusses evaluation order. Defining a name earlier would also address the report without using a literal.
+60	60 P11302.30 N D11303.1 - The ordering question is explicit in the original example. The later description specifies appending both kinds of decorated parameters.
+61	61 D!30875.1,30875.25 N D30877.42,30878.1 - The warning itself is reported as the problem for dimensioned exponents. Review explicitly calls for its absence in a test.

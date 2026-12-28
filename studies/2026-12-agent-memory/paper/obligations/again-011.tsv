@@ -1,0 +1,3 @@
+11	35 P30802.12 X30807.3 P30812.13 - Old result None is proposed and False questioned. The later change avoids the exception without stating which comparison result follows.
+12	89 D8037.44 N D!8039.1 - The report prints the desired trace. Reporting just before each executed invariant would supply that call in order.
+13	152 P31849.18 B!31850.1,31855.11,31855.14 P31857.13 - Formal expansion would permit the split. The suggested guard retains expansion of the summand, implicitly using its usual defaults while preventing splitting.

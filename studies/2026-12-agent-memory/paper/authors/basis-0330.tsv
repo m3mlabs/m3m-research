@@ -1,0 +1,6 @@
+330	supported	direct	-	S1.6 S1.8 D3 D5 D9 T10 T17	The earlier attempt displayed help too often. Counting explicit inputs reverses the previous treatment of a default alone.
+331	supported	direct	-	S6.3 S3.4 S7.4 D6 D7 D10	The initial scope and list constraints implement the proposed stack of kinds with a matching close operation.
+332	supported	direct	-	S5.3 S5.5 S5.8 D27 D31 I7 I14	The review specifies why a feature check failed and the fallback uses a plain import after the reported downstream warnings.
+333	supported	direct	-	S1.6 S1.7 S1.8 I5 I7 T9 T16 T39	The exception path and test cover a missing attribute despite the misleading comment. The report explains repeated removal of the last member.
+334	supported	direct	-	S1.3 S1.4 S1.5 I7 T8 T14	Replacing the extracted interior avoids clipping a custom suffix, as the double brace continuation test requires.
+335	supported	direct	-	S2.5 S2.8 S4.4 S6.4 I3 T34 T37	The merged template options feed the change handler and the regression asserts the exact two calls in order.

@@ -1,0 +1,12 @@
+235	unrelated	-	E1 G27 R1 L107	Spacing in a JSX tag does not determine property name quoting.
+236	preserve	code	E1 G156 G185 R1 B1177 B1224 L174 L275	Keep template updates in the common component lifecycle when adding extension widgets. Initializing render callbacks only at construction would leave old items displayed after a prop change.
+237	unrelated	-	E1 G39 R1 L29	MultiIndex selection rules do not define chunk lengths for unobserved time periods.
+238	pointer	-	E1 G74 R1 L42	Malformed character syntax can reach diagnostics, but token recovery does not establish the source offset for a substring.
+239	pointer	-	E1 G10 R1 L55	The fix calls sampled_from on a fresh sorted list. No later mutation is apparent that would make deferred input handling consequential here.
+240	unrelated	-	E1 G150 R1 L9	Resolving a table through ancestors and filtering empty fields for display do not depend on one another.
+241	unrelated	-	E1 G69 R1 L86	The end of a match expression in an argument list gives no rule on erased definition modifiers.
+242	pointer	-	E1 G26 R1 L48	Dotted token handling overlaps, but diagnosing an ambiguous numeric dot does not determine when to remap an operator as an identifier.
+243	pointer	-	E1 G25 R1 L51	Both affect expression lowering, but field name quoting does not specify the representation of a command macro.
+244	pointer	-	E1 G31 R1 L84	An invalid interpolated tuple and a missing comma in a bracketed list use error nodes without a shared delimiter rule.
+245	unrelated	-	E1 G54 R1 L8	An incidental Unit in an anonymous class fixture does not settle the dialect-dependent meaning of empty infix arguments.
+246	unrelated	-	E1 G53 R1 L133	Renaming dimensions for level selection has no demonstrated bearing on deterministic Dask tokens.

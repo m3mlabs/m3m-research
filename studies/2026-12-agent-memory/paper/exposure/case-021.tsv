@@ -1,0 +1,7 @@
+21	revise	request	E1 G9 R1 R2 L9 L84	A closer alone was the prescribed diagnostic. In a list it now misses the alternative that a comma was intended.
+22	unrelated	-	E1 G9 R1 L22 L37 L40 L47	Listing valid values for an incomplete flag does not tell the parser how defaults participate in the no-input help decision.
+23	pointer	-	E1 G8 G61 R1 R30 L83 L303	Both touch command macros. Keeping a command-string node distinct does not determine the scope of a macro-name wrapper over a qualified path.
+24	revise	request	E1 G30 G38 R1 R16 R20 L45 L131	Probing sys.real_prefix unconditionally rejects valid environments that lack it. The new reuse check must still distinguish other interpreters.
+25	unrelated	-	E1 G393 R1 L8 L510	Substituting environment variables does not specify the bounds or date format of a new absolute filter.
+26	pointer	-	E1 G97 G173 R1 L10 L15 L60	Component initialization passes constructor data. This does not determine how to represent a module that exports no element.
+27	preserve	code	E1 G52 G57 G59 G60 R1 B29 B39 L20 L21 L22	A named schedule may explicitly disable execution. Applying the new enabled default to every object would reactivate that existing configuration.

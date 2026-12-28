@@ -1,0 +1,12 @@
+415	pointer	-	G19 R1 L51	Malformed dot call conversion shares the expression builder but does not decide when to lower command strings.
+416	pointer	-	G195 R1 L15	The filled invalid bit mask concerns X and Z without specifying how many decimal characters to emit.
+417	pointer	-	G10 R1 L64	Handling wide binary invalid masks supplies no decimal X versus Z precedence or rendering rule.
+418	unrelated	-	G120 R1 L50	The missing interpreter policy does not determine how to invoke pip once the interpreter is present.
+419	unrelated	-	G63 R1 L19	Newline handling in a catch clause is separate from preserving the start position of a postfix operand.
+420	pointer	-	G36 R1 L14	Checking the existing interpreter touches environment paths but does not establish which Windows conda subdirectories belong there.
+421	pointer	-	G18 R1 L132	The same JSX lexer skips spread attributes but that check does not decide how many keys an expression extractor may return.
+422	unrelated	-	G10 R1 L19	The literal type parameter belongs to a different tree and print rule from anonymous template self types.
+423	unrelated	-	G9 R1 L8	A do loop configuration switch has no demonstrated constraint on block comment spacing.
+424	pointer	-	G68 R1 L20	The OpenAPI version switch for field metadata points to schema generation without determining the items shape of a homogeneous tuple.
+425	pointer	-	G17 R4 L19	Continuing tuple arguments across a newline shares infix parsing but does not establish the range to use for a parenthesized left operand.
+426	unrelated	-	G90 R1 L18	The primitive restriction on literal annotations supplies no behavior for the JSON wrapper forwarding keyword arguments.

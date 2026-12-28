@@ -1,0 +1,6 @@
+1	R	19	Removing the derived subcommand indicator left the decision to require a nested command implicit and calling the parent alone could panic.
+2	R	57	Clarify the reporting template because people keep filing docblock reports.
+3	G	7	Group continuous horizontal space or newline runs as units while ignoring embedded or trailing horizontal space in newline runs.
+4	R	7	A negative index far out of range can make source lookup fail when indexing the lines.
+5	E	3	Remove sanitization from the stub.
+6	E	3	Describes a fix involving the polynomial GCD heuristic.

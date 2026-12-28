@@ -1,0 +1,16 @@
+65	pointer	-	G58 R1 L68	Recursive type inference is common, but resolving a TypeVar bound does not decide which of the registered iterable strategies respects a concrete element type.
+66	pointer	-	G590 R1 L70	Configuration files and JSON serialization are related but loading a JavaScript configuration does not govern reference escaping in a template.
+67	unrelated	-	G11 R1 L8	Weak reference support has no bearing on collisions with index level names.
+68	unrelated	-	G47 R1 L47	The type signature of a predicate-based tag does not determine the input constraints of a property lookup.
+69	unrelated	-	G17 R1 L9	Parametrization of explicit examples does not specify the support of generated floats.
+70	preserve	code	G28 R1 B224 B446 L9	Respect per-subclass decoder caches when selecting a registered converter. Sharing one cached choice across classes can apply another class's decoder.
+71	pointer	-	G35 R1 L392	A function in a condition and a bound expression can share a WHERE clause, but date-function admission gives no rule for indexing a variable.
+72	unrelated	-	G12 R1 L94	An anonymous access qualifier and an anonymous template self use distinct checks despite sharing a name class.
+73	preserve	code	G260 G590 R1 B54 L9	Check the loaded function objects. Scanning YAML source directly would miss duplicate handlers supplied by JavaScript configuration.
+74	unrelated	-	G11 R1 L65	A conditional application to one value does not constrain the functors supporting optional mapping.
+75	unrelated	-	G10 R1 L10	The form of a printed assignment for a single result does not determine when an example was attempted.
+76	pointer	-	G115 R1 L90	Partial application matters to division, but the number of arguments to a currying helper does not determine operand order.
+77	unrelated	-	G58 R1 L9	Handling absent report fragments in quiet mode does not settle recursion in deferred strategies.
+78	pointer	-	G11 R1 L96	Both address caching or evaluation of sampled elements, but freezing mutable input does not tell how to label independently created equivalent strategies.
+79	revise	request	G37 G38 R1 R2 L49	Using only the table key comparison can skip the next item on a secondary index. The index keys must take precedence.
+80	preserve	code	G68 G132 R1 B486 L67	Gate the new OpenAPI keyword by schema version as for access metadata, or the tag requirement can leak into a plain draft schema.

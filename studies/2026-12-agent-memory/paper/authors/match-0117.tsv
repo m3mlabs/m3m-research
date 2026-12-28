@@ -1,0 +1,12 @@
+117	states	yes	na	S2.4 S2.8 I33	The note explicitly distinguishes method views from plain views and describes the unwanted automatic response.
+118	states	yes	na	S7.8 T10	The parentless originals and shallow-copied children directly distinguish isolation from in-place attachment.
+119	states	yes	na	S2.7 T16 T17	Copying metadata into the schema and the version-specific flags are explicit, identifying the work a premature return could skip.
+120	states	yes	na	S2.4 D21	The note explains why prototype-free items need a membership check independent of the item's own properties.
+121	states	yes	na	I14 T22 S1.19	The note specifies a throw on non-function exports from an existing script and identifies the corresponding regression.
+122	states	yes	na	D6 S1.5 S1.7	The empty dependency array for imported roles is given explicitly, including the serialized form.
+123	states	yes	na	D6 T8	The three inputs to target identity and the cross-service risk of omitting the service are explicit.
+124	states	yes	na	T14 S1.32 I28	The note identifies missing classes as a valid case that returns without rendering an element.
+125	states	yes	check	S1.5 S1.6	The last-63 rule is explicit and the note calls for validity checks on truncation without naming a newly exposed invalid character.
+126	states	yes	boundary	S1.4 T6 T32	The note identifies the earlier length check and specifically calls out both missing and empty claims to test.
+127	hints	yes	na	S5.9	The note identifies the parent reference under allOf without explaining the dependence of its namespace on the schema version.
+128	hints	yes	check	S1.14	The sibling count comparison and a parse-data recheck are present without identifying the risk from multiple parent identifiers.

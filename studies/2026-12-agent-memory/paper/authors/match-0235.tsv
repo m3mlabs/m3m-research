@@ -1,0 +1,14 @@
+235	states	yes	na	S1.4 S3.6 S5.4	The note identifies set processing as part of the shared sequence branches and separates its extra schema flag.
+236	hints	yes	na	S3.6	The scalar access test is named but the shared collection behind the accessors is unspecified.
+237	states	yes	na	D7 T21 T23	The signaling decimal example and explicit warning against global value filtering give the exact constraint.
+238	other	-	na		Translating local function names within intrinsic references says nothing about producing a placeholder with a separate value mapping.
+239	states	yes	na	D6 S6.3 S4.8	The note gives the scope-tracking mechanism and explains why changes must preserve placement checks.
+240	states	yes	na	S2.12 T33	The rule specifies per-subclass initialization to avoid sharing a schema across siblings.
+241	states	yes	na	S1.5	The note requires injection only when the manifest has no main class.
+242	states	yes	na	I27 D27	The concrete dataset lookup uses a sentinel key and the note explains that the key must remain usable through conversion.
+243	states	yes	na	S4.4	The default is explicitly permissive and the restriction requires an affirmative per-class choice.
+244	hints	yes	na	S1.4 S1.9	The note points to permissions for a dynamic state machine but omits the action for invoking another workflow.
+245	other	-	na		Neither tuple schema distinguishes dictionary values from restrictions on object schemas.
+246	states	yes	na	D8 T18	Both the repeatable marker and the requirement to avoid suppressing the same flag are explicit.
+247	hints	yes	na	S1.6	The catch identifier check is specified without explaining the treatment of parentheses during lookbehind.
+248	states	yes	na	S1.3 S3.7	The note explicitly states that tracing discovers and awaits children as part of the build.

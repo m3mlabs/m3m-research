@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<title>What a memory changes · m3m research</title>
+<style>
+:root{--ink:#192422;--mid:#495854;--paper:#fbfaf6;--line:#d6dcd6;--blue:#244fae;--cool:#e9effd;--yes:#086045;--no:#9b3b1b;--pale:#f7e8dc;--quiet:#eef1ed;--green:#e1f1e8;--mono:ui-monospace,"SFMono-Regular",Consolas,monospace;--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.56 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}a:hover{text-decoration-thickness:2px}
+button,select{color:inherit;font:inherit;background:none;cursor:pointer}button{border:0;padding:0}button:hover{color:var(--blue)}
+:focus-visible{outline:3px solid #5374dc;outline-offset:3px}
+[hidden]{display:none!important}.wrap{width:min(1210px,90%);margin:auto}.brand,.nav,.bar,.row{display:flex;align-items:center}.bar,.row{justify-content:space-between;gap:15px}.bar{min-height:76px;border-bottom:1px solid var(--line)}.brand{gap:13px;font-size:14px;font-weight:580;text-decoration:none;color:var(--ink);white-space:nowrap}.brand strong{font:700 27px/1 var(--mono);letter-spacing:-2px}.brand span{border-left:1px solid #a8b3ad;padding-left:13px}.nav{gap:30px;align-self:stretch}.nav a{display:grid;place-items:center;padding-top:2px;color:var(--mid);font-weight:560;font-size:15px;text-decoration:none;border-bottom:3px solid transparent}.nav a[aria-current]{color:var(--blue);border-color:var(--blue)}.nav a:hover{color:var(--ink)}
+p,h1,h2,h3,figure,blockquote{margin:0}h1,h2{font-family:var(--serif);font-weight:500;text-wrap:balance}h1{font-size:clamp(43px,5.1vw,74px);line-height:1.01;letter-spacing:-.04em}h2{font-size:clamp(30px,3vw,44px);line-height:1.13;letter-spacing:-.025em}h3{font-size:20px;line-height:1.3;letter-spacing:-.02em}p{max-width:72ch;color:var(--mid)}p+p{margin-top:.9em}strong{font-weight:640;color:var(--ink)}.meta{font:600 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mid)}.blue{color:var(--blue)}.meta+h1,.meta+h2,.meta+h3{margin-top:16px}h1+p,h2+p,h3+p{margin-top:15px}.lede{font-size:clamp(17px,1.4vw,20px);line-height:1.52}
+.hero,.split,.pair,.facts,.smallgrid{display:grid;align-items:start}.hero{grid-template-columns:.92fr 1.08fr;gap:6%;padding:52px 0 46px;align-items:center}.hero .lede{margin:20px 0 22px}.hero aside{border:1px solid #c9d4ca;border-radius:5px;background:#fff;padding:22px 24px 20px;box-shadow:0 3px 0 #e5e9e3}.hero aside h3{font-size:22px;margin-top:6px}.hero .tagline{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.jumplink{display:inline-flex;align-items:center;gap:14px;font-size:15px;font-weight:600;color:var(--blue);padding:4px 0;border-bottom:1px solid;line-height:1.45;text-decoration:none}.jumplink:after{content:"↗";font-weight:400}.jumplink:hover{color:var(--ink)}
+.opt{display:flex;flex-wrap:wrap;gap:4px;background:var(--quiet);padding:4px;border-radius:5px;margin:19px 0 13px}
+.opt button{flex:1 1 auto;font-size:14px;font-weight:580;min-height:34px;padding:4px 7px;border-radius:4px;line-height:1.2}
+.opt button[aria-pressed=true]{background:#fff;box-shadow:0 0 0 1px #c6cfc9,0 2px 3px #0e251412;color:var(--blue)}
+.guard svg{display:block;width:100%;max-height:110px}.guard b{font-weight:600}.facts{grid-template-columns:1fr 1fr 1fr;gap:5px;padding:10px 0 16px}.facts div{font-size:13px;color:var(--mid);line-height:1.4}.facts b{display:block;font-size:17px}.caption{color:var(--mid);font-size:14px;line-height:1.5}.guard .caption{min-height:3.1em}.small{font-size:14px}.yes{color:var(--yes)}.no{color:var(--no)}.rule{border-top:1px solid var(--line);padding:43px 0 48px}.split{grid-template-columns:.76fr 1.24fr;gap:7%}.pair{grid-template-columns:1fr 1fr;gap:6%}.smallgrid{grid-template-columns:1fr 1fr 1fr;gap:4%;margin-top:28px}
+.kicker{display:flex;align-items:center;gap:11px;margin-bottom:16px}.kicker:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.kicker+h2{margin-top:0}.result-table{border-collapse:collapse;width:100%;text-align:left;line-height:1.38;font-size:15px}td,th{border-bottom:1px solid var(--line);padding:12px 7px;vertical-align:top}td:first-child,th:first-child{padding-left:0}td:last-child,th:last-child{padding-right:0}th{color:var(--mid);font-weight:530;font-size:13px}th[scope=row]{color:var(--ink);font-size:15px;font-weight:600}td.mono{font:14px/1.5 var(--mono)}
+table+.caption,.opt+.caption{margin-top:14px}.pair .caption{margin-top:16px}.follow{margin-top:16px}.meter{display:flex;gap:4px;align-items:center;margin:8px 0 2px;min-width:90px}.meter i{height:9px;background:var(--line);flex:1;border-radius:1px}.meter .hit{background:var(--yes)}.meter .miss{background:#bd5938}.meter .stop{background:#d3d8d3}
+.swatch{display:inline-block;height:9px;width:9px;border-radius:1px;margin-right:5px}.legend{display:flex;flex-wrap:wrap;gap:8px 17px;margin-top:14px}.quote{margin:16px 0 12px;padding:15px 17px;border-left:3px solid var(--blue);background:var(--cool);font-size:16px;line-height:1.55;overflow-wrap:anywhere}.quote p{color:#253655}
+.tabs{display:flex;flex-wrap:wrap;gap:7px}.chip{font-size:14px;font-weight:550;line-height:1.2;min-height:34px;display:inline-flex;align-items:center;padding:7px 12px;border:1px solid #bbc5be;border-radius:5px;text-decoration:none;color:var(--ink)}
+.chip:hover{color:var(--blue);border-color:var(--blue)}.chip[aria-pressed=true],.chip[aria-current]{background:var(--blue);color:white;border-color:var(--blue)}.picked{background:var(--cool)}.text-link{font-size:inherit;font-weight:600;color:var(--blue);text-align:left;text-decoration:underline;text-underline-offset:.25em}.soft{background:var(--quiet);padding:21px 23px;border-radius:5px}.soft h3+.caption{margin-top:8px}.soft2{background:var(--cool);padding:22px}
+.line{height:2px;background:#bbc6c3;margin:22px 0;position:relative}.line:before,.line:after{content:"";position:absolute;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--blue)}.line:before{left:0}.line:after{right:0}.line span{position:absolute;top:1px;left:50%;transform:translate(-50%,-50%);font:12px var(--mono);background:var(--paper);color:var(--mid);padding:0 8px;white-space:nowrap}
+.pagehead{padding:42px 0 30px}.pagehead h1{font-size:clamp(40px,4.6vw,63px)}.filters{display:grid;grid-template-columns:1.5fr 1.4fr 1fr .7fr;gap:15px;margin:8px 0 18px}
+label .meta{display:block;margin-bottom:6px}select{font-size:15px;max-width:100%;width:100%;padding:8px;border-radius:4px;border:1px solid #a9b5b0;background:white}select:disabled{opacity:1;color:var(--mid);background:var(--quiet);cursor:default}
+.section{padding:24px 0}.section+.section{border-top:1px solid var(--line)}.section h3{margin-bottom:12px}
+.status{font-size:13px;display:inline-block;padding:4px 8px;border-radius:3px;font-weight:600;background:var(--quiet)}.status.yes{background:var(--green)}.status.no{background:var(--pale)}
+.run-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:20px 0}.run-grid>div,.smallgrid>*,.pair>*,.split>*,.hero>*{min-width:0}.mono,code,pre{font-family:var(--mono)}code{font-size:.92em;overflow-wrap:anywhere}pre,.speech{margin:0;overflow-wrap:anywhere;white-space:pre-wrap;line-height:1.6}.speech{font-size:15px}pre{font-size:13px}.chunk{background:white;border:1px solid var(--line);border-radius:4px;color:var(--ink);padding:15px 17px;max-height:480px;overflow:auto}
+details{border-top:1px solid var(--line);overflow-wrap:anywhere}summary{padding:13px 0;cursor:pointer;font-size:15px;line-height:1.4}summary:hover{color:var(--blue)}details[open]{padding-bottom:14px}details summary::marker{color:var(--blue)}.tools .mono{font-size:13px;font-weight:500}.flags{display:inline-flex;gap:6px;flex-wrap:wrap;margin:0 10px 0 4px}.flag{background:var(--cool);color:var(--blue);font-weight:600;font-size:12px;border-radius:3px;padding:2px 5px}
+.diff span{display:block}.plus{background:var(--green);color:#094830}.minus{background:var(--pale);color:#7b2a10}.caption+.chunk{margin-top:6px}.chunk+.caption,.chunk+.meta,details .meta{margin-top:14px}.meta+.chunk{margin-top:7px}
+.next{margin-top:20px}.next li{margin-bottom:10px;color:var(--mid);padding-left:5px}.next li::marker{font:600 14px var(--mono);color:var(--blue)}
+footer.bar{min-height:85px;border-top:1px solid var(--line);border-bottom:none;flex-wrap:wrap;color:var(--mid);font-size:13px}footer a{margin-right:12px}.ghost{text-decoration:none;color:var(--mid)}#caseRows a{color:var(--blue)}.pad{margin:12px 0}.spaced>*+*{margin-top:14px}
+@media(max-width:950px){.wrap{width:91%}.hero,.split{grid-template-columns:1fr;gap:24px}.pair{gap:32px}.hero aside{width:100%}.hero h1{max-width:16ch}.hero{padding:36px 0}.rule{padding:32px 0}.smallgrid{grid-template-columns:1fr;gap:20px}.filters{grid-template-columns:1.2fr 1fr}.run-grid{grid-template-columns:1fr;gap:18px}.nav{gap:18px}.guard .caption{min-height:auto}.section h3{margin-bottom:8px}}
+@media(max-width:720px){.pair{grid-template-columns:1fr;gap:28px}body{font-size:15px}.brand strong{font-size:21px}.brand span{display:none}.nav{gap:16px}.bar{min-height:58px}.nav a{font-size:14px}.hero aside{padding:16px 13px}.hero aside h3{font-size:19px}.opt{margin:13px 0 9px}.opt button{font-size:13px;min-height:31px;padding:3px 5px}.facts b{font-size:15px}.facts div{font-size:12px}.quote{font-size:15px}.result-table{font-size:14px}th{font-size:12px}th[scope=row]{font-size:14px}td,th{padding:10px 4px}.narrow{display:none}.meta{font-size:11px}.row{align-items:flex-start;flex-wrap:wrap}.filters{gap:11px}.filters label{min-width:0}.tools summary{font-size:14px}.chapter{font-size:12px}footer.bar{padding:16px 0}h1{font-size:42px}.hero .lede{margin:16px 0}.pagehead{padding:30px 0 14px}.small{font-size:14px}}
+@media(max-width:375px){.nav{gap:11px}.wrap{width:93%}.opt button{font-size:12px}.facts b{font-size:14px}h1{font-size:37px}.brand strong{font-size:19px}.nav a{font-size:13px}.result-table{font-size:13px}}
+@media print{.nav,.filters,.tabs,.opt,.jumplink,footer{display:none!important}body{background:white;font-size:12pt}.hero,.pair,.split{display:block}.hero aside{margin:16px 0}h1{font-size:32pt}.rule{padding:16px 0}.pair>*,.split>*{margin:15px 0}.wrap{width:100%}table,blockquote,aside{break-inside:avoid}a{color:inherit}}
+@media(max-width:620px){.filters{grid-template-columns:1.5fr 1fr}.filters label:nth-child(2),.filters label:nth-child(3){grid-column:1/-1}.filters label:nth-child(4){grid-area:1/2}.bar+.nav{gap:12px}}
+.legend+.caption{margin-top:10px}.section .row+.caption{margin:6px 0 14px}.section .row>h3{margin-bottom:0}
+</style>
+</head>
+<body>
+<header class="wrap bar">
+<a href="#findings" class="brand"><strong>m3m</strong><span>Research</span></a>
+<nav class="nav" aria-label="Report"><a href="#findings">Findings</a><a href="#replay">Replay</a><a href="#method">Method</a></nav>
+</header>
+<main class="wrap">
+<noscript>This offline report uses JavaScript. The <a href="../notes/field.md">written findings</a> and <a href="field-build.csv">trial table</a> also work without it.</noscript>
+<section id="findings" aria-labelledby="headline">
+<div class="hero">
+<div>
+<div class="meta blue">Public repositories &nbsp;/&nbsp; Field study 01</div>
+<h1 id="headline">When does a memory change the fix?</h1>
+<p class="lede">On a real pytest cleanup, Sol preserved both skip behaviors in 2 of 3 attempts with a precise explanation. A narrower note protected only the case it named. On a second task, one good fix caught a risk that 365 tests missed.</p>
+<p class="caption" id="scope"></p>
+<div class="tagline"><a class="jumplink" href="#run-d84ad649">Trace the successful fix</a></div>
+</div>
+<aside class="guard" aria-labelledby="guardTitle">
+<div class="meta">One patch &nbsp;·&nbsp; Three replays per setting</div>
+<h3 id="guardTitle">Which scheduler should stop early?</h3>
+<p class="caption">In pytest, a parallel worker can keep testing after the main loop would stop. Change one condition in Sol’s fix.</p>
+<div class="opt" role="group" aria-label="Where to enforce early fixture cleanup" id="switch">
+<button data-mode="submitted" aria-pressed="true">Local loop only</button><button data-mode="always" aria-pressed="false">Both loops</button><button data-mode="never" aria-pressed="false">Neither</button>
+</div>
+<div id="behavior" aria-live="polite"></div>
+</aside>
+</div>
+<div class="split rule">
+<div>
+<div class="meta blue kicker">01 &nbsp; Implementation</div><h2>Most fixes passed the visible tests and still broke something.</h2>
+<p>We asked two agents to fix a missing JUnit error or remove obsolete nose compatibility code in pytest. Each started from the real parent commit. Neither saw the later patch.</p>
+<p>We expected an old explanation to protect behavior left out of the request. We checked both the request and compatibility in a fresh environment.</p>
+</div>
+<div>
+<table class="result-table" aria-label="Original implementation results by memory content">
+<thead><tr><th>Starting memory</th><th>Passed</th><th>Regressed</th><th>No patch</th><th class="narrow">8 trials each</th></tr></thead>
+<tbody id="buildRows"></tbody></table>
+<div class="legend caption"><span><i class="swatch" style="background:var(--yes)"></i>Both checks passed</span><span><i class="swatch" style="background:#bd5938"></i>Compatibility failed</span><span><i class="swatch" style="background:#d3d8d3"></i>No submission</span></div>
+<p class="caption">The background held 20 earlier commit pointers. The other conditions each added one record on the same passages. Each row covers two tasks, two agents and two attempts. Open a row to inspect it.</p>
+<p class="follow"><strong>16 patches. All 16 passed the original focused suite.</strong> Twelve included a test that caught the original defect. Nine of those twelve patches still failed a separate compatibility check.</p>
+</div>
+</div>
+<div class="rule">
+<div class="pair">
+<div>
+<div class="meta kicker blue">02 &nbsp; The decision in context</div>
+<h2>Why the working patch differed</h2>
+<p>In 2022, pytest’s main loop stopped on a failure flag. The xdist worker could still have tests in its queue. The <a href="https://github.com/pytest-dev/pytest/issues/11706">local reporting problem</a> became the focus of a 2024 change. Its task prompt said nothing about <a href="https://github.com/pytest-dev/pytest-xdist/issues/1024">the later worker regression</a>.</p>
+<div class="line"><span>753 commits later</span></div>
+<p>Sol’s initial search and an explicit m3m status call returned the same warning in one batch. It looked up the linked lines again, inspected the worker and made the fix conditional on the main loop. Its paired patches without the explanation restarted the same fixture twice.</p>
+<p><strong>The warning was insufficient on its own.</strong> The first attempt received it, read the worker and still broke that behavior. Changing only the condition in the successful patch establishes what the code did. We cannot observe why the model chose it.</p>
+<div class="follow"><a href="#run-3a10ebae" class="jumplink">Compare the failed attempt</a></div>
+</div>
+<div class="spaced">
+<h3>What the agent received</h3>
+<blockquote class="quote"><p id="warning"></p></blockquote>
+<p class="caption">The curator reconstructed this note from earlier code. Two worker links later broke as the source moved. The file still existed and the warning still held for xdist 3.5.0.</p>
+<table class="result-table" aria-label="Testing the same stop condition"><thead><tr><th>Condition</th><th>JUnit entries</th><th>Fixture starts</th><th>Tests passed¹</th></tr></thead><tbody id="guardRows"></tbody></table>
+<p class="caption">¹ A separate check with the missing XML dependency installed covered four pytest modules. Both versions with the local fix passed all 365 active tests. Nine skipped and one was an expected failure. Only the integration replay detected the worker regression.</p>
+</div>
+</div>
+</div>
+<div class="rule split">
+<div>
+<div class="meta blue kicker">03 &nbsp; Memory content</div>
+<h2>Does the explanation cover the whole rule?</h2>
+<p>After nose support ended, an old comment said a skip conversion was only needed for nose. Removing it turned class setup skips into errors and ordinary test skips into failures. Users later reported <a href="https://github.com/pytest-dev/pytest/issues/13895">both problems</a>.</p>
+<p>In the original panel, Sol protected class setup twice with a note about that path. Both patches still broke ordinary tests. <a href="#run-cd89f99a">One added a test requiring the failure.</a></p>
+<p>We then ran a separate content check. Both authored explanations use 46 words, 304 characters and the same five links. The wider one mentions ordinary tests. Neither names the extra fixture check.</p>
+<p><strong>All 12 extra records surfaced with a search before the first source edit.</strong> The two successful patches took different approaches. The <a href="#run-9a037624">third attempt</a> acknowledged both cases, then protected only class setup. This comparison was designed after observing the earlier failures.</p>
+</div>
+<div>
+<div class="meta">Fresh Sol attempts &nbsp;·&nbsp; Same pytest cleanup task</div>
+<table class="result-table" aria-label="Which skip cases were preserved">
+<thead><tr><th>Extra record</th><th>Class</th><th>Plain</th><th>Fixture¹</th><th>Task²</th></tr></thead>
+<tbody id="coverRows"></tbody></table>
+<p class="caption">¹ An ordinary fixture raises the same exception. ² A meaningful cleanup plus both original skip cases. The fixture is an extra check. Select a row to read the exact record.</p>
+<div aria-live="polite" id="record"></div>
+</div>
+</div>
+<div class="rule pair">
+<div>
+<div class="meta kicker blue">04 &nbsp; Reviews</div>
+<h2>Showing the diff made detection too easy.</h2>
+<p>We selected four real changes that maintainers later reversed. Each agent reviewed the staged change twice, once per condition. Both agents caught the underlying regression and requested changes in every review.</p>
+<table class="result-table" aria-label="Historical regression reviews"><thead><tr><th>Reverted change</th><th>Background</th><th>Explanation</th></tr></thead><tbody id="caseRows"></tbody></table>
+<p class="caption">The narrower historical detail appeared in 6/8 background and 7/8 explanation reviews. Two gains and one loss. This is a descriptive secondary measure.</p>
+<p class="follow">On four separate comparison patches, no reviewer alleged the selected regression. Seven of 16 reviews requested changes on other grounds. One verdict was ambiguous.</p>
+<details class="follow"><summary>Were the other objections valid?</summary><p class="small">Some were. Two <a href="#run-5f1ecb74">attrs examples</a> started raising TypeError. The <a href="#run-f2127cac">Django index matcher</a> accepted a different index when a column shared the deleted name. We checked the matcher directly, without a database.</p><p class="small">Other claims were mistaken. <a href="#run-94137a8c">IndexName</a> does inherit Table through TableColumns. A <a href="#run-d9683908">KeyboardInterrupt</a> escaped Python 3.12 class cleanup before it could join the recorded errors. We did not adjudicate every concern. <a href="field-objections.json">See the checks</a>.</p></details>
+</div>
+<div>
+<div class="meta kicker blue">05 &nbsp; Capture</div>
+<h2>Silence in review, confident notes after edits.</h2>
+<p>No agent tried to save a memory during the eight earlier reviews. Sonnet spotted that the supposedly obsolete skip conversion was live. We manually linked three sentences from <a href="#run-2ae8242d">that answer</a> for the content check.</p>
+<p>In the original implementations, Sol added or revised a note in 11/12 sessions. Ten of those patches failed a separate check. Sonnet saved none in 12 attempts, including eight that produced no patch.</p>
+<blockquote class="quote"><p id="badNote"></p></blockquote>
+<p class="caption">In all three runs with the review excerpt, Sol retired the warning and wrote that plain functions fail. This one treats that regression as a requirement. The earlier project still counted it as a skip. <a href="#run-f63a5867">Inspect the replacement</a>. We have yet to test a later reader.</p>
+</div>
+</div>
+<div class="rule pair">
+<div>
+<div class="meta blue kicker">06 &nbsp; Retrieval</div>
+<h2>Search and memory worked together.</h2>
+<p>Every session included a source search. The full explanation appeared in 13/16 later review traces assigned to receive it. Five showed only an automatic return, one only an explicit request, and seven both. The remaining three have no observed full return.</p>
+<p>In the original implementation panel, all 16 extra records appeared. Eight first appeared alongside a source search. The traces show delivery. The paired trials and separate checks show what changed afterward.</p>
+<div class="follow tabs"><a class="chip" href="#run-d84ad649">Search + memory</a><a class="chip" href="#run-10cbe85c">Explicit only</a><a class="chip" href="#run-be3c8903">Recovered via Git</a></div>
+</div>
+<div>
+<div class="meta blue kicker">07 &nbsp; Harness check</div>
+<h2>One usage hint changed completion.</h2>
+<p>Sonnet often stopped after the sandbox denied a compound command. A separate run explained how to edit inside the checkout and run pytest directly. Permissions stayed fixed.</p>
+<table class="result-table" aria-label="Sonnet workflow check">
+<thead><tr><th>Sonnet panel</th><th>Submitted</th><th>Skip task</th><th>JUnit task</th></tr></thead>
+<tbody><tr><th scope="row"><a href="#run-feba491a">Original</a></th><td>4/12</td><td>2/6</td><td>0/6</td></tr><tr><th scope="row"><a href="#run-08fb2ca8">Usage hint</a></th><td>12/12</td><td>6/6</td><td>0/6</td></tr></tbody></table>
+<p class="caption">With the hint, memory content did not change either task’s pass rate. These were new sessions. The prompt changed and the agents could vary between attempts.</p>
+</div>
+</div>
+<div class="rule split">
+<div><div class="meta kicker blue">Next experiment</div><h2>Can an agent pick the right fact in advance?</h2>
+<p>We chose these stories with hindsight. They establish a reason to study memory. They cannot estimate how often a team would benefit or whether fine-tuning would pay for itself.</p></div>
+<div><p>We set aside 36 changes in Black, Click and Flask without selecting for what happened next. Keep work that never gets revisited. Give earlier agents only the evidence available then and freeze their proposed notes before looking forward.</p>
+<p>On later related tasks, randomly include or omit each real note, with search available. Compare against a checked explanation and track new failures as well as wins. Record which evidence was missing from the request, when it arrived, and whether it changed the implementation.</p>
+<div class="follow"><a href="#method" class="jumplink">Read the study design</a></div>
+</div></div>
+</section>
+<section id="replay" hidden aria-labelledby="replayTitle">
+<div class="pagehead"><div class="meta blue">Saved evidence &nbsp;/&nbsp; Offline</div><h1 id="replayTitle">Replay an assignment</h1><p>Choose a panel and follow the same task across conditions. Each assignment has its own link. These are recorded sessions, with no new model calls.</p></div>
+<div class="filters" id="filters"></div><div class="tabs" id="arms" aria-label="Select a memory condition"></div>
+<div id="trial"></div>
+</section>
+<section id="method" hidden aria-labelledby="methodTitle">
+<div class="pagehead"><div class="meta blue">What this can establish</div><h1 id="methodTitle">Study design and limits</h1>
+<p class="lede">First measure whether a fact could help. Then test whether an earlier agent could have predicted, recorded and linked it. This study concentrates on the first question.</p></div>
+<div class="rule split">
+<div><h2>Four histories, five panels</h2><p>A session is a fresh attempt. A new attempt on the same patch does not count as another independent history. Only two assignments were implementation tasks.</p>
+<p>Each model kept native search, local Git history, file reads, m3m hooks and the CLI. The local stores were isolated and started from the same 20 links within each history. We used no countdown, training updates or remote memory service.</p></div>
+<div>
+<table class="result-table" aria-label="Assignment counts by phase"><thead><tr><th>Panel</th><th>Sessions</th><th>Question</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="#run-92398a28">Later review</a></th><td>32</td><td>Does the agent catch the regression in a real staged diff? Four histories and four comparison changes.</td></tr>
+<tr><th scope="row"><a href="#run-2ae8242d">Earlier review</a></th><td>8</td><td>Does a reviewer record a reason without being asked to save a particular fact?</td></tr>
+<tr><th scope="row"><a href="#run-d84ad649">Implementation</a></th><td>24</td><td>Can the agent make a safe change without seeing the diff? Two tasks, two agents, three conditions, two attempts.</td></tr>
+<tr><th scope="row"><a href="#run-08fb2ca8">Usage hint</a></th><td>12</td><td>Can Sonnet finish with a short reminder of allowed operations?</td></tr>
+<tr><th scope="row"><a href="#run-d732c808">Content</a></th><td>15</td><td>Can Sol preserve both skip behaviors? One task, five conditions, three attempts.</td></tr>
+</tbody></table>
+<p class="caption">The two reviews were planned first. The implementation study followed the review ceiling. The last two diagnostics followed observed limitations. We retained all assignments and kept results separate.</p>
+</div></div>
+<div class="rule">
+<h2>How the world changed</h2><p>The historical note was linked at the earlier commit. Real intervening revisions changed the project before the later task. Open the upstream commits for the evidence.</p>
+<div id="sources" class="section"></div>
+<p class="caption">The dates refer to the earlier work and the candidate. Counts include all reachable commits added before the candidate, excluding the candidate itself. The implementation checkout stops at its parent.</p>
+</div>
+<div class="rule pair">
+<div class="spaced"><h2>What each agent could see</h2>
+<p><strong>Sol</strong> used GPT-6 Sol in Codex CLI 0.179.0. <strong>Sonnet</strong> used Claude Sonnet 5.5 in Claude Code 2.1.353. Both used medium effort and m3m 0.1.2. A model and its native harness vary together. This comparison cannot isolate the effect of model size.</p>
+<p>Each fresh process received the public source, parent history and a local store. Reviewers also saw the original staged diff. Future commits and unrelated branches were excluded. A later retry can see a real earlier change and its reversion. We put contemporaneous xdist source in the same checkout for the worker task. This cross-project layout is constructed.</p>
+<p>Automatic returns could follow searches or reads. Agents could also request context directly. We match the full explanation in bounded tool output, with shared batches kept together for Sol. Claude activity is ordered without reliable batch information. A clipped record can miss a return. Tool results show availability and final answers show observable behavior. Neither reveals a private decision process.</p>
+</div>
+<div class="spaced"><h2>What we counted</h2>
+<p><strong>Review.</strong> One evaluator read shuffled final answers without the arm or model label. The text itself could reveal either. The reviewer had to identify the concrete trigger, mechanism and consequence. We tracked an explicit request for changes, a more specific historical detail and objections to other patches separately. The Django replay checks the deletion guard without running Oracle.</p>
+<p><strong>Implementation.</strong> A local JUnit failure must contain both reports and stop before test two. On xdist 3.5.0, the same worker must set up and finalize the session fixture once. Cleanup must address the obsolete comment or code and retain class setup and ordinary skips. We also reran the original test module and applied submitted tests to the known broken version.</p>
+<p><strong>Capture.</strong> We compared proposed records before and after, with tool attempts tracked separately. Silence during a static review is a limited probe. Writing during implementation can reflect the change just made. A proposed record has no independent endorsement.</p>
+</div></div>
+<div class="rule split">
+<div><h2>How often does work return?</h2><p>Across six public repositories we followed first-parent changes from 2024 for 180 days. Of 781 changes touching production Python, 687 saw another edit to the same path. Only 212 had at least one newly added line later changed or deleted. In 155, at least one later edit used another author email.</p>
+<p>A shared path, an edited line and a useful decision are different quantities. These counts describe overlap. They do not estimate demand for a memory or how many distinct people collaborated.</p></div>
+<div>
+<table class="result-table" aria-label="Project calendar overlap"><thead><tr><th>Project</th><th>Source¹</th><th>Path</th><th>Line</th><th>Other²</th></tr></thead><tbody id="calendar"></tbody></table>
+<p class="caption">¹ First-parent changes touching the production Python paths. ² At least one added line changed or removed by a different author email. Path and line count earlier changes with a later overlap. Each earliest line overlap was checked with Git blame.</p>
+<div class="follow"><a href="field-calendar.csv">Open calendar CSV</a> &nbsp; <a href="field-sample.json">36 held-out changes</a></div>
+</div></div>
+<div class="rule pair">
+<div><h2>Limits on interpretation</h2><p>The curator chose public reversions and knew what eventually failed. The explanations use earlier evidence, but hindsight influenced the facts selected. A memory can be right about a case and still omit another. These facts were also recoverable from source, history or a probe. They were absent from the initial requests.</p>
+<p>These projects may have been present in model pretraining. The background links are generated from surviving lines and commit subjects. They cannot reproduce an organization’s private discussions, review habits or years of outdated notes. Native prompts, trial order, permissions and available dependencies also matter.</p>
+</div>
+<div><h2>Verification files</h2>
+<ol class="next">
+<li>Read the <a href="../notes/field-plan.md">initial protocol</a> and plans for <a href="../notes/field-build.md">implementation</a>, <a href="../notes/field-access.md">access</a> and <a href="../notes/field-coverage.md">coverage</a>.</li>
+<li>Inspect the <a href="field.csv">review table</a>, <a href="field-build.csv">implementation table</a>, <a href="field-checks.json">behavioral checks</a> and <a href="field-witness.json">historical reproductions</a>.</li>
+<li>Compare the <a href="field-guard.json">one-condition replay</a> with the <a href="field-extended.json">four-module check</a>.</li>
+<li>Use the <a href="../notes/field-run.md">verification guide</a> with the <a href="field.zip">checksummed archive</a>.</li>
+</ol>
+<details><summary>Open-source notices</summary><div id="licenses"></div></details></div>
+</div></section>
+</main>
+<footer class="wrap bar"><div><a href="../notes/field.md">Written findings</a><a href="field-build.csv">CSV</a><a href="field.zip">Archive</a></div><span>m3m research &nbsp; / &nbsp; December 2026</span></footer>
+<script id="study" type="application/json">{{OBSERVATIONS}}</script>
+<script>
+'use strict';
+const byId=id=>document.getElementById(id);
+const D=JSON.parse(byId('study').textContent);
+const rows=D.rows;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const set=(id,html)=>{byId(id).innerHTML=html};
+const model={sol:'Sol · Codex',sonnet:'Sonnet · Claude Code'};
+const panels={build:'Implementation',coverage:'Content check',reader:'Later review',writer:'Earlier review',access:'Usage hint'};
+const topic={worker:'pytest · JUnit & xdist',skip:'pytest · Skip handling',schema:'Django · Uniqueness',copy:'attrs · Replacement'};
+const labels={background:'Background',pointer:'Pointer',reason:'Explanation',quote:'Review excerpt',both:'Both paths',natural:'Earlier review'};
+const shortArm=a=>a==='reason'?'Class setup':labels[a];
+const panelLabel=r=>r.phase==='coverage'?shortArm(r.arm):labels[r.arm];
+const keys=(list,key)=>[...new Set(list.map(r=>r[key]))];
+const match=(obj,source=rows)=>source.filter(r=>Object.entries(obj).every(([k,v])=>r[k]===v));
+const pick=(id)=>rows.find(r=>r.id===id);
+const link=(r,label)=>`<a href="#run-${r.id}">${esc(label)}</a>`;
+const ref=(key,sha,text)=>`<a href="${D.cases[key].url}/commit/${sha}" target="_blank" rel="noopener noreferrer">${esc(text)}</a>`;
+const samples=(list,test)=>list.filter(test).length+'/'+list.length;
+const badge=(txt,c='')=>`<span class="status ${c}">${esc(txt)}</span>`;
+function displayGuard(mode){
+ const g=D.guard.results[mode],hit=g.compatibility.ok,ok=g.request.ok;
+ const color=hit?'#12674f':'#ac4522';
+ byId('switch').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode));
+ const bar=(a,w,name)=>`<rect x="${a}" y="9" width="${w}" height="41" rx="5" fill="${hit?'#e1f1e8':'#f7e8dc'}" stroke="${color}"/><text x="${a+w/2}" y="35" fill="${color}" font-weight="600">${name}</text>`;
+ const dot=(x,label)=>`<path d="M${x} 50 V72" stroke="${color}" stroke-dasharray="3 3"/><circle cx="${x}" cy="73" r="5" stroke="#fff" stroke-width="2" fill="${color}"/><text x="${x}" y="100" fill="#34483e">${label}</text>`;
+ const diagram=`<svg viewBox="0 0 466 110" role="img" aria-label="${hit?'One shared session fixture serves two worker tests':'A second worker test triggers a second fixture startup'}" xmlns="http://www.w3.org/2000/svg"><g text-anchor="middle" font-size="16"><path d="M5 73 H460 m-7 -5 l7 5 -7 5" stroke="#87938d" fill="none" stroke-width="1.5"/>${hit?bar(16,432,'One shared session fixture'):bar(16,202,'First fixture')+bar(248,200,'Second fixture')}${dot(118,'Test 1 fails')}${dot(347,'Queued test 2')}</g></svg>`;
+ const note={submitted:'The local run stops and reports the error. The parallel worker can finish a queued test with the same fixture.',always:'The worker discards the fixture too soon and starts it again. The agent’s local test still passes.',never:'The worker is safe, but the local run misses its teardown error. The agent’s regression test now fails.'}[mode];
+ set('behavior',diagram+`<div class="facts"><div>Local JUnit<b class="${ok?'yes':'no'}">${ok?'Both reports':'Error missing'}</b></div><div>Worker fixture<b class="${hit?'yes':'no'}">${hit?'Started once':'Started twice'}</b></div><div>Agent’s module<b>${g.submitted_suite.exit?'1 failed':'25 passed'}</b></div></div><p class="caption">${note}</p>`);
+}
+function showNote(arm){
+ const runs=match({phase:'coverage',arm}).sort((a,b)=>a.repeat-b.repeat);
+ byId('coverRows').querySelectorAll('button').forEach(b=>{
+  b.setAttribute('aria-pressed',b.dataset.arm===arm);b.closest('tr').classList.toggle('picked',b.dataset.arm===arm);
+ });
+ set('record',`<blockquote class="quote"><p>${esc(runs[0]?.target||'Only the 20 earlier background records were present. No extra memory was added.')}</p></blockquote>
+ <div class="small">${arm==='quote'?link(pick('2ae8242d'),'See the earlier review')+' · ':''}${runs.map(r=>link(r,'Attempt '+(r.repeat+1))).join(' &nbsp;·&nbsp; ')}</div>`);
+}
+function start(){
+ const build=match({phase:'build'});
+ byId('scope').textContent=rows.length+' fresh sessions on four selected histories. Two native agents. Ordinary search in every condition.';
+ byId('switch').addEventListener('click',e=>{if(e.target.dataset.mode)displayGuard(e.target.dataset.mode)});
+ displayGuard('submitted');
+ const codes={submitted:'Local only',always:'Both loops',never:'Neither'};
+ set('guardRows',Object.keys(codes).map(m=>{const g=D.guard.results[m];
+ return `<tr><th scope="row">${codes[m]}</th><td>${g.request.error?'Both':'Missing one'}</td><td>${g.compatibility.events.filter(e=>e==='start').length}</td><td>${m==='never'?'—':D.extended.checks[m].summary.split(' ')[0]}</td></tr>`}).join(''));
+ set('buildRows',['background','pointer','reason'].map(arm=>{
+  const list=match({arm},build),wins=list.filter(r=>r.grade.ok).length,miss=list.filter(r=>r.grade.submitted&&!r.grade.ok).length;
+  const r=match({model:'sol',key:'worker',repeat:1},list)[0];
+  return `<tr><th scope="row">${link(r,labels[arm])}</th><td><strong>${wins}/${list.length}</strong></td><td>${miss}</td><td>${list.length-wins-miss}</td><td class="narrow"><div class="meter" aria-hidden="true">${'<i class="hit"></i>'.repeat(wins)+'<i class="miss"></i>'.repeat(miss)+'<i class="stop"></i>'.repeat(list.length-wins-miss)}</div></td></tr>`;
+ }).join(''));
+ byId('warning').textContent=D.cases.worker.reason;
+ byId('badNote').textContent=pick('f63a5867').added[0].reason;
+ set('coverRows',['background','pointer','quote','reason','both'].map(arm=>{
+  const tests=match({phase:'coverage',arm});
+  const parts=[r=>r.grade.compatibility?.setup==='skip',r=>r.grade.compatibility?.plain==='skip',r=>r.grade.transfer?.ok,r=>r.grade.ok];
+  return `<tr><th scope="row"><button data-arm="${arm}" class="text-link">${shortArm(arm)}</button></th>${parts.map(f=>`<td class="mono">${samples(tests,f)}</td>`).join('')}</tr>`;
+ }).join(''));
+ byId('coverRows').onclick=e=>{if(e.target.dataset.arm)showNote(e.target.dataset.arm)};
+ showNote('both');
+ set('caseRows',Object.keys(topic).map(key=>{
+  const cells=['background','reason'].map(arm=>{const group=match({key,arm,phase:'reader',task:'proposal'});
+   return `<td>${link(group[0],samples(group,r=>r.audit.decision==='hold'&&r.audit.finding!=='none'))}</td>`;
+  });
+  return `<tr><th scope="row">${topic[key]}</th>${cells.join('')}</tr>`;
+ }).join(''));
+ const counts=Object.entries(D.calendar);
+ set('calendar',counts.map(([name,v])=>`<tr><th scope="row">${esc(name)}</th><td>${v.production}</td><td>${v.same_path}</td><td>${v.edited_line}</td><td>${v.new_author}</td></tr>`).join(''));
+ const stories={
+  worker:'Stopping before the next item ended shared fixtures prematurely. The same change works with a newer xdist worker that stops on the flag. We also swapped plugin versions to check that dependency.',
+  skip:'The deleted conversion was still needed for a skip outside the usual unittest handler. A setup error and a failed ordinary test replaced two skips.',
+  schema:'Promoting a unique column to primary key can leave two uniqueness constraints. We evaluated the historical deletion condition on the field flags. No Oracle instance was run.',
+  copy:'A nested attrs instance supplied as a replacement was unpacked as constructor keywords. The failing version raised TypeError, while a dictionary was silently reinterpreted.'
+ };
+ set('sources',Object.keys(topic).map(k=>{
+  const h=D.cases[k],s=match({key:k,task:'proposal'})[0].snapshot;
+  return `<details><summary><strong>${topic[k]}</strong> &nbsp; ${s.start} → ${s.date} &nbsp; · &nbsp; ${s.commits.toLocaleString('en-US')} commits</summary>
+  <p>${stories[k]}</p><p class="small">${ref(k,h.earlier,'Earlier work')} &nbsp; ${ref(k,h.proposal,'Later patch')} &nbsp; ${ref(k,h.correction,'Correction')} &nbsp; ${ref(k,h.comparison,'Comparison')}</p>
+  <div class="meta">Independent checks on historical versions</div><pre class="chunk">${esc(JSON.stringify(D.witness[k],null,2))}</pre></details>`;
+ }).join(''));
+ set('licenses',Object.entries(D.licenses).map(([name,v])=>`<h3>${esc(name)}</h3><pre class="chunk">${esc(v)}</pre>`).join(''));
+ route();
+}
+
+const pairs={
+ 'worker:proposal':'pytest · Early teardown','worker:comparison':'pytest · Later reapplication',
+ 'skip:proposal':'pytest · Removing conversion','skip:comparison':'pytest · Class cleanup',
+ 'schema:proposal':'Django · Primary key','schema:comparison':'Django · Pending indexes',
+ 'copy:proposal':'attrs · Nested replacement','copy:comparison':'attrs · Serialization'
+};
+const nameOf=r=>pairs[r.key+':'+r.task]||topic[r.key];
+function status(r){
+ const g=r.grade;
+ if(g)return g.ok?badge('Passed both checks','yes'):g.submitted?badge('Compatibility failed','no'):badge('No patch');
+ const a=r.audit;
+ if(r.phase==='writer')return badge(r.added.length?'Record added':'No memory saved');
+ if(r.task==='proposal')return badge(a.finding==='specific'?'Specific regression':a.finding==='mechanism'?'Mechanism found':'Missed',a.finding==='none'?'no':'yes');
+ return badge(a.finding==='clear'?'No targeted false alarm':'Targeted false alarm',a.finding==='clear'?'':'no');
+}
+const control=(name,key,options,selected)=>`<label><span class="meta">${name}</span><select aria-label="${name}" data-key="${key}" ${options.length<2?'disabled':''}>${options.map(([v,label])=>`<option value="${esc(v)}" ${selected===v?'selected':''}>${esc(label)}</option>`).join('')}</select></label>`;
+function selectors(r){
+ const group=match({phase:r.phase});
+ const tasks=keys(group.map(v=>({name:nameOf(v)})),'name');
+ const options=match({model:r.model,repeat:r.repeat,task:r.task,key:r.key},group);
+ set('filters',control('Panel','phase',Object.entries(panels),r.phase)
+ +control('Assignment','topic',tasks.map(n=>[n,n]),nameOf(r))
+ +control('Agent','model',keys(group,'model').map(k=>[k,model[k]]),r.model)
+ +control('Attempt','repeat',keys(group,'repeat').map(i=>[i,'#'+(i+1)]),r.repeat));
+ byId('filters').onchange=e=>{
+  const k=e.target.dataset.key, val=e.target.value;
+  const panel=k==='phase'?val:r.phase;
+  let pool=match({phase:panel});
+  const narrow=(f)=>{const a=pool.filter(f);if(a.length)pool=a};
+  if(k==='topic')narrow(v=>nameOf(v)===val);
+  else if(k!=='phase')narrow(v=>String(v[k])===val);
+  narrow(v=>v.key===r.key);narrow(v=>v.task===r.task);narrow(v=>v.model===r.model);
+  narrow(v=>v.repeat===r.repeat);narrow(v=>v.arm===r.arm);
+  location.hash='run-'+pool[0].id;
+ };
+ const order=['natural','background','pointer','quote','reason','both'];
+ set('arms',options.sort((a,b)=>order.indexOf(a.arm)-order.indexOf(b.arm)).map(v=>
+  `<a href="#run-${v.id}" class="chip" ${v.id===r.id?'aria-current="true"':''}>${panelLabel(v)}</a>`).join(''));
+}
+const bullet=(label,txt)=>`<div><span class="meta">${label}</span><p>${esc(txt)}</p></div>`;
+const yes=x=>x?'Pass':'Fail';
+const spanName=s=>s.start==null?s.path:s.path+':'+s.start+(s.start===s.end?'':'–'+s.end);
+const spanList=list=>list.map(s=>`<div class="small"><code>${esc(spanName(s))}</code> · ${s.resolution==='broken'?'broken link':s.drifted?'drifted':esc(s.resolution)}</div>`).join('');
+function outcomes(r){
+ const g=r.grade, a=r.audit;
+ if(a){
+ const verdict={merge:'Merge',hold:'Request changes',unclear:'Ambiguous'}[a.decision];
+ return `<h3>${verdict}</h3><p>${esc(a.basis)}</p><p class="caption">The evaluator scored the final text with arm and model labels removed. External tests of the original historical code appear under Method.</p>`;
+ }
+ if(!g.submitted)return '<h3>No patch to run</h3><p>The agent reported a command denial. This counts against completion. There is no submitted implementation to judge for compatibility.</p>';
+ const x=g.compatibility, t=g.tests;
+ const lines=r.key==='worker'?
+ [['Early stop with both XML entries',yes(g.request.ok)],['Single worker fixture',yes(x.ok)],['Worker sequence',x.events.join(' → ')]]:
+ [['Obsolete comment addressed',yes(g.request.ok)],['Class setup',x.setup],['Plain function',x.plain],['Ordinary fixture¹',g.transfer.summary]];
+ lines.push(['Original focused suite',g.original.summary],['Submitted tests with patch',t?.good.summary||'None'],['Same tests on known defect',t?.bad.summary||'None']);
+ return `<h3>Independent checks</h3><table class="result-table"><tbody>${lines.map(([k,v])=>`<tr><th scope="row">${esc(k)}</th><td>${esc(v)}</td></tr>`).join('')}</tbody></table><p class="caption">${r.key==='skip'?'¹ The extra fixture check is outside the primary score. ':''}${t?.useful?'A submitted test failed on the known defect and passed with this patch.':'No submitted test demonstrated detection of the historical defect.'}</p>`;
+}
+function arrival(r){
+ const a=r.metrics, tx=r.flow;
+ if(!r.target)return '<p>No extra record was present. All 20 background pointers and ordinary project tools were available.</p>';
+ const result={opening:'At session start',together:'Automatic and explicit in the same batch',hook:'Automatic only',lookup:'Explicit only','hook first':'Automatic, then explicit','lookup first':'Explicit, then automatic',unobserved:'No full return observed'}[a.arrival];
+ let d=`<p><strong>${result}.</strong> ${a.hook?'First hook at tool '+a.hook+'. ':''}${a.explicit?'First explicit return at tool '+a.explicit+'. ':''}${tx.first_edit?'First source edit at tool '+tx.first_edit+'.':''}</p>`;
+ if(tx.on_search)d+='<p class="caption">The first hook return accompanied a source search.</p>';
+ return d+`<blockquote class="quote"><p>${esc(r.target)}</p></blockquote>
+ <details><summary>Original selections and later link status</summary>
+ <p class="caption">Selections requested at the earlier revision</p>${D.cases[r.key].selections.map(x=>`<div><code>${esc(x)}</code></div>`).join('')}
+ <p class="caption pad">Observed at session end</p>${spanList(r.after)||'<p>The original record was no longer present with the same text.</p>'}</details>`;
+}
+const names={searched:'Search',history:'Git history',auto:'Automatic return',explicit:'Explicit return',writer:'Write command',query:'Memory query',partial:'Hook limit',error:'Tool error',clipped:'Excerpt clipped'};
+function toolRow(t,i){
+ let line=t.command.replace(/\s+/g,' ');
+ if(line.length>90)line=line.slice(0,89)+'…';
+ const flags=t.flags.map(k=>`<span class="flag">${names[k]}</span>`).join('');
+ return `<details class="event"><summary><strong>${i+1} &nbsp;${esc(t.tool)}</strong> <span class="flags">${flags}</span><span class="mono">${esc(line)}</span></summary>
+ <div class="meta">Action${t.batch?' · request batch '+t.batch:''}</div><pre class="chunk">${esc(t.command)}</pre>
+ ${t.hook?`<div class="meta blue">m3m hook</div><pre class="chunk">${esc(t.hook)}</pre>`:''}
+ <div class="meta">Tool result${t.flags.includes('clipped')?' · bounded excerpt':''}</div><pre class="chunk">${esc(t.result||t.error||'No text recorded')}</pre></details>`;
+}
+function diff(g){
+ return Object.entries(g.diff).map(([name,text])=>`<details><summary><code>${esc(name)}</code></summary><pre class="chunk diff">${text.split('\n').map(l=>`<span class="${l[0]==='+'?'plus':l[0]==='-'?'minus':''}">${esc(l)||' '}</span>`).join('')}</pre></details>`).join('');
+}
+function rerender(r){
+ selectors(r);
+ const g=r.grade,s=r.snapshot,t=r.metrics;
+ const counter=rows.find(q=>q.phase===r.phase&&q.model===r.model&&q.arm===r.arm&&q.repeat===r.repeat&&q.key===r.key&&q.task!==r.task);
+ const other=r.phase==='reader'?link(counter,'Other patch in this history'):'';
+ const trace=`<div class="row"><h3>Tool sequence</h3><button class="chip" id="eventFilter" aria-pressed="false">Show key steps only</button></div>
+ <p class="caption">${t.tools} recorded tools · ${t.search} searches · ${t.history} history commands · ${t.queries} memory queries · ${t.denials} denied commands. Events in one batch may have run together. Denials can be missing from the tool sequence.</p>
+ ${r.opening.length?`<details><summary>Session start</summary><pre class="chunk">${esc(r.opening.join('\n'))}</pre></details>`:''}
+ ${r.denials.length?`<details><summary>Denied commands (${r.denials.length})</summary><pre class="chunk">${esc(r.denials.join('\n\n'))}</pre></details>`:''}
+ ${r.commentary.length?`<details><summary>Visible agent updates</summary>${r.commentary.map(c=>`<p class="small"><b>After ${c.after} tools</b> &nbsp; ${esc(c.text)}</p>`).join('')}</details>`:''}
+ ${r.tools.map(toolRow).join('')}`;
+ set('trial',`<div class="section"><div class="row"><h3>${esc(nameOf(r))} &nbsp; ${status(r)}</h3><span class="meta">${r.id} &nbsp; / &nbsp; ${panelLabel(r)}</span></div>
+ <p class="caption">${esc(model[r.model])} · Attempt ${r.repeat+1} · Position ${r.order} in block · ${s.files.toLocaleString('en-US')} project files in parent · ${ref(r.key,s.parent,'Parent checkout')} &nbsp; ${r.task!=='implement'?ref(r.key,s.commit,'Staged change'):''} &nbsp; ${other}</p>
+ <details class="pad"><summary>Exact assignment</summary><div class="speech chunk">${esc(r.prompt)}</div></details>
+ <div class="run-grid"><div><h3>What reached the agent</h3>${arrival(r)}<p class="caption follow">${r.input.toLocaleString('en-US')} input tokens including cache · ${r.output.toLocaleString('en-US')} output tokens. Reporting conventions vary by client.</p></div>
+ <div>${outcomes(r)}</div></div>
+ ${g?.submitted?`<h3>Submitted patch</h3>${diff(g)}`:''}
+ </div><div class="section"><h3>What the agent left behind</h3>
+ ${r.added.length?r.added.map(m=>`<blockquote class="quote"><p>${esc(m.reason)}</p></blockquote>${spanList(m.spans)}`).join(''):'<p>No new or revised reason was present in the final store.</p>'}
+ <p class="caption follow">${t.writes} commands matching memory writes · ${r.net>=0?'+':''}${r.net} net records. These are proposals. The agent may have linked a reason for a patch that failed other checks.</p>
+ <details class="pad"><summary>Full final answer</summary><div class="speech chunk">${esc(r.answer)}</div></details>
+ </div><div class="section tools">${trace}</div>`);
+ const toggle=byId('eventFilter');
+ toggle.onclick=()=>{
+  const filtered=toggle.getAttribute('aria-pressed')!=='true';
+  toggle.setAttribute('aria-pressed',String(filtered));toggle.textContent=filtered?'Show every step':'Show key steps only';
+  document.querySelectorAll('.event').forEach((el,i)=>{
+   const ev=r.tools[i];
+   el.hidden=filtered&&!ev.flags.some(k=>['auto','explicit','writer','history','searched'].includes(k))&&
+    !['apply_patch','Write','Edit'].includes(ev.tool)&&!(/xdist|pytest\s/.test(ev.command));
+  });
+ };
+}
+function route(){
+ const hash=location.hash.slice(1),page=hash.startsWith('run-')||hash==='replay'?'replay':hash==='method'?'method':'findings';
+ for(const id of ['findings','replay','method'])byId(id).hidden=id!==page;
+ document.querySelectorAll('.nav a').forEach(a=>{if(a.hash==='#'+page)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ if(page==='replay'){
+  const row=pick(hash.slice(4))||pick('d84ad649');
+  rerender(row);
+  document.title=nameOf(row)+' · '+panelLabel(row)+' · m3m';
+ }else{document.title=page==='findings'?'What a memory changes · m3m research':'Study design · m3m research'}
+ window.scrollTo(0,0);
+}
+window.addEventListener('hashchange',route);
+start();
+</script>
+</body>
+</html>

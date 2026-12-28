@@ -1,0 +1,8 @@
+1	revise	request	E1 G14 R1 R23 L18 L19 L23	A hyphen-only trim did not handle the other non-alphanumeric boundary characters. The new creator label uses both boundary checks.
+2	unrelated	-	E1 G9 R1 L8 L19	Sorting a group of imports is independent of printing type arguments in a type query.
+3	pointer	-	E1 G23 G34 R1 L9 L39	Quiet example reporting and counting actual explicit runs use the same runner but empty output does not establish that no test ran.
+4	revise	discussion	E1 G12 R1 R31 R44 L8 L24 L54	The old string split cannot handle a function reference supplied as an object. The later implementation first distinguishes string names.
+5	pointer	-	E1 G23 G190 R1 L22 L45 L78	Both affect session commands but selecting executables on a search path does not specify how to restore the working directory.
+6	unrelated	-	E1 G9 G251 R1 L9 L33	Retaining import order for side effects has no clear bearing on keeping parentheses around a commented parameter.
+7	unrelated	-	E1 G131 G132 R1 L9 L38	Draft-specific metadata flags do not settle how to guard subclass checks on members of a union.
+8	revise	discussion	E1 G98 R1 R41 L160 L168	An open bracket no longer always raises the earlier parse error. The REPL needs an incomplete result to accept the next line.

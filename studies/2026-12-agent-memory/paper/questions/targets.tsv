@@ -1,0 +1,76 @@
+1	constraint	0	FileResponse prepare RequestHandler finish_response HTTPException permission web_protocol	Checking in prepare can let a file error reach a generic handler instead of the request path for HTTPException. The writer asks others to check this account.
+6	contract	1	OPENAPI_VERSION OAS OpenAPI support 3.0.0	APIFlask intends to support OpenAPI versions starting at 3, excluding 2.
+17	reason	0	fix_epoch timestamp milliseconds digits seconds length 13	The check on epoch length was intended to distinguish seconds and milliseconds. A twelve-digit value was an unanticipated case.
+20	contract	0	no-multi-spaces tabs consecutive spaces whitespace 0f9727902fce753c87f45d439c521c93850d7dd8	The rule should flag consecutive spaces without banning consecutive tabs. The broadened check was reported as accidental.
+26	contract	1	if statements curly braces one line eslint prettier	The team generally uses braces for multiline if statements. This is described tentatively as an unwritten rule.
+28	contract	0	validation scaffold service definitions arguments manually parameter validation ssm	Service checks in Moto have to be added manually. The scaffold does not supply general validation from service definitions.
+29	reason	0	5012 dynamodb ResourceNotFoundException streamline error messages response	The reported aim of the change in DynamoDB errors was to standardize error messages. The reply also notes a gap in testing outside Python.
+30	reason	0	create_route overlapping CIDRs VPC 5233	The contributor recalls treating overlapping routes like adding address ranges to a VPC. They do not recall a separate requirement for that restriction.
+34	contract	1	ShadowJar from jar unzip copy Gradle 1250	Copying a jar given to from without unpacking it is intentional. The reply cites parity with Gradle in resolving conflicting sources.
+42	reason	0	typevar st.text arbitrary type constraints TypeVar	The specific choice of text for unconstrained type variables was arbitrary.
+43	contract	0	builds infer arguments default value required just strategies	builds should omit defaulted arguments unless explicitly told to supply them. The reply separates this from the behavior of from_type.
+46	contract	1	ArtificialRandom random 1.0 upper bound exclude_max	ArtificialRandom.random should exclude the upper endpoint. The reply calls the observed behavior a likely bug.
+47	contract	0	Set trait cast string characters 883	A single string assigned to a Set trait should yield one member even if the string has several characters.
+50	reason	0	Copilot response schema OpenAPI description 4748 4672 shorten	Response schemas were removed to shorten descriptions for Copilot, which did not need their structure.
+56	constraint	0	caller escape SafeString macro 701 623 2.4.1	The change affected how escape handles a preexisting object return from caller. The reason for returning an object remained unclear.
+58	constraint	1	TimeSeries data timestamps length warning backwards compatibility file read	Failing a timestamp length check during construction could prevent reading older files, which the reply gives as the reason for a warning.
+62	reason	1	progress bar fast short operations delay 487	The initial suppression of progress output aimed to avoid unnecessary output for fast work. The questioner now disputes that justification.
+63	contract	1	drop Python 2 support Click 8	The project had already announced ending Python 2 support before the reconsideration of a change for Click 8.
+64	constraint	0	invoke_without_command result_callback subcommand None chain 1178	Outside chain mode a group invoked alone used to return its own result. The change for 1178 passed None to the result callback instead.
+66	contract	1	Move Math Block Indicators blockquote prefix delimiter	Prefix duplication when laying out block math is intended only for blockquotes in the two examples. The precise cause was still tentative.
+75	constraint	0	bottleneck nansum numpy reduce dtype out arguments	Forwarding dtype to a bottleneck reduction can fail because that keyword is unsupported. The reply also describes NumPy passing defaults.
+79	contract	0	groupby squeeze reduced dimensions 0.13 deprecated Dataset DataArray	Reducing all dimensions by default in a group was deprecated in 0.13. The unexpected squeeze setting was still unclear.
+80	contract	1	drop drop_vars drop_sel deprecated 3475	The new preferred API includes drop_vars as a replacement for drop. A previous reply had the direction reversed.
+84	constraint	0	Dataset argmin argmax reduce axis	Dataset argmin or argmax passes axis to reduce and must be considered before the keyword can be removed.
+86	constraint	1	interp scipy float nonnumeric dtype kind uifc	The numeric type restriction in interp protects against SciPy converting data to floats. This is the questioner's interpretation.
+91	contract	1	DataArrayRolling center window iterator rolling centered	Iterating over a DataArray rolling window with center enabled should honor the centering. The reply treats the difference as a bug.
+94	contract	0	can_squeeze squeeze groupby deprecated 2024.01.0 Grouper	The reply dates the deprecation under the can_squeeze review to 2024.01.0. Check what actually changed at that date.
+95	constraint	0	array API scalar 0D asarray 7721	Array API compatibility can require converting scalars to zero-dimensional arrays. This recollection leaves the precise scope in where unsettled.
+98	reason	0	parse_dims parse_ordered_dims methods multiple dimensions	The helpers were meant for eventual use by many methods that take dimensions. The reply attributes limited adoption to differences across methods.
+100	constraint	1	setuptools wheel dist_info prepare_metadata_for_build_wheel metadata_directory	The division of work between setuptools and wheel complicates building from prepared metadata.
+102	contract	0	normalized names dist-info wheel directory escaping 4766	Normalization was meant to include the dist-info directory as well as the wheel filename.
+103	contract	1	marks markers pytestmark mro multiple inheritance	Marks should transfer from multiple base classes. A reply describes losing one as a bug, with disagreement later about the right policy.
+106	reason	1	allow_module_level pytest.skip mark.skip module accidentally 2338 607	The flag was required to avoid unintentionally skipping the whole module by using skip in the wrong place.
+108	constraint	0	assoc evolve dataclasses replace 42 use case	There was a concrete use for assoc that evolve did not cover. The answer is a pointer to a specific comment in dataclasses issue 42.
+109	contract	0	attributes comparison identical type subclass eq comparison methods	The documented restriction to identical types applies to comparisons beyond equality.
+111	reason	1	TypeVariable unary e curry4 curry5 sanctuary	There was no deliberate restriction on naming a variable e. The reply attributes the omission to not needing that many variables yet.
+114	contract	1	LAMBDA-PROXY request response configuration ignored deployment	The advertised rule was to ignore request and response configuration under proxy integration. Actual handling and user expectations differed.
+115	reason	0	mergeIamTemplates provider role logging implicit logs	The early return for a custom role was left over from implicit log handling. The reply treats it as a likely bug.
+116	contract	1	minimum Node.js 4 supported travis version	The project still supported Node 4.
+117	constraint	0	Stage API Gateway CloudFormation Deployment StageName logs 1918	Moving an existing stage created by name to a managed stage resource can require deleting the old one. The reply describes experience with a plugin.
+122	reason	0	plugin install registry npm abstract dependency	The Serverless registry was meant to keep the npm dependency out of the user interface.
+123	reason	0	custom resources API Gateway CloudWatch logs role stacks reuse	The custom resource for API Gateway logging was used so that several stacks could share a role.
+124	reason	1	translated nodes attributes remove html4 3588	Removal of translated attributes was a response to the problem in issue 3588. Its continued relevance was questioned.
+126	reason	0	label names case insensitive lowercased ref 3251 2e698fcb0962fc42aae233e4b4495b74cbe0b9b6	Lowercasing references addressed case-insensitive label names in reStructuredText. Other inventory sources need not follow that convention.
+129	contract	1	get_all_collections catalog subcatalogs recursively	get_all_collections was supposed to descend recursively into subcatalogs.
+131	contract	0	PropertiesExtension AssetEOExtension gsd eo cloud_cover inheritance	Falling back to the item's value was intended for fields such as gsd or eo:cloud_cover. The reply treats eo:bands separately.
+132	constraint	0	DatacubeExtension variables getter Variable _get_property	The variables getter needs to convert the stored dictionaries into Variable objects.
+133	contract	1	extract_multiplicatively negative number Mul positive primitive 8968b85310506c0a2b34f3d7aeb8e0d88f87885b	Failing to extract the bare negative factor from the negative sum was judged a bug by analogy with extracting a negative expression.
+134	constraint	0	could_extract_minus_sign extract_multiplicatively quotient negative preserve properties	Unrestricted extraction of a negative factor would break the requirement that the sign check distinguish an expression from its negative.
+138	constraint	0	decompose poly_dict separate Add duplicate keys	In separate mode, returning a dictionary can lose distinct terms that share a key for a sum.
+143	constraint	1	integer exponent int mpz gmpy 13970 coercion	Omitting the integer conversion can leave a SymPy Integer where the GMP backend needs a native numeric type.
+144	constraint	0	sympy_tokenize factorial repeated decimals tokenizer	The tokenizer copy had to cover factorials and repeating decimals. The reply identifies both in an update about porting the code.
+146	reason	0	binomial Pascal identity symmetry negative k 76adb16333dffd42635f50f935a4a1badbe0a814	The earlier change prioritized Pascal's identity over symmetry for negative arguments. Whether to simplify the positive case remained a separate issue.
+148	contract	1	lambdify MatrixSymbol dummify invalid automatic arguments	lambdify should automatically substitute a dummy for an unsuitable identifier such as the braced matrix symbol if the option is omitted.
+149	reason	1	printing printer Symbol sympystr lambdacode organization	The printer methods are separate to keep printing code together.
+151	constraint	0	evalf add_terms iszero mpf accuracy zeros	add_terms needs to check the numeric part of the term for zero. Passing a pair containing accuracy defeats that filter.
+152	constraint	0	printing latex Dyadic Vector Matrix NDimArray common superclass 15368	Several printing implementations could not simply be inherited through a common project base class.
+153	contract	1	latex mode plain delimiters math init_printing printer mimic	The default plain LaTeX output is meant to omit delimiters so it can be embedded in another expression. Notebook rendering raises separate compatibility questions.
+156	contract	1	laguerre polynomial degree integer n Rational	The documented degree for laguerre is integral.
+160	contract	1	sqrt_depth sqrtdenest Borodin extension complex imaginary square root depth	The cited algorithm requires counting the imaginary unit in the nesting depth as an extension by a square root. The report does not claim this completely fixes the bug.
+162	reason	0	Mul commutative cargs Pow evaluate False recursion	Use of unevaluated powers during reconstruction was recalled as a way to avoid recursion errors. The writer had not investigated the exact case.
+165	reason	0	dummy_eq as_dummy bound symbols identity 19261	The earlier discussion is recalled as agreeing to limit dummy_eq to comparisons modulo bound names. The writer says implementation was pending.
+166	reason	1	_solve_trig2 _solve_trig1 equations alternative failing preprocessing	The second trigonometric solver was recalled as a fallback for equations the first could not solve. Whether preprocessing could replace it was left open.
+167	reason	0	_blessed substitution symbol rational NumberSymbol simplicity 17259 18488	The answer attributes the guard to restricting substitution to simple pairs. A later reply corrects the source for the particular check.
+169	constraint	0	_dcm_cache _dcm_dict adjacent frames orientation	Separating direct connections from cached transforms lets the program identify adjacent frames. The contributor withdrew a proposal to merge them.
+172	reason	0	powdenest logcombine force positive posify simplicity	The reply attributes the different force behaviors to expedience in earlier implementations. This is a broad explanation without a cited decision.
+173	reason	0	auto_symbol local_dict Symbol Function parsing legacy	Interpreting a local symbol as a function in the parser was a holdover from a more general convention of automatically converting symbols to functions.
+174	reason	0	orient orient_axis angle axis order explicit arguments	The contributor describes reversing argument order relative to orient as a mistake in an interface meant to be explicit.
+175	constraint	0	multivariate normal covariance expectation density inverse integration singular	Computing expectations from the density can require inverting the covariance matrix even if sampling works.
+178	constraint	0	Subset Basic eq _hashable_content args equality	Subset comparisons rely on inherited equality even though the instance data needed by that method were missing.
+179	reason	1	codegen Basic Token slots Matrix kwargs	The writer tentatively links the design of Token to supporting non-Basic objects. It is unclear whether the requirement survives.
+182	constraint	0	count_ops _matches_commutative _combine_inverse cancellations	The operation count comparison was interpreted as checking for cancellation after removing the exact part. The reliability of that check remained disputed.
+184	constraint	1	_combine_inverse matches Wild cancellation pattern introduce	Without a cancellation check the match can introduce an extra term, such as dividing by a symbol absent from the target. The general rule was still open.
+188	constraint	0	_eval_nseries logx None log x	Passing None for logx can produce log of x inside the series routine, even without an explicit argument to that effect.
+193	constraint	0	_tsolve rewrite exp solve sin tan NotImplementedError	At least one existing solver example, such as a sum of sine and tangent, depends on the exponential rewrite. The reply reports two failures on removal.
+198	contract	0	public HashMap DynArray getter InvalidType be2c59a604070c75212dca90beb4c33fed908c8b	A public mapping with dynamic array values should compile. The reply calls rejection a type checker bug while leaving the getter design open.

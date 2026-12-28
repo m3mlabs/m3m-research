@@ -1,0 +1,12 @@
+559	unrelated	-	G9 R1 L85	Erased parameter handling does not specify infix Unit arity despite an incidental arithmetic example.
+560	unrelated	-	G19 R1 L9	A typed anonymous template self is separate from printing a partial function as a call argument.
+561	unrelated	-	G8 R1 L49	Block comment stabilization does not constrain removing parentheses around a receiver.
+562	unrelated	-	G8 R1 L8	Generalizing mapMaybe does not choose which of two branches corresponds to true.
+563	pointer	-	G9 R1 L28	Leading infix recognition and caching token references share scanner machinery, but the infix change does not govern the lifetime of a cached next reference.
+564	pointer	-	G186 R1 L129	Preserving a ternary operator offers a formatting analogy. It does not define how a do statement should position while relative to its body.
+565	pointer	-	G54 R1 L16	Tuples can require recursive decoding as a Union member, but support for tuples does not settle how to filter parameterized members safely.
+566	unrelated	-	G19 R1 L56	A synthetic tuple preserving a parenthesized left term is distinct from the grammar for fields in a named tuple type.
+567	preserve	code	G50 R1 B3192 L44	Forwarding bad trailing input to the existing closer check keeps its comma hint. Consuming that junk in the generator loop could bypass the diagnostic.
+568	preserve	code	G40 R1 B235 L31	Configuring the shared encoder covers every document. Rewriting just the first parsed node to apply sequence indentation would leave later documents unformatted.
+569	unrelated	-	G69 R1 L17	Schema annotations restricting client access do not prescribe text conversion through convenience methods.
+570	unrelated	-	G251 R1 L49	Preserving side effects in import order has no bearing on removing parentheses around identifier receivers.

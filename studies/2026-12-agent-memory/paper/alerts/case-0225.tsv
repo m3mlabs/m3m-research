@@ -1,0 +1,12 @@
+225	preserve	code	G9 R1 B200 L86	Keep creating a usage plan even without local API keys. Requiring keys while switching the API identifier would suppress standalone plans.
+226	preserve	code	G100 R1 B557 B1224 L38 L40	A set of literals needs both unique items and the restricted value list. Replacing recursive item schema generation with a primitive type would lose the list.
+227	preserve	code	G26 R1 B8021 L293 L295	Keep the first backtick in the malformed character node after the word operator. Moving it into the command would also change token boundaries.
+228	revise	request	G54 R5 R7 L9	A repeated comma is misleadingly called a closing token. Naming the offending token gives the specific error.
+229	pointer	-	G138 R1 L107	Both route component properties to their destination. Updating template props does not identify the HTML properties for the outer node.
+230	unrelated	-	G26 R1 L231	An attached value satisfying an option has no bearing on locating a custom completion in an argument group.
+231	unrelated	-	G36 R1 L146	Channeling version output through an error type does not determine which matched values an override removes.
+232	pointer	-	G101 R1 L661 L662	Both round trip data through the file interface. Stimulus series handling does not determine whether to cache and reload specifications.
+233	preserve	request	G9 G22 R3 L9 L30	Reuse positional index restoration in the opposite direction. A keyword specific to the original type fails when the mapped function returns the other type.
+234	pointer	-	G18 R1 L129	Both format control flow over several lines. An if body brace rule does not determine the next loop keyword position.
+235	preserve	code	G211 R1 B305 L34 L37	Keep the module path intact and wrap the final name as a quoted symbol. Applying name lowering to the whole dot expression would lose qualification.
+236	pointer	-	G31 R1 L230	Both use the string parser. Disallowing tuple interpolation does not decide when to introduce a command macro.

@@ -1,0 +1,9 @@
+37	preserve	code	G16 G36 B1304 L99 L100 R1	Retain service identity when adding ALB and header mode to the generated name. Relying on function and stage with the new attributes alone reintroduces cross-service collisions.
+38	revise	request	G96 R2 R8 L19 L20	The tuple branch still generates an array of schemas even for identical types, invalid for OpenAPI here. Collapse that case to one schema.
+39	revise	request	G28 R2 R3 L8 L9	A child operator test loses its meaning once operators can carry identifier kind. Dropping the guard keeps unary dot processing active.
+40	revise	request	G121 G130 R2 R4 L9 L50 L51	Comparing hashes together lets the table hash decide ahead of the index sort key. Put the index key pair first or pagination can skip results.
+41	revise	discussion	G131 R46 R48 L8 L9	Starting the sum with the coefficient slice determines the wrong dimension order. Put the coordinate-shaped operand first.
+42	preserve	code	G22 G29 B184 B191 L12 L22 R1	Preserve per-subclass initialization inside the new discriminator hook or one class can reuse the mapped fields of another.
+43	preserve	code	G67 G69 B736 B737 L286 L287 R1	Carry the active dialect through the options object. Checking the options object itself against the OpenAPI enum would silently suppress the discriminator.
+44	preserve	code	G17 B197 B1431 L14 L15 R1	Retain the discriminator keyword when adding the class option for undeclared properties. Replacing the signature with only the new keyword would break existing subclass declarations.
+45	revise	code	G208 B3643 L28 L30 R1	Returning an existing multiline buffer directly omits the final segment. Append through the closing delimiter position before constructing the title.

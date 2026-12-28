@@ -1,0 +1,16 @@
+113	unrelated	-	G9 R1 L202	A row limit when displaying a dataset does not define in-place child updates.
+114	unrelated	-	G9 R1 L10	Choosing fields of a NumPy dtype does not determine the upper bound on a random variate.
+115	unrelated	-	G10 R1 L9	Unicode matching in regex strategies and registration of type strategies have different constraints.
+116	unrelated	-	G99 R1 L9	Thread confinement of cache entries gives no advice about which strategy to use for an enum.
+117	unrelated	-	G17 R1 L111	Parameterization of explicit examples does not govern whether a stateful invariant is printed.
+118	preserve	code	G229 R1 B789 L33 L35	Keep port name validation separate from the new merge setting. Allowing mergeable ports to bypass validation could admit an empty name again.
+119	pointer	-	G602 R1 L12	Table indexing appears in both, but single-cell access gives no rule for translating a slice through a region containing repeated indices.
+120	unrelated	-	G28 R1 L8	Restricting unknown object keys does not choose how to decode a declared NewType field.
+121	pointer	-	G30 R1 L21	Both recover multiline code after formatting. A macro exception after equals does not specify outdent handling for a leading infix operator.
+122	unrelated	-	G26 R1 L8	The precedence of configuration profiles is independent of the persistence setting for a drive.
+123	pointer	-	G9 R1 L41	Both can involve recursive strategies but handling a bound that names another type does not specify how to evaluate nested deferred objects.
+124	unrelated	-	G20 R1 L71	Reporting decorator errors to an asynchronous runner has no bearing on bytes available to a state machine.
+125	preserve	code	G10 G86 R1 B270 L38 L44	Keep error children while eliding parentheses. Discarding nodes marked as trivia indiscriminately can hide the first error needed for interactive continuation.
+126	pointer	-	G38 R1 L56	Both use decorated tests, but a handle on an invalid test does not decide which receiver argument to remove from a valid bound method.
+127	pointer	-	G30 R1 L97	Argument validation feeds both diagnostics but group lookup does not identify the allowed choices for an option.
+128	unrelated	-	G29 R1 L185	Parentheses around comments on an arrow function do not constrain the layout of a ternary operator.

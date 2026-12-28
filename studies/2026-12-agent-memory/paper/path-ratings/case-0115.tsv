@@ -1,0 +1,12 @@
+115	pointer	-	E1 G27 R1 L78	Both use function types, but matching polymorphic patterns gives no rule for erased argument modifiers.
+116	pointer	-	E1 G54 R1 L22	Sequence decoding touches elements without deciding when object conversion should skip an absent attribute.
+117	unrelated	-	E1 G64 R1 L107	An assignment requirement on constants does not constrain operator token identities.
+118	unrelated	-	E1 G29 R1 L214	Requiring parentheses around an interpolation and reclassifying operators in identifier positions are separate checks.
+119	preserve	code	E1 G24 G26 R1 B214 B216 L304 L312	Keep schema and definition caches per subclass as well as per option. A single shared options dictionary can leak a derived schema into its sibling.
+120	preserve	code	E1 G178 G185 R1 B927 L210 L227	Keep changed render functions effective as templates. Suppressing updates to every function prop to stabilize events could prevent a changed item renderer reaching the widget.
+121	unrelated	-	E1 G92 R1 L75	Star suffix recognition in a type cannot resolve a class-qualified export path.
+122	unrelated	-	E1 G9 R1 L107	Import grouping does not set quoting for object properties.
+123	pointer	-	E1 G27 R1 L127	Both concern resource cleanup after work, but ignoring absent pods does not say when to keep a volume for retries.
+124	pointer	-	E1 G9 R1 L47	Subcommands use short help, which does not determine the alignment width of mixed arguments.
+125	unrelated	-	E1 G24 R1 L27	Visibility of case class parameters and parentheses in postfix positions are distinct parser decisions.
+126	pointer	-	E1 G286 R1 L24	Both traverse matched arguments, but override removal does not establish which sources count as explicit input.

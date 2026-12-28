@@ -1,0 +1,7 @@
+105	visible	H20 C49 P34	Maintain separate real and complex implementations. Replacing the ordinary real tangent path is unnecessary with the two callbacks already shown.
+106	visible	H13 H14 C114 T14	An unknown pivot can require an indeterminate answer instead of false. The packet already shows this outcome in the pivot logic.
+107	none	H26 P47	Date serialization and primitive JSON mappings do not specify uniqueness or container type for sets.
+108	visible	H6 C105 P18 P19	Keep exact ratio conversion with the selected precision for ordinary input. The old formula remains visible for the finite branch.
+109	visible	H11 C128 P8 P12	The dimension is separate from the numeric scale. A replacement check should examine the second result as the visible tuple contract specifies.
+110	visible	H14 C117 P14	Preserve the half-integer test for a pure pi multiple. The old calculation is visible even though its fallback for other arguments changes.
+111	visible	H22 C97 C164 T135	Keep a separate inherited section when suppressing duplicate coordinates in the local listing. The current display logic already makes that distinction.

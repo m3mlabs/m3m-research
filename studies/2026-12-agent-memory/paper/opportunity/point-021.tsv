@@ -1,0 +1,7 @@
+21	none	H14 P16	The simplification of an even power relies on nonzero input and says nothing about choosing a side at zero for a signed limit.
+22	visible	H15 C55 P10	A Boolean on the right already avoids coefficient arithmetic. Reversal can reuse this orientation instead of extracting coefficients from a Boolean.
+23	visible	H16 C84 P19	Preserve the logarithmic reduction on a constant base while switching to the transformed expression. The packet already supplies this branch.
+24	visible	H39 C138 P9	The existing group length check uses a ValueError. Rejecting the empty case explicitly follows that convention rather than leaking StopIteration.
+25	visible	H13 C20 P33	The entry point supplies a default program name. Passing extra settings through must keep this name for completion as the existing call does.
+26	visible	H19 H21 C49 C51 P197	Full matrices include kinematics as well as dynamics. Returning only the dynamic forcing after choosing an implicit form would violate the displayed contract.
+27	visible	H20 C109 P11	The sorting measure counts nodes instead of operations. Counting a symbolic derivative order recursively respects the documented measure.

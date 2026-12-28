@@ -1,0 +1,12 @@
+523	unrelated	-	G9 R1 L100	Handling erased parameters does not delimit a match expression after an outdent.
+524	unrelated	-	G52 R1 L86	Accepting a qualified export path says nothing about erased parameters on construction.
+525	pointer	-	G95 R1 L25	Both use builds, but thread-local caching does not determine how to report an optional target.
+526	pointer	-	G25 R1 L11	Both interpret quotes through the character reader, but skipping spaces at a macro does not diagnose an invalid surrogate.
+527	unrelated	-	G20 R1 L9	Emitting type arguments in typeof does not govern which identifier or array parentheses can be removed.
+528	unrelated	-	G8 R1 L13	Index signature terminators impose no requirement on nested member parentheses.
+529	unrelated	-	G11 R1 L21	Auxiliary constructor parameter lists do not constrain applying types after an expression block.
+530	unrelated	-	G20 R1 L9	Counting valid scalar datetimes with a logical complement does not specify aggregation keyword handling on integer arrays.
+531	revise	request	G182 G189 R6 R19 L9	Choosing one position from the question mark would move a colon that originally opened a separate line. The two tokens now need separate choices.
+532	preserve	code	G33 R1 B316 L29	The scanner honors an already linked next token. Recomputing it by position alone would bypass the new synthetic end-of-line after an outdent.
+533	pointer	-	G17 R1 L13	Coarsening exposes both methods but custom reduction does not establish the status of auxiliary coordinates during construction.
+534	unrelated	-	G9 R1 L38	Parenthesizing a numeric receiver does not determine how to print a comment after a trailing comma.

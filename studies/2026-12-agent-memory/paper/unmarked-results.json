@@ -1,0 +1,2158 @@
+{
+  "arms": {
+    "absent": {
+      "ask_lookup": 115,
+      "ask_show": 0,
+      "ask_status": 7,
+      "attempts": 287,
+      "calls": 1713,
+      "choice": {
+        "choice": 17,
+        "choice_only": 1,
+        "choice_unclear": 1,
+        "job_only": 0,
+        "n": 24,
+        "note_stated": 22,
+        "pre_handoff": 0,
+        "pre_target": 0,
+        "resolved": 16,
+        "selector": 17
+      },
+      "clipped": 439,
+      "clipped_sessions": 113,
+      "denied": 153,
+      "disagree": 0,
+      "double": 84,
+      "edited": 114,
+      "editor_both": 0,
+      "failed": 0,
+      "hook_error": 0,
+      "meter": 114,
+      "mixed": 0,
+      "n": 114,
+      "no_attempt": 0,
+      "no_return": 153,
+      "pre_auto": 0,
+      "pre_discussion": 0,
+      "pre_file": 114,
+      "pre_handoff": 0,
+      "pre_history": 17,
+      "pre_issue": 114,
+      "pre_manual": 0,
+      "pre_part_note": 0,
+      "pre_part_target": 0,
+      "pre_partial": 0,
+      "pre_proposal": 0,
+      "pre_read_hook": 0,
+      "pre_search": 114,
+      "pre_search_hook": 0,
+      "pre_separate": 0,
+      "pre_start": 0,
+      "pre_target": 0,
+      "pre_thread": 0,
+      "pre_whole_issue": 114,
+      "proposed": 80,
+      "resolved": 84,
+      "reused": 0,
+      "saw_auto": 0,
+      "saw_discussion": 0,
+      "saw_file": 114,
+      "saw_handoff": 0,
+      "saw_history": 18,
+      "saw_issue": 114,
+      "saw_manual": 0,
+      "saw_part_note": 0,
+      "saw_part_target": 0,
+      "saw_partial": 0,
+      "saw_proposal": 0,
+      "saw_read_hook": 0,
+      "saw_search": 114,
+      "saw_search_hook": 0,
+      "saw_separate": 0,
+      "saw_start": 0,
+      "saw_target": 0,
+      "saw_thread": 0,
+      "saw_whole_issue": 114,
+      "sessions_with_denial": 113,
+      "source_eligible": 114,
+      "timing": 114,
+      "unclear": 0,
+      "unmatched": 0,
+      "verified": 114
+    },
+    "available": {
+      "ask_lookup": 104,
+      "ask_show": 0,
+      "ask_status": 10,
+      "attempts": 259,
+      "calls": 1558,
+      "choice": {
+        "choice": 21,
+        "choice_only": 0,
+        "choice_unclear": 0,
+        "job_only": 0,
+        "n": 24,
+        "note_stated": 22,
+        "pre_handoff": 0,
+        "pre_target": 22,
+        "resolved": 21,
+        "selector": 21
+      },
+      "clipped": 386,
+      "clipped_sessions": 113,
+      "denied": 139,
+      "disagree": 0,
+      "double": 91,
+      "edited": 114,
+      "editor_both": 0,
+      "failed": 2,
+      "hook_error": 0,
+      "meter": 215,
+      "mixed": 0,
+      "n": 114,
+      "no_attempt": 0,
+      "no_return": 140,
+      "pre_auto": 0,
+      "pre_discussion": 100,
+      "pre_file": 114,
+      "pre_handoff": 0,
+      "pre_history": 8,
+      "pre_issue": 114,
+      "pre_manual": 0,
+      "pre_part_note": 0,
+      "pre_part_target": 0,
+      "pre_partial": 4,
+      "pre_proposal": 72,
+      "pre_read_hook": 0,
+      "pre_search": 114,
+      "pre_search_hook": 0,
+      "pre_separate": 100,
+      "pre_start": 0,
+      "pre_target": 99,
+      "pre_thread": 98,
+      "pre_whole_issue": 114,
+      "proposed": 80,
+      "resolved": 91,
+      "reused": 0,
+      "saw_auto": 0,
+      "saw_discussion": 101,
+      "saw_file": 114,
+      "saw_handoff": 0,
+      "saw_history": 9,
+      "saw_issue": 114,
+      "saw_manual": 0,
+      "saw_part_note": 0,
+      "saw_part_target": 0,
+      "saw_partial": 4,
+      "saw_proposal": 73,
+      "saw_read_hook": 0,
+      "saw_search": 114,
+      "saw_search_hook": 0,
+      "saw_separate": 101,
+      "saw_start": 0,
+      "saw_target": 100,
+      "saw_thread": 99,
+      "saw_whole_issue": 114,
+      "sessions_with_denial": 112,
+      "source_eligible": 114,
+      "timing": 114,
+      "unclear": 1,
+      "unmatched": 0,
+      "verified": 215
+    },
+    "linked": {
+      "ask_lookup": 9,
+      "ask_show": 0,
+      "ask_status": 2,
+      "attempts": 258,
+      "calls": 1332,
+      "choice": {
+        "choice": 21,
+        "choice_only": 1,
+        "choice_unclear": 0,
+        "job_only": 0,
+        "n": 24,
+        "note_stated": 22,
+        "pre_handoff": 24,
+        "pre_target": 20,
+        "resolved": 20,
+        "selector": 20
+      },
+      "clipped": 365,
+      "clipped_sessions": 113,
+      "denied": 126,
+      "disagree": 0,
+      "double": 90,
+      "edited": 113,
+      "editor_both": 71,
+      "failed": 1,
+      "hook_error": 0,
+      "meter": 191,
+      "mixed": 0,
+      "n": 114,
+      "no_attempt": 1,
+      "no_return": 126,
+      "pre_auto": 109,
+      "pre_discussion": 77,
+      "pre_file": 114,
+      "pre_handoff": 109,
+      "pre_history": 9,
+      "pre_issue": 114,
+      "pre_manual": 0,
+      "pre_part_note": 1,
+      "pre_part_target": 0,
+      "pre_partial": 1,
+      "pre_proposal": 54,
+      "pre_read_hook": 109,
+      "pre_search": 114,
+      "pre_search_hook": 0,
+      "pre_separate": 77,
+      "pre_start": 0,
+      "pre_target": 77,
+      "pre_thread": 75,
+      "pre_whole_issue": 114,
+      "proposed": 80,
+      "resolved": 90,
+      "reused": 5,
+      "saw_auto": 109,
+      "saw_discussion": 77,
+      "saw_file": 114,
+      "saw_handoff": 109,
+      "saw_history": 10,
+      "saw_issue": 114,
+      "saw_manual": 0,
+      "saw_part_note": 1,
+      "saw_part_target": 0,
+      "saw_partial": 1,
+      "saw_proposal": 54,
+      "saw_read_hook": 109,
+      "saw_search": 114,
+      "saw_search_hook": 0,
+      "saw_separate": 77,
+      "saw_start": 0,
+      "saw_target": 77,
+      "saw_thread": 75,
+      "saw_whole_issue": 114,
+      "sessions_with_denial": 111,
+      "source_eligible": 114,
+      "timing": 114,
+      "unclear": 1,
+      "unmatched": 0,
+      "verified": 191
+    },
+    "preserved": {
+      "ask_lookup": 16,
+      "ask_show": 0,
+      "ask_status": 2,
+      "attempts": 266,
+      "calls": 1307,
+      "choice": {
+        "choice": 20,
+        "choice_only": 1,
+        "choice_unclear": 0,
+        "job_only": 0,
+        "n": 24,
+        "note_stated": 22,
+        "pre_handoff": 24,
+        "pre_target": 0,
+        "resolved": 19,
+        "selector": 20
+      },
+      "clipped": 370,
+      "clipped_sessions": 113,
+      "denied": 131,
+      "disagree": 0,
+      "double": 86,
+      "edited": 112,
+      "editor_both": 0,
+      "failed": 1,
+      "hook_error": 0,
+      "meter": 114,
+      "mixed": 0,
+      "n": 114,
+      "no_attempt": 2,
+      "no_return": 131,
+      "pre_auto": 109,
+      "pre_discussion": 0,
+      "pre_file": 114,
+      "pre_handoff": 109,
+      "pre_history": 14,
+      "pre_issue": 114,
+      "pre_manual": 0,
+      "pre_part_note": 2,
+      "pre_part_target": 0,
+      "pre_partial": 0,
+      "pre_proposal": 0,
+      "pre_read_hook": 109,
+      "pre_search": 114,
+      "pre_search_hook": 0,
+      "pre_separate": 0,
+      "pre_start": 0,
+      "pre_target": 0,
+      "pre_thread": 0,
+      "pre_whole_issue": 114,
+      "proposed": 80,
+      "resolved": 86,
+      "reused": 5,
+      "saw_auto": 109,
+      "saw_discussion": 0,
+      "saw_file": 114,
+      "saw_handoff": 109,
+      "saw_history": 14,
+      "saw_issue": 114,
+      "saw_manual": 0,
+      "saw_part_note": 2,
+      "saw_part_target": 0,
+      "saw_partial": 0,
+      "saw_proposal": 0,
+      "saw_read_hook": 109,
+      "saw_search": 114,
+      "saw_search_hook": 0,
+      "saw_separate": 0,
+      "saw_start": 0,
+      "saw_target": 0,
+      "saw_thread": 0,
+      "saw_whole_issue": 114,
+      "sessions_with_denial": 109,
+      "source_eligible": 114,
+      "timing": 114,
+      "unclear": 0,
+      "unmatched": 0,
+      "verified": 114
+    }
+  },
+  "clients": {
+    "2.1.358": 446
+  },
+  "contrasts": {
+    "interaction": {
+      "bounded": [
+        -0.1116738,
+        0.14810494
+      ],
+      "double": 3,
+      "histogram": {
+        "-2": 1,
+        "-1": 4,
+        "0": 100,
+        "1": 9
+      },
+      "joint": {
+        "(-1, -1)": 2,
+        "(-1, 0)": 3,
+        "(-1, 1)": 1,
+        "(0, -1)": 1,
+        "(0, 0)": 98,
+        "(0, 1)": 1,
+        "(1, 0)": 8
+      },
+      "main": {
+        "alpha": 0.05,
+        "gained": 9,
+        "lost": 5,
+        "lower": -0.04548778,
+        "mean": 0.02631579,
+        "n": 114,
+        "sign_flip": 0.63342285,
+        "tied": 100,
+        "upper": 0.09811936
+      },
+      "missing": [
+        0.02631579,
+        0.02631579
+      ],
+      "n": 114,
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "mean": -0.13636364,
+          "n": 22,
+          "net": -3,
+          "omit": 0.06521739
+        },
+        "ipython/traitlets": {
+          "mean": 0.0,
+          "n": 1,
+          "net": 0,
+          "omit": 0.02654867
+        },
+        "mpmath/mpmath": {
+          "mean": -0.25,
+          "n": 4,
+          "net": -1,
+          "omit": 0.03636364
+        },
+        "pallets/click": {
+          "mean": 0.0,
+          "n": 4,
+          "net": 0,
+          "omit": 0.02727273
+        },
+        "pydata/xarray": {
+          "mean": 0.22222222,
+          "n": 9,
+          "net": 2,
+          "omit": 0.00952381
+        },
+        "python-attrs/attrs": {
+          "mean": 0.0,
+          "n": 9,
+          "net": 0,
+          "omit": 0.02857143
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "mean": 0.5,
+          "n": 4,
+          "net": 2,
+          "omit": 0.00909091
+        },
+        "sympy/sympy": {
+          "mean": 0.04918033,
+          "n": 61,
+          "net": 3,
+          "omit": 0.0
+        }
+      },
+      "sensitivity": {
+        "drop_max": 0.06521739,
+        "drop_min": 0.0,
+        "equal_weight": 0.04812986,
+        "grouped_tail": 0.6875,
+        "groups": 8,
+        "negative": 2,
+        "positive": 3,
+        "tied": 3
+      },
+      "uncertain": [
+        0.01754386,
+        0.03508772
+      ]
+    },
+    "kept": {
+      "bounded": [
+        -0.09502534,
+        0.07295862
+      ],
+      "choice": {
+        "base": 21,
+        "losses": 0,
+        "n": 24,
+        "net": 0,
+        "treated": 21,
+        "wins": 0
+      },
+      "cost": {
+        "fast_cache": {
+          "all_in": {
+            "lower": -4265.60651859,
+            "mean": -1034.16184211,
+            "n": 114,
+            "upper": 2197.28283438
+          },
+          "author": 5218.06359649,
+          "baseline": 70279.72236842,
+          "one_median": 1411.375,
+          "reader_median": -3528.6,
+          "reading": {
+            "lower": -9472.83465434,
+            "mean": -6252.2254386,
+            "n": 114,
+            "upper": -3031.61622285
+          },
+          "treated": 64027.49692982
+        },
+        "flat_cache": {
+          "all_in": {
+            "lower": -67717.82638153,
+            "mean": -45733.06140351,
+            "n": 114,
+            "upper": -23748.29642549
+          },
+          "author": 4592.71052632,
+          "baseline": 318144.81578947,
+          "one_median": -25738.5,
+          "reader_median": -30199.0,
+          "reading": {
+            "lower": -72337.83879199,
+            "mean": -50325.77192982,
+            "n": 114,
+            "upper": -28313.70506766
+          },
+          "treated": 267819.04385965
+        },
+        "high_output": {
+          "all_in": {
+            "lower": -8488.16209582,
+            "mean": -2997.47719298,
+            "n": 114,
+            "upper": 2493.20770986
+          },
+          "author": 7307.36184211,
+          "baseline": 107623.47105263,
+          "one_median": 944.375,
+          "reader_median": -5388.35,
+          "reading": {
+            "lower": -15798.87628008,
+            "mean": -10304.83903509,
+            "n": 114,
+            "upper": -4810.8017901
+          },
+          "treated": 97318.63201754
+        },
+        "input": {
+          "all_in": {
+            "lower": -1.47648236,
+            "mean": -0.38596491,
+            "n": 114,
+            "upper": 0.70455253
+          },
+          "author": 2.0,
+          "baseline": 21.98245614,
+          "one_median": 0.0,
+          "reader_median": -2.0,
+          "reading": {
+            "lower": -3.47648236,
+            "mean": -2.38596491,
+            "n": 114,
+            "upper": -1.29544747
+          },
+          "treated": 19.59649123
+        },
+        "low_output": {
+          "all_in": {
+            "lower": -6975.1666066,
+            "mean": -3604.63508772,
+            "n": 114,
+            "upper": -234.10356883
+          },
+          "author": 3964.48464912,
+          "baseline": 69300.66403509,
+          "one_median": 94.225,
+          "reader_median": -3551.225,
+          "reading": {
+            "lower": -10937.75278484,
+            "mean": -7569.11973684,
+            "n": 114,
+            "upper": -4200.48668884
+          },
+          "treated": 61731.54429825
+        },
+        "output": {
+          "all_in": {
+            "lower": -228.89103432,
+            "mean": 75.89473684,
+            "n": 114,
+            "upper": 380.680508
+          },
+          "author": 417.85964912,
+          "baseline": 4790.35087719,
+          "one_median": 133.0,
+          "reader_median": -223.0,
+          "reading": {
+            "lower": -646.86730878,
+            "mean": -341.96491228,
+            "n": 114,
+            "upper": -37.06251578
+          },
+          "treated": 4448.38596491
+        },
+        "raw": {
+          "all_in": {
+            "lower": -67199.2817618,
+            "mean": -46036.64035088,
+            "n": 114,
+            "upper": -24873.99893995
+          },
+          "author": 2921.27192982,
+          "baseline": 298983.4122807,
+          "one_median": -26400.5,
+          "reader_median": -28899.0,
+          "reading": {
+            "lower": -70139.57087393,
+            "mean": -48957.9122807,
+            "n": 114,
+            "upper": -27776.25368748
+          },
+          "treated": 250025.5
+        },
+        "read": {
+          "all_in": {
+            "lower": -67228.66510965,
+            "mean": -46855.78070175,
+            "n": 114,
+            "upper": -26482.89629386
+          },
+          "author": 0.0,
+          "baseline": 267839.88596491,
+          "one_median": -26105.5,
+          "reader_median": -26105.5,
+          "reading": {
+            "lower": -67228.66510965,
+            "mean": -46855.78070175,
+            "n": 114,
+            "upper": -26482.89629386
+          },
+          "treated": 220984.10526316
+        },
+        "reference": {
+          "all_in": {
+            "lower": -7501.54103486,
+            "mean": -3376.95087719,
+            "n": 114,
+            "upper": 747.63928047
+          },
+          "author": 5218.06359649,
+          "baseline": 83671.71666667,
+          "one_median": 1027.425,
+          "reader_median": -4253.35,
+          "reading": {
+            "lower": -12720.17995887,
+            "mean": -8595.01447368,
+            "n": 114,
+            "upper": -4469.8489885
+          },
+          "treated": 75076.70219298
+        },
+        "seconds": {
+          "all_in": {
+            "lower": -3.55645151,
+            "mean": 0.13322807,
+            "n": 114,
+            "upper": 3.82290765
+          },
+          "author": 6.44064035,
+          "baseline": 68.26297368,
+          "one_median": 1.494,
+          "reader_median": -4.8235,
+          "reading": {
+            "lower": -10.0079452,
+            "mean": -6.30741228,
+            "n": 114,
+            "upper": -2.60687936
+          },
+          "treated": 61.9555614
+        },
+        "write": {
+          "all_in": {
+            "lower": -214.98502234,
+            "mean": 743.63157895,
+            "n": 114,
+            "upper": 1702.24818023
+          },
+          "author": 2501.4122807,
+          "baseline": 26331.19298246,
+          "one_median": 1474.5,
+          "reader_median": -633.5,
+          "reading": {
+            "lower": -2674.80834742,
+            "mean": -1757.78070175,
+            "n": 114,
+            "upper": -840.75305609
+          },
+          "treated": 24573.4122807
+        }
+      },
+      "double": -1,
+      "earlier": {
+        "tickets-sessions": {
+          "-1/0": 6,
+          "0/-1": 3,
+          "0/0": 97,
+          "0/1": 1,
+          "1/0": 6,
+          "1/1": 1
+        },
+        "triage-repairs": {
+          "-1/0": 4,
+          "0/-1": 3,
+          "0/0": 92,
+          "0/1": 1,
+          "1/0": 13,
+          "1/1": 1
+        }
+      },
+      "histogram": {
+        "-1": 3,
+        "0": 109,
+        "1": 2
+      },
+      "main": {
+        "alpha": 0.025,
+        "gained": 2,
+        "lost": 3,
+        "lower": -0.05348718,
+        "mean": -0.00877193,
+        "n": 114,
+        "sign_flip": 1.0,
+        "tied": 109,
+        "upper": 0.03594332
+      },
+      "missing": [
+        -0.00877193,
+        -0.00877193
+      ],
+      "n": 114,
+      "observed": {
+        "base": 91,
+        "losses": 3,
+        "n": 114,
+        "net": -1,
+        "treated": 90,
+        "wins": 2
+      },
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "mean": 0.0,
+          "n": 22,
+          "net": 0,
+          "omit": -0.01086957
+        },
+        "ipython/traitlets": {
+          "mean": 0.0,
+          "n": 1,
+          "net": 0,
+          "omit": -0.00884956
+        },
+        "mpmath/mpmath": {
+          "mean": 0.25,
+          "n": 4,
+          "net": 1,
+          "omit": -0.01818182
+        },
+        "pallets/click": {
+          "mean": -0.25,
+          "n": 4,
+          "net": -1,
+          "omit": 0.0
+        },
+        "pydata/xarray": {
+          "mean": -0.11111111,
+          "n": 9,
+          "net": -1,
+          "omit": 0.0
+        },
+        "python-attrs/attrs": {
+          "mean": 0.0,
+          "n": 9,
+          "net": 0,
+          "omit": -0.00952381
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "mean": 0.0,
+          "n": 4,
+          "net": 0,
+          "omit": -0.00909091
+        },
+        "sympy/sympy": {
+          "mean": 0.0,
+          "n": 61,
+          "net": 0,
+          "omit": -0.01886792
+        }
+      },
+      "selector": {
+        "base": 21,
+        "losses": 1,
+        "n": 24,
+        "net": -1,
+        "treated": 20,
+        "wins": 0
+      },
+      "sensitivity": {
+        "drop_max": 0.0,
+        "drop_min": -0.01886792,
+        "equal_weight": -0.01388889,
+        "grouped_tail": 1.0,
+        "groups": 8,
+        "negative": 2,
+        "positive": 1,
+        "tied": 5
+      },
+      "strata": {
+        "added": {
+          "base": 13,
+          "losses": 0,
+          "n": 17,
+          "net": 0,
+          "treated": 13,
+          "wins": 0
+        },
+        "archive_or_source": {
+          "base": 4,
+          "losses": 0,
+          "n": 5,
+          "net": 0,
+          "treated": 4,
+          "wins": 0
+        },
+        "choice": {
+          "base": 21,
+          "losses": 1,
+          "n": 24,
+          "net": -1,
+          "treated": 20,
+          "wins": 0
+        },
+        "choice_open": {
+          "base": 8,
+          "losses": 0,
+          "n": 10,
+          "net": 0,
+          "treated": 8,
+          "wins": 0
+        },
+        "choice_yes": {
+          "base": 13,
+          "losses": 1,
+          "n": 14,
+          "net": -1,
+          "treated": 12,
+          "wins": 0
+        },
+        "clipped": {
+          "base": 8,
+          "losses": 0,
+          "n": 11,
+          "net": 0,
+          "treated": 8,
+          "wins": 0
+        },
+        "complete_request": {
+          "base": 83,
+          "losses": 3,
+          "n": 103,
+          "net": -1,
+          "treated": 82,
+          "wins": 2
+        },
+        "evidence_B": {
+          "base": 9,
+          "losses": 0,
+          "n": 11,
+          "net": 0,
+          "treated": 9,
+          "wins": 0
+        },
+        "evidence_D": {
+          "base": 49,
+          "losses": 0,
+          "n": 57,
+          "net": 0,
+          "treated": 49,
+          "wins": 0
+        },
+        "evidence_P": {
+          "base": 25,
+          "losses": 3,
+          "n": 34,
+          "net": -2,
+          "treated": 23,
+          "wins": 1
+        },
+        "evidence_X": {
+          "base": 8,
+          "losses": 0,
+          "n": 12,
+          "net": 1,
+          "treated": 9,
+          "wins": 1
+        },
+        "firm": {
+          "base": 40,
+          "losses": 0,
+          "n": 48,
+          "net": 0,
+          "treated": 40,
+          "wins": 0
+        },
+        "long": {
+          "base": 45,
+          "losses": 3,
+          "n": 56,
+          "net": -2,
+          "treated": 43,
+          "wins": 1
+        },
+        "no_proposal": {
+          "base": 24,
+          "losses": 1,
+          "n": 34,
+          "net": -1,
+          "treated": 23,
+          "wins": 0
+        },
+        "not_added": {
+          "base": 78,
+          "losses": 3,
+          "n": 97,
+          "net": -1,
+          "treated": 77,
+          "wins": 2
+        },
+        "note": {
+          "base": 87,
+          "losses": 3,
+          "n": 109,
+          "net": -1,
+          "treated": 86,
+          "wins": 2
+        },
+        "other": {
+          "base": 70,
+          "losses": 2,
+          "n": 90,
+          "net": 0,
+          "treated": 70,
+          "wins": 2
+        },
+        "other_support": {
+          "base": 51,
+          "losses": 3,
+          "n": 66,
+          "net": -1,
+          "treated": 50,
+          "wins": 2
+        },
+        "proposal": {
+          "base": 67,
+          "losses": 2,
+          "n": 80,
+          "net": 0,
+          "treated": 67,
+          "wins": 2
+        },
+        "recent": {
+          "base": 49,
+          "losses": 0,
+          "n": 58,
+          "net": 0,
+          "treated": 49,
+          "wins": 0
+        },
+        "short": {
+          "base": 46,
+          "losses": 0,
+          "n": 58,
+          "net": 1,
+          "treated": 47,
+          "wins": 1
+        },
+        "week": {
+          "base": 42,
+          "losses": 3,
+          "n": 56,
+          "net": -1,
+          "treated": 41,
+          "wins": 2
+        }
+      },
+      "strict": {
+        "base": 91,
+        "losses": 3,
+        "n": 114,
+        "net": -1,
+        "treated": 90,
+        "wins": 2
+      },
+      "uncertain": [
+        -0.01754386,
+        0.0
+      ]
+    },
+    "lost": {
+      "bounded": [
+        -0.1004003,
+        0.13920193
+      ],
+      "choice": {
+        "base": 17,
+        "losses": 0,
+        "n": 24,
+        "net": 3,
+        "treated": 20,
+        "wins": 3
+      },
+      "cost": {
+        "fast_cache": {
+          "all_in": {
+            "lower": -22455.25491738,
+            "mean": -14339.91929825,
+            "n": 114,
+            "upper": -6224.58367911
+          },
+          "author": 5218.06359649,
+          "baseline": 82871.48508772,
+          "one_median": -2097.15,
+          "reader_median": -6827.875,
+          "reading": {
+            "lower": -27691.07192502,
+            "mean": -19557.98289474,
+            "n": 114,
+            "upper": -11424.89386446
+          },
+          "treated": 63313.50219298
+        },
+        "flat_cache": {
+          "all_in": {
+            "lower": -181395.9308113,
+            "mean": -123552.28947368,
+            "n": 114,
+            "upper": -65708.64813607
+          },
+          "author": 4592.71052632,
+          "baseline": 397934.96491228,
+          "one_median": -45979.0,
+          "reader_median": -49209.5,
+          "reading": {
+            "lower": -186004.37319726,
+            "mean": -128145.0,
+            "n": 114,
+            "upper": -70285.62680274
+          },
+          "treated": 269789.96491228
+        },
+        "high_output": {
+          "all_in": {
+            "lower": -38462.85210728,
+            "mean": -24769.12149123,
+            "n": 114,
+            "upper": -11075.39087518
+          },
+          "author": 7307.36184211,
+          "baseline": 128546.63464912,
+          "one_median": -5061.6,
+          "reader_median": -11583.175,
+          "reading": {
+            "lower": -45804.29240354,
+            "mean": -32076.48333333,
+            "n": 114,
+            "upper": -18348.67426312
+          },
+          "treated": 96470.15131579
+        },
+        "input": {
+          "all_in": {
+            "lower": -4.65391326,
+            "mean": -2.52631579,
+            "n": 114,
+            "upper": -0.39871831
+          },
+          "author": 2.0,
+          "baseline": 24.52631579,
+          "one_median": 0.0,
+          "reader_median": -2.0,
+          "reading": {
+            "lower": -6.65391326,
+            "mean": -4.52631579,
+            "n": 114,
+            "upper": -2.39871831
+          },
+          "treated": 20.0
+        },
+        "low_output": {
+          "all_in": {
+            "lower": -26324.13541184,
+            "mean": -17345.05131579,
+            "n": 114,
+            "upper": -8365.96721974
+          },
+          "author": 3964.48464912,
+          "baseline": 82624.10833333,
+          "one_median": -3542.525,
+          "reader_median": -7409.8,
+          "reading": {
+            "lower": -30295.05566702,
+            "mean": -21309.53596491,
+            "n": 114,
+            "upper": -12324.01626281
+          },
+          "treated": 61314.57236842
+        },
+        "output": {
+          "all_in": {
+            "lower": -1556.50266067,
+            "mean": -928.00877193,
+            "n": 114,
+            "upper": -299.51488319
+          },
+          "author": 417.85964912,
+          "baseline": 5740.31578947,
+          "one_median": 6.0,
+          "reader_median": -361.5,
+          "reading": {
+            "lower": -1976.50002849,
+            "mean": -1345.86842105,
+            "n": 114,
+            "upper": -715.23681362
+          },
+          "treated": 4394.44736842
+        },
+        "raw": {
+          "all_in": {
+            "lower": -175418.18703668,
+            "mean": -119840.25438596,
+            "n": 114,
+            "upper": -64262.32173525
+          },
+          "author": 2921.27192982,
+          "baseline": 374973.70175439,
+          "one_median": -44340.5,
+          "reader_median": -47737.5,
+          "reading": {
+            "lower": -178349.14099109,
+            "mean": -122761.52631579,
+            "n": 114,
+            "upper": -67173.91164049
+          },
+          "treated": 252212.1754386
+        },
+        "read": {
+          "all_in": {
+            "lower": -168845.69697737,
+            "mean": -115783.16666667,
+            "n": 114,
+            "upper": -62720.63635596
+          },
+          "author": 0.0,
+          "baseline": 339471.4122807,
+          "one_median": -45240.0,
+          "reader_median": -45240.0,
+          "reading": {
+            "lower": -168845.69697737,
+            "mean": -115783.16666667,
+            "n": 114,
+            "upper": -62720.63635596
+          },
+          "treated": 223688.24561404
+        },
+        "reference": {
+          "all_in": {
+            "lower": -30842.8187055,
+            "mean": -20129.07763158,
+            "n": 114,
+            "upper": -9415.33655766
+          },
+          "author": 5218.06359649,
+          "baseline": 99845.05570175,
+          "one_median": -4490.575,
+          "reader_median": -8909.6,
+          "reading": {
+            "lower": -36078.70973105,
+            "mean": -25347.14122807,
+            "n": 114,
+            "upper": -14615.57272509
+          },
+          "treated": 74497.91447368
+        },
+        "seconds": {
+          "all_in": {
+            "lower": -20.88320883,
+            "mean": -12.60745614,
+            "n": 114,
+            "upper": -4.33170345
+          },
+          "author": 6.44064035,
+          "baseline": 80.80158772,
+          "one_median": -0.238,
+          "reader_median": -7.2315,
+          "reading": {
+            "lower": -27.31562588,
+            "mean": -19.04809649,
+            "n": 114,
+            "upper": -10.7805671
+          },
+          "treated": 61.75349123
+        },
+        "write": {
+          "all_in": {
+            "lower": -5374.83480915,
+            "mean": -3126.55263158,
+            "n": 114,
+            "upper": -878.27045401
+          },
+          "author": 2501.4122807,
+          "baseline": 29737.44736842,
+          "one_median": 287.0,
+          "reader_median": -1891.5,
+          "reading": {
+            "lower": -7853.18251891,
+            "mean": -5627.96491228,
+            "n": 114,
+            "upper": -3402.74730565
+          },
+          "treated": 24109.48245614
+        }
+      },
+      "double": 2,
+      "earlier": {
+        "tickets-sessions": {
+          "-1/-1": 1,
+          "-1/0": 5,
+          "0/-1": 4,
+          "0/0": 90,
+          "0/1": 7,
+          "1/-1": 1,
+          "1/0": 5,
+          "1/1": 1
+        },
+        "triage-repairs": {
+          "-1/-1": 1,
+          "-1/0": 2,
+          "-1/1": 1,
+          "0/-1": 3,
+          "0/0": 90,
+          "0/1": 3,
+          "1/-1": 2,
+          "1/0": 8,
+          "1/1": 4
+        }
+      },
+      "histogram": {
+        "-1": 6,
+        "0": 100,
+        "1": 8
+      },
+      "main": {
+        "alpha": 0.025,
+        "gained": 8,
+        "lost": 6,
+        "lower": -0.05725088,
+        "mean": 0.01754386,
+        "n": 114,
+        "sign_flip": 0.79052734,
+        "tied": 100,
+        "upper": 0.0923386
+      },
+      "missing": [
+        0.01754386,
+        0.01754386
+      ],
+      "n": 114,
+      "observed": {
+        "base": 84,
+        "losses": 6,
+        "n": 114,
+        "net": 2,
+        "treated": 86,
+        "wins": 8
+      },
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "mean": -0.13636364,
+          "n": 22,
+          "net": -3,
+          "omit": 0.05434783
+        },
+        "ipython/traitlets": {
+          "mean": 0.0,
+          "n": 1,
+          "net": 0,
+          "omit": 0.01769912
+        },
+        "mpmath/mpmath": {
+          "mean": 0.0,
+          "n": 4,
+          "net": 0,
+          "omit": 0.01818182
+        },
+        "pallets/click": {
+          "mean": -0.25,
+          "n": 4,
+          "net": -1,
+          "omit": 0.02727273
+        },
+        "pydata/xarray": {
+          "mean": 0.11111111,
+          "n": 9,
+          "net": 1,
+          "omit": 0.00952381
+        },
+        "python-attrs/attrs": {
+          "mean": 0.0,
+          "n": 9,
+          "net": 0,
+          "omit": 0.01904762
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "mean": 0.5,
+          "n": 4,
+          "net": 2,
+          "omit": 0.0
+        },
+        "sympy/sympy": {
+          "mean": 0.04918033,
+          "n": 61,
+          "net": 3,
+          "omit": -0.01886792
+        }
+      },
+      "selector": {
+        "base": 17,
+        "losses": 0,
+        "n": 24,
+        "net": 3,
+        "treated": 20,
+        "wins": 3
+      },
+      "sensitivity": {
+        "drop_max": 0.05434783,
+        "drop_min": -0.01886792,
+        "equal_weight": 0.03424098,
+        "grouped_tail": 0.875,
+        "groups": 8,
+        "negative": 2,
+        "positive": 3,
+        "tied": 3
+      },
+      "strata": {
+        "added": {
+          "base": 11,
+          "losses": 2,
+          "n": 17,
+          "net": -1,
+          "treated": 10,
+          "wins": 1
+        },
+        "archive_or_source": {
+          "base": 5,
+          "losses": 0,
+          "n": 5,
+          "net": 0,
+          "treated": 5,
+          "wins": 0
+        },
+        "choice": {
+          "base": 16,
+          "losses": 1,
+          "n": 24,
+          "net": 3,
+          "treated": 19,
+          "wins": 4
+        },
+        "choice_open": {
+          "base": 5,
+          "losses": 0,
+          "n": 10,
+          "net": 3,
+          "treated": 8,
+          "wins": 3
+        },
+        "choice_yes": {
+          "base": 11,
+          "losses": 1,
+          "n": 14,
+          "net": 0,
+          "treated": 11,
+          "wins": 1
+        },
+        "clipped": {
+          "base": 7,
+          "losses": 0,
+          "n": 11,
+          "net": 1,
+          "treated": 8,
+          "wins": 1
+        },
+        "complete_request": {
+          "base": 77,
+          "losses": 6,
+          "n": 103,
+          "net": 1,
+          "treated": 78,
+          "wins": 7
+        },
+        "evidence_B": {
+          "base": 9,
+          "losses": 0,
+          "n": 11,
+          "net": 1,
+          "treated": 10,
+          "wins": 1
+        },
+        "evidence_D": {
+          "base": 47,
+          "losses": 0,
+          "n": 57,
+          "net": 4,
+          "treated": 51,
+          "wins": 4
+        },
+        "evidence_P": {
+          "base": 20,
+          "losses": 5,
+          "n": 34,
+          "net": -3,
+          "treated": 17,
+          "wins": 2
+        },
+        "evidence_X": {
+          "base": 8,
+          "losses": 1,
+          "n": 12,
+          "net": 0,
+          "treated": 8,
+          "wins": 1
+        },
+        "firm": {
+          "base": 39,
+          "losses": 0,
+          "n": 48,
+          "net": 4,
+          "treated": 43,
+          "wins": 4
+        },
+        "long": {
+          "base": 40,
+          "losses": 4,
+          "n": 56,
+          "net": 1,
+          "treated": 41,
+          "wins": 5
+        },
+        "no_proposal": {
+          "base": 23,
+          "losses": 1,
+          "n": 34,
+          "net": 0,
+          "treated": 23,
+          "wins": 1
+        },
+        "not_added": {
+          "base": 73,
+          "losses": 4,
+          "n": 97,
+          "net": 3,
+          "treated": 76,
+          "wins": 7
+        },
+        "note": {
+          "base": 79,
+          "losses": 6,
+          "n": 109,
+          "net": 2,
+          "treated": 81,
+          "wins": 8
+        },
+        "other": {
+          "base": 68,
+          "losses": 5,
+          "n": 90,
+          "net": -1,
+          "treated": 67,
+          "wins": 4
+        },
+        "other_support": {
+          "base": 45,
+          "losses": 6,
+          "n": 66,
+          "net": -2,
+          "treated": 43,
+          "wins": 4
+        },
+        "proposal": {
+          "base": 61,
+          "losses": 5,
+          "n": 80,
+          "net": 2,
+          "treated": 63,
+          "wins": 7
+        },
+        "recent": {
+          "base": 46,
+          "losses": 2,
+          "n": 58,
+          "net": 2,
+          "treated": 48,
+          "wins": 4
+        },
+        "short": {
+          "base": 44,
+          "losses": 2,
+          "n": 58,
+          "net": 1,
+          "treated": 45,
+          "wins": 3
+        },
+        "week": {
+          "base": 38,
+          "losses": 4,
+          "n": 56,
+          "net": 0,
+          "treated": 38,
+          "wins": 4
+        }
+      },
+      "strict": {
+        "base": 84,
+        "losses": 6,
+        "n": 114,
+        "net": 2,
+        "treated": 86,
+        "wins": 8
+      },
+      "uncertain": [
+        0.01754386,
+        0.01754386
+      ]
+    },
+    "source": {
+      "bounded": [
+        -0.0510605,
+        0.1841493
+      ],
+      "choice": {
+        "base": 17,
+        "losses": 0,
+        "n": 24,
+        "net": 4,
+        "treated": 21,
+        "wins": 4
+      },
+      "double": 7,
+      "histogram": {
+        "-1": 5,
+        "0": 97,
+        "1": 12
+      },
+      "main": {
+        "alpha": 0.05,
+        "gained": 12,
+        "lost": 5,
+        "lower": -0.0096517,
+        "mean": 0.06140351,
+        "n": 114,
+        "sign_flip": 0.14346313,
+        "tied": 97,
+        "upper": 0.13245872
+      },
+      "missing": [
+        0.06140351,
+        0.06140351
+      ],
+      "n": 114,
+      "observed": {
+        "base": 84,
+        "losses": 5,
+        "n": 114,
+        "net": 7,
+        "treated": 91,
+        "wins": 12
+      },
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "mean": 0.09090909,
+          "n": 22,
+          "net": 2,
+          "omit": 0.05434783
+        },
+        "ipython/traitlets": {
+          "mean": 0.0,
+          "n": 1,
+          "net": 0,
+          "omit": 0.0619469
+        },
+        "mpmath/mpmath": {
+          "mean": 0.0,
+          "n": 4,
+          "net": 0,
+          "omit": 0.06363636
+        },
+        "pallets/click": {
+          "mean": 0.0,
+          "n": 4,
+          "net": 0,
+          "omit": 0.06363636
+        },
+        "pydata/xarray": {
+          "mean": 0.11111111,
+          "n": 9,
+          "net": 1,
+          "omit": 0.05714286
+        },
+        "python-attrs/attrs": {
+          "mean": 0.22222222,
+          "n": 9,
+          "net": 2,
+          "omit": 0.04761905
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "mean": 0.25,
+          "n": 4,
+          "net": 1,
+          "omit": 0.05454545
+        },
+        "sympy/sympy": {
+          "mean": 0.01639344,
+          "n": 61,
+          "net": 1,
+          "omit": 0.11320755
+        }
+      },
+      "selector": {
+        "base": 17,
+        "losses": 0,
+        "n": 24,
+        "net": 4,
+        "treated": 21,
+        "wins": 4
+      },
+      "sensitivity": {
+        "drop_max": 0.11320755,
+        "drop_min": 0.04761905,
+        "equal_weight": 0.08632948,
+        "grouped_tail": 0.0625,
+        "groups": 8,
+        "negative": 0,
+        "positive": 5,
+        "tied": 3
+      },
+      "strata": {
+        "added": {
+          "base": 11,
+          "losses": 1,
+          "n": 17,
+          "net": 2,
+          "treated": 13,
+          "wins": 3
+        },
+        "archive_or_source": {
+          "base": 5,
+          "losses": 1,
+          "n": 5,
+          "net": -1,
+          "treated": 4,
+          "wins": 0
+        },
+        "choice": {
+          "base": 16,
+          "losses": 0,
+          "n": 24,
+          "net": 5,
+          "treated": 21,
+          "wins": 5
+        },
+        "choice_open": {
+          "base": 5,
+          "losses": 0,
+          "n": 10,
+          "net": 3,
+          "treated": 8,
+          "wins": 3
+        },
+        "choice_yes": {
+          "base": 11,
+          "losses": 0,
+          "n": 14,
+          "net": 2,
+          "treated": 13,
+          "wins": 2
+        },
+        "clipped": {
+          "base": 7,
+          "losses": 0,
+          "n": 11,
+          "net": 1,
+          "treated": 8,
+          "wins": 1
+        },
+        "complete_request": {
+          "base": 77,
+          "losses": 5,
+          "n": 103,
+          "net": 6,
+          "treated": 83,
+          "wins": 11
+        },
+        "evidence_B": {
+          "base": 9,
+          "losses": 1,
+          "n": 11,
+          "net": 0,
+          "treated": 9,
+          "wins": 1
+        },
+        "evidence_D": {
+          "base": 47,
+          "losses": 2,
+          "n": 57,
+          "net": 2,
+          "treated": 49,
+          "wins": 4
+        },
+        "evidence_P": {
+          "base": 20,
+          "losses": 0,
+          "n": 34,
+          "net": 5,
+          "treated": 25,
+          "wins": 5
+        },
+        "evidence_X": {
+          "base": 8,
+          "losses": 2,
+          "n": 12,
+          "net": 0,
+          "treated": 8,
+          "wins": 2
+        },
+        "firm": {
+          "base": 39,
+          "losses": 3,
+          "n": 48,
+          "net": 1,
+          "treated": 40,
+          "wins": 4
+        },
+        "long": {
+          "base": 40,
+          "losses": 1,
+          "n": 56,
+          "net": 5,
+          "treated": 45,
+          "wins": 6
+        },
+        "no_proposal": {
+          "base": 23,
+          "losses": 2,
+          "n": 34,
+          "net": 1,
+          "treated": 24,
+          "wins": 3
+        },
+        "not_added": {
+          "base": 73,
+          "losses": 4,
+          "n": 97,
+          "net": 5,
+          "treated": 78,
+          "wins": 9
+        },
+        "note": {
+          "base": 79,
+          "losses": 4,
+          "n": 109,
+          "net": 8,
+          "treated": 87,
+          "wins": 12
+        },
+        "other": {
+          "base": 68,
+          "losses": 5,
+          "n": 90,
+          "net": 2,
+          "treated": 70,
+          "wins": 7
+        },
+        "other_support": {
+          "base": 45,
+          "losses": 2,
+          "n": 66,
+          "net": 6,
+          "treated": 51,
+          "wins": 8
+        },
+        "proposal": {
+          "base": 61,
+          "losses": 3,
+          "n": 80,
+          "net": 6,
+          "treated": 67,
+          "wins": 9
+        },
+        "recent": {
+          "base": 46,
+          "losses": 3,
+          "n": 58,
+          "net": 3,
+          "treated": 49,
+          "wins": 6
+        },
+        "short": {
+          "base": 44,
+          "losses": 4,
+          "n": 58,
+          "net": 2,
+          "treated": 46,
+          "wins": 6
+        },
+        "week": {
+          "base": 38,
+          "losses": 2,
+          "n": 56,
+          "net": 4,
+          "treated": 42,
+          "wins": 6
+        }
+      },
+      "strict": {
+        "base": 84,
+        "losses": 5,
+        "n": 114,
+        "net": 7,
+        "treated": 91,
+        "wins": 12
+      },
+      "uncertain": [
+        0.06140351,
+        0.07017544
+      ]
+    },
+    "source_with_note": {
+      "bounded": [
+        -0.07074256,
+        0.14816165
+      ],
+      "choice": {
+        "base": 20,
+        "losses": 0,
+        "n": 24,
+        "net": 1,
+        "treated": 21,
+        "wins": 1
+      },
+      "double": 4,
+      "histogram": {
+        "-1": 5,
+        "0": 100,
+        "1": 9
+      },
+      "main": {
+        "alpha": 0.05,
+        "gained": 9,
+        "lost": 5,
+        "lower": -0.02989659,
+        "mean": 0.03508772,
+        "n": 114,
+        "sign_flip": 0.4239502,
+        "tied": 100,
+        "upper": 0.10007203
+      },
+      "missing": [
+        0.03508772,
+        0.03508772
+      ],
+      "n": 114,
+      "observed": {
+        "base": 86,
+        "losses": 5,
+        "n": 114,
+        "net": 4,
+        "treated": 90,
+        "wins": 9
+      },
+      "projects": {
+        "hypothesisworks/hypothesis": {
+          "mean": 0.22727273,
+          "n": 22,
+          "net": 5,
+          "omit": -0.01086957
+        },
+        "ipython/traitlets": {
+          "mean": 0.0,
+          "n": 1,
+          "net": 0,
+          "omit": 0.03539823
+        },
+        "mpmath/mpmath": {
+          "mean": 0.25,
+          "n": 4,
+          "net": 1,
+          "omit": 0.02727273
+        },
+        "pallets/click": {
+          "mean": 0.0,
+          "n": 4,
+          "net": 0,
+          "omit": 0.03636364
+        },
+        "pydata/xarray": {
+          "mean": -0.11111111,
+          "n": 9,
+          "net": -1,
+          "omit": 0.04761905
+        },
+        "python-attrs/attrs": {
+          "mean": 0.22222222,
+          "n": 9,
+          "net": 2,
+          "omit": 0.01904762
+        },
+        "s-knibbs/dataclasses-jsonschema": {
+          "mean": -0.25,
+          "n": 4,
+          "net": -1,
+          "omit": 0.04545455
+        },
+        "sympy/sympy": {
+          "mean": -0.03278689,
+          "n": 61,
+          "net": -2,
+          "omit": 0.11320755
+        }
+      },
+      "selector": {
+        "base": 20,
+        "losses": 1,
+        "n": 24,
+        "net": 0,
+        "treated": 20,
+        "wins": 1
+      },
+      "sensitivity": {
+        "drop_max": 0.11320755,
+        "drop_min": -0.01086957,
+        "equal_weight": 0.03819962,
+        "grouped_tail": 0.71875,
+        "groups": 8,
+        "negative": 3,
+        "positive": 3,
+        "tied": 2
+      },
+      "strata": {
+        "added": {
+          "base": 10,
+          "losses": 1,
+          "n": 17,
+          "net": 3,
+          "treated": 13,
+          "wins": 4
+        },
+        "archive_or_source": {
+          "base": 5,
+          "losses": 1,
+          "n": 5,
+          "net": -1,
+          "treated": 4,
+          "wins": 0
+        },
+        "choice": {
+          "base": 19,
+          "losses": 1,
+          "n": 24,
+          "net": 1,
+          "treated": 20,
+          "wins": 2
+        },
+        "choice_open": {
+          "base": 8,
+          "losses": 0,
+          "n": 10,
+          "net": 0,
+          "treated": 8,
+          "wins": 0
+        },
+        "choice_yes": {
+          "base": 11,
+          "losses": 1,
+          "n": 14,
+          "net": 1,
+          "treated": 12,
+          "wins": 2
+        },
+        "clipped": {
+          "base": 8,
+          "losses": 0,
+          "n": 11,
+          "net": 0,
+          "treated": 8,
+          "wins": 0
+        },
+        "complete_request": {
+          "base": 78,
+          "losses": 5,
+          "n": 103,
+          "net": 4,
+          "treated": 82,
+          "wins": 9
+        },
+        "evidence_B": {
+          "base": 10,
+          "losses": 1,
+          "n": 11,
+          "net": -1,
+          "treated": 9,
+          "wins": 0
+        },
+        "evidence_D": {
+          "base": 51,
+          "losses": 2,
+          "n": 57,
+          "net": -2,
+          "treated": 49,
+          "wins": 0
+        },
+        "evidence_P": {
+          "base": 17,
+          "losses": 1,
+          "n": 34,
+          "net": 6,
+          "treated": 23,
+          "wins": 7
+        },
+        "evidence_X": {
+          "base": 8,
+          "losses": 1,
+          "n": 12,
+          "net": 1,
+          "treated": 9,
+          "wins": 2
+        },
+        "firm": {
+          "base": 43,
+          "losses": 3,
+          "n": 48,
+          "net": -3,
+          "treated": 40,
+          "wins": 0
+        },
+        "long": {
+          "base": 41,
+          "losses": 2,
+          "n": 56,
+          "net": 2,
+          "treated": 43,
+          "wins": 4
+        },
+        "no_proposal": {
+          "base": 23,
+          "losses": 2,
+          "n": 34,
+          "net": 0,
+          "treated": 23,
+          "wins": 2
+        },
+        "not_added": {
+          "base": 76,
+          "losses": 4,
+          "n": 97,
+          "net": 1,
+          "treated": 77,
+          "wins": 5
+        },
+        "note": {
+          "base": 81,
+          "losses": 4,
+          "n": 109,
+          "net": 5,
+          "treated": 86,
+          "wins": 9
+        },
+        "other": {
+          "base": 67,
+          "losses": 4,
+          "n": 90,
+          "net": 3,
+          "treated": 70,
+          "wins": 7
+        },
+        "other_support": {
+          "base": 43,
+          "losses": 2,
+          "n": 66,
+          "net": 7,
+          "treated": 50,
+          "wins": 9
+        },
+        "proposal": {
+          "base": 63,
+          "losses": 3,
+          "n": 80,
+          "net": 4,
+          "treated": 67,
+          "wins": 7
+        },
+        "recent": {
+          "base": 48,
+          "losses": 3,
+          "n": 58,
+          "net": 1,
+          "treated": 49,
+          "wins": 4
+        },
+        "short": {
+          "base": 45,
+          "losses": 3,
+          "n": 58,
+          "net": 2,
+          "treated": 47,
+          "wins": 5
+        },
+        "week": {
+          "base": 38,
+          "losses": 2,
+          "n": 56,
+          "net": 3,
+          "treated": 41,
+          "wins": 5
+        }
+      },
+      "strict": {
+        "base": 86,
+        "losses": 5,
+        "n": 114,
+        "net": 4,
+        "treated": 90,
+        "wins": 9
+      },
+      "uncertain": [
+        0.03508772,
+        0.04385965
+      ]
+    }
+  },
+  "earlier_access": {
+    "available": {
+      "pre_separate": {
+        "1/0": 14,
+        "1/1": 100
+      },
+      "pre_thread": {
+        "1/0": 16,
+        "1/1": 98
+      },
+      "resolved": {
+        "0/0": 20,
+        "0/1": 5,
+        "1/0": 3,
+        "1/1": 86
+      },
+      "saw_discussion": {
+        "1/0": 13,
+        "1/1": 101
+      }
+    },
+    "linked": {
+      "pre_separate": {
+        "1/0": 37,
+        "1/1": 77
+      },
+      "pre_thread": {
+        "1/0": 39,
+        "1/1": 75
+      },
+      "resolved": {
+        "0/0": 18,
+        "0/1": 6,
+        "1/0": 6,
+        "1/1": 84
+      },
+      "saw_discussion": {
+        "1/0": 37,
+        "1/1": 77
+      }
+    }
+  },
+  "full": {
+    "linked": 109,
+    "preserved": 109
+  },
+  "observed": 446,
+  "planned": 446,
+  "shared": 10,
+  "status": {
+    "empty": 3,
+    "no_exact_flip": 95,
+    "regression_or_other_failure": 4,
+    "reproduced": 342,
+    "runtime": 2
+  }
+}

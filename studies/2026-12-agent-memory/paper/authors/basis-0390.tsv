@@ -1,0 +1,4 @@
+390	supported	direct	-	S2.4 S2.5 S4.4 S1.3 S3.4 I6 I7	The landed mapping explicitly acts on false despite the original report describing true. Filtering and the later merged options check cover the configuration case.
+391	supported	direct	-	S4.4 S4.11 S4.16 I13 D5 T17 T21	The failed cache ordering assertion motivates isolating the entire cache. The landed fix operates in the strategy layer and clearing uses that thread's instance.
+392	supported	direct	-	S1.4 S1.8 I17 I22 T13 T23	The implementation comment explains why logical reduction lost a count and both new tests distinguish the numeric results.
+393	supported	direct	-	S1.4 S5.4 D6 D8 T23 T28	The helper normalizes comparison alone and the test checks both the resulting datetime dtype and the complete reencoded attribute.

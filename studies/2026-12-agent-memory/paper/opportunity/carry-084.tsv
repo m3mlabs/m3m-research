@@ -1,0 +1,12 @@
+84	no	-	It says to infer order but gives no scope for monotonicity checks.
+85	weak	-	It names the atom dispatch without saying terminal objects should pass through.
+86	no	-	The index options do not specify the existing-variable requirement.
+87	weak	-	It distinguishes None and mentions Hashable without stating the allowed type of a name.
+89	yes	-	It describes custom signature precedence before the inspect fallback.
+90	yes	-	The splice it shows uses the original end for the suffix.
+91	no	-	It discusses vectors and the QR routine but omits the return container for eigenvalues.
+92	yes	-	It explicitly links name mangling to collisions with user fields and recommends it for new state.
+93	no	-	The note recommends preserving the very equality setting that blocks automatic detection.
+94	weak	-	It describes aborting a draw but insists on a retry model that no longer applies.
+95	yes	-	The exact sum rule and zero outcome both appear in the message.
+97	yes	-	It identifies the separate Boolean returned by the metadata helper as the required flag.

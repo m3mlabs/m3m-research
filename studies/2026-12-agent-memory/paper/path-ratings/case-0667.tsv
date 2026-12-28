@@ -1,0 +1,16 @@
+667	pointer	-	G27 R1 L185	Both touch validation, but callback argument borrowing gives no rule on which occurrences survive partial overrides.
+668	unrelated	-	G8 R1 L124	A set as input to drop does not prescribe deterministic Dask tokens for a dataset.
+669	unrelated	-	G40 R1 L49	Isolating positional arguments does not determine a context manager for the process directory.
+670	unrelated	-	G52 R1 L8	Restrictions on extending a type do not establish the start position of a parenthesized infix operand.
+671	unrelated	-	G9 R1 L30	Diagnostic source objects are separate from parsing trivia before a comparison operator.
+672	unrelated	-	G10 R1 L10	Case handling in a regular expression does not determine a suitable strategy for optional dataclasses.
+673	unrelated	-	G9 R1 L9	An unconstrained schema for Any does not address subclass checks on generic alternatives in conversion.
+674	unrelated	-	G10 R1 L13	A numeric receiver and a JSX closing slash have independent spacing requirements.
+675	pointer	-	G86 R1 L142	Both deal with recovery in malformed syntax trees, but a missing const assignment has no particular rule for malformed literal values.
+676	unrelated	-	G8 R1 L20	A polymorphic type inside a pattern and a polymorphic term receiving an application belong to separate grammar cases.
+677	preserve	code	G9 R1 B701 L16	Passing schema options through tuple item generation keeps module names on embedded enum fields. Defaulting to another schema mode would lose them.
+678	pointer	-	G9 R1 L22	Both inspect continuation across a newline but a leading operator does not determine whether brackets can start type arguments.
+679	pointer	-	G22 R1 L15	The text wrapper uses the existing conversion machinery, but the rule for unwrapping optional unions gives no specific requirement for parsing JSON text.
+680	unrelated	-	G63 R1 L41	Diagnosing an invalid constant reference does not establish numeric overflow bounds.
+681	unrelated	-	G52 R1 L20	A comment attached to a comma has no rule for a definite assignment token.
+682	unrelated	-	G18 R1 L17	Deprecating a dataset transpose alias does not constrain the shape of broadcast weights.

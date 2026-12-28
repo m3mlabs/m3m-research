@@ -1,0 +1,11 @@
+325	N	1	Reports implemented fixes.
+326	U	1	Refers to possible explanations but may only be debugging output.
+327	R	3	Asks about intended uses beyond a single caller found in existing code.
+328	N	5	Links an ongoing bug fix.
+329	U	1	Tentatively proposes a reason for previous help text priority.
+330	U	5	Recalls an external constraint but has lost the documentation.
+331	N	11	Diagnoses missing properties and proposes a fix.
+332	N	1	Identifies the first failing revision only.
+333	U	1	May be deciding current releases instead of checking a past plan.
+334	R	9	Explicitly asks the historical reason for a command option.
+335	R	17	Does not know which use of a name requires a client-side string.

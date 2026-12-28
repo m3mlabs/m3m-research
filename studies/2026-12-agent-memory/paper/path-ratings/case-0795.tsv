@@ -1,0 +1,16 @@
+795	unrelated	-	G23 R1 L100	A constructor flag in traits does not identify the boundary of a chained match.
+796	unrelated	-	G35 R1 L23	Making strategy caches local to threads does not resolve a string forward reference in a dataclass.
+797	unrelated	-	G9 R1 L332	Diagnosing stray commas has no decision about the balance of Unicode controls.
+798	unrelated	-	G32 R1 L12	Class braces do not determine whether a type name is a placeholder.
+799	unrelated	-	G8 R1 L10	Response media options are independent of building absolute redirect URLs.
+800	pointer	-	G80 R1 L9	Both derive strategies from typing constructs but rejecting unhashable set elements does not decide TypedDict presence rules.
+801	unrelated	-	G24 R1 L50	Restricting catch variables does not imply a choice of missing comma diagnostic in brackets.
+802	unrelated	-	G14 R1 L16	Field description metadata does not constrain safe subclass checks during conversion.
+803	preserve	code	G96 R1 B599 L58 L76	Function tags must survive when an error destination is set. Replacing the entire Properties mapping instead of assigning one field would lose them.
+804	unrelated	-	G11 R1 L10	The skip policy for missing interpreters does not define the warning log method.
+805	unrelated	-	G198 R1 L13	Positioning a statement after a multiline test has no rule on removing parentheses around a member expression.
+806	unrelated	-	G16 R1 L14	Requiring a scalar fill value does not determine how to display a sparse-backed array.
+807	pointer	-	G37 R1 L38	Both preserve comments near optional punctuation but retaining parameter parentheses does not establish how to emit a comment after a removed comma.
+808	unrelated	-	G8 R1 L52	Traversing a polymorphic pattern type gives no rule about block attachment to an infix tuple.
+809	pointer	-	G72 R1 L90	The function specification supports tags and environment settings, but valid tag encoding gives no validation policy for environment keys.
+810	pointer	-	G111 R1 L33	Both use the given machinery, but supplying a bound method receiver does not tell when to mark a run as skipped.

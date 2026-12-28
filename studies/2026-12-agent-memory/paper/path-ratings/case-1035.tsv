@@ -1,0 +1,16 @@
+1035	unrelated	-	G220 R1 L298	Header handling on a load balancer has no bearing on which Kinesis consumer supplies events.
+1036	pointer	-	G8 R1 L72	Both render multiline content but normalizing comment whitespace offers no rule for preserving a string's literal value.
+1037	pointer	-	G183 R1 L11	Generated schemas can be cached, but the presence of literal values does not determine which internal names will collide.
+1038	unrelated	-	G40 R1 L9	A defensive copy of positional arguments does not govern the session logging API.
+1039	preserve	request	G262 R1 L24	Count explicit inputs for the help decision. Treating all populated matcher entries as user-provided lets a default suppress help.
+1040	unrelated	-	G60 R1 L119	Decoder priority on NewType annotations and recording module names in a schema have independent effects.
+1041	pointer	-	G86 R1 L34	Stimuli are among the containers rendered, but serialization of a populated series does not determine how to display an empty collection.
+1042	unrelated	-	G100 R1 L117	Termination of chained match clauses does not decide how many arguments an infix expression takes.
+1043	preserve	code	G179 R1 B1892 L9	Restrict enum module metadata to actual enum classes. A literal also generates an enum list but has no corresponding user enum class.
+1044	unrelated	-	G231 R1 L39	The path of a deployment artifact and the fallback for locating service configuration are different choices.
+1045	preserve	code	G250 G261 R1 B264 L11	Tolerate a nonexistent file without swallowing an error from an existing script exporting a non-function, which a blanket catch could hide.
+1046	unrelated	-	G198 R1 L19	Header layout in a conditional does not govern inclusion of type arguments after typeof.
+1047	pointer	-	G31 R1 L24	Both concern validity of an atom, but disallowing interpolated tuples gives no rule for which operators may stand as identifiers.
+1048	unrelated	-	G9 R1 L33	Collision checks for index level names do not determine the expected argument form for transposition.
+1049	pointer	-	G77 R1 L27	Dropping one coordinate from an array occurs in a selection test, but that use does not decide the dataset behavior with sets.
+1050	revise	request	G370 G371 R1 L162 L174	Keeping the labels as a relative JSON read fails when the file is missing at hydration. The later solution imports the definitions as code.

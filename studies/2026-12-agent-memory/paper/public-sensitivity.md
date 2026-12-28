@@ -1,0 +1,7 @@
+# Public repair sensitivity · Direct responses
+
+This amendment follows operational monitoring of the first 12 public reader attempts. Eleven exhausted the original 2,560 generated tokens. No patch grades have been computed or used to choose tasks, edit treatment content, modify the model or change the original schedule. The two readers for each condition in [P](registration-public.md) remain the primary analysis. Count truncated attempts by their submitted work.
+
+Run an additional reader on all 167 tasks and all three input conditions using the same local quantized model with its reasoning-effort setting switched from low to off. Keep the historical authors, windows, templates, parser and evaluator unchanged. Use the first reader seed and order, and supply 1,536 output tokens for a direct patch. The different formatting and output allocation make this a joint change of inference configuration. Record any truncation or unusable response. Do not pool the samples with P.
+
+Report resolution, visible patch and applicability rates separately. The two summary comparisons from P remain the focus. Show paired intervals at 97.5% across the 167 tasks and the project sensitivity. Treat these estimates as a response to the observed generation boundary. A preliminary capacity problem prompted this run, so it is secondary even if it is more favorable to memory. Keep all author costs with P and count them once in any deployment scenario.

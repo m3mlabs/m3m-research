@@ -1,0 +1,12 @@
+463	unrelated	-	G32 R1 L75	Parsing unbraced anonymous classes imposes no constraint on qualified this paths in export clauses.
+464	unrelated	-	G10 R1 L9	The location of service configuration does not distinguish invalid subcommands from bad top-level commands.
+465	unrelated	-	G14 R1 L30	Normalizing index assignment syntax does not determine how scalar conversion to a frame should fail.
+466	pointer	-	G241 R1 L112	Zero width and zero value matter for construction but the empty constant does not prescribe how to parse malformed or digitless input.
+467	unrelated	-	G31 R1 L83	Tuple restrictions on interpolation do not distinguish comments from incomplete input.
+468	unrelated	-	G72 R1 L12	Indentation of an empty list item is independent of a trailing hard break in heading text.
+469	pointer	-	G24 R1 L30	Numeric limits affect representations used by a bit comparison, but signed parsing gives no rule for matching unknown bits.
+470	preserve	code	G8 R1 B878 L212	Sending reset notifications at entry could detach signal listeners during the previous simulation. The new notification follows the wait and cleanup.
+471	unrelated	-	G14 R1 L10	Measuring switch comment indentation does not govern whether a lexical declaration needs braces.
+472	pointer	-	G9 R1 L8	Both encounter optional type handling, but unwrapping an enum during decoding does not specify an OpenAPI tuple representation.
+473	unrelated	-	G29 R1 L29	Accepted index assignment arguments do not settle how a resampler aligns missing time bins.
+474	pointer	-	G27 R1 L6	The sequence decoder belongs to the same field decoding process but reconstructing sets does not fix enum fallback on a wrapped type.

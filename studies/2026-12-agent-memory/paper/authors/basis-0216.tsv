@@ -1,0 +1,6 @@
+216	supported	direct	-	S1.5 S2.5 S3.4 S4.4 S5.4 D7 D8 T23	The four collection paths use the new check and the test expressly preserves unhashable values in the wider strategy.
+217	exceeds	direct	-	S1.3 S1.5 S4.3 I17 I19 T11	The exclusion is supported but the earlier condition already required children. The examples do not establish spurious entries for every collection item.
+218	supported	direct	-	S2.11 S2.13 S3.7 I4 T11	The decoder and encoder iterate across the whole stream to avoid the reported first-document loss.
+219	supported	direct	-	S2.5 S1.4 S3.4 I18 D5 T9	Both branches use the flag and the plugin requirement explains why the pull request branch matters.
+220	wrong	direct	-	S2.4 S2.5 S4.4 S5.4 S8.4 I8	The conversion paths call the helper but optional detection performs its own membership test. The claimed dependency there is wrong.
+221	supported	direct	-	S7.5 S7.6 S6.3 D8 T15 T19	The method check removes the bound argument and the core alias and fixture support that contract.

@@ -1,0 +1,18 @@
+319	F11	The middleware change lost default prefix behavior.
+320	C11	Relaxes static length checks to allow intentional extra data.
+321	F11	The index redirect fix broke query-only redirects.
+322	B00	Partial rollback of the stemming update.
+323	F11	Allowing historical dates prevented a type-preserving round trip.
+324	X10	The release references belong to nox.
+325	F01	Timing support inadvertently removed keyword arguments.
+326	X00	Detection problems concerned charset-normalizer.
+327	F01	A landmark change lost breadcrumbs on the index.
+328	F11	Target-only output broke a transform.
+329	F01	Identifies an older instance of missing success checks.
+330	A10	Adds a release fragment about the converters.
+331	F01	SQLite crashed on a decimal default migration.
+332	F01	The fixture revision introduced an erroneous message.
+333	X00	The compatibility edit belongs to tomli.
+334	F11	Empty array handling later broke constraint validation.
+335	F11	The cache reduction overlooked a necessary condition.
+336	F11	Following upgrade advice prevented saving old field values.

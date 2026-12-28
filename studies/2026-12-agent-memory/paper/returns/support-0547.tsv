@@ -1,0 +1,14 @@
+547	D	0	0	1	Read-only admin requests avoid transactions.
+548	D	0	0	9,10,11	The adaptations are explicitly temporary.
+549	D	0	0	1	Stable formset ordering motivates the new check.
+550	D	0	0	1	Specifies bulk action logging.
+551	D	0	0	1	Names the SQL command, option and dialect.
+552	N	0	0	-	Upload refactoring gives no large file requirement.
+553	P	0	0	8,9	The new declaration is named but the triggering state access is absent.
+554	D	0	0	5	Specifies Black on generated files when on PATH.
+555	D	0	0	1,5	Identifies generated files and the executable availability condition.
+556	D	0	0	1	Names both backends and the ordering requirement.
+557	D	0	0	1	Returning fields use converters on insert.
+558	D	0	0	5	Provides the exact availability condition and operation.
+559	D	0	0	1	Explicitly supports annotation transforms in ordering.
+560	D	0	0	1	The ongoing disconnection check permits connection.

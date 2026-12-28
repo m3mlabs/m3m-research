@@ -1,0 +1,19 @@
+337	K01	Documentation follows package file consolidation.
+338	X00	The bundled dependency was changed in pycares.
+339	P10	The override warning has no clear explanation of the dependency.
+340	F11	The wrapper modernization weakened encoding enforcement.
+341	F11	The serialization fix induced needless joins.
+342	X10	The interpreter reference belongs to multidict.
+343	X00	The configuration reference belongs to setuptools.
+344	F11	Relation consistency broke unsaved manager creation.
+345	K11	The false positive supports dropping the rule from defaults.
+346	X00	The metadata reference belongs to setuptools.
+347	C11	Explicitly extends timer behavior to reads without waiting.
+348	X00	The caching reference belongs to aiosignal.
+349	X00	The mocker update belongs to pytest-mock.
+350	C11	Input caching makes per-tree storage redundant.
+351	F01	Default support broke empty field validation.
+352	C11	Removes a method unused since file sessions arrived.
+353	K01	Earlier type cleanup enables removing a proxy branch.
+354	B00	Only the blank issue change is reversed.
+355	X00	The workflow reference belongs to charset-normalizer.

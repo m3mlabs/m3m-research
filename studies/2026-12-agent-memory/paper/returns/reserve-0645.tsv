@@ -1,0 +1,18 @@
+645	F01	Database support exposed a latent Oracle issue.
+646	F11	Decorator crash repair lost wrapper assignments.
+647	B00	The allowlist introduction is reversed.
+648	F11	Warnings from casting tests slowed Mac test runs.
+649	X10	This interpreter change belongs to virtualenv.
+650	X00	The crash report belongs to multidict.
+651	C11	Restores earlier casing handling and fixes uncached loading.
+652	F01	Flex broke layout with several fields in a row.
+653	X10	The testing reference belongs to MarkupSafe.
+654	X00	The metadata change belongs to annotated-types.
+655	F01	The state switch broke proxy inheritance.
+656	X10	This change concerns a release action.
+657	K01	Adds a case already fixed by switching to states.
+658	F01	Corrects the introduction after adding lookups.
+659	X00	The script correction concerns python-on-whales.
+660	P10	No explicit rationale relates the two wording changes.
+661	F11	Including full content slowed successful checks.
+662	F01	Optimization broke handling of overridden properties.

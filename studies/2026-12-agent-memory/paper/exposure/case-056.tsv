@@ -1,0 +1,7 @@
+56	preserve	code	E1 G24 G117 R1 B186 B1209 L24 L30 L120	Renaming caches must preserve initialization per subclass. Defining a shared dictionary under a private name would still mix sibling schemas.
+57	pointer	-	E1 G9 G68 R1 L10 L17 L37	Both changes concern source locations. Counting bytes through the final character gives no rule for passing a nondefault first line into hook errors.
+58	pointer	-	E1 G136 G142 R1 L11 L12 L17	A shared refactoring interface is in use, but byte offsets do not tell the provider which additional AST nodes to recognize.
+59	pointer	-	E1 G10 G163 R1 L6 L8 L222	Sequential simulation is common. Checking several clock edges does not specify the policy for driving an output more than once.
+60	preserve	request	E1 G10 G15 G17 R1 R5 R114 L8 L9 L10	Custom delimiters must survive a continuation too. Stripping a single closing character reintroduces the broken deep reference.
+61	preserve	code	E1 G97 G173 R1 B463 B466 L77 L82 L89	Assigning properties after construction must retain the separate constructor input. Instantiating without data would break elements that read props immediately.
+62	unrelated	-	E1 G15 G417 R1 L8 L127	Reconstructing an unsupported YAML directive does not determine how far to indent a block sequence.

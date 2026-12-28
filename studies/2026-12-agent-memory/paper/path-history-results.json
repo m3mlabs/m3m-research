@@ -1,0 +1,1469 @@
+{
+  "groups": {
+    "action": {
+      "automatic_depth": {
+        "catalog_depth": {
+          "maximum": 16,
+          "mean": 2.36144578313253,
+          "median": 1,
+          "n": 83,
+          "p95": 7,
+          "total": 196
+        },
+        "path_depth": {
+          "maximum": 173,
+          "mean": 12.457831325301205,
+          "median": 3,
+          "n": 83,
+          "p95": 58,
+          "total": 1034
+        }
+      },
+      "contrast": {
+        "catalog_100": {
+          "automatic": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 56,
+            "index_only_jobs": 44,
+            "shared": 83
+          },
+          "file": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 136
+          },
+          "regional": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 31,
+            "index_only_jobs": 28,
+            "shared": 108
+          }
+        },
+        "catalog_20": {
+          "automatic": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 56,
+            "index_only_jobs": 44,
+            "shared": 83
+          },
+          "file": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 136
+          },
+          "regional": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 31,
+            "index_only_jobs": 28,
+            "shared": 108
+          }
+        },
+        "catalog_5": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 43,
+            "index_only_jobs": 40,
+            "shared": 75
+          },
+          "file": {
+            "extra": 24,
+            "extra_jobs": 17,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 115
+          },
+          "regional": {
+            "extra": 19,
+            "extra_jobs": 16,
+            "index_only": 26,
+            "index_only_jobs": 25,
+            "shared": 92
+          }
+        },
+        "catalog_all": {
+          "automatic": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 56,
+            "index_only_jobs": 44,
+            "shared": 83
+          },
+          "file": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 136
+          },
+          "regional": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 31,
+            "index_only_jobs": 28,
+            "shared": 108
+          }
+        },
+        "file_index": {
+          "automatic": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 53,
+            "index_only_jobs": 41,
+            "shared": 83
+          },
+          "file": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 136
+          },
+          "regional": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 28,
+            "index_only_jobs": 25,
+            "shared": 108
+          }
+        },
+        "history_100": {
+          "automatic": {
+            "extra": 5,
+            "extra_jobs": 5,
+            "index_only": 55,
+            "index_only_jobs": 43,
+            "shared": 81
+          },
+          "file": {
+            "extra": 6,
+            "extra_jobs": 6,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 133
+          },
+          "regional": {
+            "extra": 5,
+            "extra_jobs": 5,
+            "index_only": 30,
+            "index_only_jobs": 27,
+            "shared": 106
+          }
+        },
+        "history_20": {
+          "automatic": {
+            "extra": 13,
+            "extra_jobs": 13,
+            "index_only": 50,
+            "index_only_jobs": 41,
+            "shared": 73
+          },
+          "file": {
+            "extra": 19,
+            "extra_jobs": 19,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 120
+          },
+          "regional": {
+            "extra": 18,
+            "extra_jobs": 18,
+            "index_only": 30,
+            "index_only_jobs": 27,
+            "shared": 93
+          }
+        },
+        "history_5": {
+          "automatic": {
+            "extra": 36,
+            "extra_jobs": 35,
+            "index_only": 24,
+            "index_only_jobs": 23,
+            "shared": 50
+          },
+          "file": {
+            "extra": 67,
+            "extra_jobs": 55,
+            "index_only": 2,
+            "index_only_jobs": 2,
+            "shared": 72
+          },
+          "regional": {
+            "extra": 56,
+            "extra_jobs": 48,
+            "index_only": 19,
+            "index_only_jobs": 18,
+            "shared": 55
+          }
+        },
+        "history_all": {
+          "automatic": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 56,
+            "index_only_jobs": 44,
+            "shared": 83
+          },
+          "file": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 136
+          },
+          "regional": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 31,
+            "index_only_jobs": 28,
+            "shared": 108
+          }
+        }
+      },
+      "coverage": {
+        "automatic": 86,
+        "catalog_100": 139,
+        "catalog_20": 139,
+        "catalog_5": 118,
+        "catalog_all": 139,
+        "file": 139,
+        "file_index": 136,
+        "history_100": 136,
+        "history_20": 123,
+        "history_5": 74,
+        "history_all": 139,
+        "regional": 111
+      },
+      "file_depth": {
+        "catalog_depth": {
+          "maximum": 19,
+          "mean": 2.9705882352941178,
+          "median": 1.5,
+          "n": 136,
+          "p95": 11,
+          "total": 404
+        },
+        "path_depth": {
+          "maximum": 202,
+          "mean": 13.066176470588236,
+          "median": 5.0,
+          "n": 136,
+          "p95": 58,
+          "total": 1777
+        }
+      },
+      "jobs": 117,
+      "n": 149,
+      "regional_depth": {
+        "catalog_depth": {
+          "maximum": 19,
+          "mean": 3.037037037037037,
+          "median": 1.5,
+          "n": 108,
+          "p95": 11,
+          "total": 328
+        },
+        "path_depth": {
+          "maximum": 173,
+          "mean": 13.351851851851851,
+          "median": 5.0,
+          "n": 108,
+          "p95": 58,
+          "total": 1442
+        }
+      }
+    },
+    "all": {
+      "automatic_depth": {
+        "catalog_depth": {
+          "maximum": 16,
+          "mean": 2.4761904761904763,
+          "median": 1,
+          "n": 147,
+          "p95": 7,
+          "total": 364
+        },
+        "path_depth": {
+          "maximum": 193,
+          "mean": 14.19047619047619,
+          "median": 5,
+          "n": 147,
+          "p95": 53,
+          "total": 2086
+        }
+      },
+      "contrast": {
+        "catalog_100": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1919,
+            "index_only_jobs": 478,
+            "shared": 147
+          },
+          "file": {
+            "extra": 74,
+            "extra_jobs": 47,
+            "index_only": 153,
+            "index_only_jobs": 116,
+            "shared": 1913
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1155,
+            "index_only_jobs": 404,
+            "shared": 911
+          }
+        },
+        "catalog_20": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1912,
+            "index_only_jobs": 478,
+            "shared": 147
+          },
+          "file": {
+            "extra": 81,
+            "extra_jobs": 51,
+            "index_only": 153,
+            "index_only_jobs": 116,
+            "shared": 1906
+          },
+          "regional": {
+            "extra": 13,
+            "extra_jobs": 13,
+            "index_only": 1150,
+            "index_only_jobs": 404,
+            "shared": 909
+          }
+        },
+        "catalog_5": {
+          "automatic": {
+            "extra": 25,
+            "extra_jobs": 25,
+            "index_only": 1357,
+            "index_only_jobs": 478,
+            "shared": 133
+          },
+          "file": {
+            "extra": 617,
+            "extra_jobs": 142,
+            "index_only": 120,
+            "index_only_jobs": 108,
+            "shared": 1370
+          },
+          "regional": {
+            "extra": 323,
+            "extra_jobs": 98,
+            "index_only": 891,
+            "index_only_jobs": 403,
+            "shared": 599
+          }
+        },
+        "catalog_all": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1919,
+            "index_only_jobs": 478,
+            "shared": 147
+          },
+          "file": {
+            "extra": 74,
+            "extra_jobs": 47,
+            "index_only": 153,
+            "index_only_jobs": 116,
+            "shared": 1913
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1155,
+            "index_only_jobs": 404,
+            "shared": 911
+          }
+        },
+        "file_index": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1766,
+            "index_only_jobs": 453,
+            "shared": 147
+          },
+          "file": {
+            "extra": 74,
+            "extra_jobs": 47,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 1913
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1002,
+            "index_only_jobs": 358,
+            "shared": 911
+          }
+        },
+        "history_100": {
+          "automatic": {
+            "extra": 14,
+            "extra_jobs": 14,
+            "index_only": 1698,
+            "index_only_jobs": 473,
+            "shared": 144
+          },
+          "file": {
+            "extra": 288,
+            "extra_jobs": 88,
+            "index_only": 143,
+            "index_only_jobs": 110,
+            "shared": 1699
+          },
+          "regional": {
+            "extra": 175,
+            "extra_jobs": 53,
+            "index_only": 1095,
+            "index_only_jobs": 397,
+            "shared": 747
+          }
+        },
+        "history_20": {
+          "automatic": {
+            "extra": 35,
+            "extra_jobs": 35,
+            "index_only": 967,
+            "index_only_jobs": 400,
+            "shared": 123
+          },
+          "file": {
+            "extra": 976,
+            "extra_jobs": 276,
+            "index_only": 79,
+            "index_only_jobs": 70,
+            "shared": 1011
+          },
+          "regional": {
+            "extra": 537,
+            "extra_jobs": 207,
+            "index_only": 705,
+            "index_only_jobs": 340,
+            "shared": 385
+          }
+        },
+        "history_5": {
+          "automatic": {
+            "extra": 81,
+            "extra_jobs": 76,
+            "index_only": 374,
+            "index_only_jobs": 250,
+            "shared": 77
+          },
+          "file": {
+            "extra": 1573,
+            "extra_jobs": 409,
+            "index_only": 37,
+            "index_only_jobs": 36,
+            "shared": 414
+          },
+          "regional": {
+            "extra": 791,
+            "extra_jobs": 307,
+            "index_only": 320,
+            "index_only_jobs": 222,
+            "shared": 131
+          }
+        },
+        "history_all": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1919,
+            "index_only_jobs": 478,
+            "shared": 147
+          },
+          "file": {
+            "extra": 74,
+            "extra_jobs": 47,
+            "index_only": 153,
+            "index_only_jobs": 116,
+            "shared": 1913
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 1155,
+            "index_only_jobs": 404,
+            "shared": 911
+          }
+        }
+      },
+      "coverage": {
+        "automatic": 158,
+        "catalog_100": 2066,
+        "catalog_20": 2059,
+        "catalog_5": 1490,
+        "catalog_all": 2066,
+        "file": 1987,
+        "file_index": 1913,
+        "history_100": 1842,
+        "history_20": 1090,
+        "history_5": 451,
+        "history_all": 2066,
+        "regional": 922
+      },
+      "file_depth": {
+        "catalog_depth": {
+          "maximum": 23,
+          "mean": 4.613695765812859,
+          "median": 3,
+          "n": 1913,
+          "p95": 15,
+          "total": 8826
+        },
+        "path_depth": {
+          "maximum": 562,
+          "mean": 45.181390486147414,
+          "median": 18,
+          "n": 1913,
+          "p95": 211,
+          "total": 86432
+        }
+      },
+      "jobs": 899,
+      "n": 19398,
+      "regional_depth": {
+        "catalog_depth": {
+          "maximum": 21,
+          "mean": 5.282107574094402,
+          "median": 3,
+          "n": 911,
+          "p95": 16,
+          "total": 4812
+        },
+        "path_depth": {
+          "maximum": 562,
+          "mean": 62.758507135016465,
+          "median": 26,
+          "n": 911,
+          "p95": 278,
+          "total": 57173
+        }
+      }
+    },
+    "assessed": {
+      "automatic_depth": {
+        "catalog_depth": {
+          "maximum": 16,
+          "mean": 2.4761904761904763,
+          "median": 1,
+          "n": 147,
+          "p95": 7,
+          "total": 364
+        },
+        "path_depth": {
+          "maximum": 193,
+          "mean": 14.19047619047619,
+          "median": 5,
+          "n": 147,
+          "p95": 53,
+          "total": 2086
+        }
+      },
+      "contrast": {
+        "catalog_100": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 66,
+            "index_only_jobs": 50,
+            "shared": 147
+          },
+          "file": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 210
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 174
+          }
+        },
+        "catalog_20": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 66,
+            "index_only_jobs": 50,
+            "shared": 147
+          },
+          "file": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 210
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 174
+          }
+        },
+        "catalog_5": {
+          "automatic": {
+            "extra": 25,
+            "extra_jobs": 25,
+            "index_only": 52,
+            "index_only_jobs": 45,
+            "shared": 133
+          },
+          "file": {
+            "extra": 39,
+            "extra_jobs": 32,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 182
+          },
+          "regional": {
+            "extra": 34,
+            "extra_jobs": 31,
+            "index_only": 34,
+            "index_only_jobs": 30,
+            "shared": 151
+          }
+        },
+        "catalog_all": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 66,
+            "index_only_jobs": 50,
+            "shared": 147
+          },
+          "file": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 210
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 174
+          }
+        },
+        "file_index": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 63,
+            "index_only_jobs": 47,
+            "shared": 147
+          },
+          "file": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 210
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 36,
+            "index_only_jobs": 30,
+            "shared": 174
+          }
+        },
+        "history_100": {
+          "automatic": {
+            "extra": 14,
+            "extra_jobs": 14,
+            "index_only": 65,
+            "index_only_jobs": 49,
+            "shared": 144
+          },
+          "file": {
+            "extra": 15,
+            "extra_jobs": 15,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 206
+          },
+          "regional": {
+            "extra": 14,
+            "extra_jobs": 14,
+            "index_only": 38,
+            "index_only_jobs": 32,
+            "shared": 171
+          }
+        },
+        "history_20": {
+          "automatic": {
+            "extra": 35,
+            "extra_jobs": 35,
+            "index_only": 59,
+            "index_only_jobs": 46,
+            "shared": 123
+          },
+          "file": {
+            "extra": 42,
+            "extra_jobs": 41,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 179
+          },
+          "regional": {
+            "extra": 41,
+            "extra_jobs": 41,
+            "index_only": 38,
+            "index_only_jobs": 32,
+            "shared": 144
+          }
+        },
+        "history_5": {
+          "automatic": {
+            "extra": 81,
+            "extra_jobs": 76,
+            "index_only": 29,
+            "index_only_jobs": 26,
+            "shared": 77
+          },
+          "file": {
+            "extra": 117,
+            "extra_jobs": 96,
+            "index_only": 2,
+            "index_only_jobs": 2,
+            "shared": 104
+          },
+          "regional": {
+            "extra": 102,
+            "extra_jobs": 88,
+            "index_only": 23,
+            "index_only_jobs": 21,
+            "shared": 83
+          }
+        },
+        "history_all": {
+          "automatic": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 66,
+            "index_only_jobs": 50,
+            "shared": 147
+          },
+          "file": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 210
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 11,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 174
+          }
+        }
+      },
+      "coverage": {
+        "automatic": 158,
+        "catalog_100": 213,
+        "catalog_20": 213,
+        "catalog_5": 185,
+        "catalog_all": 213,
+        "file": 221,
+        "file_index": 210,
+        "history_100": 209,
+        "history_20": 182,
+        "history_5": 106,
+        "history_all": 213,
+        "regional": 185
+      },
+      "file_depth": {
+        "catalog_depth": {
+          "maximum": 19,
+          "mean": 2.8285714285714287,
+          "median": 1.5,
+          "n": 210,
+          "p95": 10,
+          "total": 594
+        },
+        "path_depth": {
+          "maximum": 202,
+          "mean": 13.957142857142857,
+          "median": 6.0,
+          "n": 210,
+          "p95": 53,
+          "total": 2931
+        }
+      },
+      "jobs": 173,
+      "n": 232,
+      "regional_depth": {
+        "catalog_depth": {
+          "maximum": 19,
+          "mean": 2.8908045977011496,
+          "median": 1.5,
+          "n": 174,
+          "p95": 11,
+          "total": 503
+        },
+        "path_depth": {
+          "maximum": 193,
+          "mean": 14.574712643678161,
+          "median": 6.0,
+          "n": 174,
+          "p95": 53,
+          "total": 2536
+        }
+      }
+    },
+    "marked": {
+      "automatic_depth": {
+        "catalog_depth": {
+          "maximum": 11,
+          "mean": 2.347826086956522,
+          "median": 1.0,
+          "n": 46,
+          "p95": 7,
+          "total": 108
+        },
+        "path_depth": {
+          "maximum": 173,
+          "mean": 15.521739130434783,
+          "median": 3.0,
+          "n": 46,
+          "p95": 78,
+          "total": 714
+        }
+      },
+      "contrast": {
+        "catalog_100": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 65,
+            "index_only_jobs": 50,
+            "shared": 46
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 108
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 72
+          }
+        },
+        "catalog_20": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 65,
+            "index_only_jobs": 50,
+            "shared": 46
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 108
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 72
+          }
+        },
+        "catalog_5": {
+          "automatic": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 52,
+            "index_only_jobs": 45,
+            "shared": 43
+          },
+          "file": {
+            "extra": 16,
+            "extra_jobs": 10,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 92
+          },
+          "regional": {
+            "extra": 11,
+            "extra_jobs": 9,
+            "index_only": 34,
+            "index_only_jobs": 30,
+            "shared": 61
+          }
+        },
+        "catalog_all": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 65,
+            "index_only_jobs": 50,
+            "shared": 46
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 108
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 72
+          }
+        },
+        "file_index": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 62,
+            "index_only_jobs": 47,
+            "shared": 46
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 108
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 36,
+            "index_only_jobs": 30,
+            "shared": 72
+          }
+        },
+        "history_100": {
+          "automatic": {
+            "extra": 2,
+            "extra_jobs": 2,
+            "index_only": 64,
+            "index_only_jobs": 49,
+            "shared": 44
+          },
+          "file": {
+            "extra": 3,
+            "extra_jobs": 3,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 105
+          },
+          "regional": {
+            "extra": 2,
+            "extra_jobs": 2,
+            "index_only": 38,
+            "index_only_jobs": 32,
+            "shared": 70
+          }
+        },
+        "history_20": {
+          "automatic": {
+            "extra": 7,
+            "extra_jobs": 7,
+            "index_only": 59,
+            "index_only_jobs": 46,
+            "shared": 39
+          },
+          "file": {
+            "extra": 13,
+            "extra_jobs": 13,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 95
+          },
+          "regional": {
+            "extra": 12,
+            "extra_jobs": 12,
+            "index_only": 38,
+            "index_only_jobs": 32,
+            "shared": 60
+          }
+        },
+        "history_5": {
+          "automatic": {
+            "extra": 18,
+            "extra_jobs": 18,
+            "index_only": 29,
+            "index_only_jobs": 26,
+            "shared": 28
+          },
+          "file": {
+            "extra": 53,
+            "extra_jobs": 41,
+            "index_only": 2,
+            "index_only_jobs": 2,
+            "shared": 55
+          },
+          "regional": {
+            "extra": 38,
+            "extra_jobs": 32,
+            "index_only": 23,
+            "index_only_jobs": 21,
+            "shared": 34
+          }
+        },
+        "history_all": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 65,
+            "index_only_jobs": 50,
+            "shared": 46
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 3,
+            "index_only_jobs": 3,
+            "shared": 108
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 39,
+            "index_only_jobs": 33,
+            "shared": 72
+          }
+        }
+      },
+      "coverage": {
+        "automatic": 46,
+        "catalog_100": 111,
+        "catalog_20": 111,
+        "catalog_5": 95,
+        "catalog_all": 111,
+        "file": 108,
+        "file_index": 108,
+        "history_100": 108,
+        "history_20": 98,
+        "history_5": 57,
+        "history_all": 111,
+        "regional": 72
+      },
+      "file_depth": {
+        "catalog_depth": {
+          "maximum": 19,
+          "mean": 3.0185185185185186,
+          "median": 2.0,
+          "n": 108,
+          "p95": 11,
+          "total": 326
+        },
+        "path_depth": {
+          "maximum": 202,
+          "mean": 14.24074074074074,
+          "median": 5.0,
+          "n": 108,
+          "p95": 50,
+          "total": 1538
+        }
+      },
+      "jobs": 90,
+      "n": 119,
+      "regional_depth": {
+        "catalog_depth": {
+          "maximum": 19,
+          "mean": 3.263888888888889,
+          "median": 2.0,
+          "n": 72,
+          "p95": 11,
+          "total": 235
+        },
+        "path_depth": {
+          "maximum": 173,
+          "mean": 15.875,
+          "median": 6.0,
+          "n": 72,
+          "p95": 78,
+          "total": 1143
+        }
+      }
+    },
+    "residual": {
+      "automatic_depth": {
+        "catalog_depth": null,
+        "path_depth": null
+      },
+      "contrast": {
+        "catalog_100": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 497,
+            "index_only_jobs": 212,
+            "shared": 0
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          }
+        },
+        "catalog_20": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 496,
+            "index_only_jobs": 212,
+            "shared": 0
+          },
+          "file": {
+            "extra": 1,
+            "extra_jobs": 1,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 496
+          },
+          "regional": {
+            "extra": 1,
+            "extra_jobs": 1,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 496
+          }
+        },
+        "catalog_5": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 270,
+            "index_only_jobs": 176,
+            "shared": 0
+          },
+          "file": {
+            "extra": 227,
+            "extra_jobs": 74,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 270
+          },
+          "regional": {
+            "extra": 227,
+            "extra_jobs": 74,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 270
+          }
+        },
+        "catalog_all": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 497,
+            "index_only_jobs": 212,
+            "shared": 0
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          }
+        },
+        "file_index": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 497,
+            "index_only_jobs": 212,
+            "shared": 0
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          }
+        },
+        "history_100": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 350,
+            "index_only_jobs": 194,
+            "shared": 0
+          },
+          "file": {
+            "extra": 147,
+            "extra_jobs": 38,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 350
+          },
+          "regional": {
+            "extra": 147,
+            "extra_jobs": 38,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 350
+          }
+        },
+        "history_20": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 101,
+            "index_only_jobs": 79,
+            "shared": 0
+          },
+          "file": {
+            "extra": 396,
+            "extra_jobs": 166,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 101
+          },
+          "regional": {
+            "extra": 396,
+            "extra_jobs": 166,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 101
+          }
+        },
+        "history_5": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 0
+          },
+          "file": {
+            "extra": 497,
+            "extra_jobs": 212,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 0
+          },
+          "regional": {
+            "extra": 497,
+            "extra_jobs": 212,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 0
+          }
+        },
+        "history_all": {
+          "automatic": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 497,
+            "index_only_jobs": 212,
+            "shared": 0
+          },
+          "file": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          },
+          "regional": {
+            "extra": 0,
+            "extra_jobs": 0,
+            "index_only": 0,
+            "index_only_jobs": 0,
+            "shared": 497
+          }
+        }
+      },
+      "coverage": {
+        "automatic": 0,
+        "catalog_100": 497,
+        "catalog_20": 496,
+        "catalog_5": 270,
+        "catalog_all": 497,
+        "file": 497,
+        "file_index": 497,
+        "history_100": 350,
+        "history_20": 101,
+        "history_5": 0,
+        "history_all": 497,
+        "regional": 497
+      },
+      "file_depth": {
+        "catalog_depth": {
+          "maximum": 21,
+          "mean": 6.517102615694165,
+          "median": 5,
+          "n": 497,
+          "p95": 17,
+          "total": 3239
+        },
+        "path_depth": {
+          "maximum": 562,
+          "mean": 95.00201207243461,
+          "median": 42,
+          "n": 497,
+          "p95": 391,
+          "total": 47216
+        }
+      },
+      "jobs": 212,
+      "n": 497,
+      "regional_depth": {
+        "catalog_depth": {
+          "maximum": 21,
+          "mean": 6.517102615694165,
+          "median": 5,
+          "n": 497,
+          "p95": 17,
+          "total": 3239
+        },
+        "path_depth": {
+          "maximum": 562,
+          "mean": 95.00201207243461,
+          "median": 42,
+          "n": 497,
+          "p95": 391,
+          "total": 47216
+        }
+      }
+    }
+  },
+  "jobs": {
+    "catalog_100": {
+      "maximum": 25,
+      "mean": 2.1701680672268906,
+      "median": 1.0,
+      "n": 952,
+      "p95": 10,
+      "total": 2066
+    },
+    "catalog_20": {
+      "maximum": 25,
+      "mean": 2.16281512605042,
+      "median": 1.0,
+      "n": 952,
+      "p95": 10,
+      "total": 2059
+    },
+    "catalog_5": {
+      "maximum": 12,
+      "mean": 1.565126050420168,
+      "median": 1.0,
+      "n": 952,
+      "p95": 5,
+      "total": 1490
+    },
+    "catalog_all": {
+      "maximum": 25,
+      "mean": 2.1701680672268906,
+      "median": 1.0,
+      "n": 952,
+      "p95": 10,
+      "total": 2066
+    },
+    "file_index": {
+      "maximum": 24,
+      "mean": 2.009453781512605,
+      "median": 1.0,
+      "n": 952,
+      "p95": 10,
+      "total": 1913
+    },
+    "history_100": {
+      "maximum": 220,
+      "mean": 45.509453781512605,
+      "median": 31.0,
+      "n": 952,
+      "p95": 119,
+      "total": 43325
+    },
+    "history_20": {
+      "maximum": 57,
+      "mean": 18.524159663865547,
+      "median": 20.0,
+      "n": 952,
+      "p95": 39,
+      "total": 17635
+    },
+    "history_5": {
+      "maximum": 15,
+      "mean": 5.9600840336134455,
+      "median": 5.0,
+      "n": 952,
+      "p95": 12,
+      "total": 5674
+    },
+    "history_all": {
+      "maximum": 761,
+      "mean": 64.06512605042016,
+      "median": 31.0,
+      "n": 952,
+      "p95": 258,
+      "total": 60990
+    }
+  }
+}

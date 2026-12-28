@@ -1,0 +1,12 @@
+535	unrelated	-	G94 R1 L26	A missing snapshot repository and an invalid index age use different lookups and failure conventions.
+536	pointer	-	G9 R1 L10	Short array printing and tree display share the representation system but limiting loads does not distinguish inherited coordinates.
+537	preserve	code	G128 R1 B605 B698 L73 L79	An early return for an untyped mapping could skip applying read-only and write-only metadata. The later branch continues into the shared metadata update.
+538	unrelated	-	G24 R1 L20	Catch variable grammar does not decide whether bidirectional formatting marks balance.
+539	pointer	-	G13 R1 L9	Truncating mapping rows controls representation length but does not settle whether to load a small on-disk array.
+540	unrelated	-	G34 R1 L27	A missing variable file does not constrain how custom delimiters are used for deep replacement.
+541	preserve	code	G22 R1 B601 B698 L79	Returning the untyped dictionary schema directly instead of continuing would lose a field description added via metadata.
+542	unrelated	-	G9 R1 L10	Correcting pluck for functors says nothing about which branch the Boolean helper selects.
+543	unrelated	-	G20 R1 L16	Tuple items are computed locally. The earlier need to protect private class fields has no counterpart in those locals.
+544	pointer	-	G24 R1 L54	Both construct local environment values, but the earlier marker is absent in the inspected defaults and the change concerns a different source of values.
+545	unrelated	-	G19 R1 L69	Anonymous self printing does not govern a newline before type arguments in a parent.
+546	pointer	-	G16 R1 L82	Deep expansion and SSM resolution share the variable pipeline, but recovering an unresolved reference gives no rule for selecting the region.

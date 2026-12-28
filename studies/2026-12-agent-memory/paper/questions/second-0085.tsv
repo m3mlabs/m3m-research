@@ -1,0 +1,12 @@
+85	U	1	May concern validity of a user's input instead of project intent.
+86	N	1	Suggests an alternative in review.
+87	R	1	Cannot remember an existing reason for the old protocol.
+88	R	9	Explicitly asks why a feature is still missing after a prior discussion.
+89	U	3	Tries to identify what still relies on a step but may be debugging.
+90	U	1	Infers intended visibility tentatively without a direct question.
+91	I	9	Expresses doubt that behavior conflicting with docs was intended.
+92	I	90	Asks whether ignoring assignments is deliberate.
+93	I	1	Unsure how bound symbols are intended to work on the main branch.
+94	U	1	Could be a question about implementation mechanics only.
+95	R	1	Questions the original reason for disabling existing tests.
+96	U	1	Unclear if the specific inconsistency predates this change.

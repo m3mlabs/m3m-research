@@ -1,0 +1,18 @@
+221	unrelated	-	G42 L49 R1	Restricting arguments when constructing an initializer does not determine placement of parentheses around nested conditionals.
+222	pointer	-	G13 G15 L71 L73 R1	Both deal with client failures. Tolerating absent aliases in one action provides no policy for reporting inability to connect to the cluster.
+223	unrelated	-	G11 L11 R1	Snapshotting the elements passed to a sampling strategy does not resolve model annotations.
+224	unrelated	-	G15 L13 R1	Suppressing an empty ORDER BY during composition is independent of recognizing complex bind expressions.
+225	pointer	-	G96 L10 L13 R1	Both handle malformed source. Which exception Meta.parse throws does not determine how to construct nodes when errors are ignored.
+226	pointer	-	G8 G26 L42 R1	A missing local module and an absent registry entry both affect plugin commands. Tolerating a load failure does not decide whether to install a package from outside the registry.
+227	unrelated	-	G20 L18 R1	Validation of JavaScript file exports is unrelated to checking a string authorizer for absent claims.
+228	pointer	-	G8 G10 L113 R1	Each concerns permission to invoke Lambda. Dispatching an integration through state machine IAM code does not grant access to the API Gateway principal.
+229	pointer	-	G23 G35 L10 L13 R1	The parser may embed errors in both paths. Restricting catch syntax does not settle how to convert a variable or character node with extra children.
+230	unrelated	-	G9 L28 R1	Copying a spec before merging template arguments does not constrain sanitization of a creator label.
+231	unrelated	-	G8 L106 R1	Parameter store list splitting does not control the source of credentials exposed inside Docker.
+232	unrelated	-	G10 L79 R1	Accepting singleton types in certain initializer positions does not determine how a named tuple type parses.
+233	unrelated	-	G9 L16 R1	Referencing a resource by logical name does not constrain HTTP response headers or templates.
+234	pointer	-	G30 L14 L37 R1	Both convert logic digits across bases. Recovering a large unsigned binary literal gives no rule for displaying unknown or floating bits in decimal.
+235	unrelated	-	G37 L42 R1	Resolving variable values in a JS file is independent of installation from outside a plugin registry.
+236	unrelated	-	G103 L33 R1	Mapping template defaults on an HTTP integration have no bearing on the grammar of a timer schedule.
+237	unrelated	-	G30 L37 R1	Deprecating a transpose property is independent of computing seconds for a negative duration.
+238	pointer	-	G56 L226 R1	Both use invisible parser tokens. Synthesizing an error on a closing token does not determine where to introduce the implicit command macro.

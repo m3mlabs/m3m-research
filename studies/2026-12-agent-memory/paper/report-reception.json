@@ -1,0 +1,5161 @@
+{
+  "access": {
+    "all": {
+      "n": 62,
+      "new": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 3
+            },
+            "distinct": 5,
+            "gained": 3,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "resolved": 6
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 19,
+              "combined_exact": 29
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 1,
+            "n": 43,
+            "states": {
+              "broken": 8,
+              "resolved": 35
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 8
+            },
+            "distinct": 9,
+            "gained": 5,
+            "lost": 1,
+            "n": 12,
+            "states": {
+              "resolved": 12
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 3
+            },
+            "distinct": 5,
+            "gained": 3,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "resolved": 6
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 19,
+              "combined_exact": 29
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 1,
+            "n": 43,
+            "states": {
+              "broken": 8,
+              "resolved": 35
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 8
+            },
+            "distinct": 9,
+            "gained": 5,
+            "lost": 1,
+            "n": 12,
+            "states": {
+              "resolved": 12
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 9,
+              "combined_exact": 10
+            },
+            "distinct": 7,
+            "gained": 0,
+            "lost": 5,
+            "n": 14,
+            "states": {
+              "broken": 8,
+              "resolved": 6
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 19,
+              "combined_exact": 29
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 1,
+            "n": 43,
+            "states": {
+              "broken": 8,
+              "resolved": 35
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 11,
+              "combined_exact": 15
+            },
+            "distinct": 11,
+            "gained": 0,
+            "lost": 4,
+            "n": 20,
+            "states": {
+              "broken": 8,
+              "resolved": 12
+            }
+          }
+        }
+      },
+      "old": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 3,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 19,
+              "combined_exact": 29
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 1,
+            "n": 44,
+            "states": {
+              "broken": 16,
+              "resolved": 28
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 3
+            },
+            "distinct": 6,
+            "gained": 5,
+            "lost": 1,
+            "n": 8,
+            "states": {
+              "resolved": 8
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 3,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 19,
+              "combined_exact": 29
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 1,
+            "n": 44,
+            "states": {
+              "broken": 16,
+              "resolved": 28
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 3
+            },
+            "distinct": 6,
+            "gained": 5,
+            "lost": 1,
+            "n": 8,
+            "states": {
+              "resolved": 8
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 11,
+              "combined_exact": 14
+            },
+            "distinct": 8,
+            "gained": 0,
+            "lost": 5,
+            "n": 19,
+            "states": {
+              "broken": 16,
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 19,
+              "combined_exact": 29
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 1,
+            "n": 44,
+            "states": {
+              "broken": 16,
+              "resolved": 28
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 13,
+              "combined_exact": 17
+            },
+            "distinct": 11,
+            "gained": 0,
+            "lost": 4,
+            "n": 24,
+            "states": {
+              "broken": 16,
+              "resolved": 8
+            }
+          }
+        }
+      }
+    },
+    "file": {
+      "n": 35,
+      "new": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 2,
+            "gained": 2,
+            "lost": 0,
+            "n": 2,
+            "states": {
+              "resolved": 2
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 16,
+              "combined_exact": 25
+            },
+            "distinct": 13,
+            "gained": 0,
+            "lost": 0,
+            "n": 31,
+            "states": {
+              "broken": 4,
+              "resolved": 27
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 7
+            },
+            "distinct": 5,
+            "gained": 4,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "resolved": 7
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 2,
+            "gained": 2,
+            "lost": 0,
+            "n": 2,
+            "states": {
+              "resolved": 2
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 16,
+              "combined_exact": 25
+            },
+            "distinct": 13,
+            "gained": 0,
+            "lost": 0,
+            "n": 31,
+            "states": {
+              "broken": 4,
+              "resolved": 27
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 7
+            },
+            "distinct": 5,
+            "gained": 4,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "resolved": 7
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 6,
+              "combined_exact": 6
+            },
+            "distinct": 4,
+            "gained": 0,
+            "lost": 5,
+            "n": 6,
+            "states": {
+              "broken": 4,
+              "resolved": 2
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 16,
+              "combined_exact": 25
+            },
+            "distinct": 13,
+            "gained": 0,
+            "lost": 0,
+            "n": 31,
+            "states": {
+              "broken": 4,
+              "resolved": 27
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 8,
+              "combined_exact": 11
+            },
+            "distinct": 7,
+            "gained": 0,
+            "lost": 3,
+            "n": 11,
+            "states": {
+              "broken": 4,
+              "resolved": 7
+            }
+          }
+        }
+      },
+      "old": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 0,
+            "states": {}
+          },
+          "full": {
+            "additional": {
+              "combined": 16,
+              "combined_exact": 25
+            },
+            "distinct": 13,
+            "gained": 0,
+            "lost": 0,
+            "n": 31,
+            "states": {
+              "broken": 11,
+              "resolved": 20
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 3
+            },
+            "distinct": 2,
+            "gained": 4,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 2,
+            "lost": 0,
+            "n": 0,
+            "states": {}
+          },
+          "full": {
+            "additional": {
+              "combined": 16,
+              "combined_exact": 25
+            },
+            "distinct": 13,
+            "gained": 0,
+            "lost": 0,
+            "n": 31,
+            "states": {
+              "broken": 11,
+              "resolved": 20
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 3
+            },
+            "distinct": 2,
+            "gained": 4,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 8,
+              "combined_exact": 10
+            },
+            "distinct": 5,
+            "gained": 0,
+            "lost": 5,
+            "n": 11,
+            "states": {
+              "broken": 11
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 16,
+              "combined_exact": 25
+            },
+            "distinct": 13,
+            "gained": 0,
+            "lost": 0,
+            "n": 31,
+            "states": {
+              "broken": 11,
+              "resolved": 20
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 10,
+              "combined_exact": 13
+            },
+            "distinct": 7,
+            "gained": 0,
+            "lost": 3,
+            "n": 14,
+            "states": {
+              "broken": 11,
+              "resolved": 3
+            }
+          }
+        }
+      }
+    },
+    "first": {
+      "n": 25,
+      "new": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 9
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 0,
+            "n": 17,
+            "states": {
+              "resolved": 17
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 2
+            },
+            "distinct": 6,
+            "gained": 1,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "resolved": 6
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 9
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 0,
+            "n": 17,
+            "states": {
+              "resolved": 17
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 2
+            },
+            "distinct": 6,
+            "gained": 1,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "resolved": 6
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 1,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 9
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 0,
+            "n": 17,
+            "states": {
+              "resolved": 17
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 2
+            },
+            "distinct": 6,
+            "gained": 0,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "resolved": 6
+            }
+          }
+        }
+      },
+      "old": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 9
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 0,
+            "n": 17,
+            "states": {
+              "broken": 1,
+              "resolved": 16
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 1
+            },
+            "distinct": 5,
+            "gained": 1,
+            "lost": 0,
+            "n": 5,
+            "states": {
+              "resolved": 5
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 9
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 0,
+            "n": 17,
+            "states": {
+              "broken": 1,
+              "resolved": 16
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 1
+            },
+            "distinct": 5,
+            "gained": 1,
+            "lost": 0,
+            "n": 5,
+            "states": {
+              "resolved": 5
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 1
+            },
+            "distinct": 4,
+            "gained": 0,
+            "lost": 1,
+            "n": 4,
+            "states": {
+              "broken": 1,
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 9
+            },
+            "distinct": 17,
+            "gained": 0,
+            "lost": 0,
+            "n": 17,
+            "states": {
+              "broken": 1,
+              "resolved": 16
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 2
+            },
+            "distinct": 6,
+            "gained": 0,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "broken": 1,
+              "resolved": 5
+            }
+          }
+        }
+      }
+    },
+    "gap": {
+      "n": 10,
+      "new": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 1
+            },
+            "distinct": 2,
+            "gained": 1,
+            "lost": 0,
+            "n": 2,
+            "states": {
+              "resolved": 2
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 5,
+              "combined_exact": 5
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "broken": 4,
+              "resolved": 3
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 1
+            },
+            "distinct": 2,
+            "gained": 1,
+            "lost": 0,
+            "n": 2,
+            "states": {
+              "resolved": 2
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 1
+            },
+            "distinct": 2,
+            "gained": 1,
+            "lost": 0,
+            "n": 2,
+            "states": {
+              "resolved": 2
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 5,
+              "combined_exact": 5
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "broken": 4,
+              "resolved": 3
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 1,
+              "combined_exact": 1
+            },
+            "distinct": 2,
+            "gained": 1,
+            "lost": 0,
+            "n": 2,
+            "states": {
+              "resolved": 2
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 4
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "broken": 4,
+              "resolved": 2
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 5,
+              "combined_exact": 5
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "broken": 4,
+              "resolved": 3
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 4
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "broken": 4,
+              "resolved": 2
+            }
+          }
+        }
+      },
+      "old": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 1,
+            "gained": 1,
+            "lost": 0,
+            "n": 1,
+            "states": {
+              "resolved": 1
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 5,
+              "combined_exact": 5
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "broken": 5,
+              "resolved": 2
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 1,
+            "gained": 1,
+            "lost": 0,
+            "n": 1,
+            "states": {
+              "resolved": 1
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 1,
+            "gained": 1,
+            "lost": 0,
+            "n": 1,
+            "states": {
+              "resolved": 1
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 5,
+              "combined_exact": 5
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "broken": 5,
+              "resolved": 2
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 1,
+            "gained": 1,
+            "lost": 0,
+            "n": 1,
+            "states": {
+              "resolved": 1
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 4
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "broken": 5,
+              "resolved": 1
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 5,
+              "combined_exact": 5
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 7,
+            "states": {
+              "broken": 5,
+              "resolved": 2
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 4,
+              "combined_exact": 4
+            },
+            "distinct": 2,
+            "gained": 0,
+            "lost": 0,
+            "n": 6,
+            "states": {
+              "broken": 5,
+              "resolved": 1
+            }
+          }
+        }
+      }
+    },
+    "loss": {
+      "n": 4,
+      "new": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 0,
+            "states": {}
+          },
+          "full": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 1,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 1,
+            "n": 0,
+            "states": {}
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 0,
+            "states": {}
+          },
+          "full": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 1,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 1,
+            "n": 0,
+            "states": {}
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 3,
+            "n": 0,
+            "states": {}
+          },
+          "full": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 1,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 4,
+            "n": 0,
+            "states": {}
+          }
+        }
+      },
+      "old": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 0,
+            "states": {}
+          },
+          "full": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 4,
+            "gained": 0,
+            "lost": 1,
+            "n": 4,
+            "states": {
+              "broken": 3,
+              "resolved": 1
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 1,
+            "gained": 0,
+            "lost": 1,
+            "n": 1,
+            "states": {
+              "resolved": 1
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 0,
+            "gained": 0,
+            "lost": 0,
+            "n": 0,
+            "states": {}
+          },
+          "full": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 4,
+            "gained": 0,
+            "lost": 1,
+            "n": 4,
+            "states": {
+              "broken": 3,
+              "resolved": 1
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 1,
+            "gained": 0,
+            "lost": 1,
+            "n": 1,
+            "states": {
+              "resolved": 1
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 3,
+            "gained": 0,
+            "lost": 3,
+            "n": 3,
+            "states": {
+              "broken": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 4,
+            "gained": 0,
+            "lost": 1,
+            "n": 4,
+            "states": {
+              "broken": 3,
+              "resolved": 1
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 2,
+              "combined_exact": 2
+            },
+            "distinct": 4,
+            "gained": 0,
+            "lost": 4,
+            "n": 4,
+            "states": {
+              "broken": 3,
+              "resolved": 1
+            }
+          }
+        }
+      }
+    },
+    "messages": {
+      "n": 27,
+      "new": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 1
+            },
+            "distinct": 4,
+            "gained": 1,
+            "lost": 0,
+            "n": 4,
+            "states": {
+              "resolved": 4
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 10,
+            "gained": 0,
+            "lost": 1,
+            "n": 12,
+            "states": {
+              "broken": 4,
+              "resolved": 8
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 1
+            },
+            "distinct": 5,
+            "gained": 1,
+            "lost": 1,
+            "n": 5,
+            "states": {
+              "resolved": 5
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 1
+            },
+            "distinct": 4,
+            "gained": 1,
+            "lost": 0,
+            "n": 4,
+            "states": {
+              "resolved": 4
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 10,
+            "gained": 0,
+            "lost": 1,
+            "n": 12,
+            "states": {
+              "broken": 4,
+              "resolved": 8
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 1
+            },
+            "distinct": 5,
+            "gained": 1,
+            "lost": 1,
+            "n": 5,
+            "states": {
+              "resolved": 5
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 6,
+            "gained": 0,
+            "lost": 0,
+            "n": 8,
+            "states": {
+              "broken": 4,
+              "resolved": 4
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 10,
+            "gained": 0,
+            "lost": 1,
+            "n": 12,
+            "states": {
+              "broken": 4,
+              "resolved": 8
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 7,
+            "gained": 0,
+            "lost": 1,
+            "n": 9,
+            "states": {
+              "broken": 4,
+              "resolved": 5
+            }
+          }
+        }
+      },
+      "old": {
+        "claude-code": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 1,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 10,
+            "gained": 0,
+            "lost": 1,
+            "n": 13,
+            "states": {
+              "broken": 5,
+              "resolved": 8
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 4,
+            "gained": 1,
+            "lost": 1,
+            "n": 5,
+            "states": {
+              "resolved": 5
+            }
+          }
+        },
+        "codex": {
+          "first": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 3,
+            "gained": 1,
+            "lost": 0,
+            "n": 3,
+            "states": {
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 10,
+            "gained": 0,
+            "lost": 1,
+            "n": 13,
+            "states": {
+              "broken": 5,
+              "resolved": 8
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 0,
+              "combined_exact": 0
+            },
+            "distinct": 4,
+            "gained": 1,
+            "lost": 1,
+            "n": 5,
+            "states": {
+              "resolved": 5
+            }
+          }
+        },
+        "lookup": {
+          "first": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 6,
+            "gained": 0,
+            "lost": 0,
+            "n": 8,
+            "states": {
+              "broken": 5,
+              "resolved": 3
+            }
+          },
+          "full": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 10,
+            "gained": 0,
+            "lost": 1,
+            "n": 13,
+            "states": {
+              "broken": 5,
+              "resolved": 8
+            }
+          },
+          "local": {
+            "additional": {
+              "combined": 3,
+              "combined_exact": 4
+            },
+            "distinct": 7,
+            "gained": 0,
+            "lost": 1,
+            "n": 10,
+            "states": {
+              "broken": 5,
+              "resolved": 5
+            }
+          }
+        }
+      }
+    }
+  },
+  "executed": 2153,
+  "traffic": {
+    "action": {
+      "new": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5667,
+              "chars": 5667,
+              "core": 2,
+              "input_bytes": 29479,
+              "missing": 41,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 41,
+              "suggests": 41,
+              "summary": 41
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5667,
+              "chars": 5667,
+              "core": 2,
+              "input_bytes": 29479,
+              "missing": 41,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 41,
+              "suggests": 41,
+              "summary": 41
+            },
+            "disagree": 0,
+            "lookup": 10,
+            "n": 43
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 35,
+              "01": 2,
+              "10": 6
+            },
+            "codex": {
+              "00": 35,
+              "01": 2,
+              "10": 6
+            },
+            "lookup": {
+              "00": 27,
+              "01": 2,
+              "10": 6,
+              "11": 8
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5992,
+              "chars": 5992,
+              "core": 6,
+              "input_bytes": 28447,
+              "missing": 37,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 6,
+              "suggest_only": 37,
+              "suggests": 37,
+              "summary": 37
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5992,
+              "chars": 5992,
+              "core": 6,
+              "input_bytes": 28447,
+              "missing": 37,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 6,
+              "suggest_only": 37,
+              "suggests": 37,
+              "summary": 37
+            },
+            "disagree": 0,
+            "lookup": 14,
+            "n": 43
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 13116,
+              "chars": 13116,
+              "core": 43,
+              "input_bytes": 1115529,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 43,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 13116,
+              "chars": 13116,
+              "core": 43,
+              "input_bytes": 1115529,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 43,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 43,
+            "n": 43
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 7177,
+              "chars": 7177,
+              "core": 12,
+              "input_bytes": 69159,
+              "missing": 31,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 12,
+              "suggest_only": 31,
+              "suggests": 37,
+              "summary": 37
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 7177,
+              "chars": 7177,
+              "core": 12,
+              "input_bytes": 69159,
+              "missing": 31,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 12,
+              "suggest_only": 31,
+              "suggests": 37,
+              "summary": 37
+            },
+            "disagree": 0,
+            "lookup": 20,
+            "n": 43
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 1124,
+              "chars": 1124,
+              "core": 0,
+              "input_bytes": 4507,
+              "missing": 8,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 8,
+              "suggests": 8,
+              "summary": 8
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 1124,
+              "chars": 1124,
+              "core": 0,
+              "input_bytes": 4507,
+              "missing": 8,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 8,
+              "suggests": 8,
+              "summary": 8
+            },
+            "disagree": 0,
+            "lookup": 8,
+            "n": 8
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 8
+            },
+            "codex": {
+              "00": 8
+            },
+            "lookup": {
+              "11": 8
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 1124,
+              "chars": 1124,
+              "core": 0,
+              "input_bytes": 5331,
+              "missing": 8,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 8,
+              "suggests": 8,
+              "summary": 8
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 1124,
+              "chars": 1124,
+              "core": 0,
+              "input_bytes": 5331,
+              "missing": 8,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 8,
+              "suggests": 8,
+              "summary": 8
+            },
+            "disagree": 0,
+            "lookup": 8,
+            "n": 8
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5592,
+              "chars": 5592,
+              "core": 8,
+              "input_bytes": 70668,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 8,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5592,
+              "chars": 5592,
+              "core": 8,
+              "input_bytes": 70668,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 8,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 8,
+            "n": 8
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 1124,
+              "chars": 1124,
+              "core": 0,
+              "input_bytes": 10699,
+              "missing": 8,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 8,
+              "suggests": 8,
+              "summary": 8
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 1124,
+              "chars": 1124,
+              "core": 0,
+              "input_bytes": 10699,
+              "missing": 8,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 8,
+              "suggests": 8,
+              "summary": 8
+            },
+            "disagree": 0,
+            "lookup": 8,
+            "n": 8
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 4543,
+              "chars": 4543,
+              "core": 2,
+              "input_bytes": 24972,
+              "missing": 33,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 33,
+              "suggests": 33,
+              "summary": 33
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 4543,
+              "chars": 4543,
+              "core": 2,
+              "input_bytes": 24972,
+              "missing": 33,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 33,
+              "suggests": 33,
+              "summary": 33
+            },
+            "disagree": 0,
+            "lookup": 2,
+            "n": 35
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 27,
+              "01": 2,
+              "10": 6
+            },
+            "codex": {
+              "00": 27,
+              "01": 2,
+              "10": 6
+            },
+            "lookup": {
+              "00": 27,
+              "01": 2,
+              "10": 6
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 4868,
+              "chars": 4868,
+              "core": 6,
+              "input_bytes": 23116,
+              "missing": 29,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 6,
+              "suggest_only": 29,
+              "suggests": 29,
+              "summary": 29
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 4868,
+              "chars": 4868,
+              "core": 6,
+              "input_bytes": 23116,
+              "missing": 29,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 6,
+              "suggest_only": 29,
+              "suggests": 29,
+              "summary": 29
+            },
+            "disagree": 0,
+            "lookup": 6,
+            "n": 35
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 7524,
+              "chars": 7524,
+              "core": 35,
+              "input_bytes": 1044861,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 35,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 7524,
+              "chars": 7524,
+              "core": 35,
+              "input_bytes": 1044861,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 35,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 35,
+            "n": 35
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 6053,
+              "chars": 6053,
+              "core": 12,
+              "input_bytes": 58460,
+              "missing": 23,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 12,
+              "suggest_only": 23,
+              "suggests": 29,
+              "summary": 29
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 6053,
+              "chars": 6053,
+              "core": 12,
+              "input_bytes": 58460,
+              "missing": 23,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 12,
+              "suggest_only": 23,
+              "suggests": 29,
+              "summary": 29
+            },
+            "disagree": 0,
+            "lookup": 12,
+            "n": 35
+          }
+        }
+      },
+      "old": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5929,
+              "chars": 5929,
+              "core": 2,
+              "input_bytes": 30104,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5929,
+              "chars": 5929,
+              "core": 2,
+              "input_bytes": 30104,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 18,
+            "n": 44
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 39,
+              "01": 2,
+              "10": 3
+            },
+            "codex": {
+              "00": 39,
+              "01": 2,
+              "10": 3
+            },
+            "lookup": {
+              "00": 23,
+              "01": 2,
+              "10": 3,
+              "11": 16
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5981,
+              "chars": 5981,
+              "core": 3,
+              "input_bytes": 29290,
+              "missing": 41,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 3,
+              "suggest_only": 41,
+              "suggests": 41,
+              "summary": 41
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5981,
+              "chars": 5981,
+              "core": 3,
+              "input_bytes": 29290,
+              "missing": 41,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 3,
+              "suggest_only": 41,
+              "suggests": 41,
+              "summary": 41
+            },
+            "disagree": 0,
+            "lookup": 19,
+            "n": 44
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 17212,
+              "chars": 17212,
+              "core": 44,
+              "input_bytes": 1156677,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 44,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 17212,
+              "chars": 17212,
+              "core": 44,
+              "input_bytes": 1156677,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 44,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 44,
+            "n": 44
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 6971,
+              "chars": 6971,
+              "core": 8,
+              "input_bytes": 70756,
+              "missing": 36,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 8,
+              "suggest_only": 36,
+              "suggests": 41,
+              "summary": 41
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 6971,
+              "chars": 6971,
+              "core": 8,
+              "input_bytes": 70756,
+              "missing": 36,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 8,
+              "suggest_only": 36,
+              "suggests": 41,
+              "summary": 41
+            },
+            "disagree": 0,
+            "lookup": 24,
+            "n": 44
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 2230,
+              "chars": 2230,
+              "core": 0,
+              "input_bytes": 8212,
+              "missing": 16,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 16,
+              "suggests": 16,
+              "summary": 16
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 2230,
+              "chars": 2230,
+              "core": 0,
+              "input_bytes": 8212,
+              "missing": 16,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 16,
+              "suggests": 16,
+              "summary": 16
+            },
+            "disagree": 0,
+            "lookup": 16,
+            "n": 16
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 16
+            },
+            "codex": {
+              "00": 16
+            },
+            "lookup": {
+              "11": 16
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 2230,
+              "chars": 2230,
+              "core": 0,
+              "input_bytes": 10427,
+              "missing": 16,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 16,
+              "suggests": 16,
+              "summary": 16
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 2230,
+              "chars": 2230,
+              "core": 0,
+              "input_bytes": 10427,
+              "missing": 16,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 16,
+              "suggests": 16,
+              "summary": 16
+            },
+            "disagree": 0,
+            "lookup": 16,
+            "n": 16
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 11184,
+              "chars": 11184,
+              "core": 16,
+              "input_bytes": 152977,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 16,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 11184,
+              "chars": 11184,
+              "core": 16,
+              "input_bytes": 152977,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 16,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 16,
+            "n": 16
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 2230,
+              "chars": 2230,
+              "core": 0,
+              "input_bytes": 24634,
+              "missing": 16,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 16,
+              "suggests": 16,
+              "summary": 16
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 2230,
+              "chars": 2230,
+              "core": 0,
+              "input_bytes": 24634,
+              "missing": 16,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 16,
+              "suggests": 16,
+              "summary": 16
+            },
+            "disagree": 0,
+            "lookup": 16,
+            "n": 16
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 3699,
+              "chars": 3699,
+              "core": 2,
+              "input_bytes": 21892,
+              "missing": 26,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 26,
+              "suggests": 26,
+              "summary": 26
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 3699,
+              "chars": 3699,
+              "core": 2,
+              "input_bytes": 21892,
+              "missing": 26,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 2,
+              "suggest_only": 26,
+              "suggests": 26,
+              "summary": 26
+            },
+            "disagree": 0,
+            "lookup": 2,
+            "n": 28
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 23,
+              "01": 2,
+              "10": 3
+            },
+            "codex": {
+              "00": 23,
+              "01": 2,
+              "10": 3
+            },
+            "lookup": {
+              "00": 23,
+              "01": 2,
+              "10": 3
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 3751,
+              "chars": 3751,
+              "core": 3,
+              "input_bytes": 18863,
+              "missing": 25,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 3,
+              "suggest_only": 25,
+              "suggests": 25,
+              "summary": 25
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 3751,
+              "chars": 3751,
+              "core": 3,
+              "input_bytes": 18863,
+              "missing": 25,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 3,
+              "suggest_only": 25,
+              "suggests": 25,
+              "summary": 25
+            },
+            "disagree": 0,
+            "lookup": 3,
+            "n": 28
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 6028,
+              "chars": 6028,
+              "core": 28,
+              "input_bytes": 1003700,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 28,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 6028,
+              "chars": 6028,
+              "core": 28,
+              "input_bytes": 1003700,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 28,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 28,
+            "n": 28
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 4741,
+              "chars": 4741,
+              "core": 8,
+              "input_bytes": 46122,
+              "missing": 20,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 8,
+              "suggest_only": 20,
+              "suggests": 25,
+              "summary": 25
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 4741,
+              "chars": 4741,
+              "core": 8,
+              "input_bytes": 46122,
+              "missing": 20,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 8,
+              "suggest_only": 20,
+              "suggests": 25,
+              "summary": 25
+            },
+            "disagree": 0,
+            "lookup": 8,
+            "n": 28
+          }
+        }
+      }
+    },
+    "all": {
+      "new": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 188088,
+              "chars": 188088,
+              "core": 15,
+              "input_bytes": 1142067,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 188088,
+              "chars": 188088,
+              "core": 15,
+              "input_bytes": 1142067,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "disagree": 0,
+            "lookup": 57,
+            "n": 1642
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1601,
+              "01": 15,
+              "10": 26
+            },
+            "codex": {
+              "00": 1601,
+              "01": 15,
+              "10": 26
+            },
+            "lookup": {
+              "00": 1559,
+              "01": 15,
+              "10": 26,
+              "11": 42
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 190299,
+              "chars": 190299,
+              "core": 30,
+              "input_bytes": 1241975,
+              "missing": 1616,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1616,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 190299,
+              "chars": 190299,
+              "core": 30,
+              "input_bytes": 1241975,
+              "missing": 1616,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1616,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "disagree": 0,
+            "lookup": 72,
+            "n": 1646
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 353374,
+              "chars": 353374,
+              "core": 1646,
+              "input_bytes": 432263136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1646,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 353374,
+              "chars": 353374,
+              "core": 1646,
+              "input_bytes": 432263136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1646,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1646,
+            "n": 1646
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 197731,
+              "chars": 197731,
+              "core": 65,
+              "input_bytes": 2054220,
+              "missing": 1581,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1581,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 197731,
+              "chars": 197731,
+              "core": 65,
+              "input_bytes": 2054220,
+              "missing": 1581,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1581,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "disagree": 0,
+            "lookup": 107,
+            "n": 1646
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 32580,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 32580,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 42
+            },
+            "codex": {
+              "00": 42
+            },
+            "lookup": {
+              "11": 42
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 29620,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 29620,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 28428,
+              "chars": 28428,
+              "core": 42,
+              "input_bytes": 446159,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 42,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 28428,
+              "chars": 28428,
+              "core": 42,
+              "input_bytes": 446159,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 42,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 54647,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 54647,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 182452,
+              "chars": 182452,
+              "core": 15,
+              "input_bytes": 1109487,
+              "missing": 1585,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1585,
+              "suggests": 1585,
+              "summary": 1585
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 182452,
+              "chars": 182452,
+              "core": 15,
+              "input_bytes": 1109487,
+              "missing": 1585,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1585,
+              "suggests": 1585,
+              "summary": 1585
+            },
+            "disagree": 0,
+            "lookup": 15,
+            "n": 1600
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1559,
+              "01": 15,
+              "10": 26
+            },
+            "codex": {
+              "00": 1559,
+              "01": 15,
+              "10": 26
+            },
+            "lookup": {
+              "00": 1559,
+              "01": 15,
+              "10": 26
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 184663,
+              "chars": 184663,
+              "core": 30,
+              "input_bytes": 1212355,
+              "missing": 1574,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1574,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 184663,
+              "chars": 184663,
+              "core": 30,
+              "input_bytes": 1212355,
+              "missing": 1574,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1574,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "disagree": 0,
+            "lookup": 30,
+            "n": 1604
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 324946,
+              "chars": 324946,
+              "core": 1604,
+              "input_bytes": 431816977,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1604,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 324946,
+              "chars": 324946,
+              "core": 1604,
+              "input_bytes": 431816977,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1604,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1604,
+            "n": 1604
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 192095,
+              "chars": 192095,
+              "core": 65,
+              "input_bytes": 1999573,
+              "missing": 1539,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1539,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 192095,
+              "chars": 192095,
+              "core": 65,
+              "input_bytes": 1999573,
+              "missing": 1539,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1539,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "disagree": 0,
+            "lookup": 65,
+            "n": 1604
+          }
+        }
+      },
+      "old": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 231266,
+              "chars": 231266,
+              "core": 15,
+              "input_bytes": 1307381,
+              "missing": 1891,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1891,
+              "suggests": 1891,
+              "summary": 1891
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 231266,
+              "chars": 231266,
+              "core": 15,
+              "input_bytes": 1307381,
+              "missing": 1891,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1891,
+              "suggests": 1891,
+              "summary": 1891
+            },
+            "disagree": 0,
+            "lookup": 371,
+            "n": 1906
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1875,
+              "01": 15,
+              "10": 16
+            },
+            "codex": {
+              "00": 1875,
+              "01": 15,
+              "10": 16
+            },
+            "lookup": {
+              "00": 1519,
+              "01": 15,
+              "10": 16,
+              "11": 356
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 232499,
+              "chars": 232499,
+              "core": 20,
+              "input_bytes": 1441713,
+              "missing": 1890,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 1890,
+              "suggests": 1890,
+              "summary": 1890
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 232499,
+              "chars": 232499,
+              "core": 20,
+              "input_bytes": 1441713,
+              "missing": 1890,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 1890,
+              "suggests": 1890,
+              "summary": 1890
+            },
+            "disagree": 0,
+            "lookup": 376,
+            "n": 1910
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 564495,
+              "chars": 564495,
+              "core": 1910,
+              "input_bytes": 440219308,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1910,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 564495,
+              "chars": 564495,
+              "core": 1910,
+              "input_bytes": 440219308,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1910,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1910,
+            "n": 1910
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 236893,
+              "chars": 236893,
+              "core": 41,
+              "input_bytes": 2421940,
+              "missing": 1869,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 1869,
+              "suggests": 1890,
+              "summary": 1890
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 236893,
+              "chars": 236893,
+              "core": 41,
+              "input_bytes": 2421940,
+              "missing": 1869,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 1869,
+              "suggests": 1890,
+              "summary": 1890
+            },
+            "disagree": 0,
+            "lookup": 397,
+            "n": 1910
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 225107,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 225107,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 356
+            },
+            "codex": {
+              "00": 356
+            },
+            "lookup": {
+              "11": 356
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 253613,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 253613,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 249656,
+              "chars": 249656,
+              "core": 356,
+              "input_bytes": 8007641,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 356,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 249656,
+              "chars": 249656,
+              "core": 356,
+              "input_bytes": 8007641,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 356,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 485629,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 485629,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 177560,
+              "chars": 177560,
+              "core": 15,
+              "input_bytes": 1082274,
+              "missing": 1535,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1535,
+              "suggests": 1535,
+              "summary": 1535
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 177560,
+              "chars": 177560,
+              "core": 15,
+              "input_bytes": 1082274,
+              "missing": 1535,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1535,
+              "suggests": 1535,
+              "summary": 1535
+            },
+            "disagree": 0,
+            "lookup": 15,
+            "n": 1550
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1519,
+              "01": 15,
+              "10": 16
+            },
+            "codex": {
+              "00": 1519,
+              "01": 15,
+              "10": 16
+            },
+            "lookup": {
+              "00": 1519,
+              "01": 15,
+              "10": 16
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 178793,
+              "chars": 178793,
+              "core": 20,
+              "input_bytes": 1188100,
+              "missing": 1534,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 1534,
+              "suggests": 1534,
+              "summary": 1534
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 178793,
+              "chars": 178793,
+              "core": 20,
+              "input_bytes": 1188100,
+              "missing": 1534,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 1534,
+              "suggests": 1534,
+              "summary": 1534
+            },
+            "disagree": 0,
+            "lookup": 20,
+            "n": 1554
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 314839,
+              "chars": 314839,
+              "core": 1554,
+              "input_bytes": 432211667,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1554,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 314839,
+              "chars": 314839,
+              "core": 1554,
+              "input_bytes": 432211667,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1554,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1554,
+            "n": 1554
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 183187,
+              "chars": 183187,
+              "core": 41,
+              "input_bytes": 1936311,
+              "missing": 1513,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 1513,
+              "suggests": 1534,
+              "summary": 1534
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 183187,
+              "chars": 183187,
+              "core": 41,
+              "input_bytes": 1936311,
+              "missing": 1513,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 1513,
+              "suggests": 1534,
+              "summary": 1534
+            },
+            "disagree": 0,
+            "lookup": 41,
+            "n": 1554
+          }
+        }
+      }
+    },
+    "no_largest": {
+      "new": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 87878,
+              "chars": 87878,
+              "core": 15,
+              "input_bytes": 589124,
+              "missing": 716,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 716,
+              "suggests": 716,
+              "summary": 716
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 87878,
+              "chars": 87878,
+              "core": 15,
+              "input_bytes": 589124,
+              "missing": 716,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 716,
+              "suggests": 716,
+              "summary": 716
+            },
+            "disagree": 0,
+            "lookup": 57,
+            "n": 731
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 690,
+              "01": 15,
+              "10": 26
+            },
+            "codex": {
+              "00": 690,
+              "01": 15,
+              "10": 26
+            },
+            "lookup": {
+              "00": 648,
+              "01": 15,
+              "10": 26,
+              "11": 42
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 90089,
+              "chars": 90089,
+              "core": 30,
+              "input_bytes": 518720,
+              "missing": 705,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 705,
+              "suggests": 705,
+              "summary": 705
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 90089,
+              "chars": 90089,
+              "core": 30,
+              "input_bytes": 518720,
+              "missing": 705,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 705,
+              "suggests": 705,
+              "summary": 705
+            },
+            "disagree": 0,
+            "lookup": 72,
+            "n": 735
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 174117,
+              "chars": 174117,
+              "core": 735,
+              "input_bytes": 46976964,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 735,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 174117,
+              "chars": 174117,
+              "core": 735,
+              "input_bytes": 46976964,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 735,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 735,
+            "n": 735
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 97521,
+              "chars": 97521,
+              "core": 65,
+              "input_bytes": 1127521,
+              "missing": 670,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 670,
+              "suggests": 705,
+              "summary": 705
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 97521,
+              "chars": 97521,
+              "core": 65,
+              "input_bytes": 1127521,
+              "missing": 670,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 670,
+              "suggests": 705,
+              "summary": 705
+            },
+            "disagree": 0,
+            "lookup": 107,
+            "n": 735
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 32580,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 32580,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 42
+            },
+            "codex": {
+              "00": 42
+            },
+            "lookup": {
+              "11": 42
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 29620,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 29620,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 28428,
+              "chars": 28428,
+              "core": 42,
+              "input_bytes": 446159,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 42,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 28428,
+              "chars": 28428,
+              "core": 42,
+              "input_bytes": 446159,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 42,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 54647,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 54647,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 82242,
+              "chars": 82242,
+              "core": 15,
+              "input_bytes": 556544,
+              "missing": 674,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 674,
+              "suggests": 674,
+              "summary": 674
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 82242,
+              "chars": 82242,
+              "core": 15,
+              "input_bytes": 556544,
+              "missing": 674,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 674,
+              "suggests": 674,
+              "summary": 674
+            },
+            "disagree": 0,
+            "lookup": 15,
+            "n": 689
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 648,
+              "01": 15,
+              "10": 26
+            },
+            "codex": {
+              "00": 648,
+              "01": 15,
+              "10": 26
+            },
+            "lookup": {
+              "00": 648,
+              "01": 15,
+              "10": 26
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 84453,
+              "chars": 84453,
+              "core": 30,
+              "input_bytes": 489100,
+              "missing": 663,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 663,
+              "suggests": 663,
+              "summary": 663
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 84453,
+              "chars": 84453,
+              "core": 30,
+              "input_bytes": 489100,
+              "missing": 663,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 663,
+              "suggests": 663,
+              "summary": 663
+            },
+            "disagree": 0,
+            "lookup": 30,
+            "n": 693
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 145689,
+              "chars": 145689,
+              "core": 693,
+              "input_bytes": 46530805,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 693,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 145689,
+              "chars": 145689,
+              "core": 693,
+              "input_bytes": 46530805,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 693,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 693,
+            "n": 693
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 91885,
+              "chars": 91885,
+              "core": 65,
+              "input_bytes": 1072874,
+              "missing": 628,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 628,
+              "suggests": 663,
+              "summary": 663
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 91885,
+              "chars": 91885,
+              "core": 65,
+              "input_bytes": 1072874,
+              "missing": 628,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 628,
+              "suggests": 663,
+              "summary": 663
+            },
+            "disagree": 0,
+            "lookup": 65,
+            "n": 693
+          }
+        }
+      },
+      "old": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 131056,
+              "chars": 131056,
+              "core": 15,
+              "input_bytes": 754438,
+              "missing": 980,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 980,
+              "suggests": 980,
+              "summary": 980
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 131056,
+              "chars": 131056,
+              "core": 15,
+              "input_bytes": 754438,
+              "missing": 980,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 980,
+              "suggests": 980,
+              "summary": 980
+            },
+            "disagree": 0,
+            "lookup": 371,
+            "n": 995
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 964,
+              "01": 15,
+              "10": 16
+            },
+            "codex": {
+              "00": 964,
+              "01": 15,
+              "10": 16
+            },
+            "lookup": {
+              "00": 608,
+              "01": 15,
+              "10": 16,
+              "11": 356
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 132289,
+              "chars": 132289,
+              "core": 20,
+              "input_bytes": 718458,
+              "missing": 979,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 979,
+              "suggests": 979,
+              "summary": 979
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 132289,
+              "chars": 132289,
+              "core": 20,
+              "input_bytes": 718458,
+              "missing": 979,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 979,
+              "suggests": 979,
+              "summary": 979
+            },
+            "disagree": 0,
+            "lookup": 376,
+            "n": 999
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 385238,
+              "chars": 385238,
+              "core": 999,
+              "input_bytes": 54933136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 999,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 385238,
+              "chars": 385238,
+              "core": 999,
+              "input_bytes": 54933136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 999,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 999,
+            "n": 999
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 136683,
+              "chars": 136683,
+              "core": 41,
+              "input_bytes": 1495241,
+              "missing": 958,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 958,
+              "suggests": 979,
+              "summary": 979
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 136683,
+              "chars": 136683,
+              "core": 41,
+              "input_bytes": 1495241,
+              "missing": 958,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 958,
+              "suggests": 979,
+              "summary": 979
+            },
+            "disagree": 0,
+            "lookup": 397,
+            "n": 999
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 225107,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 225107,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 356
+            },
+            "codex": {
+              "00": 356
+            },
+            "lookup": {
+              "11": 356
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 253613,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 253613,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 249656,
+              "chars": 249656,
+              "core": 356,
+              "input_bytes": 8007641,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 356,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 249656,
+              "chars": 249656,
+              "core": 356,
+              "input_bytes": 8007641,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 356,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 485629,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 53706,
+              "chars": 53706,
+              "core": 0,
+              "input_bytes": 485629,
+              "missing": 356,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 356,
+              "suggests": 356,
+              "summary": 356
+            },
+            "disagree": 0,
+            "lookup": 356,
+            "n": 356
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 77350,
+              "chars": 77350,
+              "core": 15,
+              "input_bytes": 529331,
+              "missing": 624,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 624,
+              "suggests": 624,
+              "summary": 624
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 77350,
+              "chars": 77350,
+              "core": 15,
+              "input_bytes": 529331,
+              "missing": 624,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 624,
+              "suggests": 624,
+              "summary": 624
+            },
+            "disagree": 0,
+            "lookup": 15,
+            "n": 639
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 608,
+              "01": 15,
+              "10": 16
+            },
+            "codex": {
+              "00": 608,
+              "01": 15,
+              "10": 16
+            },
+            "lookup": {
+              "00": 608,
+              "01": 15,
+              "10": 16
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 78583,
+              "chars": 78583,
+              "core": 20,
+              "input_bytes": 464845,
+              "missing": 623,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 623,
+              "suggests": 623,
+              "summary": 623
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 78583,
+              "chars": 78583,
+              "core": 20,
+              "input_bytes": 464845,
+              "missing": 623,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 20,
+              "suggest_only": 623,
+              "suggests": 623,
+              "summary": 623
+            },
+            "disagree": 0,
+            "lookup": 20,
+            "n": 643
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 135582,
+              "chars": 135582,
+              "core": 643,
+              "input_bytes": 46925495,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 643,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 135582,
+              "chars": 135582,
+              "core": 643,
+              "input_bytes": 46925495,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 643,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 643,
+            "n": 643
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 82977,
+              "chars": 82977,
+              "core": 41,
+              "input_bytes": 1009612,
+              "missing": 602,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 602,
+              "suggests": 623,
+              "summary": 623
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 82977,
+              "chars": 82977,
+              "core": 41,
+              "input_bytes": 1009612,
+              "missing": 602,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 41,
+              "suggest_only": 602,
+              "suggests": 623,
+              "summary": 623
+            },
+            "disagree": 0,
+            "lookup": 41,
+            "n": 643
+          }
+        }
+      }
+    },
+    "through": {
+      "new": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 188088,
+              "chars": 188088,
+              "core": 15,
+              "input_bytes": 1142067,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 188088,
+              "chars": 188088,
+              "core": 15,
+              "input_bytes": 1142067,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "disagree": 0,
+            "lookup": 57,
+            "n": 1642
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1601,
+              "01": 15,
+              "10": 26
+            },
+            "codex": {
+              "00": 1601,
+              "01": 15,
+              "10": 26
+            },
+            "lookup": {
+              "00": 1559,
+              "01": 15,
+              "10": 26,
+              "11": 42
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 190299,
+              "chars": 190299,
+              "core": 30,
+              "input_bytes": 1241975,
+              "missing": 1616,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1616,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 190299,
+              "chars": 190299,
+              "core": 30,
+              "input_bytes": 1241975,
+              "missing": 1616,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1616,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "disagree": 0,
+            "lookup": 72,
+            "n": 1646
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 353374,
+              "chars": 353374,
+              "core": 1646,
+              "input_bytes": 432263136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1646,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 353374,
+              "chars": 353374,
+              "core": 1646,
+              "input_bytes": 432263136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1646,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1646,
+            "n": 1646
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 197731,
+              "chars": 197731,
+              "core": 65,
+              "input_bytes": 2054220,
+              "missing": 1581,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1581,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 197731,
+              "chars": 197731,
+              "core": 65,
+              "input_bytes": 2054220,
+              "missing": 1581,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1581,
+              "suggests": 1616,
+              "summary": 1616
+            },
+            "disagree": 0,
+            "lookup": 107,
+            "n": 1646
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 32580,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 32580,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 42
+            },
+            "codex": {
+              "00": 42
+            },
+            "lookup": {
+              "11": 42
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 29620,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 29620,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 28428,
+              "chars": 28428,
+              "core": 42,
+              "input_bytes": 446159,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 42,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 28428,
+              "chars": 28428,
+              "core": 42,
+              "input_bytes": 446159,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 42,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 54647,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 5636,
+              "chars": 5636,
+              "core": 0,
+              "input_bytes": 54647,
+              "missing": 42,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 42,
+              "suggests": 42,
+              "summary": 42
+            },
+            "disagree": 0,
+            "lookup": 42,
+            "n": 42
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 182452,
+              "chars": 182452,
+              "core": 15,
+              "input_bytes": 1109487,
+              "missing": 1585,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1585,
+              "suggests": 1585,
+              "summary": 1585
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 182452,
+              "chars": 182452,
+              "core": 15,
+              "input_bytes": 1109487,
+              "missing": 1585,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1585,
+              "suggests": 1585,
+              "summary": 1585
+            },
+            "disagree": 0,
+            "lookup": 15,
+            "n": 1600
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1559,
+              "01": 15,
+              "10": 26
+            },
+            "codex": {
+              "00": 1559,
+              "01": 15,
+              "10": 26
+            },
+            "lookup": {
+              "00": 1559,
+              "01": 15,
+              "10": 26
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 184663,
+              "chars": 184663,
+              "core": 30,
+              "input_bytes": 1212355,
+              "missing": 1574,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1574,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 184663,
+              "chars": 184663,
+              "core": 30,
+              "input_bytes": 1212355,
+              "missing": 1574,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 30,
+              "suggest_only": 1574,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "disagree": 0,
+            "lookup": 30,
+            "n": 1604
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 324946,
+              "chars": 324946,
+              "core": 1604,
+              "input_bytes": 431816977,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1604,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 324946,
+              "chars": 324946,
+              "core": 1604,
+              "input_bytes": 431816977,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1604,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1604,
+            "n": 1604
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 192095,
+              "chars": 192095,
+              "core": 65,
+              "input_bytes": 1999573,
+              "missing": 1539,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1539,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 192095,
+              "chars": 192095,
+              "core": 65,
+              "input_bytes": 1999573,
+              "missing": 1539,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 65,
+              "suggest_only": 1539,
+              "suggests": 1574,
+              "summary": 1574
+            },
+            "disagree": 0,
+            "lookup": 65,
+            "n": 1604
+          }
+        }
+      },
+      "old": {
+        "both": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 189492,
+              "chars": 189492,
+              "core": 15,
+              "input_bytes": 1142067,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 189492,
+              "chars": 189492,
+              "core": 15,
+              "input_bytes": 1142067,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "disagree": 0,
+            "lookup": 165,
+            "n": 1642
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1612,
+              "01": 15,
+              "10": 15
+            },
+            "codex": {
+              "00": 1612,
+              "01": 15,
+              "10": 15
+            },
+            "lookup": {
+              "00": 1462,
+              "01": 15,
+              "10": 15,
+              "11": 150
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 190664,
+              "chars": 190664,
+              "core": 19,
+              "input_bytes": 1241975,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 19,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 190664,
+              "chars": 190664,
+              "core": 19,
+              "input_bytes": 1241975,
+              "missing": 1627,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 19,
+              "suggest_only": 1627,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "disagree": 0,
+            "lookup": 169,
+            "n": 1646
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 406256,
+              "chars": 406256,
+              "core": 1646,
+              "input_bytes": 432263136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1646,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 406256,
+              "chars": 406256,
+              "core": 1646,
+              "input_bytes": 432263136,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1646,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1646,
+            "n": 1646
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 194620,
+              "chars": 194620,
+              "core": 38,
+              "input_bytes": 2054220,
+              "missing": 1608,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 38,
+              "suggest_only": 1608,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 194620,
+              "chars": 194620,
+              "core": 38,
+              "input_bytes": 2054220,
+              "missing": 1608,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 38,
+              "suggest_only": 1608,
+              "suggests": 1627,
+              "summary": 1627
+            },
+            "disagree": 0,
+            "lookup": 188,
+            "n": 1646
+          }
+        },
+        "broken": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 21096,
+              "chars": 21096,
+              "core": 0,
+              "input_bytes": 91102,
+              "missing": 150,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 150,
+              "suggests": 150,
+              "summary": 150
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 21096,
+              "chars": 21096,
+              "core": 0,
+              "input_bytes": 91102,
+              "missing": 150,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 150,
+              "suggests": 150,
+              "summary": 150
+            },
+            "disagree": 0,
+            "lookup": 150,
+            "n": 150
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 150
+            },
+            "codex": {
+              "00": 150
+            },
+            "lookup": {
+              "11": 150
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 21096,
+              "chars": 21096,
+              "core": 0,
+              "input_bytes": 96562,
+              "missing": 150,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 150,
+              "suggests": 150,
+              "summary": 150
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 21096,
+              "chars": 21096,
+              "core": 0,
+              "input_bytes": 96562,
+              "missing": 150,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 150,
+              "suggests": 150,
+              "summary": 150
+            },
+            "disagree": 0,
+            "lookup": 150,
+            "n": 150
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 104094,
+              "chars": 104094,
+              "core": 150,
+              "input_bytes": 1544172,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 150,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 104094,
+              "chars": 104094,
+              "core": 150,
+              "input_bytes": 1544172,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 150,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 150,
+            "n": 150
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 21096,
+              "chars": 21096,
+              "core": 0,
+              "input_bytes": 210675,
+              "missing": 150,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 150,
+              "suggests": 150,
+              "summary": 150
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 21096,
+              "chars": 21096,
+              "core": 0,
+              "input_bytes": 210675,
+              "missing": 150,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 0,
+              "suggest_only": 150,
+              "suggests": 150,
+              "summary": 150
+            },
+            "disagree": 0,
+            "lookup": 150,
+            "n": 150
+          }
+        },
+        "resolved": {
+          "control": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 168396,
+              "chars": 168396,
+              "core": 15,
+              "input_bytes": 1050965,
+              "missing": 1477,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1477,
+              "suggests": 1477,
+              "summary": 1477
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 168396,
+              "chars": 168396,
+              "core": 15,
+              "input_bytes": 1050965,
+              "missing": 1477,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 15,
+              "suggest_only": 1477,
+              "suggests": 1477,
+              "summary": 1477
+            },
+            "disagree": 0,
+            "lookup": 15,
+            "n": 1492
+          },
+          "control_pairs": {
+            "claude-code": {
+              "00": 1462,
+              "01": 15,
+              "10": 15
+            },
+            "codex": {
+              "00": 1462,
+              "01": 15,
+              "10": 15
+            },
+            "lookup": {
+              "00": 1462,
+              "01": 15,
+              "10": 15
+            }
+          },
+          "first": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 169568,
+              "chars": 169568,
+              "core": 19,
+              "input_bytes": 1145413,
+              "missing": 1477,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 19,
+              "suggest_only": 1477,
+              "suggests": 1477,
+              "summary": 1477
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 169568,
+              "chars": 169568,
+              "core": 19,
+              "input_bytes": 1145413,
+              "missing": 1477,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 19,
+              "suggest_only": 1477,
+              "suggests": 1477,
+              "summary": 1477
+            },
+            "disagree": 0,
+            "lookup": 19,
+            "n": 1496
+          },
+          "full": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 302162,
+              "chars": 302162,
+              "core": 1496,
+              "input_bytes": 430718964,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1496,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 302162,
+              "chars": 302162,
+              "core": 1496,
+              "input_bytes": 430718964,
+              "missing": 0,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 1496,
+              "suggest_only": 0,
+              "suggests": 0,
+              "summary": 0
+            },
+            "disagree": 0,
+            "lookup": 1496,
+            "n": 1496
+          },
+          "local": {
+            "claude-code": {
+              "adjusted": 0,
+              "bytes": 173524,
+              "chars": 173524,
+              "core": 38,
+              "input_bytes": 1843545,
+              "missing": 1458,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 38,
+              "suggest_only": 1458,
+              "suggests": 1477,
+              "summary": 1477
+            },
+            "codex": {
+              "adjusted": 0,
+              "bytes": 173524,
+              "chars": 173524,
+              "core": 38,
+              "input_bytes": 1843545,
+              "missing": 1458,
+              "no_lookup": 0,
+              "partial": 0,
+              "recovered": 38,
+              "suggest_only": 1458,
+              "suggests": 1477,
+              "summary": 1477
+            },
+            "disagree": 0,
+            "lookup": 38,
+            "n": 1496
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+17	pointer	-	G12 R1 L28	Both convert collection fields, but a null guard when copying objects does not determine which type is reconstructed from JSON arrays.
+18	preserve	code	G14 R1 B427 L64	Pass the full field when generating a child schema. Reducing it to its annotation during inheritance would lose the field description.
+19	unrelated	-	G59 R1 L8	A parameter comment does not constrain punctuation on the signature of a class index.
+20	unrelated	-	G9 R1 L86	Structured array dtype generation supplies no rule for resolving a forward reference in a type variable.
+21	unrelated	-	G23 R1 L10	Handling an evicted cache key and choosing an object's JSON conversion hook have independent effects.
+22	unrelated	-	G11 R1 L8	Distributed client execution does not determine rename conflicts with names of index levels.
+23	preserve	code	G44 R1 B58 L23	A missing help article goes to the general handler. Taking the final segment of any path as a package would misdirect those requests.
+24	unrelated	-	G55 R1 L123	Wrapper handling for async tests is independent of the upper endpoint of random float generation.
+25	unrelated	-	G26 R1 L20	Epoch validation does not specify an exit status for a client connection failure.
+26	pointer	-	G41 R1 L47	The same mapping includes role dependencies but their derivation does not determine which parallelization factor is legal.
+27	pointer	-	G22 R1 L295	Malformed characters occur in a test that also contains an incomplete command, but a trailing escape diagnostic cannot decide command lowering.
+28	unrelated	-	G87 R1 L9	A skip among explicit test cases has no bearing on private attribute aliases.
+29	pointer	-	G9 R1 L87	Both relate to failure presentation but stateful invariant text does not choose the precedence of a skip among explicit examples.
+30	unrelated	-	G10 R1 L9	Printing a stateful variable and drawing subnormal numbers have separate correctness conditions.
+31	unrelated	-	G8 R1 L137	The visibility of inherited coordinates does not depend on collisions between new names and index levels.
+32	preserve	code	G81 G82 R1 B487 B488 L13	Preserve raw unknown enum values where permitted without swallowing conversion errors from non-enum custom decoders.

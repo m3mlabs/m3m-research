@@ -1,0 +1,65 @@
+{
+  "differences": [
+    {
+      "changed": [
+        {
+          "name": "f65e8376a46c3e683924f71d33d1ab7ebd307e862ef8e06c6f120032270cb939",
+          "one": "failed",
+          "role": "R",
+          "two": "passed"
+        }
+      ],
+      "first": "7749fbc6d1e75c0279a7570abd1bc13b962ecc378cdc906ea36d9fe89031807b",
+      "grades": [
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 5,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 69
+        },
+        {
+          "error": "",
+          "failed_before": 1,
+          "flipped": 1,
+          "lost": 4,
+          "missing": 0,
+          "regressions": 74,
+          "required": 1,
+          "resolved": 0,
+          "status": "regression_or_other_failure",
+          "stayed": 70
+        }
+      ],
+      "id": "hypothesisworks__hypothesis-3920",
+      "patch": "79b80e55665c5477cc68b537227619d571a10c7ebef16d425f3ba6cc72bf2fc2",
+      "second": "3bbc58bff7f64758db917071d848e744fc590d4fc4a092cf521f2303700605a2"
+    }
+  ],
+  "panels": {
+    "unmarked": {
+      "checked": 443,
+      "focus_checked": 94,
+      "n": 446,
+      "new_evidence": 406,
+      "passed": 342,
+      "unsubmitted": 3
+    }
+  },
+  "total": {
+    "calibration": 171,
+    "grade_change": 0,
+    "guards": 13949,
+    "ids": 15220,
+    "jobs": 167,
+    "passing_first": 305,
+    "state_change": 1,
+    "submissions": 406,
+    "targets": 314
+  }
+}

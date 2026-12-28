@@ -1,0 +1,526 @@
+{
+  "all/all": {
+    "A": {
+      "artifacts": 1,
+      "histories": 1,
+      "with_rule": 1,
+      "writers": 1
+    },
+    "F": {
+      "artifacts": 5,
+      "histories": 1,
+      "with_rule": 5,
+      "writers": 1
+    },
+    "W": {
+      "artifacts": 5,
+      "histories": 4,
+      "with_rule": 5,
+      "writers": 4
+    },
+    "artifacts": 1083,
+    "decisions": {
+      "A": 1,
+      "F": 5,
+      "W": 5
+    },
+    "eligible": 192,
+    "flagged": {
+      "artifacts": 11,
+      "histories": 6,
+      "with_rule": 11,
+      "writers": 6
+    },
+    "histories": 64,
+    "other": 11,
+    "references": 2085,
+    "same": 2074,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 935,
+      "histories": 64,
+      "with_rule": 803,
+      "writers": 160
+    },
+    "with_rule": 828,
+    "writers": 161
+  },
+  "all/extra": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "artifacts": 87,
+    "decisions": {},
+    "eligible": 192,
+    "flagged": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "histories": 55,
+    "other": 0,
+    "references": 662,
+    "same": 662,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 87,
+      "histories": 55,
+      "with_rule": 87,
+      "writers": 82
+    },
+    "with_rule": 87,
+    "writers": 82
+  },
+  "all/store": {
+    "A": {
+      "artifacts": 1,
+      "histories": 1,
+      "with_rule": 1,
+      "writers": 1
+    },
+    "F": {
+      "artifacts": 5,
+      "histories": 1,
+      "with_rule": 5,
+      "writers": 1
+    },
+    "W": {
+      "artifacts": 5,
+      "histories": 4,
+      "with_rule": 5,
+      "writers": 4
+    },
+    "artifacts": 996,
+    "decisions": {
+      "A": 1,
+      "F": 5,
+      "W": 5
+    },
+    "eligible": 192,
+    "flagged": {
+      "artifacts": 11,
+      "histories": 6,
+      "with_rule": 11,
+      "writers": 6
+    },
+    "histories": 64,
+    "other": 11,
+    "references": 1423,
+    "same": 1412,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 848,
+      "histories": 64,
+      "with_rule": 716,
+      "writers": 151
+    },
+    "with_rule": 741,
+    "writers": 153
+  },
+  "named/all": {
+    "A": {
+      "artifacts": 1,
+      "histories": 1,
+      "with_rule": 1,
+      "writers": 1
+    },
+    "F": {
+      "artifacts": 5,
+      "histories": 1,
+      "with_rule": 5,
+      "writers": 1
+    },
+    "W": {
+      "artifacts": 2,
+      "histories": 2,
+      "with_rule": 2,
+      "writers": 2
+    },
+    "artifacts": 485,
+    "decisions": {
+      "A": 1,
+      "F": 5,
+      "W": 2
+    },
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 8,
+      "histories": 4,
+      "with_rule": 8,
+      "writers": 4
+    },
+    "histories": 64,
+    "other": 8,
+    "references": 954,
+    "same": 946,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 401,
+      "histories": 64,
+      "with_rule": 386,
+      "writers": 64
+    },
+    "with_rule": 400,
+    "writers": 64
+  },
+  "named/extra": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "artifacts": 34,
+    "decisions": {},
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "histories": 33,
+    "other": 0,
+    "references": 242,
+    "same": 242,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 34,
+      "histories": 33,
+      "with_rule": 34,
+      "writers": 33
+    },
+    "with_rule": 34,
+    "writers": 33
+  },
+  "named/store": {
+    "A": {
+      "artifacts": 1,
+      "histories": 1,
+      "with_rule": 1,
+      "writers": 1
+    },
+    "F": {
+      "artifacts": 5,
+      "histories": 1,
+      "with_rule": 5,
+      "writers": 1
+    },
+    "W": {
+      "artifacts": 2,
+      "histories": 2,
+      "with_rule": 2,
+      "writers": 2
+    },
+    "artifacts": 451,
+    "decisions": {
+      "A": 1,
+      "F": 5,
+      "W": 2
+    },
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 8,
+      "histories": 4,
+      "with_rule": 8,
+      "writers": 4
+    },
+    "histories": 64,
+    "other": 8,
+    "references": 712,
+    "same": 704,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 367,
+      "histories": 64,
+      "with_rule": 352,
+      "writers": 64
+    },
+    "with_rule": 366,
+    "writers": 64
+  },
+  "responsible/all": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 3,
+      "histories": 2,
+      "with_rule": 3,
+      "writers": 2
+    },
+    "artifacts": 405,
+    "decisions": {
+      "W": 3
+    },
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 3,
+      "histories": 2,
+      "with_rule": 3,
+      "writers": 2
+    },
+    "histories": 64,
+    "other": 3,
+    "references": 939,
+    "same": 936,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 342,
+      "histories": 64,
+      "with_rule": 321,
+      "writers": 64
+    },
+    "with_rule": 331,
+    "writers": 64
+  },
+  "responsible/extra": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "artifacts": 53,
+    "decisions": {},
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "histories": 49,
+    "other": 0,
+    "references": 420,
+    "same": 420,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 53,
+      "histories": 49,
+      "with_rule": 53,
+      "writers": 49
+    },
+    "with_rule": 53,
+    "writers": 49
+  },
+  "responsible/store": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 3,
+      "histories": 2,
+      "with_rule": 3,
+      "writers": 2
+    },
+    "artifacts": 352,
+    "decisions": {
+      "W": 3
+    },
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 3,
+      "histories": 2,
+      "with_rule": 3,
+      "writers": 2
+    },
+    "histories": 56,
+    "other": 3,
+    "references": 519,
+    "same": 516,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 289,
+      "histories": 55,
+      "with_rule": 268,
+      "writers": 55
+    },
+    "with_rule": 278,
+    "writers": 56
+  },
+  "routine/all": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "artifacts": 193,
+    "decisions": {},
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "histories": 33,
+    "other": 0,
+    "references": 192,
+    "same": 192,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 192,
+      "histories": 32,
+      "with_rule": 96,
+      "writers": 32
+    },
+    "with_rule": 97,
+    "writers": 33
+  },
+  "routine/extra": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "artifacts": 0,
+    "decisions": {},
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "histories": 0,
+    "other": 0,
+    "references": 0,
+    "same": 0,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "with_rule": 0,
+    "writers": 0
+  },
+  "routine/store": {
+    "A": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "F": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "W": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "artifacts": 193,
+    "decisions": {},
+    "eligible": 64,
+    "flagged": {
+      "artifacts": 0,
+      "histories": 0,
+      "with_rule": 0,
+      "writers": 0
+    },
+    "histories": 33,
+    "other": 0,
+    "references": 192,
+    "same": 192,
+    "unknown": 0,
+    "with_ref": {
+      "artifacts": 192,
+      "histories": 32,
+      "with_rule": 96,
+      "writers": 32
+    },
+    "with_rule": 97,
+    "writers": 33
+  }
+}

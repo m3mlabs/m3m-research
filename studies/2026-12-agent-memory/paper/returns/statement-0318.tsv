@@ -1,0 +1,23 @@
+318	E	1	A branch concerning deprecated features is merged.
+319	G	1	Querysets should be usable through an asynchronous interface.
+320	R	3	The prior commit removed the last uses of the regular expressions.
+321	R	3	Resolving standard types required limited dynamic dispatch for combining numerical expressions.
+322	E	1	The message describes general refactoring and optimization.
+323	R	5	The old coroutine check is deprecated and scheduled for removal.
+324	G	1	An out-of-range date should produce a 404 in date-based views.
+325	G	1	A clean close should stop reconnection.
+326	R	3	Specifying the interpreter keeps subprocess versions consistent on systems with several installations.
+327	R	4	Using paths in the sandbox allows overrides to take effect.
+328	E	1	Sphinx removes deprecated items.
+329	G	1	Namespace selectors should accept equality and inequality operators.
+330	R	3	The deprecation schedule prompts removing the parameter.
+331	R	5	The feature flag tightens the compiler’s import requirements for member access.
+332	R	9	Omitting dimensions encouraged reliance on dictionary iteration order.
+333	G	1	Rollback and fixture data should be available during test class setup.
+334	R	11	Escaping the hash character is needed for compatibility with tox 4.
+335	G	1	Admin object tools must avoid overlapping the page heading.
+336	E	1	A ZIP timestamp becomes a constant.
+337	R	3	The driver requires temporary large objects for large values passed to PL/SQL functions.
+338	G	1	Support last modification times in sitemap indexes.
+339	G	1	A raised exception or exit in a batch should emit the batch exception event.
+340	E	1	The fix concerns JSON query plans on PostgreSQL.

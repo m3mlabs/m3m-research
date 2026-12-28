@@ -1,0 +1,235 @@
+{
+  "consistency": {
+    "action": {
+      "match": 51,
+      "n": 64,
+      "table": {
+        "no": {
+          "no": 9,
+          "yes": 11
+        },
+        "yes": {
+          "no": 2,
+          "yes": 42
+        }
+      }
+    },
+    "all": {
+      "match": 44,
+      "n": 64,
+      "table": {
+        "pointer": {
+          "pointer": 3,
+          "preserve": 10,
+          "revise": 1,
+          "unrelated": 1
+        },
+        "preserve": {
+          "pointer": 2,
+          "preserve": 26,
+          "revise": 1
+        },
+        "revise": {
+          "preserve": 3,
+          "revise": 12
+        },
+        "unrelated": {
+          "pointer": 2,
+          "unrelated": 3
+        }
+      }
+    },
+    "revision": {
+      "match": 59,
+      "n": 64,
+      "table": {
+        "no": {
+          "no": 47,
+          "yes": 2
+        },
+        "yes": {
+          "no": 3,
+          "yes": 12
+        }
+      }
+    }
+  },
+  "dropped": {
+    "apiflask/apiflask": 0.03278305442484547,
+    "argoproj/argo": 0.033279767370676464,
+    "clap-rs/clap": 0.033533811396406814,
+    "dprint/dprint-plugin-typescript": 0.03647676767676768,
+    "getmoto/moto": 0.03278305442484547,
+    "google/yamlfmt": 0.04024574099200965,
+    "gradleup/shadow": 0.03278305442484547,
+    "horike37/serverless-step-functions": 0.03278305442484547,
+    "hypothesisworks/hypothesis": 0.03542684913652656,
+    "intel/rohd": 0.025900223610147273,
+    "julialang/juliasyntax.jl": 0.03070496632996633,
+    "neurodatawithoutborders/pynwb": 0.033279767370676464,
+    "phpactor/phpactor": 0.04024574099200965,
+    "pydata/xarray": 0.02345702790618045,
+    "raphlinus/pulldown-cmark": 0.033533811396406814,
+    "s-knibbs/dataclasses-jsonschema": 0.035262460672296735,
+    "sanctuary-js/sanctuary": 0.02532036785768129,
+    "scalameta/scalameta": 0.034404388714733544,
+    "serverless/serverless": 0.027474747474747475,
+    "theacodes/nox": 0.029945609945609946
+  },
+  "groups": {
+    "all": {
+      "decision_jobs": 77,
+      "decisions": 111,
+      "items_per_decision": 9.234234234234235,
+      "jobs": 272,
+      "labels": {
+        "pointer": 341,
+        "preserve": 108,
+        "revise": 3,
+        "uncertain": 1,
+        "unrelated": 572
+      },
+      "n": 1025,
+      "projects": 29,
+      "rate": 0.10829268292682927,
+      "support": {
+        "code": 100,
+        "discussion": 2,
+        "request": 9
+      },
+      "unresolved": 593,
+      "upper": 112,
+      "upper_jobs": 78
+    },
+    "lookup": {
+      "decision_jobs": 50,
+      "decisions": 67,
+      "items_per_decision": 7.417910447761194,
+      "jobs": 212,
+      "labels": {
+        "pointer": 174,
+        "preserve": 64,
+        "revise": 3,
+        "unrelated": 256
+      },
+      "n": 497,
+      "projects": 28,
+      "rate": 0.13480885311871227,
+      "support": {
+        "code": 59,
+        "discussion": 1,
+        "request": 7
+      },
+      "unresolved": 497,
+      "upper": 67,
+      "upper_jobs": 50
+    },
+    "lookup_settled": {
+      "decision_jobs": 0,
+      "decisions": 0,
+      "items_per_decision": null,
+      "jobs": 0,
+      "labels": {},
+      "n": 0,
+      "projects": 0,
+      "rate": null,
+      "support": {},
+      "unresolved": 0,
+      "upper": 0,
+      "upper_jobs": 0
+    },
+    "lookup_unresolved": {
+      "decision_jobs": 50,
+      "decisions": 67,
+      "items_per_decision": 7.417910447761194,
+      "jobs": 212,
+      "labels": {
+        "pointer": 174,
+        "preserve": 64,
+        "revise": 3,
+        "unrelated": 256
+      },
+      "n": 497,
+      "projects": 28,
+      "rate": 0.13480885311871227,
+      "support": {
+        "code": 59,
+        "discussion": 1,
+        "request": 7
+      },
+      "unresolved": 497,
+      "upper": 67,
+      "upper_jobs": 50
+    },
+    "others": {
+      "decision_jobs": 36,
+      "decisions": 44,
+      "items_per_decision": 12.0,
+      "jobs": 195,
+      "labels": {
+        "pointer": 167,
+        "preserve": 44,
+        "uncertain": 1,
+        "unrelated": 316
+      },
+      "n": 528,
+      "projects": 23,
+      "rate": 0.08333333333333333,
+      "support": {
+        "code": 41,
+        "discussion": 1,
+        "request": 2
+      },
+      "unresolved": 96,
+      "upper": 45,
+      "upper_jobs": 37
+    },
+    "others_settled": {
+      "decision_jobs": 29,
+      "decisions": 36,
+      "items_per_decision": 12.0,
+      "jobs": 182,
+      "labels": {
+        "pointer": 136,
+        "preserve": 36,
+        "uncertain": 1,
+        "unrelated": 259
+      },
+      "n": 432,
+      "projects": 22,
+      "rate": 0.08333333333333333,
+      "support": {
+        "code": 34,
+        "discussion": 1,
+        "request": 1
+      },
+      "unresolved": 0,
+      "upper": 37,
+      "upper_jobs": 30
+    },
+    "others_unresolved": {
+      "decision_jobs": 8,
+      "decisions": 8,
+      "items_per_decision": 12.0,
+      "jobs": 64,
+      "labels": {
+        "pointer": 31,
+        "preserve": 8,
+        "unrelated": 57
+      },
+      "n": 96,
+      "projects": 13,
+      "rate": 0.08333333333333333,
+      "support": {
+        "code": 7,
+        "request": 1
+      },
+      "unresolved": 96,
+      "upper": 8,
+      "upper_jobs": 8
+    }
+  },
+  "kept": 0.6036036036036037,
+  "matched": 135,
+  "within": 0.032540216984661426
+}

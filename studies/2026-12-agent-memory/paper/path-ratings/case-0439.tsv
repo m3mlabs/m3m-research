@@ -1,0 +1,12 @@
+439	unrelated	-	E1 G133 R1 L8	Dask digest stability does not settle how to wrap a scalar for the array constructor.
+440	unrelated	-	G9 R1 L8	Index level collisions in rename have no bearing on the shape of fitting weights.
+441	unrelated	-	G8 R1 L9	Recursive conversion of a pattern type does not choose when an expression starts a leading infix argument.
+442	pointer	-	G19 R1 L85	Preserving a parenthesized left operand and handling the right Unit argument share infix machinery but need distinct rules.
+443	pointer	-	G9 R1 L54	The two changes parse nested variables but stripping whitespace gives no rule for converting SSM text to booleans.
+444	preserve	code	G39 R1 B57 L20	Dispatching directly on an attribute before the shared guard would again offer parameter suggestions on string literals.
+445	unrelated	-	G27 R1 L42	Combining rule predicates does not decide whether a bundle transformation takes values or references.
+446	unrelated	-	G63 R1 L11	Conditional helpers give no operational constraint on the ordering of division arguments.
+447	unrelated	-	G43 R1 L85	The lazy modifier for given aliases is independent of the dialect for empty infix arguments.
+448	unrelated	-	G8 R1 L8	Terminating a class signature is separate from spacing a JSX closing slash.
+449	unrelated	-	G7 R1 L272	Path normalization does not constrain stream consumer ARNs.
+450	unrelated	-	G18 R1 L23	Constraints on construction with singleton types do not indicate how to parse an erased function parameter.

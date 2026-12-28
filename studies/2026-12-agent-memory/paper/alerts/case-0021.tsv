@@ -1,0 +1,12 @@
+21	unrelated	-	G39 R1 L48	Naming API Gateway log streams does not resolve collisions between load balancer target groups.
+22	revise	request	G33 G127 R15 L9 L92	The template wrapper used for removal handling interferes with percentage sizing. The new listener sits alongside content instead.
+23	preserve	request	G13 G15 R7 R17 L15 L29	Carry over the global dash conversion when building a WebSocket identifier. A second dash otherwise survives into an invalid resource name.
+24	unrelated	-	G24 R1 L111	Classifying syntactic assignments is separate from attaching a macro name to the final segment of a path.
+25	unrelated	-	G111 G198 R1 L8 L706	Variable inference after an unpack or by-reference call supplies no choice for generating enum arms.
+26	pointer	-	G107 G198 R1 L112 L117	Both condition line counts and trailing keyword layout use line information. The if body rule does not decide the do-while separator.
+27	pointer	-	G115 R1 L36 L39	Both consume tokens from an argument cursor. Positional lookahead does not determine how to report invalid text from the remainder.
+28	preserve	code	G46 G233 R1 B646 B648 L106 L179	Reset needs a legal input name. An empty optional name would fail validation when connected.
+29	preserve	code	G50 R1 B1287 L205 L259	Keep invoking pip through the session Python when installation is enabled. A bare executable could install into another interpreter.
+30	revise	code	G16 G17 R1 R35 B788 B792 L9 L11	Cleaning spaces only from the container leaves the replacement key unmatched for a spaced default. Normalize both before substitution.
+31	unrelated	-	G42 R1 L51	A substring root used for positioning parse errors gives no guidance on lowering a qualified string macro.
+32	unrelated	-	G31 R1 L194	Reporting a missing list separator and emitting a qualified macro name share general parser machinery only.

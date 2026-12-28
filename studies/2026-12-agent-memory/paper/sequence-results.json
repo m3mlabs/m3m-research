@@ -1,0 +1,3306 @@
+{
+  "alternatives": {
+    "changed_steps": 0,
+    "choices_leaving": 0,
+    "choices_with_nonpass": 0,
+    "decisions": 4,
+    "departures": {},
+    "disagreement": 0,
+    "events": {
+      "landing": 4,
+      "runtime_only": 1,
+      "stable": 3436
+    },
+    "execution_limits": 0,
+    "integrations": 3437,
+    "landing": {
+      "pass": 4
+    },
+    "queues": {
+      "changed": {
+        "decisions": 4,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 153,
+        "steps": 153
+      },
+      "direct": {
+        "decisions": 4,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 152,
+        "steps": 152
+      },
+      "joint": {
+        "0/0": 3276,
+        "0/1": 9,
+        "1/0": 8,
+        "1/1": 144
+      },
+      "linked": {
+        "decisions": 4,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 152,
+        "steps": 152
+      },
+      "new": {
+        "decisions": 4,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 4,
+        "steps": 4
+      },
+      "pending": {
+        "decisions": 4,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 2949,
+        "steps": 2949
+      },
+      "raised": {
+        "decisions": 4,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 153,
+        "steps": 153
+      },
+      "unresolved": {
+        "decisions": 3,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 146,
+        "steps": 146
+      }
+    },
+    "repeats": 45,
+    "shifted": 1,
+    "states": 3441,
+    "tests": {
+      "pass": 3441
+    },
+    "transitions": 3437
+  },
+  "mixed": {
+    "changed_steps": 2,
+    "choices_leaving": 4,
+    "choices_with_nonpass": 4,
+    "decisions": 24,
+    "departures": {
+      "ImportError": 3,
+      "other": 1
+    },
+    "disagreement": 0,
+    "events": {
+      "departure": 4,
+      "landing": 24,
+      "recovery": 4,
+      "runtime_only": 7,
+      "stable": 22198
+    },
+    "execution_limits": 0,
+    "integrations": 7199,
+    "landing": {
+      "pass": 24
+    },
+    "queues": {
+      "changed": {
+        "decisions": 13,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 978,
+        "steps": 799
+      },
+      "direct": {
+        "decisions": 23,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 1162,
+        "steps": 949
+      },
+      "joint": {
+        "0/0": 21042,
+        "0/1": 9,
+        "1/0": 193,
+        "1/1": 969
+      },
+      "linked": {
+        "decisions": 23,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 1107,
+        "steps": 894
+      },
+      "new": {
+        "decisions": 13,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 13,
+        "steps": 13
+      },
+      "pending": {
+        "decisions": 13,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 11860,
+        "steps": 5122
+      },
+      "raised": {
+        "decisions": 13,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 978,
+        "steps": 799
+      },
+      "unresolved": {
+        "decisions": 10,
+        "departures": 0,
+        "nonpass": 0,
+        "recoveries": 0,
+        "reviews": 809,
+        "steps": 745
+      }
+    },
+    "repeats": 322,
+    "shifted": 7,
+    "states": 22237,
+    "tests": {
+      "ImportError": 6,
+      "other": 79,
+      "pass": 22152
+    },
+    "transitions": 22213
+  },
+  "original": {
+    "changed_steps": 6,
+    "choices_leaving": 8,
+    "choices_with_nonpass": 8,
+    "decisions": 24,
+    "departures": {
+      "ImportError": 4,
+      "TypeError": 1,
+      "fail": 2,
+      "other": 1
+    },
+    "disagreement": 0,
+    "events": {
+      "departure": 8,
+      "landing": 24,
+      "recovery": 4,
+      "runtime_only": 7,
+      "stable": 22194
+    },
+    "execution_limits": 0,
+    "integrations": 7199,
+    "landing": {
+      "pass": 24
+    },
+    "queues": {
+      "changed": {
+        "decisions": 13,
+        "departures": 4,
+        "nonpass": 108,
+        "recoveries": 0,
+        "reviews": 978,
+        "steps": 799
+      },
+      "direct": {
+        "decisions": 23,
+        "departures": 4,
+        "nonpass": 99,
+        "recoveries": 0,
+        "reviews": 1162,
+        "steps": 949
+      },
+      "joint": {
+        "0/0": 21042,
+        "0/1": 9,
+        "1/0": 193,
+        "1/1": 969
+      },
+      "linked": {
+        "decisions": 23,
+        "departures": 4,
+        "nonpass": 99,
+        "recoveries": 0,
+        "reviews": 1107,
+        "steps": 894
+      },
+      "new": {
+        "decisions": 13,
+        "departures": 1,
+        "nonpass": 1,
+        "recoveries": 0,
+        "reviews": 13,
+        "steps": 13
+      },
+      "pending": {
+        "decisions": 13,
+        "departures": 3,
+        "nonpass": 2431,
+        "recoveries": 0,
+        "reviews": 11860,
+        "steps": 5122
+      },
+      "raised": {
+        "decisions": 13,
+        "departures": 4,
+        "nonpass": 108,
+        "recoveries": 0,
+        "reviews": 978,
+        "steps": 799
+      },
+      "unresolved": {
+        "decisions": 10,
+        "departures": 3,
+        "nonpass": 106,
+        "recoveries": 0,
+        "reviews": 809,
+        "steps": 745
+      }
+    },
+    "repeats": 325,
+    "shifted": 7,
+    "states": 22237,
+    "tests": {
+      "ImportError": 753,
+      "TypeError": 28,
+      "fail": 1657,
+      "other": 79,
+      "pass": 19720
+    },
+    "transitions": 22213
+  },
+  "prior_checks": {
+    "mismatches": 0,
+    "n": 533,
+    "shared_env": 533
+  },
+  "programs": {
+    "-64": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 448
+      },
+      "execution_limits": 0,
+      "integrations": 448,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 2,
+          "steps": 2
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 5,
+          "steps": 5
+        },
+        "joint": {
+          "0/0": 443,
+          "1/0": 3,
+          "1/1": 2
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 5,
+          "steps": 5
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 27,
+          "steps": 27
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 2,
+          "steps": 2
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 4,
+      "shifted": 0,
+      "states": 449,
+      "tests": {
+        "pass": 449
+      },
+      "transitions": 448
+    },
+    "-56": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 246
+      },
+      "execution_limits": 0,
+      "integrations": 246,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 61,
+          "steps": 61
+        },
+        "joint": {
+          "0/0": 185,
+          "1/0": 1,
+          "1/1": 60
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 61,
+          "steps": 61
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 239,
+          "steps": 239
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        }
+      },
+      "repeats": 4,
+      "shifted": 0,
+      "states": 247,
+      "tests": {
+        "pass": 247
+      },
+      "transitions": 246
+    },
+    "-24": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "runtime_only": 1,
+        "stable": 1861
+      },
+      "execution_limits": 0,
+      "integrations": 1862,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "joint": {
+          "0/0": 1787,
+          "1/1": 75
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1844,
+          "steps": 1844
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        }
+      },
+      "repeats": 27,
+      "shifted": 1,
+      "states": 1863,
+      "tests": {
+        "pass": 1863
+      },
+      "transitions": 1862
+    },
+    "-18": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 881
+      },
+      "execution_limits": 0,
+      "integrations": 881,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 16,
+          "steps": 16
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        },
+        "joint": {
+          "0/0": 861,
+          "0/1": 9,
+          "1/0": 4,
+          "1/1": 7
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 839,
+          "steps": 839
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 16,
+          "steps": 16
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        }
+      },
+      "repeats": 10,
+      "shifted": 0,
+      "states": 882,
+      "tests": {
+        "pass": 882
+      },
+      "transitions": 881
+    },
+    "5": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 12
+      },
+      "execution_limits": 0,
+      "integrations": 12,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "joint": {
+          "0/0": 11,
+          "1/0": 1
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 2,
+      "shifted": 0,
+      "states": 13,
+      "tests": {
+        "pass": 13
+      },
+      "transitions": 12
+    },
+    "6": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 523
+      },
+      "execution_limits": 0,
+      "integrations": 523,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 3,
+          "steps": 3
+        },
+        "joint": {
+          "0/0": 520,
+          "1/0": 3
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 3,
+          "steps": 3
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 6,
+      "shifted": 0,
+      "states": 524,
+      "tests": {
+        "pass": 524
+      },
+      "transitions": 523
+    },
+    "7": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "runtime_only": 1,
+        "stable": 2482
+      },
+      "execution_limits": 0,
+      "integrations": 2483,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 474,
+          "steps": 474
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 489,
+          "steps": 489
+        },
+        "joint": {
+          "0/0": 1994,
+          "1/0": 15,
+          "1/1": 474
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 489,
+          "steps": 489
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 2451,
+          "steps": 2451
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 474,
+          "steps": 474
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 474,
+          "steps": 474
+        }
+      },
+      "repeats": 29,
+      "shifted": 1,
+      "states": 2484,
+      "tests": {
+        "pass": 2484
+      },
+      "transitions": 2483
+    },
+    "8": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "runtime_only": 1,
+        "stable": 2521
+      },
+      "execution_limits": 0,
+      "integrations": 2522,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 101,
+          "steps": 101
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 111,
+          "steps": 111
+        },
+        "joint": {
+          "0/0": 2411,
+          "1/0": 10,
+          "1/1": 101
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 111,
+          "steps": 111
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 2402,
+          "steps": 2402
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 101,
+          "steps": 101
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 32,
+          "steps": 32
+        }
+      },
+      "repeats": 33,
+      "shifted": 1,
+      "states": 2523,
+      "tests": {
+        "pass": 2523
+      },
+      "transitions": 2522
+    },
+    "12": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 260
+      },
+      "execution_limits": 0,
+      "integrations": 260,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        },
+        "joint": {
+          "0/0": 249,
+          "1/0": 11
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 4,
+      "shifted": 0,
+      "states": 261,
+      "tests": {
+        "pass": 261
+      },
+      "transitions": 260
+    },
+    "16": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 20
+      },
+      "execution_limits": 0,
+      "integrations": 20,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "joint": {
+          "0/0": 20
+        },
+        "linked": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 3,
+      "shifted": 0,
+      "states": 21,
+      "tests": {
+        "pass": 21
+      },
+      "transitions": 20
+    },
+    "17": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "ImportError": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "recovery": 1,
+        "stable": 2392
+      },
+      "execution_limits": 0,
+      "integrations": 2394,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 26,
+          "steps": 26
+        },
+        "joint": {
+          "0/0": 2368,
+          "1/0": 26
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 26,
+          "steps": 26
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 32,
+      "shifted": 0,
+      "states": 2395,
+      "tests": {
+        "ImportError": 2,
+        "pass": 2393
+      },
+      "transitions": 2394
+    },
+    "18": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "ImportError": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "stable": 880
+      },
+      "execution_limits": 0,
+      "integrations": 881,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 11,
+          "recoveries": 0,
+          "reviews": 16,
+          "steps": 16
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        },
+        "joint": {
+          "0/0": 861,
+          "0/1": 9,
+          "1/0": 4,
+          "1/1": 7
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 747,
+          "recoveries": 0,
+          "reviews": 839,
+          "steps": 839
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 11,
+          "recoveries": 0,
+          "reviews": 16,
+          "steps": 16
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 11,
+          "recoveries": 0,
+          "reviews": 11,
+          "steps": 11
+        }
+      },
+      "repeats": 17,
+      "shifted": 0,
+      "states": 882,
+      "tests": {
+        "ImportError": 747,
+        "pass": 135
+      },
+      "transitions": 881
+    },
+    "24": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "fail": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "runtime_only": 1,
+        "stable": 1860
+      },
+      "execution_limits": 0,
+      "integrations": 1862,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "joint": {
+          "0/0": 1787,
+          "1/1": 75
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 1503,
+          "recoveries": 0,
+          "reviews": 1844,
+          "steps": 1844
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 75,
+          "steps": 75
+        }
+      },
+      "repeats": 18,
+      "shifted": 1,
+      "states": 1863,
+      "tests": {
+        "fail": 1503,
+        "pass": 360
+      },
+      "transitions": 1862
+    },
+    "36": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 861
+      },
+      "execution_limits": 0,
+      "integrations": 861,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 10,
+          "steps": 10
+        },
+        "joint": {
+          "0/0": 851,
+          "1/0": 10
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 10,
+          "steps": 10
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 7,
+      "shifted": 0,
+      "states": 862,
+      "tests": {
+        "pass": 862
+      },
+      "transitions": 861
+    },
+    "40": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "ImportError": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "recovery": 1,
+        "stable": 1661
+      },
+      "execution_limits": 0,
+      "integrations": 1663,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 6,
+          "steps": 6
+        },
+        "joint": {
+          "0/0": 1657,
+          "1/0": 6
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 6,
+          "steps": 6
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 35,
+      "shifted": 0,
+      "states": 1664,
+      "tests": {
+        "ImportError": 2,
+        "pass": 1662
+      },
+      "transitions": 1663
+    },
+    "41": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "runtime_only": 1,
+        "stable": 950
+      },
+      "execution_limits": 0,
+      "integrations": 951,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 30,
+          "steps": 30
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 32,
+          "steps": 32
+        },
+        "joint": {
+          "0/0": 919,
+          "1/0": 2,
+          "1/1": 30
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 32,
+          "steps": 32
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 880,
+          "steps": 880
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 30,
+          "steps": 30
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 30,
+          "steps": 30
+        }
+      },
+      "repeats": 17,
+      "shifted": 1,
+      "states": 952,
+      "tests": {
+        "pass": 952
+      },
+      "transitions": 951
+    },
+    "42": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 8
+      },
+      "execution_limits": 0,
+      "integrations": 8,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 7,
+          "steps": 7
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 7,
+          "steps": 7
+        },
+        "joint": {
+          "0/0": 1,
+          "1/1": 7
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 7,
+          "steps": 7
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 6,
+          "steps": 6
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 7,
+          "steps": 7
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 7,
+          "steps": 7
+        }
+      },
+      "repeats": 2,
+      "shifted": 0,
+      "states": 9,
+      "tests": {
+        "pass": 9
+      },
+      "transitions": 8
+    },
+    "44": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 112
+      },
+      "execution_limits": 0,
+      "integrations": 112,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "joint": {
+          "0/0": 111,
+          "1/0": 1
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 2,
+      "shifted": 0,
+      "states": 113,
+      "tests": {
+        "pass": 113
+      },
+      "transitions": 112
+    },
+    "47": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 9
+      },
+      "execution_limits": 0,
+      "integrations": 9,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 8,
+          "steps": 8
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 8,
+          "steps": 8
+        },
+        "joint": {
+          "0/0": 1,
+          "1/1": 8
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 8,
+          "steps": 8
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 8,
+          "steps": 8
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 8,
+          "steps": 8
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 2,
+      "shifted": 0,
+      "states": 10,
+      "tests": {
+        "pass": 10
+      },
+      "transitions": 9
+    },
+    "56": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "fail": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "stable": 245
+      },
+      "execution_limits": 0,
+      "integrations": 246,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 61,
+          "steps": 61
+        },
+        "joint": {
+          "0/0": 185,
+          "1/0": 1,
+          "1/1": 60
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 61,
+          "steps": 61
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 154,
+          "recoveries": 0,
+          "reviews": 239,
+          "steps": 239
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        }
+      },
+      "repeats": 6,
+      "shifted": 0,
+      "states": 247,
+      "tests": {
+        "fail": 154,
+        "pass": 93
+      },
+      "transitions": 246
+    },
+    "62": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 1174
+      },
+      "execution_limits": 0,
+      "integrations": 1174,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 12,
+          "steps": 12
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "joint": {
+          "0/0": 1159,
+          "1/0": 3,
+          "1/1": 12
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 930,
+          "steps": 930
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 12,
+          "steps": 12
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 12,
+          "steps": 12
+        }
+      },
+      "repeats": 14,
+      "shifted": 0,
+      "states": 1175,
+      "tests": {
+        "pass": 1175
+      },
+      "transitions": 1174
+    },
+    "64": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "TypeError": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "stable": 447
+      },
+      "execution_limits": 0,
+      "integrations": 448,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 2,
+          "steps": 2
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 5,
+          "steps": 5
+        },
+        "joint": {
+          "0/0": 443,
+          "1/0": 3,
+          "1/1": 2
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 5,
+          "steps": 5
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 1,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 27,
+          "recoveries": 0,
+          "reviews": 27,
+          "steps": 27
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 2,
+          "steps": 2
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 7,
+      "shifted": 0,
+      "states": 449,
+      "tests": {
+        "TypeError": 28,
+        "pass": 421
+      },
+      "transitions": 448
+    },
+    "67": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "ImportError": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "recovery": 1,
+        "stable": 1774
+      },
+      "execution_limits": 0,
+      "integrations": 1776,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "joint": {
+          "0/0": 1761,
+          "1/0": 15
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 28,
+      "shifted": 0,
+      "states": 1777,
+      "tests": {
+        "ImportError": 2,
+        "pass": 1775
+      },
+      "transitions": 1776
+    },
+    "69": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "other": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "recovery": 1,
+        "runtime_only": 1,
+        "stable": 1263
+      },
+      "execution_limits": 0,
+      "integrations": 1266,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 5,
+          "steps": 5
+        },
+        "joint": {
+          "0/0": 1261,
+          "1/0": 5
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 5,
+          "steps": 5
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 17,
+      "shifted": 1,
+      "states": 1267,
+      "tests": {
+        "other": 79,
+        "pass": 1188
+      },
+      "transitions": 1266
+    },
+    "72": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "runtime_only": 1,
+        "stable": 1183
+      },
+      "execution_limits": 0,
+      "integrations": 1184,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 102,
+          "steps": 102
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 105,
+          "steps": 105
+        },
+        "joint": {
+          "0/0": 1079,
+          "1/0": 3,
+          "1/1": 102
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 105,
+          "steps": 105
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1099,
+          "steps": 1099
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 102,
+          "steps": 102
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 102,
+          "steps": 102
+        }
+      },
+      "repeats": 17,
+      "shifted": 1,
+      "states": 1185,
+      "tests": {
+        "pass": 1185
+      },
+      "transitions": 1184
+    },
+    "74": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "runtime_only": 1,
+        "stable": 789
+      },
+      "execution_limits": 0,
+      "integrations": 790,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 76,
+          "steps": 76
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 136,
+          "steps": 136
+        },
+        "joint": {
+          "0/0": 654,
+          "1/0": 60,
+          "1/1": 76
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 81,
+          "steps": 81
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 740,
+          "steps": 740
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 76,
+          "steps": 76
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 12,
+      "shifted": 1,
+      "states": 791,
+      "tests": {
+        "pass": 791
+      },
+      "transitions": 790
+    },
+    "86": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 6
+      },
+      "execution_limits": 0,
+      "integrations": 6,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 6,
+          "steps": 6
+        },
+        "joint": {
+          "1/0": 6
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 6,
+          "steps": 6
+        },
+        "new": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "pending": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "raised": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        },
+        "unresolved": {
+          "decisions": 0,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 0,
+          "steps": 0
+        }
+      },
+      "repeats": 2,
+      "shifted": 0,
+      "states": 7,
+      "tests": {
+        "pass": 7
+      },
+      "transitions": 6
+    },
+    "94": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 762
+      },
+      "execution_limits": 0,
+      "integrations": 762,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 23,
+          "steps": 23
+        },
+        "joint": {
+          "0/0": 739,
+          "1/0": 8,
+          "1/1": 15
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 23,
+          "steps": 23
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 395,
+          "steps": 395
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 6,
+          "steps": 6
+        }
+      },
+      "repeats": 13,
+      "shifted": 0,
+      "states": 763,
+      "tests": {
+        "pass": 763
+      },
+      "transitions": 762
+    }
+  },
+  "projects": {
+    "hypothesisworks/hypothesis": {
+      "changed_steps": 2,
+      "choices_leaving": 2,
+      "choices_with_nonpass": 2,
+      "decisions": 5,
+      "departures": {
+        "TypeError": 1,
+        "other": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 2,
+        "landing": 5,
+        "recovery": 1,
+        "runtime_only": 4,
+        "stable": 4632
+      },
+      "execution_limits": 0,
+      "integrations": 1266,
+      "landing": {
+        "pass": 5
+      },
+      "queues": {
+        "changed": {
+          "decisions": 4,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 210,
+          "steps": 122
+        },
+        "direct": {
+          "decisions": 5,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 283,
+          "steps": 183
+        },
+        "joint": {
+          "0/0": 4356,
+          "1/0": 73,
+          "1/1": 210
+        },
+        "linked": {
+          "decisions": 5,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 228,
+          "steps": 128
+        },
+        "new": {
+          "decisions": 4,
+          "departures": 1,
+          "nonpass": 1,
+          "recoveries": 0,
+          "reviews": 4,
+          "steps": 4
+        },
+        "pending": {
+          "decisions": 4,
+          "departures": 0,
+          "nonpass": 27,
+          "recoveries": 0,
+          "reviews": 2746,
+          "steps": 1099
+        },
+        "raised": {
+          "decisions": 4,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 210,
+          "steps": 122
+        },
+        "unresolved": {
+          "decisions": 2,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 132,
+          "steps": 114
+        }
+      },
+      "repeats": 70,
+      "shifted": 4,
+      "states": 4644,
+      "tests": {
+        "TypeError": 28,
+        "other": 79,
+        "pass": 4537
+      },
+      "transitions": 4639
+    },
+    "pallets/click": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 1,
+      "departures": {
+        "fail": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 1,
+        "stable": 245
+      },
+      "execution_limits": 0,
+      "integrations": 246,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 61,
+          "steps": 61
+        },
+        "joint": {
+          "0/0": 185,
+          "1/0": 1,
+          "1/1": 60
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 61,
+          "steps": 61
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 154,
+          "recoveries": 0,
+          "reviews": 239,
+          "steps": 239
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 1,
+          "nonpass": 37,
+          "recoveries": 0,
+          "reviews": 60,
+          "steps": 60
+        }
+      },
+      "repeats": 6,
+      "shifted": 0,
+      "states": 247,
+      "tests": {
+        "fail": 154,
+        "pass": 93
+      },
+      "transitions": 246
+    },
+    "pydata/xarray": {
+      "changed_steps": 1,
+      "choices_leaving": 1,
+      "choices_with_nonpass": 1,
+      "decisions": 4,
+      "departures": {
+        "fail": 1
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 1,
+        "landing": 4,
+        "runtime_only": 3,
+        "stable": 6875
+      },
+      "execution_limits": 0,
+      "integrations": 2522,
+      "landing": {
+        "pass": 4
+      },
+      "queues": {
+        "changed": {
+          "decisions": 3,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 650,
+          "steps": 567
+        },
+        "direct": {
+          "decisions": 4,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 676,
+          "steps": 589
+        },
+        "joint": {
+          "0/0": 6203,
+          "1/0": 26,
+          "1/1": 650
+        },
+        "linked": {
+          "decisions": 4,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 676,
+          "steps": 589
+        },
+        "new": {
+          "decisions": 3,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 3,
+          "steps": 3
+        },
+        "pending": {
+          "decisions": 3,
+          "departures": 1,
+          "nonpass": 1503,
+          "recoveries": 0,
+          "reviews": 6697,
+          "steps": 2451
+        },
+        "raised": {
+          "decisions": 3,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 650,
+          "steps": 567
+        },
+        "unresolved": {
+          "decisions": 3,
+          "departures": 1,
+          "nonpass": 58,
+          "recoveries": 0,
+          "reviews": 581,
+          "steps": 536
+        }
+      },
+      "repeats": 82,
+      "shifted": 3,
+      "states": 6883,
+      "tests": {
+        "fail": 1503,
+        "pass": 5380
+      },
+      "transitions": 6879
+    },
+    "python-attrs/attrs": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 1,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 1,
+        "stable": 762
+      },
+      "execution_limits": 0,
+      "integrations": 762,
+      "landing": {
+        "pass": 1
+      },
+      "queues": {
+        "changed": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "direct": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 23,
+          "steps": 23
+        },
+        "joint": {
+          "0/0": 739,
+          "1/0": 8,
+          "1/1": 15
+        },
+        "linked": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 23,
+          "steps": 23
+        },
+        "new": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 1,
+          "steps": 1
+        },
+        "pending": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 395,
+          "steps": 395
+        },
+        "raised": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 15
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 6,
+          "steps": 6
+        }
+      },
+      "repeats": 13,
+      "shifted": 0,
+      "states": 763,
+      "tests": {
+        "pass": 763
+      },
+      "transitions": 762
+    },
+    "s-knibbs/dataclasses-jsonschema": {
+      "changed_steps": 0,
+      "choices_leaving": 0,
+      "choices_with_nonpass": 0,
+      "decisions": 3,
+      "departures": {},
+      "disagreement": 0,
+      "events": {
+        "landing": 3,
+        "stable": 23
+      },
+      "execution_limits": 0,
+      "integrations": 9,
+      "landing": {
+        "pass": 3
+      },
+      "queues": {
+        "changed": {
+          "decisions": 2,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 8
+        },
+        "direct": {
+          "decisions": 3,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 21,
+          "steps": 8
+        },
+        "joint": {
+          "0/0": 2,
+          "1/0": 6,
+          "1/1": 15
+        },
+        "linked": {
+          "decisions": 3,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 21,
+          "steps": 8
+        },
+        "new": {
+          "decisions": 2,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 2,
+          "steps": 2
+        },
+        "pending": {
+          "decisions": 2,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 14,
+          "steps": 8
+        },
+        "raised": {
+          "decisions": 2,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 15,
+          "steps": 8
+        },
+        "unresolved": {
+          "decisions": 1,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 7,
+          "steps": 7
+        }
+      },
+      "repeats": 6,
+      "shifted": 0,
+      "states": 26,
+      "tests": {
+        "pass": 26
+      },
+      "transitions": 23
+    },
+    "sympy/sympy": {
+      "changed_steps": 2,
+      "choices_leaving": 4,
+      "choices_with_nonpass": 4,
+      "decisions": 10,
+      "departures": {
+        "ImportError": 4
+      },
+      "disagreement": 0,
+      "events": {
+        "departure": 4,
+        "landing": 10,
+        "recovery": 3,
+        "stable": 9657
+      },
+      "execution_limits": 0,
+      "integrations": 2394,
+      "landing": {
+        "pass": 10
+      },
+      "queues": {
+        "changed": {
+          "decisions": 2,
+          "departures": 1,
+          "nonpass": 11,
+          "recoveries": 0,
+          "reviews": 28,
+          "steps": 27
+        },
+        "direct": {
+          "decisions": 9,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 98,
+          "steps": 85
+        },
+        "joint": {
+          "0/0": 9557,
+          "0/1": 9,
+          "1/0": 79,
+          "1/1": 19
+        },
+        "linked": {
+          "decisions": 9,
+          "departures": 1,
+          "nonpass": 2,
+          "recoveries": 0,
+          "reviews": 98,
+          "steps": 85
+        },
+        "new": {
+          "decisions": 2,
+          "departures": 0,
+          "nonpass": 0,
+          "recoveries": 0,
+          "reviews": 2,
+          "steps": 2
+        },
+        "pending": {
+          "decisions": 2,
+          "departures": 1,
+          "nonpass": 747,
+          "recoveries": 0,
+          "reviews": 1769,
+          "steps": 930
+        },
+        "raised": {
+          "decisions": 2,
+          "departures": 1,
+          "nonpass": 11,
+          "recoveries": 0,
+          "reviews": 28,
+          "steps": 27
+        },
+        "unresolved": {
+          "decisions": 2,
+          "departures": 1,
+          "nonpass": 11,
+          "recoveries": 0,
+          "reviews": 23,
+          "steps": 22
+        }
+      },
+      "repeats": 148,
+      "shifted": 0,
+      "states": 9674,
+      "tests": {
+        "ImportError": 753,
+        "pass": 8921
+      },
+      "transitions": 9664
+    }
+  }
+}

@@ -1,0 +1,6 @@
+312	25268.1	R	-	Z	-	-	-	-	-	Questions storing a symbol as an argument. Reply only confirms existing behavior.
+313	25293.25	U	-	-	-	-	-	-	-	Requests a fix or explanation of differences between two evaluations. Design intent unclear.
+314	25337.3	R	-	C	25338.2	-	-	-	-	Asks why values rather than dict. Reply reconstructs duplicate key constraint for one mode.
+314	25339.1	R	-	C	25340.9	-	-	-	25341.1	Separately questions why the option exists at all. Reply explains distinct output needs, and reader corrects key versus value interpretation.
+315	25358.1	R	25357.1	L	25358.1	25358.1	-	25362.1	-	Blame recovers original issue. Reviewer withholds support for removal pending understanding and the thread later reports timings.
+316	25379.1	I	-	Z	-	25372.1	-	-	-	Asks if the restriction to a method was on purpose. Earlier search found no free function without asking about intent.

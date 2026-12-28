@@ -1,0 +1,12 @@
+403	unrelated	-	E1 G133 R1 L32	Dask object tokenization gives no constraint on fitting additional array dimensions with weights.
+404	unrelated	-	E1 G8 R1 L31	A list passed as dimensions does not govern mutation of the data during weighted fitting.
+405	unrelated	-	E1 G30 R1 L29	Deprecation of the transpose alias is independent of empty resampling bins.
+406	pointer	-	E1 G33 R1 L39	Both involve source positions, but locating keyword expressions does not locate the last significant byte before a trailing comment.
+407	unrelated	-	E1 G9 R1 L23	Adding module metadata to schema output does not resolve subclass checks for parameterized unions.
+408	pointer	-	E1 G13 R1 L28	The scanner reads ahead in both cases, but the macro exception does not decide how to cache the next reference across outdents.
+409	unrelated	-	E1 G26 R1 L20	Closing-token recovery supplies no condition for balanced direction marks in a string.
+410	unrelated	-	E1 G73 R1 L9	Array serialization of a set does not determine whether the schema should expose module provenance.
+411	pointer	-	E1 G9 G60 R1 B607 B609 L9	The earlier custom inline display is a separate branch from the short display that decides whether to fetch a small array.
+412	unrelated	-	E1 G11 R1 L9	Weak reference support does not affect dimension argument validation.
+413	unrelated	-	E1 G32 R1 L32	Running explicit examples rejected by assumptions is distinct from exposing metadata on invalid decorated tests.
+414	pointer	-	E1 G8 R1 L23	Decoder branches connect these tasks but the order for NewType encoders does not say how to filter a parameterized union member.

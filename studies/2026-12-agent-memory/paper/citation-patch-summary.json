@@ -1,0 +1,3076 @@
+{
+  "corpus": {
+    "at_cap": 1260,
+    "queries": 1430,
+    "queries_at_cap": 7,
+    "revisions": 176602,
+    "selected": 13507,
+    "short_queries": 7,
+    "shortened": 1260,
+    "words": 36303
+  },
+  "engineering": {
+    "changes": {
+      "first": {
+        "both": 170,
+        "neither": 143,
+        "only_left": 19,
+        "only_right": 52
+      },
+      "first_up": {
+        "both": 222,
+        "neither": 155,
+        "only_left": 0,
+        "only_right": 7
+      },
+      "first_up20": {
+        "both": 297,
+        "neither": 86,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four": {
+        "both": 187,
+        "neither": 146,
+        "only_left": 2,
+        "only_right": 49
+      },
+      "four_up": {
+        "both": 236,
+        "neither": 145,
+        "only_left": 0,
+        "only_right": 3
+      },
+      "four_up20": {
+        "both": 297,
+        "neither": 86,
+        "only_left": 0,
+        "only_right": 1
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.0,
+        "read20": 6029,
+        "read5": 1920,
+        "total": 6029
+      },
+      "all5_plus": {
+        "median": 15.5,
+        "read20": 6032,
+        "read5": 1920,
+        "total": 6033
+      },
+      "first": {
+        "median": 21981.0,
+        "read20": 7680,
+        "read5": 1920,
+        "total": 6519045
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 1929,
+        "read5": 1920,
+        "total": 1929
+      },
+      "first_up": {
+        "median": 21981.0,
+        "read20": 7680,
+        "read5": 1920,
+        "total": 6519045
+      },
+      "four": {
+        "median": 21981.0,
+        "read20": 7680,
+        "read5": 1920,
+        "total": 6519045
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 1925,
+        "read5": 1920,
+        "total": 1925
+      },
+      "four_up": {
+        "median": 21981.0,
+        "read20": 7680,
+        "read5": 1920,
+        "total": 6519045
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 73,
+        "read5": 73,
+        "total": 73
+      },
+      "fusion": {
+        "median": 8274.0,
+        "read20": 7679,
+        "read5": 1920,
+        "total": 3899991
+      },
+      "patch": {
+        "median": 14239.5,
+        "read20": 7680,
+        "read5": 1920,
+        "total": 5228823
+      },
+      "priority": {
+        "median": 8274.0,
+        "read20": 7679,
+        "read5": 1920,
+        "total": 3899991
+      },
+      "union5": {
+        "median": 12.0,
+        "read20": 4656,
+        "read5": 1920,
+        "total": 4656
+      }
+    },
+    "n": 384,
+    "projects": 29,
+    "queries": 384,
+    "ranked": {
+      "first": {
+        "1": 27,
+        "20": 297,
+        "5": 222,
+        "any": 382
+      },
+      "first_up": {
+        "1": 91,
+        "20": 298,
+        "5": 229,
+        "any": 382
+      },
+      "four": {
+        "1": 130,
+        "20": 297,
+        "5": 236,
+        "any": 382
+      },
+      "four_up": {
+        "1": 146,
+        "20": 298,
+        "5": 239,
+        "any": 382
+      },
+      "fusion": {
+        "1": 99,
+        "20": 254,
+        "5": 189,
+        "any": 343
+      },
+      "patch": {
+        "1": 130,
+        "20": 283,
+        "5": 233,
+        "any": 377
+      },
+      "priority": {
+        "1": 119,
+        "20": 255,
+        "5": 192,
+        "any": 343
+      }
+    },
+    "sets": {
+      "all5": 291,
+      "all5_plus": 293,
+      "checked": 373,
+      "first_plus": 229,
+      "four_plus": 239,
+      "fresh": 69,
+      "git_limit": 0,
+      "prior_short": 379,
+      "rank_limit": 299,
+      "shortened": 2,
+      "source_short": 8,
+      "union5": 215,
+      "unknown": 12
+    },
+    "sources": 338
+  },
+  "engineering_checked": {
+    "changes": {
+      "first": {
+        "both": 36,
+        "neither": 35,
+        "only_left": 5,
+        "only_right": 8
+      },
+      "first_up": {
+        "both": 44,
+        "neither": 39,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "first_up20": {
+        "both": 62,
+        "neither": 22,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 41,
+        "neither": 37,
+        "only_left": 0,
+        "only_right": 6
+      },
+      "four_up": {
+        "both": 47,
+        "neither": 37,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up20": {
+        "both": 62,
+        "neither": 22,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.0,
+        "read20": 1248,
+        "read5": 420,
+        "total": 1248
+      },
+      "all5_plus": {
+        "median": 15.0,
+        "read20": 1248,
+        "read5": 420,
+        "total": 1248
+      },
+      "first": {
+        "median": 1320.5,
+        "read20": 1680,
+        "read5": 420,
+        "total": 150464
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 421,
+        "read5": 420,
+        "total": 421
+      },
+      "first_up": {
+        "median": 1320.5,
+        "read20": 1680,
+        "read5": 420,
+        "total": 150464
+      },
+      "four": {
+        "median": 1320.5,
+        "read20": 1680,
+        "read5": 420,
+        "total": 150464
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 420,
+        "read5": 420,
+        "total": 420
+      },
+      "four_up": {
+        "median": 1320.5,
+        "read20": 1680,
+        "read5": 420,
+        "total": 150464
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 17,
+        "read5": 17,
+        "total": 17
+      },
+      "fusion": {
+        "median": 511.5,
+        "read20": 1679,
+        "read5": 420,
+        "total": 59765
+      },
+      "patch": {
+        "median": 1138.5,
+        "read20": 1680,
+        "read5": 420,
+        "total": 134688
+      },
+      "priority": {
+        "median": 511.5,
+        "read20": 1679,
+        "read5": 420,
+        "total": 59765
+      },
+      "union5": {
+        "median": 12.0,
+        "read20": 968,
+        "read5": 420,
+        "total": 968
+      }
+    },
+    "n": 84,
+    "projects": 23,
+    "queries": 84,
+    "ranked": {
+      "first": {
+        "1": 9,
+        "20": 62,
+        "5": 44,
+        "any": 83
+      },
+      "first_up": {
+        "1": 24,
+        "20": 62,
+        "5": 45,
+        "any": 83
+      },
+      "four": {
+        "1": 26,
+        "20": 62,
+        "5": 47,
+        "any": 83
+      },
+      "four_up": {
+        "1": 29,
+        "20": 62,
+        "5": 47,
+        "any": 83
+      },
+      "fusion": {
+        "1": 22,
+        "20": 58,
+        "5": 41,
+        "any": 76
+      },
+      "patch": {
+        "1": 28,
+        "20": 59,
+        "5": 51,
+        "any": 82
+      },
+      "priority": {
+        "1": 28,
+        "20": 58,
+        "5": 41,
+        "any": 76
+      }
+    },
+    "sets": {
+      "all5": 64,
+      "all5_plus": 64,
+      "checked": 84,
+      "first_plus": 45,
+      "four_plus": 47,
+      "fresh": 16,
+      "git_limit": 0,
+      "prior_short": 79,
+      "rank_limit": 0,
+      "shortened": 0,
+      "source_short": 3,
+      "union5": 51,
+      "unknown": 0
+    },
+    "sources": 83
+  },
+  "engineering_claims": {
+    "changes": {
+      "first": {
+        "both": 26,
+        "neither": 16,
+        "only_left": 2,
+        "only_right": 6
+      },
+      "first_up": {
+        "both": 32,
+        "neither": 16,
+        "only_left": 0,
+        "only_right": 2
+      },
+      "first_up20": {
+        "both": 41,
+        "neither": 9,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 27,
+        "neither": 19,
+        "only_left": 1,
+        "only_right": 3
+      },
+      "four_up": {
+        "both": 30,
+        "neither": 19,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four_up20": {
+        "both": 42,
+        "neither": 8,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 16.0,
+        "read20": 800,
+        "read5": 250,
+        "total": 800
+      },
+      "all5_plus": {
+        "median": 16.0,
+        "read20": 800,
+        "read5": 250,
+        "total": 800
+      },
+      "first": {
+        "median": 5191.5,
+        "read20": 1000,
+        "read5": 250,
+        "total": 587261
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 252,
+        "read5": 250,
+        "total": 252
+      },
+      "first_up": {
+        "median": 5191.5,
+        "read20": 1000,
+        "read5": 250,
+        "total": 587261
+      },
+      "four": {
+        "median": 5191.5,
+        "read20": 1000,
+        "read5": 250,
+        "total": 587261
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 251,
+        "read5": 250,
+        "total": 251
+      },
+      "four_up": {
+        "median": 5191.5,
+        "read20": 1000,
+        "read5": 250,
+        "total": 587261
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 12,
+        "read5": 12,
+        "total": 12
+      },
+      "fusion": {
+        "median": 1735.5,
+        "read20": 1000,
+        "read5": 250,
+        "total": 363867
+      },
+      "patch": {
+        "median": 4891.0,
+        "read20": 1000,
+        "read5": 250,
+        "total": 456173
+      },
+      "priority": {
+        "median": 1735.5,
+        "read20": 1000,
+        "read5": 250,
+        "total": 363867
+      },
+      "union5": {
+        "median": 13.0,
+        "read20": 625,
+        "read5": 250,
+        "total": 625
+      }
+    },
+    "n": 50,
+    "projects": 15,
+    "queries": 50,
+    "ranked": {
+      "first": {
+        "1": 4,
+        "20": 41,
+        "5": 32,
+        "any": 50
+      },
+      "first_up": {
+        "1": 14,
+        "20": 41,
+        "5": 34,
+        "any": 50
+      },
+      "four": {
+        "1": 21,
+        "20": 42,
+        "5": 30,
+        "any": 50
+      },
+      "four_up": {
+        "1": 23,
+        "20": 42,
+        "5": 31,
+        "any": 50
+      },
+      "fusion": {
+        "1": 19,
+        "20": 35,
+        "5": 28,
+        "any": 47
+      },
+      "patch": {
+        "1": 18,
+        "20": 38,
+        "5": 32,
+        "any": 49
+      },
+      "priority": {
+        "1": 21,
+        "20": 35,
+        "5": 28,
+        "any": 47
+      }
+    },
+    "sets": {
+      "all5": 40,
+      "all5_plus": 40,
+      "checked": 46,
+      "first_plus": 34,
+      "four_plus": 31,
+      "fresh": 11,
+      "git_limit": 0,
+      "prior_short": 50,
+      "rank_limit": 32,
+      "shortened": 0,
+      "source_short": 0,
+      "union5": 31,
+      "unknown": 4
+    },
+    "sources": 50
+  },
+  "engineering_claims_checked": {
+    "changes": {
+      "first": {
+        "both": 8,
+        "neither": 8,
+        "only_left": 1,
+        "only_right": 1
+      },
+      "first_up": {
+        "both": 9,
+        "neither": 8,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "first_up20": {
+        "both": 14,
+        "neither": 4,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 9,
+        "neither": 9,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up": {
+        "both": 9,
+        "neither": 9,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up20": {
+        "both": 15,
+        "neither": 3,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.5,
+        "read20": 276,
+        "read5": 90,
+        "total": 276
+      },
+      "all5_plus": {
+        "median": 15.5,
+        "read20": 276,
+        "read5": 90,
+        "total": 276
+      },
+      "first": {
+        "median": 975.0,
+        "read20": 360,
+        "read5": 90,
+        "total": 27061
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 91,
+        "read5": 90,
+        "total": 91
+      },
+      "first_up": {
+        "median": 975.0,
+        "read20": 360,
+        "read5": 90,
+        "total": 27061
+      },
+      "four": {
+        "median": 975.0,
+        "read20": 360,
+        "read5": 90,
+        "total": 27061
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 90,
+        "read5": 90,
+        "total": 90
+      },
+      "four_up": {
+        "median": 975.0,
+        "read20": 360,
+        "read5": 90,
+        "total": 27061
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 4,
+        "read5": 4,
+        "total": 4
+      },
+      "fusion": {
+        "median": 529.0,
+        "read20": 360,
+        "read5": 90,
+        "total": 10852
+      },
+      "patch": {
+        "median": 831.5,
+        "read20": 360,
+        "read5": 90,
+        "total": 24075
+      },
+      "priority": {
+        "median": 529.0,
+        "read20": 360,
+        "read5": 90,
+        "total": 10852
+      },
+      "union5": {
+        "median": 13.0,
+        "read20": 215,
+        "read5": 90,
+        "total": 215
+      }
+    },
+    "n": 18,
+    "projects": 8,
+    "queries": 18,
+    "ranked": {
+      "first": {
+        "1": 1,
+        "20": 14,
+        "5": 9,
+        "any": 18
+      },
+      "first_up": {
+        "1": 5,
+        "20": 14,
+        "5": 10,
+        "any": 18
+      },
+      "four": {
+        "1": 7,
+        "20": 15,
+        "5": 9,
+        "any": 18
+      },
+      "four_up": {
+        "1": 8,
+        "20": 15,
+        "5": 9,
+        "any": 18
+      },
+      "fusion": {
+        "1": 8,
+        "20": 11,
+        "5": 9,
+        "any": 18
+      },
+      "patch": {
+        "1": 7,
+        "20": 12,
+        "5": 12,
+        "any": 17
+      },
+      "priority": {
+        "1": 8,
+        "20": 11,
+        "5": 9,
+        "any": 18
+      }
+    },
+    "sets": {
+      "all5": 15,
+      "all5_plus": 15,
+      "checked": 18,
+      "first_plus": 10,
+      "four_plus": 9,
+      "fresh": 4,
+      "git_limit": 0,
+      "prior_short": 18,
+      "rank_limit": 0,
+      "shortened": 0,
+      "source_short": 0,
+      "union5": 10,
+      "unknown": 0
+    },
+    "sources": 18
+  },
+  "engineering_claims_outside": {
+    "changes": {
+      "first": {
+        "both": 12,
+        "neither": 11,
+        "only_left": 1,
+        "only_right": 2
+      },
+      "first_up": {
+        "both": 14,
+        "neither": 11,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "first_up20": {
+        "both": 20,
+        "neither": 6,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 13,
+        "neither": 13,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up": {
+        "both": 13,
+        "neither": 13,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up20": {
+        "both": 21,
+        "neither": 5,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 16.0,
+        "read20": 410,
+        "read5": 130,
+        "total": 410
+      },
+      "all5_plus": {
+        "median": 16.0,
+        "read20": 410,
+        "read5": 130,
+        "total": 410
+      },
+      "first": {
+        "median": 1133.5,
+        "read20": 520,
+        "read5": 130,
+        "total": 45696
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 131,
+        "read5": 130,
+        "total": 131
+      },
+      "first_up": {
+        "median": 1133.5,
+        "read20": 520,
+        "read5": 130,
+        "total": 45696
+      },
+      "four": {
+        "median": 1133.5,
+        "read20": 520,
+        "read5": 130,
+        "total": 45696
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 130,
+        "read5": 130,
+        "total": 130
+      },
+      "four_up": {
+        "median": 1133.5,
+        "read20": 520,
+        "read5": 130,
+        "total": 45696
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 4,
+        "read5": 4,
+        "total": 4
+      },
+      "fusion": {
+        "median": 610.0,
+        "read20": 520,
+        "read5": 130,
+        "total": 18362
+      },
+      "patch": {
+        "median": 943.5,
+        "read20": 520,
+        "read5": 130,
+        "total": 40119
+      },
+      "priority": {
+        "median": 610.0,
+        "read20": 520,
+        "read5": 130,
+        "total": 18362
+      },
+      "union5": {
+        "median": 13.0,
+        "read20": 320,
+        "read5": 130,
+        "total": 320
+      }
+    },
+    "n": 26,
+    "projects": 14,
+    "queries": 26,
+    "ranked": {
+      "first": {
+        "1": 1,
+        "20": 20,
+        "5": 14,
+        "any": 26
+      },
+      "first_up": {
+        "1": 5,
+        "20": 20,
+        "5": 15,
+        "any": 26
+      },
+      "four": {
+        "1": 10,
+        "20": 21,
+        "5": 13,
+        "any": 26
+      },
+      "four_up": {
+        "1": 11,
+        "20": 21,
+        "5": 13,
+        "any": 26
+      },
+      "fusion": {
+        "1": 11,
+        "20": 15,
+        "5": 13,
+        "any": 25
+      },
+      "patch": {
+        "1": 8,
+        "20": 18,
+        "5": 14,
+        "any": 25
+      },
+      "priority": {
+        "1": 11,
+        "20": 15,
+        "5": 13,
+        "any": 25
+      }
+    },
+    "sets": {
+      "all5": 20,
+      "all5_plus": 20,
+      "checked": 22,
+      "first_plus": 15,
+      "four_plus": 13,
+      "fresh": 4,
+      "git_limit": 0,
+      "prior_short": 26,
+      "rank_limit": 8,
+      "shortened": 0,
+      "source_short": 0,
+      "union5": 14,
+      "unknown": 4
+    },
+    "sources": 26
+  },
+  "engineering_gaps": {
+    "changes": {
+      "first": {
+        "both": 0,
+        "neither": 16,
+        "only_left": 0,
+        "only_right": 6
+      },
+      "first_up": {
+        "both": 6,
+        "neither": 16,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "first_up20": {
+        "both": 13,
+        "neither": 9,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 0,
+        "neither": 19,
+        "only_left": 0,
+        "only_right": 3
+      },
+      "four_up": {
+        "both": 3,
+        "neither": 19,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up20": {
+        "both": 14,
+        "neither": 8,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.0,
+        "read20": 345,
+        "read5": 110,
+        "total": 345
+      },
+      "all5_plus": {
+        "median": 15.0,
+        "read20": 345,
+        "read5": 110,
+        "total": 345
+      },
+      "first": {
+        "median": 3043.5,
+        "read20": 440,
+        "read5": 110,
+        "total": 207585
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 110,
+        "read5": 110,
+        "total": 110
+      },
+      "first_up": {
+        "median": 3043.5,
+        "read20": 440,
+        "read5": 110,
+        "total": 207585
+      },
+      "four": {
+        "median": 3043.5,
+        "read20": 440,
+        "read5": 110,
+        "total": 207585
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 110,
+        "read5": 110,
+        "total": 110
+      },
+      "four_up": {
+        "median": 3043.5,
+        "read20": 440,
+        "read5": 110,
+        "total": 207585
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 0,
+        "read5": 0,
+        "total": 0
+      },
+      "fusion": {
+        "median": 1236.0,
+        "read20": 440,
+        "read5": 110,
+        "total": 110671
+      },
+      "patch": {
+        "median": 2501.5,
+        "read20": 440,
+        "read5": 110,
+        "total": 171741
+      },
+      "priority": {
+        "median": 1236.0,
+        "read20": 440,
+        "read5": 110,
+        "total": 110671
+      },
+      "union5": {
+        "median": 11.5,
+        "read20": 259,
+        "read5": 110,
+        "total": 259
+      }
+    },
+    "n": 22,
+    "projects": 10,
+    "queries": 22,
+    "ranked": {
+      "first": {
+        "1": 2,
+        "20": 13,
+        "5": 6,
+        "any": 22
+      },
+      "first_up": {
+        "1": 2,
+        "20": 13,
+        "5": 6,
+        "any": 22
+      },
+      "four": {
+        "1": 1,
+        "20": 14,
+        "5": 3,
+        "any": 22
+      },
+      "four_up": {
+        "1": 1,
+        "20": 14,
+        "5": 3,
+        "any": 22
+      },
+      "fusion": {
+        "1": 0,
+        "20": 7,
+        "5": 0,
+        "any": 19
+      },
+      "patch": {
+        "1": 4,
+        "20": 13,
+        "5": 11,
+        "any": 21
+      },
+      "priority": {
+        "1": 0,
+        "20": 7,
+        "5": 0,
+        "any": 19
+      }
+    },
+    "sets": {
+      "all5": 13,
+      "all5_plus": 13,
+      "checked": 21,
+      "first_plus": 6,
+      "four_plus": 3,
+      "fresh": 0,
+      "git_limit": 0,
+      "prior_short": 22,
+      "rank_limit": 13,
+      "shortened": 0,
+      "source_short": 0,
+      "union5": 5,
+      "unknown": 1
+    },
+    "sources": 22
+  },
+  "engineering_outside": {
+    "changes": {
+      "first": {
+        "both": 48,
+        "neither": 52,
+        "only_left": 6,
+        "only_right": 12
+      },
+      "first_up": {
+        "both": 60,
+        "neither": 57,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "first_up20": {
+        "both": 85,
+        "neither": 33,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 54,
+        "neither": 56,
+        "only_left": 0,
+        "only_right": 8
+      },
+      "four_up": {
+        "both": 62,
+        "neither": 56,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up20": {
+        "both": 87,
+        "neither": 31,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.0,
+        "read20": 1759,
+        "read5": 590,
+        "total": 1759
+      },
+      "all5_plus": {
+        "median": 15.0,
+        "read20": 1760,
+        "read5": 590,
+        "total": 1760
+      },
+      "first": {
+        "median": 1478.0,
+        "read20": 2360,
+        "read5": 590,
+        "total": 228214
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 592,
+        "read5": 590,
+        "total": 592
+      },
+      "first_up": {
+        "median": 1478.0,
+        "read20": 2360,
+        "read5": 590,
+        "total": 228214
+      },
+      "four": {
+        "median": 1478.0,
+        "read20": 2360,
+        "read5": 590,
+        "total": 228214
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 591,
+        "read5": 590,
+        "total": 591
+      },
+      "four_up": {
+        "median": 1478.0,
+        "read20": 2360,
+        "read5": 590,
+        "total": 228214
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 20,
+        "read5": 20,
+        "total": 20
+      },
+      "fusion": {
+        "median": 601.0,
+        "read20": 2359,
+        "read5": 590,
+        "total": 97467
+      },
+      "patch": {
+        "median": 1190.5,
+        "read20": 2360,
+        "read5": 590,
+        "total": 197660
+      },
+      "priority": {
+        "median": 601.0,
+        "read20": 2359,
+        "read5": 590,
+        "total": 97467
+      },
+      "union5": {
+        "median": 12.0,
+        "read20": 1371,
+        "read5": 590,
+        "total": 1371
+      }
+    },
+    "n": 118,
+    "projects": 28,
+    "queries": 118,
+    "ranked": {
+      "first": {
+        "1": 12,
+        "20": 85,
+        "5": 60,
+        "any": 117
+      },
+      "first_up": {
+        "1": 29,
+        "20": 85,
+        "5": 61,
+        "any": 117
+      },
+      "four": {
+        "1": 37,
+        "20": 87,
+        "5": 62,
+        "any": 117
+      },
+      "four_up": {
+        "1": 40,
+        "20": 87,
+        "5": 62,
+        "any": 117
+      },
+      "fusion": {
+        "1": 31,
+        "20": 77,
+        "5": 54,
+        "any": 108
+      },
+      "patch": {
+        "1": 38,
+        "20": 83,
+        "5": 68,
+        "any": 112
+      },
+      "priority": {
+        "1": 37,
+        "20": 77,
+        "5": 54,
+        "any": 108
+      }
+    },
+    "sets": {
+      "all5": 86,
+      "all5_plus": 86,
+      "checked": 107,
+      "first_plus": 61,
+      "four_plus": 62,
+      "fresh": 18,
+      "git_limit": 0,
+      "prior_short": 113,
+      "rank_limit": 33,
+      "shortened": 2,
+      "source_short": 5,
+      "union5": 67,
+      "unknown": 10
+    },
+    "sources": 117
+  },
+  "pairs": {
+    "changes": {
+      "first": {
+        "both": 491,
+        "neither": 1743,
+        "only_left": 38,
+        "only_right": 148
+      },
+      "first_up": {
+        "both": 639,
+        "neither": 1773,
+        "only_left": 0,
+        "only_right": 8
+      },
+      "first_up20": {
+        "both": 856,
+        "neither": 1563,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four": {
+        "both": 520,
+        "neither": 1744,
+        "only_left": 9,
+        "only_right": 147
+      },
+      "four_up": {
+        "both": 667,
+        "neither": 1748,
+        "only_left": 0,
+        "only_right": 5
+      },
+      "four_up20": {
+        "both": 854,
+        "neither": 1565,
+        "only_left": 0,
+        "only_right": 1
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.0,
+        "read20": 21733,
+        "read5": 7150,
+        "total": 21733
+      },
+      "all5_plus": {
+        "median": 15.0,
+        "read20": 21737,
+        "read5": 7150,
+        "total": 21738
+      },
+      "first": {
+        "median": 4082.5,
+        "read20": 28600,
+        "read5": 7150,
+        "total": 15344279
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 7161,
+        "read5": 7150,
+        "total": 7161
+      },
+      "first_up": {
+        "median": 4082.5,
+        "read20": 28600,
+        "read5": 7150,
+        "total": 15344279
+      },
+      "four": {
+        "median": 4082.5,
+        "read20": 28600,
+        "read5": 7150,
+        "total": 15344279
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 7159,
+        "read5": 7150,
+        "total": 7159
+      },
+      "four_up": {
+        "median": 4082.5,
+        "read20": 28600,
+        "read5": 7150,
+        "total": 15344279
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 209,
+        "read5": 209,
+        "total": 209
+      },
+      "fusion": {
+        "median": 1301.0,
+        "read20": 28569,
+        "read5": 7150,
+        "total": 8626412
+      },
+      "patch": {
+        "median": 3857.5,
+        "read20": 28600,
+        "read5": 7150,
+        "total": 12504894
+      },
+      "priority": {
+        "median": 1301.0,
+        "read20": 28569,
+        "read5": 7150,
+        "total": 8626412
+      },
+      "union5": {
+        "median": 10.0,
+        "read20": 16334,
+        "read5": 7150,
+        "total": 16334
+      }
+    },
+    "n": 2420,
+    "projects": 50,
+    "queries": 1430,
+    "ranked": {
+      "first": {
+        "1": 99,
+        "20": 856,
+        "5": 639,
+        "any": 1689
+      },
+      "first_up": {
+        "1": 261,
+        "20": 857,
+        "5": 647,
+        "any": 1689
+      },
+      "four": {
+        "1": 377,
+        "20": 854,
+        "5": 667,
+        "any": 1689
+      },
+      "four_up": {
+        "1": 410,
+        "20": 855,
+        "5": 672,
+        "any": 1689
+      },
+      "fusion": {
+        "1": 286,
+        "20": 737,
+        "5": 529,
+        "any": 1097
+      },
+      "patch": {
+        "1": 407,
+        "20": 805,
+        "5": 661,
+        "any": 1630
+      },
+      "priority": {
+        "1": 337,
+        "20": 738,
+        "5": 538,
+        "any": 1097
+      }
+    },
+    "sets": {
+      "all5": 807,
+      "all5_plus": 809,
+      "checked": 1244,
+      "first_plus": 647,
+      "four_plus": 672,
+      "fresh": 199,
+      "git_limit": 1,
+      "prior_short": 2399,
+      "rank_limit": 1967,
+      "shortened": 13,
+      "source_short": 25,
+      "union5": 622,
+      "unknown": 816
+    },
+    "sources": 1816
+  },
+  "projects": {
+    "adobe/elixir-styler": {
+      "at_cap": 0,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 402,
+      "selected": 63,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 106
+    },
+    "aio-libs/aiohttp": {
+      "at_cap": 9,
+      "queries": 416,
+      "queries_at_cap": 0,
+      "revisions": 7230,
+      "selected": 617,
+      "short_queries": 0,
+      "shortened": 9,
+      "words": 989
+    },
+    "analysis-dev/diktat": {
+      "at_cap": 9,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 1007,
+      "selected": 117,
+      "short_queries": 0,
+      "shortened": 9,
+      "words": 481
+    },
+    "apollographql/apollo-rs": {
+      "at_cap": 16,
+      "queries": 7,
+      "queries_at_cap": 0,
+      "revisions": 907,
+      "selected": 174,
+      "short_queries": 0,
+      "shortened": 16,
+      "words": 291
+    },
+    "apple/swift-argument-parser": {
+      "at_cap": 3,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 443,
+      "selected": 118,
+      "short_queries": 0,
+      "shortened": 3,
+      "words": 360
+    },
+    "apple/swift-syntax": {
+      "at_cap": 88,
+      "queries": 3,
+      "queries_at_cap": 0,
+      "revisions": 2178,
+      "selected": 65,
+      "short_queries": 0,
+      "shortened": 88,
+      "words": 326
+    },
+    "argoproj/argo": {
+      "at_cap": 87,
+      "queries": 13,
+      "queries_at_cap": 0,
+      "revisions": 5778,
+      "selected": 369,
+      "short_queries": 0,
+      "shortened": 87,
+      "words": 1904
+    },
+    "clap-rs/clap": {
+      "at_cap": 14,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 1688,
+      "selected": 42,
+      "short_queries": 0,
+      "shortened": 14,
+      "words": 66
+    },
+    "cli/cli": {
+      "at_cap": 7,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 2424,
+      "selected": 32,
+      "short_queries": 0,
+      "shortened": 7,
+      "words": 116
+    },
+    "dart-lang/pub-dev": {
+      "at_cap": 32,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 4403,
+      "selected": 64,
+      "short_queries": 0,
+      "shortened": 32,
+      "words": 501
+    },
+    "django/django": {
+      "at_cap": 116,
+      "queries": 553,
+      "queries_at_cap": 0,
+      "revisions": 33214,
+      "selected": 3598,
+      "short_queries": 0,
+      "shortened": 116,
+      "words": 5420
+    },
+    "dtolnay/cxx": {
+      "at_cap": 0,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 1628,
+      "selected": 15,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 15
+    },
+    "ember-cli/eslint-plugin-ember": {
+      "at_cap": 4,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 1341,
+      "selected": 32,
+      "short_queries": 0,
+      "shortened": 4,
+      "words": 42
+    },
+    "eslint/eslint": {
+      "at_cap": 38,
+      "queries": 15,
+      "queries_at_cap": 0,
+      "revisions": 6640,
+      "selected": 379,
+      "short_queries": 0,
+      "shortened": 38,
+      "words": 787
+    },
+    "fhir/sushi": {
+      "at_cap": 54,
+      "queries": 7,
+      "queries_at_cap": 3,
+      "revisions": 724,
+      "selected": 176,
+      "short_queries": 3,
+      "shortened": 54,
+      "words": 2700
+    },
+    "getmoto/moto": {
+      "at_cap": 65,
+      "queries": 5,
+      "queries_at_cap": 0,
+      "revisions": 5512,
+      "selected": 140,
+      "short_queries": 0,
+      "shortened": 65,
+      "words": 1234
+    },
+    "google/yamlfmt": {
+      "at_cap": 1,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 134,
+      "selected": 36,
+      "short_queries": 0,
+      "shortened": 1,
+      "words": 49
+    },
+    "gradleup/shadow": {
+      "at_cap": 18,
+      "queries": 19,
+      "queries_at_cap": 0,
+      "revisions": 1600,
+      "selected": 351,
+      "short_queries": 0,
+      "shortened": 18,
+      "words": 520
+    },
+    "hdmf-dev/hdmf": {
+      "at_cap": 2,
+      "queries": 8,
+      "queries_at_cap": 0,
+      "revisions": 978,
+      "selected": 236,
+      "short_queries": 0,
+      "shortened": 2,
+      "words": 1603
+    },
+    "hylo-lang/hylo": {
+      "at_cap": 13,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 1400,
+      "selected": 11,
+      "short_queries": 0,
+      "shortened": 13,
+      "words": 11
+    },
+    "i18next/i18next-parser": {
+      "at_cap": 4,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 417,
+      "selected": 38,
+      "short_queries": 0,
+      "shortened": 4,
+      "words": 68
+    },
+    "jetbrains/exposed": {
+      "at_cap": 21,
+      "queries": 9,
+      "queries_at_cap": 0,
+      "revisions": 2627,
+      "selected": 210,
+      "short_queries": 0,
+      "shortened": 21,
+      "words": 351
+    },
+    "jhump/protoreflect": {
+      "at_cap": 14,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 353,
+      "selected": 30,
+      "short_queries": 0,
+      "shortened": 14,
+      "words": 30
+    },
+    "jimhester/lintr": {
+      "at_cap": 2,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 1550,
+      "selected": 32,
+      "short_queries": 0,
+      "shortened": 2,
+      "words": 61
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "at_cap": 7,
+      "queries": 10,
+      "queries_at_cap": 0,
+      "revisions": 1910,
+      "selected": 156,
+      "short_queries": 0,
+      "shortened": 7,
+      "words": 410
+    },
+    "julialang/juliasyntax.jl": {
+      "at_cap": 1,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 525,
+      "selected": 105,
+      "short_queries": 0,
+      "shortened": 1,
+      "words": 900
+    },
+    "laravel/framework": {
+      "at_cap": 21,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 7985,
+      "selected": 75,
+      "short_queries": 0,
+      "shortened": 21,
+      "words": 94
+    },
+    "microsoft/kiota": {
+      "at_cap": 25,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 3720,
+      "selected": 64,
+      "short_queries": 0,
+      "shortened": 25,
+      "words": 640
+    },
+    "mpmath/mpmath": {
+      "at_cap": 39,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 1160,
+      "selected": 40,
+      "short_queries": 0,
+      "shortened": 39,
+      "words": 51
+    },
+    "neurodatawithoutborders/pynwb": {
+      "at_cap": 13,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 1175,
+      "selected": 64,
+      "short_queries": 0,
+      "shortened": 13,
+      "words": 270
+    },
+    "pallets/flask": {
+      "at_cap": 4,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 1856,
+      "selected": 19,
+      "short_queries": 0,
+      "shortened": 4,
+      "words": 19
+    },
+    "phoenixframework/phoenix": {
+      "at_cap": 53,
+      "queries": 29,
+      "queries_at_cap": 0,
+      "revisions": 5619,
+      "selected": 492,
+      "short_queries": 0,
+      "shortened": 53,
+      "words": 791
+    },
+    "phpactor/phpactor": {
+      "at_cap": 18,
+      "queries": 7,
+      "queries_at_cap": 1,
+      "revisions": 1479,
+      "selected": 166,
+      "short_queries": 1,
+      "shortened": 18,
+      "words": 1416
+    },
+    "psf/black": {
+      "at_cap": 7,
+      "queries": 26,
+      "queries_at_cap": 0,
+      "revisions": 2039,
+      "selected": 554,
+      "short_queries": 0,
+      "shortened": 7,
+      "words": 704
+    },
+    "pyccel/pyccel": {
+      "at_cap": 12,
+      "queries": 16,
+      "queries_at_cap": 0,
+      "revisions": 2024,
+      "selected": 403,
+      "short_queries": 0,
+      "shortened": 12,
+      "words": 1108
+    },
+    "pydata/xarray": {
+      "at_cap": 21,
+      "queries": 32,
+      "queries_at_cap": 1,
+      "revisions": 4644,
+      "selected": 699,
+      "short_queries": 1,
+      "shortened": 21,
+      "words": 2354
+    },
+    "pypa/setuptools": {
+      "at_cap": 20,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 3098,
+      "selected": 61,
+      "short_queries": 0,
+      "shortened": 20,
+      "words": 61
+    },
+    "pyqtgraph/pyqtgraph": {
+      "at_cap": 15,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 1106,
+      "selected": 51,
+      "short_queries": 0,
+      "shortened": 15,
+      "words": 119
+    },
+    "pytest-dev/pytest": {
+      "at_cap": 48,
+      "queries": 42,
+      "queries_at_cap": 0,
+      "revisions": 7405,
+      "selected": 848,
+      "short_queries": 0,
+      "shortened": 48,
+      "words": 1818
+    },
+    "python-attrs/attrs": {
+      "at_cap": 0,
+      "queries": 17,
+      "queries_at_cap": 0,
+      "revisions": 1577,
+      "selected": 270,
+      "short_queries": 0,
+      "shortened": 0,
+      "words": 414
+    },
+    "scalameta/scalameta": {
+      "at_cap": 53,
+      "queries": 7,
+      "queries_at_cap": 0,
+      "revisions": 2953,
+      "selected": 193,
+      "short_queries": 0,
+      "shortened": 53,
+      "words": 409
+    },
+    "scikit-build/scikit-build-core": {
+      "at_cap": 1,
+      "queries": 37,
+      "queries_at_cap": 0,
+      "revisions": 894,
+      "selected": 299,
+      "short_queries": 0,
+      "shortened": 1,
+      "words": 814
+    },
+    "semantic-release/semantic-release": {
+      "at_cap": 5,
+      "queries": 1,
+      "queries_at_cap": 0,
+      "revisions": 917,
+      "selected": 20,
+      "short_queries": 0,
+      "shortened": 5,
+      "words": 20
+    },
+    "serverless/serverless": {
+      "at_cap": 43,
+      "queries": 7,
+      "queries_at_cap": 0,
+      "revisions": 7113,
+      "selected": 218,
+      "short_queries": 0,
+      "shortened": 43,
+      "words": 734
+    },
+    "sphinx-doc/sphinx": {
+      "at_cap": 105,
+      "queries": 14,
+      "queries_at_cap": 1,
+      "revisions": 7594,
+      "selected": 358,
+      "short_queries": 1,
+      "shortened": 105,
+      "words": 2170
+    },
+    "stac-utils/pystac": {
+      "at_cap": 32,
+      "queries": 3,
+      "queries_at_cap": 0,
+      "revisions": 1064,
+      "selected": 91,
+      "short_queries": 0,
+      "shortened": 32,
+      "words": 126
+    },
+    "sympy/sympy": {
+      "at_cap": 78,
+      "queries": 2,
+      "queries_at_cap": 0,
+      "revisions": 13569,
+      "selected": 64,
+      "short_queries": 0,
+      "shortened": 78,
+      "words": 83
+    },
+    "systemd/mkosi": {
+      "at_cap": 6,
+      "queries": 17,
+      "queries_at_cap": 0,
+      "revisions": 3055,
+      "selected": 217,
+      "short_queries": 0,
+      "shortened": 6,
+      "words": 304
+    },
+    "tobymao/sqlglot": {
+      "at_cap": 3,
+      "queries": 4,
+      "queries_at_cap": 0,
+      "revisions": 5187,
+      "selected": 87,
+      "short_queries": 0,
+      "shortened": 3,
+      "words": 111
+    },
+    "vyperlang/vyper": {
+      "at_cap": 13,
+      "queries": 59,
+      "queries_at_cap": 1,
+      "revisions": 2356,
+      "selected": 948,
+      "short_queries": 1,
+      "shortened": 13,
+      "words": 2332
+    }
+  },
+  "sample": {
+    "changes": {
+      "first": {
+        "both": 245,
+        "neither": 428,
+        "only_left": 20,
+        "only_right": 75
+      },
+      "first_up": {
+        "both": 320,
+        "neither": 441,
+        "only_left": 0,
+        "only_right": 7
+      },
+      "first_up20": {
+        "both": 408,
+        "neither": 359,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four": {
+        "both": 262,
+        "neither": 434,
+        "only_left": 3,
+        "only_right": 69
+      },
+      "four_up": {
+        "both": 331,
+        "neither": 433,
+        "only_left": 0,
+        "only_right": 4
+      },
+      "four_up20": {
+        "both": 407,
+        "neither": 360,
+        "only_left": 0,
+        "only_right": 1
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.0,
+        "read20": 11679,
+        "read5": 3840,
+        "total": 11679
+      },
+      "all5_plus": {
+        "median": 15.0,
+        "read20": 11682,
+        "read5": 3840,
+        "total": 11683
+      },
+      "first": {
+        "median": 4010.5,
+        "read20": 15360,
+        "read5": 3840,
+        "total": 8089048
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 3849,
+        "read5": 3840,
+        "total": 3849
+      },
+      "first_up": {
+        "median": 4010.5,
+        "read20": 15360,
+        "read5": 3840,
+        "total": 8089048
+      },
+      "four": {
+        "median": 4010.5,
+        "read20": 15360,
+        "read5": 3840,
+        "total": 8089048
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 3846,
+        "read5": 3840,
+        "total": 3846
+      },
+      "four_up": {
+        "median": 4010.5,
+        "read20": 15360,
+        "read5": 3840,
+        "total": 8089048
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 117,
+        "read5": 117,
+        "total": 117
+      },
+      "fusion": {
+        "median": 1286.5,
+        "read20": 15359,
+        "read5": 3840,
+        "total": 4536804
+      },
+      "patch": {
+        "median": 3775.0,
+        "read20": 15360,
+        "read5": 3840,
+        "total": 6611186
+      },
+      "priority": {
+        "median": 1286.5,
+        "read20": 15359,
+        "read5": 3840,
+        "total": 4536804
+      },
+      "union5": {
+        "median": 10.0,
+        "read20": 8762,
+        "read5": 3840,
+        "total": 8762
+      }
+    },
+    "n": 768,
+    "projects": 44,
+    "queries": 768,
+    "ranked": {
+      "first": {
+        "1": 47,
+        "20": 408,
+        "5": 320,
+        "any": 630
+      },
+      "first_up": {
+        "1": 141,
+        "20": 409,
+        "5": 327,
+        "any": 630
+      },
+      "four": {
+        "1": 199,
+        "20": 407,
+        "5": 331,
+        "any": 630
+      },
+      "four_up": {
+        "1": 219,
+        "20": 408,
+        "5": 335,
+        "any": 630
+      },
+      "fusion": {
+        "1": 149,
+        "20": 357,
+        "5": 265,
+        "any": 480
+      },
+      "patch": {
+        "1": 208,
+        "20": 390,
+        "5": 329,
+        "any": 615
+      },
+      "priority": {
+        "1": 174,
+        "20": 358,
+        "5": 271,
+        "any": 480
+      }
+    },
+    "sets": {
+      "all5": 397,
+      "all5_plus": 399,
+      "checked": 523,
+      "first_plus": 327,
+      "four_plus": 335,
+      "fresh": 108,
+      "git_limit": 0,
+      "prior_short": 759,
+      "rank_limit": 594,
+      "shortened": 4,
+      "source_short": 13,
+      "union5": 300,
+      "unknown": 186
+    },
+    "sources": 687
+  },
+  "undo": {
+    "changes": {
+      "first": {
+        "both": 64,
+        "neither": 6,
+        "only_left": 0,
+        "only_right": 17
+      },
+      "first_up": {
+        "both": 81,
+        "neither": 6,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "first_up20": {
+        "both": 85,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 64,
+        "neither": 9,
+        "only_left": 0,
+        "only_right": 14
+      },
+      "four_up": {
+        "both": 78,
+        "neither": 8,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four_up20": {
+        "both": 84,
+        "neither": 3,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15,
+        "read20": 1364,
+        "read5": 435,
+        "total": 1364
+      },
+      "all5_plus": {
+        "median": 15,
+        "read20": 1364,
+        "read5": 435,
+        "total": 1364
+      },
+      "first": {
+        "median": 2037,
+        "read20": 1740,
+        "read5": 435,
+        "total": 626115
+      },
+      "first_plus": {
+        "median": 5,
+        "read20": 435,
+        "read5": 435,
+        "total": 435
+      },
+      "first_up": {
+        "median": 2037,
+        "read20": 1740,
+        "read5": 435,
+        "total": 626115
+      },
+      "four": {
+        "median": 2037,
+        "read20": 1740,
+        "read5": 435,
+        "total": 626115
+      },
+      "four_plus": {
+        "median": 5,
+        "read20": 436,
+        "read5": 435,
+        "total": 436
+      },
+      "four_up": {
+        "median": 2037,
+        "read20": 1740,
+        "read5": 435,
+        "total": 626115
+      },
+      "fresh": {
+        "median": 0,
+        "read20": 41,
+        "read5": 41,
+        "total": 41
+      },
+      "fusion": {
+        "median": 818,
+        "read20": 1740,
+        "read5": 435,
+        "total": 336438
+      },
+      "patch": {
+        "median": 1768,
+        "read20": 1740,
+        "read5": 435,
+        "total": 509085
+      },
+      "priority": {
+        "median": 818,
+        "read20": 1740,
+        "read5": 435,
+        "total": 336438
+      },
+      "union5": {
+        "median": 13,
+        "read20": 1075,
+        "read5": 435,
+        "total": 1075
+      }
+    },
+    "n": 87,
+    "projects": 28,
+    "queries": 87,
+    "ranked": {
+      "first": {
+        "1": 16,
+        "20": 85,
+        "5": 81,
+        "any": 87
+      },
+      "first_up": {
+        "1": 46,
+        "20": 85,
+        "5": 81,
+        "any": 87
+      },
+      "four": {
+        "1": 60,
+        "20": 84,
+        "5": 78,
+        "any": 87
+      },
+      "four_up": {
+        "1": 64,
+        "20": 84,
+        "5": 79,
+        "any": 87
+      },
+      "fusion": {
+        "1": 46,
+        "20": 80,
+        "5": 64,
+        "any": 85
+      },
+      "patch": {
+        "1": 68,
+        "20": 83,
+        "5": 78,
+        "any": 87
+      },
+      "priority": {
+        "1": 51,
+        "20": 80,
+        "5": 67,
+        "any": 85
+      }
+    },
+    "sets": {
+      "all5": 84,
+      "all5_plus": 84,
+      "checked": 84,
+      "first_plus": 81,
+      "four_plus": 79,
+      "fresh": 39,
+      "git_limit": 0,
+      "prior_short": 84,
+      "rank_limit": 34,
+      "shortened": 1,
+      "source_short": 3,
+      "union5": 69,
+      "unknown": 3
+    },
+    "sources": 85
+  },
+  "undo_checked": {
+    "changes": {
+      "first": {
+        "both": 36,
+        "neither": 4,
+        "only_left": 0,
+        "only_right": 12
+      },
+      "first_up": {
+        "both": 48,
+        "neither": 4,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "first_up20": {
+        "both": 51,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 36,
+        "neither": 5,
+        "only_left": 0,
+        "only_right": 11
+      },
+      "four_up": {
+        "both": 47,
+        "neither": 4,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four_up20": {
+        "both": 51,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 14.5,
+        "read20": 787,
+        "read5": 260,
+        "total": 787
+      },
+      "all5_plus": {
+        "median": 14.5,
+        "read20": 787,
+        "read5": 260,
+        "total": 787
+      },
+      "first": {
+        "median": 1218.5,
+        "read20": 1040,
+        "read5": 260,
+        "total": 94617
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 260,
+        "read5": 260,
+        "total": 260
+      },
+      "first_up": {
+        "median": 1218.5,
+        "read20": 1040,
+        "read5": 260,
+        "total": 94617
+      },
+      "four": {
+        "median": 1218.5,
+        "read20": 1040,
+        "read5": 260,
+        "total": 94617
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 261,
+        "read5": 260,
+        "total": 261
+      },
+      "four_up": {
+        "median": 1218.5,
+        "read20": 1040,
+        "read5": 260,
+        "total": 94617
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 24,
+        "read5": 24,
+        "total": 24
+      },
+      "fusion": {
+        "median": 493.5,
+        "read20": 1040,
+        "read5": 260,
+        "total": 43566
+      },
+      "patch": {
+        "median": 1122.0,
+        "read20": 1040,
+        "read5": 260,
+        "total": 75777
+      },
+      "priority": {
+        "median": 493.5,
+        "read20": 1040,
+        "read5": 260,
+        "total": 43566
+      },
+      "union5": {
+        "median": 12.5,
+        "read20": 619,
+        "read5": 260,
+        "total": 619
+      }
+    },
+    "n": 52,
+    "projects": 22,
+    "queries": 52,
+    "ranked": {
+      "first": {
+        "1": 11,
+        "20": 51,
+        "5": 48,
+        "any": 52
+      },
+      "first_up": {
+        "1": 27,
+        "20": 51,
+        "5": 48,
+        "any": 52
+      },
+      "four": {
+        "1": 33,
+        "20": 51,
+        "5": 47,
+        "any": 52
+      },
+      "four_up": {
+        "1": 35,
+        "20": 51,
+        "5": 48,
+        "any": 52
+      },
+      "fusion": {
+        "1": 26,
+        "20": 47,
+        "5": 36,
+        "any": 51
+      },
+      "patch": {
+        "1": 41,
+        "20": 52,
+        "5": 48,
+        "any": 52
+      },
+      "priority": {
+        "1": 29,
+        "20": 47,
+        "5": 38,
+        "any": 51
+      }
+    },
+    "sets": {
+      "all5": 51,
+      "all5_plus": 51,
+      "checked": 52,
+      "first_plus": 48,
+      "four_plus": 48,
+      "fresh": 22,
+      "git_limit": 0,
+      "prior_short": 49,
+      "rank_limit": 0,
+      "shortened": 0,
+      "source_short": 2,
+      "union5": 39,
+      "unknown": 0
+    },
+    "sources": 50
+  },
+  "undo_claims": {
+    "changes": {
+      "first": {
+        "both": 7,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "first_up": {
+        "both": 8,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "first_up20": {
+        "both": 9,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 7,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four_up": {
+        "both": 8,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up20": {
+        "both": 9,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15.5,
+        "read20": 160,
+        "read5": 50,
+        "total": 160
+      },
+      "all5_plus": {
+        "median": 15.5,
+        "read20": 160,
+        "read5": 50,
+        "total": 160
+      },
+      "first": {
+        "median": 12271.0,
+        "read20": 200,
+        "read5": 50,
+        "total": 141692
+      },
+      "first_plus": {
+        "median": 5.0,
+        "read20": 50,
+        "read5": 50,
+        "total": 50
+      },
+      "first_up": {
+        "median": 12271.0,
+        "read20": 200,
+        "read5": 50,
+        "total": 141692
+      },
+      "four": {
+        "median": 12271.0,
+        "read20": 200,
+        "read5": 50,
+        "total": 141692
+      },
+      "four_plus": {
+        "median": 5.0,
+        "read20": 50,
+        "read5": 50,
+        "total": 50
+      },
+      "four_up": {
+        "median": 12271.0,
+        "read20": 200,
+        "read5": 50,
+        "total": 141692
+      },
+      "fresh": {
+        "median": 0.0,
+        "read20": 3,
+        "read5": 3,
+        "total": 3
+      },
+      "fusion": {
+        "median": 9078.0,
+        "read20": 200,
+        "read5": 50,
+        "total": 95545
+      },
+      "patch": {
+        "median": 5973.0,
+        "read20": 200,
+        "read5": 50,
+        "total": 115287
+      },
+      "priority": {
+        "median": 9078.0,
+        "read20": 200,
+        "read5": 50,
+        "total": 95545
+      },
+      "union5": {
+        "median": 13.5,
+        "read20": 126,
+        "read5": 50,
+        "total": 126
+      }
+    },
+    "n": 10,
+    "projects": 5,
+    "queries": 10,
+    "ranked": {
+      "first": {
+        "1": 2,
+        "20": 9,
+        "5": 8,
+        "any": 10
+      },
+      "first_up": {
+        "1": 4,
+        "20": 9,
+        "5": 8,
+        "any": 10
+      },
+      "four": {
+        "1": 7,
+        "20": 9,
+        "5": 8,
+        "any": 10
+      },
+      "four_up": {
+        "1": 7,
+        "20": 9,
+        "5": 8,
+        "any": 10
+      },
+      "fusion": {
+        "1": 5,
+        "20": 9,
+        "5": 7,
+        "any": 10
+      },
+      "patch": {
+        "1": 6,
+        "20": 8,
+        "5": 7,
+        "any": 10
+      },
+      "priority": {
+        "1": 5,
+        "20": 9,
+        "5": 7,
+        "any": 10
+      }
+    },
+    "sets": {
+      "all5": 8,
+      "all5_plus": 8,
+      "checked": 9,
+      "first_plus": 8,
+      "four_plus": 8,
+      "fresh": 3,
+      "git_limit": 0,
+      "prior_short": 10,
+      "rank_limit": 6,
+      "shortened": 0,
+      "source_short": 0,
+      "union5": 7,
+      "unknown": 1
+    },
+    "sources": 10
+  },
+  "undo_gaps": {
+    "changes": {
+      "first": {
+        "both": 0,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "first_up": {
+        "both": 1,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "first_up20": {
+        "both": 2,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 0,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four_up": {
+        "both": 1,
+        "neither": 2,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four_up20": {
+        "both": 2,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 18,
+        "read20": 51,
+        "read5": 15,
+        "total": 51
+      },
+      "all5_plus": {
+        "median": 18,
+        "read20": 51,
+        "read5": 15,
+        "total": 51
+      },
+      "first": {
+        "median": 26302,
+        "read20": 60,
+        "read5": 15,
+        "total": 56307
+      },
+      "first_plus": {
+        "median": 5,
+        "read20": 15,
+        "read5": 15,
+        "total": 15
+      },
+      "first_up": {
+        "median": 26302,
+        "read20": 60,
+        "read5": 15,
+        "total": 56307
+      },
+      "four": {
+        "median": 26302,
+        "read20": 60,
+        "read5": 15,
+        "total": 56307
+      },
+      "four_plus": {
+        "median": 5,
+        "read20": 15,
+        "read5": 15,
+        "total": 15
+      },
+      "four_up": {
+        "median": 26302,
+        "read20": 60,
+        "read5": 15,
+        "total": 56307
+      },
+      "fresh": {
+        "median": 0,
+        "read20": 0,
+        "read5": 0,
+        "total": 0
+      },
+      "fusion": {
+        "median": 16404,
+        "read20": 60,
+        "read5": 15,
+        "total": 36860
+      },
+      "patch": {
+        "median": 21314,
+        "read20": 60,
+        "read5": 15,
+        "total": 49929
+      },
+      "priority": {
+        "median": 16404,
+        "read20": 60,
+        "read5": 15,
+        "total": 36860
+      },
+      "union5": {
+        "median": 14,
+        "read20": 39,
+        "read5": 15,
+        "total": 39
+      }
+    },
+    "n": 3,
+    "projects": 2,
+    "queries": 3,
+    "ranked": {
+      "first": {
+        "1": 0,
+        "20": 2,
+        "5": 1,
+        "any": 3
+      },
+      "first_up": {
+        "1": 0,
+        "20": 2,
+        "5": 1,
+        "any": 3
+      },
+      "four": {
+        "1": 0,
+        "20": 2,
+        "5": 1,
+        "any": 3
+      },
+      "four_up": {
+        "1": 0,
+        "20": 2,
+        "5": 1,
+        "any": 3
+      },
+      "fusion": {
+        "1": 0,
+        "20": 2,
+        "5": 0,
+        "any": 3
+      },
+      "patch": {
+        "1": 1,
+        "20": 1,
+        "5": 1,
+        "any": 3
+      },
+      "priority": {
+        "1": 0,
+        "20": 2,
+        "5": 0,
+        "any": 3
+      }
+    },
+    "sets": {
+      "all5": 1,
+      "all5_plus": 1,
+      "checked": 3,
+      "first_plus": 1,
+      "four_plus": 1,
+      "fresh": 0,
+      "git_limit": 0,
+      "prior_short": 3,
+      "rank_limit": 2,
+      "shortened": 0,
+      "source_short": 0,
+      "union5": 1,
+      "unknown": 0
+    },
+    "sources": 3
+  },
+  "undo_outside": {
+    "changes": {
+      "first": {
+        "both": 45,
+        "neither": 4,
+        "only_left": 0,
+        "only_right": 14
+      },
+      "first_up": {
+        "both": 59,
+        "neither": 4,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "first_up20": {
+        "both": 62,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      },
+      "four": {
+        "both": 45,
+        "neither": 6,
+        "only_left": 0,
+        "only_right": 12
+      },
+      "four_up": {
+        "both": 57,
+        "neither": 5,
+        "only_left": 0,
+        "only_right": 1
+      },
+      "four_up20": {
+        "both": 62,
+        "neither": 1,
+        "only_left": 0,
+        "only_right": 0
+      }
+    },
+    "effort": {
+      "all5": {
+        "median": 15,
+        "read20": 954,
+        "read5": 315,
+        "total": 954
+      },
+      "all5_plus": {
+        "median": 15,
+        "read20": 954,
+        "read5": 315,
+        "total": 954
+      },
+      "first": {
+        "median": 1313,
+        "read20": 1260,
+        "read5": 315,
+        "total": 120807
+      },
+      "first_plus": {
+        "median": 5,
+        "read20": 315,
+        "read5": 315,
+        "total": 315
+      },
+      "first_up": {
+        "median": 1313,
+        "read20": 1260,
+        "read5": 315,
+        "total": 120807
+      },
+      "four": {
+        "median": 1313,
+        "read20": 1260,
+        "read5": 315,
+        "total": 120807
+      },
+      "four_plus": {
+        "median": 5,
+        "read20": 316,
+        "read5": 315,
+        "total": 316
+      },
+      "four_up": {
+        "median": 1313,
+        "read20": 1260,
+        "read5": 315,
+        "total": 120807
+      },
+      "fresh": {
+        "median": 0,
+        "read20": 27,
+        "read5": 27,
+        "total": 27
+      },
+      "fusion": {
+        "median": 512,
+        "read20": 1260,
+        "read5": 315,
+        "total": 53292
+      },
+      "patch": {
+        "median": 1179,
+        "read20": 1260,
+        "read5": 315,
+        "total": 98296
+      },
+      "priority": {
+        "median": 512,
+        "read20": 1260,
+        "read5": 315,
+        "total": 53292
+      },
+      "union5": {
+        "median": 12,
+        "read20": 753,
+        "read5": 315,
+        "total": 753
+      }
+    },
+    "n": 63,
+    "projects": 27,
+    "queries": 63,
+    "ranked": {
+      "first": {
+        "1": 12,
+        "20": 62,
+        "5": 59,
+        "any": 63
+      },
+      "first_up": {
+        "1": 31,
+        "20": 62,
+        "5": 59,
+        "any": 63
+      },
+      "four": {
+        "1": 41,
+        "20": 62,
+        "5": 57,
+        "any": 63
+      },
+      "four_up": {
+        "1": 43,
+        "20": 62,
+        "5": 58,
+        "any": 63
+      },
+      "fusion": {
+        "1": 30,
+        "20": 58,
+        "5": 45,
+        "any": 62
+      },
+      "patch": {
+        "1": 51,
+        "20": 63,
+        "5": 59,
+        "any": 63
+      },
+      "priority": {
+        "1": 33,
+        "20": 58,
+        "5": 47,
+        "any": 62
+      }
+    },
+    "sets": {
+      "all5": 62,
+      "all5_plus": 62,
+      "checked": 60,
+      "first_plus": 59,
+      "four_plus": 58,
+      "fresh": 25,
+      "git_limit": 0,
+      "prior_short": 60,
+      "rank_limit": 10,
+      "shortened": 1,
+      "source_short": 3,
+      "union5": 49,
+      "unknown": 3
+    },
+    "sources": 61
+  }
+}

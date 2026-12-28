@@ -1,0 +1,3 @@
+385	31204.1	R	-	C	31222.27	31215.1	-	-	-	Asks why count_ops was checked. A reader reconstructs its use to detect cancellation. Whether this is a valid test remains disputed at 31226.5.
+385	31206.13	R	-	E	31210.3	31206.1	-	-	-	Asks why the existing test excluded Bernoulli. Reply recommends updating the test and locates a separate error in integration. No earlier rationale.
+385	31225.14	R	-	C	31225.16	-	-	-	31225.16	Asks why cancellation itself matters, then shows an unwanted match introducing a new term. The broader semantic rule is still unclear.

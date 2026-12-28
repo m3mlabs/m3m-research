@@ -1,0 +1,4 @@
+105	adjacent	Normalizing derivative keys and distinguishing exceptions do not address reuse across different functions with the same differentiation variable.
+106	adjacent	Preprocessing the boundary dictionary does not distinguish forbidden free variables from an allowed unevaluated initial value.
+107	adjacent	The helper and its numeric branches are relevant. They do not identify the unsafe integer conversion or its symbolic substitute.
+108	adjacent	The validation checks address conflicts and size matching. They do not require a nonempty group or its ValueError.

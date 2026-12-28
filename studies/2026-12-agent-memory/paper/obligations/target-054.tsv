@@ -1,0 +1,12 @@
+54	556	R	The forcing vector of this spherical pendulum in KanesMethod may depend on coordinates and speeds but no other dynamic symbols.
+55	141	R	In the floating point context, tangent of a complex negative infinity with zero imaginary part must yield real NaN and zero imaginary part.
+56	311	R	primitive_element with polynomial output must produce content one for the selected pair of roots before field unification.
+57	501	R	from_object must preserve None in an optional enum field within an element of a list of nested objects.
+58	542	R	The schema for an optional union of integer and string must use oneOf for those two alternatives with the field optional.
+59	1181	R	Print the argument as its literal value zero when initializing a bundle, without substituting the name just assigned to the returned value.
+60	43	R	The command decorator must accept an explicit params list and put its argument ahead of a separate argument decorator.
+61	503	R	Collecting factors and dimensions for a unit raised to a dimensioned exponent must avoid emitting SymPyDeprecationWarning.
+62	591	R	get_type_hints on a generated initializer must resolve the string typing.List[int] and the empty return annotation to the expected types.
+63	2083	R	The least common multiple of two zero polynomials must equal zero.
+64	776	R	After removal of an intervening slot, unpickling must preserve the value associated with the later field by name.
+65	62	R	Allow a class to inherit simultaneously from attr.AttrsInstance and the compatibility version of Protocol.

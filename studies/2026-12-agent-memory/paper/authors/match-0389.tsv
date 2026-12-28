@@ -1,0 +1,14 @@
+389	states	yes	na	T18 T19	The concrete unknown enum input and its survival under relaxed validation are explicit.
+390	states	yes	check	S1.5 S1.8 T7	The note names the parent target and calls for checking it on markup changes without addressing moves of the content itself.
+391	hints	yes	na	S4.6	The note names a dedicated exception without establishing that it belongs to the exported exception hierarchy.
+392	other	-	na		The hashability of byte containers gives no argument requirement for resolving a list of integers.
+393	hints	yes	na	S4.5 S4.6 S6.18	The note mentions discriminator emission and inheritance but omits the guard against redeclaring an inherited discriminator.
+394	states	yes	na	S5.4 S7.8	The note distinguishes rebuilding the tuple from decoding a list and gives the per-position rule for fixed tuples.
+395	hints	yes	na	S4.6 S4.13	The note explains the need for an incomplete result but does not specify retaining the first error child to determine it.
+396	hints	yes	na	S4.4 S3.4	Error nodes at closing tokens are discussed but the note omits deferring recovery to the closing routine after a generator.
+397	states	yes	na	T7 S1.4	The note explicitly rejects assuming default delimiters and explains what must be preserved around a deep continuation.
+398	other	-	na		The property annotation and read-only rules do not describe mapping a JSON alias to a field during enum fallback.
+399	states	yes	na	S1.3 S1.5	The note identifies the comment attached to the last comma as requiring separate handling when that delimiter is removed.
+400	states	yes	na	S4.5 S4.6	The object and the legacy string are explicitly retained in parallel, with a reason for preserving both.
+401	states	yes	na	S5.9	The note requires parent references under allOf and explicitly omits inherited fields from the subclass fragment.
+402	states	yes	na	I30 S1.12	The note requires using the configured outer delimiters and explains the failure to resolve a placeholder otherwise.

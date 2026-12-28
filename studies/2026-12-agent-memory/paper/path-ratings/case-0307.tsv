@@ -1,0 +1,12 @@
+307	pointer	-	E1 G73 R1 L18	Line handling in the block parser recurs, but indentation after an empty list item does not decide how to flush the last title fragment.
+308	unrelated	-	E1 G61 R1 L10	Separating a catch handler by newline does not establish legal singleton parent types.
+309	preserve	code	E1 G336 R1 B4997 L36 L41	Diagnostic ranges can end inside a multibyte character. Slicing at the raw last byte can give an invalid string index.
+310	unrelated	-	E1 G25 R1 L28	Comment block positions do not govern whitespace before a self-closing slash.
+311	pointer	-	E1 G20 R1 L46	Pytest error reporting is shared, without a prior rule for propagating skip exceptions from multiple explicit examples.
+312	pointer	-	E1 G181 R1 L38	Both retain comments, but placing a comment before while does not settle what to do when its comma disappears.
+313	pointer	-	E1 G31 R1 L33	Parenthesis preservation recurs with a different syntax trigger. A numeric receiver gives no criterion for parameter comments.
+314	unrelated	-	E1 G17 R1 L23	Wildcard comparison of valid states does not set error behavior for an invalid radix input.
+315	unrelated	-	E1 G8 R1 L133	Diagnosing list arguments to transpose does not affect Dask token stability.
+316	pointer	-	E1 G20 R1 L28 L53	Both involve case regions, but undoing the arrow for a partial function does not specify when to reuse a cached outdent.
+317	unrelated	-	E1 G35 R1 L49	Grouping using modifiers does not determine the binding of else in nested conditionals.
+318	unrelated	-	E1 G10 R1 L72	Numeric receiver syntax does not govern line indentation in a string.

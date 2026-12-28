@@ -1,0 +1,16 @@
+145	pointer	-	G34 R1 L12	A column's vector index and a region's list of row positions both index tables, but only the latter determines the sequence of rows in the slice.
+146	unrelated	-	G14 R1 L9	A JSON convenience wrapper does not determine the default schema for an unrestricted field.
+147	unrelated	-	G9 R1 L61	Definition of NumPy dtypes is independent of how arguments reach an async test wrapper.
+148	pointer	-	G47 R1 L10	Both involve environment executables, but how the interpreter reports its prefix does not determine which Windows library directories Conda needs.
+149	unrelated	-	G9 R1 L9	Stateful rule predicates have no effect on optional integer bounds.
+150	unrelated	-	G10 R1 L9	Filtering module descriptors out of packaged files does not select the declared target of the compilation.
+151	pointer	-	G46 R1 L15	Numeric text conversion is shared, but how to read values larger than a signed integer does not determine rendering of a stripped zero.
+152	preserve	code	G23 R1 B1051 B1087 L22 L35	Resolve annotations before passing them to from_type. Inspecting raw dictionary annotations would pass unresolved strings and trigger an invalid argument error.
+153	unrelated	-	G9 R1 L9	A missing invariant in a failure example does not govern the naming of private constructor arguments.
+154	preserve	code	G14 R1 B329 L10	Recursing through Map states must retain workflow invocation tasks. Filtering just for nested Lambda functions would omit StartExecution.
+155	pointer	-	G10 R1 L27	Both tolerate missing resources but an optional output and deletion of a pod use different criteria for absence and success.
+156	preserve	code	G44 R1 B251 L44	Add the region without dropping the subscription filter, or a filtered cross-region topic could deliver nonmatching events.
+157	preserve	code	G38 G135 R1 B796 L61	Preserve the replaceable inner test on the handle. Calling the original unconditionally bypasses the asynchronous plugin's wrapper.
+158	unrelated	-	G190 R1 L104	Choosing an executable from the path imposes no policy on intersecting sessions and Python versions.
+159	unrelated	-	G9 R1 L9	Reporting the highest target score does not change which floating point magnitudes can be generated.
+160	pointer	-	G10 R1 L77	Proxy integrations are relevant to the same HTTP setup, but omitting mapping templates does not decide whether a header string should be accepted.

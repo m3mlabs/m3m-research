@@ -1,0 +1,4 @@
+162	adjacent	The sign tally is nearby. The precision failure comes from plain integer literals in signlog and requires exact symbolic constants instead.
+163	reconsider	The new rejection handler deliberately bypasses the buffered failure report for UnsatisfiedAssumption while leaving the general exception path intact.
+164	restates	The packet already shows displayed positive infinity in examples. The solution changes both the common string function and expected documentation output.
+165	adjacent	The matched-modulus guard is already present. It does not resolve the adjacent coefficient reduction when some factors might be nonintegral.

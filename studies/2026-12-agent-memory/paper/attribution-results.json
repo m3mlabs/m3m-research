@@ -1,0 +1,1758 @@
+{
+  "policies": {
+    "alerts_or_read": {
+      "all": {
+        "decision_jobs": 218,
+        "distinct": 389,
+        "jobs": 445,
+        "labels": {
+          "pointer": 512,
+          "preserve": 273,
+          "revise": 62,
+          "unrelated": 608
+        },
+        "new": 50,
+        "original": 60,
+        "pending_raises": 1356,
+        "prior_missed": 5,
+        "records": 1455,
+        "recovered": [
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 57,
+        "stable": 54
+      },
+      "first": {
+        "decision_jobs": 134,
+        "distinct": 389,
+        "jobs": 310,
+        "labels": {
+          "pointer": 140,
+          "preserve": 111,
+          "revise": 33,
+          "unrelated": 105
+        },
+        "new": 44,
+        "original": 32,
+        "pending_raises": 300,
+        "prior_missed": 5,
+        "records": 389,
+        "recovered": [
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 33,
+        "stable": 31
+      }
+    },
+    "automatic": {
+      "all": {
+        "decision_jobs": 80,
+        "distinct": 118,
+        "jobs": 140,
+        "labels": {
+          "pointer": 54,
+          "preserve": 53,
+          "revise": 33,
+          "unrelated": 18
+        },
+        "new": 29,
+        "original": 33,
+        "pending_raises": 80,
+        "prior_missed": 5,
+        "records": 158,
+        "recovered": [
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 32,
+        "stable": 32
+      },
+      "first": {
+        "decision_jobs": 63,
+        "distinct": 118,
+        "jobs": 114,
+        "labels": {
+          "pointer": 45,
+          "preserve": 37,
+          "revise": 26,
+          "unrelated": 10
+        },
+        "new": 25,
+        "original": 26,
+        "pending_raises": 48,
+        "prior_missed": 5,
+        "records": 118,
+        "recovered": [
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 26,
+        "stable": 25
+      }
+    },
+    "files": {
+      "all": {
+        "decision_jobs": 254,
+        "distinct": 502,
+        "jobs": 503,
+        "labels": {
+          "pointer": 666,
+          "preserve": 368,
+          "revise": 63,
+          "uncertain": 1,
+          "unrelated": 940
+        },
+        "new": 50,
+        "original": 62,
+        "pending_raises": 1276,
+        "prior_missed": 9,
+        "records": 2038,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 55,
+        "stable": 55
+      },
+      "first": {
+        "decision_jobs": 158,
+        "distinct": 502,
+        "jobs": 445,
+        "labels": {
+          "pointer": 168,
+          "preserve": 135,
+          "revise": 31,
+          "uncertain": 1,
+          "unrelated": 167
+        },
+        "new": 32,
+        "original": 30,
+        "pending_raises": 192,
+        "prior_missed": 6,
+        "records": 502,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 31,
+        "stable": 28
+      }
+    },
+    "fresh_or_read": {
+      "all": {
+        "decision_jobs": 91,
+        "distinct": 136,
+        "jobs": 151,
+        "labels": {
+          "pointer": 57,
+          "preserve": 65,
+          "revise": 36,
+          "unrelated": 21
+        },
+        "new": 50,
+        "original": 36,
+        "pending_raises": 80,
+        "prior_missed": 5,
+        "records": 179,
+        "recovered": [
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 35,
+        "stable": 35
+      },
+      "first": {
+        "decision_jobs": 73,
+        "distinct": 136,
+        "jobs": 125,
+        "labels": {
+          "pointer": 48,
+          "preserve": 47,
+          "revise": 28,
+          "unrelated": 13
+        },
+        "new": 44,
+        "original": 28,
+        "pending_raises": 47,
+        "prior_missed": 5,
+        "records": 136,
+        "recovered": [
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 28,
+        "stable": 27
+      }
+    },
+    "git0": {
+      "all": {
+        "decision_jobs": 81,
+        "distinct": 86,
+        "jobs": 90,
+        "labels": {
+          "pointer": 8,
+          "preserve": 58,
+          "revise": 41,
+          "unrelated": 6
+        },
+        "new": 44,
+        "original": 40,
+        "pending_raises": 59,
+        "prior_missed": 5,
+        "records": 113,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 39,
+        "stable": 39
+      },
+      "first": {
+        "decision_jobs": 71,
+        "distinct": 86,
+        "jobs": 79,
+        "labels": {
+          "pointer": 7,
+          "preserve": 44,
+          "revise": 31,
+          "unrelated": 4
+        },
+        "new": 43,
+        "original": 30,
+        "pending_raises": 34,
+        "prior_missed": 5,
+        "records": 86,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 31,
+        "stable": 29
+      }
+    },
+    "git10": {
+      "all": {
+        "decision_jobs": 142,
+        "distinct": 189,
+        "jobs": 204,
+        "labels": {
+          "pointer": 83,
+          "preserve": 152,
+          "revise": 54,
+          "unrelated": 38
+        },
+        "new": 48,
+        "original": 53,
+        "pending_raises": 189,
+        "prior_missed": 9,
+        "records": 327,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 50,
+        "stable": 49
+      },
+      "first": {
+        "decision_jobs": 109,
+        "distinct": 189,
+        "jobs": 161,
+        "labels": {
+          "pointer": 47,
+          "preserve": 83,
+          "revise": 35,
+          "unrelated": 24
+        },
+        "new": 40,
+        "original": 34,
+        "pending_raises": 75,
+        "prior_missed": 9,
+        "records": 189,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 35,
+        "stable": 32
+      }
+    },
+    "git3": {
+      "all": {
+        "decision_jobs": 126,
+        "distinct": 145,
+        "jobs": 158,
+        "labels": {
+          "pointer": 39,
+          "preserve": 119,
+          "revise": 53,
+          "unrelated": 18
+        },
+        "new": 47,
+        "original": 52,
+        "pending_raises": 127,
+        "prior_missed": 8,
+        "records": 229,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 49,
+        "stable": 49
+      },
+      "first": {
+        "decision_jobs": 99,
+        "distinct": 145,
+        "jobs": 128,
+        "labels": {
+          "pointer": 27,
+          "preserve": 69,
+          "revise": 37,
+          "unrelated": 12
+        },
+        "new": 40,
+        "original": 36,
+        "pending_raises": 56,
+        "prior_missed": 8,
+        "records": 145,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 37,
+        "stable": 34
+      }
+    },
+    "new": {
+      "all": {
+        "decision_jobs": 38,
+        "distinct": 50,
+        "jobs": 46,
+        "labels": {
+          "pointer": 5,
+          "preserve": 23,
+          "revise": 17,
+          "unrelated": 5
+        },
+        "new": 50,
+        "original": 17,
+        "pending_raises": 0,
+        "prior_missed": 0,
+        "records": 50,
+        "recovered": [],
+        "revised_jobs": 17,
+        "stable": 17
+      },
+      "first": {
+        "decision_jobs": 38,
+        "distinct": 50,
+        "jobs": 46,
+        "labels": {
+          "pointer": 5,
+          "preserve": 23,
+          "revise": 17,
+          "unrelated": 5
+        },
+        "new": 50,
+        "original": 17,
+        "pending_raises": 0,
+        "prior_missed": 0,
+        "records": 50,
+        "recovered": [],
+        "revised_jobs": 17,
+        "stable": 17
+      }
+    },
+    "priority0": {
+      "all": {
+        "decision_jobs": 81,
+        "distinct": 86,
+        "jobs": 90,
+        "labels": {
+          "pointer": 8,
+          "preserve": 58,
+          "revise": 41,
+          "unrelated": 6
+        },
+        "new": 44,
+        "original": 40,
+        "pending_raises": 59,
+        "prior_missed": 5,
+        "records": 113,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 39,
+        "stable": 39
+      },
+      "first": {
+        "decision_jobs": 71,
+        "distinct": 86,
+        "jobs": 79,
+        "labels": {
+          "pointer": 7,
+          "preserve": 44,
+          "revise": 31,
+          "unrelated": 4
+        },
+        "new": 43,
+        "original": 30,
+        "pending_raises": 34,
+        "prior_missed": 5,
+        "records": 86,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 31,
+        "stable": 29
+      }
+    },
+    "priority10": {
+      "all": {
+        "decision_jobs": 141,
+        "distinct": 189,
+        "jobs": 204,
+        "labels": {
+          "pointer": 84,
+          "preserve": 151,
+          "revise": 54,
+          "unrelated": 38
+        },
+        "new": 49,
+        "original": 53,
+        "pending_raises": 189,
+        "prior_missed": 9,
+        "records": 327,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 50,
+        "stable": 49
+      },
+      "first": {
+        "decision_jobs": 108,
+        "distinct": 189,
+        "jobs": 161,
+        "labels": {
+          "pointer": 48,
+          "preserve": 82,
+          "revise": 35,
+          "unrelated": 24
+        },
+        "new": 41,
+        "original": 34,
+        "pending_raises": 75,
+        "prior_missed": 9,
+        "records": 189,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 35,
+        "stable": 32
+      }
+    },
+    "priority3": {
+      "all": {
+        "decision_jobs": 126,
+        "distinct": 145,
+        "jobs": 158,
+        "labels": {
+          "pointer": 39,
+          "preserve": 119,
+          "revise": 53,
+          "unrelated": 18
+        },
+        "new": 47,
+        "original": 52,
+        "pending_raises": 127,
+        "prior_missed": 8,
+        "records": 229,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 49,
+        "stable": 49
+      },
+      "first": {
+        "decision_jobs": 99,
+        "distinct": 145,
+        "jobs": 128,
+        "labels": {
+          "pointer": 27,
+          "preserve": 69,
+          "revise": 37,
+          "unrelated": 12
+        },
+        "new": 40,
+        "original": 36,
+        "pending_raises": 56,
+        "prior_missed": 8,
+        "records": 145,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 37,
+        "stable": 34
+      }
+    },
+    "proposal": {
+      "all": {
+        "decision_jobs": 263,
+        "distinct": 517,
+        "jobs": 522,
+        "labels": {
+          "pointer": 702,
+          "preserve": 377,
+          "revise": 66,
+          "uncertain": 1,
+          "unrelated": 972
+        },
+        "new": 50,
+        "original": 64,
+        "pending_raises": 1356,
+        "prior_missed": 9,
+        "records": 2118,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 58,
+        "stable": 57
+      },
+      "first": {
+        "decision_jobs": 162,
+        "distinct": 517,
+        "jobs": 459,
+        "labels": {
+          "pointer": 176,
+          "preserve": 139,
+          "revise": 31,
+          "uncertain": 1,
+          "unrelated": 170
+        },
+        "new": 32,
+        "original": 30,
+        "pending_raises": 207,
+        "prior_missed": 6,
+        "records": 517,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 31,
+        "stable": 28
+      }
+    },
+    "raised": {
+      "all": {
+        "decision_jobs": 204,
+        "distinct": 367,
+        "jobs": 432,
+        "labels": {
+          "pointer": 490,
+          "preserve": 254,
+          "revise": 57,
+          "unrelated": 605
+        },
+        "new": 50,
+        "original": 55,
+        "pending_raises": 1356,
+        "prior_missed": 0,
+        "records": 1406,
+        "recovered": [],
+        "revised_jobs": 53,
+        "stable": 50
+      },
+      "first": {
+        "decision_jobs": 119,
+        "distinct": 367,
+        "jobs": 279,
+        "labels": {
+          "pointer": 124,
+          "preserve": 103,
+          "revise": 30,
+          "unrelated": 110
+        },
+        "new": 50,
+        "original": 29,
+        "pending_raises": 317,
+        "prior_missed": 0,
+        "records": 367,
+        "recovered": [],
+        "revised_jobs": 30,
+        "stable": 29
+      }
+    },
+    "recent0": {
+      "all": {
+        "decision_jobs": 62,
+        "distinct": 97,
+        "jobs": 90,
+        "labels": {
+          "pointer": 20,
+          "preserve": 47,
+          "revise": 25,
+          "unrelated": 21
+        },
+        "new": 26,
+        "original": 25,
+        "pending_raises": 38,
+        "prior_missed": 4,
+        "records": 113,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 25,
+        "stable": 24
+      },
+      "first": {
+        "decision_jobs": 59,
+        "distinct": 97,
+        "jobs": 87,
+        "labels": {
+          "pointer": 14,
+          "preserve": 41,
+          "revise": 23,
+          "unrelated": 19
+        },
+        "new": 26,
+        "original": 23,
+        "pending_raises": 32,
+        "prior_missed": 4,
+        "records": 97,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 23,
+        "stable": 22
+      }
+    },
+    "recent10": {
+      "all": {
+        "decision_jobs": 116,
+        "distinct": 218,
+        "jobs": 204,
+        "labels": {
+          "pointer": 91,
+          "preserve": 130,
+          "revise": 35,
+          "unrelated": 71
+        },
+        "new": 36,
+        "original": 35,
+        "pending_raises": 141,
+        "prior_missed": 6,
+        "records": 327,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 35,
+        "stable": 33
+      },
+      "first": {
+        "decision_jobs": 102,
+        "distinct": 218,
+        "jobs": 189,
+        "labels": {
+          "pointer": 57,
+          "preserve": 80,
+          "revise": 30,
+          "unrelated": 51
+        },
+        "new": 30,
+        "original": 30,
+        "pending_raises": 77,
+        "prior_missed": 6,
+        "records": 218,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 30,
+        "stable": 28
+      }
+    },
+    "recent3": {
+      "all": {
+        "decision_jobs": 99,
+        "distinct": 167,
+        "jobs": 158,
+        "labels": {
+          "pointer": 55,
+          "preserve": 100,
+          "revise": 31,
+          "unrelated": 43
+        },
+        "new": 33,
+        "original": 31,
+        "pending_raises": 89,
+        "prior_missed": 5,
+        "records": 229,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 31,
+        "stable": 30
+      },
+      "first": {
+        "decision_jobs": 90,
+        "distinct": 167,
+        "jobs": 149,
+        "labels": {
+          "pointer": 38,
+          "preserve": 70,
+          "revise": 27,
+          "unrelated": 32
+        },
+        "new": 28,
+        "original": 27,
+        "pending_raises": 57,
+        "prior_missed": 5,
+        "records": 167,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 27,
+        "stable": 26
+      }
+    },
+    "repeat": {
+      "all": {
+        "decision_jobs": 178,
+        "distinct": 355,
+        "jobs": 416,
+        "labels": {
+          "pointer": 485,
+          "preserve": 231,
+          "revise": 40,
+          "unrelated": 600
+        },
+        "new": 0,
+        "original": 38,
+        "pending_raises": 1356,
+        "prior_missed": 0,
+        "records": 1356,
+        "recovered": [],
+        "revised_jobs": 37,
+        "stable": 33
+      },
+      "first": {
+        "decision_jobs": 94,
+        "distinct": 355,
+        "jobs": 266,
+        "labels": {
+          "pointer": 133,
+          "preserve": 91,
+          "revise": 17,
+          "unrelated": 114
+        },
+        "new": 0,
+        "original": 16,
+        "pending_raises": 355,
+        "prior_missed": 0,
+        "records": 355,
+        "recovered": [],
+        "revised_jobs": 17,
+        "stable": 16
+      }
+    },
+    "union0": {
+      "all": {
+        "decision_jobs": 83,
+        "distinct": 91,
+        "jobs": 95,
+        "labels": {
+          "pointer": 12,
+          "preserve": 60,
+          "revise": 41,
+          "unrelated": 6
+        },
+        "new": 50,
+        "original": 40,
+        "pending_raises": 59,
+        "prior_missed": 5,
+        "records": 119,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 39,
+        "stable": 39
+      },
+      "first": {
+        "decision_jobs": 72,
+        "distinct": 91,
+        "jobs": 83,
+        "labels": {
+          "pointer": 11,
+          "preserve": 45,
+          "revise": 31,
+          "unrelated": 4
+        },
+        "new": 49,
+        "original": 30,
+        "pending_raises": 33,
+        "prior_missed": 5,
+        "records": 91,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ]
+        ],
+        "revised_jobs": 31,
+        "stable": 29
+      }
+    },
+    "union10": {
+      "all": {
+        "decision_jobs": 143,
+        "distinct": 191,
+        "jobs": 205,
+        "labels": {
+          "pointer": 84,
+          "preserve": 153,
+          "revise": 54,
+          "unrelated": 38
+        },
+        "new": 50,
+        "original": 53,
+        "pending_raises": 189,
+        "prior_missed": 9,
+        "records": 329,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 50,
+        "stable": 49
+      },
+      "first": {
+        "decision_jobs": 110,
+        "distinct": 191,
+        "jobs": 162,
+        "labels": {
+          "pointer": 48,
+          "preserve": 84,
+          "revise": 35,
+          "unrelated": 24
+        },
+        "new": 42,
+        "original": 34,
+        "pending_raises": 75,
+        "prior_missed": 9,
+        "records": 191,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-4925",
+            "serverless__serverless-4768"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 35,
+        "stable": 32
+      }
+    },
+    "union3": {
+      "all": {
+        "decision_jobs": 127,
+        "distinct": 147,
+        "jobs": 161,
+        "labels": {
+          "pointer": 41,
+          "preserve": 120,
+          "revise": 53,
+          "unrelated": 18
+        },
+        "new": 50,
+        "original": 52,
+        "pending_raises": 127,
+        "prior_missed": 8,
+        "records": 232,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 49,
+        "stable": 49
+      },
+      "first": {
+        "decision_jobs": 99,
+        "distinct": 147,
+        "jobs": 130,
+        "labels": {
+          "pointer": 29,
+          "preserve": 69,
+          "revise": 37,
+          "unrelated": 12
+        },
+        "new": 43,
+        "original": 36,
+        "pending_raises": 55,
+        "prior_missed": 8,
+        "records": 147,
+        "recovered": [
+          [
+            "dart-lang__pub-dev-8796",
+            "dart-lang__pub-dev-8619"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-404",
+            "dprint__dprint-plugin-typescript-396"
+          ],
+          [
+            "dprint__dprint-plugin-typescript-428",
+            "dprint__dprint-plugin-typescript-414"
+          ],
+          [
+            "getmoto__moto-7835",
+            "getmoto__moto-7795"
+          ],
+          [
+            "julialang__juliasyntax.jl-261",
+            "julialang__juliasyntax.jl-47"
+          ],
+          [
+            "julialang__juliasyntax.jl-317",
+            "julialang__juliasyntax.jl-261"
+          ],
+          [
+            "s-knibbs__dataclasses-jsonschema-183",
+            "s-knibbs__dataclasses-jsonschema-168"
+          ],
+          [
+            "serverless__serverless-6192",
+            "serverless__serverless-6121"
+          ]
+        ],
+        "revised_jobs": 37,
+        "stable": 34
+      }
+    }
+  },
+  "work": {
+    "files": {
+      "binary": 0,
+      "insert_only": 134,
+      "no_hunks": 0,
+      "paths": 664
+    },
+    "work": {
+      "0": {
+        "commits": 1192,
+        "jobs": 429,
+        "lines": 4209,
+        "unique": 891
+      },
+      "3": {
+        "commits": 3379,
+        "jobs": 503,
+        "lines": 15777,
+        "unique": 2072
+      },
+      "10": {
+        "commits": 5327,
+        "jobs": 503,
+        "lines": 35024,
+        "unique": 2982
+      }
+    }
+  }
+}

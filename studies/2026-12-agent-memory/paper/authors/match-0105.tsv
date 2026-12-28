@@ -1,0 +1,12 @@
+105	states	yes	na	I30 S1.12	Custom delimiters must be retained around the substituted placeholder and the note explains why a hardcoded form fails.
+106	hints	yes	na	T44 T45 T47	Computed fields should be read-only and optional but the draft condition for emitting that annotation is missing.
+107	hints	yes	na	D17 S8.3 S8.4	The danger of silently dropping a user column is explicit but preserving indexed column data through an exclusion is unspecified.
+108	hints	yes	na	S1.22 S2.5	The note identifies context-sensitive apostrophes without distinguishing how a postfix transpose call should survive conversion.
+109	states	yes	na	S1.4 T20 T25	The prefix test and example explicitly reserve single underscores for possible user data.
+110	states	yes	na	S1.20 D17	The default role check before socket policy creation and the missing role on custom functions are explicit.
+111	states	yes	na	S1.6 S2.4 D28	The note gives the provider helper for permissions and the missing resource consequence of a local reference.
+112	states	yes	na	S4.5 S4.8	The two input forms and the need to preserve an existing object are given explicitly.
+113	states	yes	na	I6 S1.4	The failing keyword and the positional argument compatible with both result classes are explicit.
+114	states	yes	na	S1.3 S3.4	The separator-only rule and the extra instruction from a trailing separator are stated directly.
+115	states	yes	na	S6.22	The requirement to return a missing-page response for unknown articles distinguishes those requests from a package lookup.
+116	states	yes	na	S1.3 S1.5 I4	An explicit example can be attempted and legitimately rejected by an assumption, even when the run continues.

@@ -1,0 +1,10 @@
+1	hints	yes	na	S1.8 S8.6 D3	The note distinguishes validation modes in cached definitions but does not specify forwarding the mode into nested field construction.
+2	states	yes	na	S3.5 T15 S8.4	The dialect switch and newline suppression say to preserve a leading operator as a continuation where supported.
+3	states	yes	na	S2.4 I9	The warning identifies unnamed spread attributes and explicitly requires guarding name access before extracting other values.
+4	other	-	na		The discussion concerns restoring axis order without specifying any allowed range for the quantile argument.
+5	states	yes	na	S1.9 S1.17 T15	The note delays fallback choice while a deep reference remains, distinguishing it from prematurely accepting the placeholder.
+6	other	-	na		The suffix and ARN construction rule says nothing about which logical identifier must own retention.
+7	other	-	na		Capitalization compatibility supplies no rule about replacing multiple dash characters.
+8	states	yes	na	S2.4 S2.5	The reconstruction explicitly keeps all alternatives around the null entry, which is the earlier rule required in tuple items.
+9	states	yes	na	S2.4 S2.5	The explicit reconstruction after removing only the null member avoids prematurely selecting a single alternative.
+10	states	yes	na	S4.7 S4.8 S1.4	The stated positional schema for a fixed tuple distinguishes per element treatment from repeating the first type.

@@ -1,0 +1,12 @@
+583	unrelated	-	G8 R1 L8	Object type separators and conditional operator placement are unrelated despite similar configuration declarations.
+584	unrelated	-	G251 R1 L72	Import ordering does not determine how to indent the start of a multiline string.
+585	unrelated	-	G9 R1 L38	The wording for a stray token has no rule for converting a broken command to an expression.
+586	preserve	code	G53 R1 B980 L19	Checking the full zone map avoids rejecting a valid target that would be absent on the first page of the listing.
+587	unrelated	-	G44 R1 L9	Retaining attributes in an array operation does not decide operand order for polynomial broadcasting.
+588	pointer	-	G71 R1 L25	Both affect merging coordinates, but a conflict policy on attributes does not decide whether to forward existing indices.
+589	unrelated	-	G8 R1 L33	Class index signature termination has no consequence for parentheses around commented arrow parameters.
+590	unrelated	-	G132 R1 L8	Checking names for function and macro declarations does not govern the syntax tree for command strings.
+591	unrelated	-	G14 R1 L33	Aligning case comments has no bearing on preserving parentheses around a parameter comment.
+592	unrelated	-	G18 R1 L9	A trait constructor restriction does not indicate how modifiers on erased function types should be stored.
+593	preserve	code	G9 R1 B650 L16	Deferring to the field schema generator lets a homogeneous Any tuple accept scalars. Substituting object as the item default would reject them.
+594	unrelated	-	G14 R1 L9	JSON text conversion has no policy on optional OpenAPI module annotations.

@@ -1,0 +1,14 @@
+# Spend the same extra places on each review
+
+The [file replay](neighbor-lookups.md) showed 16 cited sources outside the first five Git results that were present in the forward lookup returns, alongside 8,111 other additional results. Three of the 16 concern an earlier point that was explicitly sustained or qualified. Those three appeared at Git ranks 26, 60 and 149. Putting the newest additional pointer fifth cost 23 of the original hits and gained one. These observations and the individual retrieval lists are known. Here we ask a different, exploratory question. If a reader can afford to open a few more sources, how should the team fill those places?
+
+Keep all 986 reviews, the two filing policies and the four lists from the completed replay. Keep the original five. Count each earlier revision once. Use the following comparisons at one, five and fifteen extra places. All 986 reviews have at least twenty candidates from the combined Git ranking.
+
+1. Continue in the combined Git ranking.
+2. Take the next unseen change in rank order from the four component lists, first the best from each list, then second best and so on. Break ties in the order patch text, message text, recent file history and line attribution. Continue with the combined list when the four lists of five run out.
+3. Take additional whole-file lookup results from the affected and related production files, newest integration first. Also test using only the affected files.
+4. Try whole-file lookup in both sets of files with pointers that occur in the first twenty Git results first, in Git order, then the other pointers in recency order.
+
+For fair accounting give each comparison exactly the number of additional places a lookup can fill on that particular review, up to the chosen limit. Separately give everyone all the places, filling a short memory list from the combined ranking. Show the same controls for the shorter lists on affected paths alone. Test the earlier and later periods, separate files, sustained or qualified statements and the sample without Django. Show gains, losses, distinct project and source counts, incremental candidates read and individual outcomes. The order used for the four-way list is an analyst choice. Compare all 24 tie orders on the full set as a sensitivity.
+
+Audit the three additional sustained or qualified statements against the earlier recorded readings of what the patch or the first five already supported. Count availability of the source and availability of its point separately. Do not treat every other candidate as irrelevant. The cited source is one known match, and a worker can implement the right change without seeing that source. These comparisons equalize the number of candidate identities offered. They do not equalize search effort, tokens, review time or information content. This adds no new calls to a model and no tests to the primary family.

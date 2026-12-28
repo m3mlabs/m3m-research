@@ -1,0 +1,8 @@
+210	unrelated	-	E1 G25 G26 R1 L34 L35	Looking up the enclosing function from a loop does not specify how to extract a base template name from an indexed type.
+211	pointer	-	E1 G206 R1 L21 L24	The earlier test includes an unfinished catch block. It does not establish which complete exception bindings to reject.
+212	preserve	code	E1 G13 G19 G60 B445 B453 R1 L53 L54 L55	Adding local configuration to Docker must keep the runtime defaults in the merge. Replacing the map with credentials alone would drop the region.
+213	revise	request	E1 G54 G56 R1 R5 L8 L9 L21	Reporting a generic closing token obscures a second comma. The message now names the offending token while retaining error recovery.
+214	preserve	code	E1 G67 G68 G111 B737 R1 L285 L287 L288 L289	Moving the schema dialect into options still requires checking inheritance or each subtype could redeclare its base discriminator.
+215	preserve	code	E1 G33 G34 B1046 B1047 R1 R8 L14 L15 L17	The index and its target have separate names. Checking only an index name after fetching the target could still force the expensive column read.
+216	revise	request	E1 G225 G227 R1 R7 L26 L35 L37	The old test for a single bare parameter misses a surrounding type comment. The revised rule keeps existing parentheses in that case.
+217	preserve	code	E1 G11 G12 B481 R1 L134 L135 L137 L140	Switching to richer field records must still pass through a null source value before nested conversion. Otherwise absent optional objects can fail again.

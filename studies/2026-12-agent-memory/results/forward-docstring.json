@@ -1,0 +1,16 @@
+{
+  "parent": {
+    "prerequisite": true,
+    "default": false,
+    "preview": true,
+    "with_detection": false,
+    "positive_control": true
+  },
+  "commit": {
+    "prerequisite": false,
+    "default": true,
+    "preview": true,
+    "with_detection": true,
+    "positive_control": true
+  }
+}

@@ -1,0 +1,25 @@
+165	E	3	A change to teardown reporting is reverted.
+166	E	1	The admin password form layout is corrected.
+167	R	6	A narrow viewport or a wide table can squeeze the filters.
+168	R	6	Expansion depends on specific concepts and known code systems.
+169	R	5	Slicing from several specified source types requires no extra unaligned word.
+170	E	1	A child lost its assigned parent when the parent was saved first.
+171	E	1	A mapping library is upgraded.
+172	G	1	The parser should accept defaults on definitions and the listed parameter modifiers.
+173	R	3	The proposed updates channel lets CI test a backport before release.
+174	E	1	The minimum documentation generator version increases.
+175	R	5	A redirect helper is useful for testing complex flows such as external callbacks.
+176	R	3	Tracking deferral by field supports repeated appearances of a model with different masks.
+177	R	13	Copying bytes is cheaper when the loop itself observes both the actual and maximum lengths.
+178	G	1	Equality for inherited fields should account for the associated model.
+179	G	1	It should be possible to squash previously squashed migrations.
+180	E	1	The edit optimizes related field serialization.
+181	E	1	Message catalogues are updated.
+182	R	3	Standard null checks let MySQL and MariaDB reuse an existing ordering workaround.
+183	E	1	The edit fixes response serialization.
+184	E	1	A shared helper replaces local header parsing functions.
+185	G	1	Cursor pagination should apply to merged current and archived workflows.
+186	E	1	Hashing, equality and serialization change.
+187	G	3	Loading must exclude expired session files.
+188	G	1	A known exception should lead to skipping the affected HTTP tests.
+189	G	1	Attribute order checks should take place after field transformation.

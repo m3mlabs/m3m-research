@@ -1,0 +1,18 @@
+311	unrelated	-	G20 L9 R1	A JavaScript export check does not constrain the syntax of a generated log group ARN.
+312	pointer	-	G96 L43 L72 R1	Both affect parse error reporting. Choosing the exception class does not determine how to display a location when the working directory is gone.
+313	unrelated	-	G11 L16 R1	A distributed computation crash gives no guidance on defaults for string access.
+314	unrelated	-	G20 L29 R1	File variable evaluation does not determine how repeated characters in a route should be escaped.
+315	preserve	code	G47 G51 R4 B153 B186 L9 L10 L91	Traverse iterator tasks through the permission machinery. Treating every task resource as a literal Lambda ARN would miss an invocation whose target is an intrinsic in FunctionName.
+316	unrelated	-	G664 L64 R1	Checking for an undefined interface does not settle variable nullability at an argument location.
+317	unrelated	-	G10 L241 R1	Underscores in a binary literal do not define the identity element for an empty logic vector.
+318	unrelated	-	G44 L9 R1	Retaining attributes on a computed result is separate from initially expanding their HTML display.
+319	unrelated	-	G27 L15 R1	Custom variable delimiters do not describe the lifetime of cached AWS credentials.
+320	unrelated	-	G8 L49 R1	Matching a polymorphic function type gives no rule for printing nested conditionals unambiguously.
+321	pointer	-	G79 G169 L9 L22 R1	Both affect semantic symbols. Reading class files on a newer JDK does not specify how to handle a source identifier with a zero-length range.
+322	unrelated	-	G29 L42 R1	Deploying a single function or a service does not constrain which plugins the registry may install.
+323	unrelated	-	G30 L13 R1	Package file paths do not decide concurrency for a stream shard.
+324	unrelated	-	G70 L75 R1	Whitespace after a quote in a macro does not establish how to recognize a qualified export.
+325	unrelated	-	G8 L35 R1	Skipping spec generation for a view does not determine the result of reading request data without validation.
+326	unrelated	-	G39 L14 R1	Determining the directory for a service file does not establish the syntax for cross-region parameter lookup.
+327	unrelated	-	G9 G36 L62 R1	Naming a compound SQL constraint does not specify which entity can supply a referenced identifier.
+328	unrelated	-	G20 L38 R1	Setting reserved concurrency on a Lambda function does not select the region for an SNS subscription.

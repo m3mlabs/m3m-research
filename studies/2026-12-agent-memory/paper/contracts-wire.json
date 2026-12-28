@@ -1,0 +1,105 @@
+{
+  "arms": {
+    "archive": {
+      "alternative": 0,
+      "counted": 135,
+      "either": 128,
+      "includes_block": 192,
+      "n": 192,
+      "scaled": 0,
+      "strict": 128
+    },
+    "current": {
+      "alternative": 0,
+      "counted": 188,
+      "either": 183,
+      "includes_block": 192,
+      "n": 192,
+      "scaled": 0,
+      "strict": 183
+    },
+    "old": {
+      "alternative": 0,
+      "counted": 88,
+      "either": 64,
+      "includes_block": 96,
+      "n": 96,
+      "scaled": 0,
+      "strict": 64
+    }
+  },
+  "paired": {
+    "archive/current": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 55,
+        "lost": 0,
+        "lower": 0.22193268767,
+        "mean": 0.28645833333,
+        "n": 192,
+        "sign_flip": 5.5511151231e-17,
+        "tied": 137,
+        "upper": 0.35098397899
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 55,
+        "lost": 0,
+        "lower": 0.22193268767,
+        "mean": 0.28645833333,
+        "n": 192,
+        "sign_flip": 5.5511151231e-17,
+        "tied": 137,
+        "upper": 0.35098397899
+      }
+    },
+    "archive/old": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.037696921624,
+        "mean": 0.0,
+        "n": 96,
+        "sign_flip": 1.0,
+        "tied": 96,
+        "upper": 0.037696921624
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 0,
+        "lower": -0.037696921624,
+        "mean": 0.0,
+        "n": 96,
+        "sign_flip": 1.0,
+        "tied": 96,
+        "upper": 0.037696921624
+      }
+    },
+    "current/old": {
+      "either": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 26,
+        "lower": -0.36134781787,
+        "mean": -0.27083333333,
+        "n": 96,
+        "sign_flip": 2.9802322388e-08,
+        "tied": 70,
+        "upper": -0.1803188488
+      },
+      "strict": {
+        "alpha": 0.05,
+        "gained": 0,
+        "lost": 26,
+        "lower": -0.36134781787,
+        "mean": -0.27083333333,
+        "n": 96,
+        "sign_flip": 2.9802322388e-08,
+        "tied": 70,
+        "upper": -0.1803188488
+      }
+    }
+  }
+}

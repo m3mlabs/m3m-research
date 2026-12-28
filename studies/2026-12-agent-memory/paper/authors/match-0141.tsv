@@ -1,0 +1,12 @@
+141	states	yes	na	S4.9 D5	The example explicitly merges multiple chunks into one named application file with separators between them.
+142	states	yes	na	I14 S1.5	The note states that the command-line profile must win over default credential sources.
+143	states	yes	na	S4.4	The note identifies per-thread mutable state as the means of avoiding interference between concurrent strategy users.
+144	states	yes	na	I3 D12 T7	The end-of-input character example explicitly links an invalid escape diagnostic to an unfinished escape.
+145	states	yes	na	T18 T19	The example gives the unknown value that may pass when specifically relaxing enum validation.
+146	hints	yes	neutral	S1.24	The invocation of a named export is identified but passing no arguments gives no rule about its receiver.
+147	states	yes	na	I3 I6 T34	The note describes how changed render templates reach the widget and why skipping the update is wrong.
+148	states	yes	na	S2.12 T33	Per-class cache initialization and the danger of sibling schemas sharing state are explicit.
+149	states	yes	na	S1.4 S1.5	The existing manifest value must be retained and plugin defaults are only for missing attributes.
+150	states	yes	na	T7 S1.6 S1.7	The note explicitly exempts qualified access modifiers from the rule that would otherwise require a val.
+151	states	yes	na	T16 T17	The schema version condition for access keywords and the instruction to check other keywords are both present.
+152	states	yes	na	T36 S5.4	The note specifies the sequence encoding branch and conversion of sets to JSON lists.

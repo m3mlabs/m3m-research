@@ -1,0 +1,4 @@
+4	choice	8	yes	8	Report a maximum-error failing example as well as the ordinary minimum. Comment 10 assents, though comment 21 later proposes reporting statistics alone.
+5	choice	3	yes	3	Raise an informative error on setting an attached child name instead of renaming through its parent or ignoring the setter. Comment 7 endorses the error.
+6	choice	5	yes	7	Leave the factor of three inside Mod even on a symbol with no assumptions, beyond the real-valued reproducer. Comment 6 confirms and comment 7 supplies code.
+7	choice	1	yes	1	Explain a missing variable by name instead of constructing an index from new values or leaking a bare key failure. Comment 2 accepts a PR on that error.

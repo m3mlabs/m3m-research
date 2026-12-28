@@ -1,0 +1,6 @@
+52	adjacent	The LCM formula explains a division but offers no rule for two zero polynomials. The window already shows the two quotient calls.
+53	adjacent	The compensation rule concerns precision under cancellation. The change chooses the output type based on the original real or complex input.
+54	adjacent	Replacing unforced nodes is still visible. The note offers no way to repair the sampled strategy cache or reason about the failing span assertion.
+55	reconsider	The note insists on positional forwarding in recursive calls. The accepted solution moves those calls to keywords while preserving the public arguments.
+56	reconsider	The note would direct a probability guard into float handling. The patch instead works on the sign and bit ordering of NaN.
+57	adjacent	Sign and offset operations do not determine how to detect a singular case. The change tests pairs of components for zero.

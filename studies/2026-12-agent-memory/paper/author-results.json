@@ -1,0 +1,5239 @@
+{
+  "author": {
+    "agreement": {
+      "clean": 52,
+      "match": {
+        "detail": 52,
+        "grade": 52,
+        "n": 52,
+        "scope": 52
+      },
+      "support": {
+        "detail": 32,
+        "grade": 29,
+        "n": 32
+      }
+    },
+    "choices": {
+      "first": 119,
+      "multiple": 505,
+      "shown_first": 126,
+      "uniform": 135.1297619047619
+    },
+    "clients": {
+      "2.1.358": 844
+    },
+    "common": {
+      "both": 5,
+      "current": {
+        "format": 34,
+        "save": 700,
+        "skip": 110
+      },
+      "gained": 695,
+      "lost": 2,
+      "n": 844,
+      "new": 700,
+      "old": 7,
+      "previous": {
+        "capped": 1,
+        "format": 174,
+        "save": 7,
+        "skip": 662
+      },
+      "same_place": 5
+    },
+    "coverage": {
+      "earlier_preserve": {
+        "chosen_lookup": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "chosen_read": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "first_lookup": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "first_read": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "frame": {
+          "authors": 205,
+          "jobs": 211,
+          "pairs": 339
+        },
+        "strict": {
+          "authors": 1,
+          "jobs": 1,
+          "pairs": 1
+        }
+      },
+      "earlier_revise": {
+        "chosen_lookup": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "chosen_read": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "first_lookup": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "first_read": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        },
+        "frame": {
+          "authors": 55,
+          "jobs": 55,
+          "pairs": 63
+        },
+        "strict": {
+          "authors": 0,
+          "jobs": 0,
+          "pairs": 0
+        }
+      },
+      "new_preserve": {
+        "chosen_lookup": {
+          "authors": 39,
+          "jobs": 54,
+          "pairs": 57
+        },
+        "chosen_read": {
+          "authors": 8,
+          "jobs": 8,
+          "pairs": 8
+        },
+        "first_lookup": {
+          "authors": 37,
+          "jobs": 54,
+          "pairs": 57
+        },
+        "first_read": {
+          "authors": 13,
+          "jobs": 15,
+          "pairs": 15
+        },
+        "frame": {
+          "authors": 205,
+          "jobs": 211,
+          "pairs": 339
+        },
+        "strict": {
+          "authors": 98,
+          "jobs": 124,
+          "pairs": 151
+        }
+      },
+      "new_revise": {
+        "chosen_lookup": {
+          "authors": 6,
+          "jobs": 6,
+          "pairs": 6
+        },
+        "chosen_read": {
+          "authors": 4,
+          "jobs": 4,
+          "pairs": 4
+        },
+        "first_lookup": {
+          "authors": 7,
+          "jobs": 7,
+          "pairs": 7
+        },
+        "first_read": {
+          "authors": 5,
+          "jobs": 5,
+          "pairs": 5
+        },
+        "frame": {
+          "authors": 55,
+          "jobs": 55,
+          "pairs": 63
+        },
+        "strict": {
+          "authors": 11,
+          "jobs": 11,
+          "pairs": 12
+        }
+      }
+    },
+    "demand": {
+      "preserve": {
+        "1": {
+          "n": 844,
+          "pairs": 49,
+          "positive": 49,
+          "projects": 48,
+          "random_pairs": 39.32041540956773,
+          "random_positive": 39.32041540956773,
+          "saved": 700,
+          "saved_pairs": 36,
+          "saved_positive": 36
+        },
+        "10": {
+          "n": 507,
+          "pairs": 177,
+          "positive": 113,
+          "projects": 26,
+          "random_pairs": 142.405537352214,
+          "random_positive": 92.19948109833165,
+          "saved": 425,
+          "saved_pairs": 140,
+          "saved_positive": 91
+        },
+        "5": {
+          "n": 680,
+          "pairs": 159,
+          "positive": 112,
+          "projects": 40,
+          "random_pairs": 128.93395227730454,
+          "random_positive": 91.82500961978177,
+          "saved": 566,
+          "saved_pairs": 125,
+          "saved_positive": 87
+        }
+      },
+      "revise": {
+        "1": {
+          "n": 844,
+          "pairs": 14,
+          "positive": 14,
+          "projects": 48,
+          "random_pairs": 11.005101006941615,
+          "random_positive": 11.005101006941615,
+          "saved": 700,
+          "saved_pairs": 14,
+          "saved_positive": 14
+        },
+        "10": {
+          "n": 507,
+          "pairs": 24,
+          "positive": 22,
+          "projects": 26,
+          "random_pairs": 19.690342046592047,
+          "random_positive": 18.159092046592047,
+          "saved": 425,
+          "saved_pairs": 17,
+          "saved_positive": 15
+        },
+        "5": {
+          "n": 680,
+          "pairs": 33,
+          "positive": 31,
+          "projects": 40,
+          "random_pairs": 27.020778382894793,
+          "random_positive": 25.346408634995633,
+          "saved": 566,
+          "saved_pairs": 26,
+          "saved_positive": 24
+        }
+      }
+    },
+    "expanded": 0,
+    "observed": 844,
+    "sample": {
+      "grades": {
+        "exceeds": 34,
+        "supported": 155,
+        "wrong": 9
+      },
+      "locations": {
+        "direct": 198
+      },
+      "n": 256,
+      "status": {
+        "format": 13,
+        "no_site": 9,
+        "save": 198,
+        "skip": 27,
+        "withheld": 9
+      }
+    },
+    "scheduled": 844,
+    "seconds": {
+      "maximum": 9.894,
+      "mean": 4.59127606635071,
+      "median": 4.419499999999999,
+      "n": 844,
+      "p95": 6.888,
+      "total": 3875.037
+    },
+    "status": {
+      "format": 34,
+      "no_site": 31,
+      "save": 700,
+      "skip": 110,
+      "withheld": 23
+    },
+    "tokens": {
+      "input": 1688,
+      "output": 223073,
+      "read": 0,
+      "write": 2376663
+    },
+    "unchanged": {
+      "both": 1,
+      "current": {
+        "format": 7,
+        "save": 102,
+        "skip": 22
+      },
+      "gained": 101,
+      "lost": 0,
+      "n": 131,
+      "new": 102,
+      "old": 1,
+      "previous": {
+        "format": 30,
+        "save": 1,
+        "skip": 100
+      },
+      "same_place": 1
+    }
+  },
+  "condition": {
+    "preserve_all": {
+      "edit_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 22,
+            "jobs": 21,
+            "pairs": 26
+          },
+          "drift": {
+            "authors": 16,
+            "jobs": 19,
+            "pairs": 19
+          },
+          "extra": {
+            "authors": 46,
+            "jobs": 49,
+            "pairs": 55
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 31,
+            "other": 21,
+            "states": 195
+          },
+          "point": {
+            "authors": 124,
+            "jobs": 142,
+            "pairs": 195
+          },
+          "projects": 29,
+          "scope": {
+            "na": 247
+          },
+          "specific": {
+            "authors": 93,
+            "jobs": 115,
+            "pairs": 141
+          },
+          "stable": {
+            "authors": 139,
+            "jobs": 153,
+            "pairs": 226
+          },
+          "stable_strict": {
+            "authors": 87,
+            "jobs": 105,
+            "pairs": 128
+          },
+          "stated": {
+            "authors": 124,
+            "jobs": 142,
+            "pairs": 195
+          },
+          "strict": {
+            "authors": 93,
+            "jobs": 115,
+            "pairs": 141
+          },
+          "strict_missing": 115,
+          "supported": {
+            "authors": 113,
+            "jobs": 137,
+            "pairs": 185
+          },
+          "total": {
+            "authors": 148,
+            "jobs": 165,
+            "pairs": 247
+          },
+          "unresolved": {
+            "authors": 38,
+            "jobs": 51,
+            "pairs": 54
+          },
+          "years": {
+            "authors": 38,
+            "jobs": 40,
+            "pairs": 47
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 23,
+            "jobs": 22,
+            "pairs": 27
+          },
+          "drift": {
+            "authors": 9,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "extra": {
+            "authors": 45,
+            "jobs": 48,
+            "pairs": 55
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 30,
+            "other": 25,
+            "states": 192
+          },
+          "point": {
+            "authors": 118,
+            "jobs": 139,
+            "pairs": 192
+          },
+          "projects": 29,
+          "scope": {
+            "na": 247
+          },
+          "specific": {
+            "authors": 89,
+            "jobs": 113,
+            "pairs": 140
+          },
+          "stable": {
+            "authors": 138,
+            "jobs": 154,
+            "pairs": 227
+          },
+          "stable_strict": {
+            "authors": 84,
+            "jobs": 104,
+            "pairs": 128
+          },
+          "stated": {
+            "authors": 118,
+            "jobs": 139,
+            "pairs": 192
+          },
+          "strict": {
+            "authors": 89,
+            "jobs": 113,
+            "pairs": 140
+          },
+          "strict_missing": 113,
+          "supported": {
+            "authors": 114,
+            "jobs": 139,
+            "pairs": 187
+          },
+          "total": {
+            "authors": 147,
+            "jobs": 165,
+            "pairs": 247
+          },
+          "unresolved": {
+            "authors": 28,
+            "jobs": 43,
+            "pairs": 46
+          },
+          "years": {
+            "authors": 35,
+            "jobs": 36,
+            "pairs": 44
+          }
+        },
+        "placement": {
+          "both": 104,
+          "chosen": 115,
+          "equal": 0.0027194694149711447,
+          "first": 113,
+          "gains": 11,
+          "level": [
+            0.1086021505376344,
+            0.12808988764044943
+          ],
+          "loses": 9,
+          "net": 2,
+          "omit": [
+            0.0,
+            0.004250797024442083
+          ],
+          "projects": 51
+        }
+      },
+      "edit_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "extra": {
+            "authors": 20,
+            "jobs": 22,
+            "pairs": 23
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 11,
+            "other": 6,
+            "states": 80
+          },
+          "point": {
+            "authors": 57,
+            "jobs": 71,
+            "pairs": 80
+          },
+          "projects": 21,
+          "scope": {
+            "na": 97
+          },
+          "specific": {
+            "authors": 39,
+            "jobs": 54,
+            "pairs": 57
+          },
+          "stable": {
+            "authors": 62,
+            "jobs": 79,
+            "pairs": 90
+          },
+          "stable_strict": {
+            "authors": 37,
+            "jobs": 50,
+            "pairs": 53
+          },
+          "stated": {
+            "authors": 57,
+            "jobs": 71,
+            "pairs": 80
+          },
+          "strict": {
+            "authors": 39,
+            "jobs": 54,
+            "pairs": 57
+          },
+          "strict_missing": 54,
+          "supported": {
+            "authors": 45,
+            "jobs": 65,
+            "pairs": 70
+          },
+          "total": {
+            "authors": 64,
+            "jobs": 84,
+            "pairs": 97
+          },
+          "unresolved": {
+            "authors": 33,
+            "jobs": 46,
+            "pairs": 49
+          },
+          "years": {
+            "authors": 15,
+            "jobs": 16,
+            "pairs": 16
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "extra": {
+            "authors": 20,
+            "jobs": 22,
+            "pairs": 24
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 11,
+            "other": 4,
+            "states": 73
+          },
+          "point": {
+            "authors": 51,
+            "jobs": 66,
+            "pairs": 73
+          },
+          "projects": 19,
+          "scope": {
+            "na": 88
+          },
+          "specific": {
+            "authors": 37,
+            "jobs": 54,
+            "pairs": 57
+          },
+          "stable": {
+            "authors": 61,
+            "jobs": 73,
+            "pairs": 81
+          },
+          "stable_strict": {
+            "authors": 35,
+            "jobs": 48,
+            "pairs": 51
+          },
+          "stated": {
+            "authors": 51,
+            "jobs": 66,
+            "pairs": 73
+          },
+          "strict": {
+            "authors": 37,
+            "jobs": 54,
+            "pairs": 57
+          },
+          "strict_missing": 54,
+          "supported": {
+            "authors": 46,
+            "jobs": 65,
+            "pairs": 69
+          },
+          "total": {
+            "authors": 63,
+            "jobs": 80,
+            "pairs": 88
+          },
+          "unresolved": {
+            "authors": 26,
+            "jobs": 40,
+            "pairs": 43
+          },
+          "years": {
+            "authors": 14,
+            "jobs": 16,
+            "pairs": 18
+          }
+        },
+        "placement": {
+          "both": 42,
+          "chosen": 54,
+          "equal": 0.0042800170548803204,
+          "first": 54,
+          "gains": 12,
+          "level": [
+            0.047311827956989246,
+            0.060674157303370786
+          ],
+          "loses": 12,
+          "net": 0,
+          "omit": [
+            -0.002178649237472767,
+            0.002380952380952381
+          ],
+          "projects": 51
+        }
+      },
+      "edit_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "extra": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 1,
+            "states": 13
+          },
+          "point": {
+            "authors": 13,
+            "jobs": 13,
+            "pairs": 13
+          },
+          "projects": 5,
+          "scope": {
+            "na": 14
+          },
+          "specific": {
+            "authors": 8,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "stable": {
+            "authors": 13,
+            "jobs": 14,
+            "pairs": 14
+          },
+          "stable_strict": {
+            "authors": 8,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "stated": {
+            "authors": 13,
+            "jobs": 13,
+            "pairs": 13
+          },
+          "strict": {
+            "authors": 8,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "strict_missing": 8,
+          "supported": {
+            "authors": 8,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "total": {
+            "authors": 13,
+            "jobs": 14,
+            "pairs": 14
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "extra": {
+            "authors": 4,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 4,
+            "other": 1,
+            "states": 22
+          },
+          "point": {
+            "authors": 19,
+            "jobs": 22,
+            "pairs": 22
+          },
+          "projects": 7,
+          "scope": {
+            "na": 27
+          },
+          "specific": {
+            "authors": 13,
+            "jobs": 15,
+            "pairs": 15
+          },
+          "stable": {
+            "authors": 23,
+            "jobs": 26,
+            "pairs": 27
+          },
+          "stable_strict": {
+            "authors": 13,
+            "jobs": 15,
+            "pairs": 15
+          },
+          "stated": {
+            "authors": 19,
+            "jobs": 22,
+            "pairs": 22
+          },
+          "strict": {
+            "authors": 13,
+            "jobs": 15,
+            "pairs": 15
+          },
+          "strict_missing": 15,
+          "supported": {
+            "authors": 15,
+            "jobs": 18,
+            "pairs": 18
+          },
+          "total": {
+            "authors": 23,
+            "jobs": 26,
+            "pairs": 27
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          }
+        },
+        "placement": {
+          "both": 6,
+          "chosen": 8,
+          "equal": -0.003333200463181488,
+          "first": 15,
+          "gains": 2,
+          "level": [
+            0.006369426751592357,
+            0.009111617312072893
+          ],
+          "loses": 9,
+          "net": -7,
+          "omit": [
+            -0.008492569002123142,
+            -0.004761904761904762
+          ],
+          "projects": 51
+        }
+      },
+      "issue_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 19,
+            "jobs": 17,
+            "pairs": 23
+          },
+          "drift": {
+            "authors": 10,
+            "jobs": 11,
+            "pairs": 13
+          },
+          "extra": {
+            "authors": 21,
+            "jobs": 19,
+            "pairs": 25
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 35,
+            "other": 17,
+            "states": 124
+          },
+          "point": {
+            "authors": 70,
+            "jobs": 76,
+            "pairs": 124
+          },
+          "projects": 20,
+          "scope": {
+            "na": 176
+          },
+          "specific": {
+            "authors": 51,
+            "jobs": 59,
+            "pairs": 87
+          },
+          "stable": {
+            "authors": 88,
+            "jobs": 99,
+            "pairs": 163
+          },
+          "stable_strict": {
+            "authors": 47,
+            "jobs": 54,
+            "pairs": 79
+          },
+          "stated": {
+            "authors": 70,
+            "jobs": 76,
+            "pairs": 124
+          },
+          "strict": {
+            "authors": 51,
+            "jobs": 59,
+            "pairs": 87
+          },
+          "strict_missing": 59,
+          "supported": {
+            "authors": 72,
+            "jobs": 86,
+            "pairs": 130
+          },
+          "total": {
+            "authors": 94,
+            "jobs": 106,
+            "pairs": 176
+          },
+          "unresolved": {
+            "authors": 20,
+            "jobs": 29,
+            "pairs": 32
+          },
+          "years": {
+            "authors": 24,
+            "jobs": 21,
+            "pairs": 29
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 21,
+            "jobs": 20,
+            "pairs": 26
+          },
+          "drift": {
+            "authors": 4,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "extra": {
+            "authors": 23,
+            "jobs": 21,
+            "pairs": 28
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 31,
+            "other": 17,
+            "states": 130
+          },
+          "point": {
+            "authors": 73,
+            "jobs": 79,
+            "pairs": 130
+          },
+          "projects": 21,
+          "scope": {
+            "na": 178
+          },
+          "specific": {
+            "authors": 54,
+            "jobs": 64,
+            "pairs": 93
+          },
+          "stable": {
+            "authors": 91,
+            "jobs": 100,
+            "pairs": 167
+          },
+          "stable_strict": {
+            "authors": 51,
+            "jobs": 60,
+            "pairs": 86
+          },
+          "stated": {
+            "authors": 73,
+            "jobs": 79,
+            "pairs": 130
+          },
+          "strict": {
+            "authors": 54,
+            "jobs": 64,
+            "pairs": 93
+          },
+          "strict_missing": 64,
+          "supported": {
+            "authors": 75,
+            "jobs": 88,
+            "pairs": 133
+          },
+          "total": {
+            "authors": 96,
+            "jobs": 104,
+            "pairs": 178
+          },
+          "unresolved": {
+            "authors": 16,
+            "jobs": 25,
+            "pairs": 27
+          },
+          "years": {
+            "authors": 24,
+            "jobs": 20,
+            "pairs": 29
+          }
+        },
+        "placement": {
+          "both": 55,
+          "chosen": 59,
+          "equal": -0.0023315276502309835,
+          "first": 64,
+          "gains": 4,
+          "level": [
+            0.04946236559139785,
+            0.06629213483146068
+          ],
+          "loses": 9,
+          "net": -5,
+          "omit": [
+            -0.006564551422319475,
+            -0.0032751091703056767
+          ],
+          "projects": 51
+        }
+      },
+      "issue_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 12,
+            "other": 8,
+            "states": 42
+          },
+          "point": {
+            "authors": 27,
+            "jobs": 35,
+            "pairs": 42
+          },
+          "projects": 11,
+          "scope": {
+            "na": 62
+          },
+          "specific": {
+            "authors": 17,
+            "jobs": 26,
+            "pairs": 29
+          },
+          "stable": {
+            "authors": 35,
+            "jobs": 47,
+            "pairs": 58
+          },
+          "stable_strict": {
+            "authors": 17,
+            "jobs": 25,
+            "pairs": 28
+          },
+          "stated": {
+            "authors": 27,
+            "jobs": 35,
+            "pairs": 42
+          },
+          "strict": {
+            "authors": 17,
+            "jobs": 26,
+            "pairs": 29
+          },
+          "strict_missing": 26,
+          "supported": {
+            "authors": 25,
+            "jobs": 39,
+            "pairs": 44
+          },
+          "total": {
+            "authors": 36,
+            "jobs": 49,
+            "pairs": 62
+          },
+          "unresolved": {
+            "authors": 17,
+            "jobs": 26,
+            "pairs": 29
+          },
+          "years": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 8,
+            "other": 3,
+            "states": 31
+          },
+          "point": {
+            "authors": 21,
+            "jobs": 29,
+            "pairs": 31
+          },
+          "projects": 11,
+          "scope": {
+            "na": 42
+          },
+          "specific": {
+            "authors": 16,
+            "jobs": 25,
+            "pairs": 26
+          },
+          "stable": {
+            "authors": 27,
+            "jobs": 36,
+            "pairs": 38
+          },
+          "stable_strict": {
+            "authors": 15,
+            "jobs": 22,
+            "pairs": 23
+          },
+          "stated": {
+            "authors": 21,
+            "jobs": 29,
+            "pairs": 31
+          },
+          "strict": {
+            "authors": 16,
+            "jobs": 25,
+            "pairs": 26
+          },
+          "strict_missing": 25,
+          "supported": {
+            "authors": 23,
+            "jobs": 35,
+            "pairs": 36
+          },
+          "total": {
+            "authors": 29,
+            "jobs": 40,
+            "pairs": 42
+          },
+          "unresolved": {
+            "authors": 14,
+            "jobs": 23,
+            "pairs": 24
+          },
+          "years": {
+            "authors": 10,
+            "jobs": 11,
+            "pairs": 12
+          }
+        },
+        "placement": {
+          "both": 20,
+          "chosen": 26,
+          "equal": 0.001959272287992011,
+          "first": 25,
+          "gains": 6,
+          "level": [
+            0.01935483870967742,
+            0.029213483146067417
+          ],
+          "loses": 5,
+          "net": 1,
+          "omit": [
+            -0.0010604453870625664,
+            0.002277904328018223
+          ],
+          "projects": 51
+        }
+      },
+      "issue_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 2,
+            "states": 2
+          },
+          "point": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "projects": 0,
+          "scope": {
+            "na": 4
+          },
+          "specific": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stable": {
+            "authors": 4,
+            "jobs": 3,
+            "pairs": 4
+          },
+          "stable_strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stated": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "strict_missing": 0,
+          "supported": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "total": {
+            "authors": 4,
+            "jobs": 3,
+            "pairs": 4
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 1,
+            "states": 4
+          },
+          "point": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "projects": 2,
+          "scope": {
+            "na": 5
+          },
+          "specific": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stable": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "stable_strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stated": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict_missing": 2,
+          "supported": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "total": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          }
+        },
+        "placement": {
+          "both": 0,
+          "chosen": 0,
+          "equal": -0.0036869448634154517,
+          "first": 2,
+          "gains": 0,
+          "level": [
+            0.0,
+            0.0
+          ],
+          "loses": 2,
+          "net": -2,
+          "omit": [
+            -0.002380952380952381,
+            -0.0010604453870625664
+          ],
+          "projects": 51
+        }
+      },
+      "stages": {
+        "chosen": {
+          "stored": {
+            "authors": 202,
+            "jobs": 226,
+            "pairs": 356
+          },
+          "usable": {
+            "authors": 126,
+            "jobs": 152,
+            "pairs": 193
+          }
+        },
+        "enrolled": {
+          "authors": 245,
+          "jobs": 255,
+          "pairs": 433
+        },
+        "first": {
+          "stored": {
+            "authors": 201,
+            "jobs": 225,
+            "pairs": 355
+          },
+          "usable": {
+            "authors": 126,
+            "jobs": 152,
+            "pairs": 193
+          }
+        },
+        "identified": {
+          "authors": 254,
+          "jobs": 259,
+          "pairs": 447
+        },
+        "locations": {
+          "": 91,
+          "direct": 355,
+          "near": 1
+        },
+        "point": {
+          "authors": 161,
+          "jobs": 181,
+          "pairs": 255
+        },
+        "quality": {
+          "": 91,
+          "exceeds": 50,
+          "supported": 278,
+          "wrong": 28
+        },
+        "saved": {
+          "authors": 202,
+          "jobs": 226,
+          "pairs": 356
+        },
+        "scope": {
+          "": 91,
+          "na": 356
+        },
+        "source": {
+          "code": 386,
+          "discussion": 11,
+          "request": 50
+        },
+        "specific": {
+          "authors": 125,
+          "jobs": 151,
+          "pairs": 192
+        },
+        "stated": {
+          "authors": 161,
+          "jobs": 181,
+          "pairs": 255
+        },
+        "statuses": {
+          "format": 22,
+          "no_site": 5,
+          "save": 356,
+          "skip": 55,
+          "withheld": 9
+        },
+        "strict": {
+          "authors": 126,
+          "jobs": 152,
+          "pairs": 193
+        },
+        "supported": {
+          "authors": 160,
+          "jobs": 196,
+          "pairs": 278
+        },
+        "verdict": {
+          "": 91,
+          "hints": 51,
+          "other": 50,
+          "states": 255
+        }
+      }
+    },
+    "preserve_several": {
+      "edit_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 14,
+            "jobs": 14,
+            "pairs": 16
+          },
+          "drift": {
+            "authors": 10,
+            "jobs": 13,
+            "pairs": 13
+          },
+          "extra": {
+            "authors": 31,
+            "jobs": 35,
+            "pairs": 37
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 28,
+            "other": 17,
+            "states": 146
+          },
+          "point": {
+            "authors": 88,
+            "jobs": 105,
+            "pairs": 146
+          },
+          "projects": 26,
+          "scope": {
+            "na": 191
+          },
+          "specific": {
+            "authors": 62,
+            "jobs": 82,
+            "pairs": 98
+          },
+          "stable": {
+            "authors": 103,
+            "jobs": 118,
+            "pairs": 177
+          },
+          "stable_strict": {
+            "authors": 59,
+            "jobs": 75,
+            "pairs": 90
+          },
+          "stated": {
+            "authors": 88,
+            "jobs": 105,
+            "pairs": 146
+          },
+          "strict": {
+            "authors": 62,
+            "jobs": 82,
+            "pairs": 98
+          },
+          "strict_missing": 82,
+          "supported": {
+            "authors": 78,
+            "jobs": 103,
+            "pairs": 136
+          },
+          "total": {
+            "authors": 107,
+            "jobs": 127,
+            "pairs": 191
+          },
+          "unresolved": {
+            "authors": 23,
+            "jobs": 32,
+            "pairs": 35
+          },
+          "years": {
+            "authors": 23,
+            "jobs": 25,
+            "pairs": 28
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 15,
+            "jobs": 15,
+            "pairs": 17
+          },
+          "drift": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "extra": {
+            "authors": 30,
+            "jobs": 35,
+            "pairs": 37
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 27,
+            "other": 21,
+            "states": 143
+          },
+          "point": {
+            "authors": 82,
+            "jobs": 104,
+            "pairs": 143
+          },
+          "projects": 26,
+          "scope": {
+            "na": 191
+          },
+          "specific": {
+            "authors": 58,
+            "jobs": 81,
+            "pairs": 97
+          },
+          "stable": {
+            "authors": 102,
+            "jobs": 122,
+            "pairs": 178
+          },
+          "stable_strict": {
+            "authors": 56,
+            "jobs": 75,
+            "pairs": 90
+          },
+          "stated": {
+            "authors": 82,
+            "jobs": 104,
+            "pairs": 143
+          },
+          "strict": {
+            "authors": 58,
+            "jobs": 81,
+            "pairs": 97
+          },
+          "strict_missing": 81,
+          "supported": {
+            "authors": 79,
+            "jobs": 106,
+            "pairs": 138
+          },
+          "total": {
+            "authors": 106,
+            "jobs": 130,
+            "pairs": 191
+          },
+          "unresolved": {
+            "authors": 13,
+            "jobs": 26,
+            "pairs": 27
+          },
+          "years": {
+            "authors": 20,
+            "jobs": 22,
+            "pairs": 25
+          }
+        },
+        "placement": {
+          "both": 71,
+          "chosen": 82,
+          "equal": 0.0025443993869599404,
+          "first": 81,
+          "gains": 11,
+          "level": [
+            0.07311827956989247,
+            0.09131403118040089
+          ],
+          "loses": 10,
+          "net": 1,
+          "omit": [
+            -0.0010695187165775401,
+            0.003188097768331562
+          ],
+          "projects": 51
+        }
+      },
+      "edit_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 14,
+            "jobs": 15,
+            "pairs": 16
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 11,
+            "other": 6,
+            "states": 56
+          },
+          "point": {
+            "authors": 37,
+            "jobs": 47,
+            "pairs": 56
+          },
+          "projects": 15,
+          "scope": {
+            "na": 73
+          },
+          "specific": {
+            "authors": 23,
+            "jobs": 34,
+            "pairs": 37
+          },
+          "stable": {
+            "authors": 43,
+            "jobs": 56,
+            "pairs": 67
+          },
+          "stable_strict": {
+            "authors": 22,
+            "jobs": 31,
+            "pairs": 34
+          },
+          "stated": {
+            "authors": 37,
+            "jobs": 47,
+            "pairs": 56
+          },
+          "strict": {
+            "authors": 23,
+            "jobs": 34,
+            "pairs": 37
+          },
+          "strict_missing": 34,
+          "supported": {
+            "authors": 29,
+            "jobs": 45,
+            "pairs": 50
+          },
+          "total": {
+            "authors": 44,
+            "jobs": 60,
+            "pairs": 73
+          },
+          "unresolved": {
+            "authors": 20,
+            "jobs": 29,
+            "pairs": 32
+          },
+          "years": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 14,
+            "jobs": 17,
+            "pairs": 17
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 11,
+            "other": 4,
+            "states": 49
+          },
+          "point": {
+            "authors": 31,
+            "jobs": 45,
+            "pairs": 49
+          },
+          "projects": 12,
+          "scope": {
+            "na": 64
+          },
+          "specific": {
+            "authors": 21,
+            "jobs": 36,
+            "pairs": 37
+          },
+          "stable": {
+            "authors": 42,
+            "jobs": 53,
+            "pairs": 58
+          },
+          "stable_strict": {
+            "authors": 20,
+            "jobs": 31,
+            "pairs": 32
+          },
+          "stated": {
+            "authors": 31,
+            "jobs": 45,
+            "pairs": 49
+          },
+          "strict": {
+            "authors": 21,
+            "jobs": 36,
+            "pairs": 37
+          },
+          "strict_missing": 36,
+          "supported": {
+            "authors": 30,
+            "jobs": 47,
+            "pairs": 49
+          },
+          "total": {
+            "authors": 43,
+            "jobs": 59,
+            "pairs": 64
+          },
+          "unresolved": {
+            "authors": 13,
+            "jobs": 25,
+            "pairs": 26
+          },
+          "years": {
+            "authors": 8,
+            "jobs": 10,
+            "pairs": 11
+          }
+        },
+        "placement": {
+          "both": 22,
+          "chosen": 34,
+          "equal": 0.003929876998857911,
+          "first": 36,
+          "gains": 12,
+          "level": [
+            0.025806451612903226,
+            0.0387243735763098
+          ],
+          "loses": 14,
+          "net": -2,
+          "omit": [
+            -0.004357298474945534,
+            0.002380952380952381
+          ],
+          "projects": 51
+        }
+      },
+      "edit_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 1,
+            "states": 9
+          },
+          "point": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "projects": 5,
+          "scope": {
+            "na": 10
+          },
+          "specific": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "stable": {
+            "authors": 9,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "stable_strict": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "stated": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "strict": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "strict_missing": 5,
+          "supported": {
+            "authors": 5,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "total": {
+            "authors": 9,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 4,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 4,
+            "other": 1,
+            "states": 18
+          },
+          "point": {
+            "authors": 15,
+            "jobs": 18,
+            "pairs": 18
+          },
+          "projects": 6,
+          "scope": {
+            "na": 23
+          },
+          "specific": {
+            "authors": 10,
+            "jobs": 12,
+            "pairs": 12
+          },
+          "stable": {
+            "authors": 19,
+            "jobs": 22,
+            "pairs": 23
+          },
+          "stable_strict": {
+            "authors": 10,
+            "jobs": 12,
+            "pairs": 12
+          },
+          "stated": {
+            "authors": 15,
+            "jobs": 18,
+            "pairs": 18
+          },
+          "strict": {
+            "authors": 10,
+            "jobs": 12,
+            "pairs": 12
+          },
+          "strict_missing": 12,
+          "supported": {
+            "authors": 12,
+            "jobs": 15,
+            "pairs": 15
+          },
+          "total": {
+            "authors": 19,
+            "jobs": 22,
+            "pairs": 23
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          }
+        },
+        "placement": {
+          "both": 3,
+          "chosen": 5,
+          "equal": -0.003333200463181488,
+          "first": 12,
+          "gains": 2,
+          "level": [
+            0.004246284501061571,
+            0.0056947608200455585
+          ],
+          "loses": 9,
+          "net": -7,
+          "omit": [
+            -0.008492569002123142,
+            -0.004761904761904762
+          ],
+          "projects": 51
+        }
+      },
+      "issue_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 12,
+            "jobs": 11,
+            "pairs": 14
+          },
+          "drift": {
+            "authors": 8,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "extra": {
+            "authors": 13,
+            "jobs": 12,
+            "pairs": 15
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 33,
+            "other": 14,
+            "states": 94
+          },
+          "point": {
+            "authors": 50,
+            "jobs": 59,
+            "pairs": 94
+          },
+          "projects": 18,
+          "scope": {
+            "na": 141
+          },
+          "specific": {
+            "authors": 34,
+            "jobs": 44,
+            "pairs": 60
+          },
+          "stable": {
+            "authors": 68,
+            "jobs": 81,
+            "pairs": 133
+          },
+          "stable_strict": {
+            "authors": 32,
+            "jobs": 41,
+            "pairs": 56
+          },
+          "stated": {
+            "authors": 50,
+            "jobs": 59,
+            "pairs": 94
+          },
+          "strict": {
+            "authors": 34,
+            "jobs": 44,
+            "pairs": 60
+          },
+          "strict_missing": 44,
+          "supported": {
+            "authors": 53,
+            "jobs": 69,
+            "pairs": 99
+          },
+          "total": {
+            "authors": 71,
+            "jobs": 86,
+            "pairs": 141
+          },
+          "unresolved": {
+            "authors": 13,
+            "jobs": 20,
+            "pairs": 23
+          },
+          "years": {
+            "authors": 13,
+            "jobs": 12,
+            "pairs": 16
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 14,
+            "jobs": 14,
+            "pairs": 17
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "extra": {
+            "authors": 15,
+            "jobs": 15,
+            "pairs": 18
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 29,
+            "other": 14,
+            "states": 100
+          },
+          "point": {
+            "authors": 53,
+            "jobs": 63,
+            "pairs": 100
+          },
+          "projects": 19,
+          "scope": {
+            "na": 143
+          },
+          "specific": {
+            "authors": 37,
+            "jobs": 50,
+            "pairs": 66
+          },
+          "stable": {
+            "authors": 71,
+            "jobs": 84,
+            "pairs": 137
+          },
+          "stable_strict": {
+            "authors": 36,
+            "jobs": 48,
+            "pairs": 63
+          },
+          "stated": {
+            "authors": 53,
+            "jobs": 63,
+            "pairs": 100
+          },
+          "strict": {
+            "authors": 37,
+            "jobs": 50,
+            "pairs": 66
+          },
+          "strict_missing": 50,
+          "supported": {
+            "authors": 56,
+            "jobs": 72,
+            "pairs": 102
+          },
+          "total": {
+            "authors": 73,
+            "jobs": 86,
+            "pairs": 143
+          },
+          "unresolved": {
+            "authors": 9,
+            "jobs": 17,
+            "pairs": 18
+          },
+          "years": {
+            "authors": 13,
+            "jobs": 12,
+            "pairs": 16
+          }
+        },
+        "placement": {
+          "both": 40,
+          "chosen": 44,
+          "equal": -0.002506597678242188,
+          "first": 50,
+          "gains": 4,
+          "level": [
+            0.03333333333333333,
+            0.05119047619047619
+          ],
+          "loses": 10,
+          "net": -6,
+          "omit": [
+            -0.007658643326039387,
+            -0.004366812227074236
+          ],
+          "projects": 51
+        }
+      },
+      "issue_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 12,
+            "other": 7,
+            "states": 31
+          },
+          "point": {
+            "authors": 18,
+            "jobs": 24,
+            "pairs": 31
+          },
+          "projects": 7,
+          "scope": {
+            "na": 50
+          },
+          "specific": {
+            "authors": 11,
+            "jobs": 18,
+            "pairs": 21
+          },
+          "stable": {
+            "authors": 26,
+            "jobs": 35,
+            "pairs": 46
+          },
+          "stable_strict": {
+            "authors": 11,
+            "jobs": 17,
+            "pairs": 20
+          },
+          "stated": {
+            "authors": 18,
+            "jobs": 24,
+            "pairs": 31
+          },
+          "strict": {
+            "authors": 11,
+            "jobs": 18,
+            "pairs": 21
+          },
+          "strict_missing": 18,
+          "supported": {
+            "authors": 19,
+            "jobs": 30,
+            "pairs": 35
+          },
+          "total": {
+            "authors": 27,
+            "jobs": 37,
+            "pairs": 50
+          },
+          "unresolved": {
+            "authors": 11,
+            "jobs": 18,
+            "pairs": 21
+          },
+          "years": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 8,
+            "other": 2,
+            "states": 20
+          },
+          "point": {
+            "authors": 12,
+            "jobs": 18,
+            "pairs": 20
+          },
+          "projects": 9,
+          "scope": {
+            "na": 30
+          },
+          "specific": {
+            "authors": 10,
+            "jobs": 17,
+            "pairs": 18
+          },
+          "stable": {
+            "authors": 18,
+            "jobs": 24,
+            "pairs": 26
+          },
+          "stable_strict": {
+            "authors": 9,
+            "jobs": 14,
+            "pairs": 15
+          },
+          "stated": {
+            "authors": 12,
+            "jobs": 18,
+            "pairs": 20
+          },
+          "strict": {
+            "authors": 10,
+            "jobs": 17,
+            "pairs": 18
+          },
+          "strict_missing": 17,
+          "supported": {
+            "authors": 17,
+            "jobs": 26,
+            "pairs": 27
+          },
+          "total": {
+            "authors": 20,
+            "jobs": 28,
+            "pairs": 30
+          },
+          "unresolved": {
+            "authors": 8,
+            "jobs": 15,
+            "pairs": 16
+          },
+          "years": {
+            "authors": 6,
+            "jobs": 7,
+            "pairs": 8
+          }
+        },
+        "placement": {
+          "both": 12,
+          "chosen": 18,
+          "equal": 0.001959272287992011,
+          "first": 17,
+          "gains": 6,
+          "level": [
+            0.010752688172043012,
+            0.02142857142857143
+          ],
+          "loses": 5,
+          "net": 1,
+          "omit": [
+            -0.0010604453870625664,
+            0.002277904328018223
+          ],
+          "projects": 51
+        }
+      },
+      "issue_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 2,
+            "states": 1
+          },
+          "point": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "projects": 0,
+          "scope": {
+            "na": 3
+          },
+          "specific": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stable": {
+            "authors": 3,
+            "jobs": 2,
+            "pairs": 3
+          },
+          "stable_strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stated": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "strict_missing": 0,
+          "supported": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "total": {
+            "authors": 3,
+            "jobs": 2,
+            "pairs": 3
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "preserve",
+          "labels": {
+            "hints": 1,
+            "states": 3
+          },
+          "point": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "projects": 2,
+          "scope": {
+            "na": 4
+          },
+          "specific": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stable": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "stable_strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stated": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict_missing": 2,
+          "supported": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "total": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          }
+        },
+        "placement": {
+          "both": 0,
+          "chosen": 0,
+          "equal": -0.0036869448634154517,
+          "first": 2,
+          "gains": 0,
+          "level": [
+            0.0,
+            0.0
+          ],
+          "loses": 2,
+          "net": -2,
+          "omit": [
+            -0.002380952380952381,
+            -0.0010604453870625664
+          ],
+          "projects": 51
+        }
+      },
+      "stages": {
+        "chosen": {
+          "stored": {
+            "authors": 156,
+            "jobs": 187,
+            "pairs": 286
+          },
+          "usable": {
+            "authors": 90,
+            "jobs": 117,
+            "pairs": 142
+          }
+        },
+        "enrolled": {
+          "authors": 183,
+          "jobs": 211,
+          "pairs": 340
+        },
+        "first": {
+          "stored": {
+            "authors": 155,
+            "jobs": 186,
+            "pairs": 285
+          },
+          "usable": {
+            "authors": 90,
+            "jobs": 117,
+            "pairs": 142
+          }
+        },
+        "identified": {
+          "authors": 186,
+          "jobs": 213,
+          "pairs": 346
+        },
+        "locations": {
+          "": 60,
+          "direct": 285,
+          "near": 1
+        },
+        "point": {
+          "authors": 120,
+          "jobs": 143,
+          "pairs": 197
+        },
+        "quality": {
+          "": 60,
+          "exceeds": 44,
+          "supported": 216,
+          "wrong": 26
+        },
+        "saved": {
+          "authors": 156,
+          "jobs": 187,
+          "pairs": 286
+        },
+        "scope": {
+          "": 60,
+          "na": 286
+        },
+        "source": {
+          "code": 299,
+          "discussion": 7,
+          "request": 40
+        },
+        "specific": {
+          "authors": 89,
+          "jobs": 116,
+          "pairs": 141
+        },
+        "stated": {
+          "authors": 120,
+          "jobs": 143,
+          "pairs": 197
+        },
+        "statuses": {
+          "format": 21,
+          "save": 286,
+          "skip": 33,
+          "withheld": 6
+        },
+        "strict": {
+          "authors": 90,
+          "jobs": 117,
+          "pairs": 142
+        },
+        "supported": {
+          "authors": 120,
+          "jobs": 159,
+          "pairs": 216
+        },
+        "verdict": {
+          "": 60,
+          "hints": 45,
+          "other": 44,
+          "states": 197
+        }
+      }
+    },
+    "revise_all": {
+      "edit_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "extra": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 14,
+            "other": 15,
+            "states": 16
+          },
+          "point": {
+            "authors": 15,
+            "jobs": 15,
+            "pairs": 16
+          },
+          "projects": 7,
+          "scope": {
+            "boundary": 7,
+            "carry": 3,
+            "check": 14,
+            "neutral": 21
+          },
+          "specific": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "stable": {
+            "authors": 34,
+            "jobs": 36,
+            "pairs": 38
+          },
+          "stable_strict": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "stated": {
+            "authors": 15,
+            "jobs": 15,
+            "pairs": 16
+          },
+          "strict": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "strict_missing": 10,
+          "supported": {
+            "authors": 24,
+            "jobs": 27,
+            "pairs": 29
+          },
+          "total": {
+            "authors": 39,
+            "jobs": 41,
+            "pairs": 45
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "extra": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 14,
+            "other": 14,
+            "states": 17
+          },
+          "point": {
+            "authors": 16,
+            "jobs": 16,
+            "pairs": 17
+          },
+          "projects": 8,
+          "scope": {
+            "boundary": 7,
+            "carry": 4,
+            "check": 13,
+            "neutral": 21
+          },
+          "specific": {
+            "authors": 11,
+            "jobs": 11,
+            "pairs": 12
+          },
+          "stable": {
+            "authors": 36,
+            "jobs": 38,
+            "pairs": 40
+          },
+          "stable_strict": {
+            "authors": 11,
+            "jobs": 11,
+            "pairs": 12
+          },
+          "stated": {
+            "authors": 16,
+            "jobs": 16,
+            "pairs": 17
+          },
+          "strict": {
+            "authors": 11,
+            "jobs": 11,
+            "pairs": 12
+          },
+          "strict_missing": 11,
+          "supported": {
+            "authors": 26,
+            "jobs": 28,
+            "pairs": 30
+          },
+          "total": {
+            "authors": 40,
+            "jobs": 42,
+            "pairs": 45
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          }
+        },
+        "placement": {
+          "both": 10,
+          "chosen": 10,
+          "equal": -0.0015082956259426848,
+          "first": 11,
+          "gains": 0,
+          "level": [
+            0.008333333333333333,
+            0.011389521640091117
+          ],
+          "loses": 1,
+          "net": -1,
+          "omit": [
+            -0.0011904761904761906,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "edit_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 8,
+            "other": 6,
+            "states": 9
+          },
+          "point": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "projects": 4,
+          "scope": {
+            "boundary": 6,
+            "carry": 1,
+            "check": 6,
+            "neutral": 10
+          },
+          "specific": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "stable": {
+            "authors": 18,
+            "jobs": 21,
+            "pairs": 21
+          },
+          "stable_strict": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "stated": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "strict": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "strict_missing": 6,
+          "supported": {
+            "authors": 14,
+            "jobs": 17,
+            "pairs": 17
+          },
+          "total": {
+            "authors": 20,
+            "jobs": 23,
+            "pairs": 23
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 6,
+            "other": 5,
+            "states": 9
+          },
+          "point": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "projects": 5,
+          "scope": {
+            "boundary": 4,
+            "carry": 3,
+            "check": 5,
+            "neutral": 8
+          },
+          "specific": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "stable": {
+            "authors": 17,
+            "jobs": 16,
+            "pairs": 17
+          },
+          "stable_strict": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "stated": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "strict": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "strict_missing": 7,
+          "supported": {
+            "authors": 15,
+            "jobs": 14,
+            "pairs": 15
+          },
+          "total": {
+            "authors": 20,
+            "jobs": 19,
+            "pairs": 20
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "placement": {
+          "both": 5,
+          "chosen": 6,
+          "equal": -0.0027956792662675012,
+          "first": 7,
+          "gains": 1,
+          "level": [
+            0.0035714285714285713,
+            0.00683371298405467
+          ],
+          "loses": 2,
+          "net": -1,
+          "omit": [
+            -0.002150537634408602,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "edit_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 5,
+            "other": 1,
+            "states": 7
+          },
+          "point": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "projects": 2,
+          "scope": {
+            "boundary": 5,
+            "carry": 1,
+            "check": 4,
+            "neutral": 3
+          },
+          "specific": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "stable": {
+            "authors": 12,
+            "jobs": 13,
+            "pairs": 13
+          },
+          "stable_strict": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "stated": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "strict": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "strict_missing": 4,
+          "supported": {
+            "authors": 7,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "total": {
+            "authors": 12,
+            "jobs": 13,
+            "pairs": 13
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 4,
+            "other": 1,
+            "states": 7
+          },
+          "point": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "projects": 3,
+          "scope": {
+            "boundary": 4,
+            "carry": 2,
+            "check": 4,
+            "neutral": 2
+          },
+          "specific": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "stable": {
+            "authors": 11,
+            "jobs": 11,
+            "pairs": 11
+          },
+          "stable_strict": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "stated": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "strict": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "strict_missing": 5,
+          "supported": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "total": {
+            "authors": 12,
+            "jobs": 12,
+            "pairs": 12
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "placement": {
+          "both": 4,
+          "chosen": 4,
+          "equal": -0.0021786492374727667,
+          "first": 5,
+          "gains": 0,
+          "level": [
+            0.0011904761904761906,
+            0.004555808656036446
+          ],
+          "loses": 1,
+          "net": -1,
+          "omit": [
+            -0.0011904761904761906,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "issue_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 10,
+            "other": 9,
+            "states": 11
+          },
+          "point": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "projects": 5,
+          "scope": {
+            "boundary": 5,
+            "carry": 2,
+            "check": 7,
+            "neutral": 16
+          },
+          "specific": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 8
+          },
+          "stable": {
+            "authors": 22,
+            "jobs": 23,
+            "pairs": 24
+          },
+          "stable_strict": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "stated": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "strict": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 8
+          },
+          "strict_missing": 7,
+          "supported": {
+            "authors": 17,
+            "jobs": 19,
+            "pairs": 20
+          },
+          "total": {
+            "authors": 27,
+            "jobs": 28,
+            "pairs": 30
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 10,
+            "other": 9,
+            "states": 12
+          },
+          "point": {
+            "authors": 11,
+            "jobs": 11,
+            "pairs": 12
+          },
+          "projects": 6,
+          "scope": {
+            "boundary": 5,
+            "carry": 3,
+            "check": 7,
+            "neutral": 16
+          },
+          "specific": {
+            "authors": 8,
+            "jobs": 8,
+            "pairs": 9
+          },
+          "stable": {
+            "authors": 24,
+            "jobs": 25,
+            "pairs": 26
+          },
+          "stable_strict": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 8
+          },
+          "stated": {
+            "authors": 11,
+            "jobs": 11,
+            "pairs": 12
+          },
+          "strict": {
+            "authors": 8,
+            "jobs": 8,
+            "pairs": 9
+          },
+          "strict_missing": 8,
+          "supported": {
+            "authors": 19,
+            "jobs": 20,
+            "pairs": 21
+          },
+          "total": {
+            "authors": 29,
+            "jobs": 29,
+            "pairs": 31
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          }
+        },
+        "placement": {
+          "both": 7,
+          "chosen": 7,
+          "equal": -0.0015082956259426848,
+          "first": 8,
+          "gains": 0,
+          "level": [
+            0.004366812227074236,
+            0.007972665148063782
+          ],
+          "loses": 1,
+          "net": -1,
+          "omit": [
+            -0.0011904761904761906,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "issue_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 7,
+            "other": 6,
+            "states": 4
+          },
+          "point": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "projects": 2,
+          "scope": {
+            "boundary": 4,
+            "check": 2,
+            "neutral": 11
+          },
+          "specific": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stable": {
+            "authors": 14,
+            "jobs": 14,
+            "pairs": 14
+          },
+          "stable_strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stated": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict_missing": 2,
+          "supported": {
+            "authors": 10,
+            "jobs": 11,
+            "pairs": 11
+          },
+          "total": {
+            "authors": 16,
+            "jobs": 17,
+            "pairs": 17
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 6,
+            "other": 5,
+            "states": 2
+          },
+          "point": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "projects": 2,
+          "scope": {
+            "boundary": 1,
+            "carry": 1,
+            "check": 2,
+            "neutral": 9
+          },
+          "specific": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stable": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "stable_strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stated": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict_missing": 2,
+          "supported": {
+            "authors": 11,
+            "jobs": 11,
+            "pairs": 11
+          },
+          "total": {
+            "authors": 13,
+            "jobs": 13,
+            "pairs": 13
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "placement": {
+          "both": 1,
+          "chosen": 2,
+          "equal": -0.0006170300287947347,
+          "first": 2,
+          "gains": 1,
+          "level": [
+            0.001075268817204301,
+            0.002277904328018223
+          ],
+          "loses": 1,
+          "net": 0,
+          "omit": [
+            -0.001075268817204301,
+            0.0010649627263045794
+          ],
+          "projects": 51
+        }
+      },
+      "issue_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 3,
+            "other": 2,
+            "states": 3
+          },
+          "point": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "projects": 1,
+          "scope": {
+            "boundary": 3,
+            "check": 1,
+            "neutral": 4
+          },
+          "specific": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stable": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "stable_strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stated": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "strict_missing": 1,
+          "supported": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "total": {
+            "authors": 8,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 3,
+            "states": 1
+          },
+          "point": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "projects": 1,
+          "scope": {
+            "boundary": 1,
+            "check": 2,
+            "neutral": 1
+          },
+          "specific": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stable": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "stable_strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stated": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "strict_missing": 1,
+          "supported": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "total": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "placement": {
+          "both": 1,
+          "chosen": 1,
+          "equal": 0.0,
+          "first": 1,
+          "gains": 0,
+          "level": [
+            0.0,
+            0.0011389521640091116
+          ],
+          "loses": 0,
+          "net": 0,
+          "omit": [
+            0.0,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "stages": {
+        "chosen": {
+          "stored": {
+            "authors": 52,
+            "jobs": 55,
+            "pairs": 59
+          },
+          "usable": {
+            "authors": 14,
+            "jobs": 14,
+            "pairs": 15
+          }
+        },
+        "enrolled": {
+          "authors": 62,
+          "jobs": 62,
+          "pairs": 70
+        },
+        "first": {
+          "stored": {
+            "authors": 52,
+            "jobs": 55,
+            "pairs": 59
+          },
+          "usable": {
+            "authors": 14,
+            "jobs": 14,
+            "pairs": 15
+          }
+        },
+        "identified": {
+          "authors": 65,
+          "jobs": 65,
+          "pairs": 73
+        },
+        "locations": {
+          "": 14,
+          "direct": 59
+        },
+        "point": {
+          "authors": 19,
+          "jobs": 19,
+          "pairs": 20
+        },
+        "quality": {
+          "": 14,
+          "exceeds": 14,
+          "supported": 41,
+          "wrong": 4
+        },
+        "saved": {
+          "authors": 52,
+          "jobs": 55,
+          "pairs": 59
+        },
+        "scope": {
+          "": 14,
+          "boundary": 8,
+          "carry": 4,
+          "check": 16,
+          "neutral": 31
+        },
+        "source": {
+          "code": 23,
+          "discussion": 7,
+          "request": 43
+        },
+        "specific": {
+          "authors": 14,
+          "jobs": 14,
+          "pairs": 15
+        },
+        "stated": {
+          "authors": 19,
+          "jobs": 19,
+          "pairs": 20
+        },
+        "statuses": {
+          "format": 5,
+          "no_site": 1,
+          "save": 59,
+          "skip": 6,
+          "withheld": 2
+        },
+        "strict": {
+          "authors": 14,
+          "jobs": 14,
+          "pairs": 15
+        },
+        "supported": {
+          "authors": 36,
+          "jobs": 39,
+          "pairs": 41
+        },
+        "verdict": {
+          "": 14,
+          "hints": 18,
+          "other": 21,
+          "states": 20
+        }
+      }
+    },
+    "revise_several": {
+      "edit_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 13,
+            "other": 12,
+            "states": 10
+          },
+          "point": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 10
+          },
+          "projects": 4,
+          "scope": {
+            "boundary": 4,
+            "carry": 3,
+            "check": 11,
+            "neutral": 17
+          },
+          "specific": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 6
+          },
+          "stable": {
+            "authors": 24,
+            "jobs": 27,
+            "pairs": 28
+          },
+          "stable_strict": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 6
+          },
+          "stated": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 10
+          },
+          "strict": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 6
+          },
+          "strict_missing": 5,
+          "supported": {
+            "authors": 15,
+            "jobs": 19,
+            "pairs": 20
+          },
+          "total": {
+            "authors": 29,
+            "jobs": 32,
+            "pairs": 35
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 3,
+            "pairs": 3
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 13,
+            "other": 11,
+            "states": 11
+          },
+          "point": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "projects": 5,
+          "scope": {
+            "boundary": 4,
+            "carry": 4,
+            "check": 10,
+            "neutral": 17
+          },
+          "specific": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "stable": {
+            "authors": 26,
+            "jobs": 29,
+            "pairs": 30
+          },
+          "stable_strict": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "stated": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "strict": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "strict_missing": 6,
+          "supported": {
+            "authors": 17,
+            "jobs": 20,
+            "pairs": 21
+          },
+          "total": {
+            "authors": 30,
+            "jobs": 33,
+            "pairs": 35
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 3,
+            "pairs": 3
+          }
+        },
+        "placement": {
+          "both": 5,
+          "chosen": 5,
+          "equal": -0.0015082956259426848,
+          "first": 6,
+          "gains": 0,
+          "level": [
+            0.0032751091703056767,
+            0.0056947608200455585
+          ],
+          "loses": 1,
+          "net": -1,
+          "omit": [
+            -0.0011904761904761906,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "edit_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 7,
+            "other": 4,
+            "states": 5
+          },
+          "point": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "projects": 3,
+          "scope": {
+            "boundary": 3,
+            "carry": 1,
+            "check": 5,
+            "neutral": 7
+          },
+          "specific": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "stable": {
+            "authors": 11,
+            "jobs": 14,
+            "pairs": 14
+          },
+          "stable_strict": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "stated": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "strict": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "strict_missing": 3,
+          "supported": {
+            "authors": 8,
+            "jobs": 11,
+            "pairs": 11
+          },
+          "total": {
+            "authors": 13,
+            "jobs": 16,
+            "pairs": 16
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 5,
+            "other": 3,
+            "states": 5
+          },
+          "point": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "projects": 4,
+          "scope": {
+            "boundary": 1,
+            "carry": 3,
+            "check": 4,
+            "neutral": 5
+          },
+          "specific": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "stable": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 10
+          },
+          "stable_strict": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "stated": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "strict": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "strict_missing": 4,
+          "supported": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "total": {
+            "authors": 13,
+            "jobs": 13,
+            "pairs": 13
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "placement": {
+          "both": 2,
+          "chosen": 3,
+          "equal": -0.0027956792662675012,
+          "first": 4,
+          "gains": 1,
+          "level": [
+            0.002150537634408602,
+            0.003416856492027335
+          ],
+          "loses": 2,
+          "net": -1,
+          "omit": [
+            -0.002150537634408602,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "edit_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 4,
+            "states": 4
+          },
+          "point": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "projects": 2,
+          "scope": {
+            "boundary": 2,
+            "carry": 1,
+            "check": 4,
+            "neutral": 1
+          },
+          "specific": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stable": {
+            "authors": 7,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "stable_strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "stated": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "strict": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict_missing": 2,
+          "supported": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "total": {
+            "authors": 7,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 3,
+            "states": 4
+          },
+          "point": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "projects": 3,
+          "scope": {
+            "boundary": 1,
+            "carry": 2,
+            "check": 4
+          },
+          "specific": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "stable": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "stable_strict": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "stated": {
+            "authors": 4,
+            "jobs": 4,
+            "pairs": 4
+          },
+          "strict": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "strict_missing": 3,
+          "supported": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "total": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 7
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "placement": {
+          "both": 2,
+          "chosen": 2,
+          "equal": -0.0021786492374727667,
+          "first": 3,
+          "gains": 0,
+          "level": [
+            0.001091703056768559,
+            0.002277904328018223
+          ],
+          "loses": 1,
+          "net": -1,
+          "omit": [
+            -0.0011904761904761906,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "issue_full": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 2,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 8,
+            "other": 6,
+            "states": 10
+          },
+          "point": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 10
+          },
+          "projects": 4,
+          "scope": {
+            "boundary": 4,
+            "carry": 2,
+            "check": 7,
+            "neutral": 11
+          },
+          "specific": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "stable": {
+            "authors": 16,
+            "jobs": 17,
+            "pairs": 18
+          },
+          "stable_strict": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 6
+          },
+          "stated": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 10
+          },
+          "strict": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "strict_missing": 6,
+          "supported": {
+            "authors": 11,
+            "jobs": 13,
+            "pairs": 14
+          },
+          "total": {
+            "authors": 21,
+            "jobs": 22,
+            "pairs": 24
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 8,
+            "other": 6,
+            "states": 11
+          },
+          "point": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "projects": 5,
+          "scope": {
+            "boundary": 4,
+            "carry": 3,
+            "check": 7,
+            "neutral": 11
+          },
+          "specific": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 8
+          },
+          "stable": {
+            "authors": 18,
+            "jobs": 19,
+            "pairs": 20
+          },
+          "stable_strict": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 7
+          },
+          "stated": {
+            "authors": 10,
+            "jobs": 10,
+            "pairs": 11
+          },
+          "strict": {
+            "authors": 7,
+            "jobs": 7,
+            "pairs": 8
+          },
+          "strict_missing": 7,
+          "supported": {
+            "authors": 13,
+            "jobs": 14,
+            "pairs": 15
+          },
+          "total": {
+            "authors": 23,
+            "jobs": 23,
+            "pairs": 25
+          },
+          "unresolved": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "years": {
+            "authors": 3,
+            "jobs": 4,
+            "pairs": 4
+          }
+        },
+        "placement": {
+          "both": 6,
+          "chosen": 6,
+          "equal": -0.0015082956259426848,
+          "first": 7,
+          "gains": 0,
+          "level": [
+            0.0032751091703056767,
+            0.007142857142857143
+          ],
+          "loses": 1,
+          "net": -1,
+          "omit": [
+            -0.0011904761904761906,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "issue_lookup": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 5,
+            "other": 4,
+            "states": 3
+          },
+          "point": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "projects": 1,
+          "scope": {
+            "boundary": 3,
+            "check": 2,
+            "neutral": 7
+          },
+          "specific": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stable": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 9
+          },
+          "stable_strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stated": {
+            "authors": 3,
+            "jobs": 3,
+            "pairs": 3
+          },
+          "strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "strict_missing": 1,
+          "supported": {
+            "authors": 5,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "total": {
+            "authors": 11,
+            "jobs": 12,
+            "pairs": 12
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 4,
+            "other": 3,
+            "states": 1
+          },
+          "point": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "projects": 1,
+          "scope": {
+            "carry": 1,
+            "check": 2,
+            "neutral": 5
+          },
+          "specific": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stable": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "stable_strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stated": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "strict": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "strict_missing": 1,
+          "supported": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "total": {
+            "authors": 8,
+            "jobs": 8,
+            "pairs": 8
+          },
+          "unresolved": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "placement": {
+          "both": 0,
+          "chosen": 1,
+          "equal": -0.0006170300287947347,
+          "first": 1,
+          "gains": 1,
+          "level": [
+            0.0,
+            0.0011904761904761906
+          ],
+          "loses": 1,
+          "net": 0,
+          "omit": [
+            -0.001075268817204301,
+            0.0010649627263045794
+          ],
+          "projects": 51
+        }
+      },
+      "issue_read": {
+        "chosen": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 2,
+            "other": 2,
+            "states": 2
+          },
+          "point": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "projects": 0,
+          "scope": {
+            "boundary": 2,
+            "check": 1,
+            "neutral": 3
+          },
+          "specific": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stable": {
+            "authors": 5,
+            "jobs": 5,
+            "pairs": 5
+          },
+          "stable_strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stated": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "strict_missing": 0,
+          "supported": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "total": {
+            "authors": 6,
+            "jobs": 6,
+            "pairs": 6
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "first": {
+          "deeper": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "drift": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "extra": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "kind": "revise",
+          "labels": {
+            "hints": 2
+          },
+          "point": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "projects": 0,
+          "scope": {
+            "check": 2
+          },
+          "specific": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stable": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "stable_strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "stated": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "strict": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "strict_missing": 0,
+          "supported": {
+            "authors": 1,
+            "jobs": 1,
+            "pairs": 1
+          },
+          "total": {
+            "authors": 2,
+            "jobs": 2,
+            "pairs": 2
+          },
+          "unresolved": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          },
+          "years": {
+            "authors": 0,
+            "jobs": 0,
+            "pairs": 0
+          }
+        },
+        "placement": {
+          "both": 0,
+          "chosen": 0,
+          "equal": 0.0,
+          "first": 0,
+          "gains": 0,
+          "level": [
+            0.0,
+            0.0
+          ],
+          "loses": 0,
+          "net": 0,
+          "omit": [
+            0.0,
+            0.0
+          ],
+          "projects": 51
+        }
+      },
+      "stages": {
+        "chosen": {
+          "stored": {
+            "authors": 40,
+            "jobs": 44,
+            "pairs": 47
+          },
+          "usable": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 10
+          }
+        },
+        "enrolled": {
+          "authors": 46,
+          "jobs": 49,
+          "pairs": 54
+        },
+        "first": {
+          "stored": {
+            "authors": 40,
+            "jobs": 44,
+            "pairs": 47
+          },
+          "usable": {
+            "authors": 9,
+            "jobs": 9,
+            "pairs": 10
+          }
+        },
+        "identified": {
+          "authors": 47,
+          "jobs": 50,
+          "pairs": 55
+        },
+        "locations": {
+          "": 8,
+          "direct": 47
+        },
+        "point": {
+          "authors": 13,
+          "jobs": 13,
+          "pairs": 14
+        },
+        "quality": {
+          "": 8,
+          "exceeds": 13,
+          "supported": 30,
+          "wrong": 4
+        },
+        "saved": {
+          "authors": 40,
+          "jobs": 44,
+          "pairs": 47
+        },
+        "scope": {
+          "": 8,
+          "boundary": 5,
+          "carry": 4,
+          "check": 13,
+          "neutral": 25
+        },
+        "source": {
+          "code": 17,
+          "discussion": 6,
+          "request": 32
+        },
+        "specific": {
+          "authors": 9,
+          "jobs": 9,
+          "pairs": 10
+        },
+        "stated": {
+          "authors": 13,
+          "jobs": 13,
+          "pairs": 14
+        },
+        "statuses": {
+          "format": 4,
+          "save": 47,
+          "skip": 3,
+          "withheld": 1
+        },
+        "strict": {
+          "authors": 9,
+          "jobs": 9,
+          "pairs": 10
+        },
+        "supported": {
+          "authors": 25,
+          "jobs": 29,
+          "pairs": 30
+        },
+        "verdict": {
+          "": 8,
+          "hints": 16,
+          "other": 17,
+          "states": 14
+        }
+      }
+    }
+  },
+  "return_bounds": {
+    "chosen_edit_full": {
+      "if_all": 115,
+      "known": 115,
+      "retrieved": {
+        "authors": 356,
+        "jobs": 423,
+        "pairs": 1325
+      },
+      "types": {
+        "pointer": 482,
+        "preserve": 247,
+        "revise": 45,
+        "uncertain": 1,
+        "unrelated": 550
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "chosen_edit_lookup": {
+      "if_all": 54,
+      "known": 54,
+      "retrieved": {
+        "authors": 145,
+        "jobs": 218,
+        "pairs": 428
+      },
+      "types": {
+        "pointer": 161,
+        "preserve": 97,
+        "revise": 23,
+        "unrelated": 147
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "chosen_edit_read": {
+      "if_all": 8,
+      "known": 8,
+      "retrieved": {
+        "authors": 35,
+        "jobs": 37,
+        "pairs": 39
+      },
+      "types": {
+        "pointer": 11,
+        "preserve": 14,
+        "revise": 13,
+        "unrelated": 1
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "chosen_issue_full": {
+      "if_all": 59,
+      "known": 59,
+      "retrieved": {
+        "authors": 313,
+        "jobs": 401,
+        "pairs": 1415
+      },
+      "types": {
+        "pointer": 396,
+        "preserve": 176,
+        "revise": 30,
+        "uncertain": 2,
+        "unrelated": 811
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "chosen_issue_lookup": {
+      "if_all": 26,
+      "known": 26,
+      "retrieved": {
+        "authors": 122,
+        "jobs": 224,
+        "pairs": 427
+      },
+      "types": {
+        "pointer": 127,
+        "preserve": 62,
+        "revise": 17,
+        "unrelated": 221
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "chosen_issue_read": {
+      "if_all": 0,
+      "known": 0,
+      "retrieved": {
+        "authors": 31,
+        "jobs": 32,
+        "pairs": 33
+      },
+      "types": {
+        "pointer": 12,
+        "preserve": 4,
+        "revise": 8,
+        "unrelated": 9
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "first_edit_full": {
+      "if_all": 113,
+      "known": 113,
+      "retrieved": {
+        "authors": 361,
+        "jobs": 422,
+        "pairs": 1332
+      },
+      "types": {
+        "pointer": 472,
+        "preserve": 247,
+        "revise": 45,
+        "uncertain": 1,
+        "unrelated": 567
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "first_edit_lookup": {
+      "if_all": 54,
+      "known": 54,
+      "retrieved": {
+        "authors": 148,
+        "jobs": 222,
+        "pairs": 412
+      },
+      "types": {
+        "pointer": 135,
+        "preserve": 88,
+        "revise": 20,
+        "unrelated": 169
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "first_edit_read": {
+      "if_all": 15,
+      "known": 15,
+      "retrieved": {
+        "authors": 51,
+        "jobs": 57,
+        "pairs": 65
+      },
+      "types": {
+        "pointer": 22,
+        "preserve": 27,
+        "revise": 12,
+        "unrelated": 4
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "first_issue_full": {
+      "if_all": 64,
+      "known": 64,
+      "retrieved": {
+        "authors": 308,
+        "jobs": 395,
+        "pairs": 1427
+      },
+      "types": {
+        "pointer": 391,
+        "preserve": 178,
+        "revise": 31,
+        "uncertain": 1,
+        "unrelated": 826
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "first_issue_lookup": {
+      "if_all": 25,
+      "known": 25,
+      "retrieved": {
+        "authors": 114,
+        "jobs": 207,
+        "pairs": 407
+      },
+      "types": {
+        "pointer": 106,
+        "preserve": 42,
+        "revise": 13,
+        "unrelated": 246
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    },
+    "first_issue_read": {
+      "if_all": 2,
+      "known": 2,
+      "retrieved": {
+        "authors": 20,
+        "jobs": 26,
+        "pairs": 26
+      },
+      "types": {
+        "pointer": 8,
+        "preserve": 5,
+        "revise": 4,
+        "unrelated": 9
+      },
+      "unassessed": {
+        "authors": 0,
+        "jobs": 0,
+        "pairs": 0
+      }
+    }
+  }
+}

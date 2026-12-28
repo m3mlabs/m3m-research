@@ -1,0 +1,94 @@
+{
+  "21": {
+    "current": [
+      "doc/en/reference/plugin_list.rst:2",
+      "scripts/update-plugin-list.py:180-181"
+    ],
+    "hooks": {
+      "batch": {
+        "id": false,
+        "limit": true,
+        "mentions_file": true,
+        "reason": false
+      },
+      "first": {
+        "id": false,
+        "limit": true,
+        "mentions_file": true,
+        "reason": true
+      },
+      "single": {
+        "id": false,
+        "limit": false,
+        "mentions_file": true,
+        "reason": true
+      }
+    },
+    "lookup": {
+      "doc/en/reference/plugin_list.rst": {
+        "blank": false,
+        "exit": 0,
+        "id": true,
+        "reason": true
+      },
+      "doc/en/reference/plugin_list.rst:1": {
+        "blank": true,
+        "exit": 0,
+        "id": false,
+        "reason": false
+      },
+      "doc/en/reference/plugin_list.rst:1-65": {
+        "blank": true,
+        "exit": 0,
+        "id": true,
+        "reason": true
+      },
+      "doc/en/reference/plugin_list.rst:2": {
+        "blank": false,
+        "exit": 0,
+        "id": true,
+        "reason": true
+      },
+      "doc/en/reference/plugin_list.rst:50": {
+        "blank": false,
+        "exit": 0,
+        "id": false,
+        "reason": false
+      },
+      "scripts/update-plugin-list.py:180-181": {
+        "blank": false,
+        "exit": 0,
+        "id": true,
+        "reason": true
+      }
+    },
+    "original": [
+      "doc/en/reference/plugin_list.rst:2",
+      "scripts/update-plugin-list.py:178-179"
+    ]
+  },
+  "36": {
+    "current": [
+      "src/attr/_make.py:2951-2954",
+      "tests/test_annotations.py:266-269"
+    ],
+    "lookup": {
+      "src/attr/_make.py:2951-2954": {
+        "blank": false,
+        "exit": 0,
+        "id": true,
+        "reason": true
+      },
+      "tests/test_annotations.py:266-269": {
+        "blank": false,
+        "exit": 0,
+        "id": true,
+        "reason": true
+      }
+    },
+    "original": [
+      "src/attr/_make.py:2951-2954",
+      "tests/test_annotations.py:266-269"
+    ]
+  }
+}

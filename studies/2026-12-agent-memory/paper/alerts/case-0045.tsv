@@ -1,0 +1,12 @@
+45	pointer	-	G79 G95 R1 L92 L94	Both use the subcommand tree. Clearing inherited help fields does not determine whether to build grandchildren recursively.
+46	revise	request	G225 R1 R4 L35 L37	A lone untyped identifier is insufficient grounds to drop parentheses. Doing so can detach a parameter comment.
+47	preserve	code	G52 G57 R1 B194 B198 L9 L18	Keep the numeric conversion for Gregorian inputs reached after case normalization. Multiplying narrow integers without widening risks overflow.
+48	unrelated	-	G117 R1 L54 L55	A currying helper gives no criterion for which boolean branch to choose.
+49	pointer	-	G42 R1 L323 L338	Both check declarations during parsing. The legal numeric field range cannot determine whether duplicate JSON names are errors or warnings.
+50	preserve	code	G9 G54 R1 B2362 B2396 L152 L154	Losing source positions should still allow duplicate reporting with enclosing enum scope. Nesting enum values under the enum would hide collisions.
+51	pointer	-	G59 G152 R1 L10	Both touch the plugin manager but terminating a hook chain does not define when two plugin classes are duplicates.
+52	unrelated	-	G42 R1 L152 L202	Range validation supplies no constraint on a missing source location for a duplicate synthetic symbol.
+53	pointer	-	G68 G70 R1 L114	Both affect parsing around macro calls. Handling parentheses and prime operators does not determine where to wrap the name in a dotted path.
+54	unrelated	-	G10 G208 R1 L10 L20	Combining rule preconditions does not control the printed representation of a single returned bundle value.
+55	preserve	code	G44 G173 R1 B1095 L9 L66	Restrict the optional test to unions. A literal that includes None among permissible values must still take the literal branch.
+56	revise	request	G10 G21 R6 R10 B5024 L90 L91	A diagnostic that covered an empty range for an unexpected comma now spans the offending byte. Keeping the old range misses the token to highlight.

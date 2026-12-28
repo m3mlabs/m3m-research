@@ -1,0 +1,14 @@
+211	P	0	0	5	Member imports are mentioned without stating stricter enforcement.
+212	D	0	0	5	Explicitly names sysconfig as the origin of the defaults.
+213	D	0	0	1	States that the option removal was scheduled.
+214	D	0	0	5,6	States ease of further binary optimization as the purpose.
+215	D	0	0	1,3	Legacy encoding support is explicit.
+216	D	0	0	1	Gives the statement and fields that receive conversion.
+217	D	0	0	3	Explains longer directives causing false matches.
+218	D	0	0	1	Names root redirects without the slash.
+219	D	0	0	1	The streaming response has async support.
+220	D	1	0	1,22,25,27,28	The empty result is supported with a flag but the default raises.
+221	D	0	0	7,8,9	States stricter import requirements for accessing members.
+222	D	0	0	3	Waiting for messages replaces polling to relieve CPU use.
+223	D	0	0	3,4	Gives the supported alias grouping behavior.
+224	D	0	0	1	States the condition for the warning.

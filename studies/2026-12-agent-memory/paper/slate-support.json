@@ -1,0 +1,404 @@
+{
+  "by_type": {
+    "G": {
+      "either": 156,
+      "excerpt": {
+        "counts": {
+          "D": 155,
+          "P": 1
+        },
+        "distortions": 0,
+        "opposition": 0
+      },
+      "excerpt_note": {
+        "DD": 145,
+        "DN": 2,
+        "DP": 8,
+        "PP": 1
+      },
+      "excerpt_source": {
+        "DD": 155,
+        "PD": 1
+      },
+      "header": {
+        "counts": {
+          "D": 128,
+          "N": 8,
+          "P": 20
+        },
+        "distortions": 0,
+        "opposition": 0
+      },
+      "header_excerpt": {
+        "DD": 128,
+        "ND": 8,
+        "PD": 19,
+        "PP": 1
+      },
+      "header_note": {
+        "DD": 128,
+        "ND": 4,
+        "NN": 2,
+        "NP": 2,
+        "PD": 13,
+        "PP": 7
+      },
+      "header_source": {
+        "DD": 128,
+        "ND": 8,
+        "PD": 20
+      },
+      "mixed": 0,
+      "n": 156,
+      "note": {
+        "counts": {
+          "D": 145,
+          "N": 2,
+          "P": 9
+        },
+        "distortions": 5,
+        "opposition": 0
+      },
+      "source": {
+        "counts": {
+          "D": 156
+        },
+        "distortions": 0,
+        "opposition": 1
+      },
+      "source_note": {
+        "DD": 145,
+        "DN": 2,
+        "DP": 9
+      }
+    },
+    "R": {
+      "either": 182,
+      "excerpt": {
+        "counts": {
+          "C": 1,
+          "D": 171,
+          "N": 6,
+          "P": 9
+        },
+        "distortions": 0,
+        "opposition": 0
+      },
+      "excerpt_note": {
+        "CD": 1,
+        "DC": 3,
+        "DD": 88,
+        "DN": 1,
+        "DP": 79,
+        "ND": 1,
+        "NN": 3,
+        "NP": 2,
+        "PD": 3,
+        "PN": 1,
+        "PP": 5
+      },
+      "excerpt_source": {
+        "CD": 1,
+        "DD": 171,
+        "ND": 2,
+        "NN": 2,
+        "NP": 2,
+        "PD": 8,
+        "PP": 1
+      },
+      "header": {
+        "counts": {
+          "C": 1,
+          "D": 17,
+          "N": 58,
+          "P": 111
+        },
+        "distortions": 0,
+        "opposition": 0
+      },
+      "header_excerpt": {
+        "CC": 1,
+        "DD": 17,
+        "ND": 47,
+        "NN": 6,
+        "NP": 5,
+        "PD": 107,
+        "PP": 4
+      },
+      "header_note": {
+        "CD": 1,
+        "DD": 17,
+        "NC": 1,
+        "ND": 18,
+        "NN": 5,
+        "NP": 34,
+        "PC": 2,
+        "PD": 57,
+        "PP": 52
+      },
+      "header_source": {
+        "CD": 1,
+        "DD": 17,
+        "ND": 54,
+        "NN": 2,
+        "NP": 2,
+        "PD": 110,
+        "PP": 1
+      },
+      "mixed": 3,
+      "n": 187,
+      "note": {
+        "counts": {
+          "C": 3,
+          "D": 93,
+          "N": 5,
+          "P": 86
+        },
+        "distortions": 11,
+        "opposition": 1
+      },
+      "source": {
+        "counts": {
+          "D": 182,
+          "N": 2,
+          "P": 3
+        },
+        "distortions": 0,
+        "opposition": 1
+      },
+      "source_note": {
+        "DC": 3,
+        "DD": 93,
+        "DN": 2,
+        "DP": 84,
+        "NN": 2,
+        "PN": 1,
+        "PP": 2
+      }
+    }
+  },
+  "changes": {
+    "DD": 102,
+    "NN": 11,
+    "NP": 1,
+    "PP": 24
+  },
+  "conflicts": {
+    "note": 1,
+    "source": 2
+  },
+  "direct": 138,
+  "distortion": 137,
+  "exact": 137,
+  "identical": 0,
+  "inconsistent": 0,
+  "n": 138,
+  "original": {
+    "either": 338,
+    "excerpt": {
+      "counts": {
+        "C": 1,
+        "D": 326,
+        "N": 6,
+        "P": 10
+      },
+      "distortions": 0,
+      "opposition": 0
+    },
+    "excerpt_note": {
+      "CD": 1,
+      "DC": 3,
+      "DD": 233,
+      "DN": 3,
+      "DP": 87,
+      "ND": 1,
+      "NN": 3,
+      "NP": 2,
+      "PD": 3,
+      "PN": 1,
+      "PP": 6
+    },
+    "excerpt_source": {
+      "CD": 1,
+      "DD": 326,
+      "ND": 2,
+      "NN": 2,
+      "NP": 2,
+      "PD": 9,
+      "PP": 1
+    },
+    "header": {
+      "counts": {
+        "C": 1,
+        "D": 145,
+        "N": 66,
+        "P": 131
+      },
+      "distortions": 0,
+      "opposition": 0
+    },
+    "header_excerpt": {
+      "CC": 1,
+      "DD": 145,
+      "ND": 55,
+      "NN": 6,
+      "NP": 5,
+      "PD": 126,
+      "PP": 5
+    },
+    "header_note": {
+      "CD": 1,
+      "DD": 145,
+      "NC": 1,
+      "ND": 22,
+      "NN": 7,
+      "NP": 36,
+      "PC": 2,
+      "PD": 70,
+      "PP": 59
+    },
+    "header_source": {
+      "CD": 1,
+      "DD": 145,
+      "ND": 62,
+      "NN": 2,
+      "NP": 2,
+      "PD": 130,
+      "PP": 1
+    },
+    "mixed": 3,
+    "n": 343,
+    "note": {
+      "counts": {
+        "C": 3,
+        "D": 238,
+        "N": 7,
+        "P": 95
+      },
+      "distortions": 16,
+      "opposition": 1
+    },
+    "source": {
+      "counts": {
+        "D": 338,
+        "N": 2,
+        "P": 3
+      },
+      "distortions": 0,
+      "opposition": 2
+    },
+    "source_note": {
+      "DC": 3,
+      "DD": 238,
+      "DN": 4,
+      "DP": 93,
+      "NN": 2,
+      "PN": 1,
+      "PP": 2
+    }
+  },
+  "second": {
+    "either": 338,
+    "excerpt": {
+      "counts": {
+        "C": 1,
+        "D": 326,
+        "N": 6,
+        "P": 10
+      },
+      "distortions": 0,
+      "opposition": 0
+    },
+    "excerpt_note": {
+      "CD": 1,
+      "DC": 3,
+      "DD": 233,
+      "DN": 3,
+      "DP": 87,
+      "ND": 1,
+      "NN": 3,
+      "NP": 2,
+      "PD": 3,
+      "PN": 1,
+      "PP": 6
+    },
+    "excerpt_source": {
+      "CD": 1,
+      "DD": 326,
+      "ND": 2,
+      "NN": 2,
+      "NP": 2,
+      "PD": 9,
+      "PP": 1
+    },
+    "header": {
+      "counts": {
+        "C": 1,
+        "D": 145,
+        "N": 65,
+        "P": 132
+      },
+      "distortions": 0,
+      "opposition": 0
+    },
+    "header_excerpt": {
+      "CC": 1,
+      "DD": 145,
+      "ND": 54,
+      "NN": 6,
+      "NP": 5,
+      "PD": 127,
+      "PP": 5
+    },
+    "header_note": {
+      "CD": 1,
+      "DD": 145,
+      "NC": 1,
+      "ND": 21,
+      "NN": 7,
+      "NP": 36,
+      "PC": 2,
+      "PD": 71,
+      "PP": 59
+    },
+    "header_source": {
+      "CD": 1,
+      "DD": 145,
+      "ND": 61,
+      "NN": 2,
+      "NP": 2,
+      "PD": 131,
+      "PP": 1
+    },
+    "mixed": 3,
+    "n": 343,
+    "note": {
+      "counts": {
+        "C": 3,
+        "D": 238,
+        "N": 7,
+        "P": 95
+      },
+      "distortions": 15,
+      "opposition": 1
+    },
+    "source": {
+      "counts": {
+        "D": 338,
+        "N": 2,
+        "P": 3
+      },
+      "distortions": 0,
+      "opposition": 2
+    },
+    "source_note": {
+      "DC": 3,
+      "DD": 238,
+      "DN": 4,
+      "DP": 93,
+      "NN": 2,
+      "PN": 1,
+      "PP": 2
+    }
+  }
+}

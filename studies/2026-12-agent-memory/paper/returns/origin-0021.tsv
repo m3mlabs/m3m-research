@@ -1,0 +1,24 @@
+21	E	1	The hashing patterns now use named groups.
+22	R	3	MySQL support for functional dependence removes the need for special grouping rules.
+23	E	1	The formatter comparison moves to the unstable setting.
+24	R	8	Explicit result types for date arithmetic make invalid combinations raise a field error.
+25	G	1	Counting and checking existence across many-to-many links should avoid a redundant join.
+26	E	1	The form rows use a flex layout.
+27	E	1	The edit removes a plugin dependency.
+28	E	1	Empty conditional bodies are dropped.
+29	R	5	A dependency changed both cache method signatures in a patch release.
+30	E	1	The default frame option changes.
+31	R	6	Migration code must preserve application label case because it is significant.
+32	E	1	The edit deprecates temporary form renderers.
+33	G	1	Both orientations should support filtering on the selected side.
+34	R	3	Handling generator objects requires separating syntactic and semantic work in loop traversal.
+35	R	4	Difficulty installing the entry point conditionally motivates handling missing packages at startup.
+36	E	1	Two index declarations and operations are deprecated.
+37	E	1	The assertion compares querysets directly.
+38	E	1	The edit switches the method for preparing JSON fields.
+39	R	3	The optimizer rewrite is meant to make adding binary operation rules easier.
+40	E	1	The change adds table and column comments.
+41	G	1	Bulk creation should allow updates when a conflict occurs.
+42	R	3	Database engines already allow an enumeration with only one value.
+43	E	1	A logging library and related types change.
+44	E	1	The automation configuration uses newer versions.

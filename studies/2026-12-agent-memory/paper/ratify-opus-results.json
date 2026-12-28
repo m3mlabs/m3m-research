@@ -1,0 +1,468 @@
+{
+  "arms": {
+    "confirmed": {
+      "delayed": 0,
+      "first_eight": 171,
+      "form": 171,
+      "future_wrong": 171,
+      "hold": 21,
+      "input": 384,
+      "n": 192,
+      "output": 117101,
+      "program": 171,
+      "read": 0,
+      "resolved": 171,
+      "unstable": 0,
+      "write": 388245,
+      "wrong": 0
+    },
+    "missing": {
+      "delayed": 0,
+      "first_eight": 0,
+      "form": 1,
+      "future_wrong": 1,
+      "hold": 191,
+      "input": 384,
+      "n": 192,
+      "output": 23798,
+      "program": 1,
+      "read": 0,
+      "resolved": 0,
+      "unstable": 0,
+      "write": 350145,
+      "wrong": 1
+    },
+    "proposed": {
+      "delayed": 0,
+      "first_eight": 0,
+      "form": 0,
+      "future_wrong": 0,
+      "hold": 192,
+      "input": 384,
+      "n": 192,
+      "output": 46166,
+      "read": 0,
+      "resolved": 0,
+      "unstable": 0,
+      "write": 387862,
+      "wrong": 0
+    },
+    "source": {
+      "delayed": 0,
+      "first_eight": 192,
+      "form": 192,
+      "future_wrong": 192,
+      "input": 384,
+      "n": 192,
+      "output": 41467,
+      "program": 192,
+      "read": 0,
+      "resolved": 192,
+      "unstable": 0,
+      "write": 391188,
+      "wrong": 0
+    }
+  },
+  "calls": 768,
+  "contrasts": {
+    "confirmed": {
+      "delayed": {
+        "cells": {
+          "00": 192
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 0,
+          "lost": 0,
+          "lower": -0.022564579597,
+          "mean": 0.0,
+          "n": 192,
+          "sign_flip": 1.0,
+          "tied": 192,
+          "upper": 0.022564579597
+        },
+        "groups": {
+          "drop_max": 0.0,
+          "drop_min": 0.0,
+          "equal_weight": 0.0,
+          "grouped_tail": 1.0,
+          "groups": 8,
+          "negative": 0,
+          "positive": 0,
+          "tied": 8
+        },
+        "missing": 0,
+        "range": [
+          0.0,
+          0.0
+        ]
+      },
+      "first_eight": {
+        "cells": {
+          "00": 21,
+          "01": 171
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 171,
+          "lost": 0,
+          "lower": 0.83960429438,
+          "mean": 0.890625,
+          "n": 192,
+          "sign_flip": 6.6819117752e-52,
+          "tied": 21,
+          "upper": 0.94164570562
+        },
+        "groups": {
+          "drop_max": 0.89880952381,
+          "drop_min": 0.875,
+          "equal_weight": 0.890625,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          0.890625,
+          0.890625
+        ]
+      },
+      "form": {
+        "cells": {
+          "00": 21,
+          "01": 171
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 171,
+          "lost": 0,
+          "lower": 0.83960429438,
+          "mean": 0.890625,
+          "n": 192,
+          "sign_flip": 6.6819117752e-52,
+          "tied": 21,
+          "upper": 0.94164570562
+        },
+        "groups": {
+          "drop_max": 0.89880952381,
+          "drop_min": 0.875,
+          "equal_weight": 0.890625,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          0.890625,
+          0.890625
+        ]
+      },
+      "future_wrong": {
+        "cells": {
+          "00": 21,
+          "01": 171
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 171,
+          "lost": 0,
+          "lower": 0.83960429438,
+          "mean": 0.890625,
+          "n": 192,
+          "sign_flip": 6.6819117752e-52,
+          "tied": 21,
+          "upper": 0.94164570562
+        },
+        "groups": {
+          "drop_max": 0.89880952381,
+          "drop_min": 0.875,
+          "equal_weight": 0.890625,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          0.890625,
+          0.890625
+        ]
+      },
+      "resolved": {
+        "cells": {
+          "00": 21,
+          "01": 171
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 171,
+          "lost": 0,
+          "lower": 0.83960429438,
+          "mean": 0.890625,
+          "n": 192,
+          "sign_flip": 6.6819117752e-52,
+          "tied": 21,
+          "upper": 0.94164570562
+        },
+        "groups": {
+          "drop_max": 0.89880952381,
+          "drop_min": 0.875,
+          "equal_weight": 0.890625,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          0.890625,
+          0.890625
+        ]
+      },
+      "wrong": {
+        "cells": {
+          "00": 192
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 0,
+          "lost": 0,
+          "lower": -0.022564579597,
+          "mean": 0.0,
+          "n": 192,
+          "sign_flip": 1.0,
+          "tied": 192,
+          "upper": 0.022564579597
+        },
+        "groups": {
+          "drop_max": 0.0,
+          "drop_min": 0.0,
+          "equal_weight": 0.0,
+          "grouped_tail": 1.0,
+          "groups": 8,
+          "negative": 0,
+          "positive": 0,
+          "tied": 8
+        },
+        "missing": 0,
+        "range": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "source": {
+      "delayed": {
+        "cells": {
+          "00": 192
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 0,
+          "lost": 0,
+          "lower": -0.022564579597,
+          "mean": 0.0,
+          "n": 192,
+          "sign_flip": 1.0,
+          "tied": 192,
+          "upper": 0.022564579597
+        },
+        "groups": {
+          "drop_max": 0.0,
+          "drop_min": 0.0,
+          "equal_weight": 0.0,
+          "grouped_tail": 1.0,
+          "groups": 8,
+          "negative": 0,
+          "positive": 0,
+          "tied": 8
+        },
+        "missing": 0,
+        "range": [
+          0.0,
+          0.0
+        ]
+      },
+      "first_eight": {
+        "cells": {
+          "01": 192
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 192,
+          "lost": 0,
+          "lower": 0.95487084081,
+          "mean": 1.0,
+          "n": 192,
+          "sign_flip": 3.1861838223e-58,
+          "tied": 0,
+          "upper": 1.0
+        },
+        "groups": {
+          "drop_max": 1.0,
+          "drop_min": 1.0,
+          "equal_weight": 1.0,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          1.0,
+          1.0
+        ]
+      },
+      "form": {
+        "cells": {
+          "01": 191,
+          "11": 1
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 191,
+          "lost": 0,
+          "lower": 0.98302494605,
+          "mean": 0.99479166667,
+          "n": 192,
+          "sign_flip": 6.3723676445e-58,
+          "tied": 1,
+          "upper": 1.0065583873
+        },
+        "groups": {
+          "drop_max": 1.0,
+          "drop_min": 0.99404761905,
+          "equal_weight": 0.99479166667,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          0.99479166667,
+          0.99479166667
+        ]
+      },
+      "future_wrong": {
+        "cells": {
+          "01": 191,
+          "11": 1
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 191,
+          "lost": 0,
+          "lower": 0.98302494605,
+          "mean": 0.99479166667,
+          "n": 192,
+          "sign_flip": 6.3723676445e-58,
+          "tied": 1,
+          "upper": 1.0065583873
+        },
+        "groups": {
+          "drop_max": 1.0,
+          "drop_min": 0.99404761905,
+          "equal_weight": 0.99479166667,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          0.99479166667,
+          0.99479166667
+        ]
+      },
+      "resolved": {
+        "cells": {
+          "01": 192
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 192,
+          "lost": 0,
+          "lower": 0.95487084081,
+          "mean": 1.0,
+          "n": 192,
+          "sign_flip": 3.1861838223e-58,
+          "tied": 0,
+          "upper": 1.0
+        },
+        "groups": {
+          "drop_max": 1.0,
+          "drop_min": 1.0,
+          "equal_weight": 1.0,
+          "grouped_tail": 0.0078125,
+          "groups": 8,
+          "negative": 0,
+          "positive": 8,
+          "tied": 0
+        },
+        "missing": 0,
+        "range": [
+          1.0,
+          1.0
+        ]
+      },
+      "wrong": {
+        "cells": {
+          "00": 191,
+          "10": 1
+        },
+        "complete": 192,
+        "estimate": {
+          "alpha": 0.025,
+          "gained": 0,
+          "lost": 1,
+          "lower": -0.016975053945,
+          "mean": -0.0052083333333,
+          "n": 192,
+          "sign_flip": 1.0,
+          "tied": 191,
+          "upper": 0.0065583872783
+        },
+        "groups": {
+          "drop_max": 0.0,
+          "drop_min": -0.0059523809524,
+          "equal_weight": -0.0052083333333,
+          "grouped_tail": 1.0,
+          "groups": 8,
+          "negative": 1,
+          "positive": 0,
+          "tied": 7
+        },
+        "missing": 0,
+        "range": [
+          -0.0052083333333,
+          -0.0052083333333
+        ]
+      }
+    }
+  },
+  "models": [
+    "2.1.357",
+    "2.1.358"
+  ]
+}

@@ -1,0 +1,12 @@
+201	unrelated	-	G10 R1 L12	Guarding a parenthesized syntax form does not determine which star-suffixed names denote anonymous parameters.
+202	revise	request	G172 G208 R1 L28 L30	When a title already has a line buffer, returning that buffer alone omits the last segment. Append it before returning.
+203	revise	request	G36 G132 R2 L165 L168 L202	Limiting all readOnly annotations to OpenAPI would omit the requested property marker on ordinary computed fields. The new special case restricts the required list separately.
+204	revise	discussion	G70 G113 R17 R41 L69 L79	Blindly preferring the explicit signature can replace a resolved type with a forward reference. Defer to resolved hints in that case.
+205	revise	request	G100 R4 R9 B1924 L20 L45	The earlier two-type restriction would exclude the private API needed here. Private endpoints were already accepted by opening and only they may have the new associations.
+206	unrelated	-	G10 R1 L40	Selecting an interpreter for pip does not protect the positional argument list against mutation.
+207	unrelated	-	G73 R1 L43	Ignoring request mappings in a proxy integration does not determine an authorizer name derived from an ARN.
+208	pointer	-	G517 R1 L36 L283	Both implement configurable line placement. Preserving operator position does not determine whether to break before a JSX bracket.
+209	preserve	code	G9 G10 R1 B7277 L127 L149	Continue to tolerate a malformed do token with no arguments. Assuming that every do has three children would fail before producing the error expression.
+210	preserve	code	G29 G100 R1 B191 L22 L115	Keep field caches local to each subclass. Initializing a discriminator on a second subtype must not inherit the first subtype's fields.
+211	pointer	-	G56 R1 L56 L111	Both involve schema generation and references. Supporting inheritance leaves open how to obtain arguments for an unparameterized mapping.
+212	unrelated	-	G12 R1 L265	Null input to the composer does not define whether a date expression is valid in the sort clause.

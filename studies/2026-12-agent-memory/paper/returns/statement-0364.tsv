@@ -1,0 +1,23 @@
+364	R	1	Eager version handling avoids loading the full infrastructure.
+365	E	3	The GitHub release workflow changes.
+366	R	3	Returning None forced awkward checks and differed from the application lookup API.
+367	G	1	The action code should run locally.
+368	E	1	The test command crashes during parallel use.
+369	G	1	Rolling operations should retain attributes by default.
+370	E	1	The change concerns asynchronous use of a test case.
+371	G	21	Dataset replacement should keep accessors hidden.
+372	G	1	Allow selected Redis commands to retry on transient failure.
+373	G	1	Allow operations to specify the migration filename.
+374	R	4	Including standard error on failed execution aids debugging.
+375	R	3	The pagination changes aim to match the behavior of AWS.
+376	E	3	Documentation moves to docs.rs.
+377	R	3	The existing enumeration can supply the ordering for value descriptions.
+378	R	3	Losing the save flag bypassed field preparation and could store None as JSON null.
+379	R	4	Empty buckets leave the table header incomplete.
+380	R	12	The cost of changing the old system is hard to justify given its expected removal.
+381	R	3	Cosmetic changes should ease the eventual end of the deprecation.
+382	R	1	A new workflow broadens the range of geospatial library versions tested.
+383	E	1	The project consolidates package files.
+384	G	1	Retries must avoid releasing locks they do not own.
+385	E	1	Parallel coverage is documented and used.
+386	E	1	WebSocket disconnect codes become explicit.

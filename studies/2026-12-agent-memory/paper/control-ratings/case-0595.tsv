@@ -1,0 +1,18 @@
+595	unrelated	-	G222 L44 R1	Resuming after a missing page marker does not specify validation of multiple SET actions.
+596	unrelated	-	G20 L15 R1	Preserving quoted whitespace gives no credential presence check.
+597	unrelated	-	G377 L93 R1	Combining inferred types is separate from choosing which assignment is visible at an offset.
+598	unrelated	-	G11 L61 R1	Weak reference support does not define the validity of a coordinate collection.
+599	unrelated	-	G159 L110 R1	Unit literals used infix do not govern line breaks in superclass type application.
+600	preserve	request	G455 R3 L286 L316	The iterable component of an array is its value type. Mapping list of strings to an array of mixed values would lose the inferred element type.
+601	unrelated	-	G36 L48 R1	Role imports on a stream give no REST API permission configuration.
+602	pointer	-	G74 L8 R1	Decoder caching identifies the dispatch path but does not specify whether a registered NewType encoder takes precedence over its base.
+603	unrelated	-	G39 L80 R1	Selecting MultiIndex entries and allowing a sparse collection of datasets are different operations.
+604	preserve	code	G31 G61 B554 L74 L163 R1	Optional annotations require unwrapping for schema generation. Treating property returns as raw primitive types would bypass this handling for optional unions.
+605	unrelated	-	G8 L74 R1	Splitting parameter lists is independent of preserving case in object filters.
+606	unrelated	-	G188 L52 R1	Document language configuration does not determine where to insert a prolog.
+607	unrelated	-	G106 L42 R1	Parser lookbehind and mapping a byte to a source row use separate mechanisms.
+608	pointer	-	G9 L20 R1	Both phrase subcommand output but the help argument's fixed wording does not decide pluralization based on suggestion count.
+609	unrelated	-	G36 L38 R1	Making load balancer target groups unique does not determine retention for gateway logs.
+610	unrelated	-	G11 L10 R1	Suppressing output in quiet mode has no effect on required dictionary keys.
+611	preserve	discussion	G283 R98 R99 B1550 L52	A semicolon can introduce a separate parameters node in a call. Always terminating the call at the generator would reject a form already used by Base.
+612	unrelated	-	G81 L24 R1	Infix expression parsing does not determine when a constructor parameter needs val.

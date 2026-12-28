@@ -1,0 +1,754 @@
+{
+  "cases": 347,
+  "exclusions": {
+    "change_pp": {
+      "max": 1.520913,
+      "median": -2.59366,
+      "min": -3.021148
+    },
+    "delta": {
+      "max": 4,
+      "median": -9,
+      "min": -10
+    }
+  },
+  "jobs": 212,
+  "menus": 867,
+  "policies": {
+    "any_additional": {
+      "assignments": 89,
+      "changed": 315,
+      "changed_sensitive": 47,
+      "delta": -4,
+      "earlier": 77,
+      "extra_losses": 13,
+      "extra_wins": 10,
+      "gained_jobs": 11,
+      "losses": 22,
+      "lost_jobs": 17,
+      "missed_jobs": 7,
+      "new_jobs": 6,
+      "plus_jobs": 32,
+      "plus_pairs": 52,
+      "preserve": 115,
+      "project": {
+        "better": 6,
+        "equal_pp": -0.340881,
+        "omitted_pp": {
+          "max": -0.291545,
+          "median": -1.162791,
+          "min": -2.302632
+        },
+        "projects": 35,
+        "worse": 8
+      },
+      "relevant": 347,
+      "returns": 533,
+      "revise": 31,
+      "sensitive": 145,
+      "sensitive_hits": 65,
+      "union_jobs": 163,
+      "union_pairs": 225,
+      "unrated": 0,
+      "wins": 18
+    },
+    "any_all": {
+      "assignments": 86,
+      "changed": 210,
+      "changed_sensitive": 42,
+      "delta": -16,
+      "earlier": 75,
+      "extra_losses": 12,
+      "extra_wins": 6,
+      "gained_jobs": 6,
+      "losses": 25,
+      "lost_jobs": 15,
+      "missed_jobs": 6,
+      "new_jobs": 4,
+      "plus_jobs": 31,
+      "plus_pairs": 49,
+      "preserve": 103,
+      "project": {
+        "better": 3,
+        "equal_pp": -0.342906,
+        "omitted_pp": {
+          "max": -2.661597,
+          "median": -4.651163,
+          "min": -5.592105
+        },
+        "projects": 35,
+        "worse": 8
+      },
+      "relevant": 347,
+      "returns": 489,
+      "revise": 30,
+      "sensitive": 145,
+      "sensitive_hits": 53,
+      "union_jobs": 162,
+      "union_pairs": 222,
+      "unrated": 0,
+      "wins": 9
+    },
+    "any_paths": {
+      "assignments": 89,
+      "changed": 380,
+      "changed_sensitive": 58,
+      "delta": -9,
+      "earlier": 77,
+      "extra_losses": 12,
+      "extra_wins": 11,
+      "gained_jobs": 15,
+      "losses": 30,
+      "lost_jobs": 21,
+      "missed_jobs": 7,
+      "new_jobs": 7,
+      "plus_jobs": 33,
+      "plus_pairs": 54,
+      "preserve": 110,
+      "project": {
+        "better": 6,
+        "equal_pp": -3.858057,
+        "omitted_pp": {
+          "max": -0.380228,
+          "median": -2.616279,
+          "min": -4.220779
+        },
+        "projects": 35,
+        "worse": 10
+      },
+      "relevant": 347,
+      "returns": 483,
+      "revise": 31,
+      "sensitive": 145,
+      "sensitive_hits": 60,
+      "union_jobs": 164,
+      "union_pairs": 227,
+      "unrated": 0,
+      "wins": 21
+    },
+    "any_preserve": {
+      "assignments": 89,
+      "changed": 258,
+      "changed_sensitive": 38,
+      "delta": -10,
+      "earlier": 76,
+      "extra_losses": 13,
+      "extra_wins": 6,
+      "gained_jobs": 8,
+      "losses": 20,
+      "lost_jobs": 14,
+      "missed_jobs": 7,
+      "new_jobs": 4,
+      "plus_jobs": 30,
+      "plus_pairs": 48,
+      "preserve": 109,
+      "project": {
+        "better": 4,
+        "equal_pp": -0.86851,
+        "omitted_pp": {
+          "max": -1.140684,
+          "median": -2.906977,
+          "min": -3.947368
+        },
+        "projects": 35,
+        "worse": 8
+      },
+      "relevant": 347,
+      "returns": 508,
+      "revise": 30,
+      "sensitive": 145,
+      "sensitive_hits": 59,
+      "union_jobs": 161,
+      "union_pairs": 221,
+      "unrated": 0,
+      "wins": 10
+    },
+    "first": {
+      "assignments": 95,
+      "changed": 431,
+      "changed_sensitive": 69,
+      "delta": -6,
+      "earlier": 78,
+      "extra_losses": 18,
+      "extra_wins": 15,
+      "gained_jobs": 19,
+      "losses": 34,
+      "lost_jobs": 19,
+      "missed_jobs": 7,
+      "new_jobs": 10,
+      "plus_jobs": 36,
+      "plus_pairs": 52,
+      "preserve": 113,
+      "project": {
+        "better": 7,
+        "equal_pp": -2.088165,
+        "omitted_pp": {
+          "max": 0.380228,
+          "median": -1.744186,
+          "min": -2.922078
+        },
+        "projects": 35,
+        "worse": 9
+      },
+      "relevant": 347,
+      "returns": 499,
+      "revise": 28,
+      "sensitive": 145,
+      "sensitive_hits": 63,
+      "union_jobs": 167,
+      "union_pairs": 225,
+      "unrated": 0,
+      "wins": 28
+    },
+    "other_additional": {
+      "assignments": 88,
+      "changed": 303,
+      "changed_sensitive": 44,
+      "delta": -5,
+      "earlier": 76,
+      "extra_losses": 13,
+      "extra_wins": 9,
+      "gained_jobs": 10,
+      "losses": 22,
+      "lost_jobs": 17,
+      "missed_jobs": 7,
+      "new_jobs": 5,
+      "plus_jobs": 31,
+      "plus_pairs": 51,
+      "preserve": 114,
+      "project": {
+        "better": 6,
+        "equal_pp": -0.407326,
+        "omitted_pp": {
+          "max": -0.58309,
+          "median": -1.453488,
+          "min": -2.302632
+        },
+        "projects": 35,
+        "worse": 8
+      },
+      "relevant": 347,
+      "returns": 530,
+      "revise": 32,
+      "sensitive": 145,
+      "sensitive_hits": 64,
+      "union_jobs": 162,
+      "union_pairs": 224,
+      "unrated": 0,
+      "wins": 17
+    },
+    "other_all": {
+      "assignments": 85,
+      "changed": 226,
+      "changed_sensitive": 43,
+      "delta": -17,
+      "earlier": 74,
+      "extra_losses": 13,
+      "extra_wins": 6,
+      "gained_jobs": 6,
+      "losses": 26,
+      "lost_jobs": 16,
+      "missed_jobs": 7,
+      "new_jobs": 4,
+      "plus_jobs": 30,
+      "plus_pairs": 48,
+      "preserve": 102,
+      "project": {
+        "better": 3,
+        "equal_pp": -0.700049,
+        "omitted_pp": {
+          "max": -3.041825,
+          "median": -4.94186,
+          "min": -5.921053
+        },
+        "projects": 35,
+        "worse": 9
+      },
+      "relevant": 347,
+      "returns": 481,
+      "revise": 30,
+      "sensitive": 145,
+      "sensitive_hits": 52,
+      "union_jobs": 161,
+      "union_pairs": 221,
+      "unrated": 0,
+      "wins": 9
+    },
+    "other_paths": {
+      "assignments": 91,
+      "changed": 388,
+      "changed_sensitive": 62,
+      "delta": -5,
+      "earlier": 79,
+      "extra_losses": 11,
+      "extra_wins": 14,
+      "gained_jobs": 16,
+      "losses": 29,
+      "lost_jobs": 20,
+      "missed_jobs": 6,
+      "new_jobs": 8,
+      "plus_jobs": 35,
+      "plus_pairs": 58,
+      "preserve": 114,
+      "project": {
+        "better": 6,
+        "equal_pp": -3.823624,
+        "omitted_pp": {
+          "max": -0.380228,
+          "median": -1.453488,
+          "min": -2.960526
+        },
+        "projects": 35,
+        "worse": 10
+      },
+      "relevant": 347,
+      "returns": 488,
+      "revise": 30,
+      "sensitive": 145,
+      "sensitive_hits": 64,
+      "union_jobs": 166,
+      "union_pairs": 231,
+      "unrated": 0,
+      "wins": 24
+    },
+    "other_preserve": {
+      "assignments": 91,
+      "changed": 254,
+      "changed_sensitive": 37,
+      "delta": -9,
+      "earlier": 76,
+      "extra_losses": 12,
+      "extra_wins": 6,
+      "gained_jobs": 9,
+      "losses": 19,
+      "lost_jobs": 13,
+      "missed_jobs": 6,
+      "new_jobs": 5,
+      "plus_jobs": 32,
+      "plus_pairs": 49,
+      "preserve": 110,
+      "project": {
+        "better": 3,
+        "equal_pp": -1.080676,
+        "omitted_pp": {
+          "max": -1.520913,
+          "median": -2.616279,
+          "min": -3.947368
+        },
+        "projects": 35,
+        "worse": 8
+      },
+      "relevant": 347,
+      "returns": 507,
+      "revise": 30,
+      "sensitive": 145,
+      "sensitive_hits": 60,
+      "union_jobs": 163,
+      "union_pairs": 222,
+      "unrated": 0,
+      "wins": 10
+    },
+    "plain": {
+      "assignments": 95,
+      "changed": 0,
+      "changed_sensitive": 0,
+      "delta": 0,
+      "earlier": 79,
+      "extra_losses": 0,
+      "extra_wins": 0,
+      "gained_jobs": 0,
+      "losses": 0,
+      "lost_jobs": 0,
+      "missed_jobs": 0,
+      "new_jobs": 0,
+      "plus_jobs": 33,
+      "plus_pairs": 55,
+      "preserve": 119,
+      "project": {
+        "better": 0,
+        "equal_pp": 0.0,
+        "omitted_pp": {
+          "max": 0.0,
+          "median": 0.0,
+          "min": 0.0
+        },
+        "projects": 35,
+        "worse": 0
+      },
+      "relevant": 347,
+      "returns": 522,
+      "revise": 34,
+      "sensitive": 145,
+      "sensitive_hits": 69,
+      "union_jobs": 164,
+      "union_pairs": 228,
+      "unrated": 0,
+      "wins": 0
+    },
+    "plain_mean": {
+      "assignments": 97,
+      "changed": 178,
+      "changed_sensitive": 27,
+      "delta": 0,
+      "earlier": 81,
+      "extra_losses": 6,
+      "extra_wins": 7,
+      "gained_jobs": 11,
+      "losses": 13,
+      "lost_jobs": 9,
+      "missed_jobs": 3,
+      "new_jobs": 5,
+      "plus_jobs": 35,
+      "plus_pairs": 56,
+      "preserve": 119,
+      "project": {
+        "better": 5,
+        "equal_pp": 0.732562,
+        "omitted_pp": {
+          "max": 1.520913,
+          "median": 0.0,
+          "min": -1.623377
+        },
+        "projects": 35,
+        "worse": 4
+      },
+      "relevant": 347,
+      "returns": 508,
+      "revise": 33,
+      "sensitive": 145,
+      "sensitive_hits": 69,
+      "union_jobs": 166,
+      "union_pairs": 229,
+      "unrated": 0,
+      "wins": 13
+    },
+    "prior": {
+      "assignments": 93,
+      "changed": 429,
+      "changed_sensitive": 69,
+      "delta": -7,
+      "earlier": 78,
+      "extra_losses": 17,
+      "extra_wins": 15,
+      "gained_jobs": 19,
+      "losses": 35,
+      "lost_jobs": 21,
+      "missed_jobs": 7,
+      "new_jobs": 10,
+      "plus_jobs": 36,
+      "plus_pairs": 53,
+      "preserve": 112,
+      "project": {
+        "better": 7,
+        "equal_pp": -2.820765,
+        "omitted_pp": {
+          "max": 0.0,
+          "median": -2.034884,
+          "min": -3.246753
+        },
+        "projects": 35,
+        "worse": 9
+      },
+      "relevant": 347,
+      "returns": 520,
+      "revise": 27,
+      "sensitive": 145,
+      "sensitive_hits": 62,
+      "union_jobs": 167,
+      "union_pairs": 226,
+      "unrated": 0,
+      "wins": 28
+    },
+    "uniform": {
+      "assignments": 86.90895,
+      "earlier": 71.12619,
+      "losses": 35.684524,
+      "plus_jobs": 33.040774,
+      "plus_pairs": 51.129762,
+      "preserve": 105.992857,
+      "project": {
+        "better": 11,
+        "equal_pp": -4.686221,
+        "omitted_pp": {
+          "max": -2.914171,
+          "median": -3.759289,
+          "min": -4.628942
+        },
+        "projects": 35,
+        "worse": 17
+      },
+      "returns": 490.313095,
+      "revise": 28.20119,
+      "union_jobs": 164.040774,
+      "union_pairs": 224.129762,
+      "unrated": 0.0,
+      "wins": 22.677381
+    },
+    "widest": {
+      "assignments": 84,
+      "changed": 295,
+      "changed_sensitive": 50,
+      "delta": -12,
+      "earlier": 74,
+      "extra_losses": 13,
+      "extra_wins": 10,
+      "gained_jobs": 7,
+      "losses": 28,
+      "lost_jobs": 18,
+      "missed_jobs": 7,
+      "new_jobs": 5,
+      "plus_jobs": 31,
+      "plus_pairs": 52,
+      "preserve": 107,
+      "project": {
+        "better": 5,
+        "equal_pp": -2.976998,
+        "omitted_pp": {
+          "max": -2.661597,
+          "median": -3.478261,
+          "min": -4.276316
+        },
+        "projects": 35,
+        "worse": 10
+      },
+      "relevant": 347,
+      "returns": 464,
+      "revise": 37,
+      "sensitive": 145,
+      "sensitive_hits": 57,
+      "union_jobs": 162,
+      "union_pairs": 225,
+      "unrated": 0,
+      "wins": 16
+    }
+  },
+  "search": 173,
+  "search_jobs": 131,
+  "sensitive": 90,
+  "training": {
+    "any_additional": {
+      "assignments": 57,
+      "contributors": {
+        "max": 19,
+        "median": 11,
+        "min": 0
+      },
+      "jobs": {
+        "max": 56,
+        "median": 32,
+        "min": 0
+      },
+      "multiple_without_feedback": 24,
+      "n": {
+        "max": 72,
+        "median": 46,
+        "min": 0
+      },
+      "no_feedback": 38,
+      "opportunities": 73,
+      "owners": 19,
+      "releases": 53,
+      "training_releases": {
+        "max": 52,
+        "median": 33,
+        "min": 0
+      }
+    },
+    "any_all": {
+      "assignments": 312,
+      "contributors": {
+        "max": 37,
+        "median": 19,
+        "min": 0
+      },
+      "jobs": {
+        "max": 309,
+        "median": 137,
+        "min": 0
+      },
+      "multiple_without_feedback": 13,
+      "n": {
+        "max": 669,
+        "median": 261,
+        "min": 0
+      },
+      "no_feedback": 18,
+      "opportunities": 683,
+      "owners": 37,
+      "releases": 205,
+      "training_releases": {
+        "max": 205,
+        "median": 92,
+        "min": 0
+      }
+    },
+    "any_paths": {
+      "assignments": 103,
+      "contributors": {
+        "max": 28,
+        "median": 14,
+        "min": 0
+      },
+      "jobs": {
+        "max": 102,
+        "median": 51,
+        "min": 0
+      },
+      "multiple_without_feedback": 13,
+      "n": {
+        "max": 143,
+        "median": 80,
+        "min": 0
+      },
+      "no_feedback": 18,
+      "opportunities": 145,
+      "owners": 28,
+      "releases": 90,
+      "training_releases": {
+        "max": 89,
+        "median": 44,
+        "min": 0
+      }
+    },
+    "any_preserve": {
+      "assignments": 103,
+      "contributors": {
+        "max": 28,
+        "median": 14,
+        "min": 0
+      },
+      "jobs": {
+        "max": 102,
+        "median": 51,
+        "min": 0
+      },
+      "multiple_without_feedback": 13,
+      "n": {
+        "max": 143,
+        "median": 80,
+        "min": 0
+      },
+      "no_feedback": 18,
+      "opportunities": 145,
+      "owners": 28,
+      "releases": 90,
+      "training_releases": {
+        "max": 89,
+        "median": 44,
+        "min": 0
+      }
+    },
+    "other_additional": {
+      "assignments": 57,
+      "contributors": {
+        "max": 19,
+        "median": 10,
+        "min": 0
+      },
+      "jobs": {
+        "max": 56,
+        "median": 31,
+        "min": 0
+      },
+      "multiple_without_feedback": 34,
+      "n": {
+        "max": 72,
+        "median": 45,
+        "min": 0
+      },
+      "no_feedback": 58,
+      "opportunities": 73,
+      "owners": 19,
+      "releases": 53,
+      "training_releases": {
+        "max": 52,
+        "median": 32,
+        "min": 0
+      }
+    },
+    "other_all": {
+      "assignments": 312,
+      "contributors": {
+        "max": 36,
+        "median": 19,
+        "min": 0
+      },
+      "jobs": {
+        "max": 307,
+        "median": 137,
+        "min": 0
+      },
+      "multiple_without_feedback": 22,
+      "n": {
+        "max": 667,
+        "median": 260,
+        "min": 0
+      },
+      "no_feedback": 35,
+      "opportunities": 683,
+      "owners": 37,
+      "releases": 205,
+      "training_releases": {
+        "max": 203,
+        "median": 92,
+        "min": 0
+      }
+    },
+    "other_paths": {
+      "assignments": 103,
+      "contributors": {
+        "max": 27,
+        "median": 14,
+        "min": 0
+      },
+      "jobs": {
+        "max": 101,
+        "median": 51,
+        "min": 0
+      },
+      "multiple_without_feedback": 30,
+      "n": {
+        "max": 142,
+        "median": 80,
+        "min": 0
+      },
+      "no_feedback": 49,
+      "opportunities": 145,
+      "owners": 28,
+      "releases": 90,
+      "training_releases": {
+        "max": 88,
+        "median": 44,
+        "min": 0
+      }
+    },
+    "other_preserve": {
+      "assignments": 103,
+      "contributors": {
+        "max": 27,
+        "median": 14,
+        "min": 0
+      },
+      "jobs": {
+        "max": 101,
+        "median": 51,
+        "min": 0
+      },
+      "multiple_without_feedback": 30,
+      "n": {
+        "max": 142,
+        "median": 80,
+        "min": 0
+      },
+      "no_feedback": 49,
+      "opportunities": 145,
+      "owners": 28,
+      "releases": 90,
+      "training_releases": {
+        "max": 88,
+        "median": 44,
+        "min": 0
+      }
+    }
+  }
+}

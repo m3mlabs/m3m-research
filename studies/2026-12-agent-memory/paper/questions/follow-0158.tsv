@@ -1,0 +1,5 @@
+158	12650.34	I	-	E	12654.3	-	-	-	-	The user explicitly allows that a surprising result might be intentional. The patch explains how it arose.
+158	12651.3	X	-	-	-	-	-	-	12652.1	Asks about the validity of the input tag syntax. A reader corrects the expectation of trailing whitespace.
+159	12741.1	R	-	Z	-	-	-	12741.1	-	Reports not knowing why detach was needed and links that to the solution. The call is present in black.py before the review at 38385727 line 674.
+160	12745.1	R	-	E	12746.1	-	-	-	-	Unsure why configuration and input paths have different checks. The team decides on the stronger check.
+161	12793.17	I	-	V	12794.6	-	-	-	-	Uncertain whether the behavior of the command line is intended. A reply provisionally favors its output.

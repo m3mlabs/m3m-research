@@ -1,0 +1,25 @@
+# Can a new maintainer find the reason in the existing record?
+
+This study follows [the earlier review and implementation study](forward.md). A statement can be absent from a prompt, visible somewhere in an archive, returned in the reader’s tools, understood and applied correctly. Those are different observations. Keep search, file reads, Git and ordinary guidance available. Measure whether the added handoff changes a decision or gives bad advice.
+
+## Three questions
+
+1. **Do agents volunteer handoffs?** Re-examine the archived reviews and implementation sessions independently. Distinguish the usual plugin guidance from a user invitation. Match the clients on the same change, inherited state and task. Count persistent records and real write attempts separately. Exclude help, quoted commands and hypothetical messages. A refused write is an attempt. Keep controls, repeated work, the one-task diagnostic and shared omissions separate. The native clients and models are coupled.
+2. **What would be lost in a checkout?** Follow a new sample of production work and inspect the original public discussions. A reproducible sample cannot tell us what was never recorded in any accessible system. Describe the missing sources, not a percentage of all private decisions.
+3. **If a full review is searchable, is there still any advantage to an explicit link or an explanation?** Deliberately revisit the positive Click example. The earlier reviewers’ answers form an unusually good archive, including the exact solution. Test the strongest search alternative with those answers available to every reader. This is a mechanism check on one selected case. Freeze all new conditions and grading rules before collecting any outcomes.
+
+## Draw and screen
+
+The [draw](../log_lab/frame.py) uses the 2024 first-parent history at the pinned tips. Require an edit to a production Python file and one identifiable pull request in the merge subject. Rank by a fixed hash of the commit ID within project. Take 24 pytest and 12 attrs changes. This creates a mix of very different projects. Report both strata separately. Comments, later edits and model outcomes do not determine the draw. The operator has seen the sampled titles, including any that refer to one another, and the previous projects’ aggregate follow-up counts.
+
+For each change, inspect the pre-merge PR discussion and the earlier files. Include linked issue evidence where the contemporaneous record identifies it. Preserve document URLs, timestamps, exclusions and hashes. Exclude bot messages, blank reviews, material added later and edits with uncertain dates from the strict assessment. Distinguish a lack of dated evidence from an affirmative decision not to write. A current issue description with an update after the cutoff does not establish the earlier text.
+
+Record at most one substantive point per change, its basis, the practical consequence and the likely place a maintainer would need it. Prefer a concrete compatibility constraint, rejected alternative, non-obvious dependency or test condition. Do not count praise, line edits already resolved without a lasting consequence, ordinary restatements of the patch or guesses about maintainers’ motives. For each selected constraint check the current source, tests, docs and Git, including the full merge history. Classify the strongest surviving evidence. A behavior appearing in a test can leave its motivation undocumented. A rationale that would merely be nice to know does not establish a need for memory.
+
+Freeze these choices before screening later work. Then follow all 36 changes for 180 days. Inspect the next first-parent changes using paths, subjects and relevant diffs. Include return to a dependency in another file, explicit changes of mind, and work that does not recur. Keep the earliest qualifying **decision** per origin. Deduplicate later tasks. Check what the later request discloses and what can be inferred from its parent before using any later explanation as evidence. Separate existing searchable discussion from facts that have disappeared altogether. Count negative, untested and uncertain observations. Keep any exploratory extensions separate.
+
+## What would change the next investment?
+
+If the archived text is routinely found and applied, treat ordinary search as sufficient for those tasks. If a pointer works about as well as a reason, prioritize surfacing the right reference. If readers see the original evidence but miss the implication, investigate the wording, validation and selection of the constraint. If a verified reason still fails, inspect follow-through and testing. A rare costly failure warrants its own impact analysis. A regression test failing locally establishes affected behavior, not how many people were affected or the economic cost.
+
+Use public repositories, local disposable stores and private study records. Never expose the evaluator’s files to the clients. Keep credentials and raw service responses out of published results. The experiments have no visible time or token countdown and authorize no paid overage.

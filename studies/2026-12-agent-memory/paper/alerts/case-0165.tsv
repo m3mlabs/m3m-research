@@ -1,0 +1,12 @@
+165	preserve	code	G8 G20 R1 B878 L240	Await simulator reset in the new structure tests. Starting the next simulation immediately could race the previous run.
+166	unrelated	-	G8 R1 L356	Exponentiation does not determine the polarity or timing of reset.
+167	unrelated	-	G8 R1 L48	Parsing a repeated question mark operator is separate from recognizing anonymous type parameters.
+168	preserve	code	G9 G19 R1 B3934 L363	Preserve a copy in override mode while adding conflict dropping. Returning the original dictionary would alias source attributes.
+169	unrelated	-	G9 R1 L33	Inferring iterable element types does not determine database path permissions.
+170	revise	request	G36 R13 R34 L36	Comparing against the hard-coded commercial partition drops a valid government subscription. Construct the destination with the actual partition.
+171	pointer	-	G169 R1 L182	Both infer line position from neighboring tokens. The position of a statement body does not choose the side of a conditional operator.
+172	unrelated	-	G198 R1 L8	Line breaks in an if statement and semicolons in a class signature are independent.
+173	unrelated	-	G10 R1 L75	Allowing underscores in binary input does not set power semantics.
+174	preserve	code	G33 G36 R1 B6631 B6633 L195 L196	Preserve the error path for a bare equals in a checked atom. Unconditionally turning operators into identifiers would accept malformed input.
+175	unrelated	-	G251 R1 L413	Ordering imports for their side effects has no bearing on conditional type operators.
+176	pointer	-	G214 G229 R1 L173 L196	Both distinguish an original token from its name in the syntax tree. How to present word operators does not decide which macro path segment gets a new kind.

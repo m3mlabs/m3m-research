@@ -1,0 +1,3 @@
+204	17113.1	I	-	P	17115.1	-	-	-	-	The answer explains copying Dataset behavior in the released change. The writer seeks confirmation about correctness and a separate follow-up fixes recursion.
+204	17129.3	T	-	-	-	-	-	-	-	The reviewer is querying disabled tests in the fix being proposed.
+204	17131.3	X	-	-	-	-	-	-	-	The design reasons sought concern Satpy storing nested DataArrays. The thread includes an older limitation of xarray in the answer.

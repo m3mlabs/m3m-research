@@ -1,0 +1,16 @@
+49	unrelated	-	G20 R1 L138	Coordinate ordering after combination does not define ownership of a child passed to a tree constructor.
+50	unrelated	-	G276 R1 L9	Overriding a flag with multiple values is independent of propagating a version into subcommands.
+51	unrelated	-	G17 R1 L81	Passing parametrized values to explicit examples does not constrain aliases of private constructor parameters.
+52	preserve	code	G36 R1 B234 L30	Query the deployed function by its configured physical name. Deriving it from the service, stage and key again would miss custom names.
+53	unrelated	-	G24 R1 L8	An empty group error has no relevance to accepting unordered collections of names on drop.
+54	preserve	code	G56 G67 R1 B6016 L207 L211	A missing atom in an incomplete function must leave an error node, otherwise signature lookbehind can fail before issuing the diagnostic.
+55	pointer	-	G13 R1 L11	Escaping metadata for the same shell does not distinguish how many catch-all arguments the generator emits.
+56	unrelated	-	G42 R1 L22	A substring buffer used in diagnostics does not determine whether field access creates a quoted node.
+57	unrelated	-	G20 R1 L123	Reporting invalid asynchronous tests has no bearing on endpoints of a uniform random variate.
+58	unrelated	-	G49 R1 L22	The type of a sum of weights does not constrain whether a merged attribute mapping is copied.
+59	unrelated	-	G99 R1 L73	Isolating cached strategies between threads does not determine when to signal that a test ran no examples.
+60	unrelated	-	G9 R1 L9	Recursion in a deferred strategy and correspondence of attribute names to constructor keywords have different failure conditions.
+61	preserve	code	G91 G100 R1 B353 L20 L38	Process each set element through the existing typed conversion and schema generator so that primitive literal values and their allowed list are preserved.
+62	unrelated	-	G8 R1 L22	The choice of inline representation for data is independent of ownership of merged attributes.
+63	unrelated	-	G10 R1 L99	Ordering output for stateful calls does not determine the lifetime of cache entries between threads.
+64	unrelated	-	G49 R1 L202	Arithmetic on boolean weights gives no policy for copying children of a tree node.

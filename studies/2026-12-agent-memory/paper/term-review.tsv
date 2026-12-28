@@ -1,0 +1,21 @@
+number	basis	assessment
+1	acceptance	The later issue comment gives acceptance criteria for the JSON key and array. The code selects the key and the test checks its shape.
+2	proposal	A route rule with an optional controller exception was proposed. The rule and test use that switch.
+3	proposal	A contributor suggested a named option to skip default values. The option and enabled case appear on both sides.
+4	proposal	The discussion distinguishes a string macro terminal from general macro names. The new code and example recognize it.
+5	proposal	A proposal names the retention count and gives its default. The implementation and test both look up that option.
+6	proposal	The same proposal separately defines the cleanup policy. The new reader and mock use that name.
+7	mixed	The proposed class argument reaches both code and tests. The suggested default is false while the implementation defaults to true.
+8	proposal	A class may serialize all or a tuple of named properties. The implementation and tests cover both cases.
+9	proposal	The thread recommends a keyword allowing enum validation to be disabled. The test passes false to the new argument.
+10	external	The discussion refers to a provider property. The implementation and example both use the same property.
+11	example	A sample configuration from a deployment problem uses the same tracing flag and true setting. It does not approve a new project default.
+12	example	The same sample names the logging level and illustrates the setting used in the later change.
+13	example	The sample supplies the group name but its surrounding mapping differs from the eventual list in production and tests.
+14	mixed	The proposed string conversion helper anticipates the name and purpose. The proposed calling forms differ from the accepted one.
+15	external	A reported manual configuration lists an action for stream metadata, carried into production and tests.
+16	external	The same report lists the shard enumeration action. The identifier occurs in both later files.
+17	external	The discussion distinguishes a consumer action from permissions on the stream. The patch and test use it.
+18	proposal	The current thread discusses a Boolean named switch. The change and regression exercise both choices.
+19	convention	The thread says expansion counts positive. Documentation and a test comment explain the sign. This match is not a public Python binding.
+20	proposal	Diagnostic output exposes the configuration name and another comment sketches a conditional using it. The implementation and tests exercise the flag.

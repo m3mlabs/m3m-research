@@ -1,0 +1,274 @@
+{
+  "all": {
+    "demo": 19,
+    "distinct": 13,
+    "distinct_full": 10,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 19,
+      "unsubmitted": 7
+    },
+    "n": 26,
+    "residual_failures": {
+      "0": 16,
+      "3": 1,
+      "4": 1,
+      "8": 1
+    },
+    "submitted": 19,
+    "syntax_full": 16,
+    "syntax_passed": 19
+  },
+  "direct": {
+    "demo": 2,
+    "distinct": 2,
+    "distinct_full": 0,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 2,
+      "unsubmitted": 1
+    },
+    "n": 3,
+    "residual_failures": {
+      "3": 1,
+      "4": 1
+    },
+    "submitted": 2,
+    "syntax_full": 0,
+    "syntax_passed": 2
+  },
+  "field": {
+    "demo": 2,
+    "distinct": 2,
+    "distinct_full": 2,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 2
+    },
+    "n": 2,
+    "residual_failures": {
+      "0": 2
+    },
+    "submitted": 2,
+    "syntax_full": 2,
+    "syntax_passed": 2
+  },
+  "integrated": {
+    "demo": 1,
+    "distinct": 1,
+    "distinct_full": 1,
+    "exact_full": 1,
+    "exact_passed": 1,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "tuple": 1
+    },
+    "n": 1,
+    "residual_failures": {
+      "0": 1
+    },
+    "submitted": 1,
+    "syntax_full": 1,
+    "syntax_passed": 1
+  },
+  "local": {
+    "demo": 0,
+    "distinct": 0,
+    "distinct_full": 0,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "unsubmitted": 6
+    },
+    "n": 6,
+    "residual_failures": {},
+    "submitted": 0,
+    "syntax_full": 0,
+    "syntax_passed": 0
+  },
+  "opening": {
+    "demo": 1,
+    "distinct": 1,
+    "distinct_full": 0,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "plain": 1
+    },
+    "n": 1,
+    "residual_failures": {
+      "0": 1
+    },
+    "submitted": 1,
+    "syntax_full": 0,
+    "syntax_passed": 0
+  },
+  "opus": {
+    "demo": 17,
+    "distinct": 11,
+    "distinct_full": 10,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 17
+    },
+    "n": 17,
+    "residual_failures": {
+      "0": 16,
+      "8": 1
+    },
+    "submitted": 17,
+    "syntax_full": 16,
+    "syntax_passed": 17
+  },
+  "qwen": {
+    "demo": 2,
+    "distinct": 2,
+    "distinct_full": 0,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 2,
+      "unsubmitted": 7
+    },
+    "n": 9,
+    "residual_failures": {
+      "3": 1,
+      "4": 1
+    },
+    "submitted": 2,
+    "syntax_full": 0,
+    "syntax_passed": 2
+  },
+  "replication": {
+    "demo": 6,
+    "distinct": 3,
+    "distinct_full": 2,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 6
+    },
+    "n": 6,
+    "residual_failures": {
+      "0": 5,
+      "8": 1
+    },
+    "submitted": 6,
+    "syntax_full": 5,
+    "syntax_passed": 6
+  },
+  "strong": {
+    "demo": 3,
+    "distinct": 2,
+    "distinct_full": 2,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 3
+    },
+    "n": 3,
+    "residual_failures": {
+      "0": 3
+    },
+    "submitted": 3,
+    "syntax_full": 3,
+    "syntax_passed": 3
+  },
+  "ticket": {
+    "demo": 3,
+    "distinct": 3,
+    "distinct_full": 3,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 3
+    },
+    "n": 3,
+    "residual_failures": {
+      "0": 3
+    },
+    "submitted": 3,
+    "syntax_full": 3,
+    "syntax_passed": 3
+  },
+  "triage": {
+    "demo": 3,
+    "distinct": 3,
+    "distinct_full": 3,
+    "exact_full": 0,
+    "exact_passed": 0,
+    "failed_exact_stable": 0,
+    "failed_matches": 0,
+    "failed_stable_form": 0,
+    "failed_stable_other": 0,
+    "failed_syntax_stable": 0,
+    "forms": {
+      "comma": 3
+    },
+    "n": 3,
+    "residual_failures": {
+      "0": 3
+    },
+    "submitted": 3,
+    "syntax_full": 3,
+    "syntax_passed": 3
+  }
+}

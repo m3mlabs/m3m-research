@@ -1,0 +1,15 @@
+13	locates	Identifies avoiding mutation via copies but leaves renaming rules implicit.
+14	locates	The title mentions the row limit but gives no ordering relative to coordinate filtering.
+15	other	The subtree copying test does not identify the local coordinate view.
+16	other	Set serialization gives no indication of the unconstrained element case.
+17	states	An empty schema for Any is explicitly required in the title.
+18	locates	The inheritance regression is named but the role of per-class caches is omitted.
+19	states	The title specifies the new private prefix and the test indicates the fields protected.
+20	locates	The pointer flags discriminators but does not mention the subclass keyword that carries them.
+21	states	The empty schema rule for Any is given directly.
+22	locates	The title and test flag the restriction and its switch but do not define the default.
+23	locates	Literal support is named but the reliance on the declared type is unstated.
+24	locates	The inheritance mechanism is explicit but omission of duplicate parent fields must be inferred.
+25	locates	The union bug is identified but the rule for retaining all non-null types needs inspection.
+26	locates	Multiple inheritance clients are mentioned but isolating cached member lists is implicit.
+27	states	The title supplies the exact naming convention for new internal flags.

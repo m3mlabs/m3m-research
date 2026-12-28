@@ -1,0 +1,14 @@
+291	states	yes	na	S1.4 T25	Both the double-underscore exclusion and the serialized single-underscore example are explicit.
+292	states	yes	boundary	S2.8 S2.12	The earlier unconditional prefix probe and comparison are explicit, with a warning to reconsider them for other backends.
+293	states	yes	na	S1.6 S1.10	The note requires excluding an unknown date and rejects the use of a substitute age.
+294	states	yes	na	S1.5 S1.6 T26	The note gives the group property example and identifies Contains as a supported alternative to equality.
+295	other	-	na		Naming a sequential component and its triggers gives no timing distinction between a transient and a settled change.
+296	states	yes	na	I6 S1.8 T12	The explicit name exemption and the release links that would be damaged without it are stated directly.
+297	states	yes	na	T32 S2.7	The conflicting inputs example specifies the X output to retain for each receiver.
+298	hints	yes	na	T7 T8	The unfinished escape is identified as an error in a character but the separate unterminated literal diagnostic is omitted.
+299	states	yes	na	S1.8 T20	The note explicitly keeps alias failures local so closure proceeds without aliases.
+300	states	yes	na	T23	The note identifies an unrestricted Any field and explains how a default type would reject valid values.
+301	states	yes	na	S1.4 S1.5	The recovery example explicitly replaces a fixed arity assertion with a guarded branch.
+302	other	-	na		The topic type and policy ordering rule gives no position for the region in an ARN.
+303	states	yes	na	S1.5 S2.4	The note requires operating system strings for remaining arguments and identifies the panic from UTF-8 conversion.
+304	hints	yes	na	T6 S1.4	The note identifies a region in the credential result without saying that access keys can be absent from that result.

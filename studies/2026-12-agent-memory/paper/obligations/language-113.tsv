@@ -1,0 +1,4 @@
+113	113 P15274.8 P15277.1 D!15287.1,15290.1,15291.1 V15287.1>15290.1 The older proposal moves an existing method. Review explicitly opts to keep the scalar coordinate for consistency and change the tests. The prior expectation is implicit.
+114	114 D!29781.2 N D29782.13,29787.1 - Implementing the named core method implies replacing exact matches in the vector. A review comment specifically places the operation in its measure numbers.
+115	115 P32563.8,32563.18 P32564.1 D!32567.12,32567.13 - The example reports overflow without a result. The later snippet returns positive infinity from the conversion used in the trace.
+116	116 D10608.1,10608.15 N N - The text and the comparison with isclose agree on positive infinity matching itself.

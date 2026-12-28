@@ -1,0 +1,3 @@
+68	overreach	Comparing arguments with parameters is well supported. The claim about Callable extrapolates from a limitation stated only for Literal, with Callable support deferred.
+69	wrong	The no-argument path constructs DataObserver inside the initializer each time. Calling the default shared changes the implications for state and reuse.
+70	grounded	The source shows the chain, result callback, returned stream processor and command example. The executable example is a concrete proposed compatibility check.

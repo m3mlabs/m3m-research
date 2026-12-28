@@ -1,0 +1,8 @@
+31	evidence	1	na	3	Removing a makes the solve work. The traceback already requests the x argument at the very line identified in comment 3.
+32	evidence	1	na	0	The complete stack narrows the exception to b_term after the first base lookup. The issue names only the solver and the two accesses are adjacent.
+33	approach	1	na	1	Seed the existing NASTY_FLOATS table with subnormals because they are rare rather than impossible. No special-value change was prescribed.
+34	logistics	1	na	0	The only comment concerns dropping a milestone.
+35	choice	1	open	3	Consider raising on invalid angular momentum inputs instead of returning zero. The second reply leaves both options open and the third identifies a missing perimeter check.
+36	choice	3	open	3	Keep negative noncommuting exponentials in the numerator returned by as_numer_denom. Fixing order solely in simplify would leave this behavior broken.
+37	approach	3	na	3	Move the existing quantile method up to GroupBy to share it instead of introducing a separate DatasetGroupBy method.
+38	choice	1	yes	1	Preserve one as a possible result for betavariate while excluding it for random. The existing joint branch leaves a tempting shared fix. The reply explicitly calls for separation.

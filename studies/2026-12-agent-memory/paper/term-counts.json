@@ -1,0 +1,7129 @@
+{
+  "all": {
+    "files": 2059,
+    "many_prior": 1373,
+    "n": 2168,
+    "partial": 4,
+    "projects": 72,
+    "stages": {
+      "absent": {
+        "tasks": 231,
+        "terms": 403
+      },
+      "after_issue": {
+        "tasks": 181,
+        "terms": 299
+      },
+      "archive": {
+        "tasks": 4,
+        "terms": 6
+      },
+      "archive_after_issue": {
+        "tasks": 1,
+        "terms": 3
+      },
+      "archive_alone": {
+        "tasks": 1,
+        "terms": 3
+      },
+      "archive_alone_old": {
+        "tasks": 0,
+        "terms": 0
+      },
+      "archive_alone_top": {
+        "tasks": 0,
+        "terms": 0
+      },
+      "archive_old": {
+        "tasks": 2,
+        "terms": 2
+      },
+      "archive_top": {
+        "tasks": 3,
+        "terms": 3
+      },
+      "current_discussion_alone": {
+        "tasks": 14,
+        "terms": 17
+      },
+      "discussion": {
+        "tasks": 37,
+        "terms": 45
+      },
+      "first_later": {
+        "tasks": 60,
+        "terms": 69
+      },
+      "git": {
+        "tasks": 32,
+        "terms": 34
+      },
+      "git_alone": {
+        "tasks": 15,
+        "terms": 15
+      },
+      "issue": {
+        "tasks": 63,
+        "terms": 84
+      },
+      "issue_and_no_git": {
+        "tasks": 55,
+        "terms": 70
+      },
+      "missing": {
+        "tasks": 171,
+        "terms": 278
+      },
+      "no_match": {
+        "tasks": 126,
+        "terms": 205
+      },
+      "not_git": {
+        "tasks": 220,
+        "terms": 369
+      },
+      "only_substrings": {
+        "tasks": 1,
+        "terms": 1
+      },
+      "shared": {
+        "tasks": 1289,
+        "terms": 5799
+      }
+    },
+    "with_archive": 2111,
+    "with_issue_comments": 1398
+  },
+  "complete": {
+    "files": 2055,
+    "many_prior": 1371,
+    "n": 2164,
+    "partial": 0,
+    "projects": 72,
+    "stages": {
+      "absent": {
+        "tasks": 231,
+        "terms": 403
+      },
+      "after_issue": {
+        "tasks": 181,
+        "terms": 299
+      },
+      "archive": {
+        "tasks": 4,
+        "terms": 6
+      },
+      "archive_after_issue": {
+        "tasks": 1,
+        "terms": 3
+      },
+      "archive_alone": {
+        "tasks": 1,
+        "terms": 3
+      },
+      "archive_alone_old": {
+        "tasks": 0,
+        "terms": 0
+      },
+      "archive_alone_top": {
+        "tasks": 0,
+        "terms": 0
+      },
+      "archive_old": {
+        "tasks": 2,
+        "terms": 2
+      },
+      "archive_top": {
+        "tasks": 3,
+        "terms": 3
+      },
+      "current_discussion_alone": {
+        "tasks": 14,
+        "terms": 17
+      },
+      "discussion": {
+        "tasks": 37,
+        "terms": 45
+      },
+      "first_later": {
+        "tasks": 60,
+        "terms": 69
+      },
+      "git": {
+        "tasks": 32,
+        "terms": 34
+      },
+      "git_alone": {
+        "tasks": 15,
+        "terms": 15
+      },
+      "issue": {
+        "tasks": 63,
+        "terms": 84
+      },
+      "issue_and_no_git": {
+        "tasks": 55,
+        "terms": 70
+      },
+      "missing": {
+        "tasks": 171,
+        "terms": 278
+      },
+      "no_match": {
+        "tasks": 126,
+        "terms": 205
+      },
+      "not_git": {
+        "tasks": 220,
+        "terms": 369
+      },
+      "only_substrings": {
+        "tasks": 1,
+        "terms": 1
+      },
+      "shared": {
+        "tasks": 1288,
+        "terms": 5796
+      }
+    },
+    "with_archive": 2107,
+    "with_issue_comments": 1395
+  },
+  "large": {
+    "files": 1326,
+    "many_prior": 1373,
+    "n": 1373,
+    "partial": 2,
+    "projects": 37,
+    "stages": {
+      "absent": {
+        "tasks": 117,
+        "terms": 209
+      },
+      "after_issue": {
+        "tasks": 92,
+        "terms": 157
+      },
+      "archive": {
+        "tasks": 3,
+        "terms": 5
+      },
+      "archive_after_issue": {
+        "tasks": 1,
+        "terms": 3
+      },
+      "archive_alone": {
+        "tasks": 1,
+        "terms": 3
+      },
+      "archive_alone_old": {
+        "tasks": 0,
+        "terms": 0
+      },
+      "archive_alone_top": {
+        "tasks": 0,
+        "terms": 0
+      },
+      "archive_old": {
+        "tasks": 2,
+        "terms": 2
+      },
+      "archive_top": {
+        "tasks": 2,
+        "terms": 2
+      },
+      "current_discussion_alone": {
+        "tasks": 7,
+        "terms": 10
+      },
+      "discussion": {
+        "tasks": 22,
+        "terms": 28
+      },
+      "first_later": {
+        "tasks": 30,
+        "terms": 37
+      },
+      "git": {
+        "tasks": 19,
+        "terms": 21
+      },
+      "git_alone": {
+        "tasks": 7,
+        "terms": 7
+      },
+      "issue": {
+        "tasks": 34,
+        "terms": 40
+      },
+      "issue_and_no_git": {
+        "tasks": 30,
+        "terms": 31
+      },
+      "missing": {
+        "tasks": 89,
+        "terms": 143
+      },
+      "no_match": {
+        "tasks": 65,
+        "terms": 103
+      },
+      "not_git": {
+        "tasks": 112,
+        "terms": 188
+      },
+      "only_substrings": {
+        "tasks": 1,
+        "terms": 1
+      },
+      "shared": {
+        "tasks": 803,
+        "terms": 3480
+      }
+    },
+    "with_archive": 1373,
+    "with_issue_comments": 915
+  },
+  "projects": {
+    "absinthe-graphql/absinthe": {
+      "files": 10,
+      "many_prior": 0,
+      "n": 10,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 6,
+          "terms": 24
+        }
+      },
+      "with_archive": 9,
+      "with_issue_comments": 7
+    },
+    "adobe/elixir-styler": {
+      "files": 17,
+      "many_prior": 0,
+      "n": 17,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 6,
+          "terms": 9
+        }
+      },
+      "with_archive": 16,
+      "with_issue_comments": 7
+    },
+    "aio-libs/aiohttp": {
+      "files": 8,
+      "many_prior": 0,
+      "n": 8,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 5,
+          "terms": 15
+        }
+      },
+      "with_archive": 7,
+      "with_issue_comments": 8
+    },
+    "alteryx/woodwork": {
+      "files": 6,
+      "many_prior": 1,
+      "n": 6,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 4,
+          "terms": 23
+        }
+      },
+      "with_archive": 6,
+      "with_issue_comments": 0
+    },
+    "apiflask/apiflask": {
+      "files": 9,
+      "many_prior": 0,
+      "n": 9,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 7,
+          "terms": 25
+        }
+      },
+      "with_archive": 9,
+      "with_issue_comments": 5
+    },
+    "apollographql/apollo-rs": {
+      "files": 0,
+      "many_prior": 0,
+      "n": 9,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 0,
+          "terms": 0
+        }
+      },
+      "with_archive": 8,
+      "with_issue_comments": 3
+    },
+    "apple/swift-argument-parser": {
+      "files": 14,
+      "many_prior": 0,
+      "n": 15,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 6
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 5
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 5
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 5
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 6
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 8,
+          "terms": 26
+        }
+      },
+      "with_archive": 14,
+      "with_issue_comments": 5
+    },
+    "apple/swift-syntax": {
+      "files": 4,
+      "many_prior": 0,
+      "n": 4,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 3,
+          "terms": 4
+        }
+      },
+      "with_archive": 4,
+      "with_issue_comments": 4
+    },
+    "argoproj/argo": {
+      "files": 19,
+      "many_prior": 10,
+      "n": 19,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "after_issue": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "not_git": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 15,
+          "terms": 70
+        }
+      },
+      "with_archive": 19,
+      "with_issue_comments": 14
+    },
+    "babel/minify": {
+      "files": 7,
+      "many_prior": 0,
+      "n": 7,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 1,
+          "terms": 1
+        }
+      },
+      "with_archive": 7,
+      "with_issue_comments": 6
+    },
+    "clap-rs/clap": {
+      "files": 33,
+      "many_prior": 19,
+      "n": 38,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 12,
+          "terms": 24
+        }
+      },
+      "with_archive": 38,
+      "with_issue_comments": 25
+    },
+    "cli/cli": {
+      "files": 15,
+      "many_prior": 0,
+      "n": 15,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 6,
+          "terms": 16
+        },
+        "after_issue": {
+          "tasks": 6,
+          "terms": 11
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 5
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 5
+        },
+        "missing": {
+          "tasks": 5,
+          "terms": 10
+        },
+        "no_match": {
+          "tasks": 4,
+          "terms": 8
+        },
+        "not_git": {
+          "tasks": 6,
+          "terms": 16
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 15,
+          "terms": 220
+        }
+      },
+      "with_archive": 14,
+      "with_issue_comments": 15
+    },
+    "dart-lang/pub-dev": {
+      "files": 15,
+      "many_prior": 2,
+      "n": 21,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 3,
+          "terms": 4
+        },
+        "after_issue": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 8,
+          "terms": 40
+        }
+      },
+      "with_archive": 20,
+      "with_issue_comments": 11
+    },
+    "decorators-squad/eo-yaml": {
+      "files": 1,
+      "many_prior": 0,
+      "n": 1,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 0,
+          "terms": 0
+        }
+      },
+      "with_archive": 0,
+      "with_issue_comments": 1
+    },
+    "devexpress/devextreme-react": {
+      "files": 10,
+      "many_prior": 0,
+      "n": 10,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 10,
+          "terms": 54
+        }
+      },
+      "with_archive": 9,
+      "with_issue_comments": 4
+    },
+    "doctrine/migrations": {
+      "files": 1,
+      "many_prior": 0,
+      "n": 1,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 1,
+          "terms": 12
+        }
+      },
+      "with_archive": 0,
+      "with_issue_comments": 0
+    },
+    "dprint/dprint-plugin-typescript": {
+      "files": 0,
+      "many_prior": 9,
+      "n": 28,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 0,
+          "terms": 0
+        }
+      },
+      "with_archive": 27,
+      "with_issue_comments": 11
+    },
+    "dtolnay/cxx": {
+      "files": 1,
+      "many_prior": 0,
+      "n": 1,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 1,
+          "terms": 1
+        }
+      },
+      "with_archive": 0,
+      "with_issue_comments": 0
+    },
+    "elastic/curator": {
+      "files": 13,
+      "many_prior": 0,
+      "n": 13,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 3,
+          "terms": 8
+        },
+        "after_issue": {
+          "tasks": 3,
+          "terms": 7
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 7
+        },
+        "no_match": {
+          "tasks": 2,
+          "terms": 6
+        },
+        "not_git": {
+          "tasks": 3,
+          "terms": 7
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 12,
+          "terms": 68
+        }
+      },
+      "with_archive": 12,
+      "with_issue_comments": 8
+    },
+    "ember-cli/eslint-plugin-ember": {
+      "files": 28,
+      "many_prior": 12,
+      "n": 28,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 5,
+          "terms": 9
+        },
+        "after_issue": {
+          "tasks": 3,
+          "terms": 4
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "discussion": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 4,
+          "terms": 4
+        },
+        "issue_and_no_git": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "not_git": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 21,
+          "terms": 138
+        }
+      },
+      "with_archive": 27,
+      "with_issue_comments": 17
+    },
+    "eslint/eslint": {
+      "files": 11,
+      "many_prior": 3,
+      "n": 11,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 5,
+          "terms": 19
+        }
+      },
+      "with_archive": 10,
+      "with_issue_comments": 9
+    },
+    "fhir/sushi": {
+      "files": 124,
+      "many_prior": 107,
+      "n": 125,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 18,
+          "terms": 26
+        },
+        "after_issue": {
+          "tasks": 15,
+          "terms": 21
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 7,
+          "terms": 10
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 4,
+          "terms": 5
+        },
+        "issue_and_no_git": {
+          "tasks": 4,
+          "terms": 4
+        },
+        "missing": {
+          "tasks": 15,
+          "terms": 21
+        },
+        "no_match": {
+          "tasks": 9,
+          "terms": 11
+        },
+        "not_git": {
+          "tasks": 18,
+          "terms": 25
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 100,
+          "terms": 522
+        }
+      },
+      "with_archive": 123,
+      "with_issue_comments": 46
+    },
+    "getmoto/moto": {
+      "files": 123,
+      "many_prior": 103,
+      "n": 123,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 13,
+          "terms": 27
+        },
+        "after_issue": {
+          "tasks": 8,
+          "terms": 18
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 8,
+          "terms": 9
+        },
+        "issue_and_no_git": {
+          "tasks": 8,
+          "terms": 8
+        },
+        "missing": {
+          "tasks": 8,
+          "terms": 18
+        },
+        "no_match": {
+          "tasks": 6,
+          "terms": 15
+        },
+        "not_git": {
+          "tasks": 13,
+          "terms": 26
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 91,
+          "terms": 537
+        }
+      },
+      "with_archive": 122,
+      "with_issue_comments": 81
+    },
+    "google/yamlfmt": {
+      "files": 15,
+      "many_prior": 0,
+      "n": 15,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 8,
+          "terms": 22
+        },
+        "after_issue": {
+          "tasks": 7,
+          "terms": 21
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 7,
+          "terms": 21
+        },
+        "no_match": {
+          "tasks": 7,
+          "terms": 18
+        },
+        "not_git": {
+          "tasks": 7,
+          "terms": 21
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 11,
+          "terms": 94
+        }
+      },
+      "with_archive": 14,
+      "with_issue_comments": 14
+    },
+    "gradleup/shadow": {
+      "files": 11,
+      "many_prior": 7,
+      "n": 20,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 9,
+          "terms": 26
+        }
+      },
+      "with_archive": 20,
+      "with_issue_comments": 14
+    },
+    "hdmf-dev/hdmf": {
+      "files": 15,
+      "many_prior": 1,
+      "n": 15,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 11,
+          "terms": 38
+        }
+      },
+      "with_archive": 13,
+      "with_issue_comments": 1
+    },
+    "helm/helm": {
+      "files": 51,
+      "many_prior": 37,
+      "n": 51,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 8,
+          "terms": 10
+        },
+        "after_issue": {
+          "tasks": 8,
+          "terms": 8
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "issue_and_no_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "missing": {
+          "tasks": 8,
+          "terms": 8
+        },
+        "no_match": {
+          "tasks": 6,
+          "terms": 6
+        },
+        "not_git": {
+          "tasks": 8,
+          "terms": 10
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 38,
+          "terms": 126
+        }
+      },
+      "with_archive": 50,
+      "with_issue_comments": 45
+    },
+    "horike37/serverless-step-functions": {
+      "files": 18,
+      "many_prior": 0,
+      "n": 18,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 5,
+          "terms": 6
+        },
+        "after_issue": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "issue_and_no_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "not_git": {
+          "tasks": 5,
+          "terms": 5
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 15,
+          "terms": 127
+        }
+      },
+      "with_archive": 17,
+      "with_issue_comments": 13
+    },
+    "hylo-lang/hylo": {
+      "files": 6,
+      "many_prior": 9,
+      "n": 27,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 5,
+          "terms": 17
+        }
+      },
+      "with_archive": 26,
+      "with_issue_comments": 13
+    },
+    "hypothesisworks/hypothesis": {
+      "files": 51,
+      "many_prior": 38,
+      "n": 52,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 41,
+          "terms": 163
+        }
+      },
+      "with_archive": 51,
+      "with_issue_comments": 40
+    },
+    "i18next/i18next-parser": {
+      "files": 9,
+      "many_prior": 0,
+      "n": 9,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 7,
+          "terms": 21
+        }
+      },
+      "with_archive": 8,
+      "with_issue_comments": 8
+    },
+    "intel/rohd": {
+      "files": 34,
+      "many_prior": 20,
+      "n": 36,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 11,
+          "terms": 17
+        },
+        "after_issue": {
+          "tasks": 11,
+          "terms": 17
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 4,
+          "terms": 4
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 11,
+          "terms": 17
+        },
+        "no_match": {
+          "tasks": 9,
+          "terms": 13
+        },
+        "not_git": {
+          "tasks": 11,
+          "terms": 17
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 28,
+          "terms": 134
+        }
+      },
+      "with_archive": 35,
+      "with_issue_comments": 12
+    },
+    "ipython/traitlets": {
+      "files": 8,
+      "many_prior": 0,
+      "n": 8,
+      "partial": 1,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 5,
+          "terms": 8
+        }
+      },
+      "with_archive": 7,
+      "with_issue_comments": 6
+    },
+    "jetbrains/exposed": {
+      "files": 6,
+      "many_prior": 0,
+      "n": 6,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 3
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 3
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 4,
+          "terms": 10
+        }
+      },
+      "with_archive": 5,
+      "with_issue_comments": 3
+    },
+    "jhillyerd/enmime": {
+      "files": 7,
+      "many_prior": 0,
+      "n": 7,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 3,
+          "terms": 13
+        }
+      },
+      "with_archive": 6,
+      "with_issue_comments": 6
+    },
+    "jhump/protoreflect": {
+      "files": 13,
+      "many_prior": 0,
+      "n": 14,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 8,
+          "terms": 42
+        }
+      },
+      "with_archive": 13,
+      "with_issue_comments": 6
+    },
+    "jimhester/lintr": {
+      "files": 16,
+      "many_prior": 5,
+      "n": 16,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "after_issue": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "no_match": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "not_git": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 10,
+          "terms": 51
+        }
+      },
+      "with_archive": 14,
+      "with_issue_comments": 9
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "files": 11,
+      "many_prior": 0,
+      "n": 11,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "after_issue": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "no_match": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "not_git": {
+          "tasks": 5,
+          "terms": 7
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 11,
+          "terms": 82
+        }
+      },
+      "with_archive": 10,
+      "with_issue_comments": 0
+    },
+    "julialang/juliasyntax.jl": {
+      "files": 37,
+      "many_prior": 17,
+      "n": 37,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 6,
+          "terms": 10
+        },
+        "after_issue": {
+          "tasks": 6,
+          "terms": 7
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "missing": {
+          "tasks": 5,
+          "terms": 6
+        },
+        "no_match": {
+          "tasks": 4,
+          "terms": 5
+        },
+        "not_git": {
+          "tasks": 6,
+          "terms": 9
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 21,
+          "terms": 80
+        }
+      },
+      "with_archive": 36,
+      "with_issue_comments": 21
+    },
+    "microsoft/kiota": {
+      "files": 65,
+      "many_prior": 53,
+      "n": 65,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 10,
+          "terms": 18
+        },
+        "after_issue": {
+          "tasks": 9,
+          "terms": 16
+        },
+        "archive": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive_top": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 3,
+          "terms": 4
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 9,
+          "terms": 16
+        },
+        "no_match": {
+          "tasks": 7,
+          "terms": 11
+        },
+        "not_git": {
+          "tasks": 10,
+          "terms": 17
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 60,
+          "terms": 359
+        }
+      },
+      "with_archive": 64,
+      "with_issue_comments": 44
+    },
+    "mozilla/nunjucks": {
+      "files": 8,
+      "many_prior": 0,
+      "n": 8,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 5,
+          "terms": 19
+        }
+      },
+      "with_archive": 7,
+      "with_issue_comments": 5
+    },
+    "mpmath/mpmath": {
+      "files": 18,
+      "many_prior": 5,
+      "n": 18,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 6,
+          "terms": 8
+        }
+      },
+      "with_archive": 18,
+      "with_issue_comments": 9
+    },
+    "neurodatawithoutborders/pynwb": {
+      "files": 28,
+      "many_prior": 14,
+      "n": 29,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 3,
+          "terms": 6
+        },
+        "after_issue": {
+          "tasks": 3,
+          "terms": 6
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 6
+        },
+        "no_match": {
+          "tasks": 3,
+          "terms": 4
+        },
+        "not_git": {
+          "tasks": 3,
+          "terms": 6
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 22,
+          "terms": 90
+        }
+      },
+      "with_archive": 28,
+      "with_issue_comments": 17
+    },
+    "nix-community/nixpkgs-fmt": {
+      "files": 0,
+      "many_prior": 0,
+      "n": 2,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 0,
+          "terms": 0
+        }
+      },
+      "with_archive": 2,
+      "with_issue_comments": 2
+    },
+    "pallets/click": {
+      "files": 18,
+      "many_prior": 11,
+      "n": 18,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 12,
+          "terms": 30
+        }
+      },
+      "with_archive": 18,
+      "with_issue_comments": 13
+    },
+    "pallets/flask": {
+      "files": 5,
+      "many_prior": 0,
+      "n": 5,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 5,
+          "terms": 11
+        }
+      },
+      "with_archive": 5,
+      "with_issue_comments": 3
+    },
+    "paustint/soql-parser-js": {
+      "files": 11,
+      "many_prior": 0,
+      "n": 11,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 6,
+          "terms": 19
+        }
+      },
+      "with_archive": 10,
+      "with_issue_comments": 1
+    },
+    "phoenixframework/phoenix": {
+      "files": 5,
+      "many_prior": 0,
+      "n": 5,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 4,
+          "terms": 16
+        }
+      },
+      "with_archive": 4,
+      "with_issue_comments": 5
+    },
+    "phpactor/phpactor": {
+      "files": 43,
+      "many_prior": 45,
+      "n": 64,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 9,
+          "terms": 15
+        },
+        "after_issue": {
+          "tasks": 9,
+          "terms": 15
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 9,
+          "terms": 15
+        },
+        "no_match": {
+          "tasks": 9,
+          "terms": 15
+        },
+        "not_git": {
+          "tasks": 9,
+          "terms": 15
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 30,
+          "terms": 220
+        }
+      },
+      "with_archive": 63,
+      "with_issue_comments": 35
+    },
+    "platers/obsidian-linter": {
+      "files": 109,
+      "many_prior": 92,
+      "n": 109,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 7,
+          "terms": 11
+        },
+        "after_issue": {
+          "tasks": 6,
+          "terms": 9
+        },
+        "archive": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive_top": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 6,
+          "terms": 9
+        },
+        "no_match": {
+          "tasks": 6,
+          "terms": 9
+        },
+        "not_git": {
+          "tasks": 7,
+          "terms": 10
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 35,
+          "terms": 159
+        }
+      },
+      "with_archive": 108,
+      "with_issue_comments": 100
+    },
+    "projectevergreen/wcc": {
+      "files": 5,
+      "many_prior": 0,
+      "n": 5,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 4,
+          "terms": 18
+        }
+      },
+      "with_archive": 5,
+      "with_issue_comments": 1
+    },
+    "psf/black": {
+      "files": 10,
+      "many_prior": 0,
+      "n": 10,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 7,
+          "terms": 16
+        }
+      },
+      "with_archive": 10,
+      "with_issue_comments": 9
+    },
+    "pyccel/pyccel": {
+      "files": 14,
+      "many_prior": 9,
+      "n": 14,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 7,
+          "terms": 15
+        }
+      },
+      "with_archive": 12,
+      "with_issue_comments": 3
+    },
+    "pydata/xarray": {
+      "files": 77,
+      "many_prior": 69,
+      "n": 77,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 45,
+          "terms": 136
+        }
+      },
+      "with_archive": 77,
+      "with_issue_comments": 52
+    },
+    "pypa/setuptools": {
+      "files": 4,
+      "many_prior": 0,
+      "n": 4,
+      "partial": 1,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 4,
+          "terms": 8
+        }
+      },
+      "with_archive": 4,
+      "with_issue_comments": 3
+    },
+    "pyqtgraph/pyqtgraph": {
+      "files": 5,
+      "many_prior": 0,
+      "n": 5,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 2,
+          "terms": 5
+        }
+      },
+      "with_archive": 5,
+      "with_issue_comments": 3
+    },
+    "pytest-dev/pytest": {
+      "files": 71,
+      "many_prior": 54,
+      "n": 71,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 6,
+          "terms": 9
+        },
+        "after_issue": {
+          "tasks": 4,
+          "terms": 5
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "discussion": {
+          "tasks": 3,
+          "terms": 4
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "issue_and_no_git": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 6,
+          "terms": 8
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 46,
+          "terms": 163
+        }
+      },
+      "with_archive": 70,
+      "with_issue_comments": 55
+    },
+    "pytest-dev/pytest-xdist": {
+      "files": 4,
+      "many_prior": 0,
+      "n": 4,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 3,
+          "terms": 9
+        }
+      },
+      "with_archive": 3,
+      "with_issue_comments": 4
+    },
+    "python-attrs/attrs": {
+      "files": 25,
+      "many_prior": 10,
+      "n": 25,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 4,
+          "terms": 4
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "issue_and_no_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 4,
+          "terms": 4
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 18,
+          "terms": 54
+        }
+      },
+      "with_archive": 24,
+      "with_issue_comments": 20
+    },
+    "raphlinus/pulldown-cmark": {
+      "files": 10,
+      "many_prior": 2,
+      "n": 10,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 0,
+          "terms": 0
+        }
+      },
+      "with_archive": 9,
+      "with_issue_comments": 3
+    },
+    "s-knibbs/dataclasses-jsonschema": {
+      "files": 23,
+      "many_prior": 6,
+      "n": 23,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 10,
+          "terms": 14
+        },
+        "after_issue": {
+          "tasks": 5,
+          "terms": 6
+        },
+        "archive": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "current_discussion_alone": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "discussion": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 6,
+          "terms": 8
+        },
+        "issue_and_no_git": {
+          "tasks": 6,
+          "terms": 8
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "not_git": {
+          "tasks": 10,
+          "terms": 14
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 15,
+          "terms": 56
+        }
+      },
+      "with_archive": 22,
+      "with_issue_comments": 5
+    },
+    "sanctuary-js/sanctuary": {
+      "files": 8,
+      "many_prior": 1,
+      "n": 8,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 8,
+          "terms": 30
+        }
+      },
+      "with_archive": 8,
+      "with_issue_comments": 4
+    },
+    "scalameta/scalameta": {
+      "files": 54,
+      "many_prior": 39,
+      "n": 54,
+      "partial": 1,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 24,
+          "terms": 62
+        }
+      },
+      "with_archive": 53,
+      "with_issue_comments": 26
+    },
+    "scikit-build/scikit-build-core": {
+      "files": 6,
+      "many_prior": 0,
+      "n": 6,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 3
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 5,
+          "terms": 33
+        }
+      },
+      "with_archive": 5,
+      "with_issue_comments": 3
+    },
+    "semantic-release/semantic-release": {
+      "files": 10,
+      "many_prior": 0,
+      "n": 10,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 8,
+          "terms": 22
+        }
+      },
+      "with_archive": 9,
+      "with_issue_comments": 6
+    },
+    "serverless/serverless": {
+      "files": 116,
+      "many_prior": 104,
+      "n": 117,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 30,
+          "terms": 81
+        },
+        "after_issue": {
+          "tasks": 20,
+          "terms": 51
+        },
+        "archive": {
+          "tasks": 1,
+          "terms": 3
+        },
+        "archive_after_issue": {
+          "tasks": 1,
+          "terms": 3
+        },
+        "archive_alone": {
+          "tasks": 1,
+          "terms": 3
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 3,
+          "terms": 5
+        },
+        "discussion": {
+          "tasks": 9,
+          "terms": 13
+        },
+        "first_later": {
+          "tasks": 11,
+          "terms": 14
+        },
+        "git": {
+          "tasks": 14,
+          "terms": 16
+        },
+        "git_alone": {
+          "tasks": 7,
+          "terms": 7
+        },
+        "issue": {
+          "tasks": 11,
+          "terms": 21
+        },
+        "issue_and_no_git": {
+          "tasks": 8,
+          "terms": 14
+        },
+        "missing": {
+          "tasks": 20,
+          "terms": 42
+        },
+        "no_match": {
+          "tasks": 12,
+          "terms": 28
+        },
+        "not_git": {
+          "tasks": 25,
+          "terms": 65
+        },
+        "only_substrings": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "shared": {
+          "tasks": 103,
+          "terms": 656
+        }
+      },
+      "with_archive": 117,
+      "with_issue_comments": 96
+    },
+    "sphinx-doc/sphinx": {
+      "files": 22,
+      "many_prior": 12,
+      "n": 22,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 5,
+          "terms": 5
+        },
+        "after_issue": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "issue_and_no_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "no_match": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "not_git": {
+          "tasks": 4,
+          "terms": 4
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 14,
+          "terms": 37
+        }
+      },
+      "with_archive": 22,
+      "with_issue_comments": 14
+    },
+    "stac-utils/pystac": {
+      "files": 20,
+      "many_prior": 5,
+      "n": 20,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "after_issue": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 18,
+          "terms": 58
+        }
+      },
+      "with_archive": 19,
+      "with_issue_comments": 8
+    },
+    "sympy/sympy": {
+      "files": 450,
+      "many_prior": 437,
+      "n": 450,
+      "partial": 1,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 7,
+          "terms": 10
+        },
+        "after_issue": {
+          "tasks": 4,
+          "terms": 6
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 2,
+          "terms": 2
+        },
+        "discussion": {
+          "tasks": 4,
+          "terms": 4
+        },
+        "first_later": {
+          "tasks": 2,
+          "terms": 3
+        },
+        "git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "issue_and_no_git": {
+          "tasks": 3,
+          "terms": 3
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 4
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 6,
+          "terms": 9
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 188,
+          "terms": 524
+        }
+      },
+      "with_archive": 449,
+      "with_issue_comments": 328
+    },
+    "systemd/mkosi": {
+      "files": 4,
+      "many_prior": 0,
+      "n": 4,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "no_match": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "not_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 4,
+          "terms": 4
+        }
+      },
+      "with_archive": 3,
+      "with_issue_comments": 1
+    },
+    "theacodes/nox": {
+      "files": 17,
+      "many_prior": 3,
+      "n": 17,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 4,
+          "terms": 6
+        },
+        "after_issue": {
+          "tasks": 4,
+          "terms": 6
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "discussion": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 3,
+          "terms": 5
+        },
+        "no_match": {
+          "tasks": 3,
+          "terms": 5
+        },
+        "not_git": {
+          "tasks": 4,
+          "terms": 6
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 16,
+          "terms": 80
+        }
+      },
+      "with_archive": 16,
+      "with_issue_comments": 15
+    },
+    "vyperlang/vyper": {
+      "files": 17,
+      "many_prior": 2,
+      "n": 17,
+      "partial": 0,
+      "projects": 1,
+      "stages": {
+        "absent": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "after_issue": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "archive": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_after_issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_alone_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_old": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "archive_top": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "current_discussion_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "discussion": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "first_later": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "git_alone": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "issue_and_no_git": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "missing": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "no_match": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "not_git": {
+          "tasks": 1,
+          "terms": 1
+        },
+        "only_substrings": {
+          "tasks": 0,
+          "terms": 0
+        },
+        "shared": {
+          "tasks": 7,
+          "terms": 18
+        }
+      },
+      "with_archive": 16,
+      "with_issue_comments": 7
+    }
+  }
+}

@@ -1,0 +1,382 @@
+project,event,date,commit,title,origins,shared,files
+black,1,2024-01-11,b7c3a9fedd4cfcc6a6a88aacc7b0f599b63d4716,Docs: Add note on `--exclude` about possibly verbose regex (#4145),4,,1
+black,2,2024-01-17,9a331d606f3fd60cac19bfbfc3f98cbe8be2517d,fix: Don't allow unparenthesizing walruses (#4155),4,4,3
+black,3,2024-01-19,7f60f3dbd7d2d36011fbae6c140b35802932952b,Update using_black_with_other_tools.md to ensure flake8 configuration examples are consistant (#4157),4,,1
+black,4,2024-01-20,995e4ada14d63a9bec39c5fc83275d0e49742618,Fix unnecessary nesting when wrapping long dict (#4135),4,4,3
+black,5,2024-01-22,6f3fb78444655f883780dcc19349226833c677c1,Bump actions/cache from 3 to 4 (#4162),4,,1
+black,6,2024-01-22,8fe602b1fa91dc6db682d1dba79a8a7341597271,fix pathlib exception handling with symlinks (#4161),4,4,4
+black,7,2024-01-25,59b9d858a30de56801e84c31f57b53337c61647c,Create the 2024 stable style (#4106),4,4,71
+black,8,2024-01-25,a5196e6f1f450e4c8da0e514e01873a0cc1e1a3c,fix: Don't normalize whitespace before fmt:skip comments (#4146),4 5,4 5,4
+black,9,2024-01-25,f7d552d9b7bd33f43edd0867757c27b1aa36c651,Remove reference (#4169),4 5,,5
+black,10,2024-01-25,17f7f297efd29a9b4187af8420e88ca156c1d221,Simplify code in lines.py (#4167),4 5,4 5,1
+black,11,2024-01-26,7d789469ed947022f183962b823f5862511272ac,Describe 2024 module docstring more accurately (#4168),4 5,4 5,1
+black,12,2024-01-26,bccec8adfbed2bbc24c0859e8758d5e7809d42b7,Show warning on invalid toml configuration (#4165),4 5,4 5,4
+black,13,2024-01-26,4f47cac1925a2232892ceae438e2c62f81517714,Add --unstable flag (#4096),4 5,4 5,23
+black,14,2024-01-26,0e6e46b9eb45f5a22062fe84c2c2ff46bd0d738e,Prepare release 24.1.0 (#4170),4 5,4 5,4
+black,15,2024-01-26,659c29a41c7c686687aef21f57b95bcfa236b03b,New changelog,4 5,4 5,1
+black,16,2024-01-26,ed770ba4dd50c419148a0fca2b43937a7447e1f9,Fix cache file length (#4176),4 5,4 5,4
+black,17,2024-01-27,1607e9ab20ad550cf940482d0d361ca31fc03189,Fix missing space in option description (#4182),4 5,,1
+black,18,2024-01-27,8bf04549ffd276a1bad6eb110e66e6557ee630d9,Consistently add trailing comma on typed parameters (#4164),4 5,4 5,7
+black,19,2024-01-28,79fc1158a98281dac798feb14b8fddb4051e4a42,chore: ignore node_modules (produced by a pre-commit check) (#4184),4 5,,1
+black,20,2024-01-28,e026c93888f91a47a9c9f4e029f3eb07d96375e6,Prepare release 24.1.1 (#4186),4 5,4 5,3
+black,21,2024-01-28,0b4364b7e38356428565fceb706a76ebf9a373e5,Add new release template,4 5,4 5,1
+black,22,2024-01-28,d919746fae2ba47442fc33699a5569fa04db305d,Swallow warnings when performing AST checks (#4189),4 5,4 5,2
+black,23,2024-01-29,177e306363b9da5fcef621d15c205453ad1cfc74,Bump pypa/cibuildwheel from 2.16.2 to 2.16.4 (#4191),4 5,,1
+black,24,2024-01-29,2bc5ce8ae1f1ad52909b4656444c1e9988e23cab,feat: add schema and validate-pyproject support (#4181),4 5,4 5,11
+black,25,2024-01-29,8912a333213cd11b676d1fe0879a5abd55d393e9,Bump peter-evans/create-or-update-comment from 3.1.0 to 4.0.0 (#4192),4 5,,1
+black,26,2024-01-29,d6e11ca399ff46d30279b88d71f2c0bf0036de59,Bump peter-evans/find-comment from 2.4.0 to 3.0.0 (#4190),4 5,,1
+black,27,2024-01-31,cca3c0fd9f7f1097b93f0f14c08b1b8cd0103929,Test that preview/unstable features are documented (#4187),4 5,,2
+black,28,2024-02-01,24c9c01e910eb566223961b00d3e2c3602c99a23,fix: minor issue with schemastore part of script (#4195),4 5,,1
+black,29,2024-02-02,2623269dab4de9d47750b1a8af5ae44240e13cf6,Ignore pyproject.toml missing tool.black section (#4204),4 5,4 5,4
+black,30,2024-02-02,9728b8e9b8720b5e401249c077e32de46a479161,Move hug_parens_with_braces_and_square_brackets into the unstable style (#4198),4 5,4 5,5
+black,31,2024-02-02,632f44bd68b818cbc9dfd57e7485f0e5c3863b76,docs: Refactor pycodestyle/Flake8 compatibility docs (#4194),4 5,,10
+black,32,2024-02-05,a08b480a2f39fb4fc7b210d8b450e33d3879f77d,Bump pypa/cibuildwheel from 2.16.4 to 2.16.5 (#4212),4 5,,1
+black,33,2024-02-05,3e80de3447dee272e9977ab58b1560a669b7b848,Bump furo from 2023.9.10 to 2024.1.29 in /docs (#4211),4 5,,1
+black,34,2024-02-05,7edb50f5a0afc56bb648dc14640ced144366b43a,fix: additional newline added to docstring when the previous line length is less than the line length limit minus 1 (#4185),4 5,4 5,6
+black,35,2024-02-05,32230e6f5c4bc6bb5c469451e15f3f54d9884b51,fix: bug where the doublestar operation had inconsistent formatting. (#4154),4 5,4 5,6
+black,36,2024-02-07,dab37a6a1117d690d683121edc4d7c8fb8dd75a7,Remove redundant parentheses in `case` statement `if` guards (#4214),4 5,4 5,6
+black,37,2024-02-11,a20100395cf6179a81289452efad1d8e72b19682,Simplify check for symlinks that resolve outside root (#4221),4 5,,3
+black,38,2024-02-12,23dfc5b2c3b0694a8c27e58e28439591976aaf94,Fix ignoring input files for symlink reasons (#4222),4 5,4 5,4
+black,39,2024-02-12,35e97769190d8c8fe94d9ea2d70d7d88b22a2642,Bump pre-commit/action from 3.0.0 to 3.0.1 (#4225),4 5,,1
+black,40,2024-02-12,8af439407c051d55f3221cc93795d20bd9af49c9,fix: Don't remove comments along with parens (#4218),4 5,4 5,3
+black,41,2024-02-12,6fdf8a4af28071ed1d079c01122b34c5d587207a,Prepare release 24.2.0 (#4226),4 5,4 5,3
+black,42,2024-02-12,d1d4fc58d3b744db35ac832cddf1d076ba5f5e7f,Add new release template (#4228),4 5,4 5,1
+black,43,2024-02-26,ea66d40dd7f1eaa20256e6fccaf6d7b853ccc541,Update empty line documentation (#4239),4 5,,1
+black,44,2024-02-26,899002399a26348198612503ce6ca2fc298551a6,Remove usage of `pkg_resources` in `docs/conf.py` (#4251),4 5,,1
+black,45,2024-02-28,0f18001abfe50b078317395e77508b151e271624,chore: Refactor `delimiter_split()` (#4257),4 5 9,5,1
+black,46,2024-02-28,d0287e1f7558d97e6c0ebd6dc5bcb5b970e2bf8c,Make trailing comma logic more concise (#4202),4 5 9,5,2
+black,47,2024-03-01,e4bfedbec2e8b10cc6b7b31442478f05db0ce06d,fix: Don't move comments while splitting delimiters (#4248),4 5 9,4 5,3
+black,48,2024-03-03,f03ee113c9f3dfeb477f2d4247bfb7de2e5f465c,Ensure `blib2to3.pygram` is initialized before use (#4224),4 5 9,,1
+black,49,2024-03-10,6af7d1109693c4ad3af08ecbc34649c232b47a6d,Fix AST safety check false negative (#4270),4 5 9,4 5,4
+black,50,2024-03-13,e5510afc06cd238cd0cba4095283943a870a7e7b,update plugin url for Thonny (#4259),4 5 8 9,,1
+black,51,2024-03-13,719e67462c80574c81a96faa144886de6da84489,Fix 4227: Improve documentation for --quiet --check (#4236),4 5 8 9,4 5 8,2
+black,52,2024-03-13,1abcffc81816257985678f08c61584ed4287f22a,Use regex where we ignore case on windows (#4252),4 5 8 9,8,1
+black,53,2024-03-15,7b5a657285f38126bf28483478bbd9ea928077ec,Fix --line-ranges behavior when ranges are at EOF (#4273),4 5 8 9,4 5 8,6
+black,54,2024-03-15,f00093672628d212b8965a8993cee8bedf5fe9b8,Fix catastrophic performance in lines_with_leading_tabs_expanded() (#4278),4 5 8 9,4 5 8,3
+black,55,2024-03-15,552baf822992936134cbd31a38f69c8cfe7c0f05,Prepare release 24.3.0 (#4279),4 5 8 9,4 5 8,3
+black,56,2024-03-15,8332a75e82db143d33f1b873a572bb209675f8a7,Add new change template,4 5 8 9,4 5 8,1
+black,57,2024-03-16,f78b15712addca7a79233431c5b98d8e1871a687,Fix formatting for `if` clauses in `match-case` blocks (#4269),4 5 8 9,4 5 8,7
+black,58,2024-03-18,97993f997fe01cf565924072e4915126cdb86ed2,Bump pypa/cibuildwheel from 2.16.5 to 2.17.0 (#4283),4 5 8 9,,1
+black,59,2024-03-20,bf1195612c00b008ea67ea0472ae527956eb66fe,Fix two logging calls in the test helper (#4286),4 5 8 9,,1
+black,60,2024-03-21,c9d2635b55d03cd125465cd6d7477e6c3cb8fba3,Remove mocking from tests (#4287),4 5 8 9,8,1
+black,61,2024-03-23,13bd0925eb347926399a5bcb8b70853549f3da07,fix: Stop moving multiline strings to a new line unless inside brackets (#4289),4 5 8 9,4 5 8,3
+black,62,2024-03-23,836acad86371578527408a4c8f968cde1302e130,Improve AST safety check (#4290),4 5 8 9,4 5 8,3
+black,63,2024-04-01,c8f1a5542c257491e1e093b1404481ece7f7e02c,[pre-commit.ci] pre-commit autoupdate (#4297),4 5 8 9,,1
+black,64,2024-04-05,3383f531bc25955eebb2644ba5b389413bd10219,GitHub Action: Allow reading version from pyproject.toml (#4294),4 5 8 9,4 5 8,4
+black,65,2024-04-07,07fe1ca88abee9a0c88efb6b4213ea04d3fe2eae,docs: remove repetitive word (#4303),4 5 8 9,,1
+black,66,2024-04-08,6b25e7cdabe2cd0dc2ec9d0009668af085b1e732,Bump peter-evans/find-comment from 3.0.0 to 3.1.0 (#4304),4 5 8 9,,1
+black,67,2024-04-12,8fe627072f15ff2e3d380887b92f7868efaf6d05,Prepare release 24.4.0 (#4307),4 5 8 9,4 5 8,3
+black,68,2024-04-12,66e2b11571be13e6e015b9eff8f167c4d4da1759,Add new change template (#4308),4 5 8 9,4 5 8,1
+black,69,2024-04-14,9dc9114aefa44d95c9b4df97d8108fb516a187c8,Mention pipx installation,4 5 8 9,,1
+black,70,2024-04-14,735733b20516f2ea849d20f585555bf41a40311f,Use uv in docs build (#4310),4 5 8 9,,1
+black,71,2024-04-22,76693814204bb64fbac48b5c7096ddbd9c978518,Pin to old flake8-bugbear (#4319),4 5 8 9,,1
+black,72,2024-04-22,7134754ef45078b032039ad858bdaaef146233b2,Remove node-specific logic from visit_default (#4321),4 5 8 9,5,1
+black,73,2024-04-22,944b99aa91f0a5afadf48b3a90cacdb5c8e9f858,Bump sphinx from 7.2.6 to 7.3.7 in /docs (#4322),4 5 8 9,,1
+black,74,2024-04-22,551ede2825e4a92e9880b90ef517cce333a5cbfc,Add PEP 701 support (#3822),4 5 8 9,4 5 8,16
+black,75,2024-04-23,f4b644b82f64d5aa2b8959277c9eb9ebcb16affe,Prevent wrapping of multiline fstrings in parens (#4325),4 5 8 9,5,3
+black,76,2024-04-24,1354be2525e4910b8a0d7c46242eae76963db5d2,Add support to style function definitions with newlines before function stubs (#4318),4 5 8 9,4 5 8,3
+black,77,2024-04-24,12ce3db077780ab01cc5ad1f92d5c85fcca3f54c,Move changelog entry to right section (#4326),4 5 8 9,4 5 8,1
+black,78,2024-04-24,2f88085da588d34286bc9a24e288de204f141243,Github Action: Directly install from repo if `export-subst` is skipped (#4313),4 5 8 9,4 5 8,2
+black,79,2024-04-24,3f0f8f1956646fd9f6fc47e133364c1352a478d1,Support PEP 696 (#4327),4 5 8 9 10,4 5 8 10,7
+black,80,2024-04-24,e7fb048281a83733f0b162fc7fa85e48044ea9ec,Prepare release 24.4.1 (#4328),4 5 8 9 10,4 5 8 10,3
+black,81,2024-04-25,5683242fd432d93c9c37540948a39afd06ea4f7d,New release template,4 5 8 9 10,4 5 8 10,1
+black,82,2024-04-25,ba88fc372eaed34abb33ea02d6860b185388d928,Simplify string tokenization regexes (#4331),4 5 8 9 10,4 5 8 10,3
+black,83,2024-04-25,e4aaa8a9947d951eb1e69979c3c58e197adbe40f,Fix incorrect f-string tokenization (#4332),4 5 8 9 10,4 5 8 10,3
+black,84,2024-04-25,3702ba224ecffbcec30af640c149f231d90aebdb,Prepare release 24.4.2 (#4335),4 5 8 9 10,4 5 8 10,3
+black,85,2024-04-26,dbb956b0d3e60ee6f3539d3ffa93cc4efcc9ce7e,New changelog,4 5 8 9 10,4 5 8 10,1
+black,86,2024-04-27,455de7703ea2c4144f8c1bb2c352974ac9b2403f,Fix another f-string regression (#4339),4 5 8 9 10,4 5 8 10,3
+black,87,2024-04-27,0c033f3eb73a9f3a820b5d3bc8214c69a0874e04,Upgrade some old syntax (#4338),4 5 8 9 10,8 9,7
+black,88,2024-04-29,0ab0b757177816ad753084ec3208097d81e5611a,Bump furo from 2024.1.29 to 2024.4.27 in /docs (#4340),4 5 8 9 10,,1
+black,89,2024-04-29,f2da85fe7f07aa131e5b59b6507e4bfef811a85f,Bump myst-parser from 2.0.0 to 3.0.1 in /docs (#4341),4 5 8 9 10,,1
+black,90,2024-05-03,75eb55764ee07e580bfed21a0e51183648d1be2e,"packaging metadata: link to the docs, issue tracker (#4345)",4 5 8 9 10,4 5 8 10,2
+black,91,2024-05-04,f22b2437d56a8c310b03b40de4491dd6734df965,Convert PR numbers in docs/change_log to clickable links (#4346),4 5 8 9 10,9,1
+black,92,2024-05-04,c801cd60b1861bfe60a7fdb148c8d3eaa0e06e2e,Format docs/ and scripts/ in CI (#4348),4 5 8 9 10,,3
+black,93,2024-05-04,ccfb0db4d54a904e30e89db28ddb69b24b1c4a03,Extend link detection to links outside parens (#4347),4 5 8 9 10,9,1
+black,94,2024-05-07,f71925885c58f395c9483b82ebc1390c97905d7e,Add caution to the playground mention (#4352),4 5 8 9 10,,1
+black,95,2024-05-10,3be19b306f77980349d2c9edece2d86b1f58663d,docker: Install the compiled wheel then install extras dependencies (#4357),4 5 8 9 10,4 5 8 10,2
+black,96,2024-05-13,c827551b234f8796cb0e7269f992c396839fff6a,Bump AndreMiras/coveralls-python-action from 8799c9f4443ac4201d2e2f2c725d577174683b99 to 65c1672f0b8a201702d86c81b79187df74072505 (#4359),4 5 8 9 10,,1
+black,97,2024-05-13,4af12c499ee1625fff55098ccf20931b784845a1,Bump furo from 2024.4.27 to 2024.5.6 in /docs (#4358),4 5 8 9 10,,1
+black,98,2024-05-13,b9c63230b4f2fd0cb16b1e54de0e9a4192191217,Bump pypa/cibuildwheel from 2.17.0 to 2.18.0 (#4360),4 5 8 9 10,,1
+black,99,2024-05-16,9c1fd463e1af2568c3465d8e93963208eb6b9201,Make sure Black doesn't crash when `fmt:off` is used before a closing paren (#4363),4 5 8 9 10,4 5 8 10,3
+black,100,2024-06-01,8447af4d8df5ae20260e0983c085ca0c04674fe6,Bump pypa/cibuildwheel from 2.18.0 to 2.18.1 (#4373),2 4 5 8 9 10,,1
+black,101,2024-06-01,b677a643c5322b6af2dbca1f8f7a4f8c98e732aa,tokenizer: skip lines that are just slash and whitespace (#4343),2 4 5 8 9 10,2 4 5 8 10,6
+black,102,2024-06-25,b1f7b9f87d51c1335bea9b1415369bab4459092a,Bump docker/build-push-action from 5 to 6 (#4387),2 4 5 8 9 10,,3
+black,103,2024-07-02,978bc505acc06cdc56f1d46f10cc74e07e134a1f,[pre-commit.ci] pre-commit autoupdate (#4392),2 5 8 9 10 12,,1
+black,104,2024-07-04,5e571ccbbe67cd98f601dbcc878ca4733d17bc3a,Fix use of deprecated ast.Str (#4393),2 5 8 9 10 12,,1
+black,105,2024-07-04,9ff047a9575f105f659043f28573e1941e9cdfb3,Fix wheel build by using newer manylinux image (#4394),1 2 5 8 9 10 12,,1
+black,106,2024-07-04,1ad5263f2fe15fc6b90edd6b17f294a1fe4622e9,Bump cibuildwheel to 2.19.2 (#4395),1 2 5 8 9 10 12,,1
+black,107,2024-07-04,7e2afc9bfdc4ec4bc3297aaa16a62d575249a5e0,Update `actions/checkout` to v4 to stop node deprecation warnings (#4379),1 2 5 8 9 10 12,,1
+black,108,2024-07-11,721dff549362f54930ecc038218dcc40e599a875,fix: avoid formatting backslash strings inside f-strings (#4401),1 2 5 8 9 10 12,2 5 8 10,3
+black,109,2024-07-22,b0da11d370adb5730fd45594cc89b1dc816786ea,Bump furo from 2024.5.6 to 2024.7.18 in /docs (#4409),1 2 5 8 9 10 12,,1
+black,110,2024-07-22,8827accf560c7be418000962565f1fd6fa7b01cb,Bump sphinx from 7.3.7 to 7.4.0 in /docs (#4404),1 2 5 8 9 10 12,,1
+black,111,2024-07-25,7fa1faf83af513e09c44e029da573c6b0b2bd570,docs: fix the installation command of extra for blackd (#4413),1 2 8 9 10 12,,1
+black,112,2024-08-01,4b4ae43e8b66a2eab2d41a73364745c2a4570287,Fix incorrect linenos on fstring tokens with escaped newlines (#4423),1 2 8 9 10 12,2 8 10,3
+black,113,2024-08-02,b1c4dd96d769cb3ac3c8fc057e8dc60907b84c17,fix: respect braces better in f-string parsing (#4422),1 2 8 9 10 12,2 8 10,3
+black,114,2024-08-02,14b6e619704e6d81749f0a23060750ee0a5fcc40,fix: Enhace black efficiently to  skip directories listed in .gitignore (#4415),1 2 8 9 10 12,2 8 10,10
+black,115,2024-08-02,9ccf279a17ff19cc51f62c60fc88ba46e615d202,Document `find_project_root` ignoring `pyproject.toml` without `[tool.black]` (#4425),1 2 8 9 10 12,,1
+black,116,2024-08-02,b965c2a5026f8ba399283ba3e01898b012853c79,Prepare release 24.8.0 (#4426),1 2 8 9 10 12,2 8 10,3
+black,117,2024-08-05,7e3e8f5bd9b9e626c2f50cf6e7a0c4d10c8c1a91,Add new changelog,1 2 8 9 10 12,2 8 10,1
+black,118,2024-08-08,5ec91686ff63bbdca5874a1e4e4100dd7c7cf433,Remove myself from docs dependency upgrade reviews (#4433),1 2 8 9 10 12,,1
+black,119,2024-08-09,c20423249e9d8dfb8581eebbfc67a13984ee45e9,Bump furo from 2024.7.18 to 2024.8.6 in /docs (#4435),1 2 8 9 10 12,,1
+black,120,2024-08-23,699b45aef7c05cbec25019ed3c990f97e8b3c944,Fix type error in blackd (#4442),1 2 8 9 10 12,,1
+black,121,2024-08-26,823a7b0ff071b106e935e646a93b3d34b1ae175b,fix: fix PEP 646 support of tuple unpacking (#4440),1 2 8 10 12,2 8 10,7
+black,122,2024-08-26,ac28187bf4a4ac159651c73d3a50fe6d0f653eac,"Fully support Python 3.13, including CI testing and wheel building (#4436)",1 2 8 10 12,2 8 10,6
+black,123,2024-09-07,9e13708be845188424c718d3a3b26c2e6a4fd7a1,Prevent use on Python 3.12.5 (#4447),1 2 10 12,2 10,8
+black,124,2024-09-08,26aeebe9fbc47f5f50fd235324a7a3c201d7bc57,Update mypy/c (#4450),1 2 10 12,2 10,3
+black,125,2024-09-08,6b27ef53e27b8100ecea3c925d3dba89ed914e2c,Caveat Python 3.13 support (#4448),1 2 10 12,2 10,1
+black,126,2024-09-08,f50aba4984033130f883343c053b4c08a5fce00d,Fix broken GitHub link to black.schema.json (#4445),1 2 10 12,,2
+black,127,2024-09-08,98a580bbdc217a8b1a47b772d2140ed29cdc587a,Added Python and grammar versions to a parser error message (#4378),1 2 10 12,2 10,4
+black,128,2024-09-12,058da5f81af3efc7115cc41de8f29fb76bb0d429,Report Black version on internal error (#4457),1 2 10 12,2 10,2
+black,129,2024-09-16,ac018c16cae526eabbd7df5e3c0376ae27a1a0cc,Require newer aiohttp for blackd (#4451),1 2 10 12,2 10,4
+black,130,2024-09-16,b4d6d8632dea33363eaa0eaad9caf94a223e0f43,Drop Python 3.8 support (#4452),1 2 10 12,2 10,11
+black,131,2024-09-16,2a45cecf2951bb778204dcf63a90f146f4cc9c6c,Fix crashes with comments in parentheses (#4453),1 2 10 12,2 10,6
+black,132,2024-09-16,8fb2add1f79893be14e3a17345088d8cc3edc7c9,Use builtin generics (#4458),1 2 10 12,1 2,27
+black,133,2024-09-16,bbfdba3a5e4f0b3105ec9526c51e769866b28f1f,Fix docs CI: use venv for uv to fix 'failed to create directory' (#4460),1 2 10 12,,1
+black,134,2024-09-20,8d9d18c0338d9fbfc27b38f6f69bb630d90512fa,Fix skipping Jupyter cells with unknown %% magic (#4462),1 2 10 12,1 2 10,4
+black,135,2024-09-27,f1a2f92bba7f1b8e4407e89d71a18fd1d6c61a91,Include --unstable in cache key (#4466),1 2 3 10 12,2 3 10,4
+black,136,2024-09-30,b7d0e7212bb8bf9ee9ff6ad4137b33bd9711946e,Bump AndreMiras/coveralls-python-action from 65c1672f0b8a201702d86c81b79187df74072505 to ac868b9540fad490f7ca82b8ca00480fd751ed19 (#4468),1 2 3 6 10 12,,1
+black,137,2024-10-07,a22b1ebbfd61fdc4f59de373abcc02c4db364359,Add mypyc 3.13 wheel build (#4449),1 2 3 6 10 12,2 3 6 10,3
+black,138,2024-10-07,1b2427a2b785cc4aac97c19bb4b9a0de063f9547,Prepare release 24.10.0 (#4471),1 2 3 6 10 12,2 3 6 10,3
+black,139,2024-10-09,32ebb930034515d8feb58585e13d59cca33d7471,Clean up Python 3.8 remnants (#4473),1 2 3 6 10 12,,19
+black,140,2024-10-11,7452902c77d148bda279aa6b50d2b6e998734804,New changelog,1 2 3 6 10 12,2 3 6 10,1
+black,141,2024-10-11,9995bffbe474782fd1ec9d5802be83697806c35b,Store license identifier inside the License-Expression metadata field (#4479),1 2 3 6 10 12,2 3 6 10,2
+black,142,2024-10-14,fff747d61befcae0777667c14055398c22c178dc,Fix formatting cells with magic methods and starting or trailing empty lines (#4484),1 2 3 6 10 12,1 2 3 6 10,3
+black,143,2024-10-14,484a669699ecd5d570c929a32c7893237e4efbd8,Replace remaining aliases to built-in types (#4485),1 2 3 6 10 12,6,9
+black,144,2024-10-20,f54f34799b52dbe48c5f9d5f31ad0f9bf82d0fa5,Use released mypy (#4490),1 2 3 6 10 12,,2
+black,145,2024-10-23,c98fc0c128e1a79a776b62046acaa28685a31089,Update deprecated type aliases (#4486),1 2 3 6 12,2 3 6,28
+black,146,2024-10-25,53a219056d1ab092ee2d4e5181c55c2e58c4756c,Note required python version for use_pyproject: true (#4503),1 2 3 6 12,,1
+black,147,2024-11-05,c472557ba84bf0bd8a31c15542479fe19c989901,Small improvements to the contributing basics (#4502),1 2 3 6 12,,2
+black,148,2024-11-14,efd97788737dde4a1424ff44fffd757717557bb3,Bump myst-parser from 3.0.1 to 4.0.0 in /docs (#4434),1 3 6 12,,1
+black,149,2024-11-14,56896264e48797bc948e1d85dea1fee258ff2ff1,Bump docutils from 0.20.1 to 0.21.2 in /docs (#4342),1 3 6 12,,1
+black,150,2024-11-14,d670b0439cad781abafdcc8c0e2afbcd76477ec5,Bump sphinx from 7.4.7 to 8.1.3 in /docs (#4483),1 3 6 12,,1
+black,151,2024-11-14,f6c7c98f34846fa36288572eecebb1535c685714,Fix issue with newer upload-artifact in PyPI action (#4512),1 3 6 12,,1
+black,152,2024-11-25,73f651f02f45489f89ce9d769afa06147af5d730,Bump pypa/cibuildwheel from 2.21.2 to 2.22.0 (#4517),1 3 6 12,,1
+black,153,2024-11-26,17efac45f9e15750b1df7adb6432a8970e9054e0,Update getting_started.md (#4518),1 3 6 12,,0
+black,154,2024-11-28,96ca1b6be3e543618dbcf791d1c143e7119cb139,fix: Remove parenthesis around sole list items (#4312),1 3 6 12,3 6,7
+black,155,2024-12-04,e54f86bae497d45405e113a073b194e3046f4a36,Two blank lines after an import should be reduced to one (#4489),1 3 6 12,3 6,7
+black,156,2024-12-04,3fab5ade71bccf80ae0a5af76729099869adea56,Prevent f-string merge quote changes with nested quotes (#4498),1 3 6 12,3 6,6
+black,157,2024-12-08,0db1173bbcfbea4c54ed6b1a13986d426acadc31,Update libs into .pre-commit-config.yaml (#4521),1 3 6 7 12,,1
+black,158,2024-12-09,84ac1a947d811f4de08f75715256ef0366ec9bc1,Bump sphinxcontrib-programoutput from 0.17 to 0.18 in /docs (#4528),1 3 6 7 12,,1
+black,159,2024-12-11,30759ca782429221cfb329f335e2074cb359decb,Add `*.py diff=python` to `.gitattributes` (#4531),1 3 6 7 12,,1
+black,160,2024-12-20,6000d37f09046cf98f37a9f5e676024d9a836ae5,Add Clarification to Config File Location/Name (#4533),1 3 6 7 12,,1
+black,161,2024-12-23,ed3320557986e350f0893c87d1857296ee694f2e,Fix type error (#4537),1 3 6 7,,1
+black,162,2024-12-23,0aabac4fe0895af788ac73c548f0b7c7e7ed56be,Add regression test for #1765 (#4530),1 3 6 7,,1
+black,163,2024-12-24,3b00112ac5eb8a30fc0c2630227e6337a6752491,Fix crash on formatting certain with statements (#4538),1 3 6 7 11,3 6 7,4
+black,164,2024-12-28,9431e98522ec91087f0e2b5fcd71a7a807f52ed7,Fix integration between stdin filename and --force-exclude (#4539),1 3 6 7 11,3 6 7,2
+black,165,2024-12-30,fdabd424e237f89d8b3f53cf8157902bbf850e45,Speed up `blib2to3` tokenization using startswith with a tuple (#4541),1 3 6 7 11,3 6 7,2
+black,166,2025-01-06,e157ba4de547acd8f0df2f2111c15e6f6e70bb7c,Fix sus returns in strings.py (#4546),3 6 7 11,,2
+black,167,2025-01-07,40b73f2fb5000557c39221c5313f78d6977fd473,[pre-commit.ci] pre-commit autoupdate (#4547),3 6 7 11,6,2
+black,168,2025-01-10,8dc912774e322a2cd46f691f19fb91d2237d06e2,Remove Facebook from users (#4548),3 6 7 11,,1
+black,169,2025-01-17,6e9654065ca5e4b7c7a9491431a6cd7bc4016da3,Fix CI (#4551),3 6 7 11,7,3
+black,170,2025-01-17,584d0331c8a73785af8a78fa601c540f5fe7bea2,fix: Don't remove parenthesis around long dictionary values (#4377),3 6 7 11,3 6 7,5
+black,171,2025-01-21,1455ae47311facfaf3ad62d2c223d86ae95c5c68,Fix docs CI (#4555),3 6 7 11,,1
+black,172,2025-01-24,e58baf15b99e0202f10bda09447d3eb246e88df9,Add test for #1187 (#4559),3 6 7 11,,1
+black,173,2025-01-25,c0b92f3888a004b95e4626d8007a4b259b8f444f,Prepare the 2025 stable style (#4558),3 6 7 11,3 6 7,34
+black,174,2025-01-25,99dbf3006b30dd77a0f650b25d9b1c8071f25e1e,Cache executor to avoid hitting open file limits (#4560),3 6 7 11,,1
+black,175,2025-01-26,459562c71a725a0a58a7cb710bd4b68417df4496,Improve function declaration wrapping when it contains generic type definitions (#4553),3 6 7 11,3 6 7,5
+black,176,2025-01-28,3d8129001f13e8c1a50eb73d8f44d26ad48f9c8c,Move `wrap_long_dict_values_in_parens` to the preview style (#4561),3 6 7 11,3 6 7,5
+black,177,2025-01-29,d330deea00e199b99dea59fb4643305408c19a9b,docs: We're not going to use backslashes for the with statement (#4564),3 6 7 11,7,1
+black,178,2025-01-29,8a737e727ac5ab2f1d4cf5876720ed276dc8dc4b,Prepare release 25.1.0 (#4563),3 6 7 11,3 6 7,3
+black,179,2025-01-29,d82da0f0e9151bc9afae381f803948fe5836c084,Fix hatch build (#4565),3 6 7 11,,1
+black,180,2025-01-29,b844c8a1360b2c00e0204d079e3a81e7342a0509,unhack pyproject.toml (#4566),3 6 7 11,,1
+black,181,2025-01-29,edaf085a189a529c9af3f0c284c97679bbd43fed,new changelog template,3 6 7 11,3 6 7,1
+black,182,2025-01-29,c02ca47daaad8063539aed6ab2755b04bb63a038,Fix mis-synced version check in black.vim (#4567),3 6 7 11,3 6 7,2
+black,183,2025-01-29,9c129567e75728e2b9382f4c79bf72ef6beac37e,Re-add packaging CHANGES.md comment (#4568),3 6 7 11,3 6 7,1
+black,184,2025-02-07,5f2370170819d282ec14dcda70f963d7574271e2,Fix diff shades CI (#4576),3 6 7 11,,1
+black,185,2025-02-18,14e1de805a5d66744a08742cad32d1660bf7617a,mix_stderr parameter was removed from click 8.2.0 (#4577),3 6 7 11,6,1
+black,186,2025-02-19,00cb6d15c52de09d0b7966b20dd42af4f0fc0195,Bump myst-parser from 4.0.0 to 4.0.1 in /docs (#4578),3 6 7 11,,1
+black,187,2025-02-20,256f3420b1f29f1ea004c46843081cd8fae444cf,Add `--local-partial-types` and `--strict-bytes` to mypy (#4583),3 6 7 11,,3
+black,188,2025-02-24,452d3b68f4df8233ed7eea2e053d2da15e220eb6,Bump sphinx from 8.1.3 to 8.2.1 in /docs (#4587),3 6 7 11,,1
+black,189,2025-02-27,ed64d89faa7c738c4ba0006710f7e387174478af,additional fix for click 8.2.0 (#4591),3 6 7 11,6,1
+black,190,2025-02-27,0580ecbef3de7b01e482487f7e333fab6d33e360,📦 Make Git archives for tags immutable (#4592),3 6 7 11,,1
+black,191,2025-03-01,00c0d6d91ae3dc31894fadd37968ec0bb01e0d0d,📦 Tell git archive to include numbered tags (#4593),3 6 7 11,,1
+black,192,2025-03-02,fccd70cff1501c3ed3187eda5fd5d19978401c1f,Update top-pypi-packages filename (#4598),3 6 7 11,,1
+black,193,2025-03-03,45cbe572ee203712eaeb58246458785c19569102,Add regression tests for Black’s previous inconsistent quote formatting with adjacent string literals (#4580),3 6 7 11,,1
+black,194,2025-03-03,5ae38dd3706ad8906d39bb717bb2616dca1cc701,Fix parser for TypeVar bounds (#4602),3 6 7 11,3 6 7,4
+black,195,2025-03-03,bb802cf19a2346820fe8f192de77837c5ad6da6a,Bump sphinx from 8.2.1 to 8.2.3 in /docs (#4603),3 6 7 11,,1
+black,196,2025-03-03,3e9dd25dadb2a3fb02b1936d874173808020c481,Fix bug where # fmt: skip is not being respected with one-liner functions (#4552),3 6 7 11,3 6 7,6
+black,197,2025-03-06,9f38928414e6a39044f9b148692e90f3e1fd3433,github is deprecating the ubuntu 20.04 actions runner image (#4607),3 6 7 11,,1
+black,198,2025-03-16,5342d2eeda6935a96d2bd0c74072b3c441d76bde,Replace the blib2to3 tokenizer with pytokens (#4536),3 6 7 11,3 6 7,9
+black,199,2025-03-19,dbb14eac93637cca7f9b88685a56c0b381e42caa,Recursively unwrap tuples in `del` statements (#4628),6 7 11,6 7,3
+black,200,2025-03-20,dd278cb316d75868716a0478c35b1fcd600a5249,"update github-action to look for black version in ""dependency-groups"" (#4606)",6 7 11,6 7,3
+black,201,2025-03-20,6144c46c6a6960aeaf62484d3d8cbafedf0092f3,Fix parsing of walrus operator in complex with statements (#4630),6 7 11,6 7,3
+black,202,2025-03-23,2c135edf3732a8efcc89450446fcaa7589e2a1c8,Handle `# fmt: skip` followed by a comment (#4635),6 7 11,6 7,3
+black,203,2025-04-01,950ec38c119916868833cb9896dab324c5d8eadd,Disallow unwrapping tuples in an `as` clause (#4634),7 11,7,4
+black,204,2025-04-07,a41dc89f1f7e2b60d5d7dba236e12c6c87cb921d,[pre-commit.ci] pre-commit autoupdate (#4644),7 11,,1
+black,205,2025-04-09,d0ff3bd6cb82e35b1529155d29fca2c13442e68d,Fix crash when a tuple is used as a ContextManager (#4646),7 11,7,4
+black,206,2025-05-12,314f8cf92b285de3d95bb6b86c66cc7ce252b6c1,Update Prettier pre-commit configuration (#4662),7 11,7,6
+black,207,2025-05-15,b0f36f5b4233ef4cf613daca0adc3896d5424159,Update test_code_option_safe to work with click 8.2.0 (#4666),7 11,,1
+black,208,2025-05-15,2630801f95178dd95ac7f6d5bc9914d50767651e,Bump pypa/cibuildwheel from 2.22.0 to 2.23.3 (#4660),7 11,,1
+black,209,2025-05-25,71e380aedf9e319be24b3b6b68a093a5066d158c,CI: Remove now-uneeded workarounds (#4665),7 11,,4
+black,210,2025-05-29,e7bf7b4619928da69d486f36fcb456fb201ff53e,Fix CI mypyc 1.16 failure (#4671),7 11,,1
+black,211,2025-06-06,24e4cb20ab03c20af390fec7303207af2a4a09e8,Fix backslash cr nl bug (#4673),11,,3
+black,212,2025-06-06,e5e5dad79225b70892dd7a8e731be1f7000689a3,Fix await ellipses and remove `async/await` soft keyword/identifier support (#4676),11,,5
+black,213,2025-06-06,7987951e246b4e76cc5225b2ccd89b5519a25ac8,Convert legacy string formatting to f-strings (#4685),11,,5
+black,214,2025-06-11,59775327810403b7324c68cd74eef370ef570381,Fix f-string format spec CI failure (#4690),11,,1
+black,215,2025-06-12,e2dc6b3e19dfccf2d3bd3621b3f3b37af1525b36,Prerelease improvements (#4691),11,,2
+black,216,2025-06-12,6681d5a56fe032b4cd92202d545cb8650aa010c0,Small cleanup to parsing.py (#4692),11,,1
+black,217,2025-06-13,5adbb6c3f18da88a8c9b69388b7c4a8e94524207,Improve line ranges docs note (#4693),11,,1
+black,218,2025-06-15,a34d23659a21260aed3c48b627d1e6c630f6cdb9,Update python image version and reduce size for gallery docker image (#4686),11,,2
+black,219,2025-06-16,95bc5691cf1078fb2105ea734d61b2386d9560e8,CI: Replace unsupported windows-2019 with window-2025 (#4697),11,,1
+click,1,2024-04-24,03f8149025eafb4d02d4ced829074b8cf3f37caf,Merge branch '8.1.x',14,,1
+click,2,2024-04-24,7ac7e2a4aed2b9f328d4527adbe3f910f59f9eed,remove extraneous test envs,14,,1
+click,3,2024-04-24,f55a5791ed1f590f9cb9aa7b511f06ab87ced21f,Bump the github-actions group with 4 updates (#2711),14,,2
+click,4,2024-04-24,2f70e173a3b676928c006e96a1466e8adcf92462,update dev dependencies,14,14,6
+click,5,2024-05-01,2785712a8cf10820355236201dbb7751e917442f,Bump the python-requirements group in /requirements with 3 updates (#2715),14,14,4
+click,6,2024-05-06,dd639594be61fc7318b68c5315d81ff57671c41f,[pre-commit.ci] pre-commit autoupdate (#2718),14 21,,1
+click,7,2024-05-11,9f63c3b477d444245b0cc21ac23c28f6e8f4c385,Merge branch '8.1.x',14 21,,2
+click,8,2024-06-01,a7167da422dea971a9a5e4a3b6b2132adc983136,Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group (#2737),14 21,,2
+click,9,2024-06-01,47ed2ee918fb0a3a87a9574424dcf37ad175502c,Bump the python-requirements group in /requirements with 3 updates (#2738),14 21,14 21,3
+click,10,2024-06-03,923d197b56caa9ffea21edeef5baf1816585b099,[pre-commit.ci] pre-commit autoupdate (#2739),14 21,,1
+click,11,2024-07-01,45703ba10a89c912a2b7a898854472d630c5c36f,Bump the python-requirements group in /requirements with 4 updates (#2749),14 21,14 21,3
+click,12,2024-07-01,14f735cf59618941cf2930e633eb77651b1dc7cb,Bump the github-actions group with 2 updates (#2750),14 21,,2
+click,13,2024-08-03,af42daed3e8161b13325e1d6b77442748a7c74f8,Bump the github-actions group with 3 updates (#2758),14 21 24,24,2
+click,14,2024-08-03,72a18ae6bbe69a69ae8b71b5990e18cd5ae5539d,Bump the python-requirements group in /requirements with 5 updates (#2759),14 21 24,14 21,4
+click,15,2024-08-06,e16088a8569597c55f108ea89af6245898249ec2,[pre-commit.ci] pre-commit autoupdate (#2760),14 21 24,,1
+click,16,2024-08-24,99015e1456b6952054fda8312b40ea646737168d,Merge branch '8.1.x',14 21 24,14 21 24,24
+click,17,2024-09-01,777260815d0b8fba0349e28fa365e2cfb784e066,set up pre-commit lite workflow,14 21 24,,1
+click,18,2024-09-01,0a3b97020d8aa144c91efb784da09f80a0744cba,set up pre-commit lite workflow,14 21 24,,2
+click,19,2024-09-01,4a758f5c38636ecd9d030356d85bcca3d8fbd0ca,set up pre-commit lite workflow,14 21 24,,1
+click,20,2024-10-06,d73083e3960567429428578859d7f7c8fbe0e0a7,Remove support for Python 3.7 in tox.ini (#2785),14 21 24,,2
+click,21,2024-10-24,6b6c63a55e6bed25f7e5759c4659621e235a46b0,Merge branch 'stable',21 24,21 24,8
+click,22,2024-10-24,02046e7a19480f85fff7e4577486518abe47e401,update test workflow trigger,21 24,,1
+click,23,2024-11-02,1a4d8c1bb1e8f8e214ede7223bd2c05dc2ce006a,Fix metavar for Choice options when show_choices=False (#2365),22 24,,3
+click,24,2024-11-02,a6e0d2936891030f5092c9869c7391104f6721d9,Hide default value when show_default is False (#2509),22 24,,3
+click,25,2024-11-02,948d7a707a0abda8ce0a1b39ba87390f11ffcd5e,Split generation of help extra items and rendering (#2517),15 22 24,15,4
+click,26,2024-11-03,0e0c00324a5af35f8995c7ff88df67b0f5594a58,Keep track of `<stderr>` and `<stdout>` mix in `CliRunner` results (#2523),15 22 24,15,4
+click,27,2024-11-03,1b524bb30d0bd39528369c7029b9296e7663cf19,show env var in error hint (#2696),15 22 24,15,3
+click,28,2024-11-03,a8c05427602d12842c53ce48b03b5d6b5c0c6693,Clarify #2696 changes.,15 19 22 24,15 19,1
+click,29,2024-11-03,c326df95e9e3da0425360e030413f6a3ee25fdee,Fix closing of callbacks on CLI exit (#2680),15 19 22 23 24,15 19 23,4
+click,30,2024-11-03,fcd85032cff78aa536a6d2b455fb83bfcc02b228,Add functionality to hide the progress bar #2609 (#2727),13 15 19 22 23 24,13 15 19 23,5
+click,31,2024-11-03,380008389b32ca2b7de7c73f670a9eee1562004e,Give a UserWarning when Parameter is overriden by name (#2397),13 15 19 22 23 24,13 15 19 23,4
+click,32,2024-11-03,1787497713fa389435ed732c9b26274c3cdc458d,Added functionality to set flag_value correctly when using envvar (#2788),13 15 19 22 23 24,13 15 19 23,3
+click,33,2024-11-03,4271fe283dc9365563aebb369ada8d20eee015a8,feat: new method for choice fail (#2622),13 15 19 22 23 24,13 15 19 23,4
+click,34,2024-11-03,d8763b93021c416549b5f8b4b5497234619410db,"Help shown via no_args_is_help results in exit code 2, was 0 (#1489)",13 15 19 22 23 24,13 15 19 23,4
+click,35,2024-11-03,0ef55fda47bb3d0dece21197d81d8d72a4250e73,Close contexts created during shell completion #2644. (#2800),13 15 19 22 23 24,13 15 19 23,4
+click,36,2024-11-05,d791537317947448a3960662d00acf160eff2602,Merge stable into main (#2799),13 15 19 20 22 23 24,13 15 19 20 23,15
+click,37,2024-11-07,0d69b6ce8b25fe31ea580c608adb8e45df3805bb,Adds support for editing multiple files (#2068),13 15 19 20 22 23 24,13 15 19 20 23,4
+click,38,2024-11-08,2cabbe3175026695210fe0bf9b179fd62d52634f,specialize progressbar(length=...) as ProgressBar[int] (#2630),13 15 19 20 22 23 24,13 15 19 20 23,3
+click,39,2024-11-09,3b06e0b75aaa68533c7fbd4f89053309f2e4ed8a,Improve echo_via_pager behaviour in face of errors (#2775),13 15 16 19 20 22 23 24,13 15 16 19 20 23,3
+click,40,2024-11-09,fde47b4b4f978f179b9dff34583cb2b99021f482,Fix issues previously type ignored.,13 15 16 17 19 20 22 23 24,17,2
+click,41,2024-11-29,5961d31fb566f089ad468a5b26a32f1ebfa7f63e,Introduce Parameter.deprecated + Command.deprecated message customization (#2271),13 15 16 17 19 20 22 23 24,13 15 16 17 19 20 23,5
+click,42,2024-12-19,88328fc8743d43566081d9f17acad5f5552f5a87,Add CliRunner default `catch_exceptions` parameter (#2818),13 15 16 17 19 20 22 23 24,13 15 16 17 19 20 23,3
+click,43,2024-12-22,b5464b7e065bdfd952b1532880941f1be07e4e2b,Only try to set flag_value if is_flag is true (#2829),13 15 16 17 19 20 22 23 24,13 15 16 17 19 20 23,3
+click,44,2024-12-22,4ffa1ef3b6d23208f65ac54f688f02856aa0d660,Correct click.edit typing (#2804),13 15 16 17 19 20 22 23 24,13 15 16 17 19 20 23,3
+click,45,2024-12-22,45f89cd5d39db37b9aa1a014da000f12da532ddc,Improve typing on Windows (#2803),13 15 16 17 18 19 20 22 23 24,17 18,4
+click,46,2024-12-24,8a47580a00f3404e7071b9ecfec3692a1e18309f,Rewrite help page section. (#2821),13 15 16 17 18 19 20 22 23 24,,2
+click,47,2025-01-12,4ece17a107d7b2e8bc3bd14356c2b53038fe41cf,Expand `Choice` token normalization + make generic (#2796),13 15 16 17 18 19 20 22 23,13 15 16 17 18 19 20 23,10
+click,48,2025-01-12,82089af2e66f5150edd1355f390f7b5e4028aeff,Rewrite first half of options docs (#2825),13 15 16 17 18 19 20 22 23,,7
+click,49,2025-01-12,24969c08cd312c01e7f590cf199452c6f51f6e0c,Add missing PR to CHANGES.,13 15 16 17 18 19 20 22 23,13 15 16 17 18 19 20 23,1
+click,50,2025-01-12,8fcf9b0c5bbfcc9231298d76cde29ae8b0fc50d0,CHANGES: fix rst markup.,13 15 16 17 18 19 20 22 23,13 15 16 17 18 19 20 23,1
+click,51,2025-01-26,5dd628854c0b61bbdc07f22004c5da8fa8ee9481,Fix read the docs configuration (#2850),13 15 16 17 18 19 20 22 23,,1
+click,52,2025-03-16,854cfb14c68fd6aadd56ecf454758115cb4d83eb,Rewrite testing docs and move from rst to myst (#2857),13 15 16 17 18 19 20 22 23,,8
+click,53,2025-03-17,0bf333e1b77b4ae0e85d387531b38930fc657f12,Rewrite Commands and Groups docs. (#2838),13 15 16 17 18 19 20 22 23,13,5
+click,54,2025-03-18,c9f7d9d8a02f0cf9b24db6210b083e687a5cf020,Move `--help` option defaults from its class to its decorator (#2840),13 15 16 17 18 19 20 22 23,13 15 16 17 18 19 20 23,5
+click,55,2025-04-12,f84395c517c3c3c9e793f7988fd3f954da293ec6,Minimal fix to CI (#2884),13 15 16 17 18 19 20 22 23,13 15 19 20 22,4
+click,56,2025-04-12,ab21233fc8f9e29d4194956d643af8bc180c7153,Rewrite second half of options docs (#2848),13 15 16 17 18 19 20 22 23,13,5
+click,57,2025-04-24,b7c0ab471c339488766d9413349947b2a7b21543,Merge `stable` into `main`; Release 8.2.0 (#2873),13 15 16 17 18 19 20 23,13 15 16 17 18 19 20 23,26
+click,58,2025-05-10,7318f5f11bd59de62e4f7f73585d19300deb32b2,Update CHANGES.rst,18,18,1
+click,59,2025-05-10,9982faee85f2715a9cde03639f8c0382561c09ce,Update CHANGES.rst,18,18,1
+click,60,2025-05-10,f14b75063fb36b9208b13a920326926363616b39,update dev dependencies,18,18,15
+click,61,2025-05-10,498f8826040fd6644d0f410c4d574df09c35d4b2,drop end of life python versions (#2893),18,18,17
+click,62,2025-05-10,041aa81bf11f2dfeb74a3bc01c4bef4d60508da8,Release version 8.2.0 (#2889),18,18,2
+click,63,2025-05-11,e3abce688d2ee999196a459442a8a0f2a3725ddf,Bump version to 8.2.1.dev (#2895),18,18,2
+click,64,2025-05-11,b88c4841ad53247e9ca6f9fd39d510e99d6c18f7,Organize docs along diatxis categories. (#2898),18,,2
+click,65,2025-05-11,af73ce4793bf38edf11a16e959ef0d8a0dbf6c1f,Fix compatibility with pyright 1.1.394 (#2855),18,,1
+click,66,2025-05-16,2e1c74264b8f8966b31a3d713358f753d6ea1b13,use uv (#2918),18,,21
+click,67,2025-05-18,17251573cde0f6d00f1b49badc6bc0f0d5c111bd,Fix entrypoints docs (#2923),18,,1
+click,68,2025-05-18,dce3f9e9828f26936cfd80c69fb59e253b34415b,Fix documenting-arguments anchor in docs (#2921),18,,1
+click,69,2025-05-18,937c68dd15130c4ca85011cb72fdb0a7d18fc77e,Convert options docs to md. (#2924),18,,2
+click,70,2025-05-18,2aecb2d71084ef724b7ee61d7dae1b46540b288c,Make distinct sections for advanced patterns and extending click. (#2925),18,,6
+click,71,2025-05-19,9ce34f20d2370f2e298268227edf0ffce6b9725f,Make faqs section. Add the first question about windows shell expansion. (#2927),18,,2
+click,72,2025-05-19,011b9f9d190c71310264e6c54bae6259f5e38a9f,Update docs for enum choice (#2928),18,,1
+click,73,2025-05-20,884af5c20fdc95c9c7352df35c37273391464fb9,Fix flag value set when is_flag=True and type is provided (#2930),18,18,3
+click,74,2025-05-20,b7cf06970e40a3144eb963ff34ed7c38934afb40,fix shell completion for nested groups (#2935),18,18,3
+click,75,2025-05-20,cfa6f4ad3e0078db43f866246b483544afa33ed3,Flush sys.stderr when CliRunner finalizes (#2933),18,18,3
+click,76,2025-05-20,262bdf02288daf9a37b9e815b44acafd62b5c6fe,Raise an exception on end of input in CliRunner (#2934),18,18,5
+click,77,2025-05-20,134951fa0124a6758880cae2d95c9c759c2808f0,release version 8.2.1 (#2936),18,18,3
+click,78,2025-05-21,2d610e36a429bfebf0adb0ca90cdc0585f296369,Add a doc for supporting 8.1.x|8.2.0 (#2929),18,,2
+click,79,2025-05-27,505e48531d5db8332550a371c598a6edc753ebce,Move Why doc from reST to MyST (#2949),18,,2
+click,80,2025-05-27,8416c6fc6dfd37be9cc5f2901a87be1b6904d224,"Alter readthedocs to prep for building to build html, htmlzip, and pdf docs.  (#2950)",18,,3
+click,81,2025-05-27,3a917b93aa11216905d392c19fe67e729377ae44,Align docs index header levels. (#2951),18,,1
+click,82,2025-05-29,a6cc378f26f81a76f8aee82bc35c1416dd33040f,Convert parameters file to md. (#2953),18,,3
+click,83,2025-05-30,497d1b6f00a4a9061eacd5a5823987b9c605071f,Fix version added and version changed in options docs. (#2957),18,,1
+click,84,2025-05-30,bf7e691e11bd2b1805c87f381b4d36b480e14cc8,"Fixed the description of `is_flag=False, flag_value=value` (#2938)",18,,1
+click,85,2025-05-30,f9c1b88b192ba9658ff11ccb5bd9091c4f1ed4d6,Fix import path (#2941),18,,1
+click,86,2025-06-02,499bbeea64fbc251ece62188bcee185bfcec2316,Move Wincmd and Virtualenv docs from reST to MyST  (#2954),18,,4
+click,87,2025-06-08,d1a80aa95cc207f50da1c438af742b7edad02267,update dev dependencies,18,18,7
+click,88,2025-06-08,5e2e191026c16ede856afbea941c0c3f90d62298,remove slsa provenance (#2973),18,,2
+click,89,2025-06-09,d2e0fb5cde8dddfdeeea91cf942aa7432def0b24,new logo (#2974),18,,10
+click,90,2025-06-10,beb4c356844f62f501ead054f947f05313ca2e2b,cleanup svg,18,,3
+click,91,2025-06-10,316d58ef45d29eb9865679260a52315647d259ca,cleanup svg,18,,3
+click,92,2025-06-12,28650344c54dd54e673d3e9a35e76bf9f4bedf8d,svg logo,18,,8
+click,93,2025-06-16,d5484790593c49f91f6d0e90c8f1b0d55eea3816,Fix typo in entry-points.rst (#2976),18,,1
+flask,1,2024-01-15,7b5e176d1ab23e183d0403573358299ed6562dce,[pre-commit.ci] pre-commit autoupdate (#5377),34,,2
+flask,2,2024-01-18,4df377cfbfc1d15e962a61c18920b22aebc9aa41,Merge branch '3.0.x',34,34,30
+flask,3,2024-02-03,f32dddc71c8538d7d9cf51bf82716b3dfadbc9ec,Bump the github-actions group with 2 updates (#5400),34,,2
+flask,4,2024-02-03,94e80b3da9048372ed857f6175a4d5fd1ca8913b,Bump the python-requirements group in /requirements with 6 updates (#5401),34,34,4
+flask,5,2024-02-03,6b422a05f37641ca0b84422f2436e9d4bd144376,Merge branch '3.0.x',34,,5
+flask,6,2024-02-12,b90a4f1f4a370e92054b9cc9db0efcb864f87ebe,[pre-commit.ci] pre-commit autoupdate (#5404),34,,1
+flask,7,2024-04-06,98a7f9fcf09fce5d32bf25e7f917c1c3026719d1,Use per-release URLs in GH env UI when publishing to the PyPI (#5423),34,,1
+flask,8,2024-04-07,6ab71ed7cf92a2dea7c18ddc9c2b4f3e685ea1fb,Merge branch '3.0.x',34,34,37
+flask,9,2024-04-07,a85575601758b3fd8d1379aa2e16bf1c24ab06f3,Bump the github-actions group with 3 updates (#5459),25 34,25,3
+flask,10,2024-04-07,aee16df63bbd7f6a7479fcd01b509f5ebaca3a0d,Merge branch '3.0.x',25 34,25,8
+flask,11,2024-04-07,19610a9e46e0989054ecd0f6be2fcb981013d8eb,start version 3.1.0,25 30 34,25 30,2
+flask,12,2024-04-08,2c7f57ad5bd19743312eb34ea5fb838a1349474e,Merge branch '3.0.x',25 30 34,25,2
+flask,13,2024-04-23,db0fe9436e9da7f7bd14683542bbf33ba3c6d5e4,unignore upload/download-artifact,25 30 34 35,25,1
+flask,14,2024-04-23,ccf125bf30102beedafb3ecef72376bfb6c90a4d,fix mypy findings,25 30 34 35,30,1
+flask,15,2024-04-23,f48802acbb2d9f29ed3e1bcc5206bd00176cc1e3,Bump the github-actions group across 1 directory with 4 updates (#5470),25 30 34 35,25,2
+flask,16,2024-04-23,11c15ddfeb6edcb0978d3407ed972ae441013177,Bump the python-requirements group in /requirements with 3 updates (#5468),25 30 34 35,25 34,3
+flask,17,2024-05-02,57add386c9d3aa5717bb25ed3e216a9538f086fd,examples/javascript: Update Documentation URL in pyproject.toml (#5475),25 30 34 35,,1
+flask,18,2024-05-06,4f42c642036e6fdd915dd492b263c3b887cdb2d9,Merge branch '3.0.x',25 30 34 35,30,2
+flask,19,2024-05-06,fc605b575bc454bb89f7f878692970f3bd4b1011,Bump the github-actions group with 2 updates (#5473),25 30 34 35,25,2
+flask,20,2024-05-06,d64ecfb244d38b5f31d6dd8f6a9f55731038c093,Bump the python-requirements group across 1 directory with 6 updates (#5476),25 30 34 35,25 34,5
+flask,21,2024-05-06,67ed36910ddb974a3e98939c55ba0fde1636e426,[pre-commit.ci] pre-commit autoupdate (#5477),25 30 34 35,25,1
+flask,22,2024-05-11,255c8d66af6daff3eaa063ea0819e185d4d1e214,Merge branch '3.0.x',25 30 34 35,25 35,2
+flask,23,2024-06-01,422e05e28dbae9fdcbca855e6727738f57cfccfe,Bump the python-requirements group in /requirements with 3 updates (#5492),25 30 34 35,25 34,3
+flask,24,2024-06-01,0d2100ed17d24b2a30594729b99feebe76839bc5,Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group (#5493),25 30 34 35,25,2
+flask,25,2024-06-03,0ce27278d234c13ce00019540ff8e9891542d1f2,[pre-commit.ci] pre-commit autoupdate (#5495),25 30 34 35,25,1
+flask,26,2024-06-07,d718ecf6d3dfc4656d262154c59672437c1ea075,Provide a configuration option to control automatic option responses,25 30 34 35,30,4
+flask,27,2024-07-01,088b58dbceb09b3234926af8488c016227bd7c0e,Bump the github-actions group with 2 updates (#5516),25 26 30 35,25,2
+flask,28,2024-07-01,926ab92118006c74a0a33bcb8f770522d007349a,Bump the python-requirements group in /requirements with 5 updates (#5514),25 26 30 35,25,3
+flask,29,2024-07-02,66af0e55ef6631d05c691707da19d0f1c46921ea,[pre-commit.ci] pre-commit autoupdate (#5517),25 26 30 35,25,1
+flask,30,2024-07-11,a8956feba1e40105e7bc78fa62ce36c58d1c91e1,Add encoding parameter to open resource (#5526),25 26 30 35,26 30,4
+flask,31,2024-08-03,a791997041b94b8a5effebc296cb427fde8e0ee5,Bump the github-actions group with 3 updates (#5539),25 26 30 35,25,2
+flask,32,2024-08-06,8a6cdf1e2a5efa81c30f6166602064ceefb0a35b,[pre-commit.ci] pre-commit autoupdate (#5541),25 26 30 35,25,1
+flask,33,2024-08-23,4e6384da325f5c328526b998d199c6f957f90ea8,Merge branch '3.0.x',25 26 30 35,25 26 30 35,16
+flask,34,2024-08-23,eeb5f95a0f24abc5207159cc922cdda8d779f4f6,Merge branch '3.0.x',25 26 30 35,25 35,6
+flask,35,2024-08-24,7e5307030743b1f198da38c36f83fd279bad4529,Merge branch '3.0.x',25 26 30 35 36,25 35 36,6
+flask,36,2024-08-24,f93dd6e826a9bf00bf9e08d9bb3a03abcb1e974c,remove pre-commit.ci update,25 26 30 35 36,25,1
+flask,37,2024-09-01,db49548d7168bba319fdba400bc201528cb1d3cd,set up pre-commit lite workflow,25 26 30 35 36,,1
+flask,38,2024-09-01,111e5bd3129deee54ff62b0d13ed7e5739c27108,set up pre-commit lite workflow,25 26 30 35 36,,2
+flask,39,2024-09-01,2fec0b206c6e83ea813ab26597e15c96fab08be7,set up pre-commit lite workflow,25 26 30 35 36,,1
+flask,40,2024-10-18,bca18041b055102857a7e8a12f8694fddda9571b,Merge branch '3.0.x',26 36,36,9
+flask,41,2024-10-18,c5a5576522273ff028018c4e13d1fc4d0260495b,update CHANGES.rst,26 29 36,26,1
+flask,42,2024-10-18,dffe3034825edc4f84aded013fc9c6590e545ed5,fix mypy findings,26 29 36,,1
+flask,43,2024-10-23,9b5549313e98044b89edb7078641d1d729b4a6c2,Merge branch '3.0.x',26 29 36,26 29 36,3
+flask,44,2024-10-24,2778b7c23f37d4f3cfed4cadac4bc9c90e098c50,Merge branch 'stable',26 29 36,26 29 36,7
+flask,45,2024-10-24,5e8cb740187c0561b36323dfc8510e58c3066838,update test workflow trigger,26 29 36,,1
+flask,46,2024-10-24,e8b91cd38aadafdf733558bbcea4810fa65bb849,fix pyright type errors (#5620),26 29 36,26 36,10
+flask,47,2024-10-31,99ce7ed0e40686ec2583f90bd1cca37a207b4ea7,drop support for Python 3.8 (#5623),26 27 29 36,26 27 29 36,12
+flask,48,2024-10-31,62c56e08c43f5eb174d15dd050591cfba9aed548,update minimum dependencies (#5624),26 27 29 36,26 27 29 36,14
+flask,49,2024-11-01,6f2014d353d514e404c1f40e8f0a24e2bf62b941,add config and docs for limits (#5626),26 27 29 36,26 27,7
+flask,50,2024-11-01,ce08bc704e24c01582052f5c544fae181d08386f,add SESSION_COOKIE_PARTITIONED config (#5499),26 27 29 36,26 27,5
+flask,51,2024-11-07,7522c4bcdb10449dc919e0ffbdebb92fe66822b5,update env file precedence (#5630),26 27 29 36,26 27,3
+flask,52,2024-11-08,a20bcff8dc4e263312cfd74c11e432bfe8c194c1,enable secret key rotation (#5632),26 27 29 36,26 27,12
+flask,53,2024-11-08,07c7d5730a2685ef2281cc635e289685e5c3d478,update min blinker version (#5633),26 27 28 29 36,26 27 28,4
+flask,54,2024-11-12,10bdf61a0f751f3cb000f8f8ac5ac5b4bb535677,setting `SERVER_NAME` does not restrict routing for both `subdomain_matching` and `host_matching` (#5634),26 27 28 29 36,26 27 28,5
+flask,55,2024-11-13,7b21d43d4c763b874bc86d4c2d69a48ee492dc22,configure and check `request.trusted_hosts` (#5637),26 27 28 29 36,26 27 28,4
+flask,56,2024-11-13,2eab96a32a92ceb4b6947102626f896816a0291d,use generic bases for session (#5638),26 27 28 29 32 36,28,1
+flask,57,2024-11-13,22c48a738b5fb5b5cf09fb77270139f116069748,Merge remote-tracking branch 'origin/stable',26 27 28 29 31 32 36,27,11
+flask,58,2024-11-13,6748a09341deeac16acb33996df95a31fae0c545,update dev dependencies,26 27 28 29 31 32 36,29 36,7
+flask,59,2024-11-13,70602a196a6da90eb0d34cdfe5d4d16a99606279,remove test pypi,26 27 28 29 31 32 36,29,1
+flask,60,2024-11-13,bc098406af9537aacc436cb2ea777fbc9ff4c5aa,release version 3.1.0 (#5640),26 27 28 29 31 32 33 36,26 27 28 32,2
+flask,61,2024-11-23,4fec712f329ceecd38729af6404a2c32aed83648,start version 3.2.0,26 27 28 29 31 32 33 36,26 27 28 32,2
+flask,62,2024-11-23,d5b7a05ab2a053c617149cfd4f7e3379bfd279e5,remove previously deprecated code (#5648),26 27 28 29 31 32 33 36,26 28 32,2
+flask,63,2024-11-24,6b054f8f3876ff4c31580b014d344c4cf491059d,Merge branch 'stable',26 27 28 29 31 32 33 36,26 27 28 32,3
+flask,64,2025-01-05,6b361ce06b08454329286214072139228e8c2f33,markdown formatting,27 28 29 31 32 33 36,,1
+flask,65,2025-01-05,60a11a730e8aa2450115385798ab8710804c6409,use global contributing guide,27 28 29 31 32 33 36,,5
+flask,66,2025-01-05,f61172b8dd3f962d33f25c50b2f5405e90ceffa5,Merge branch 'stable',27 28 29 31 32 33 36,,0
+flask,67,2025-03-30,b78b5a210bde49e7e04b62a2a4f453ca10e0048c,Merge branch 'stable',27 28 29 31 32 33,27 28 29 32 33,21
+flask,68,2025-05-11,11c45eeba3b5bcf06b84f4e864862f1019a3faa3,update dev dependencies,31 32 33,32 33,11
+flask,69,2025-05-12,bc143499cf1137a271a7cf75bdd3e16e43ede2f0,Merge branch 'stable',31 32 33,33,23

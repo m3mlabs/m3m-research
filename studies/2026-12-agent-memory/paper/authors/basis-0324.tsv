@@ -1,0 +1,6 @@
+324	supported	direct	-	S1.3 S1.7 S1.9 D18 I23 T27	The handler deliberately ignores rejected combinations and the review recognizes the risk in replaying partial examples this way.
+325	exceeds	direct	-	S7.5 D15 D16 D23 S2.5 S4.10 S6.4	The conflict and compatibility intent are visible. The dict and set branch shows an intersection but no removal of both forms.
+326	supported	direct	-	S1.3 S2.6 D4 I15 T9 T19	The discussion explains existing variable names and both tests compare complete messages produced from this template.
+327	supported	direct	-	S1.7 S1.10 S3.8 S4.12 S4.16 I4	The added date test and earliest timestamp including missing functions implement the retry heuristic for unchanged uploads.
+328	supported	direct	-	S1.10 S1.24 S1.31 S1.38 D41 T40	The parser recognizes both services but reports the role race for queues. Publishing permission is conditional on the default role.
+329	supported	direct	-	S3.22 S3.31 S1.31 S2.7 S4.6 I4 T46	The reporter supplies the entire dry run result, and lint fails for nonempty text. The equal input fixture directly tests the empty result.

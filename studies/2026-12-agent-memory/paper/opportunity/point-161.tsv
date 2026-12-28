@@ -1,0 +1,7 @@
+161	visible	H27 H29 I25 C164 P65	Pass an explicitly supplied object through as a replacement instead of recursing. The request already demonstrates the lost behavior.
+162	none	H23 P18	The possible output shapes of a collection helper give no check for an invalid denominator after radical simplification.
+163	visible	H32 C248 P57	Preserve the distinction for strategies with reusable values while changing eagerness. The packet already contains this property separately from caching.
+164	visible	H10 C8 P10	Keep sign, digit string and exponent separate even when adding zero padding. Returning formatted text alone would break the visible interface.
+165	visible	H23 C26 P32 P33	NumPy supplies the numerical roots. The packet shows this dependency already, and the repair keeps root computation while ordering the results.
+166	visible	H19 H22 C19 P19 P23	Encoding and schema state occupy separate class caches. Reinitializing only the schema cache could leave inherited codecs, a separation the window already shows.
+167	visible	H24 C61 P9	Preserve reciprocal handling for ordinary commutative exponentials while treating noncommutative inputs separately. The window already gives the ordinary example.

@@ -1,0 +1,9 @@
+10	revise	code	G12 G15 B38 B41 L10 L11 L39 L42 R1	The old incomplete input rule uses a strict end position. With trailing comments, measuring the wrong endpoint or insisting on an exact byte match can lose the special comment case.
+11	revise	request	G30 R1 R4 L8 L9	Hardcoding the commercial partition on the connection permission breaks other AWS partitions. Derive it from the deployment environment.
+12	revise	request	G224 R26 R28 L8 L9	Invoking the selected function on its own lost its module receiver. Rebind the module so methods can resolve sibling values.
+13	preserve	code	G68 G69 G97 B1137 B1138 L98 L99 R1	The metadata reader must still get the active schema dialect when adding enum options. Passing a generic default would misapply OpenAPI readOnly flags to other formats.
+14	pointer	-	G16 L170 L175 L176 R1	Emoji support is realigned in the same configuration struct as the changed line ending type. Its boolean setting does not decide lint behavior.
+15	revise	request	G370 G371 R1 L161 L162 L144	Continuing to load the label catalog via the shared file reader assumes a source tree path exists at runtime. Ship the labels in the module to avoid that failing read.
+16	revise	request	G38 R15 R16 R20 L59 L66	The interpreter check for reuse assumes real_prefix exists on the environment Python. That probe can itself crash and cannot be required unconditionally.
+17	revise	discussion	G102 R28 L22 L23	Emoji decoding must distinguish codepoint escapes before consuming backslashes. Treating every backslash as a candidate can delete literal ones.
+18	revise	request	G70 R2 R8 L14 L19 L20	A per-position array of item schemas is invalid for the reported OpenAPI tuple. Use one item schema for uniform types and keep the length bounds.

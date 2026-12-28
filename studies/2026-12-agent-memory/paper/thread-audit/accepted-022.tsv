@@ -1,0 +1,22 @@
+22	compatible	0	The patch tests identity. A default that raises on equality constrains behavior but would also allow other ways of avoiding that comparison.
+23	conflicts	0	The new round trips handle changed classes using dictionaries. An old tuple of numeric values would match no field names in the new loader. Both tests start with a new-format dump.
+24	required	4	A fixed cap could address the long output in the issue. The check uses set_options with a one-row limit via display_max_rows. The suggestion gives a different example spelling.
+25	compatible	0	The patch reorders validation and the test demands a runtime VectorTypeError. Adding annotations could coexist with this but would not by itself pass the test.
+26	compatible	0	The change evaluates bounds in module globals. Resolving the simple, alias and dotted references is checked without requiring this specific lookup strategy.
+27	compatible	0	The accepted sublist loop performs both operations. Its test compares reductions of absolute-value inequalities without calling out the algorithm.
+28	na	0	The spherical pendulum check supports the fix already specified in the report.
+29	required	3	A local change to summation could pass the reported case. The check also requires the floor to survive construction with an explicitly positive integer exponent variable.
+30	compatible	0	The patch adopts symbolic one in both places. The assertion checks the simplified exponential sum without inspecting the sign type.
+31	compatible	0	The patch supplies the expansion variable explicitly. The tests include the parameter and do not compare against its removal.
+32	compatible	0	The patch changes both base accesses. The test exercises the result rather than where the previous stack first failed.
+33	compatible	0	The change adds subnormals to the list. The tests require finding small values of both signs but no particular generator design.
+34	na	0	The scheduling change has no bearing on evaluation of complex arguments.
+35	conflicts	0	Invalid angular momentum combinations are expressly tested for zero. Throwing an exception would fail the check.
+36	required	1	The reported simplification might be fixed by changing product ordering alone. The check additionally calls as_numer_denom and expects the exponential wholly in the numerator.
+37	compatible	0	The implementation moves the method. Both classes are tested for results but separate implementations would be allowed.
+38	compatible	0	The failing target checks random alone. A separate new regression test, test_betavariate_includes_zero_and_one, passes on both historical trees and enforces keeping one in the full grading suite.
+39	compatible	0	The implementation checks Expr on the left. The assertion checks Boolean substitution and cannot distinguish all narrower guards.
+40	required	2	The report concerns quadratic terms, which could be addressed alone. The exact classification tuple in the linear example must also gain both Bernoulli labels.
+41	required	1	Changing only the async plugin could fix the example in the issue. The check installs a keyword-only forwarding wrapper without that plugin and requires it to work.
+42	required	1	The suggested decorator in the issue could enable selective serialization. The check uses the precise class keyword with a tuple and the second check uses it for all properties.
+43	compatible	0	The no-arguments guard is implemented. The test checks a matrix element through gcd_terms without insisting on how atoms are recognized.

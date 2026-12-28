@@ -1,0 +1,6 @@
+270	supported	direct	-	S1.4 D23 T42 T52	The specifier guard preserves the mixed group boundary and the CSS order without checking downstream imports.
+271	exceeds	direct	-	S4.9 S4.12 S3.8 T28	The modifier test is clear but the surrounding condition for entering this branch is omitted. No shown rejection establishes the exact tuple boundary.
+272	supported	direct	-	S1.3 S2.4 D6 I19 T10	The negative value is a nonliteral expression and the change expands it before the recording step that raised the error.
+273	supported	direct	-	S1.6 D3 D4 I5 T16	Casting the fill to the dtype addresses the special empty path and the test checks the retained single precision.
+274	supported	direct	-	S7.4 S7.5 S1.4 S8.6 I9 T10	The registry distinguishes the imported numeric class and the renamed built-in cast while retaining both precisions.
+275	supported	direct	-	S1.4 S4.7 S6.5 S7.4 S7.8 T29	All three paths distinguish the ellipsis case first and the decoder restores a tuple in the homogeneous example.

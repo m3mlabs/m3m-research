@@ -1,0 +1,489 @@
+{
+  "projects": {
+    "adobe/elixir-styler": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 9,
+      "projects": 1,
+      "proposed": 9,
+      "reviewed": 2
+    },
+    "aio-libs/aiohttp": {
+      "affected": 1,
+      "bytes": 752663416,
+      "can_review": 416,
+      "now_checked": 1439,
+      "offered": 793,
+      "paths": 70,
+      "present": 51458,
+      "projects": 1,
+      "proposed": 400,
+      "replayed": 1439,
+      "reviewed": 416,
+      "was_checked": 616,
+      "was_embedded": 823
+    },
+    "analysis-dev/diktat": {
+      "affected": 0,
+      "can_review": 4,
+      "offered": 16,
+      "projects": 1,
+      "proposed": 7,
+      "reviewed": 4
+    },
+    "apollographql/apollo-rs": {
+      "affected": 0,
+      "can_review": 7,
+      "offered": 18,
+      "projects": 1,
+      "proposed": 17,
+      "reviewed": 7
+    },
+    "apple/swift-argument-parser": {
+      "affected": 0,
+      "can_review": 4,
+      "offered": 10,
+      "projects": 1,
+      "proposed": 7,
+      "reviewed": 4
+    },
+    "apple/swift-syntax": {
+      "affected": 0,
+      "can_review": 3,
+      "offered": 34,
+      "projects": 1,
+      "proposed": 25,
+      "reviewed": 3
+    },
+    "argoproj/argo": {
+      "affected": 0,
+      "can_review": 13,
+      "offered": 172,
+      "projects": 1,
+      "proposed": 94,
+      "reviewed": 13
+    },
+    "clap-rs/clap": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 33,
+      "projects": 1,
+      "proposed": 19,
+      "reviewed": 2
+    },
+    "cli/cli": {
+      "affected": 0,
+      "can_review": 1,
+      "offered": 55,
+      "projects": 1,
+      "proposed": 40,
+      "reviewed": 1
+    },
+    "dart-lang/pub-dev": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 75,
+      "projects": 1,
+      "proposed": 61,
+      "reviewed": 2
+    },
+    "django/django": {
+      "affected": 0,
+      "can_review": 553,
+      "offered": 981,
+      "projects": 1,
+      "proposed": 614,
+      "reviewed": 553
+    },
+    "dtolnay/cxx": {
+      "affected": 0,
+      "can_review": 1,
+      "offered": 36,
+      "projects": 1,
+      "proposed": 20,
+      "reviewed": 1
+    },
+    "ember-cli/eslint-plugin-ember": {
+      "affected": 0,
+      "can_review": 1,
+      "offered": 31,
+      "projects": 1,
+      "proposed": 13,
+      "reviewed": 1
+    },
+    "eslint/eslint": {
+      "affected": 0,
+      "can_review": 15,
+      "offered": 108,
+      "projects": 1,
+      "proposed": 56,
+      "reviewed": 15
+    },
+    "fhir/sushi": {
+      "affected": 0,
+      "can_review": 7,
+      "offered": 17,
+      "projects": 1,
+      "proposed": 15,
+      "reviewed": 7
+    },
+    "getmoto/moto": {
+      "affected": 1,
+      "bytes": 147140338,
+      "can_review": 5,
+      "now_checked": 102,
+      "offered": 94,
+      "paths": 89,
+      "present": 4925,
+      "projects": 1,
+      "proposed": 73,
+      "replayed": 102,
+      "reviewed": 5,
+      "was_checked": 61,
+      "was_embedded": 41
+    },
+    "google/yamlfmt": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 2,
+      "projects": 1,
+      "proposed": 1,
+      "reviewed": 2
+    },
+    "gradleup/shadow": {
+      "affected": 0,
+      "can_review": 19,
+      "offered": 44,
+      "projects": 1,
+      "proposed": 9,
+      "reviewed": 19
+    },
+    "hdmf-dev/hdmf": {
+      "affected": 1,
+      "bytes": 6745195,
+      "can_review": 8,
+      "now_checked": 42,
+      "offered": 26,
+      "paths": 16,
+      "present": 220,
+      "projects": 1,
+      "proposed": 12,
+      "replayed": 42,
+      "reviewed": 8,
+      "was_checked": 12,
+      "was_embedded": 30
+    },
+    "hylo-lang/hylo": {
+      "affected": 0,
+      "can_review": 1,
+      "offered": 24,
+      "projects": 1,
+      "proposed": 23,
+      "reviewed": 1
+    },
+    "i18next/i18next-parser": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 12,
+      "projects": 1,
+      "proposed": 6,
+      "reviewed": 2
+    },
+    "jetbrains/exposed": {
+      "affected": 0,
+      "can_review": 9,
+      "offered": 47,
+      "projects": 1,
+      "proposed": 36,
+      "reviewed": 9
+    },
+    "jhump/protoreflect": {
+      "affected": 0,
+      "can_review": 1,
+      "offered": 7,
+      "projects": 1,
+      "proposed": 5,
+      "reviewed": 1
+    },
+    "jimhester/lintr": {
+      "affected": 0,
+      "can_review": 1,
+      "offered": 28,
+      "projects": 1,
+      "proposed": 18,
+      "reviewed": 1
+    },
+    "joshuakgoldberg/template-typescript-node-package": {
+      "affected": 0,
+      "can_review": 10,
+      "offered": 42,
+      "projects": 1,
+      "proposed": 16,
+      "reviewed": 10
+    },
+    "julialang/juliasyntax.jl": {
+      "affected": 0,
+      "can_review": 4,
+      "offered": 13,
+      "projects": 1,
+      "proposed": 11,
+      "reviewed": 4
+    },
+    "laravel/framework": {
+      "affected": 0,
+      "can_review": 4,
+      "offered": 130,
+      "projects": 1,
+      "proposed": 95,
+      "reviewed": 4
+    },
+    "microsoft/kiota": {
+      "affected": 1,
+      "bytes": 21586554,
+      "can_review": 2,
+      "now_checked": 76,
+      "offered": 72,
+      "paths": 40,
+      "present": 1338,
+      "projects": 1,
+      "proposed": 21,
+      "replayed": 76,
+      "reviewed": 2,
+      "was_checked": 62,
+      "was_embedded": 14
+    },
+    "mpmath/mpmath": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 17,
+      "projects": 1,
+      "proposed": 12,
+      "reviewed": 2
+    },
+    "neurodatawithoutborders/pynwb": {
+      "affected": 1,
+      "bytes": 2778096,
+      "can_review": 2,
+      "now_checked": 23,
+      "offered": 19,
+      "paths": 8,
+      "present": 130,
+      "projects": 1,
+      "proposed": 7,
+      "replayed": 23,
+      "reviewed": 2,
+      "was_checked": 6,
+      "was_embedded": 17
+    },
+    "pallets/flask": {
+      "affected": 1,
+      "bytes": 2683103,
+      "can_review": 1,
+      "now_checked": 27,
+      "offered": 25,
+      "paths": 13,
+      "present": 115,
+      "projects": 1,
+      "proposed": 12,
+      "replayed": 27,
+      "reviewed": 1,
+      "was_checked": 11,
+      "was_embedded": 16
+    },
+    "phoenixframework/phoenix": {
+      "affected": 1,
+      "bytes": 58617015,
+      "can_review": 29,
+      "now_checked": 158,
+      "offered": 101,
+      "paths": 84,
+      "present": 5756,
+      "projects": 1,
+      "proposed": 71,
+      "replayed": 158,
+      "reviewed": 29,
+      "was_checked": 148,
+      "was_embedded": 10
+    },
+    "phpactor/phpactor": {
+      "affected": 0,
+      "can_review": 7,
+      "offered": 30,
+      "projects": 1,
+      "proposed": 21,
+      "reviewed": 7
+    },
+    "psf/black": {
+      "affected": 0,
+      "can_review": 26,
+      "offered": 52,
+      "projects": 1,
+      "proposed": 39,
+      "reviewed": 26
+    },
+    "pyccel/pyccel": {
+      "affected": 1,
+      "bytes": 64905603,
+      "can_review": 16,
+      "now_checked": 81,
+      "offered": 50,
+      "paths": 46,
+      "present": 1489,
+      "projects": 1,
+      "proposed": 39,
+      "replayed": 81,
+      "reviewed": 16,
+      "was_checked": 50,
+      "was_embedded": 31
+    },
+    "pydata/xarray": {
+      "affected": 1,
+      "bytes": 237504606,
+      "can_review": 32,
+      "now_checked": 157,
+      "offered": 96,
+      "paths": 55,
+      "present": 3664,
+      "projects": 1,
+      "proposed": 56,
+      "replayed": 157,
+      "reviewed": 32,
+      "was_checked": 141,
+      "was_embedded": 16
+    },
+    "pypa/setuptools": {
+      "affected": 0,
+      "can_review": 4,
+      "offered": 49,
+      "projects": 1,
+      "proposed": 32,
+      "reviewed": 4
+    },
+    "pyqtgraph/pyqtgraph": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 16,
+      "projects": 1,
+      "proposed": 12,
+      "reviewed": 2
+    },
+    "pytest-dev/pytest": {
+      "affected": 0,
+      "can_review": 42,
+      "offered": 161,
+      "projects": 1,
+      "proposed": 87,
+      "reviewed": 42
+    },
+    "python-attrs/attrs": {
+      "affected": 0,
+      "can_review": 17,
+      "offered": 43,
+      "projects": 1,
+      "proposed": 20,
+      "reviewed": 17
+    },
+    "scalameta/scalameta": {
+      "affected": 0,
+      "can_review": 7,
+      "offered": 52,
+      "projects": 1,
+      "proposed": 34,
+      "reviewed": 7
+    },
+    "scikit-build/scikit-build-core": {
+      "affected": 1,
+      "bytes": 31106656,
+      "can_review": 37,
+      "now_checked": 200,
+      "offered": 136,
+      "paths": 43,
+      "present": 5193,
+      "projects": 1,
+      "proposed": 72,
+      "replayed": 200,
+      "reviewed": 37,
+      "was_checked": 149,
+      "was_embedded": 51
+    },
+    "semantic-release/semantic-release": {
+      "affected": 0,
+      "can_review": 1,
+      "offered": 17,
+      "projects": 1,
+      "proposed": 5,
+      "reviewed": 1
+    },
+    "serverless/serverless": {
+      "affected": 0,
+      "can_review": 7,
+      "offered": 138,
+      "projects": 1,
+      "proposed": 81,
+      "reviewed": 7
+    },
+    "sphinx-doc/sphinx": {
+      "affected": 0,
+      "can_review": 14,
+      "offered": 133,
+      "projects": 1,
+      "proposed": 86,
+      "reviewed": 14
+    },
+    "stac-utils/pystac": {
+      "affected": 0,
+      "can_review": 3,
+      "offered": 18,
+      "projects": 1,
+      "proposed": 10,
+      "reviewed": 3
+    },
+    "sympy/sympy": {
+      "affected": 0,
+      "can_review": 2,
+      "offered": 220,
+      "projects": 1,
+      "proposed": 174,
+      "reviewed": 2
+    },
+    "systemd/mkosi": {
+      "affected": 0,
+      "can_review": 17,
+      "offered": 54,
+      "projects": 1,
+      "proposed": 39,
+      "reviewed": 17
+    },
+    "tobymao/sqlglot": {
+      "affected": 0,
+      "can_review": 4,
+      "offered": 87,
+      "projects": 1,
+      "proposed": 77,
+      "reviewed": 4
+    },
+    "vyperlang/vyper": {
+      "affected": 0,
+      "can_review": 59,
+      "offered": 92,
+      "projects": 1,
+      "proposed": 71,
+      "reviewed": 59
+    }
+  },
+  "total": {
+    "affected": 10,
+    "bytes": 1325730582,
+    "can_review": 1430,
+    "now_checked": 2305,
+    "offered": 4535,
+    "paths": 464,
+    "present": 74288,
+    "projects": 50,
+    "proposed": 2780,
+    "replayed": 2305,
+    "reviewed": 1430,
+    "was_checked": 1256,
+    "was_embedded": 1049
+  }
+}

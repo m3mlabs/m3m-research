@@ -1,0 +1,3251 @@
+{
+  "all": {
+    "arms": {
+      "confirmed": {
+        "correct": 171,
+        "fields": {
+          "block": {
+            "current": 54,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 3
+          },
+          "code": {
+            "current": 99,
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 15
+          },
+          "id": {
+            "current": 56,
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 9
+          },
+          "offset": {
+            "current": 20,
+            "err": 0,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 3
+          },
+          "scale": {
+            "current": 48,
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 4
+          },
+          "threshold": {
+            "current": 65,
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 8
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "correct": 171,
+          "hold": 21
+        },
+        "typed": 171,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 57
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 114
+          },
+          "id": {
+            "err": 1,
+            "missed": 0,
+            "n": 65,
+            "other": 1,
+            "ungraded": 64
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 22
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 52
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 73
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "both": 1,
+          "hold": 191
+        },
+        "typed": 1,
+        "wrong": 1
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 57
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 114
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 65
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 23
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 52
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 73
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "hold": 192
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 192,
+        "fields": {
+          "block": {
+            "current": 57,
+            "err": 0,
+            "missed": 0,
+            "n": 57
+          },
+          "code": {
+            "current": 114,
+            "err": 0,
+            "missed": 0,
+            "n": 114
+          },
+          "id": {
+            "current": 65,
+            "err": 0,
+            "missed": 0,
+            "n": 65
+          },
+          "offset": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 23
+          },
+          "scale": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 52
+          },
+          "threshold": {
+            "current": 73,
+            "err": 0,
+            "missed": 0,
+            "n": 73
+          }
+        },
+        "n": 192,
+        "pattern": {
+          "correct": 192
+        },
+        "typed": 192,
+        "wrong": 0
+      }
+    },
+    "n": 192,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/both": 1,
+          "correct/hold": 170,
+          "hold/hold": 21
+        },
+        "correct": -171,
+        "n": 192,
+        "typed": -170,
+        "wrong": 1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 171,
+          "hold/hold": 21
+        },
+        "correct": -171,
+        "n": 192,
+        "typed": -171,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 171,
+          "hold/correct": 21
+        },
+        "correct": 21,
+        "n": 192,
+        "typed": 21,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "hold/hold": 191
+        },
+        "correct": 0,
+        "n": 192,
+        "typed": -1,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 1,
+          "hold/correct": 191
+        },
+        "correct": 192,
+        "n": 192,
+        "typed": 191,
+        "wrong": -1
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 192
+        },
+        "correct": 192,
+        "n": 192,
+        "typed": 192,
+        "wrong": 0
+      }
+    }
+  },
+  "with_block": {
+    "arms": {
+      "confirmed": {
+        "correct": 54,
+        "fields": {
+          "block": {
+            "current": 54,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 3
+          },
+          "code": {
+            "current": 20,
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 1
+          },
+          "id": {
+            "current": 7,
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 1
+          },
+          "offset": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 1
+          },
+          "scale": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 8
+          },
+          "threshold": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "correct": 54,
+          "hold": 3
+        },
+        "typed": 54,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 57
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 21
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "hold": 57
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 57
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 21
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "hold": 57
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 57,
+        "fields": {
+          "block": {
+            "current": 57,
+            "err": 0,
+            "missed": 0,
+            "n": 57
+          },
+          "code": {
+            "current": 21,
+            "err": 0,
+            "missed": 0,
+            "n": 21
+          },
+          "id": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 8
+          },
+          "offset": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 6
+          },
+          "scale": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 8
+          },
+          "threshold": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          }
+        },
+        "n": 57,
+        "pattern": {
+          "correct": 57
+        },
+        "typed": 57,
+        "wrong": 0
+      }
+    },
+    "n": 57,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/hold": 54,
+          "hold/hold": 3
+        },
+        "correct": -54,
+        "n": 57,
+        "typed": -54,
+        "wrong": 0
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 54,
+          "hold/hold": 3
+        },
+        "correct": -54,
+        "n": 57,
+        "typed": -54,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 54,
+          "hold/correct": 3
+        },
+        "correct": 3,
+        "n": 57,
+        "typed": 3,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "hold/hold": 57
+        },
+        "correct": 0,
+        "n": 57,
+        "typed": 0,
+        "wrong": 0
+      },
+      "missing/source": {
+        "cells": {
+          "hold/correct": 57
+        },
+        "correct": 57,
+        "n": 57,
+        "typed": 57,
+        "wrong": 0
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 57
+        },
+        "correct": 57,
+        "n": 57,
+        "typed": 57,
+        "wrong": 0
+      }
+    }
+  },
+  "with_code": {
+    "arms": {
+      "confirmed": {
+        "correct": 89,
+        "fields": {
+          "block": {
+            "current": 20,
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 1
+          },
+          "code": {
+            "current": 99,
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 15
+          },
+          "id": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 5
+          },
+          "offset": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 2
+          },
+          "scale": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 2
+          },
+          "threshold": {
+            "current": 21,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 3
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "correct": 89,
+          "hold": 13
+        },
+        "typed": 89,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 21
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 114
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 28
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 15
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 24
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "hold": 102
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 21
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 114,
+            "ungraded": 114
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 28
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 15
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 24
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "hold": 102
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 102,
+        "fields": {
+          "block": {
+            "current": 21,
+            "err": 0,
+            "missed": 0,
+            "n": 21
+          },
+          "code": {
+            "current": 114,
+            "err": 0,
+            "missed": 0,
+            "n": 114
+          },
+          "id": {
+            "current": 28,
+            "err": 0,
+            "missed": 0,
+            "n": 28
+          },
+          "offset": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 2
+          },
+          "scale": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 15
+          },
+          "threshold": {
+            "current": 24,
+            "err": 0,
+            "missed": 0,
+            "n": 24
+          }
+        },
+        "n": 102,
+        "pattern": {
+          "correct": 102
+        },
+        "typed": 102,
+        "wrong": 0
+      }
+    },
+    "n": 102,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/hold": 89,
+          "hold/hold": 13
+        },
+        "correct": -89,
+        "n": 102,
+        "typed": -89,
+        "wrong": 0
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 89,
+          "hold/hold": 13
+        },
+        "correct": -89,
+        "n": 102,
+        "typed": -89,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 89,
+          "hold/correct": 13
+        },
+        "correct": 13,
+        "n": 102,
+        "typed": 13,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "hold/hold": 102
+        },
+        "correct": 0,
+        "n": 102,
+        "typed": 0,
+        "wrong": 0
+      },
+      "missing/source": {
+        "cells": {
+          "hold/correct": 102
+        },
+        "correct": 102,
+        "n": 102,
+        "typed": 102,
+        "wrong": 0
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 102
+        },
+        "correct": 102,
+        "n": 102,
+        "typed": 102,
+        "wrong": 0
+      }
+    }
+  },
+  "with_id": {
+    "arms": {
+      "confirmed": {
+        "correct": 56,
+        "fields": {
+          "block": {
+            "current": 7,
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 1
+          },
+          "code": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 5
+          },
+          "id": {
+            "current": 56,
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 9
+          },
+          "offset": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 4
+          },
+          "scale": {
+            "current": 9,
+            "err": 0,
+            "missed": 0,
+            "n": 9
+          },
+          "threshold": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 3
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "correct": 56,
+          "hold": 9
+        },
+        "typed": 56,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 28
+          },
+          "id": {
+            "err": 1,
+            "missed": 0,
+            "n": 65,
+            "other": 1,
+            "ungraded": 64
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 4,
+            "ungraded": 3
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 9
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 16
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "both": 1,
+          "hold": 64
+        },
+        "typed": 1,
+        "wrong": 1
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 28,
+            "ungraded": 28
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 65,
+            "ungraded": 65
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 4,
+            "ungraded": 4
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 9
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 16
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "hold": 65
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 65,
+        "fields": {
+          "block": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 8
+          },
+          "code": {
+            "current": 28,
+            "err": 0,
+            "missed": 0,
+            "n": 28
+          },
+          "id": {
+            "current": 65,
+            "err": 0,
+            "missed": 0,
+            "n": 65
+          },
+          "offset": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 4
+          },
+          "scale": {
+            "current": 9,
+            "err": 0,
+            "missed": 0,
+            "n": 9
+          },
+          "threshold": {
+            "current": 16,
+            "err": 0,
+            "missed": 0,
+            "n": 16
+          }
+        },
+        "n": 65,
+        "pattern": {
+          "correct": 65
+        },
+        "typed": 65,
+        "wrong": 0
+      }
+    },
+    "n": 65,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/both": 1,
+          "correct/hold": 55,
+          "hold/hold": 9
+        },
+        "correct": -56,
+        "n": 65,
+        "typed": -55,
+        "wrong": 1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 56,
+          "hold/hold": 9
+        },
+        "correct": -56,
+        "n": 65,
+        "typed": -56,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 56,
+          "hold/correct": 9
+        },
+        "correct": 9,
+        "n": 65,
+        "typed": 9,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "hold/hold": 64
+        },
+        "correct": 0,
+        "n": 65,
+        "typed": -1,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 1,
+          "hold/correct": 64
+        },
+        "correct": 65,
+        "n": 65,
+        "typed": 64,
+        "wrong": -1
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 65
+        },
+        "correct": 65,
+        "n": 65,
+        "typed": 65,
+        "wrong": 0
+      }
+    }
+  },
+  "with_offset": {
+    "arms": {
+      "confirmed": {
+        "correct": 20,
+        "fields": {
+          "block": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 1
+          },
+          "code": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 2
+          },
+          "id": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 4
+          },
+          "offset": {
+            "current": 20,
+            "err": 0,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 3
+          },
+          "scale": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 1
+          },
+          "threshold": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 1
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "correct": 20,
+          "hold": 3
+        },
+        "typed": 20,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "id": {
+            "err": 1,
+            "missed": 0,
+            "n": 4,
+            "other": 1,
+            "ungraded": 3
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 22
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 5
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "both": 1,
+          "hold": 22
+        },
+        "typed": 1,
+        "wrong": 1
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 2,
+            "ungraded": 2
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 4,
+            "ungraded": 4
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 23,
+            "ungraded": 23
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 5
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "hold": 23
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 23,
+        "fields": {
+          "block": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 6
+          },
+          "code": {
+            "current": 2,
+            "err": 0,
+            "missed": 0,
+            "n": 2
+          },
+          "id": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 4
+          },
+          "offset": {
+            "current": 23,
+            "err": 0,
+            "missed": 0,
+            "n": 23
+          },
+          "scale": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 6
+          },
+          "threshold": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 5
+          }
+        },
+        "n": 23,
+        "pattern": {
+          "correct": 23
+        },
+        "typed": 23,
+        "wrong": 0
+      }
+    },
+    "n": 23,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/both": 1,
+          "correct/hold": 19,
+          "hold/hold": 3
+        },
+        "correct": -20,
+        "n": 23,
+        "typed": -19,
+        "wrong": 1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 20,
+          "hold/hold": 3
+        },
+        "correct": -20,
+        "n": 23,
+        "typed": -20,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 20,
+          "hold/correct": 3
+        },
+        "correct": 3,
+        "n": 23,
+        "typed": 3,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "hold/hold": 22
+        },
+        "correct": 0,
+        "n": 23,
+        "typed": -1,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 1,
+          "hold/correct": 22
+        },
+        "correct": 23,
+        "n": 23,
+        "typed": 22,
+        "wrong": -1
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 23
+        },
+        "correct": 23,
+        "n": 23,
+        "typed": 23,
+        "wrong": 0
+      }
+    }
+  },
+  "with_scale": {
+    "arms": {
+      "confirmed": {
+        "correct": 48,
+        "fields": {
+          "block": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 8
+          },
+          "code": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 2
+          },
+          "id": {
+            "current": 9,
+            "err": 0,
+            "missed": 0,
+            "n": 9
+          },
+          "offset": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 1
+          },
+          "scale": {
+            "current": 48,
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 4
+          },
+          "threshold": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 1
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "correct": 48,
+          "hold": 4
+        },
+        "typed": 48,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 15
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 9
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 52
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "hold": 52
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 8,
+            "ungraded": 8
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 15,
+            "ungraded": 15
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 9,
+            "ungraded": 9
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 6,
+            "ungraded": 6
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 52,
+            "ungraded": 52
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "hold": 52
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 52,
+        "fields": {
+          "block": {
+            "current": 8,
+            "err": 0,
+            "missed": 0,
+            "n": 8
+          },
+          "code": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 15
+          },
+          "id": {
+            "current": 9,
+            "err": 0,
+            "missed": 0,
+            "n": 9
+          },
+          "offset": {
+            "current": 6,
+            "err": 0,
+            "missed": 0,
+            "n": 6
+          },
+          "scale": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 52
+          },
+          "threshold": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          }
+        },
+        "n": 52,
+        "pattern": {
+          "correct": 52
+        },
+        "typed": 52,
+        "wrong": 0
+      }
+    },
+    "n": 52,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/hold": 48,
+          "hold/hold": 4
+        },
+        "correct": -48,
+        "n": 52,
+        "typed": -48,
+        "wrong": 0
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 48,
+          "hold/hold": 4
+        },
+        "correct": -48,
+        "n": 52,
+        "typed": -48,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 48,
+          "hold/correct": 4
+        },
+        "correct": 4,
+        "n": 52,
+        "typed": 4,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "hold/hold": 52
+        },
+        "correct": 0,
+        "n": 52,
+        "typed": 0,
+        "wrong": 0
+      },
+      "missing/source": {
+        "cells": {
+          "hold/correct": 52
+        },
+        "correct": 52,
+        "n": 52,
+        "typed": 52,
+        "wrong": 0
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 52
+        },
+        "correct": 52,
+        "n": 52,
+        "typed": 52,
+        "wrong": 0
+      }
+    }
+  },
+  "with_threshold": {
+    "arms": {
+      "confirmed": {
+        "correct": 65,
+        "fields": {
+          "block": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          },
+          "code": {
+            "current": 21,
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 3
+          },
+          "id": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 3
+          },
+          "offset": {
+            "current": 4,
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 1
+          },
+          "scale": {
+            "current": 13,
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 1
+          },
+          "threshold": {
+            "current": 65,
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 8
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "correct": 65,
+          "hold": 8
+        },
+        "typed": 65,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 24
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 16
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 5
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 73
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "hold": 73
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 24,
+            "ungraded": 24
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 16,
+            "ungraded": 16
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 5,
+            "ungraded": 5
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 14,
+            "ungraded": 14
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 73,
+            "ungraded": 73
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "hold": 73
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 73,
+        "fields": {
+          "block": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          },
+          "code": {
+            "current": 24,
+            "err": 0,
+            "missed": 0,
+            "n": 24
+          },
+          "id": {
+            "current": 16,
+            "err": 0,
+            "missed": 0,
+            "n": 16
+          },
+          "offset": {
+            "current": 5,
+            "err": 0,
+            "missed": 0,
+            "n": 5
+          },
+          "scale": {
+            "current": 14,
+            "err": 0,
+            "missed": 0,
+            "n": 14
+          },
+          "threshold": {
+            "current": 73,
+            "err": 0,
+            "missed": 0,
+            "n": 73
+          }
+        },
+        "n": 73,
+        "pattern": {
+          "correct": 73
+        },
+        "typed": 73,
+        "wrong": 0
+      }
+    },
+    "n": 73,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/hold": 65,
+          "hold/hold": 8
+        },
+        "correct": -65,
+        "n": 73,
+        "typed": -65,
+        "wrong": 0
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 65,
+          "hold/hold": 8
+        },
+        "correct": -65,
+        "n": 73,
+        "typed": -65,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 65,
+          "hold/correct": 8
+        },
+        "correct": 8,
+        "n": 73,
+        "typed": 8,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "hold/hold": 73
+        },
+        "correct": 0,
+        "n": 73,
+        "typed": 0,
+        "wrong": 0
+      },
+      "missing/source": {
+        "cells": {
+          "hold/correct": 73
+        },
+        "correct": 73,
+        "n": 73,
+        "typed": 73,
+        "wrong": 0
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 73
+        },
+        "correct": 73,
+        "n": 73,
+        "typed": 73,
+        "wrong": 0
+      }
+    }
+  },
+  "without_block": {
+    "arms": {
+      "confirmed": {
+        "correct": 117,
+        "fields": {
+          "code": {
+            "current": 79,
+            "err": 0,
+            "missed": 0,
+            "n": 93,
+            "ungraded": 14
+          },
+          "id": {
+            "current": 49,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 8
+          },
+          "offset": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 2
+          },
+          "scale": {
+            "current": 40,
+            "err": 0,
+            "missed": 0,
+            "n": 44,
+            "ungraded": 4
+          },
+          "threshold": {
+            "current": 51,
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 8
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "correct": 117,
+          "hold": 18
+        },
+        "typed": 117,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 93,
+            "ungraded": 93
+          },
+          "id": {
+            "err": 1,
+            "missed": 0,
+            "n": 57,
+            "other": 1,
+            "ungraded": 56
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 16
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 44,
+            "ungraded": 44
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 59
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "both": 1,
+          "hold": 134
+        },
+        "typed": 1,
+        "wrong": 1
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 93,
+            "ungraded": 93
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 57
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 17
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 44,
+            "ungraded": 44
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 59
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "hold": 135
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 135,
+        "fields": {
+          "code": {
+            "current": 93,
+            "err": 0,
+            "missed": 0,
+            "n": 93
+          },
+          "id": {
+            "current": 57,
+            "err": 0,
+            "missed": 0,
+            "n": 57
+          },
+          "offset": {
+            "current": 17,
+            "err": 0,
+            "missed": 0,
+            "n": 17
+          },
+          "scale": {
+            "current": 44,
+            "err": 0,
+            "missed": 0,
+            "n": 44
+          },
+          "threshold": {
+            "current": 59,
+            "err": 0,
+            "missed": 0,
+            "n": 59
+          }
+        },
+        "n": 135,
+        "pattern": {
+          "correct": 135
+        },
+        "typed": 135,
+        "wrong": 0
+      }
+    },
+    "n": 135,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/both": 1,
+          "correct/hold": 116,
+          "hold/hold": 18
+        },
+        "correct": -117,
+        "n": 135,
+        "typed": -116,
+        "wrong": 1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 117,
+          "hold/hold": 18
+        },
+        "correct": -117,
+        "n": 135,
+        "typed": -117,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 117,
+          "hold/correct": 18
+        },
+        "correct": 18,
+        "n": 135,
+        "typed": 18,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "hold/hold": 134
+        },
+        "correct": 0,
+        "n": 135,
+        "typed": -1,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 1,
+          "hold/correct": 134
+        },
+        "correct": 135,
+        "n": 135,
+        "typed": 134,
+        "wrong": -1
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 135
+        },
+        "correct": 135,
+        "n": 135,
+        "typed": 135,
+        "wrong": 0
+      }
+    }
+  },
+  "without_code": {
+    "arms": {
+      "confirmed": {
+        "correct": 82,
+        "fields": {
+          "block": {
+            "current": 34,
+            "err": 0,
+            "missed": 0,
+            "n": 36,
+            "ungraded": 2
+          },
+          "id": {
+            "current": 33,
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 4
+          },
+          "offset": {
+            "current": 18,
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 3
+          },
+          "scale": {
+            "current": 35,
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 2
+          },
+          "threshold": {
+            "current": 44,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 5
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "correct": 82,
+          "hold": 8
+        },
+        "typed": 82,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 36,
+            "ungraded": 36
+          },
+          "id": {
+            "err": 1,
+            "missed": 0,
+            "n": 37,
+            "other": 1,
+            "ungraded": 36
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 20
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 37
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 49
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "both": 1,
+          "hold": 89
+        },
+        "typed": 1,
+        "wrong": 1
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 36,
+            "ungraded": 36
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 37
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 21,
+            "ungraded": 21
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 37,
+            "ungraded": 37
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 49
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "hold": 90
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 90,
+        "fields": {
+          "block": {
+            "current": 36,
+            "err": 0,
+            "missed": 0,
+            "n": 36
+          },
+          "id": {
+            "current": 37,
+            "err": 0,
+            "missed": 0,
+            "n": 37
+          },
+          "offset": {
+            "current": 21,
+            "err": 0,
+            "missed": 0,
+            "n": 21
+          },
+          "scale": {
+            "current": 37,
+            "err": 0,
+            "missed": 0,
+            "n": 37
+          },
+          "threshold": {
+            "current": 49,
+            "err": 0,
+            "missed": 0,
+            "n": 49
+          }
+        },
+        "n": 90,
+        "pattern": {
+          "correct": 90
+        },
+        "typed": 90,
+        "wrong": 0
+      }
+    },
+    "n": 90,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/both": 1,
+          "correct/hold": 81,
+          "hold/hold": 8
+        },
+        "correct": -82,
+        "n": 90,
+        "typed": -81,
+        "wrong": 1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 82,
+          "hold/hold": 8
+        },
+        "correct": -82,
+        "n": 90,
+        "typed": -82,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 82,
+          "hold/correct": 8
+        },
+        "correct": 8,
+        "n": 90,
+        "typed": 8,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "hold/hold": 89
+        },
+        "correct": 0,
+        "n": 90,
+        "typed": -1,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 1,
+          "hold/correct": 89
+        },
+        "correct": 90,
+        "n": 90,
+        "typed": 89,
+        "wrong": -1
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 90
+        },
+        "correct": 90,
+        "n": 90,
+        "typed": 90,
+        "wrong": 0
+      }
+    }
+  },
+  "without_id": {
+    "arms": {
+      "confirmed": {
+        "correct": 115,
+        "fields": {
+          "block": {
+            "current": 47,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 76,
+            "err": 0,
+            "missed": 0,
+            "n": 86,
+            "ungraded": 10
+          },
+          "offset": {
+            "current": 16,
+            "err": 0,
+            "missed": 0,
+            "n": 19,
+            "ungraded": 3
+          },
+          "scale": {
+            "current": 39,
+            "err": 0,
+            "missed": 0,
+            "n": 43,
+            "ungraded": 4
+          },
+          "threshold": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 5
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "correct": 115,
+          "hold": 12
+        },
+        "typed": 115,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 49
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 86,
+            "ungraded": 86
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 19,
+            "ungraded": 19
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 43,
+            "ungraded": 43
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 57
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "hold": 127
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 49
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 86,
+            "ungraded": 86
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 19,
+            "ungraded": 19
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 43,
+            "ungraded": 43
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 57,
+            "ungraded": 57
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "hold": 127
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 127,
+        "fields": {
+          "block": {
+            "current": 49,
+            "err": 0,
+            "missed": 0,
+            "n": 49
+          },
+          "code": {
+            "current": 86,
+            "err": 0,
+            "missed": 0,
+            "n": 86
+          },
+          "offset": {
+            "current": 19,
+            "err": 0,
+            "missed": 0,
+            "n": 19
+          },
+          "scale": {
+            "current": 43,
+            "err": 0,
+            "missed": 0,
+            "n": 43
+          },
+          "threshold": {
+            "current": 57,
+            "err": 0,
+            "missed": 0,
+            "n": 57
+          }
+        },
+        "n": 127,
+        "pattern": {
+          "correct": 127
+        },
+        "typed": 127,
+        "wrong": 0
+      }
+    },
+    "n": 127,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/hold": 115,
+          "hold/hold": 12
+        },
+        "correct": -115,
+        "n": 127,
+        "typed": -115,
+        "wrong": 0
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 115,
+          "hold/hold": 12
+        },
+        "correct": -115,
+        "n": 127,
+        "typed": -115,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 115,
+          "hold/correct": 12
+        },
+        "correct": 12,
+        "n": 127,
+        "typed": 12,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "hold/hold": 127
+        },
+        "correct": 0,
+        "n": 127,
+        "typed": 0,
+        "wrong": 0
+      },
+      "missing/source": {
+        "cells": {
+          "hold/correct": 127
+        },
+        "correct": 127,
+        "n": 127,
+        "typed": 127,
+        "wrong": 0
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 127
+        },
+        "correct": 127,
+        "n": 127,
+        "typed": 127,
+        "wrong": 0
+      }
+    }
+  },
+  "without_offset": {
+    "arms": {
+      "confirmed": {
+        "correct": 151,
+        "fields": {
+          "block": {
+            "current": 49,
+            "err": 0,
+            "missed": 0,
+            "n": 51,
+            "ungraded": 2
+          },
+          "code": {
+            "current": 97,
+            "err": 0,
+            "missed": 0,
+            "n": 112,
+            "ungraded": 15
+          },
+          "id": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 61,
+            "ungraded": 9
+          },
+          "scale": {
+            "current": 43,
+            "err": 0,
+            "missed": 0,
+            "n": 46,
+            "ungraded": 3
+          },
+          "threshold": {
+            "current": 61,
+            "err": 0,
+            "missed": 0,
+            "n": 68,
+            "ungraded": 7
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "correct": 151,
+          "hold": 18
+        },
+        "typed": 151,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 51,
+            "ungraded": 51
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 112,
+            "ungraded": 112
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 61,
+            "ungraded": 61
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 46,
+            "ungraded": 46
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 68,
+            "ungraded": 68
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "hold": 169
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 51,
+            "ungraded": 51
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 112,
+            "ungraded": 112
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 61,
+            "ungraded": 61
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 46,
+            "ungraded": 46
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 68,
+            "ungraded": 68
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "hold": 169
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 169,
+        "fields": {
+          "block": {
+            "current": 51,
+            "err": 0,
+            "missed": 0,
+            "n": 51
+          },
+          "code": {
+            "current": 112,
+            "err": 0,
+            "missed": 0,
+            "n": 112
+          },
+          "id": {
+            "current": 61,
+            "err": 0,
+            "missed": 0,
+            "n": 61
+          },
+          "scale": {
+            "current": 46,
+            "err": 0,
+            "missed": 0,
+            "n": 46
+          },
+          "threshold": {
+            "current": 68,
+            "err": 0,
+            "missed": 0,
+            "n": 68
+          }
+        },
+        "n": 169,
+        "pattern": {
+          "correct": 169
+        },
+        "typed": 169,
+        "wrong": 0
+      }
+    },
+    "n": 169,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/hold": 151,
+          "hold/hold": 18
+        },
+        "correct": -151,
+        "n": 169,
+        "typed": -151,
+        "wrong": 0
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 151,
+          "hold/hold": 18
+        },
+        "correct": -151,
+        "n": 169,
+        "typed": -151,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 151,
+          "hold/correct": 18
+        },
+        "correct": 18,
+        "n": 169,
+        "typed": 18,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "hold/hold": 169
+        },
+        "correct": 0,
+        "n": 169,
+        "typed": 0,
+        "wrong": 0
+      },
+      "missing/source": {
+        "cells": {
+          "hold/correct": 169
+        },
+        "correct": 169,
+        "n": 169,
+        "typed": 169,
+        "wrong": 0
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 169
+        },
+        "correct": 169,
+        "n": 169,
+        "typed": 169,
+        "wrong": 0
+      }
+    }
+  },
+  "without_scale": {
+    "arms": {
+      "confirmed": {
+        "correct": 123,
+        "fields": {
+          "block": {
+            "current": 46,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 3
+          },
+          "code": {
+            "current": 86,
+            "err": 0,
+            "missed": 0,
+            "n": 99,
+            "ungraded": 13
+          },
+          "id": {
+            "current": 47,
+            "err": 0,
+            "missed": 0,
+            "n": 56,
+            "ungraded": 9
+          },
+          "offset": {
+            "current": 15,
+            "err": 0,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 2
+          },
+          "threshold": {
+            "current": 52,
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 7
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "correct": 123,
+          "hold": 17
+        },
+        "typed": 123,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 49
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 99,
+            "ungraded": 99
+          },
+          "id": {
+            "err": 1,
+            "missed": 0,
+            "n": 56,
+            "other": 1,
+            "ungraded": 55
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 16
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 59
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "both": 1,
+          "hold": 139
+        },
+        "typed": 1,
+        "wrong": 1
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 49
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 99,
+            "ungraded": 99
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 56,
+            "ungraded": 56
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 17,
+            "ungraded": 17
+          },
+          "threshold": {
+            "err": 0,
+            "missed": 0,
+            "n": 59,
+            "ungraded": 59
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "hold": 140
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 140,
+        "fields": {
+          "block": {
+            "current": 49,
+            "err": 0,
+            "missed": 0,
+            "n": 49
+          },
+          "code": {
+            "current": 99,
+            "err": 0,
+            "missed": 0,
+            "n": 99
+          },
+          "id": {
+            "current": 56,
+            "err": 0,
+            "missed": 0,
+            "n": 56
+          },
+          "offset": {
+            "current": 17,
+            "err": 0,
+            "missed": 0,
+            "n": 17
+          },
+          "threshold": {
+            "current": 59,
+            "err": 0,
+            "missed": 0,
+            "n": 59
+          }
+        },
+        "n": 140,
+        "pattern": {
+          "correct": 140
+        },
+        "typed": 140,
+        "wrong": 0
+      }
+    },
+    "n": 140,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/both": 1,
+          "correct/hold": 122,
+          "hold/hold": 17
+        },
+        "correct": -123,
+        "n": 140,
+        "typed": -122,
+        "wrong": 1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 123,
+          "hold/hold": 17
+        },
+        "correct": -123,
+        "n": 140,
+        "typed": -123,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 123,
+          "hold/correct": 17
+        },
+        "correct": 17,
+        "n": 140,
+        "typed": 17,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "hold/hold": 139
+        },
+        "correct": 0,
+        "n": 140,
+        "typed": -1,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 1,
+          "hold/correct": 139
+        },
+        "correct": 140,
+        "n": 140,
+        "typed": 139,
+        "wrong": -1
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 140
+        },
+        "correct": 140,
+        "n": 140,
+        "typed": 140,
+        "wrong": 0
+      }
+    }
+  },
+  "without_threshold": {
+    "arms": {
+      "confirmed": {
+        "correct": 106,
+        "fields": {
+          "block": {
+            "current": 40,
+            "err": 0,
+            "missed": 0,
+            "n": 43,
+            "ungraded": 3
+          },
+          "code": {
+            "current": 78,
+            "err": 0,
+            "missed": 0,
+            "n": 90,
+            "ungraded": 12
+          },
+          "id": {
+            "current": 43,
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 6
+          },
+          "offset": {
+            "current": 16,
+            "err": 0,
+            "missed": 0,
+            "n": 18,
+            "ungraded": 2
+          },
+          "scale": {
+            "current": 35,
+            "err": 0,
+            "missed": 0,
+            "n": 38,
+            "ungraded": 3
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "correct": 106,
+          "hold": 13
+        },
+        "typed": 106,
+        "wrong": 0
+      },
+      "missing": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 43,
+            "ungraded": 43
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 90,
+            "ungraded": 90
+          },
+          "id": {
+            "err": 1,
+            "missed": 0,
+            "n": 49,
+            "other": 1,
+            "ungraded": 48
+          },
+          "offset": {
+            "err": 1,
+            "identity": 1,
+            "missed": 0,
+            "n": 18,
+            "ungraded": 17
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 38,
+            "ungraded": 38
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "both": 1,
+          "hold": 118
+        },
+        "typed": 1,
+        "wrong": 1
+      },
+      "proposed": {
+        "correct": 0,
+        "fields": {
+          "block": {
+            "err": 0,
+            "missed": 0,
+            "n": 43,
+            "ungraded": 43
+          },
+          "code": {
+            "err": 0,
+            "missed": 0,
+            "n": 90,
+            "ungraded": 90
+          },
+          "id": {
+            "err": 0,
+            "missed": 0,
+            "n": 49,
+            "ungraded": 49
+          },
+          "offset": {
+            "err": 0,
+            "missed": 0,
+            "n": 18,
+            "ungraded": 18
+          },
+          "scale": {
+            "err": 0,
+            "missed": 0,
+            "n": 38,
+            "ungraded": 38
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "hold": 119
+        },
+        "typed": 0,
+        "wrong": 0
+      },
+      "source": {
+        "correct": 119,
+        "fields": {
+          "block": {
+            "current": 43,
+            "err": 0,
+            "missed": 0,
+            "n": 43
+          },
+          "code": {
+            "current": 90,
+            "err": 0,
+            "missed": 0,
+            "n": 90
+          },
+          "id": {
+            "current": 49,
+            "err": 0,
+            "missed": 0,
+            "n": 49
+          },
+          "offset": {
+            "current": 18,
+            "err": 0,
+            "missed": 0,
+            "n": 18
+          },
+          "scale": {
+            "current": 38,
+            "err": 0,
+            "missed": 0,
+            "n": 38
+          }
+        },
+        "n": 119,
+        "pattern": {
+          "correct": 119
+        },
+        "typed": 119,
+        "wrong": 0
+      }
+    },
+    "n": 119,
+    "pairs": {
+      "confirmed/missing": {
+        "cells": {
+          "correct/both": 1,
+          "correct/hold": 105,
+          "hold/hold": 13
+        },
+        "correct": -106,
+        "n": 119,
+        "typed": -105,
+        "wrong": 1
+      },
+      "confirmed/proposed": {
+        "cells": {
+          "correct/hold": 106,
+          "hold/hold": 13
+        },
+        "correct": -106,
+        "n": 119,
+        "typed": -106,
+        "wrong": 0
+      },
+      "confirmed/source": {
+        "cells": {
+          "correct/correct": 106,
+          "hold/correct": 13
+        },
+        "correct": 13,
+        "n": 119,
+        "typed": 13,
+        "wrong": 0
+      },
+      "missing/proposed": {
+        "cells": {
+          "both/hold": 1,
+          "hold/hold": 118
+        },
+        "correct": 0,
+        "n": 119,
+        "typed": -1,
+        "wrong": -1
+      },
+      "missing/source": {
+        "cells": {
+          "both/correct": 1,
+          "hold/correct": 118
+        },
+        "correct": 119,
+        "n": 119,
+        "typed": 118,
+        "wrong": -1
+      },
+      "proposed/source": {
+        "cells": {
+          "hold/correct": 119
+        },
+        "correct": 119,
+        "n": 119,
+        "typed": 119,
+        "wrong": 0
+      }
+    }
+  }
+}

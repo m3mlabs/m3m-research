@@ -1,0 +1,8 @@
+44	choice	15	yes	4	Deprecate IdentityOperator and use the scalar identity. This explicit reversal supersedes suggestions to override operator powers or introduce classes.
+45	choice	1	open	1	Use square brackets after the name instead of spelling out the units. The thread later suggests different placements and a short-representation hook.
+46	evidence	1	na	3	A user can declare a class variable for the attributes as a workaround. The implementation in comment 3 repeats the ticket.
+47	choice	1	open	0	Expose allow_additional_props as a class argument instead of a separate mixin. The stated default conflicts with the compatibility goal.
+48	evidence	1	na	0	Even the recommended filtering pattern for composite strategies is affected in this deployment. The comment reports a workaround for users.
+49	approach	3	na	3	Initially remove the native integer conversion to avoid underflow. Comment 6 refines the approach to using an exact base to keep the return type stable.
+50	approach	1	na	1	Try a call to the parenthesize helper. Later replies trace the difference in the precedence of products with and without a minus sign.
+51	approach	1	na	1	The response gives a concrete replacement for building output_assignment using the first output variable only for a single MultipleResults value.

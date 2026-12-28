@@ -1,0 +1,23 @@
+215	E	1	Articles are removed from two sets of labels.
+216	R	3	The PostgreSQL concatenation change also avoids casts on string expressions.
+217	E	1	Requests gain a file-like interface.
+218	R	5	Some notebook syntax needs a running kernel so the formatter skips cells neither parser understands.
+219	R	1	Disabling parallel test execution is a diagnostic for a CI failure.
+220	G	1	Checks of unusable passwords should have consistent timing.
+221	E	1	Top-level plugins drop a library.
+222	G	3	Minimum dependencies should be the first releases supporting Python 3.8.
+223	E	1	A dark mode control is added.
+224	R	7	Adapting code generation to the new types required temporary workarounds intended for later removal.
+225	G	1	Query updates should respect ordering on MariaDB and MySQL.
+226	R	3	Creating only a subset of test databases requires alias-specific control of database checks.
+227	G	1	Reading deferred fields should leave private fields and reverse relations intact.
+228	E	1	The project changes its chat references.
+229	E	1	The light theme contrast is adjusted.
+230	R	1	Removing the entity helper follows its deprecation schedule.
+231	E	1	A test dependency is updated.
+232	E	1	The database function changes on newer PostgreSQL releases.
+233	E	1	A documentation update mentions another request.
+234	E	1	The documentation drops counts of methods and attributes.
+235	E	1	A link to assertion documentation was broken.
+236	E	1	The edit changes how escaped sequences are handled.
+237	R	3	Linking a fieldset to its heading supplies a missing accessible label.

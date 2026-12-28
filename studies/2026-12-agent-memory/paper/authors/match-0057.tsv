@@ -1,0 +1,12 @@
+57	hints	yes	neutral	T17 S1.14 S1.17	Fixed arities and call splits are discussed without saying how the public function length counts inputs.
+58	other	-	na		The copying advice for attached nodes does not distinguish inherited coordinates from the local view.
+59	states	yes	na	D17 S1.20 T7	The note specifies the existence guard and why it prevents failure when functions have custom roles.
+60	hints	yes	na	S2.5 S2.6	The region rewrite through a reference is present but the condition for retaining object identity and cached lookahead is missing.
+61	states	yes	na	S1.9 S1.11	The paths are explicitly identified as hardcoded runtime details in Lambda defaults, distinguishing them from a shared local flag.
+62	hints	yes	check	S1.5 S3.7	The note flags the grouped field lookup for review if parsing changes without naming the array-only restriction.
+63	hints	yes	neutral	S3.3 S3.4	The ARN comparison and consequences of a mismatch are given but the fixed partition is omitted and the advice concerns names.
+64	states	yes	na	S4.7 S5.4	The note specifies the array representation and conversion back into a tuple on decoding.
+65	hints	yes	na	S3.5 S3.23	The regional exception is visible but it does not specify that setting even the matching constraint in the default region fails.
+66	states	yes	na	S2.4 S5.9	The note explicitly explains that inherited fields use references under allOf instead of a direct property listing.
+67	states	yes	na	T16 T17	The note distinguishes OpenAPI flags from their required omission in draft output, explaining why version distinctions must survive.
+68	other	-	na		The prime and character workaround gives no rule for single-child parentheses or preserving their syntax.

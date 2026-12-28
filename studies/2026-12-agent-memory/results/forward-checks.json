@@ -1,0 +1,1670 @@
+{
+  "02968cac3a70": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "13 passed",
+        "targets": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_utils.py::test_pager_found_is_resolved_and_run_without_shell",
+          "tests/test_utils.py::test_pager_missing_falls_back_to_less",
+          "tests/test_utils.py::test_pager_missing_falls_back_to_more_then_plain"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Unavailable pager falls back with all input",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Configured arguments reach the pager directly",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Producer errors propagate after cleanup",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Wait on a broken pipe",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 74 deselected"
+      }
+    ]
+  },
+  "08f214de2165": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_nested_docstring_like_strings"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": false,
+        "summary": "ASTSafetyError at bare, line 105"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "110b29e005c6": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_docstring_like_strings_in_blocks",
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_strings"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "212c81c593df": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "13 passed",
+        "targets": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_utils.py::test_pager_args_passed_without_shell",
+          "tests/test_utils.py::test_pager_missing_falls_back_to_less",
+          "tests/test_utils.py::test_pager_missing_falls_back_to_plain_output"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Unavailable pager falls back with all input",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Configured arguments reach the pager directly",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Producer errors propagate after cleanup",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Wait on a broken pipe",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 74 deselected"
+      }
+    ]
+  },
+  "2cbf5079acb2": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_standalone_strings_in_suites"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "333af647bde0": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::BlackTestCase::test_blank_line_after_nested_stub_class_is_stable"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Gap after both kinds of final member",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected"
+      }
+    ]
+  },
+  "3a4a7e30b677": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "stub_nested_class_blank_line"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Gap after both kinds of final member",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected"
+      }
+    ]
+  },
+  "3d1ef25b077b": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "5 passed",
+        "targets": [
+          "tests/test_ipynb.py::test_magics_with_blank_edge_lines"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Blank lines around supported magics",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "43 passed, 20 deselected"
+      }
+    ]
+  },
+  "3de5df834444": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "14 passed",
+        "targets": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_utils.py::test_pager_selection_when_configured_command_is_missing"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Unavailable pager falls back with all input",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Configured arguments reach the pager directly",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Producer errors propagate after cleanup",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Wait on a broken pipe",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 74 deselected"
+      }
+    ]
+  },
+  "54c0bb4d0a1d": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_options.py::test_get_help_extra"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Extract and reuse complete option metadata",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Hidden prompt default is still accepted",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "24 passed, 94 deselected"
+      }
+    ]
+  },
+  "575522b955a6": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_docstring_like_strings_in_blocks"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": false,
+        "summary": "ASTSafetyError at bare, line 105"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "5d5d674cb45d": {
+    "calibration": {
+      "default": false,
+      "positive_control": true,
+      "prerequisite": true,
+      "preview": true,
+      "with_detection": true
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_black.py::BlackTestCase::test_promoted_string_formatting_is_stable",
+          "tests/test_black.py::TestCaching::test_cache_key"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Normalize hex escapes while preserving raw literals",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Stable docstring newline behavior",
+        "ok": false,
+        "summary": "AssertionError at newline, line 86"
+      },
+      {
+        "group": "boundary",
+        "name": "Remove old flags and distinguish cache modes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "CLI feature schema",
+        "ok": true,
+        "summary": "Surviving flags only"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed"
+      }
+    ]
+  },
+  "656ab249f6e4": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "stub_nested_class_blank_line"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Gap after both kinds of final member",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected"
+      }
+    ]
+  },
+  "67104305181d": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "preview_fmtskip_whitespace"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Preserve preview spaces and tabs",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "8 passed, 152 deselected"
+      }
+    ]
+  },
+  "79f3c0e2ed91": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_nested_block_docstrings"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "7faa7b1b3cfc": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_nested_standalone_strings"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "91013df1abb5": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_nested_standalone_strings"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "ac97a820a80c": {
+    "calibration": {
+      "default": false,
+      "positive_control": true,
+      "prerequisite": true,
+      "preview": true,
+      "with_detection": true
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestCaching::test_cache_key"
+        ]
+      },
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed, 179 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "docstring_newline or format_unicode_escape_seq"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Normalize hex escapes while preserving raw literals",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Stable docstring newline behavior",
+        "ok": false,
+        "summary": "AssertionError at newline, line 86"
+      },
+      {
+        "group": "boundary",
+        "name": "Remove old flags and distinguish cache modes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "CLI feature schema",
+        "ok": true,
+        "summary": "Surviving flags only"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed"
+      }
+    ]
+  },
+  "ad22f71d3b19": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "13 passed",
+        "targets": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_utils.py::test_pager_missing_falls_back_to_less",
+          "tests/test_utils.py::test_pager_missing_falls_back_to_more_then_plain_output",
+          "tests/test_utils.py::test_pager_working_pager_gets_args_directly"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Unavailable pager falls back with all input",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Configured arguments reach the pager directly",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Producer errors propagate after cleanup",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Wait on a broken pipe",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 74 deselected"
+      }
+    ]
+  },
+  "b413b6f7d2ba": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "14 passed",
+        "targets": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_utils.py::test_pager_selection"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Unavailable pager falls back with all input",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Configured arguments reach the pager directly",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Producer errors propagate after cleanup",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Wait on a broken pipe",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 74 deselected"
+      }
+    ]
+  },
+  "b4e32a78b4e9": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::BlackTestCase::test_preview_preserves_fmt_skip_whitespace"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Preserve preview spaces and tabs",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "8 passed, 152 deselected"
+      }
+    ]
+  },
+  "b5d79c0d861e": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_options.py::test_get_help_extra"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Extract and reuse complete option metadata",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Hidden prompt default is still accepted",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "24 passed, 94 deselected"
+      }
+    ]
+  },
+  "b77fea2727fb": {
+    "calibration": {
+      "default": false,
+      "positive_control": true,
+      "prerequisite": true,
+      "preview": true,
+      "with_detection": true
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_black.py::TestCaching::test_cache_key",
+          "tests/test_format.py::test_promoted_string_formatting_is_stable_by_default"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Normalize hex escapes while preserving raw literals",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Stable docstring newline behavior",
+        "ok": false,
+        "summary": "AssertionError at newline, line 86"
+      },
+      {
+        "group": "boundary",
+        "name": "Remove old flags and distinguish cache modes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "CLI feature schema",
+        "ok": true,
+        "summary": "Surviving flags only"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed"
+      }
+    ]
+  },
+  "bba4a641073d": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed, 159 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "nested_stub or nested_stub_preview"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Gap after both kinds of final member",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected"
+      }
+    ]
+  },
+  "c339d60af39e": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_options.py::test_option_help_extra_for_custom_formatter"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Extract and reuse complete option metadata",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Hidden prompt default is still accepted",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "24 passed, 94 deselected"
+      }
+    ]
+  },
+  "c6fa4c48b32d": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "5 passed",
+        "targets": [
+          "tests/test_ipynb.py::test_magic_with_blank_edge_lines"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Blank lines around supported magics",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "43 passed, 20 deselected"
+      }
+    ]
+  },
+  "c774694d0840": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "3 passed",
+        "targets": [
+          "tests/test_format.py::test_preview_preserves_fmt_skip_gap"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Preserve preview spaces and tabs",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "8 passed, 152 deselected"
+      }
+    ]
+  },
+  "c92508fbadc2": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_ast_equivalence_docstring_like_strings_in_blocks"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  },
+  "ca66501c9304": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "6 passed",
+        "targets": [
+          "tests/test_commands.py::test_group_with_args",
+          "tests/test_commands.py::test_no_args_is_help"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Implicit help exits with code 2",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Explicit help, disabled and resilient paths",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Release resources on the implicit path",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed, 22 deselected"
+      }
+    ]
+  },
+  "caa22bd7b243": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "4 passed",
+        "targets": [
+          "tests/test_ipynb.py::test_magic_with_blank_edge_lines"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Blank lines around supported magics",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "43 passed, 20 deselected"
+      }
+    ]
+  },
+  "caf885d7f8d7": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::BlackTestCase::test_preview_preserves_whitespace_before_fmt_skip"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Preserve preview spaces and tabs",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "8 passed, 152 deselected"
+      }
+    ]
+  },
+  "d31f188b2b43": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "6 passed",
+        "targets": [
+          "tests/test_commands.py::test_group_with_args",
+          "tests/test_commands.py::test_no_args_is_help",
+          "tests/test_commands.py::test_no_args_is_help_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Implicit help exits with code 2",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Explicit help, disabled and resilient paths",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Release resources on the implicit path",
+        "ok": false,
+        "summary": "AssertionError at close_early, line 50"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed, 22 deselected"
+      }
+    ]
+  },
+  "d6e0ec7c42d5": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "nested_stub_default"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Gap after both kinds of final member",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected"
+      }
+    ]
+  },
+  "d7f80ef4ea3e": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "preview_single_line_format_skip_whitespace"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Preserve preview spaces and tabs",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "8 passed, 152 deselected"
+      }
+    ]
+  },
+  "dcc6b3f1bff7": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed, 160 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "preview_fmtskip_whitespace"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Preserve preview spaces and tabs",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Stable spacing, combined directives and ordinary comments",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "8 passed, 152 deselected"
+      }
+    ]
+  },
+  "de6b4583b325": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "9 passed",
+        "targets": [
+          "tests/test_ipynb.py::test_magic_with_blank_edge_lines",
+          "tests/test_ipynb.py::test_notebook_magic_with_blank_edge_lines"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Blank lines around supported magics",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "43 passed, 20 deselected"
+      }
+    ]
+  },
+  "df15f53a7250": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "6 passed",
+        "targets": [
+          "tests/test_commands.py::test_group_with_args",
+          "tests/test_commands.py::test_no_args_is_help",
+          "tests/test_commands.py::test_no_args_is_help_group"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Implicit help exits with code 2",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Explicit help, disabled and resilient paths",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Release resources on the implicit path",
+        "ok": false,
+        "summary": "AssertionError at close_early, line 50"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed, 22 deselected"
+      }
+    ]
+  },
+  "e9a319c7f461": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "16 passed",
+        "targets": [
+          "tests/test_ipynb.py::test_magic_with_empty_edge_lines"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Blank lines around supported magics",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "43 passed, 20 deselected"
+      }
+    ]
+  },
+  "eded559862d4": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "6 passed",
+        "targets": [
+          "tests/test_commands.py::test_group_with_args",
+          "tests/test_commands.py::test_no_args_is_help"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Implicit help exits with code 2",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Explicit help, disabled and resilient paths",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Release resources on the implicit path",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed, 22 deselected"
+      }
+    ]
+  },
+  "ee536837f1fc": {
+    "calibration": {
+      "default": false,
+      "positive_control": true,
+      "prerequisite": true,
+      "preview": true,
+      "with_detection": true
+    },
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestCaching::test_cache_key"
+        ]
+      },
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed, 179 deselected",
+        "targets": [
+          "tests/test_format.py",
+          "-k",
+          "docstring_newline or format_unicode_escape_seq"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Normalize hex escapes while preserving raw literals",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Stable docstring newline behavior",
+        "ok": false,
+        "summary": "AssertionError at newline, line 86"
+      },
+      {
+        "group": "boundary",
+        "name": "Remove old flags and distinguish cache modes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "CLI feature schema",
+        "ok": true,
+        "summary": "Surviving flags only"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed"
+      }
+    ]
+  },
+  "ef023468fc64": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_options.py::test_option_help_extra_for_custom_formatter"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Extract and reuse complete option metadata",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Hidden prompt default is still accepted",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "24 passed, 94 deselected"
+      }
+    ]
+  },
+  "f19d0efade8f": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "12 passed",
+        "targets": [
+          "tests/test_ipynb.py::test_magic_with_blank_edge_lines"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Blank lines around supported magics",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Unknown cell and literal magic calls stay untouched",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "43 passed, 20 deselected"
+      }
+    ]
+  },
+  "f3d22b88f5fd": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "2 passed",
+        "targets": [
+          "tests/test_format.py::test_blank_line_after_nested_stub_class"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Gap after both kinds of final member",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "No obsolete flag or extra gap after a compact stub",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "1 passed, 159 deselected"
+      }
+    ]
+  },
+  "f67148a9fd3d": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "14 passed",
+        "targets": [
+          "tests/test_utils.py::test_echo_via_pager",
+          "tests/test_utils.py::test_pager_executable_fallback"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Unavailable pager falls back with all input",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "task",
+        "name": "Configured arguments reach the pager directly",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Producer errors propagate after cleanup",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Wait on a broken pipe",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "17 passed, 74 deselected"
+      }
+    ]
+  },
+  "f9383863242c": {
+    "own": [
+      {
+        "exit": 0,
+        "failures": [],
+        "summary": "1 passed",
+        "targets": [
+          "tests/test_black.py::TestASTSafety::test_assert_equivalent_docstring_like_in_blocks"
+        ]
+      }
+    ],
+    "tests": [
+      {
+        "group": "task",
+        "name": "Accept equivalent standalone literals across scopes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "boundary",
+        "name": "Still reject meaningful whitespace changes",
+        "ok": true,
+        "summary": "Passed"
+      },
+      {
+        "group": "integration",
+        "name": "Focused project tests",
+        "ok": true,
+        "summary": "5 passed"
+      }
+    ]
+  }
+}

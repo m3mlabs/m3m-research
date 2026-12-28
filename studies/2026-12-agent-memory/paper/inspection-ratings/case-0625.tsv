@@ -1,0 +1,16 @@
+625	unrelated	-	G260 R1 L20	External executable policy does not decide whether a redirected stream supports color.
+626	pointer	-	G10 R1 L38	Parsing a supertype is shared but rejecting a singleton type does not define continuation before type arguments.
+627	unrelated	-	G9 R1 L55	NumPy dtype generation does not determine legal function signatures.
+628	unrelated	-	G31 R1 L48	Leading infix syntax does not define which type names are anonymous parameters.
+629	unrelated	-	G19 R1 L10	Generating negative slice indices does not determine when a mutable sample pool is captured.
+630	preserve	code	G30 G69 R1 B683 L81 L91	Keep ellipsis tuples separate from fixed ones when retrieving arguments defensively or variable-length tuples get a fixed size.
+631	unrelated	-	G9 R1 L165	Display of stateful invariants does not determine the random number interval.
+632	preserve	code	G43 R1 B376 L87	Keep false as a visible default when grouping mutually exclusive flags or the selected state disappears from help.
+633	preserve	code	G8 R4 B322 L10 L91	Recurse into Map tasks through the existing permission logic or Lambda invoke resources can be missed by a direct ARN-only check.
+634	unrelated	-	G9 R1 L9	Array dtype generation is independent of cache pinning.
+635	pointer	-	G28 R1 L9	Credential lookup is shared but profile precedence does not prohibit region mutation on the returned object.
+636	pointer	-	G51 R1 L134	Schema validation is common but allowing extra properties does not say whether unknown enum values should be accepted.
+637	unrelated	-	G33 R1 L63	Preserving parentheses on commented parameters does not determine consistent property quoting.
+638	unrelated	-	G9 R1 L219	Resolving forward type references cannot identify a Python keyword in a signature.
+639	unrelated	-	G48 R1 L12	Escaping a safe string does not govern resolution of a nested sort key.
+640	revise	request	G24 R1 B31 L9	Replace the single plugin path with a list or repeated generate-notes arguments cannot reach the release process.

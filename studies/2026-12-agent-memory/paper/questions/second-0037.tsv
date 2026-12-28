@@ -1,0 +1,12 @@
+37	N	2	Requests an existing bug number for a failure.
+38	R	3	Reports a simpler fix because the reasons for existing tests are unclear.
+39	R	3	Checks whether removing an earlier split limit was justified.
+40	U	1	Might be asking only why the test still passes despite deletions.
+41	R	1	Reports initial confusion and finding but rejecting the rationale.
+42	N	5	Discusses suggestions for new behavior.
+43	U	2	May be requesting justification of a new proposal.
+44	U	1	Recovering the rationale leads to a question that may only concern test coverage.
+45	U	11	Qualifies a tentative answer about intent with doubts about other old requirements.
+46	U	1	Age of the questioned comparison is unclear.
+47	I	4	Seeks the established type registration rules after reading specifications.
+48	I	4	Explicitly contrasts intentional behavior with a possible defect in a release.

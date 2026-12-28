@@ -1,0 +1,12 @@
+655	preserve	code	G24 R1 B186 L19	Adding discriminator initialization must still reset each subclass schema cache or two subclasses could share a schema with the wrong tag.
+656	unrelated	-	G64 R1 L73	The context for allowing an unassigned const does not indicate where generator parsing must stop.
+657	unrelated	-	G81 R1 L50	Placement of while does not govern indentation of quoted string content.
+658	unrelated	-	G20 R1 L8	Type arguments in typeof have no demonstrated effect on block comment stability.
+659	preserve	code	G48 R8 B57 L17	The setup opt-out is a distinct parsed flag. Folding the extra commands into setup would also suppress linting for users skipping setup.
+660	unrelated	-	G61 R1 L9	Sentinel hashing does not tell the indexer to pass a mapping rather than a keyword called method.
+661	unrelated	-	G11 R1 L25	Interpreter availability and skipping a session do not define the debug logging API.
+662	pointer	-	G234 R1 L44	Both concern resolving variables, but recognizing an entire JavaScript export does not resolve nested delimiter syntax.
+663	preserve	code	G21 R1 B3658 L50	An extra comma must still be reported as unexpected. Restricting the new missing comma hint to closer recovery keeps those diagnostics distinct.
+664	unrelated	-	G8 R1 L10	A do-while break setting gives no rule about retaining an accessor assertion.
+665	unrelated	-	G14 R1 L14	Completion warning suppression does not determine what mapping arguments set_index accepts.
+666	pointer	-	G140 R1 L7	Both inspect multiline block comments, but detecting their presence in an import does not govern internal whitespace.

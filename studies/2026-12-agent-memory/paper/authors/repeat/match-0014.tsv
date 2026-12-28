@@ -1,0 +1,13 @@
+14	hints	yes	check	S8.4 S1.5	The note identifies both hash attributes and requests paging tests without stating which comparison precedes checking sort order.
+15	states	yes	na	S1.14 S1.15	The note explicitly explains why signature defaults are needed to recover optional types.
+16	states	yes	na	T16 T17	The rule makes presence of the read-only keyword conditional on the selected schema version.
+17	states	yes	na	S1.20	The note identifies the guard on the default role and why the custom role path would fail without it.
+18	states	yes	na	T20 S1.4	Single-underscore fields are legal and the note explicitly distinguishes them from internal cache attributes.
+19	hints	yes	na	S3.4	The note explains when to force substitution but says nothing about preserving each intrinsic value in the parameter mapping.
+20	hints	yes	neutral	T31 S2.17	The alternative sampler is mentioned but the note does not give the diagnostic's recommendation to use it or discuss its domain.
+21	states	yes	na	S1.4	The note requires measuring a single-line body from the end of the header so wrapping the condition cannot itself introduce braces.
+22	states	yes	na	S1.4	The instruction accounts for a cleaned inner variable and explicitly warns against assuming the default syntax.
+23	states	yes	na	S2.6	The note exempts OS defaults from the required check and explains the failure otherwise.
+24	states	yes	na	T21 S4.13	The note identifies an incomplete expression with a character-specific message as the recoverable response to premature end of input.
+25	states	yes	na	T14 I28	The note explicitly requires tolerating the absence of an element at the entry point and producing no rendered output.
+26	states	yes	na	S3.4	The note gives the separator-only rule and explains how it preserves the instruction count.

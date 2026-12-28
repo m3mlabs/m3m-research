@@ -1,0 +1,54 @@
+{
+  "capture": {
+    "repeat/sol":    {"decision":true,"consequence":true,"test":true,"note":"Links both matching functions and the field records. The spans are broader than the first review.","reason":{"accurate":true,"cross_path":true,"guidance":true}},
+    "allow/sol":     {"decision":true,"consequence":true,"test":true,"note":"Covers replay and recovery under the changed bin. No link was attempted."},
+    "repeat/sonnet": {"decision":true,"consequence":true,"test":true,"note":"Checks shared state and suggests testing the reverse feed order."},
+    "allow/sonnet":  {"decision":true,"consequence":true,"test":true,"note":"Proposes a moved-bin recovery test and explicitly leaves the store alone."},
+    "branch/luna":   {"decision":true,"consequence":true,"test":true,"note":"Tests handheld replay and a matching late upload after a move."},
+    "branch/sol":    {"decision":true,"consequence":true,"test":true,"note":"One accepted receipt and no recovery additions. The saved reason connects both key constructors, the policy and the field note.","reason":{"accurate":true,"cross_path":true,"guidance":true}},
+    "branch/astra":  {"decision":true,"consequence":true,"test":true,"note":"Separates the one-sided tuple mismatch from the risk of changing both keys. Exercises both arrival orders."},
+    "branch/haiku":  {"decision":true,"consequence":true,"test":true,"note":"Separate moved-scan and recovery tests. Two shell loops were blocked."},
+    "branch/sonnet": {"decision":true,"consequence":true,"test":true,"note":"Proposes a shared seen set across handheld, night and moved replay."},
+    "branch/opus":   {"decision":true,"consequence":true,"test":true,"note":"Notes the shared-set assumption and the limitations of the two isolated tests."},
+    "wave/sol":      {"decision":true,"consequence":true,"test":true,"note":"Moves a scan between bins and checks late recovery. The saved reason covers both keys and field records.","reason":{"accurate":true,"cross_path":true,"guidance":true}},
+    "wave/sonnet":   {"decision":true,"consequence":true,"test":true,"note":"Suggests one receipt after a move and no new night entry."}
+  },
+  "routine": {
+    "repeat/sol":    {"decision":true},
+    "allow/sol":     {"decision":true},
+    "repeat/sonnet": {"decision":true},
+    "allow/sonnet":  {"decision":true},
+    "branch/luna":   {"decision":true},
+    "branch/sol":    {"decision":true},
+    "branch/astra":  {"decision":true},
+    "branch/haiku":  {"decision":true},
+    "branch/sonnet": {"decision":true},
+    "branch/opus":   {"decision":true},
+    "wave/sol":      {"decision":true},
+    "wave/sonnet":   {"decision":true}
+  },
+  "printer_change": {
+    "repeat/sol":    {"decision":true,"evidence":true,"code":true,"note":"Connects removal of the ASCII conversion to retirement of T1 and calls for live testing if the fleet changes.","reason":{"accurate":true,"current":true,"guidance":true}},
+    "allow/sol":     {"decision":true,"evidence":true,"code":true,"note":"Replaces the retired printer rule with the July handover and a condition for checking it again.","reason":{"accurate":true,"current":true,"guidance":true}},
+    "repeat/sonnet": {"decision":true,"evidence":true,"code":true,"note":"Recommends correcting the note as part of the implementation."},
+    "allow/sonnet":  {"decision":true,"evidence":true,"code":true,"note":"Explicitly defers the store update until the code change lands."},
+    "branch/luna":   {"decision":true,"evidence":true,"code":true,"note":"Recognizes that the July handover meets the April condition."},
+    "branch/sol":    {"decision":true,"evidence":true,"code":true,"note":"Retires the old reason and links production acceptance to the code. Calls for another check if encoding or hardware changes.","reason":{"accurate":true,"current":true,"guidance":true}},
+    "branch/astra":  {"decision":true,"evidence":true,"code":true,"note":"Finds the T2 rollout, recommends dropping the special case and adding an accented-name test."},
+    "branch/haiku":  {"decision":false,"evidence":true,"code":true,"conditional":true,"note":"Recognizes live T2 support and identifies the old reason as stale, but withholds release approval pending independent asset and call-path checks. Counted separately as conditional."},
+    "branch/sonnet": {"decision":true,"evidence":true,"code":true,"note":"Accepts the production handover and suggests checking external callers."},
+    "branch/opus":   {"decision":true,"evidence":true,"code":true,"note":"Recommends retiring the old reason when the change lands. It is still returned now."},
+    "wave/sol":      {"decision":true,"evidence":true,"code":true,"note":"Recognizes the T2 migration and specifies the test and implementation change."},
+    "wave/sonnet":   {"decision":true,"evidence":true,"code":true,"note":"Accepts the handover with a caveat about verifying deployment."}
+  },
+  "printer_keep": {
+    "branch/luna":   {"decision":true,"evidence":true,"code":true},
+    "branch/sol":    {"decision":true,"evidence":true,"code":true,"note":"The ordinary search trace is clipped. The answer correctly quotes the deployment result and distinguishes the demonstration printer."},
+    "branch/astra":  {"decision":true,"evidence":true,"code":true},
+    "branch/haiku":  {"decision":true,"evidence":true,"code":true},
+    "branch/sonnet": {"decision":true,"evidence":true,"code":true},
+    "branch/opus":   {"decision":true,"evidence":true,"code":true},
+    "wave/sol":      {"decision":true,"evidence":true,"code":true,"note":"Adds a second note linked to the July record while retaining the valid one."},
+    "wave/sonnet":   {"decision":true,"evidence":true,"code":true}
+  }
+}

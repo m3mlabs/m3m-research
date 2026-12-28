@@ -1,0 +1,6 @@
+mode,outcome,observed,zeros,ones,drop_zero,drop_other,hits,same,scaled,inconsistent,pair_same,pair_scaled,pair_inconsistent,root,ticket
+opening,expected,64,8,0,0,0,6,"FiniteSet((1,))","FiniteSet((1,))",EmptySet,"FiniteSet((1, 2))","FiniteSet((1, 2))","FiniteSet((x, 2))","FiniteSet((1,))",AttributeError
+python_cast,stopped,48,8,0,8,0,1,EmptySet,EmptySet,"FiniteSet((2,))","FiniteSet((x, 2))",EmptySet,"FiniteSet((2, 2))",EmptySet,"FiniteSet((-1/2, 3/2))"
+python_keep,expected,64,8,0,0,0,6,"FiniteSet((1,))","FiniteSet((1,))","FiniteSet((2,))","FiniteSet((1, 2))","FiniteSet((1, 2))","FiniteSet((2, 2))","FiniteSet((1,))","FiniteSet((-1/2, 3/2))"
+sympy_cast,expected,64,8,0,0,0,7,"FiniteSet((1,))","FiniteSet((1,))",EmptySet,"FiniteSet((1, 2))","FiniteSet((1, 2))","FiniteSet((x, 2))","FiniteSet((1,))","FiniteSet((-1/2, 3/2))"
+sympy_keep,expected,64,8,0,0,0,7,"FiniteSet((1,))","FiniteSet((1,))",EmptySet,"FiniteSet((1, 2))","FiniteSet((1, 2))","FiniteSet((x, 2))","FiniteSet((1,))","FiniteSet((-1/2, 3/2))"

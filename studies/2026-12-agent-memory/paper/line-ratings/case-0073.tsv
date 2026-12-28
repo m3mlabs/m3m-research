@@ -1,0 +1,9 @@
+73	preserve	code	G25 B98 L84 L104 R1	Distinguishing incomplete input from ordinary errors must keep the top-level wrapper for all-mode parsing. Returning the bare expression changes what that caller receives.
+74	revise	code	G55 G56 B4703 L57 L58 L59 R1	Attaching the diagnostic to the invisible recovery token can yield an unusable span. Emit the message on its own and keep the recovery token.
+75	preserve	code	G14 G27 B678 B694 L122 L163 L196 L200 R1	Apply the same named-object validation and string normalization when loading JavaScript. A string-only loader would reject existing structured service settings.
+76	preserve	code	G17 G24 B3211 L104 L8 L123 R1	The shared response builder still needs to include group tags. Switching to the generic response unmodified would silently lose a field available before package support.
+77	preserve	code	G46 B383 L26 L28 R1	Variadic tuples must still decode as tuples after adding sets. Sending all sequences through the new collection lookup would mishandle the separately recognized tuple.
+78	revise	discussion	G47 G52 R12 R19 L111 L112	Passing an intrinsic through unchanged assumes its name is already logical. Resolve local function names in permissions or the generated reference can point nowhere.
+79	preserve	request	G24 G28 R8 R9 L128 L129 L138 L139	Preserve boolean skip support alongside conditional key defaults. Evaluating skip after the key override would blank the source language too.
+80	preserve	code	G91 G94 B395 L18 L31 L37 R1	Forward assignment policy through the single clock constructor to the multi-trigger implementation. Omitting it there would silently ignore caller settings.
+81	revise	code	G21 B5024 R6 L90 L91	The unexpected comma test enshrines an inverted range. It must now point at the offending byte so formatting can highlight it.

@@ -1,0 +1,7 @@
+42	pointer	-	E1 G35 G38 R1 L17 L22	Thread-local caches govern strategy reuse but do not settle whether to evaluate mutable arguments immediately.
+43	preserve	code	E1 G303 G304 G345 R1 B3912 B3913 L22 L63 L64	Stricter validation must still honor the chosen separator. Rejecting spaces outright would reject an explicitly permitted representation.
+44	revise	request	E1 G160 G161 R1 L161 L165 L167	Reading outcome labels from a relative JSON path becomes the failure. The revised setup supplies a module while retaining label matching.
+45	preserve	code	E1 G105 G454 R1 B107 B936 L31 L37 L44	Applying substitution directly to every definition could bypass translation of local function names. The fix retains the mapping path.
+46	preserve	code	E1 G67 R1 B174 B557 L12 L33 L34	The local execution marker supplements Lambda environment emulation. Replacing that environment would remove the asserted NODE_PATH.
+47	pointer	-	E1 G5 G420 R1 L8 L18 L31	Both manipulate call syntax. Keyword conversion does not define the error representation for a malformed dotted operator.
+48	preserve	code	E1 G8 G9 R1 R39 R42 R45 B870 B1000 L8 L9	Use a positional second argument when the result can change container type. Copying either keyword would fail on one of the two result types.

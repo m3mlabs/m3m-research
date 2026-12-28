@@ -1,0 +1,9 @@
+# Three issue histories to follow through the study
+
+We have the earlier grades for the localized readers and the checkout with a named discussion. The [unannounced comparison](unmarked.md) is running. We have inspected its progress and enrollment checks only. Keep three examples in the text regardless of whether they produce a win, a loss or a tie. The earlier [evidence ratings](available.tsv) motivate these choices.
+
+* In xarray [issue 9447](https://github.com/pydata/xarray/issues/9447#issuecomment-2338451239) the proposal to prevent renaming a child comes alongside the possibility of rebuilding nodes. This is the first numbered executable check for which the handoff directly supports a behavior that the request leaves open. It also offers a competing idea. Use check 5.
+* The [SymPy series question](https://github.com/sympy/sympy/issues/26856#issuecomment-2249131808) illustrates the earlier change from returning a mathematical result to rejecting a negative count. The note and discussion give partial clues. Neither explicitly specifies the required action. Use check 12.
+* The [SymPy force convention](https://github.com/sympy/sympy/issues/25035#issuecomment-1500201808) is also the opening example of reuse across later changes. The handoff and discussion both specify the convention. The request does not. Use check 18.
+
+For each show what the ordinary tools returned before the first edit attempt, whether the complete handoff arrived, the executable behavior and the whole repair grade across the four new conditions. Preserve unknowns. Use the same boundary for unedited responses as in the [tracing plan](comment-path.md). When a detailed case requires the submitted code, inspect it after the masked evidence assessments are saved. Do not change the earlier labels or infer that a worker needed a specific return merely because it arrived. These illustrations do not change the evidence sample, the full set of discordant readings or any estimates.

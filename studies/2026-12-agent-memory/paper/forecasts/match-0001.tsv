@@ -1,0 +1,6 @@
+1	states	yes	na	S1.4 S2.6 T20	The double prefix on internal names and the valid user identifier distinguish the alternatives for the option.
+2	states	yes	na	S1.4 S2.6 T20	The note describes both moving the internal names and keeping an identifier with a single underscore.
+3	states	yes	na	D3 S2.5 S2.21	It supplies the per-thread invariant for new mutable state in the helper, though not a recipe for nested draws.
+4	states	yes	na	S1.4 T20 T27	The specific user field and change in filtering rule suffice to reject a blanket filter even without prescribing a serializer.
+5	states	yes	na	S1.4 S2.6 T20	The indicated separation guards the user namespace when assigning new internal flag names.
+6	states	yes	na	S2.6 S1.4 T20	Both the double prefix and the user-visible alternative are explicit enough to place internal flags.

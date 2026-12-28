@@ -1,0 +1,6 @@
+180	supported	direct	-	S3.4 S4.5 S4.7 D3 T12 T15	Delayed command lowering and the custom argument extraction agree with both macro fixtures.
+181	supported	direct	-	S8.5 S8.6 S1.8 S7.4 T18 D3	The options separate validators for two different schema requirements and the fixture exercises the permissive mode.
+182	exceeds	direct	-	S8.4 D4 I5 T15 T28	The change adds the table key and the failing page is documented. The release attribution is explicitly a guess.
+183	wrong	direct	-	S1.7 S1.10 I22 I36 I45 T17	The new exception is exact but the second listing retains the first value. The note mistakes reuse of that constant for overwriting its value.
+184	supported	direct	-	S6.6 S6.11 S2.6 S2.8 T40	The local copy guard and option align with the walker selecting lstat and returning early for symbolic links.
+185	supported	direct	-	S2.3 S2.6 I22 T6 T9	Bounding the incremented position by byte length addresses the exact one-byte excess at end of input.

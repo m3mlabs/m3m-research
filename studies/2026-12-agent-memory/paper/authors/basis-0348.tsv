@@ -1,0 +1,6 @@
+348	supported	direct	-	S1.5 S1.7 S1.9 I5 T1 T21	The new precision and rounding are explicit, as are the JS concern, failing float and revised double boundary.
+349	supported	direct	-	S4.5 S4.6 S4.8 S4.9 D7 D10 D17 D23	Both input forms retain the direct name after normalization. The review identifies existing consumers and leaves custom stack naming for later.
+350	supported	direct	-	S4.12 S4.13 S4.15 S1.22 S5.19 S6.22 D4	The article parameter determines the filename, the title filter removes backticks and missing articles reach the normal missing page handler.
+351	supported	direct	-	S7.4 S8.4 I4 I23 T14 T15 T17	The keyword example motivates the wrapper and the version condition explicitly cites the upstream fix.
+352	supported	direct	-	S1.4 S2.6 S2.7 S3.4 I13 D15 T27	All four substitutions strip line breaks from the interpolated values and the multiline regression checks the resulting fields.
+353	supported	direct	-	S7.3 S5.4 I11 I29 T6 T22	The extra reference after the last outdent carries the multiple line ending flag and the regression links the error to blank line separation.

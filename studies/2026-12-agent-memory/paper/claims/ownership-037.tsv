@@ -1,0 +1,19 @@
+37	.....C	Matches origin codes to all three channels.
+38	....C.	Correctly assigns U, S and P to each insurance level.
+39	C.....	All three vehicle codes are paired.
+40	..?.?C	Gives a twelvefold pack conversion but omits the route and cover input names.
+41	..C...	Specifies adding one to the seat index.
+42	....C.	Replaces obsolete cover with three explicit pairs.
+43	C.....	Uses zero-based bay plus ten for station.
+44	.....C	All three quality mappings are clear.
+45	......	Names account channels and sign-offs only.
+46	......	Concerns only preview operations.
+47	C.....	Supplies IN- and minimum five-digit padding.
+48	....C.	Specifies 24 hours per block rounded up.
+49	....C.	Ties U, S and P to the three insurance choices.
+50	......	Validation guidance points to rules on other lines.
+51	...C..	Gives inclusive 50000-cent review cutoff.
+52	......	Temporary demo reminder only.
+53	C....C	Ordered queue and severity lists pair with ordered desk and priority codes.
+54	....C.	Discount includes age 60.
+55	C.....	States RT- followed by a zero-padded ID at least six digits long.

@@ -1,0 +1,12 @@
+321	pointer	-	G43 R1 L8	The field argument and enum value macros both prepare attributes, but description handling does not resolve a negative literal.
+322	revise	request	G14 R1 L18 L19	Removing only leading hyphens still admits other invalid edge characters, so enforce alphanumeric boundaries after truncation.
+323	pointer	-	G32 R1 L40	The predicate API is common, but a Boolean negation helper does not settle the identity branch and return type of a conditional transform.
+324	preserve	code	G179 R1 B594 B610 L133	Restrict the optional validation switch to actual enum classes or relaxing unknown values would also erase the fixed set defining a Literal.
+325	pointer	-	G11 R1 L14	Both filter links in Markdown, but pruning relative destinations does not specify the exception for an empty named anchor.
+326	revise	request	G336 G347 R7 R18 L9	A default empty list for a missing key still attempts to iterate over an explicit None, so skip updating the tag set in that case.
+327	preserve	code	G69 R1 B15768 L519	Keep the configurable requeue delay as the default changes or users lose the ability to adapt to load.
+328	unrelated	-	G251 R1 L210	Import sorting has no bearing on placement of a JSX closing bracket.
+329	preserve	code	G24 R1 B671 L93 L152	A field argument recorded as an input value must map back to arg for placement checking or a valid nested declaration may be rejected.
+330	preserve	code	G106 R1 B1635 L262	Extracting the application setup must retain an explicit Main-Class or manifest overrides are lost.
+331	preserve	code	G129 R1 B1284 L19 L31	Conversion with errors ignored can receive a nested error expression, so a dotted operator must pass it through instead of coercing it to an identifier.
+332	unrelated	-	G8 R1 L32	Dropping absent months by null value is distinct from accepting a set of variable labels for deletion.

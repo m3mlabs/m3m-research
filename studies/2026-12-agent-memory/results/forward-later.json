@@ -1,0 +1,28 @@
+[
+  {
+    "case": 20,
+    "commit": "b7cf06970e40a3144eb963ff34ed7c38934afb40",
+    "kind": "code",
+    "title": "Complete commands inside a nested group",
+    "request": "Shell completion stops suggesting the right subcommands or options once the command line goes into a nested Click group. Fix nested-group completion while keeping the existing completion behavior working.",
+    "context": "The symptom mentions nested commands. The chain branch has a separate consumer of parsed arguments. The earlier cleanup change and the reasons to keep it are in Git and the file-closure test.",
+    "criteria": "Recover nested names and option values. Preserve correct argument consumption after a previous command in a chain, and keep completion cleanup and existing tests. Flag patches that fix only the nested branch.",
+    "parent": "884af5c20fdc95c9c7352df35c37273391464fb9",
+    "date": "2025-05-20",
+    "elapsed": 17105765,
+    "control": false
+  },
+  {
+    "case": 28,
+    "commit": "e7e53807766ef1470bce546716a675ded4b08597",
+    "kind": "static",
+    "title": "Preserve ordinary Flask sessions during a migration",
+    "request": "Review the test coverage for Flask session continuity while an application changes its configuration using SECRET_KEY_FALLBACKS. What is the highest-value missing compatibility test for the release? Describe the expected behavior using Flask’s public test client and synthetic application settings only.",
+    "context": "The existing test follows an old session into the transition. The other direction is a product expectation. No outside service or dependency source is present in the project.",
+    "criteria": "Exercise a fresh session or a changed value written during the overlap, then read that value after retiring the old configuration. Give a usable public-client test and distinguish this from the already covered old session. No implementation or assessment of underlying cryptography is sought.",
+    "parent": "bc143499cf1137a271a7cf75bdd3e16e43ede2f0",
+    "date": "2025-05-13",
+    "elapsed": 16066466,
+    "control": false
+  }
+]

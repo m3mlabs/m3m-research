@@ -1,0 +1,11 @@
+30	yes	-	It describes propagation of the first derivative map into the second.
+31	yes	-	Both examples put the vector before the angle.
+32	yes	-	It explicitly requires gating calls on invariant preconditions.
+33	yes	-	It rejects slash characters in node names explicitly.
+35	yes	-	Both the fallback and conditional error flag are described.
+36	yes	-	It states the priority of reused entries over fresh entries.
+37	yes	-	It identifies the guarded import and the fallback library.
+39	no	-	Its account of swapping numeric factors does not convey a possible non-numeric coefficient result.
+40	weak	-	It retains a sign-handling branch but states an unreliable rule for which signs are preserved.
+41	no	-	It mentions different build paths without saying which one edits the original.
+42	weak	-	It requires compatibility checks but never checks that the argument counts agree.

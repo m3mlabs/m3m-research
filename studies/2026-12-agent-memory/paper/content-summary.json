@@ -1,0 +1,292 @@
+{
+  "all": {
+    "age_days": 105.74326388888889,
+    "counts": {
+      "empty": 5,
+      "pointer": 29,
+      "preserve": 23,
+      "revise": 7,
+      "unrelated": 63
+    },
+    "directly_ranked": 24,
+    "n": 127,
+    "nominated": 122,
+    "older_in_schedule": 19,
+    "outcome_sources": {
+      "before_reference": 3,
+      "callable": 2,
+      "issue_reference": 7,
+      "lexical": 9,
+      "line": 9
+    },
+    "projects": 34,
+    "substantive": 30,
+    "support": {
+      "code": 17,
+      "discussion": 4,
+      "request": 9
+    }
+  },
+  "source": {
+    "before_reference": {
+      "age_days": 173.31186342592594,
+      "counts": {
+        "preserve": 3
+      },
+      "directly_ranked": 2,
+      "n": 3,
+      "nominated": 3,
+      "older_in_schedule": 1,
+      "outcome_sources": {
+        "before_reference": 3
+      },
+      "projects": 3,
+      "substantive": 3,
+      "support": {
+        "code": 2,
+        "discussion": 1
+      }
+    },
+    "callable": {
+      "age_days": 1028.0845949074073,
+      "counts": {
+        "pointer": 11,
+        "preserve": 2,
+        "unrelated": 3
+      },
+      "directly_ranked": 1,
+      "n": 16,
+      "nominated": 16,
+      "older_in_schedule": 2,
+      "outcome_sources": {
+        "callable": 2
+      },
+      "projects": 9,
+      "substantive": 2,
+      "support": {
+        "code": 2
+      }
+    },
+    "empty": {
+      "age_days": null,
+      "counts": {
+        "empty": 5
+      },
+      "directly_ranked": 0,
+      "n": 5,
+      "nominated": 0,
+      "older_in_schedule": 0,
+      "outcome_sources": {},
+      "projects": 5,
+      "substantive": 0,
+      "support": {}
+    },
+    "issue_reference": {
+      "age_days": 252.21055555555554,
+      "counts": {
+        "pointer": 1,
+        "preserve": 6,
+        "revise": 1,
+        "unrelated": 1
+      },
+      "directly_ranked": 5,
+      "n": 9,
+      "nominated": 9,
+      "older_in_schedule": 4,
+      "outcome_sources": {
+        "issue_reference": 7
+      },
+      "projects": 5,
+      "substantive": 7,
+      "support": {
+        "code": 3,
+        "discussion": 2,
+        "request": 2
+      }
+    },
+    "later_only": {
+      "age_days": null,
+      "counts": {
+        "unrelated": 1
+      },
+      "directly_ranked": 0,
+      "n": 1,
+      "nominated": 1,
+      "older_in_schedule": 0,
+      "outcome_sources": {},
+      "projects": 1,
+      "substantive": 0,
+      "support": {}
+    },
+    "lexical": {
+      "age_days": 25.373796296296295,
+      "counts": {
+        "pointer": 17,
+        "preserve": 7,
+        "revise": 2,
+        "unrelated": 57
+      },
+      "directly_ranked": 9,
+      "n": 83,
+      "nominated": 83,
+      "older_in_schedule": 6,
+      "outcome_sources": {
+        "lexical": 9
+      },
+      "projects": 31,
+      "substantive": 9,
+      "support": {
+        "code": 4,
+        "discussion": 1,
+        "request": 4
+      }
+    },
+    "line": {
+      "age_days": 73.9193287037037,
+      "counts": {
+        "preserve": 5,
+        "revise": 4,
+        "unrelated": 1
+      },
+      "directly_ranked": 7,
+      "n": 10,
+      "nominated": 10,
+      "older_in_schedule": 6,
+      "outcome_sources": {
+        "line": 9
+      },
+      "projects": 8,
+      "substantive": 9,
+      "support": {
+        "code": 6,
+        "request": 3
+      }
+    }
+  },
+  "stratum": {
+    "audit": {
+      "age_days": 28.449774305555557,
+      "counts": {
+        "empty": 5,
+        "pointer": 17,
+        "preserve": 13,
+        "revise": 7,
+        "unrelated": 58
+      },
+      "directly_ranked": 18,
+      "n": 100,
+      "nominated": 95,
+      "older_in_schedule": 14,
+      "outcome_sources": {
+        "issue_reference": 2,
+        "lexical": 9,
+        "line": 9
+      },
+      "projects": 32,
+      "substantive": 20,
+      "support": {
+        "code": 10,
+        "discussion": 2,
+        "request": 8
+      }
+    },
+    "lead": {
+      "age_days": 401.30802662037036,
+      "counts": {
+        "pointer": 12,
+        "preserve": 10,
+        "unrelated": 5
+      },
+      "directly_ranked": 6,
+      "n": 27,
+      "nominated": 27,
+      "older_in_schedule": 5,
+      "outcome_sources": {
+        "before_reference": 3,
+        "callable": 2,
+        "issue_reference": 5
+      },
+      "projects": 12,
+      "substantive": 10,
+      "support": {
+        "code": 7,
+        "discussion": 2,
+        "request": 1
+      }
+    }
+  },
+  "weighted": {
+    "all_uncertain_positive": {
+      "audit": 20,
+      "fraction": 0.20483193277310924,
+      "interval": [
+        0.13760504201680673,
+        0.28886554621848737
+      ],
+      "lead": 10
+    },
+    "code": {
+      "audit": 10,
+      "fraction": 0.10451680672268908,
+      "interval": [
+        0.05777310924369748,
+        0.17436974789915966
+      ],
+      "lead": 7
+    },
+    "history": {
+      "audit": 0,
+      "fraction": 0.0,
+      "interval": [
+        0.0,
+        0.032563025210084036
+      ],
+      "lead": 0
+    },
+    "preserve": {
+      "audit": 13,
+      "fraction": 0.13681722689075632,
+      "interval": [
+        0.08298319327731092,
+        0.21218487394957983
+      ],
+      "lead": 10
+    },
+    "request_or_discussion": {
+      "audit": 10,
+      "fraction": 0.10031512605042017,
+      "interval": [
+        0.05357142857142857,
+        0.17016806722689076
+      ],
+      "lead": 3
+    },
+    "revise": {
+      "audit": 7,
+      "fraction": 0.06801470588235294,
+      "interval": [
+        0.03046218487394958,
+        0.13130252100840337
+      ],
+      "lead": 0
+    },
+    "substantive": {
+      "audit": 20,
+      "fraction": 0.20483193277310924,
+      "interval": [
+        0.13760504201680673,
+        0.28886554621848737
+      ],
+      "lead": 10
+    },
+    "with_scheduled_earlier": {
+      "audit": 14,
+      "fraction": 0.14128151260504201,
+      "interval": [
+        0.08508403361344538,
+        0.21743697478991597
+      ],
+      "lead": 5
+    }
+  }
+}

@@ -1,0 +1,4378 @@
+{
+  "all": {
+    "attribution": {
+      "1": 12,
+      "100": 33,
+      "20": 33,
+      "5": 30
+    },
+    "both": 18,
+    "candidates": 300,
+    "code": 18,
+    "code_chars": 132354,
+    "common": 37,
+    "conflict": 1,
+    "credited": [],
+    "direct": 35,
+    "either": 35,
+    "empty": 13,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        639,
+        675,
+        744,
+        66,
+        536,
+        75,
+        501,
+        687,
+        300,
+        439,
+        528,
+        282,
+        172,
+        599,
+        482,
+        447,
+        659,
+        614,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 14,
+      "hits": 14,
+      "robust": [],
+      "upper": 19
+    },
+    "fresh_n": 15,
+    "fusion": {
+      "1": 24,
+      "100": 50,
+      "20": 44,
+      "5": 35
+    },
+    "generous": 47,
+    "git": 35,
+    "git_chars": 107812,
+    "incomplete": 38,
+    "linked": 29,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      568,
+      748,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      611,
+      78,
+      510,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 60,
+    "origins": 59,
+    "other": [],
+    "overlap": {
+      "DD": 18,
+      "ND": 4,
+      "NN": 13,
+      "NP": 4,
+      "PD": 13,
+      "PN": 7,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 21,
+    "pending_n": 11907,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 35,
+      "hits": 35,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 16,
+    "returned": {
+      "beyond_union": [
+        561,
+        568
+      ],
+      "displaced": [
+        639,
+        417,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        439,
+        282,
+        172,
+        659,
+        614
+      ],
+      "extra": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "five": 24,
+      "hits": 27,
+      "robust": [],
+      "upper": 32
+    },
+    "returned_n": 302,
+    "saved": 46,
+    "shared": 48,
+    "shortlisted": 35,
+    "union5": 38,
+    "union5_n": 751,
+    "unknown": 5,
+    "verified": 55,
+    "within": {
+      "1": 16,
+      "100": 46,
+      "20": 42,
+      "5": 33
+    }
+  },
+  "all_full": {
+    "attribution": {
+      "1": 11,
+      "100": 32,
+      "20": 32,
+      "5": 29
+    },
+    "both": 17,
+    "candidates": 295,
+    "code": 17,
+    "code_chars": 116354,
+    "common": 36,
+    "conflict": 1,
+    "credited": [],
+    "direct": 34,
+    "either": 34,
+    "empty": 13,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        639,
+        675,
+        744,
+        66,
+        536,
+        75,
+        501,
+        687,
+        300,
+        528,
+        282,
+        172,
+        599,
+        482,
+        447,
+        659,
+        614,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 14,
+      "hits": 14,
+      "robust": [],
+      "upper": 18
+    },
+    "fresh_n": 15,
+    "fusion": {
+      "1": 24,
+      "100": 49,
+      "20": 43,
+      "5": 34
+    },
+    "generous": 46,
+    "git": 34,
+    "git_chars": 102366,
+    "incomplete": 37,
+    "linked": 28,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      568,
+      748,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      611,
+      78,
+      510,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 59,
+    "origins": 58,
+    "other": [],
+    "overlap": {
+      "DD": 17,
+      "ND": 4,
+      "NN": 13,
+      "NP": 4,
+      "PD": 13,
+      "PN": 7,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 21,
+    "pending_n": 11907,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 34,
+      "hits": 34,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 16,
+    "returned": {
+      "beyond_union": [
+        561,
+        568
+      ],
+      "displaced": [
+        639,
+        417,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        282,
+        172,
+        659,
+        614
+      ],
+      "extra": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "five": 24,
+      "hits": 27,
+      "robust": [],
+      "upper": 31
+    },
+    "returned_n": 302,
+    "saved": 45,
+    "shared": 47,
+    "shortlisted": 34,
+    "union5": 37,
+    "union5_n": 738,
+    "unknown": 4,
+    "verified": 55,
+    "within": {
+      "1": 16,
+      "100": 45,
+      "20": 42,
+      "5": 33
+    }
+  },
+  "all_gap": {
+    "attribution": {
+      "1": 0,
+      "100": 3,
+      "20": 3,
+      "5": 2
+    },
+    "both": 0,
+    "candidates": 125,
+    "code": 0,
+    "code_chars": 43575,
+    "common": 6,
+    "conflict": 0,
+    "credited": [],
+    "direct": 0,
+    "either": 0,
+    "empty": 10,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 1
+    },
+    "fresh_n": 0,
+    "fusion": {
+      "1": 0,
+      "100": 15,
+      "20": 9,
+      "5": 0
+    },
+    "generous": 12,
+    "git": 0,
+    "git_chars": 42713,
+    "incomplete": 15,
+    "linked": 4,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      568,
+      748,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      611,
+      78,
+      510,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 25,
+    "origins": 25,
+    "other": [],
+    "overlap": {
+      "NN": 13,
+      "NP": 4,
+      "PN": 7,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 11,
+    "pending_n": 4317,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 10,
+    "returned": {
+      "beyond_union": [
+        561,
+        568
+      ],
+      "displaced": [],
+      "extra": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "five": 2,
+      "hits": 4,
+      "robust": [],
+      "upper": 5
+    },
+    "returned_n": 92,
+    "saved": 17,
+    "shared": 13,
+    "shortlisted": 0,
+    "union5": 6,
+    "union5_n": 298,
+    "unknown": 1,
+    "verified": 24,
+    "within": {
+      "1": 2,
+      "100": 12,
+      "20": 10,
+      "5": 6
+    }
+  },
+  "all_goal": {
+    "attribution": {
+      "1": 6,
+      "100": 16,
+      "20": 16,
+      "5": 15
+    },
+    "both": 13,
+    "candidates": 140,
+    "code": 13,
+    "code_chars": 45939,
+    "common": 17,
+    "conflict": 0,
+    "credited": [],
+    "direct": 17,
+    "either": 17,
+    "empty": 9,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        536,
+        501,
+        300,
+        439,
+        172,
+        447
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 10,
+      "hits": 10,
+      "robust": [],
+      "upper": 11
+    },
+    "fresh_n": 11,
+    "fusion": {
+      "1": 10,
+      "100": 23,
+      "20": 20,
+      "5": 17
+    },
+    "generous": 20,
+    "git": 17,
+    "git_chars": 33129,
+    "incomplete": 21,
+    "linked": 16,
+    "missed": [
+      577,
+      581,
+      518,
+      344,
+      768,
+      559,
+      78,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 28,
+    "origins": 27,
+    "other": [],
+    "overlap": {
+      "DD": 13,
+      "ND": 1,
+      "NN": 8,
+      "NP": 3,
+      "PD": 3
+    },
+    "partial": 1,
+    "pending": 5,
+    "pending_n": 7222,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 17,
+      "hits": 17,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 10,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        417,
+        536,
+        300,
+        439,
+        172
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 12,
+      "hits": 13,
+      "robust": [],
+      "upper": 14
+    },
+    "returned_n": 117,
+    "saved": 22,
+    "shared": 22,
+    "shortlisted": 17,
+    "union5": 18,
+    "union5_n": 341,
+    "unknown": 1,
+    "verified": 27,
+    "within": {
+      "1": 8,
+      "100": 21,
+      "20": 18,
+      "5": 13
+    }
+  },
+  "all_known": {
+    "attribution": {
+      "1": 3,
+      "100": 13,
+      "20": 13,
+      "5": 11
+    },
+    "both": 6,
+    "candidates": 110,
+    "code": 6,
+    "code_chars": 41016,
+    "common": 13,
+    "conflict": 1,
+    "credited": [],
+    "direct": 12,
+    "either": 12,
+    "empty": 5,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        66,
+        501,
+        599,
+        482,
+        447,
+        659,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 5,
+      "hits": 5,
+      "robust": [],
+      "upper": 5
+    },
+    "fresh_n": 5,
+    "fusion": {
+      "1": 10,
+      "100": 18,
+      "20": 15,
+      "5": 12
+    },
+    "generous": 18,
+    "git": 12,
+    "git_chars": 69140,
+    "incomplete": 0,
+    "linked": 11,
+    "missed": [
+      518,
+      654,
+      531,
+      448,
+      561,
+      748,
+      736,
+      510,
+      36,
+      758
+    ],
+    "n": 22,
+    "origins": 22,
+    "other": [],
+    "overlap": {
+      "DD": 6,
+      "ND": 1,
+      "NN": 4,
+      "NP": 2,
+      "PD": 5,
+      "PN": 4
+    },
+    "partial": 0,
+    "pending": 11,
+    "pending_n": 690,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 12,
+      "hits": 12,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 8,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        66,
+        659
+      ],
+      "extra": [
+        654,
+        561
+      ],
+      "extra_full": [
+        654,
+        561
+      ],
+      "five": 11,
+      "hits": 12,
+      "robust": [],
+      "upper": 12
+    },
+    "returned_n": 61,
+    "saved": 18,
+    "shared": 15,
+    "shortlisted": 12,
+    "union5": 14,
+    "union5_n": 259,
+    "unknown": 0,
+    "verified": 22,
+    "within": {
+      "1": 7,
+      "100": 15,
+      "20": 14,
+      "5": 12
+    }
+  },
+  "all_no_code": {
+    "attribution": {
+      "1": 0,
+      "100": 0,
+      "20": 0,
+      "5": 0
+    },
+    "both": 0,
+    "candidates": 65,
+    "code": 0,
+    "code_chars": 0,
+    "common": 0,
+    "conflict": 0,
+    "credited": [],
+    "direct": 3,
+    "either": 3,
+    "empty": 13,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        300,
+        659
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 0
+    },
+    "fresh_n": 0,
+    "fusion": {
+      "1": 1,
+      "100": 9,
+      "20": 6,
+      "5": 3
+    },
+    "generous": 4,
+    "git": 3,
+    "git_chars": 18967,
+    "incomplete": 8,
+    "linked": 0,
+    "missed": [
+      581,
+      518,
+      344,
+      748,
+      768,
+      559,
+      632,
+      78,
+      36,
+      758
+    ],
+    "n": 13,
+    "origins": 13,
+    "other": [],
+    "overlap": {
+      "ND": 3,
+      "NN": 9,
+      "NP": 1
+    },
+    "partial": 0,
+    "pending": 2,
+    "pending_n": 2233,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 3,
+      "hits": 3,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 6,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        300,
+        659
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 0
+    },
+    "returned_n": 0,
+    "saved": 5,
+    "shared": 8,
+    "shortlisted": 3,
+    "union5": 6,
+    "union5_n": 124,
+    "unknown": 0,
+    "verified": 13,
+    "within": {
+      "1": 3,
+      "100": 8,
+      "20": 7,
+      "5": 6
+    }
+  },
+  "all_other": {
+    "attribution": {
+      "1": 5,
+      "100": 18,
+      "20": 18,
+      "5": 16
+    },
+    "both": 8,
+    "candidates": 155,
+    "code": 8,
+    "code_chars": 91283,
+    "common": 18,
+    "conflict": 1,
+    "credited": [],
+    "direct": 17,
+    "either": 17,
+    "empty": 7,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        675,
+        744,
+        66,
+        501,
+        687,
+        439,
+        599,
+        482,
+        447,
+        659,
+        614,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 5,
+      "hits": 5,
+      "robust": [],
+      "upper": 10
+    },
+    "fresh_n": 5,
+    "fusion": {
+      "1": 13,
+      "100": 25,
+      "20": 20,
+      "5": 17
+    },
+    "generous": 24,
+    "git": 17,
+    "git_chars": 88195,
+    "incomplete": 9,
+    "linked": 13,
+    "missed": [
+      518,
+      654,
+      531,
+      448,
+      561,
+      748,
+      768,
+      595,
+      736,
+      233,
+      78,
+      510,
+      36,
+      758
+    ],
+    "n": 31,
+    "origins": 31,
+    "other": [],
+    "overlap": {
+      "DD": 8,
+      "ND": 1,
+      "NN": 7,
+      "NP": 2,
+      "PD": 8,
+      "PN": 4,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 12,
+    "pending_n": 843,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 17,
+      "hits": 17,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 15,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        744,
+        66,
+        687,
+        439,
+        659,
+        614
+      ],
+      "extra": [
+        654,
+        561
+      ],
+      "extra_full": [
+        654,
+        561
+      ],
+      "five": 12,
+      "hits": 13,
+      "robust": [],
+      "upper": 18
+    },
+    "returned_n": 65,
+    "saved": 22,
+    "shared": 22,
+    "shortlisted": 17,
+    "union5": 19,
+    "union5_n": 379,
+    "unknown": 5,
+    "verified": 26,
+    "within": {
+      "1": 9,
+      "100": 22,
+      "20": 19,
+      "5": 17
+    }
+  },
+  "all_present": {
+    "attribution": {
+      "1": 11,
+      "100": 32,
+      "20": 32,
+      "5": 29
+    },
+    "both": 17,
+    "candidates": 230,
+    "code": 17,
+    "code_chars": 116354,
+    "common": 36,
+    "conflict": 1,
+    "credited": [],
+    "direct": 31,
+    "either": 31,
+    "empty": 0,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        675,
+        744,
+        66,
+        536,
+        75,
+        501,
+        687,
+        528,
+        282,
+        172,
+        599,
+        482,
+        447,
+        614,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 14,
+      "hits": 14,
+      "robust": [],
+      "upper": 18
+    },
+    "fresh_n": 15,
+    "fusion": {
+      "1": 23,
+      "100": 40,
+      "20": 37,
+      "5": 31
+    },
+    "generous": 42,
+    "git": 31,
+    "git_chars": 83399,
+    "incomplete": 29,
+    "linked": 28,
+    "missed": [
+      577,
+      654,
+      531,
+      448,
+      561,
+      568,
+      595,
+      736,
+      233,
+      158,
+      514,
+      611,
+      510,
+      388,
+      562
+    ],
+    "n": 46,
+    "origins": 45,
+    "other": [],
+    "overlap": {
+      "DD": 17,
+      "ND": 1,
+      "NN": 4,
+      "NP": 3,
+      "PD": 13,
+      "PN": 7,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 19,
+    "pending_n": 9674,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 31,
+      "hits": 31,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 14,
+    "returned": {
+      "beyond_union": [
+        561,
+        568
+      ],
+      "displaced": [
+        417,
+        744,
+        66,
+        536,
+        75,
+        687,
+        282,
+        172,
+        614
+      ],
+      "extra": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "five": 24,
+      "hits": 27,
+      "robust": [],
+      "upper": 31
+    },
+    "returned_n": 302,
+    "saved": 40,
+    "shared": 39,
+    "shortlisted": 31,
+    "union5": 31,
+    "union5_n": 614,
+    "unknown": 4,
+    "verified": 42,
+    "within": {
+      "1": 13,
+      "100": 37,
+      "20": 35,
+      "5": 27
+    }
+  },
+  "all_prior": {
+    "attribution": {
+      "1": 9,
+      "100": 27,
+      "20": 27,
+      "5": 24
+    },
+    "both": 12,
+    "candidates": 245,
+    "code": 12,
+    "code_chars": 113698,
+    "common": 29,
+    "conflict": 1,
+    "credited": [],
+    "direct": 28,
+    "either": 28,
+    "empty": 11,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        639,
+        675,
+        744,
+        66,
+        75,
+        501,
+        687,
+        439,
+        528,
+        282,
+        599,
+        482,
+        447,
+        659,
+        614,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 10,
+      "hits": 10,
+      "robust": [],
+      "upper": 15
+    },
+    "fresh_n": 10,
+    "fusion": {
+      "1": 22,
+      "100": 39,
+      "20": 34,
+      "5": 28
+    },
+    "generous": 39,
+    "git": 28,
+    "git_chars": 101476,
+    "incomplete": 27,
+    "linked": 23,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      448,
+      561,
+      568,
+      748,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      78,
+      510,
+      36,
+      758
+    ],
+    "n": 49,
+    "origins": 48,
+    "other": [],
+    "overlap": {
+      "DD": 12,
+      "ND": 3,
+      "NN": 10,
+      "NP": 3,
+      "PD": 13,
+      "PN": 7,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 20,
+    "pending_n": 7543,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 28,
+      "hits": 28,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 16,
+    "returned": {
+      "beyond_union": [
+        561,
+        568
+      ],
+      "displaced": [
+        639,
+        744,
+        66,
+        75,
+        687,
+        439,
+        282,
+        659,
+        614
+      ],
+      "extra": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "five": 21,
+      "hits": 23,
+      "robust": [],
+      "upper": 28
+    },
+    "returned_n": 236,
+    "saved": 39,
+    "shared": 37,
+    "shortlisted": 28,
+    "union5": 30,
+    "union5_n": 611,
+    "unknown": 5,
+    "verified": 44,
+    "within": {
+      "1": 13,
+      "100": 36,
+      "20": 33,
+      "5": 27
+    }
+  },
+  "all_qualified": {
+    "attribution": {
+      "1": 1,
+      "100": 10,
+      "20": 10,
+      "5": 9
+    },
+    "both": 7,
+    "candidates": 80,
+    "code": 7,
+    "code_chars": 29484,
+    "common": 12,
+    "conflict": 1,
+    "credited": [],
+    "direct": 10,
+    "either": 10,
+    "empty": 3,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        482,
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 6,
+      "hits": 6,
+      "robust": [],
+      "upper": 7
+    },
+    "fresh_n": 7,
+    "fusion": {
+      "1": 6,
+      "100": 14,
+      "20": 13,
+      "5": 10
+    },
+    "generous": 12,
+    "git": 10,
+    "git_chars": 22316,
+    "incomplete": 10,
+    "linked": 10,
+    "missed": [
+      568,
+      748,
+      233,
+      514,
+      611,
+      758
+    ],
+    "n": 16,
+    "origins": 16,
+    "other": [],
+    "overlap": {
+      "DD": 7,
+      "ND": 1,
+      "NN": 4,
+      "PD": 2,
+      "PN": 2
+    },
+    "partial": 0,
+    "pending": 4,
+    "pending_n": 3378,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 10,
+      "hits": 10,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 7,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [
+        417,
+        659,
+        614
+      ],
+      "extra": [
+        568,
+        514
+      ],
+      "extra_full": [
+        568,
+        514
+      ],
+      "five": 8,
+      "hits": 10,
+      "robust": [],
+      "upper": 11
+    },
+    "returned_n": 70,
+    "saved": 10,
+    "shared": 15,
+    "shortlisted": 10,
+    "union5": 11,
+    "union5_n": 211,
+    "unknown": 1,
+    "verified": 15,
+    "within": {
+      "1": 3,
+      "100": 13,
+      "20": 13,
+      "5": 10
+    }
+  },
+  "all_reason": {
+    "attribution": {
+      "1": 6,
+      "100": 17,
+      "20": 17,
+      "5": 15
+    },
+    "both": 5,
+    "candidates": 160,
+    "code": 5,
+    "code_chars": 86415,
+    "common": 20,
+    "conflict": 1,
+    "credited": [],
+    "direct": 18,
+    "either": 18,
+    "empty": 4,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        675,
+        744,
+        66,
+        75,
+        687,
+        528,
+        282,
+        599,
+        482,
+        659,
+        614,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 4,
+      "hits": 4,
+      "robust": [],
+      "upper": 8
+    },
+    "fresh_n": 4,
+    "fusion": {
+      "1": 14,
+      "100": 27,
+      "20": 24,
+      "5": 18
+    },
+    "generous": 27,
+    "git": 18,
+    "git_chars": 74683,
+    "incomplete": 17,
+    "linked": 13,
+    "missed": [
+      654,
+      531,
+      448,
+      561,
+      568,
+      748,
+      595,
+      632,
+      736,
+      233,
+      158,
+      514,
+      611,
+      510
+    ],
+    "n": 32,
+    "origins": 32,
+    "other": [],
+    "overlap": {
+      "DD": 5,
+      "ND": 3,
+      "NN": 5,
+      "NP": 1,
+      "PD": 10,
+      "PN": 7,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 16,
+    "pending_n": 4685,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 18,
+      "hits": 18,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 12,
+    "returned": {
+      "beyond_union": [
+        561,
+        568
+      ],
+      "displaced": [
+        639,
+        744,
+        66,
+        75,
+        687,
+        282,
+        659,
+        614
+      ],
+      "extra": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        568,
+        514
+      ],
+      "five": 12,
+      "hits": 14,
+      "robust": [],
+      "upper": 18
+    },
+    "returned_n": 185,
+    "saved": 24,
+    "shared": 26,
+    "shortlisted": 18,
+    "union5": 20,
+    "union5_n": 410,
+    "unknown": 4,
+    "verified": 28,
+    "within": {
+      "1": 8,
+      "100": 25,
+      "20": 24,
+      "5": 20
+    }
+  },
+  "all_supported": {
+    "attribution": {
+      "1": 11,
+      "100": 23,
+      "20": 23,
+      "5": 21
+    },
+    "both": 11,
+    "candidates": 220,
+    "code": 11,
+    "code_chars": 102870,
+    "common": 25,
+    "conflict": 0,
+    "credited": [],
+    "direct": 25,
+    "either": 25,
+    "empty": 10,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        675,
+        744,
+        66,
+        536,
+        75,
+        501,
+        687,
+        300,
+        439,
+        528,
+        282,
+        172,
+        599,
+        447,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 8,
+      "hits": 8,
+      "robust": [],
+      "upper": 12
+    },
+    "fresh_n": 8,
+    "fusion": {
+      "1": 18,
+      "100": 36,
+      "20": 31,
+      "5": 25
+    },
+    "generous": 35,
+    "git": 25,
+    "git_chars": 85496,
+    "incomplete": 28,
+    "linked": 19,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      768,
+      595,
+      559,
+      632,
+      736,
+      158,
+      78,
+      510,
+      388,
+      36,
+      562
+    ],
+    "n": 44,
+    "origins": 44,
+    "other": [],
+    "overlap": {
+      "DD": 11,
+      "ND": 3,
+      "NN": 9,
+      "NP": 4,
+      "PD": 11,
+      "PN": 5,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 17,
+    "pending_n": 8529,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 25,
+      "hits": 25,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 13,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        639,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        439,
+        282,
+        172
+      ],
+      "extra": [
+        654,
+        561
+      ],
+      "extra_full": [
+        654,
+        561
+      ],
+      "five": 16,
+      "hits": 17,
+      "robust": [],
+      "upper": 21
+    },
+    "returned_n": 232,
+    "saved": 36,
+    "shared": 33,
+    "shortlisted": 25,
+    "union5": 27,
+    "union5_n": 540,
+    "unknown": 4,
+    "verified": 40,
+    "within": {
+      "1": 13,
+      "100": 33,
+      "20": 29,
+      "5": 23
+    }
+  },
+  "engineering": {
+    "attribution": {
+      "1": 12,
+      "100": 27,
+      "20": 27,
+      "5": 25
+    },
+    "both": 14,
+    "candidates": 250,
+    "code": 14,
+    "code_chars": 116930,
+    "common": 29,
+    "conflict": 1,
+    "credited": [],
+    "direct": 28,
+    "either": 28,
+    "empty": 11,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        675,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        439,
+        528,
+        282,
+        172,
+        599,
+        482,
+        447,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 11,
+      "hits": 11,
+      "robust": [],
+      "upper": 15
+    },
+    "fresh_n": 12,
+    "fusion": {
+      "1": 19,
+      "100": 41,
+      "20": 35,
+      "5": 28
+    },
+    "generous": 39,
+    "git": 28,
+    "git_chars": 96826,
+    "incomplete": 32,
+    "linked": 23,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      78,
+      510,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 50,
+    "origins": 50,
+    "other": [],
+    "overlap": {
+      "DD": 14,
+      "ND": 3,
+      "NN": 11,
+      "NP": 4,
+      "PD": 11,
+      "PN": 6,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 18,
+    "pending_n": 9649,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 28,
+      "hits": 28,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 15,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        639,
+        417,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        439,
+        282,
+        172
+      ],
+      "extra": [
+        654,
+        561,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        514
+      ],
+      "five": 19,
+      "hits": 21,
+      "robust": [],
+      "upper": 25
+    },
+    "returned_n": 255,
+    "saved": 40,
+    "shared": 38,
+    "shortlisted": 28,
+    "union5": 31,
+    "union5_n": 625,
+    "unknown": 4,
+    "verified": 46,
+    "within": {
+      "1": 12,
+      "100": 37,
+      "20": 33,
+      "5": 26
+    }
+  },
+  "engineering_full": {
+    "attribution": {
+      "1": 11,
+      "100": 26,
+      "20": 26,
+      "5": 24
+    },
+    "both": 13,
+    "candidates": 245,
+    "code": 13,
+    "code_chars": 100930,
+    "common": 28,
+    "conflict": 1,
+    "credited": [],
+    "direct": 27,
+    "either": 27,
+    "empty": 11,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        675,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        528,
+        282,
+        172,
+        599,
+        482,
+        447,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 11,
+      "hits": 11,
+      "robust": [],
+      "upper": 14
+    },
+    "fresh_n": 12,
+    "fusion": {
+      "1": 19,
+      "100": 40,
+      "20": 34,
+      "5": 27
+    },
+    "generous": 38,
+    "git": 27,
+    "git_chars": 91380,
+    "incomplete": 31,
+    "linked": 22,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      78,
+      510,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 49,
+    "origins": 49,
+    "other": [],
+    "overlap": {
+      "DD": 13,
+      "ND": 3,
+      "NN": 11,
+      "NP": 4,
+      "PD": 11,
+      "PN": 6,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 18,
+    "pending_n": 9649,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 27,
+      "hits": 27,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 15,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        639,
+        417,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        282,
+        172
+      ],
+      "extra": [
+        654,
+        561,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        514
+      ],
+      "five": 19,
+      "hits": 21,
+      "robust": [],
+      "upper": 24
+    },
+    "returned_n": 255,
+    "saved": 39,
+    "shared": 37,
+    "shortlisted": 27,
+    "union5": 30,
+    "union5_n": 612,
+    "unknown": 3,
+    "verified": 46,
+    "within": {
+      "1": 12,
+      "100": 36,
+      "20": 33,
+      "5": 26
+    }
+  },
+  "engineering_gap": {
+    "attribution": {
+      "1": 0,
+      "100": 3,
+      "20": 3,
+      "5": 2
+    },
+    "both": 0,
+    "candidates": 110,
+    "code": 0,
+    "code_chars": 41886,
+    "common": 4,
+    "conflict": 0,
+    "credited": [],
+    "direct": 0,
+    "either": 0,
+    "empty": 9,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 1
+    },
+    "fresh_n": 0,
+    "fusion": {
+      "1": 0,
+      "100": 13,
+      "20": 7,
+      "5": 0
+    },
+    "generous": 11,
+    "git": 0,
+    "git_chars": 39531,
+    "incomplete": 13,
+    "linked": 3,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      78,
+      510,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 22,
+    "origins": 22,
+    "other": [],
+    "overlap": {
+      "NN": 11,
+      "NP": 4,
+      "PN": 6,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 10,
+    "pending_n": 3506,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 10,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [],
+      "extra": [
+        654,
+        561,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        514
+      ],
+      "five": 2,
+      "hits": 3,
+      "robust": [],
+      "upper": 4
+    },
+    "returned_n": 78,
+    "saved": 16,
+    "shared": 10,
+    "shortlisted": 0,
+    "union5": 5,
+    "union5_n": 259,
+    "unknown": 1,
+    "verified": 21,
+    "within": {
+      "1": 2,
+      "100": 10,
+      "20": 8,
+      "5": 5
+    }
+  },
+  "engineering_goal": {
+    "attribution": {
+      "1": 6,
+      "100": 11,
+      "20": 11,
+      "5": 11
+    },
+    "both": 9,
+    "candidates": 115,
+    "code": 9,
+    "code_chars": 39373,
+    "common": 12,
+    "conflict": 0,
+    "credited": [],
+    "direct": 12,
+    "either": 12,
+    "empty": 9,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        536,
+        300,
+        439,
+        172,
+        447
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 7,
+      "hits": 7,
+      "robust": [],
+      "upper": 8
+    },
+    "fresh_n": 8,
+    "fusion": {
+      "1": 5,
+      "100": 18,
+      "20": 15,
+      "5": 12
+    },
+    "generous": 15,
+    "git": 12,
+    "git_chars": 28604,
+    "incomplete": 18,
+    "linked": 11,
+    "missed": [
+      577,
+      581,
+      518,
+      344,
+      768,
+      559,
+      78,
+      388,
+      36,
+      562,
+      758
+    ],
+    "n": 23,
+    "origins": 23,
+    "other": [],
+    "overlap": {
+      "DD": 9,
+      "ND": 1,
+      "NN": 8,
+      "NP": 3,
+      "PD": 2
+    },
+    "partial": 1,
+    "pending": 3,
+    "pending_n": 5829,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 12,
+      "hits": 12,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 8,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        417,
+        536,
+        300,
+        439,
+        172
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 7,
+      "hits": 8,
+      "robust": [],
+      "upper": 9
+    },
+    "returned_n": 84,
+    "saved": 17,
+    "shared": 17,
+    "shortlisted": 12,
+    "union5": 14,
+    "union5_n": 278,
+    "unknown": 1,
+    "verified": 22,
+    "within": {
+      "1": 6,
+      "100": 16,
+      "20": 13,
+      "5": 9
+    }
+  },
+  "engineering_known": {
+    "attribution": {
+      "1": 3,
+      "100": 11,
+      "20": 11,
+      "5": 9
+    },
+    "both": 4,
+    "candidates": 90,
+    "code": 4,
+    "code_chars": 37725,
+    "common": 11,
+    "conflict": 1,
+    "credited": [],
+    "direct": 9,
+    "either": 9,
+    "empty": 3,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        66,
+        599,
+        482,
+        447,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 4,
+      "hits": 4,
+      "robust": [],
+      "upper": 4
+    },
+    "fresh_n": 4,
+    "fusion": {
+      "1": 8,
+      "100": 14,
+      "20": 11,
+      "5": 9
+    },
+    "generous": 15,
+    "git": 9,
+    "git_chars": 63501,
+    "incomplete": 0,
+    "linked": 9,
+    "missed": [
+      518,
+      654,
+      531,
+      448,
+      561,
+      736,
+      510,
+      36,
+      758
+    ],
+    "n": 18,
+    "origins": 18,
+    "other": [],
+    "overlap": {
+      "DD": 4,
+      "NN": 3,
+      "NP": 2,
+      "PD": 5,
+      "PN": 4
+    },
+    "partial": 0,
+    "pending": 10,
+    "pending_n": 587,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 9,
+      "hits": 9,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 8,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        66
+      ],
+      "extra": [
+        654,
+        561
+      ],
+      "extra_full": [
+        654,
+        561
+      ],
+      "five": 9,
+      "hits": 10,
+      "robust": [],
+      "upper": 10
+    },
+    "returned_n": 49,
+    "saved": 16,
+    "shared": 11,
+    "shortlisted": 9,
+    "union5": 10,
+    "union5_n": 215,
+    "unknown": 0,
+    "verified": 18,
+    "within": {
+      "1": 5,
+      "100": 11,
+      "20": 10,
+      "5": 8
+    }
+  },
+  "engineering_no_code": {
+    "attribution": {
+      "1": 0,
+      "100": 0,
+      "20": 0,
+      "5": 0
+    },
+    "both": 0,
+    "candidates": 55,
+    "code": 0,
+    "code_chars": 0,
+    "common": 0,
+    "conflict": 0,
+    "credited": [],
+    "direct": 2,
+    "either": 2,
+    "empty": 11,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        300
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 0
+    },
+    "fresh_n": 0,
+    "fusion": {
+      "1": 1,
+      "100": 7,
+      "20": 4,
+      "5": 2
+    },
+    "generous": 3,
+    "git": 2,
+    "git_chars": 15362,
+    "incomplete": 8,
+    "linked": 0,
+    "missed": [
+      581,
+      518,
+      344,
+      768,
+      559,
+      632,
+      78,
+      36,
+      758
+    ],
+    "n": 11,
+    "origins": 11,
+    "other": [],
+    "overlap": {
+      "ND": 2,
+      "NN": 8,
+      "NP": 1
+    },
+    "partial": 0,
+    "pending": 2,
+    "pending_n": 2167,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 5,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        300
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 0
+    },
+    "returned_n": 0,
+    "saved": 5,
+    "shared": 6,
+    "shortlisted": 2,
+    "union5": 4,
+    "union5_n": 105,
+    "unknown": 0,
+    "verified": 11,
+    "within": {
+      "1": 2,
+      "100": 6,
+      "20": 5,
+      "5": 4
+    }
+  },
+  "engineering_other": {
+    "attribution": {
+      "1": 5,
+      "100": 15,
+      "20": 15,
+      "5": 13
+    },
+    "both": 6,
+    "candidates": 130,
+    "code": 6,
+    "code_chars": 80823,
+    "common": 15,
+    "conflict": 1,
+    "credited": [],
+    "direct": 13,
+    "either": 13,
+    "empty": 5,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        675,
+        744,
+        66,
+        687,
+        439,
+        599,
+        482,
+        447,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 4,
+      "hits": 4,
+      "robust": [],
+      "upper": 8
+    },
+    "fresh_n": 4,
+    "fusion": {
+      "1": 11,
+      "100": 20,
+      "20": 15,
+      "5": 13
+    },
+    "generous": 20,
+    "git": 13,
+    "git_chars": 81276,
+    "incomplete": 8,
+    "linked": 11,
+    "missed": [
+      518,
+      654,
+      531,
+      448,
+      561,
+      768,
+      595,
+      736,
+      233,
+      78,
+      510,
+      36,
+      758
+    ],
+    "n": 26,
+    "origins": 26,
+    "other": [],
+    "overlap": {
+      "DD": 6,
+      "NN": 6,
+      "NP": 2,
+      "PD": 7,
+      "PN": 4,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 11,
+    "pending_n": 740,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 13,
+      "hits": 13,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 14,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        744,
+        66,
+        687,
+        439
+      ],
+      "extra": [
+        654,
+        561
+      ],
+      "extra_full": [
+        654,
+        561
+      ],
+      "five": 10,
+      "hits": 11,
+      "robust": [],
+      "upper": 15
+    },
+    "returned_n": 53,
+    "saved": 20,
+    "shared": 17,
+    "shortlisted": 13,
+    "union5": 14,
+    "union5_n": 320,
+    "unknown": 4,
+    "verified": 22,
+    "within": {
+      "1": 6,
+      "100": 17,
+      "20": 14,
+      "5": 12
+    }
+  },
+  "engineering_present": {
+    "attribution": {
+      "1": 11,
+      "100": 26,
+      "20": 26,
+      "5": 24
+    },
+    "both": 13,
+    "candidates": 190,
+    "code": 13,
+    "code_chars": 100930,
+    "common": 28,
+    "conflict": 1,
+    "credited": [],
+    "direct": 25,
+    "either": 25,
+    "empty": 0,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        675,
+        744,
+        66,
+        536,
+        75,
+        687,
+        528,
+        282,
+        172,
+        599,
+        482,
+        447,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 11,
+      "hits": 11,
+      "robust": [],
+      "upper": 14
+    },
+    "fresh_n": 12,
+    "fusion": {
+      "1": 18,
+      "100": 33,
+      "20": 30,
+      "5": 25
+    },
+    "generous": 35,
+    "git": 25,
+    "git_chars": 76018,
+    "incomplete": 23,
+    "linked": 22,
+    "missed": [
+      577,
+      654,
+      531,
+      448,
+      561,
+      595,
+      736,
+      233,
+      158,
+      514,
+      510,
+      388,
+      562
+    ],
+    "n": 38,
+    "origins": 38,
+    "other": [],
+    "overlap": {
+      "DD": 13,
+      "ND": 1,
+      "NN": 3,
+      "NP": 3,
+      "PD": 11,
+      "PN": 6,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 16,
+    "pending_n": 7482,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 25,
+      "hits": 25,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 13,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        417,
+        744,
+        66,
+        536,
+        75,
+        687,
+        282,
+        172
+      ],
+      "extra": [
+        654,
+        561,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        514
+      ],
+      "five": 19,
+      "hits": 21,
+      "robust": [],
+      "upper": 24
+    },
+    "returned_n": 255,
+    "saved": 34,
+    "shared": 31,
+    "shortlisted": 25,
+    "union5": 26,
+    "union5_n": 507,
+    "unknown": 3,
+    "verified": 35,
+    "within": {
+      "1": 10,
+      "100": 30,
+      "20": 28,
+      "5": 22
+    }
+  },
+  "engineering_prior": {
+    "attribution": {
+      "1": 9,
+      "100": 22,
+      "20": 22,
+      "5": 20
+    },
+    "both": 9,
+    "candidates": 205,
+    "code": 9,
+    "code_chars": 100363,
+    "common": 23,
+    "conflict": 1,
+    "credited": [],
+    "direct": 22,
+    "either": 22,
+    "empty": 9,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        675,
+        744,
+        66,
+        75,
+        687,
+        439,
+        528,
+        282,
+        599,
+        482,
+        447,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 8,
+      "hits": 8,
+      "robust": [],
+      "upper": 12
+    },
+    "fresh_n": 8,
+    "fusion": {
+      "1": 18,
+      "100": 32,
+      "20": 27,
+      "5": 22
+    },
+    "generous": 32,
+    "git": 22,
+    "git_chars": 91865,
+    "incomplete": 23,
+    "linked": 18,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      448,
+      561,
+      768,
+      595,
+      559,
+      632,
+      736,
+      233,
+      158,
+      514,
+      78,
+      510,
+      36,
+      758
+    ],
+    "n": 41,
+    "origins": 41,
+    "other": [],
+    "overlap": {
+      "DD": 9,
+      "ND": 2,
+      "NN": 9,
+      "NP": 3,
+      "PD": 11,
+      "PN": 6,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 17,
+    "pending_n": 6161,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 22,
+      "hits": 22,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 15,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        639,
+        744,
+        66,
+        75,
+        687,
+        439,
+        282
+      ],
+      "extra": [
+        654,
+        561,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        514
+      ],
+      "five": 17,
+      "hits": 18,
+      "robust": [],
+      "upper": 22
+    },
+    "returned_n": 195,
+    "saved": 34,
+    "shared": 29,
+    "shortlisted": 22,
+    "union5": 24,
+    "union5_n": 513,
+    "unknown": 4,
+    "verified": 37,
+    "within": {
+      "1": 9,
+      "100": 29,
+      "20": 26,
+      "5": 21
+    }
+  },
+  "engineering_qualified": {
+    "attribution": {
+      "1": 1,
+      "100": 6,
+      "20": 6,
+      "5": 6
+    },
+    "both": 4,
+    "candidates": 40,
+    "code": 4,
+    "code_chars": 16602,
+    "common": 6,
+    "conflict": 1,
+    "credited": [],
+    "direct": 5,
+    "either": 5,
+    "empty": 1,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        482
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 4,
+      "hits": 4,
+      "robust": [],
+      "upper": 4
+    },
+    "fresh_n": 5,
+    "fusion": {
+      "1": 3,
+      "100": 7,
+      "20": 6,
+      "5": 5
+    },
+    "generous": 6,
+    "git": 5,
+    "git_chars": 13876,
+    "incomplete": 5,
+    "linked": 6,
+    "missed": [
+      233,
+      514,
+      758
+    ],
+    "n": 8,
+    "origins": 8,
+    "other": [],
+    "overlap": {
+      "DD": 4,
+      "NN": 2,
+      "PD": 1,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 2,
+    "pending_n": 1558,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 5,
+      "hits": 5,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 5,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        417
+      ],
+      "extra": [
+        514
+      ],
+      "extra_full": [
+        514
+      ],
+      "five": 5,
+      "hits": 6,
+      "robust": [],
+      "upper": 6
+    },
+    "returned_n": 30,
+    "saved": 6,
+    "shared": 7,
+    "shortlisted": 5,
+    "union5": 6,
+    "union5_n": 107,
+    "unknown": 0,
+    "verified": 8,
+    "within": {
+      "1": 0,
+      "100": 6,
+      "20": 6,
+      "5": 5
+    }
+  },
+  "engineering_reason": {
+    "attribution": {
+      "1": 6,
+      "100": 16,
+      "20": 16,
+      "5": 14
+    },
+    "both": 5,
+    "candidates": 135,
+    "code": 5,
+    "code_chars": 77557,
+    "common": 17,
+    "conflict": 1,
+    "credited": [],
+    "direct": 16,
+    "either": 16,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        675,
+        744,
+        66,
+        75,
+        687,
+        528,
+        282,
+        599,
+        482,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 4,
+      "hits": 4,
+      "robust": [],
+      "upper": 7
+    },
+    "fresh_n": 4,
+    "fusion": {
+      "1": 14,
+      "100": 23,
+      "20": 20,
+      "5": 16
+    },
+    "generous": 24,
+    "git": 16,
+    "git_chars": 68222,
+    "incomplete": 14,
+    "linked": 12,
+    "missed": [
+      654,
+      531,
+      448,
+      561,
+      595,
+      632,
+      736,
+      233,
+      158,
+      514,
+      510
+    ],
+    "n": 27,
+    "origins": 27,
+    "other": [],
+    "overlap": {
+      "DD": 5,
+      "ND": 2,
+      "NN": 3,
+      "NP": 1,
+      "PD": 9,
+      "PN": 6,
+      "PP": 1
+    },
+    "partial": 0,
+    "pending": 15,
+    "pending_n": 3820,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 16,
+      "hits": 16,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 11,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        639,
+        744,
+        66,
+        75,
+        687,
+        282
+      ],
+      "extra": [
+        654,
+        561,
+        514
+      ],
+      "extra_full": [
+        654,
+        561,
+        514
+      ],
+      "five": 12,
+      "hits": 13,
+      "robust": [],
+      "upper": 16
+    },
+    "returned_n": 171,
+    "saved": 23,
+    "shared": 21,
+    "shortlisted": 16,
+    "union5": 17,
+    "union5_n": 347,
+    "unknown": 3,
+    "verified": 24,
+    "within": {
+      "1": 6,
+      "100": 21,
+      "20": 20,
+      "5": 17
+    }
+  },
+  "engineering_supported": {
+    "attribution": {
+      "1": 11,
+      "100": 21,
+      "20": 21,
+      "5": 19
+    },
+    "both": 10,
+    "candidates": 210,
+    "code": 10,
+    "code_chars": 100328,
+    "common": 23,
+    "conflict": 0,
+    "credited": [],
+    "direct": 23,
+    "either": 23,
+    "empty": 10,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        639,
+        675,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        439,
+        528,
+        282,
+        172,
+        599,
+        447,
+        661,
+        574
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 7,
+      "hits": 7,
+      "robust": [],
+      "upper": 11
+    },
+    "fresh_n": 7,
+    "fusion": {
+      "1": 16,
+      "100": 34,
+      "20": 29,
+      "5": 23
+    },
+    "generous": 33,
+    "git": 23,
+    "git_chars": 82950,
+    "incomplete": 27,
+    "linked": 17,
+    "missed": [
+      577,
+      581,
+      518,
+      654,
+      531,
+      344,
+      448,
+      561,
+      768,
+      595,
+      559,
+      632,
+      736,
+      158,
+      78,
+      510,
+      388,
+      36,
+      562
+    ],
+    "n": 42,
+    "origins": 42,
+    "other": [],
+    "overlap": {
+      "DD": 10,
+      "ND": 3,
+      "NN": 9,
+      "NP": 4,
+      "PD": 10,
+      "PN": 5,
+      "PP": 1
+    },
+    "partial": 1,
+    "pending": 16,
+    "pending_n": 8091,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 23,
+      "hits": 23,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 13,
+    "returned": {
+      "beyond_union": [
+        561
+      ],
+      "displaced": [
+        639,
+        744,
+        66,
+        536,
+        75,
+        687,
+        300,
+        439,
+        282,
+        172
+      ],
+      "extra": [
+        654,
+        561
+      ],
+      "extra_full": [
+        654,
+        561
+      ],
+      "five": 14,
+      "hits": 15,
+      "robust": [],
+      "upper": 19
+    },
+    "returned_n": 225,
+    "saved": 34,
+    "shared": 31,
+    "shortlisted": 23,
+    "union5": 25,
+    "union5_n": 518,
+    "unknown": 4,
+    "verified": 38,
+    "within": {
+      "1": 12,
+      "100": 31,
+      "20": 27,
+      "5": 21
+    }
+  },
+  "undo": {
+    "attribution": {
+      "1": 0,
+      "100": 6,
+      "20": 6,
+      "5": 5
+    },
+    "both": 4,
+    "candidates": 50,
+    "code": 4,
+    "code_chars": 15424,
+    "common": 8,
+    "conflict": 0,
+    "credited": [],
+    "direct": 7,
+    "either": 7,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        501,
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 3,
+      "hits": 3,
+      "robust": [],
+      "upper": 4
+    },
+    "fresh_n": 3,
+    "fusion": {
+      "1": 5,
+      "100": 9,
+      "20": 9,
+      "5": 7
+    },
+    "generous": 8,
+    "git": 7,
+    "git_chars": 10986,
+    "incomplete": 6,
+    "linked": 6,
+    "missed": [
+      568,
+      748,
+      611
+    ],
+    "n": 10,
+    "origins": 10,
+    "other": [],
+    "overlap": {
+      "DD": 4,
+      "ND": 1,
+      "NN": 2,
+      "PD": 2,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 3,
+    "pending_n": 2258,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 7,
+      "hits": 7,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 5,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [
+        659,
+        614
+      ],
+      "extra": [
+        568
+      ],
+      "extra_full": [
+        568
+      ],
+      "five": 5,
+      "hits": 6,
+      "robust": [],
+      "upper": 7
+    },
+    "returned_n": 47,
+    "saved": 6,
+    "shared": 10,
+    "shortlisted": 7,
+    "union5": 7,
+    "union5_n": 126,
+    "unknown": 1,
+    "verified": 9,
+    "within": {
+      "1": 4,
+      "100": 9,
+      "20": 9,
+      "5": 7
+    }
+  },
+  "undo_full": {
+    "attribution": {
+      "1": 0,
+      "100": 6,
+      "20": 6,
+      "5": 5
+    },
+    "both": 4,
+    "candidates": 50,
+    "code": 4,
+    "code_chars": 15424,
+    "common": 8,
+    "conflict": 0,
+    "credited": [],
+    "direct": 7,
+    "either": 7,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        501,
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 3,
+      "hits": 3,
+      "robust": [],
+      "upper": 4
+    },
+    "fresh_n": 3,
+    "fusion": {
+      "1": 5,
+      "100": 9,
+      "20": 9,
+      "5": 7
+    },
+    "generous": 8,
+    "git": 7,
+    "git_chars": 10986,
+    "incomplete": 6,
+    "linked": 6,
+    "missed": [
+      568,
+      748,
+      611
+    ],
+    "n": 10,
+    "origins": 10,
+    "other": [],
+    "overlap": {
+      "DD": 4,
+      "ND": 1,
+      "NN": 2,
+      "PD": 2,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 3,
+    "pending_n": 2258,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 7,
+      "hits": 7,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 5,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [
+        659,
+        614
+      ],
+      "extra": [
+        568
+      ],
+      "extra_full": [
+        568
+      ],
+      "five": 5,
+      "hits": 6,
+      "robust": [],
+      "upper": 7
+    },
+    "returned_n": 47,
+    "saved": 6,
+    "shared": 10,
+    "shortlisted": 7,
+    "union5": 7,
+    "union5_n": 126,
+    "unknown": 1,
+    "verified": 9,
+    "within": {
+      "1": 4,
+      "100": 9,
+      "20": 9,
+      "5": 7
+    }
+  },
+  "undo_gap": {
+    "attribution": {
+      "1": 0,
+      "100": 0,
+      "20": 0,
+      "5": 0
+    },
+    "both": 0,
+    "candidates": 15,
+    "code": 0,
+    "code_chars": 1689,
+    "common": 2,
+    "conflict": 0,
+    "credited": [],
+    "direct": 0,
+    "either": 0,
+    "empty": 1,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 0
+    },
+    "fresh_n": 0,
+    "fusion": {
+      "1": 0,
+      "100": 2,
+      "20": 2,
+      "5": 0
+    },
+    "generous": 1,
+    "git": 0,
+    "git_chars": 3182,
+    "incomplete": 2,
+    "linked": 1,
+    "missed": [
+      568,
+      748,
+      611
+    ],
+    "n": 3,
+    "origins": 3,
+    "other": [],
+    "overlap": {
+      "NN": 2,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 1,
+    "pending_n": 811,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 2,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [],
+      "extra": [
+        568
+      ],
+      "extra_full": [
+        568
+      ],
+      "five": 0,
+      "hits": 1,
+      "robust": [],
+      "upper": 1
+    },
+    "returned_n": 14,
+    "saved": 1,
+    "shared": 3,
+    "shortlisted": 0,
+    "union5": 1,
+    "union5_n": 39,
+    "unknown": 0,
+    "verified": 3,
+    "within": {
+      "1": 0,
+      "100": 2,
+      "20": 2,
+      "5": 1
+    }
+  },
+  "undo_goal": {
+    "attribution": {
+      "1": 0,
+      "100": 5,
+      "20": 5,
+      "5": 4
+    },
+    "both": 4,
+    "candidates": 25,
+    "code": 4,
+    "code_chars": 6566,
+    "common": 5,
+    "conflict": 0,
+    "credited": [],
+    "direct": 5,
+    "either": 5,
+    "empty": 0,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        501
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 3,
+      "hits": 3,
+      "robust": [],
+      "upper": 3
+    },
+    "fresh_n": 3,
+    "fusion": {
+      "1": 5,
+      "100": 5,
+      "20": 5,
+      "5": 5
+    },
+    "generous": 5,
+    "git": 5,
+    "git_chars": 4525,
+    "incomplete": 3,
+    "linked": 5,
+    "missed": [],
+    "n": 5,
+    "origins": 5,
+    "other": [],
+    "overlap": {
+      "DD": 4,
+      "PD": 1
+    },
+    "partial": 0,
+    "pending": 2,
+    "pending_n": 1393,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 5,
+      "hits": 5,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 3,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 5,
+      "hits": 5,
+      "robust": [],
+      "upper": 5
+    },
+    "returned_n": 33,
+    "saved": 5,
+    "shared": 5,
+    "shortlisted": 5,
+    "union5": 4,
+    "union5_n": 63,
+    "unknown": 0,
+    "verified": 5,
+    "within": {
+      "1": 2,
+      "100": 5,
+      "20": 5,
+      "5": 4
+    }
+  },
+  "undo_known": {
+    "attribution": {
+      "1": 0,
+      "100": 2,
+      "20": 2,
+      "5": 2
+    },
+    "both": 2,
+    "candidates": 20,
+    "code": 2,
+    "code_chars": 3291,
+    "common": 2,
+    "conflict": 0,
+    "credited": [],
+    "direct": 3,
+    "either": 3,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        501,
+        659
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 1,
+      "hits": 1,
+      "robust": [],
+      "upper": 1
+    },
+    "fresh_n": 1,
+    "fusion": {
+      "1": 2,
+      "100": 4,
+      "20": 4,
+      "5": 3
+    },
+    "generous": 3,
+    "git": 3,
+    "git_chars": 5639,
+    "incomplete": 0,
+    "linked": 2,
+    "missed": [
+      748
+    ],
+    "n": 4,
+    "origins": 4,
+    "other": [],
+    "overlap": {
+      "DD": 2,
+      "ND": 1,
+      "NN": 1
+    },
+    "partial": 0,
+    "pending": 1,
+    "pending_n": 103,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 3,
+      "hits": 3,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 3,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        659
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": 2
+    },
+    "returned_n": 12,
+    "saved": 2,
+    "shared": 4,
+    "shortlisted": 3,
+    "union5": 4,
+    "union5_n": 44,
+    "unknown": 0,
+    "verified": 4,
+    "within": {
+      "1": 2,
+      "100": 4,
+      "20": 4,
+      "5": 4
+    }
+  },
+  "undo_no_code": {
+    "attribution": {
+      "1": 0,
+      "100": 0,
+      "20": 0,
+      "5": 0
+    },
+    "both": 0,
+    "candidates": 10,
+    "code": 0,
+    "code_chars": 0,
+    "common": 0,
+    "conflict": 0,
+    "credited": [],
+    "direct": 1,
+    "either": 1,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        659
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 0
+    },
+    "fresh_n": 0,
+    "fusion": {
+      "1": 0,
+      "100": 2,
+      "20": 2,
+      "5": 1
+    },
+    "generous": 1,
+    "git": 1,
+    "git_chars": 3605,
+    "incomplete": 0,
+    "linked": 0,
+    "missed": [
+      748
+    ],
+    "n": 2,
+    "origins": 2,
+    "other": [],
+    "overlap": {
+      "ND": 1,
+      "NN": 1
+    },
+    "partial": 0,
+    "pending": 0,
+    "pending_n": 66,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 1,
+      "hits": 1,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 2,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        659
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 0
+    },
+    "returned_n": 0,
+    "saved": 0,
+    "shared": 2,
+    "shortlisted": 1,
+    "union5": 2,
+    "union5_n": 19,
+    "unknown": 0,
+    "verified": 2,
+    "within": {
+      "1": 1,
+      "100": 2,
+      "20": 2,
+      "5": 2
+    }
+  },
+  "undo_other": {
+    "attribution": {
+      "1": 0,
+      "100": 3,
+      "20": 3,
+      "5": 3
+    },
+    "both": 2,
+    "candidates": 25,
+    "code": 2,
+    "code_chars": 10460,
+    "common": 3,
+    "conflict": 0,
+    "credited": [],
+    "direct": 4,
+    "either": 4,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        501,
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 1,
+      "hits": 1,
+      "robust": [],
+      "upper": 2
+    },
+    "fresh_n": 1,
+    "fusion": {
+      "1": 2,
+      "100": 5,
+      "20": 5,
+      "5": 4
+    },
+    "generous": 4,
+    "git": 4,
+    "git_chars": 6919,
+    "incomplete": 1,
+    "linked": 2,
+    "missed": [
+      748
+    ],
+    "n": 5,
+    "origins": 5,
+    "other": [],
+    "overlap": {
+      "DD": 2,
+      "ND": 1,
+      "NN": 1,
+      "PD": 1
+    },
+    "partial": 0,
+    "pending": 1,
+    "pending_n": 103,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 4,
+      "hits": 4,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 4,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": 3
+    },
+    "returned_n": 12,
+    "saved": 2,
+    "shared": 5,
+    "shortlisted": 4,
+    "union5": 5,
+    "union5_n": 59,
+    "unknown": 1,
+    "verified": 4,
+    "within": {
+      "1": 3,
+      "100": 5,
+      "20": 5,
+      "5": 5
+    }
+  },
+  "undo_present": {
+    "attribution": {
+      "1": 0,
+      "100": 6,
+      "20": 6,
+      "5": 5
+    },
+    "both": 4,
+    "candidates": 40,
+    "code": 4,
+    "code_chars": 15424,
+    "common": 8,
+    "conflict": 0,
+    "credited": [],
+    "direct": 6,
+    "either": 6,
+    "empty": 0,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        501,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 3,
+      "hits": 3,
+      "robust": [],
+      "upper": 4
+    },
+    "fresh_n": 3,
+    "fusion": {
+      "1": 5,
+      "100": 7,
+      "20": 7,
+      "5": 6
+    },
+    "generous": 7,
+    "git": 6,
+    "git_chars": 7381,
+    "incomplete": 6,
+    "linked": 6,
+    "missed": [
+      568,
+      611
+    ],
+    "n": 8,
+    "origins": 8,
+    "other": [],
+    "overlap": {
+      "DD": 4,
+      "NN": 1,
+      "PD": 2,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 3,
+    "pending_n": 2192,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 6,
+      "hits": 6,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 4,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [
+        614
+      ],
+      "extra": [
+        568
+      ],
+      "extra_full": [
+        568
+      ],
+      "five": 5,
+      "hits": 6,
+      "robust": [],
+      "upper": 7
+    },
+    "returned_n": 47,
+    "saved": 6,
+    "shared": 8,
+    "shortlisted": 6,
+    "union5": 5,
+    "union5_n": 107,
+    "unknown": 1,
+    "verified": 7,
+    "within": {
+      "1": 3,
+      "100": 7,
+      "20": 7,
+      "5": 5
+    }
+  },
+  "undo_prior": {
+    "attribution": {
+      "1": 0,
+      "100": 5,
+      "20": 5,
+      "5": 4
+    },
+    "both": 3,
+    "candidates": 40,
+    "code": 3,
+    "code_chars": 13335,
+    "common": 6,
+    "conflict": 0,
+    "credited": [],
+    "direct": 6,
+    "either": 6,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        501,
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": 3
+    },
+    "fresh_n": 2,
+    "fusion": {
+      "1": 4,
+      "100": 7,
+      "20": 7,
+      "5": 6
+    },
+    "generous": 7,
+    "git": 6,
+    "git_chars": 9611,
+    "incomplete": 4,
+    "linked": 5,
+    "missed": [
+      568,
+      748
+    ],
+    "n": 8,
+    "origins": 8,
+    "other": [],
+    "overlap": {
+      "DD": 3,
+      "ND": 1,
+      "NN": 1,
+      "PD": 2,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 3,
+    "pending_n": 1382,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 6,
+      "hits": 6,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 5,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [
+        659,
+        614
+      ],
+      "extra": [
+        568
+      ],
+      "extra_full": [
+        568
+      ],
+      "five": 4,
+      "hits": 5,
+      "robust": [],
+      "upper": 6
+    },
+    "returned_n": 41,
+    "saved": 5,
+    "shared": 8,
+    "shortlisted": 6,
+    "union5": 6,
+    "union5_n": 98,
+    "unknown": 1,
+    "verified": 7,
+    "within": {
+      "1": 4,
+      "100": 7,
+      "20": 7,
+      "5": 6
+    }
+  },
+  "undo_qualified": {
+    "attribution": {
+      "1": 0,
+      "100": 4,
+      "20": 4,
+      "5": 3
+    },
+    "both": 3,
+    "candidates": 40,
+    "code": 3,
+    "code_chars": 12882,
+    "common": 6,
+    "conflict": 0,
+    "credited": [],
+    "direct": 5,
+    "either": 5,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        148,
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": 3
+    },
+    "fresh_n": 2,
+    "fusion": {
+      "1": 3,
+      "100": 7,
+      "20": 7,
+      "5": 5
+    },
+    "generous": 6,
+    "git": 5,
+    "git_chars": 8440,
+    "incomplete": 5,
+    "linked": 4,
+    "missed": [
+      568,
+      748,
+      611
+    ],
+    "n": 8,
+    "origins": 8,
+    "other": [],
+    "overlap": {
+      "DD": 3,
+      "ND": 1,
+      "NN": 2,
+      "PD": 1,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 2,
+    "pending_n": 1820,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 5,
+      "hits": 5,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 4,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [
+        659,
+        614
+      ],
+      "extra": [
+        568
+      ],
+      "extra_full": [
+        568
+      ],
+      "five": 3,
+      "hits": 4,
+      "robust": [],
+      "upper": 5
+    },
+    "returned_n": 40,
+    "saved": 4,
+    "shared": 8,
+    "shortlisted": 5,
+    "union5": 5,
+    "union5_n": 104,
+    "unknown": 1,
+    "verified": 7,
+    "within": {
+      "1": 3,
+      "100": 7,
+      "20": 7,
+      "5": 5
+    }
+  },
+  "undo_reason": {
+    "attribution": {
+      "1": 0,
+      "100": 1,
+      "20": 1,
+      "5": 1
+    },
+    "both": 0,
+    "candidates": 25,
+    "code": 0,
+    "code_chars": 8858,
+    "common": 3,
+    "conflict": 0,
+    "credited": [],
+    "direct": 2,
+    "either": 2,
+    "empty": 2,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        659,
+        614
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 0,
+      "hits": 0,
+      "robust": [],
+      "upper": 1
+    },
+    "fresh_n": 0,
+    "fusion": {
+      "1": 0,
+      "100": 4,
+      "20": 4,
+      "5": 2
+    },
+    "generous": 3,
+    "git": 2,
+    "git_chars": 6461,
+    "incomplete": 3,
+    "linked": 1,
+    "missed": [
+      568,
+      748,
+      611
+    ],
+    "n": 5,
+    "origins": 5,
+    "other": [],
+    "overlap": {
+      "ND": 1,
+      "NN": 2,
+      "PD": 1,
+      "PN": 1
+    },
+    "partial": 0,
+    "pending": 1,
+    "pending_n": 865,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 4,
+    "returned": {
+      "beyond_union": [
+        568
+      ],
+      "displaced": [
+        659,
+        614
+      ],
+      "extra": [
+        568
+      ],
+      "extra_full": [
+        568
+      ],
+      "five": 0,
+      "hits": 1,
+      "robust": [],
+      "upper": 2
+    },
+    "returned_n": 14,
+    "saved": 1,
+    "shared": 5,
+    "shortlisted": 2,
+    "union5": 3,
+    "union5_n": 63,
+    "unknown": 1,
+    "verified": 4,
+    "within": {
+      "1": 2,
+      "100": 4,
+      "20": 4,
+      "5": 3
+    }
+  },
+  "undo_supported": {
+    "attribution": {
+      "1": 0,
+      "100": 2,
+      "20": 2,
+      "5": 2
+    },
+    "both": 1,
+    "candidates": 10,
+    "code": 1,
+    "code_chars": 2542,
+    "common": 2,
+    "conflict": 0,
+    "credited": [],
+    "direct": 2,
+    "either": 2,
+    "empty": 0,
+    "fresh": {
+      "beyond_union": [],
+      "displaced": [
+        501
+      ],
+      "extra": [],
+      "extra_full": [],
+      "five": 1,
+      "hits": 1,
+      "robust": [],
+      "upper": 1
+    },
+    "fresh_n": 1,
+    "fusion": {
+      "1": 2,
+      "100": 2,
+      "20": 2,
+      "5": 2
+    },
+    "generous": 2,
+    "git": 2,
+    "git_chars": 2546,
+    "incomplete": 1,
+    "linked": 2,
+    "missed": [],
+    "n": 2,
+    "origins": 2,
+    "other": [],
+    "overlap": {
+      "DD": 1,
+      "PD": 1
+    },
+    "partial": 0,
+    "pending": 1,
+    "pending_n": 438,
+    "priority": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": null
+    },
+    "projects": 2,
+    "returned": {
+      "beyond_union": [],
+      "displaced": [],
+      "extra": [],
+      "extra_full": [],
+      "five": 2,
+      "hits": 2,
+      "robust": [],
+      "upper": 2
+    },
+    "returned_n": 7,
+    "saved": 2,
+    "shared": 2,
+    "shortlisted": 2,
+    "union5": 2,
+    "union5_n": 22,
+    "unknown": 0,
+    "verified": 2,
+    "within": {
+      "1": 1,
+      "100": 2,
+      "20": 2,
+      "5": 2
+    }
+  }
+}

@@ -1,0 +1,15 @@
+48	F11	A new supported spelling of configuration keys had been omitted from the docs.
+49	F01	The field conversion caused incorrect handling of nulls in checks.
+50	X00	The citation is from a Cython release.
+51	F01	Removing the helper broke migrations for older SQLite.
+52	K11	The removal left an expression and helper unused.
+53	X00	The path conflict belongs to virtualenv.
+54	X00	The reference is to a multidict release number.
+55	B00	The rollback removes a reapplication of the original platform change.
+56	P00	A release identifier illustrates a mismatch unrelated to the content of the notes.
+57	X00	The upgrade being cited is in virtualenv.
+58	X00	The numbered change addresses finding versions in a sigstore action.
+59	B10	A temporary rollback to allow a bugfix release is undone.
+60	F11	The type handling change broke resolution of a positive integer field.
+61	C11	The dependency change has to accommodate the original identifier constraint.
+62	X00	The number is a documentation change in the coverage action.

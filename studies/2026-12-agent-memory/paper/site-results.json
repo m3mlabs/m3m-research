@@ -1,0 +1,2043 @@
+{
+  "checks": {
+    "first_discrepancies": 0,
+    "first_probes": 0,
+    "first_reg_mismatch": 0,
+    "grid_deployed_gaps": 0,
+    "grid_first_gaps": 0,
+    "hook_chars": 89734,
+    "linked": 3200,
+    "openings": 952,
+    "questions": 1419,
+    "retried": 336,
+    "selected_discrepancies": 0,
+    "selected_probes": 0,
+    "selected_reg_mismatch": 0,
+    "selected_stored": 863,
+    "sites": 3248
+  },
+  "preserve": {
+    "combined": {
+      "deployed": {
+        "jobs": 164,
+        "n": 228,
+        "releases": 144
+      },
+      "file": {
+        "jobs": 201,
+        "n": 328,
+        "releases": 200
+      },
+      "first": {
+        "jobs": 167,
+        "n": 225,
+        "releases": 146
+      },
+      "hook": {
+        "jobs": 135,
+        "n": 178,
+        "releases": 119
+      },
+      "pick_display": {
+        "jobs": 166,
+        "n": 224,
+        "releases": 142
+      },
+      "pick_first": {
+        "jobs": 167,
+        "n": 225,
+        "releases": 146
+      },
+      "pick_plain": {
+        "jobs": 164,
+        "n": 228,
+        "releases": 144
+      },
+      "pick_plain_mean": {
+        "jobs": 166,
+        "n": 229,
+        "releases": 148
+      },
+      "pick_site": {
+        "jobs": 165,
+        "n": 226,
+        "releases": 147
+      },
+      "pick_site_mean": {
+        "jobs": 166,
+        "n": 226,
+        "releases": 147
+      },
+      "pick_widest": {
+        "jobs": 162,
+        "n": 225,
+        "releases": 145
+      },
+      "regional": {
+        "jobs": 182,
+        "n": 269,
+        "releases": 166
+      }
+    },
+    "full": {
+      "any_site": {
+        "jobs": 135,
+        "n": 195,
+        "releases": 124
+      },
+      "deployed": {
+        "jobs": 95,
+        "n": 119,
+        "releases": 79
+      },
+      "every_site": {
+        "jobs": 47,
+        "n": 50,
+        "releases": 36
+      },
+      "file": {
+        "jobs": 187,
+        "n": 311,
+        "releases": 186
+      },
+      "first": {
+        "jobs": 95,
+        "n": 113,
+        "releases": 78
+      },
+      "fixed_best": 193,
+      "hook": {
+        "jobs": 21,
+        "n": 21,
+        "releases": 19
+      },
+      "multiple": {
+        "jobs": 172,
+        "n": 271,
+        "releases": 153
+      },
+      "opportunity": {
+        "jobs": 212,
+        "n": 347,
+        "releases": 210
+      },
+      "pick_display": {
+        "jobs": 89,
+        "n": 105,
+        "releases": 68
+      },
+      "pick_first": {
+        "jobs": 95,
+        "n": 113,
+        "releases": 78
+      },
+      "pick_plain": {
+        "jobs": 95,
+        "n": 119,
+        "releases": 79
+      },
+      "pick_plain_mean": {
+        "jobs": 97,
+        "n": 119,
+        "releases": 81
+      },
+      "pick_site": {
+        "jobs": 93,
+        "n": 111,
+        "releases": 78
+      },
+      "pick_site_mean": {
+        "jobs": 93,
+        "n": 109,
+        "releases": 77
+      },
+      "pick_widest": {
+        "jobs": 84,
+        "n": 107,
+        "releases": 74
+      },
+      "regional": {
+        "jobs": 135,
+        "n": 195,
+        "releases": 124
+      },
+      "uniform": {
+        "jobs": 86.90895,
+        "n": 105.992857,
+        "releases": 71.12619
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    },
+    "missed_by_search": {
+      "any_site": {
+        "jobs": 71,
+        "n": 96,
+        "releases": 71
+      },
+      "deployed": {
+        "jobs": 43,
+        "n": 55,
+        "releases": 41
+      },
+      "every_site": {
+        "jobs": 22,
+        "n": 23,
+        "releases": 18
+      },
+      "file": {
+        "jobs": 96,
+        "n": 155,
+        "releases": 106
+      },
+      "first": {
+        "jobs": 46,
+        "n": 52,
+        "releases": 41
+      },
+      "fixed_best": 96,
+      "hook": {
+        "jobs": 5,
+        "n": 5,
+        "releases": 5
+      },
+      "multiple": {
+        "jobs": 88,
+        "n": 131,
+        "releases": 86
+      },
+      "opportunity": {
+        "jobs": 111,
+        "n": 174,
+        "releases": 120
+      },
+      "pick_display": {
+        "jobs": 45,
+        "n": 51,
+        "releases": 39
+      },
+      "pick_first": {
+        "jobs": 46,
+        "n": 52,
+        "releases": 41
+      },
+      "pick_plain": {
+        "jobs": 43,
+        "n": 55,
+        "releases": 41
+      },
+      "pick_plain_mean": {
+        "jobs": 46,
+        "n": 56,
+        "releases": 44
+      },
+      "pick_site": {
+        "jobs": 45,
+        "n": 53,
+        "releases": 43
+      },
+      "pick_site_mean": {
+        "jobs": 46,
+        "n": 53,
+        "releases": 43
+      },
+      "pick_widest": {
+        "jobs": 42,
+        "n": 52,
+        "releases": 41
+      },
+      "regional": {
+        "jobs": 71,
+        "n": 96,
+        "releases": 71
+      },
+      "uniform": {
+        "jobs": 42.700837,
+        "n": 51.129762,
+        "releases": 39.538095
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    },
+    "project_comparison": {
+      "any_site": {
+        "equal_pp": -19.962081,
+        "n": 347,
+        "omitted_pp": [
+          -23.026316,
+          -19.480519
+        ],
+        "projects": 35,
+        "total": -76.0
+      },
+      "best": {
+        "equal_pp": -19.412631,
+        "n": 347,
+        "omitted_pp": [
+          -22.368421,
+          -19.155844
+        ],
+        "projects": 35,
+        "total": -74.0
+      },
+      "file": {
+        "equal_pp": -48.559578,
+        "n": 347,
+        "omitted_pp": [
+          -56.287425,
+          -52.471483
+        ],
+        "projects": 35,
+        "total": -192.0
+      },
+      "first": {
+        "equal_pp": 2.088165,
+        "n": 347,
+        "omitted_pp": [
+          -0.380228,
+          2.922078
+        ],
+        "projects": 35,
+        "total": 6.0
+      },
+      "hook": {
+        "equal_pp": 28.180678,
+        "n": 347,
+        "omitted_pp": [
+          26.235741,
+          29.87013
+        ],
+        "projects": 35,
+        "total": 98.0
+      },
+      "pick_display": {
+        "equal_pp": 3.938238,
+        "n": 347,
+        "omitted_pp": [
+          2.095808,
+          6.168831
+        ],
+        "projects": 35,
+        "total": 14.0
+      },
+      "pick_first": {
+        "equal_pp": 2.088165,
+        "n": 347,
+        "omitted_pp": [
+          -0.380228,
+          2.922078
+        ],
+        "projects": 35,
+        "total": 6.0
+      },
+      "pick_plain": {
+        "equal_pp": 0.0,
+        "n": 347,
+        "omitted_pp": [
+          0.0,
+          0.0
+        ],
+        "projects": 35,
+        "total": 0.0
+      },
+      "pick_plain_mean": {
+        "equal_pp": -0.732562,
+        "n": 347,
+        "omitted_pp": [
+          -1.520913,
+          1.623377
+        ],
+        "projects": 35,
+        "total": 0.0
+      },
+      "pick_site": {
+        "equal_pp": 3.099855,
+        "n": 347,
+        "omitted_pp": [
+          -1.140684,
+          4.545455
+        ],
+        "projects": 35,
+        "total": 8.0
+      },
+      "pick_site_mean": {
+        "equal_pp": 2.768838,
+        "n": 347,
+        "omitted_pp": [
+          -0.380228,
+          4.87013
+        ],
+        "projects": 35,
+        "total": 10.0
+      },
+      "pick_widest": {
+        "equal_pp": 2.976998,
+        "n": 347,
+        "omitted_pp": [
+          2.661597,
+          4.276316
+        ],
+        "projects": 35,
+        "total": 12.0
+      },
+      "regional": {
+        "equal_pp": -19.962081,
+        "n": 347,
+        "omitted_pp": [
+          -23.026316,
+          -19.480519
+        ],
+        "projects": 35,
+        "total": -76.0
+      },
+      "uniform": {
+        "equal_pp": 4.686222,
+        "n": 347,
+        "omitted_pp": [
+          2.914172,
+          4.628943
+        ],
+        "projects": 35,
+        "total": 13.007143
+      }
+    },
+    "search": {
+      "jobs": 131,
+      "n": 173,
+      "releases": 116
+    },
+    "sensitive": {
+      "any_site": {
+        "jobs": 103,
+        "n": 145,
+        "releases": 90
+      },
+      "deployed": {
+        "jobs": 59,
+        "n": 69,
+        "releases": 44
+      },
+      "every_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "file": {
+        "jobs": 89,
+        "n": 125,
+        "releases": 75
+      },
+      "first": {
+        "jobs": 57,
+        "n": 63,
+        "releases": 44
+      },
+      "fixed_best": 143,
+      "hook": {
+        "jobs": 11,
+        "n": 11,
+        "releases": 10
+      },
+      "multiple": {
+        "jobs": 103,
+        "n": 145,
+        "releases": 90
+      },
+      "opportunity": {
+        "jobs": 103,
+        "n": 145,
+        "releases": 90
+      },
+      "pick_display": {
+        "jobs": 47,
+        "n": 55,
+        "releases": 33
+      },
+      "pick_first": {
+        "jobs": 57,
+        "n": 63,
+        "releases": 44
+      },
+      "pick_plain": {
+        "jobs": 59,
+        "n": 69,
+        "releases": 44
+      },
+      "pick_plain_mean": {
+        "jobs": 60,
+        "n": 69,
+        "releases": 46
+      },
+      "pick_site": {
+        "jobs": 53,
+        "n": 61,
+        "releases": 43
+      },
+      "pick_site_mean": {
+        "jobs": 54,
+        "n": 59,
+        "releases": 43
+      },
+      "pick_widest": {
+        "jobs": 48,
+        "n": 57,
+        "releases": 40
+      },
+      "regional": {
+        "jobs": 103,
+        "n": 145,
+        "releases": 90
+      },
+      "uniform": {
+        "jobs": 47.810085,
+        "n": 55.992857,
+        "releases": 36.37619
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    }
+  },
+  "reviewed": {
+    "combined": {
+      "deployed": {
+        "jobs": 428,
+        "n": 1016,
+        "releases": 359
+      },
+      "file": {
+        "jobs": 485,
+        "n": 1735,
+        "releases": 468
+      },
+      "first": {
+        "jobs": 427,
+        "n": 992,
+        "releases": 361
+      },
+      "hook": {
+        "jobs": 376,
+        "n": 686,
+        "releases": 304
+      },
+      "pick_display": {
+        "jobs": 421,
+        "n": 951,
+        "releases": 352
+      },
+      "pick_first": {
+        "jobs": 427,
+        "n": 992,
+        "releases": 361
+      },
+      "pick_plain": {
+        "jobs": 428,
+        "n": 1016,
+        "releases": 359
+      },
+      "pick_plain_mean": {
+        "jobs": 428,
+        "n": 1000,
+        "releases": 357
+      },
+      "pick_site": {
+        "jobs": 428,
+        "n": 983,
+        "releases": 356
+      },
+      "pick_site_mean": {
+        "jobs": 427,
+        "n": 974,
+        "releases": 355
+      },
+      "pick_widest": {
+        "jobs": 425,
+        "n": 963,
+        "releases": 357
+      },
+      "regional": {
+        "jobs": 452,
+        "n": 1257,
+        "releases": 399
+      }
+    },
+    "full": {
+      "any_site": {
+        "jobs": 360,
+        "n": 928,
+        "releases": 288
+      },
+      "deployed": {
+        "jobs": 257,
+        "n": 522,
+        "releases": 186
+      },
+      "every_site": {
+        "jobs": 157,
+        "n": 245,
+        "releases": 94
+      },
+      "file": {
+        "jobs": 458,
+        "n": 1609,
+        "releases": 440
+      },
+      "first": {
+        "jobs": 252,
+        "n": 499,
+        "releases": 185
+      },
+      "fixed_best": 876,
+      "hook": {
+        "jobs": 55,
+        "n": 60,
+        "releases": 50
+      },
+      "multiple": {
+        "jobs": 439,
+        "n": 1458,
+        "releases": 359
+      },
+      "opportunity": {
+        "jobs": 496,
+        "n": 1924,
+        "releases": 495
+      },
+      "pick_display": {
+        "jobs": 250,
+        "n": 459,
+        "releases": 170
+      },
+      "pick_first": {
+        "jobs": 252,
+        "n": 499,
+        "releases": 185
+      },
+      "pick_plain": {
+        "jobs": 257,
+        "n": 522,
+        "releases": 186
+      },
+      "pick_plain_mean": {
+        "jobs": 249,
+        "n": 508,
+        "releases": 181
+      },
+      "pick_site": {
+        "jobs": 248,
+        "n": 485,
+        "releases": 181
+      },
+      "pick_site_mean": {
+        "jobs": 249,
+        "n": 477,
+        "releases": 176
+      },
+      "pick_widest": {
+        "jobs": 238,
+        "n": 464,
+        "releases": 176
+      },
+      "regional": {
+        "jobs": 359,
+        "n": 922,
+        "releases": 287
+      },
+      "uniform": {
+        "jobs": 252.932443,
+        "n": 490.313095,
+        "releases": 176.808333
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    },
+    "missed_by_search": {
+      "any_site": {
+        "jobs": 247,
+        "n": 601,
+        "releases": 199
+      },
+      "deployed": {
+        "jobs": 175,
+        "n": 354,
+        "releases": 128
+      },
+      "every_site": {
+        "jobs": 113,
+        "n": 171,
+        "releases": 68
+      },
+      "file": {
+        "jobs": 306,
+        "n": 1073,
+        "releases": 317
+      },
+      "first": {
+        "jobs": 172,
+        "n": 330,
+        "releases": 125
+      },
+      "fixed_best": 576,
+      "hook": {
+        "jobs": 24,
+        "n": 24,
+        "releases": 23
+      },
+      "multiple": {
+        "jobs": 283,
+        "n": 898,
+        "releases": 250
+      },
+      "opportunity": {
+        "jobs": 332,
+        "n": 1262,
+        "releases": 356
+      },
+      "pick_display": {
+        "jobs": 163,
+        "n": 289,
+        "releases": 114
+      },
+      "pick_first": {
+        "jobs": 172,
+        "n": 330,
+        "releases": 125
+      },
+      "pick_plain": {
+        "jobs": 175,
+        "n": 354,
+        "releases": 128
+      },
+      "pick_plain_mean": {
+        "jobs": 174,
+        "n": 338,
+        "releases": 125
+      },
+      "pick_site": {
+        "jobs": 164,
+        "n": 321,
+        "releases": 120
+      },
+      "pick_site_mean": {
+        "jobs": 169,
+        "n": 312,
+        "releases": 118
+      },
+      "pick_widest": {
+        "jobs": 162,
+        "n": 301,
+        "releases": 119
+      },
+      "regional": {
+        "jobs": 247,
+        "n": 595,
+        "releases": 198
+      },
+      "uniform": {
+        "jobs": 174.984543,
+        "n": 331.458333,
+        "releases": 122.803571
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    },
+    "search": {
+      "jobs": 370,
+      "n": 662,
+      "releases": 288
+    },
+    "sensitive": {
+      "any_site": {
+        "jobs": 312,
+        "n": 683,
+        "releases": 205
+      },
+      "deployed": {
+        "jobs": 181,
+        "n": 277,
+        "releases": 97
+      },
+      "every_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "file": {
+        "jobs": 266,
+        "n": 548,
+        "releases": 164
+      },
+      "first": {
+        "jobs": 159,
+        "n": 254,
+        "releases": 96
+      },
+      "fixed_best": 631,
+      "hook": {
+        "jobs": 33,
+        "n": 34,
+        "releases": 27
+      },
+      "multiple": {
+        "jobs": 312,
+        "n": 683,
+        "releases": 205
+      },
+      "opportunity": {
+        "jobs": 312,
+        "n": 683,
+        "releases": 205
+      },
+      "pick_display": {
+        "jobs": 155,
+        "n": 214,
+        "releases": 82
+      },
+      "pick_first": {
+        "jobs": 159,
+        "n": 254,
+        "releases": 96
+      },
+      "pick_plain": {
+        "jobs": 181,
+        "n": 277,
+        "releases": 97
+      },
+      "pick_plain_mean": {
+        "jobs": 176,
+        "n": 263,
+        "releases": 92
+      },
+      "pick_site": {
+        "jobs": 167,
+        "n": 240,
+        "releases": 92
+      },
+      "pick_site_mean": {
+        "jobs": 163,
+        "n": 232,
+        "releases": 87
+      },
+      "pick_widest": {
+        "jobs": 161,
+        "n": 219,
+        "releases": 88
+      },
+      "regional": {
+        "jobs": 309,
+        "n": 673,
+        "releases": 203
+      },
+      "uniform": {
+        "jobs": 163.639458,
+        "n": 245.313095,
+        "releases": 89.058333
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    }
+  },
+  "revise": {
+    "combined": {
+      "deployed": {
+        "jobs": 47,
+        "n": 52,
+        "releases": 46
+      },
+      "file": {
+        "jobs": 52,
+        "n": 60,
+        "releases": 52
+      },
+      "first": {
+        "jobs": 44,
+        "n": 49,
+        "releases": 45
+      },
+      "hook": {
+        "jobs": 43,
+        "n": 47,
+        "releases": 44
+      },
+      "pick_display": {
+        "jobs": 44,
+        "n": 49,
+        "releases": 46
+      },
+      "pick_first": {
+        "jobs": 44,
+        "n": 49,
+        "releases": 45
+      },
+      "pick_plain": {
+        "jobs": 47,
+        "n": 52,
+        "releases": 46
+      },
+      "pick_plain_mean": {
+        "jobs": 46,
+        "n": 51,
+        "releases": 45
+      },
+      "pick_site": {
+        "jobs": 46,
+        "n": 51,
+        "releases": 45
+      },
+      "pick_site_mean": {
+        "jobs": 46,
+        "n": 51,
+        "releases": 45
+      },
+      "pick_widest": {
+        "jobs": 45,
+        "n": 50,
+        "releases": 47
+      },
+      "regional": {
+        "jobs": 53,
+        "n": 58,
+        "releases": 50
+      }
+    },
+    "full": {
+      "any_site": {
+        "jobs": 48,
+        "n": 52,
+        "releases": 45
+      },
+      "deployed": {
+        "jobs": 31,
+        "n": 34,
+        "releases": 30
+      },
+      "every_site": {
+        "jobs": 15,
+        "n": 16,
+        "releases": 16
+      },
+      "file": {
+        "jobs": 45,
+        "n": 53,
+        "releases": 46
+      },
+      "first": {
+        "jobs": 25,
+        "n": 28,
+        "releases": 28
+      },
+      "fixed_best": 52,
+      "hook": {
+        "jobs": 18,
+        "n": 19,
+        "releases": 18
+      },
+      "multiple": {
+        "jobs": 45,
+        "n": 50,
+        "releases": 42
+      },
+      "opportunity": {
+        "jobs": 56,
+        "n": 64,
+        "releases": 56
+      },
+      "pick_display": {
+        "jobs": 25,
+        "n": 27,
+        "releases": 26
+      },
+      "pick_first": {
+        "jobs": 25,
+        "n": 28,
+        "releases": 28
+      },
+      "pick_plain": {
+        "jobs": 31,
+        "n": 34,
+        "releases": 30
+      },
+      "pick_plain_mean": {
+        "jobs": 30,
+        "n": 33,
+        "releases": 29
+      },
+      "pick_site": {
+        "jobs": 32,
+        "n": 35,
+        "releases": 31
+      },
+      "pick_site_mean": {
+        "jobs": 31,
+        "n": 34,
+        "releases": 30
+      },
+      "pick_widest": {
+        "jobs": 34,
+        "n": 37,
+        "releases": 34
+      },
+      "regional": {
+        "jobs": 48,
+        "n": 52,
+        "releases": 45
+      },
+      "uniform": {
+        "jobs": 26.12619,
+        "n": 28.20119,
+        "releases": 26.242857
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    },
+    "missed_by_search": {
+      "any_site": {
+        "jobs": 17,
+        "n": 18,
+        "releases": 16
+      },
+      "deployed": {
+        "jobs": 11,
+        "n": 12,
+        "releases": 11
+      },
+      "every_site": {
+        "jobs": 6,
+        "n": 6,
+        "releases": 6
+      },
+      "file": {
+        "jobs": 18,
+        "n": 20,
+        "releases": 18
+      },
+      "first": {
+        "jobs": 8,
+        "n": 9,
+        "releases": 9
+      },
+      "fixed_best": 18,
+      "hook": {
+        "jobs": 7,
+        "n": 7,
+        "releases": 7
+      },
+      "multiple": {
+        "jobs": 16,
+        "n": 18,
+        "releases": 16
+      },
+      "opportunity": {
+        "jobs": 22,
+        "n": 24,
+        "releases": 22
+      },
+      "pick_display": {
+        "jobs": 8,
+        "n": 9,
+        "releases": 9
+      },
+      "pick_first": {
+        "jobs": 8,
+        "n": 9,
+        "releases": 9
+      },
+      "pick_plain": {
+        "jobs": 11,
+        "n": 12,
+        "releases": 11
+      },
+      "pick_plain_mean": {
+        "jobs": 10,
+        "n": 11,
+        "releases": 10
+      },
+      "pick_site": {
+        "jobs": 10,
+        "n": 11,
+        "releases": 10
+      },
+      "pick_site_mean": {
+        "jobs": 10,
+        "n": 11,
+        "releases": 10
+      },
+      "pick_widest": {
+        "jobs": 9,
+        "n": 10,
+        "releases": 10
+      },
+      "regional": {
+        "jobs": 17,
+        "n": 18,
+        "releases": 16
+      },
+      "uniform": {
+        "jobs": 9.229762,
+        "n": 9.854762,
+        "releases": 9.104762
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    },
+    "project_comparison": {
+      "any_site": {
+        "equal_pp": -38.761528,
+        "n": 64,
+        "omitted_pp": [
+          -32.075472,
+          -25.806452
+        ],
+        "projects": 23,
+        "total": -18.0
+      },
+      "best": {
+        "equal_pp": -38.761528,
+        "n": 64,
+        "omitted_pp": [
+          -32.075472,
+          -25.806452
+        ],
+        "projects": 23,
+        "total": -18.0
+      },
+      "file": {
+        "equal_pp": -35.204216,
+        "n": 64,
+        "omitted_pp": [
+          -32.075472,
+          -27.419355
+        ],
+        "projects": 23,
+        "total": -19.0
+      },
+      "first": {
+        "equal_pp": 0.494071,
+        "n": 64,
+        "omitted_pp": [
+          3.773585,
+          11.320755
+        ],
+        "projects": 23,
+        "total": 6.0
+      },
+      "hook": {
+        "equal_pp": 20.421607,
+        "n": 64,
+        "omitted_pp": [
+          19.672131,
+          26.415094
+        ],
+        "projects": 23,
+        "total": 15.0
+      },
+      "pick_display": {
+        "equal_pp": 7.048748,
+        "n": 64,
+        "omitted_pp": [
+          3.773585,
+          14.516129
+        ],
+        "projects": 23,
+        "total": 7.0
+      },
+      "pick_first": {
+        "equal_pp": 0.494071,
+        "n": 64,
+        "omitted_pp": [
+          3.773585,
+          11.320755
+        ],
+        "projects": 23,
+        "total": 6.0
+      },
+      "pick_plain": {
+        "equal_pp": 0.0,
+        "n": 64,
+        "omitted_pp": [
+          0.0,
+          0.0
+        ],
+        "projects": 23,
+        "total": 0.0
+      },
+      "pick_plain_mean": {
+        "equal_pp": 5.401845,
+        "n": 64,
+        "omitted_pp": [
+          0.0,
+          3.773585
+        ],
+        "projects": 23,
+        "total": 1.0
+      },
+      "pick_site": {
+        "equal_pp": -2.206851,
+        "n": 64,
+        "omitted_pp": [
+          -3.333333,
+          0.0
+        ],
+        "projects": 23,
+        "total": -1.0
+      },
+      "pick_site_mean": {
+        "equal_pp": 2.140975,
+        "n": 64,
+        "omitted_pp": [
+          -1.666667,
+          1.886792
+        ],
+        "projects": 23,
+        "total": 0.0
+      },
+      "pick_widest": {
+        "equal_pp": -15.513834,
+        "n": 64,
+        "omitted_pp": [
+          -11.320755,
+          -1.612903
+        ],
+        "projects": 23,
+        "total": -3.0
+      },
+      "regional": {
+        "equal_pp": -38.761528,
+        "n": 64,
+        "omitted_pp": [
+          -32.075472,
+          -25.806452
+        ],
+        "projects": 23,
+        "total": -18.0
+      },
+      "uniform": {
+        "equal_pp": 6.542796,
+        "n": 64,
+        "omitted_pp": [
+          4.168911,
+          10.626683
+        ],
+        "projects": 23,
+        "total": 5.798809
+      }
+    },
+    "search": {
+      "jobs": 37,
+      "n": 40,
+      "releases": 38
+    },
+    "sensitive": {
+      "any_site": {
+        "jobs": 36,
+        "n": 36,
+        "releases": 30
+      },
+      "deployed": {
+        "jobs": 18,
+        "n": 18,
+        "releases": 14
+      },
+      "every_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "file": {
+        "jobs": 26,
+        "n": 26,
+        "releases": 21
+      },
+      "first": {
+        "jobs": 12,
+        "n": 12,
+        "releases": 12
+      },
+      "fixed_best": 36,
+      "hook": {
+        "jobs": 9,
+        "n": 9,
+        "releases": 8
+      },
+      "multiple": {
+        "jobs": 36,
+        "n": 36,
+        "releases": 30
+      },
+      "opportunity": {
+        "jobs": 36,
+        "n": 36,
+        "releases": 30
+      },
+      "pick_display": {
+        "jobs": 11,
+        "n": 11,
+        "releases": 10
+      },
+      "pick_first": {
+        "jobs": 12,
+        "n": 12,
+        "releases": 12
+      },
+      "pick_plain": {
+        "jobs": 18,
+        "n": 18,
+        "releases": 14
+      },
+      "pick_plain_mean": {
+        "jobs": 17,
+        "n": 17,
+        "releases": 13
+      },
+      "pick_site": {
+        "jobs": 19,
+        "n": 19,
+        "releases": 15
+      },
+      "pick_site_mean": {
+        "jobs": 18,
+        "n": 18,
+        "releases": 14
+      },
+      "pick_widest": {
+        "jobs": 21,
+        "n": 21,
+        "releases": 18
+      },
+      "regional": {
+        "jobs": 36,
+        "n": 36,
+        "releases": 30
+      },
+      "uniform": {
+        "jobs": 12.20119,
+        "n": 12.20119,
+        "releases": 10.742857
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    }
+  },
+  "total": {
+    "combined": {
+      "deployed": {
+        "jobs": 878,
+        "n": 3312,
+        "releases": 679
+      },
+      "file": {
+        "jobs": 880,
+        "n": 4048,
+        "releases": 739
+      },
+      "first": {
+        "jobs": 878,
+        "n": 3288,
+        "releases": 679
+      },
+      "hook": {
+        "jobs": 876,
+        "n": 2982,
+        "releases": 651
+      },
+      "pick_display": {
+        "jobs": 878,
+        "n": 3247,
+        "releases": 674
+      },
+      "pick_first": {
+        "jobs": 878,
+        "n": 3288,
+        "releases": 679
+      },
+      "pick_plain": {
+        "jobs": 878,
+        "n": 3312,
+        "releases": 679
+      },
+      "pick_plain_mean": {
+        "jobs": 878,
+        "n": 3296,
+        "releases": 676
+      },
+      "pick_site": {
+        "jobs": 878,
+        "n": 3279,
+        "releases": 677
+      },
+      "pick_site_mean": {
+        "jobs": 878,
+        "n": 3270,
+        "releases": 675
+      },
+      "pick_widest": {
+        "jobs": 878,
+        "n": 3259,
+        "releases": 677
+      },
+      "regional": {
+        "jobs": 878,
+        "n": 3553,
+        "releases": 697
+      }
+    },
+    "full": {
+      "any_site": {
+        "jobs": 360,
+        "n": 928,
+        "releases": 288
+      },
+      "deployed": {
+        "jobs": 257,
+        "n": 522,
+        "releases": 186
+      },
+      "every_site": {
+        "jobs": 157,
+        "n": 245,
+        "releases": 94
+      },
+      "file": {
+        "jobs": 468,
+        "n": 1635,
+        "releases": 448
+      },
+      "first": {
+        "jobs": 252,
+        "n": 499,
+        "releases": 185
+      },
+      "fixed_best": 876,
+      "hook": {
+        "jobs": 55,
+        "n": 60,
+        "releases": 50
+      },
+      "multiple": {
+        "jobs": 879,
+        "n": 12602,
+        "releases": 609
+      },
+      "opportunity": {
+        "jobs": 899,
+        "n": 19398,
+        "releases": 898
+      },
+      "pick_display": {
+        "jobs": 250,
+        "n": 459,
+        "releases": 170
+      },
+      "pick_first": {
+        "jobs": 252,
+        "n": 499,
+        "releases": 185
+      },
+      "pick_plain": {
+        "jobs": 257,
+        "n": 522,
+        "releases": 186
+      },
+      "pick_plain_mean": {
+        "jobs": 249,
+        "n": 508,
+        "releases": 181
+      },
+      "pick_site": {
+        "jobs": 248,
+        "n": 485,
+        "releases": 181
+      },
+      "pick_site_mean": {
+        "jobs": 249,
+        "n": 477,
+        "releases": 176
+      },
+      "pick_widest": {
+        "jobs": 238,
+        "n": 464,
+        "releases": 176
+      },
+      "regional": {
+        "jobs": 359,
+        "n": 922,
+        "releases": 287
+      },
+      "uniform": {
+        "jobs": 252.932443,
+        "n": 490.313095,
+        "releases": 176.808333
+      },
+      "zero_options": {
+        "jobs": 312,
+        "n": 475,
+        "releases": 31
+      }
+    },
+    "missed_by_search": {
+      "any_site": {
+        "jobs": 247,
+        "n": 601,
+        "releases": 199
+      },
+      "deployed": {
+        "jobs": 175,
+        "n": 354,
+        "releases": 128
+      },
+      "every_site": {
+        "jobs": 113,
+        "n": 171,
+        "releases": 68
+      },
+      "file": {
+        "jobs": 312,
+        "n": 1090,
+        "releases": 324
+      },
+      "first": {
+        "jobs": 172,
+        "n": 330,
+        "releases": 125
+      },
+      "fixed_best": 576,
+      "hook": {
+        "jobs": 24,
+        "n": 24,
+        "releases": 23
+      },
+      "multiple": {
+        "jobs": 710,
+        "n": 10446,
+        "releases": 547
+      },
+      "opportunity": {
+        "jobs": 730,
+        "n": 16440,
+        "releases": 818
+      },
+      "pick_display": {
+        "jobs": 163,
+        "n": 289,
+        "releases": 114
+      },
+      "pick_first": {
+        "jobs": 172,
+        "n": 330,
+        "releases": 125
+      },
+      "pick_plain": {
+        "jobs": 175,
+        "n": 354,
+        "releases": 128
+      },
+      "pick_plain_mean": {
+        "jobs": 174,
+        "n": 338,
+        "releases": 125
+      },
+      "pick_site": {
+        "jobs": 164,
+        "n": 321,
+        "releases": 120
+      },
+      "pick_site_mean": {
+        "jobs": 169,
+        "n": 312,
+        "releases": 118
+      },
+      "pick_widest": {
+        "jobs": 162,
+        "n": 301,
+        "releases": 119
+      },
+      "regional": {
+        "jobs": 247,
+        "n": 595,
+        "releases": 198
+      },
+      "uniform": {
+        "jobs": 174.984543,
+        "n": 331.458333,
+        "releases": 122.803571
+      },
+      "zero_options": {
+        "jobs": 277,
+        "n": 395,
+        "releases": 30
+      }
+    },
+    "search": {
+      "jobs": 876,
+      "n": 2958,
+      "releases": 641
+    },
+    "sensitive": {
+      "any_site": {
+        "jobs": 312,
+        "n": 683,
+        "releases": 205
+      },
+      "deployed": {
+        "jobs": 181,
+        "n": 277,
+        "releases": 97
+      },
+      "every_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "file": {
+        "jobs": 266,
+        "n": 548,
+        "releases": 164
+      },
+      "first": {
+        "jobs": 159,
+        "n": 254,
+        "releases": 96
+      },
+      "fixed_best": 631,
+      "hook": {
+        "jobs": 33,
+        "n": 34,
+        "releases": 27
+      },
+      "multiple": {
+        "jobs": 312,
+        "n": 683,
+        "releases": 205
+      },
+      "opportunity": {
+        "jobs": 312,
+        "n": 683,
+        "releases": 205
+      },
+      "pick_display": {
+        "jobs": 155,
+        "n": 214,
+        "releases": 82
+      },
+      "pick_first": {
+        "jobs": 159,
+        "n": 254,
+        "releases": 96
+      },
+      "pick_plain": {
+        "jobs": 181,
+        "n": 277,
+        "releases": 97
+      },
+      "pick_plain_mean": {
+        "jobs": 176,
+        "n": 263,
+        "releases": 92
+      },
+      "pick_site": {
+        "jobs": 167,
+        "n": 240,
+        "releases": 92
+      },
+      "pick_site_mean": {
+        "jobs": 163,
+        "n": 232,
+        "releases": 87
+      },
+      "pick_widest": {
+        "jobs": 161,
+        "n": 219,
+        "releases": 88
+      },
+      "regional": {
+        "jobs": 309,
+        "n": 673,
+        "releases": 203
+      },
+      "uniform": {
+        "jobs": 163.639458,
+        "n": 245.313095,
+        "releases": 89.058333
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    }
+  },
+  "unknown": {
+    "combined": {
+      "deployed": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "file": {
+        "jobs": 806,
+        "n": 2313,
+        "releases": 570
+      },
+      "first": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "hook": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "pick_display": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "pick_first": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "pick_plain": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "pick_plain_mean": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "pick_site": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "pick_site_mean": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "pick_widest": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      },
+      "regional": {
+        "jobs": 806,
+        "n": 2296,
+        "releases": 563
+      }
+    },
+    "full": {
+      "any_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "deployed": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "every_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "file": {
+        "jobs": 18,
+        "n": 26,
+        "releases": 20
+      },
+      "first": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "fixed_best": 0,
+      "hook": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "multiple": {
+        "jobs": 821,
+        "n": 11144,
+        "releases": 565
+      },
+      "opportunity": {
+        "jobs": 850,
+        "n": 17474,
+        "releases": 843
+      },
+      "pick_display": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_first": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_plain": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_plain_mean": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_site_mean": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_widest": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "regional": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "uniform": {
+        "jobs": 0.0,
+        "n": 0.0,
+        "releases": 0.0
+      },
+      "zero_options": {
+        "jobs": 312,
+        "n": 475,
+        "releases": 31
+      }
+    },
+    "missed_by_search": {
+      "any_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "deployed": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "every_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "file": {
+        "jobs": 12,
+        "n": 17,
+        "releases": 12
+      },
+      "first": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "fixed_best": 0,
+      "hook": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "multiple": {
+        "jobs": 675,
+        "n": 9548,
+        "releases": 510
+      },
+      "opportunity": {
+        "jobs": 696,
+        "n": 15178,
+        "releases": 770
+      },
+      "pick_display": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_first": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_plain": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_plain_mean": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_site_mean": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_widest": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "regional": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "uniform": {
+        "jobs": 0.0,
+        "n": 0.0,
+        "releases": 0.0
+      },
+      "zero_options": {
+        "jobs": 277,
+        "n": 395,
+        "releases": 30
+      }
+    },
+    "search": {
+      "jobs": 806,
+      "n": 2296,
+      "releases": 563
+    },
+    "sensitive": {
+      "any_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "deployed": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "every_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "file": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "first": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "fixed_best": 0,
+      "hook": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "multiple": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "opportunity": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_display": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_first": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_plain": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_plain_mean": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_site": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_site_mean": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "pick_widest": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "regional": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      },
+      "uniform": {
+        "jobs": 0.0,
+        "n": 0.0,
+        "releases": 0.0
+      },
+      "zero_options": {
+        "jobs": 0,
+        "n": 0,
+        "releases": 0
+      }
+    }
+  }
+}

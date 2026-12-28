@@ -1,0 +1,12 @@
+643	unrelated	-	G29 R1 L228	Protecting a typed arrow parameter does not set the policy for quoting sibling keys consistently.
+644	pointer	-	G12 R1 L9	Both handle conversion to a dataclass, but propagating a missing object member does not choose the decoder for a registered string type.
+645	unrelated	-	G64 R1 L30	Requiring const assignments in some contexts does not specify how to consume trivia before an operator.
+646	unrelated	-	G9 R1 L34	Adding a logging method gives no requirement for restoring the process working directory.
+647	unrelated	-	G140 R1 L59	A multiline comment check on imports does not govern spaces between consecutive comments in a switch.
+648	unrelated	-	G32 R1 L80	Anonymous class boundaries have no demonstrated effect on named tuple syntax.
+649	pointer	-	G43 R1 L8	Both adjust trivia consumption. A comma diagnostic in brackets gives no rule for the start position of top-level statements.
+650	pointer	-	G27 R1 L39	Both parse variables, but preserving delimiters in recursive expansion does not define optional regions within the SSM expression.
+651	unrelated	-	G14 R1 L10	Switch comment indentation has no bearing on separating a numeric literal from a method token.
+652	unrelated	-	G42 R1 L65	Constructor argument restrictions do not establish which export paths accept a this qualifier.
+653	preserve	code	G57 R1 B22299 L97	Equal sentinel instances compare by value. Including object identity in their tokens would make equal reconstructed sentinels diverge.
+654	preserve	code	G70 R1 B639 L170	Fixed tuples require one schema per element. Sending enum options only through the homogeneous branch would skip later positions in a mixed tuple.

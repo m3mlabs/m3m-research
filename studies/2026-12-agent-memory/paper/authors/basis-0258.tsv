@@ -1,0 +1,6 @@
+258	supported	direct	-	S2.10 S2.12 S2.17 I32 T33 T34	The hook creates all six fresh containers and consecutive sibling assertions check the shared state problem.
+259	supported	direct	-	S2.9 S2.12 S2.14 I4 T24 T28	The insertion token advances over only the initial constants and the fixture places the new property immediately afterward.
+260	exceeds	direct	-	S1.24 S1.25 D26 T10	The code attempts to recreate a caught Exception with one string. Only compatible constructors can preserve the type this way.
+261	supported	direct	-	S1.17 S1.18 I9 T17 T18	The uncurried implementation fits the stated preference and the public arity and type checks are explicit.
+262	supported	direct	-	S1.4 D19 D35 I20 T38 T41	The exact key comparison preserves the named state and removes the substitution wrapper in the regression case.
+263	supported	direct	-	S3.5 S3.9 I27 D3 D28 T17 T20	The value comparisons and hash now agree across reconstructed objects, with the process boundary explicitly discussed.
